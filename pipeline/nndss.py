@@ -230,9 +230,15 @@ def write_outputs(summary: dict, area_files: dict[str, dict], out_dir: Path = PR
     issues_path = out_dir / "issues.json"
     issues = json.loads(issues_path.read_text()) if issues_path.exists() else []
     cur = summary["current"]
-    if not summary["sample"] and not any(i["year"] == cur["year"] and i["week"] == cur["week"] for i in issues):
+    if summary["sample"]:
+        return
+    same = [i for i in issues if i["year"] == cur["year"] and i["week"] == cur["week"]]
+    if not same:
         issues.append({"year": cur["year"], "week": cur["week"], "week_ending": cur["week_ending"],
                        "headline": summary["headline"], "published": summary["generated"]})
+        write_json(issues_path, issues)
+    elif same[0]["headline"] != summary["headline"]:   # config changed mid-week: keep the date, fix the numbers
+        same[0]["headline"] = summary["headline"]
         write_json(issues_path, issues)
 
 
