@@ -263,6 +263,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     epi = compile_terms(cfg["epi_terms"])
     countries = compile_terms(cfg["locations"])
     paper_domains = {registered_domain(d) for d in cfg.get("paper_domains", [])}
+    feed_only = {registered_domain(d) for d in cfg.get("feed_only_domains", [])}
+    direct_ids = {f["id"] for f in cfg["tier1_direct"]}
     compiled = {k: [{**s, "rx": re.compile(s["pattern"], re.I)} for s in cfg[k]] for k in ("boosts", "penalties")}
     window = now - dt.timedelta(days=cfg["window_days"])
     kept = {i["id"]: i for i in st["items"]
@@ -282,6 +284,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             continue
         domain = r.get("domain") or registered_domain(canon)
         if registered_domain(domain) in paper_domains:   # journal articles and preprints go to Selected papers by hand
+            continue
+        if registered_domain(domain) in feed_only and r["feed"] not in direct_ids:   # topic pages found by search
             continue
         title_key = title_key_of(r["title"])   # same headline from bbc.com and bbc.co.uk, or a syndicated wire story
         st["urls"][canon] = now.isoformat()

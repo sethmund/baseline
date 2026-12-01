@@ -448,5 +448,11 @@
     "ssrn.com",
     "arxiv.org"
   ],
-  "_paper_domains": "Journals and preprint servers. Their articles stay out of the News section; add the ones you want to content/papers.md."
+  "_paper_domains": "Journals and preprint servers. Their articles stay out of the News section; add the ones you want to content/papers.md.",
+  "feed_only_domains": [
+    "cdc.gov",
+    "who.int",
+    "ecdc.europa.eu"
+  ],
+  "_feed_only_domains": "Agencies with their own feeds above. Search results from these sites are mostly evergreen topic and update pages, so only their feeds are used."
 }

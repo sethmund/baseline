@@ -326,6 +326,15 @@ def test_same_headline_two_domains_kept_once(tmp_path):
     assert len(out) == 1
 
 
+def test_agency_search_hits_dropped_but_feeds_kept(tmp_path):
+    U = dt.timezone.utc
+    base = {"domain": "cdc.gov", "outlet": "CDC", "published": dt.datetime(2026, 11, 28, tzinfo=U), "text": "", "tier_hint": 1}
+    raw = [dict(base, title="New World Screwworm Outbreak", link="https://www.cdc.gov/a", feed="t1_sites_0"),
+           dict(base, title="HAN: Measles outbreak deaths reported in Wisconsin", link="https://www.cdc.gov/han/b", feed="cdc_emergency")]
+    out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW)
+    assert [i["title"][:3] for i in out] == ["HAN"]
+
+
 def test_news_drops_journal_articles(tmp_path):
     U = dt.timezone.utc
     raw = [{"title": "Measles outbreak seroprevalence study", "link": "https://www.medrxiv.org/content/10.1101/x",
