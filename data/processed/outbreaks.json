@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-01T23:20:17+00:00",
+  "generated": "2026-12-01T23:21:13+00:00",
   "outbreaks": [
     {
       "pathogen": "Measles",
       "place": "Wisconsin",
       "us": true,
-      "reports": 26,
-      "first_seen": "2026-12-01T07:06:26+00:00",
+      "reports": 28,
+      "first_seen": "2026-12-01T00:04:20+00:00",
       "last_seen": "2026-12-01T22:52:00+00:00",
       "deaths": 4,
       "deaths_ref": {
-        "title": "Grant Co. infant becomes Wisconsin's 4th measles death, case count now 1,141",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVDR0RVk3MDZqaVpYRm14Z3RZV2E2bDFkekVUNFZvM1dqSzBQa0MwYVU4LU1ueGNLT2lRMG1GTEtBTlZEN1RyS3lnT09FdDBRN3laLUhVVUpKMmJFZ0liaFhrYkdUTDgxYk9yRDJPbEhQRUNXVWVXZGY5VHdFQVhtTGdYZ0VoU0RWMUpWT0pHV3JZUGhZYV9sZFdwX09rY2Z6ZjBkNHJUa2l0ZW5jZjRDWUVCRFF2Tm9YLUN6LWNSQ3hydGQ5UzNiakxvYXpQdkx1NzljYUJzR3FxeHRBRVJJSjYxX1FMZmNicTRGZ1lFVFNlUUk?oc=5",
-        "outlet": "WKOW",
-        "published_at": "2026-12-01T20:28:00+00:00"
+        "title": "Wisconsin health officials confirm fourth measles death of 2026",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORzUzOF9OWEhzQy1iR1BQVGFWV0YteFVFMFdPZkQ5eV9XSHZGOW9wZ01LYUdicTY3eE10Z1B5SWJxY2o5a29DZXJLdGx1a2ZpeUpRc1Q2elJPTVcyTVZ1cExGQkJLYmF3eFJHaFRRRkpYYU9uRU9lSElib3lqVm50MzU0VllxMUFyWDRUZWR1OWVUMVh2RUpN?oc=5",
+        "outlet": "kaaltv.com",
+        "published_at": "2026-12-01T00:04:20+00:00"
       },
       "latest": {
         "title": "Wisconsin confirms 4th measles death",
@@ -79,7 +79,7 @@
       "pathogen": "Ebola",
       "place": "Congo",
       "us": false,
-      "reports": 27,
+      "reports": 35,
       "first_seen": "2026-11-25T19:26:22+00:00",
       "last_seen": "2026-12-01T20:35:00+00:00",
       "deaths": 6000,
@@ -142,6 +142,27 @@
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbnFkTzJLXzRUSURXWHFyeHQyQTc0eTF1UnczaF9fN2ZNM3RNN3VzZml3eERRcnVrM2pXTmVKUmd2bDVzeUFOdUJpTTFvX1lrUkpIZi1aU3hFbWJ3Z1VneGtrQW90RTEycFlQZUo0SlNuMnZpWHpVVEVwUG5wV2ZkMTYwYTkyb3JDV2NDeU1Jdm94bXJoQTkw?oc=5",
         "outlet": "AGDAILY",
         "published_at": "2026-12-01T14:59:29+00:00"
+      }
+    },
+    {
+      "pathogen": "Dengue",
+      "place": "Sri Lanka",
+      "us": false,
+      "reports": 1,
+      "first_seen": "2026-12-01T10:41:15+00:00",
+      "last_seen": "2026-12-01T10:41:15+00:00",
+      "deaths": 83,
+      "deaths_ref": {
+        "title": "Sri Lanka records 114,500 Dengue cases and 83 deaths",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjg5RjY4Q21HVUpOVnM1bFBpQmVpOGp6eld1V3pMUDVmY1U4Qjd1aVpXcnhvSklIMnN6QUxKb2JseWNYQVU3dXFxUDI3SFVtLVl2MHJ2TjBneXpGTnJTYk9IcWdCQkhHeXU2bUF3dXY4UTlRTTZObW9lOXd0a0xGXzNNVUNWZHBhQnlLY1JMNA?oc=5",
+        "outlet": "Hiru News",
+        "published_at": "2026-12-01T10:41:15+00:00"
+      },
+      "latest": {
+        "title": "Sri Lanka records 114,500 Dengue cases and 83 deaths",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjg5RjY4Q21HVUpOVnM1bFBpQmVpOGp6eld1V3pMUDVmY1U4Qjd1aVpXcnhvSklIMnN6QUxKb2JseWNYQVU3dXFxUDI3SFVtLVl2MHJ2TjBneXpGTnJTYk9IcWdCQkhHeXU2bUF3dXY4UTlRTTZObW9lOXd0a0xGXzNNVUNWZHBhQnlLY1JMNA?oc=5",
+        "outlet": "Hiru News",
+        "published_at": "2026-12-01T10:41:15+00:00"
       }
     },
     {

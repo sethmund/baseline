@@ -13,7 +13,7 @@
     "location": "Wisconsin",
     "score": 17.0,
     "is_novel": true,
-    "related": 24,
+    "related": 26,
     "score_reasons": [
       "mortality",
       "policy",
@@ -23,6 +23,28 @@
     ],
     "ref": "",
     "base_score": 14.0
+  },
+  {
+    "id": "ee42aeaf5cae",
+    "title": "Ebola deaths top 6,000 in DR Congo as vaccine enters new phase of testing",
+    "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-top-6000-dr-congo-vaccine-enters-new-phase-testing",
+    "domain": "cidrap.umn.edu",
+    "outlet": "cidrap.umn.edu",
+    "tier": "trade",
+    "published_at": "2026-11-30T20:24:00+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Congo",
+    "score": 11.5,
+    "is_novel": true,
+    "related": 34,
+    "score_reasons": [
+      "mortality",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 8.5
   },
   {
     "id": "4d1c95acdca8",
@@ -73,29 +95,6 @@
     "base_score": 10.0
   },
   {
-    "id": "1fc1a3165040",
-    "title": "PAHO: US, Mexico, Bolivia Lose Measles Elimination Status",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTZHa29CZkJCd3JwYkZwd3pHNGdEVm9aSE5mcmhTOWlEODBSNU9NdVVMa1dza1lMbmtURzJoVGpwSEZqU2plUVpMUGd1N0Q2MEUtMnV3aWZVcnBxYnhNQklZMWFOLXVpX2JMUUxqb3V4WnJMQzJnd3FXWWlmNl9Ha3VBY3pHRmdEZU9lemtIRzBzUDZzOVFmLUpJX0R5cDVLQUdNZy1Ga0k0akp1eEE?oc=5",
-    "domain": "medscape.com",
-    "outlet": "Medscape",
-    "tier": "trade",
-    "published_at": "2026-11-26T09:56:17+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Bolivia",
-    "score": 9.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 9.5
-  },
-  {
     "id": "11cf6a23e3f9",
     "title": "Iraq Meningitis Outbreak: Wasit Suspends Classes With 15 Deaths Reported; Health Ministry Objects",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTlM0cXQ3Rzk2TlpRS1BSV29uMzJjcHRDNjRkZ1ctMUpHR0VDSnlnMkpQY1MwT3lkTWtFd1ZpVUZVd0JteUx6S0R6VjFJY3kzemNLWmdGSFRyVkZPYXRQY1lrTlhVSHhlNUtpTXV6SG1Ka2JiV0lXdGlRMjhUNVA2VVNXYUxfc1NCRlFsMDdLTXBLcWIyZkJya0RKd2N2YXFiQ0pJb0E4WE1TV3F4NTFsY1JDVzJXdWZ3bXB6TmdKLTNJUEtXc1pLMFFMSnZwSU1MWHZSZUFoRHpocGpkT0E?oc=5",
@@ -142,28 +141,27 @@
     "base_score": 8.5
   },
   {
-    "id": "494365cb9add",
-    "title": "Quick takes: 2nd avian flu case in Oregon, alternative gonorrhea treatment, dengue in Florida, Japanese encephalitis vaccine",
-    "url": "https://www.cidrap.umn.edu/avian-influenza-bird-flu/quick-takes-2nd-avian-flu-case-oregon-alternative-gonorrhea-treatment",
-    "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
-    "tier": "trade",
-    "published_at": "2026-11-30T17:35:00+00:00",
+    "id": "07f20fa0300f",
+    "title": "Sri Lanka records 114,500 Dengue cases and 83 deaths",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjg5RjY4Q21HVUpOVnM1bFBpQmVpOGp6eld1V3pMUDVmY1U4Qjd1aVpXcnhvSklIMnN6QUxKb2JseWNYQVU3dXFxUDI3SFVtLVl2MHJ2TjBneXpGTnJTYk9IcWdCQkhHeXU2bUF3dXY4UTlRTTZObW9lOXd0a0xGXzNNVUNWZHBhQnlLY1JMNA?oc=5",
+    "domain": "hirunews.lk",
+    "outlet": "Hiru News",
+    "tier": "local",
+    "published_at": "2026-12-01T10:41:15+00:00",
     "pathogens": [
-      "Dengue",
-      "Influenza"
+      "Dengue"
     ],
-    "location": "Florida",
-    "score": 9.5,
+    "location": "Sri Lanka",
+    "score": 8.5,
     "is_novel": true,
     "related": 0,
     "score_reasons": [
-      "policy",
-      "us",
-      "novel"
+      "mortality",
+      "novel",
+      "death_update"
     ],
     "ref": "",
-    "base_score": 9.5
+    "base_score": 8.5
   },
   {
     "id": "0e74773ea5b0",
@@ -186,6 +184,30 @@
     ],
     "ref": "",
     "base_score": 8.5
+  },
+  {
+    "id": "494365cb9add",
+    "title": "Quick takes: 2nd avian flu case in Oregon, alternative gonorrhea treatment, dengue in Florida, Japanese encephalitis vaccine",
+    "url": "https://www.cidrap.umn.edu/avian-influenza-bird-flu/quick-takes-2nd-avian-flu-case-oregon-alternative-gonorrhea-treatment",
+    "domain": "cidrap.umn.edu",
+    "outlet": "cidrap.umn.edu",
+    "tier": "trade",
+    "published_at": "2026-11-30T17:35:00+00:00",
+    "pathogens": [
+      "Dengue",
+      "Influenza"
+    ],
+    "location": "Florida",
+    "score": 9.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 9.5
   },
   {
     "id": "cfa9b0902034",
@@ -231,27 +253,6 @@
     ],
     "ref": "",
     "base_score": 7.0
-  },
-  {
-    "id": "ee42aeaf5cae",
-    "title": "Ebola deaths top 6,000 in DR Congo as vaccine enters new phase of testing",
-    "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-top-6000-dr-congo-vaccine-enters-new-phase-testing",
-    "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
-    "tier": "trade",
-    "published_at": "2026-11-30T20:24:00+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 8.5,
-    "is_novel": false,
-    "related": 22,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "base_score": 5.5
   },
   {
     "id": "b8b8121d03cf",
@@ -320,6 +321,28 @@
     "base_score": 6.5
   },
   {
+    "id": "dcba5c9bea12",
+    "title": "American speaks out from cruise ship amid deadly hantavirus outbreak",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLTBKaTlwWkxCOWJGekhsRDZVSjRzUTk3alp5UzFIWmVWa2QzT1NxNG9PN1JSWWhqbDh6cHFqX0hyVldMUm1rQ0FPWnFBQW1uMUoydk9CQWZIMU15dWdzT2g2M3NwNHdfM0d5a1FCTUJnMnRYZmUxWmN3Q0pOWm5qeEFINFZVSmNnaXAxUlZYMl9xMXh4VzdadGlYQTJhb0N1Y1BIX1FWUUxQMjRXNTdJ0gGwAUFVX3lxTFA4SUprX2RvN2p5QlhRX2RnZ3QyZjJMdG1lTzNtUko3QUtTUm5DbXJKTXVHdGYweVdaZDk1SzZjTGR4NVY1NzlxNjJtZ24zNlJVbXF3MXVrZUwwOHJPM1NhcGlYZmtGQVVvVnQwR2xrNVJJZzM3dVl4QXhhYmM4SDFfMUNxby1pVmNGRkhyM2VGaE0tVVhfMDlvbS1GX1Z3VkIzSk5Ga1RHOEpyeGVwSTdP?oc=5",
+    "domain": "go.com",
+    "outlet": "ABC News - Breaking News, Latest News and Videos",
+    "tier": "national",
+    "published_at": "2026-11-27T03:06:32+00:00",
+    "pathogens": [
+      "Hantavirus"
+    ],
+    "location": "",
+    "score": 6.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 6.5
+  },
+  {
     "id": "a1a356744520",
     "title": "Indiana tops 300 measles cases in 2026",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS1E4RUZyQWtaOXlmS0hFa2dibW1tbmpYemxKNE5qUnNVLWd0SXJiRkt5QkloclRKS05GbFJvRUZaLUFWVmdmVUdZNExoWkNYaklmb3hwMDJBbmo2ejZod0kyWURPMjdlNEdwRUpaT3ZOakdRX2YzUkZlVTNVcThkUS11SHJwT3hVVWE4?oc=5",
@@ -362,27 +385,6 @@
     ],
     "ref": "",
     "base_score": 7.0
-  },
-  {
-    "id": "3cf98c37b103",
-    "title": "Irish authorities report E. coli outbreak at nursery school",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0J2RlpxSDN5X194UWlNeHBLVkxEXzFYcE9XVEdBS0x2MHY1M1NYSlM0bmZESHFvUFNlUWxUZmNiSGlJazg5ZGZuakZPV25CVnNNNTFXbHBwN1puTDZtN1o3M0paby1MQ0FnN2t4eEZYVHdDRUNRVnduN3BGMWFiSEN5Z3V5WllPWGNGSEhWY3Azb3BzRDlfaFYyYzg1ZTA?oc=5",
-    "domain": "foodsafetynews.com",
-    "outlet": "Food Safety News",
-    "tier": "trade",
-    "published_at": "2026-12-01T05:06:15+00:00",
-    "pathogens": [
-      "E. coli"
-    ],
-    "location": "",
-    "score": 6.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 6.0
   },
   {
     "id": "e057dc05fb56",
@@ -628,6 +630,28 @@
     "base_score": 5.5
   },
   {
+    "id": "4f5c82ef3bd1",
+    "title": "Confirmed Measles Cases In Minnesota Now At 228",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZFpIQk5aYzFudFpNZHNEeF9NaXRJRDlMaW9BWW5URnFuU09xdDF1VTVKblR1c2pnSXNDUFVjNndWelIzTFlUSXFTNnU4ZklFMlQ2UDhOcGZ4c0tZb1dJZEthQ3pnWHRzYmt0eEFmLXkwU28yYk5hOEZOOXBjb3VhWUhRdXluSFhaeG9GQXRfTQ?oc=5",
+    "domain": "lakesarearadio.net",
+    "outlet": "Lakes Area Radio",
+    "tier": "local",
+    "published_at": "2026-11-30T19:41:10+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Minnesota",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 5.5
+  },
+  {
     "id": "2414557ee7a1",
     "title": "Measles cases continue to increase across Florida, US",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOajVPZDQ0b0dRZEZJSm5na0huaUFKdHc2VjNVcVpDd0RvMmNYQWJCTVlnVm1tWU1QMUVSdWt6U0d3X2FQVlNFWU9fVXdjTEx5dHZ0WFhlV3FkNDA3WDVXZzVGMHNpampud3FDTmR1V0RVSGM2UFVxUF9haURkOGRpWXdkRFFGMmFuc2E0cE1mSXZaUUIwcXhsR3AyNjQ2MXBEcEtSNUNNMk5UTlFqbkQ2RQ?oc=5",
@@ -757,27 +781,6 @@
     "base_score": 5.0
   },
   {
-    "id": "0ea12c83c42f",
-    "title": "Congo's Ebola cases exceed 12,000 as responders struggle to contain outbreak",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkt4SEJRQUV2dDAxRi1DbDRsOXlhVWhfNVZvRTRzbDhTYzN0R1JiN0tUbFVpMGF1LTlweUtaRTVySVphaDVRdTBJNmZhdzRMVUt0cTc0c0FPOTJuc3RMYTEyOTJZM3B0bnBJdm9PRGtIMk9LUHk4dXhrRnV0OE1zSDRtRTNlWXFOanJlQnNYbHBERUNfdDhMc2c0SGFFX1JnSnNIWWNvTjQwSUpRWVdlTE1DOElDVXhKRTROUUhOM0lxbVozZ01PN1F3eDZldXQ3dUtNVXhlMA?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-11-26T05:29:00+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 6.25,
-    "is_novel": true,
-    "related": 3,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 5.5
-  },
-  {
     "id": "c1bb4eb39200",
     "title": "In-hospital flu shots linked to lower 1-year death rate after heart attack",
     "url": "https://www.cidrap.umn.edu/covid-19/hospital-flu-shots-linked-lower-1-year-death-rate-after-heart-attack",
@@ -886,25 +889,25 @@
     "base_score": 4.0
   },
   {
-    "id": "d495aa37b608",
-    "title": "We Lost Measles Elimination Status. But We Can Earn It Back",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYUVzbTR5ZWY4OURWSF8zaVJfaFpPeXlXbm9tdl85cVRuMnNaN3hKVUkybEQ3TTJVbm9qN0IyX01UdXluMktxQVhsLVBOYzV3MEVvMXcycTh0VmlrZ1FQbXZXaFgzZm9XNnRyeWF0dTVCR1JlMFNsdlIyTThVSDVrZ3NEMEVyUTY3LXJDZzdPaGFYbVp6N1cxQUZVVDVvQVdtOU1Hc2dmYw?oc=5",
-    "domain": "medscape.com",
-    "outlet": "Medscape",
-    "tier": "trade",
-    "published_at": "2026-11-25T17:18:11+00:00",
+    "id": "8414d8def435",
+    "title": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ2VVd3Q2dmtEemNJeUY3RUwwaUF1VTc5cXRTaDdYdXB2SDZFczdaZTY0ZnlDUWI4MV9JSlZ1SjZmRkVzUFVRbXM0OWtwTWVMWXVjUUhHbXdxa2tORC15bENvNVBMT0M4WFZZWmx5QlFKOE1FS25iRWFMYnhSMmU2LWhQYVB2bDJ0djJhbjVYaHEzbGdzazhoSUFjbGdSVVFGd3NtQWl5M3VEYjBBU2lrX3VrMHdLSGg3SHZheWM0SXpkb08tc0MxdFhoMnZUdWp3TDVVNW1aRQ?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-11-27T16:12:45+00:00",
     "pathogens": [
-      "Measles"
+      "Ebola"
     ],
-    "location": "",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 0,
+    "location": "Africa",
+    "score": 5.75,
+    "is_novel": true,
+    "related": 1,
     "score_reasons": [
-      "policy"
+      "novel"
     ],
     "ref": "",
-    "base_score": 5.0
+    "base_score": 5.5
   },
   {
     "id": "4e537ebb8839",
@@ -949,6 +952,27 @@
     "base_score": 4.0
   },
   {
+    "id": "295cf0491070",
+    "title": "Zambia's cholera outbreak claims 83 lives as cases surpass 3,700",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0hzZG9xRTQyLXFiVU90UDJNUHNPWVJ2djdyZ051YWt0WmlIMzVtcFNyTlJFZTBVc05qMUdnRWJoREd5RlhmbWlsVFpsc3FGRkI1bGxGVWp0cGlGSTJGSF9KeHg2WTdabEJ2M3l5SXlFZF9MX2NTX3ZOdU13TjVmbjNhbVBnM3h6a1pKRkVEaEl3N1JHWkh0Q3UtVlIyLUhmWXhR?oc=5",
+    "domain": "ilkha.com",
+    "outlet": "İlke Haber Ajansı",
+    "tier": "local",
+    "published_at": "2026-11-30T19:26:51+00:00",
+    "pathogens": [
+      "Cholera"
+    ],
+    "location": "Zambia",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 4.0
+  },
+  {
     "id": "df12202e9796",
     "title": "Philippines: Dengue cases rise in Iloilo City and Negros Occidental",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VYkVZRWJhcENZUTJPOFlpQUdoZXlISU4tMHFKVmpLQU5ZVWdLejE2OVpBakgyMlBfNE9xeHlycVhzUGVhYm03aTNSdmllcHNjaFpqZTllT2FubkE0NS1LaGpRbkR5OE13UWd2emlkU0FHVG9KandULTlsWFRVQQ?oc=5",
@@ -979,27 +1003,6 @@
     "published_at": "2026-11-28T19:23:07+00:00",
     "pathogens": [
       "Pertussis"
-    ],
-    "location": "",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "f09da34044c4",
-    "title": "Families of Babies Sickened in ByHeart Botulism Outbreak Move to Sue Founders Ron Belldegrun and Mia Funt Personally",
-    "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQNmZzaTl3RXVmRFNWdG9ubF9tNUV5VVAtVHF1U2N6d2g0cU9lU0hNcldKQlNXU1JFNUJhM3JQOEdFTFBzREMwQXVTbklIWW15ZDI5N1ZmWmpIU0pWQmhpTWhUNGtxY212bF9jMFR1SkQtdzUwUnBpX1JsTWhDZF8yazRJeXNzdTk3NnFzZmFiWmlzUVpybkZzMi1WY3lEZGJFc2F5Q0NuanJmWndKQXh5R0NVOEFDUTNsMnFwb2M4YnVrMWM3ZDUtVmMtVV9pa3gxM2NaNzFUYVNFMkEzOWpwZmdPYjZjLWthNXVWNFAtdmpFN2MyZkh0UUd5WU5sVURmOVhLT2h2TzViQlVmZ0ZxYWpsNHdXSWtOU3JzOFpPU2ZsTzRJZGcwV2RXclZFNldoNmc?oc=5",
-    "domain": "ladowntownnews.com",
-    "outlet": "Los Angeles Downtown News",
-    "tier": "local",
-    "published_at": "2026-11-26T15:15:00+00:00",
-    "pathogens": [
-      "Botulism"
     ],
     "location": "",
     "score": 4.0,
@@ -1096,6 +1099,27 @@
     "base_score": 3.5
   },
   {
+    "id": "3d6d28ee66b6",
+    "title": "114,500 Dengue Cases and 83 Deaths Reported Islandwide",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2VaR0Q2dFFFSkxqMEtvS2g1NURIRmRSRklmVERJaEVQNFo3OExwSU16TkE1cWJVbDR2ejRySmtPVlBmTno3LUdldnBnc3RyMW5yRjd0d0RudlcydGkzcDNjUVNFNXBEVXo3NFRjUjhpeXlVM2tQV0VoQlh3bzlONFNEY004S0dtdnVRY3RBOVZoY0c1RjItaHVn?oc=5",
+    "domain": "newsfirst.lk",
+    "outlet": "Newsfirst.",
+    "tier": "local",
+    "published_at": "2026-12-01T04:54:54+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "base_score": 3.5
+  },
+  {
     "id": "c017ad70d94e",
     "title": "Iloilo City reports 10th dengue death",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONHJtMGZuM184N2Y1OGNpOEtPZUJnQ0h5X0xFMWxDd204bTBDeEZldzhhNGxmYXo5b3czNW11ckNfSDZhQ1hnYTFlM01RWV9SdzVZUGlLUXNQYXJ5VjVEb3ZBc0NIT0k0U2pSS2ZZUDJaSUR1eEtuaVFaamFFeGNOWlhhclpic2w5dERGRV9oT19VR0E5SFE00gGcAUFVX3lxTE5BeUs0UFRiaVZWb0w4bnc0aFg1SUsyMFp3eTAtNk1OYkZRbkpxWWlLd1p3SHZIUVU0NmVPMzNRVDZQT1JVZlJtVWxCbE9JS1habFFxRHV5QV9fSEJLejgtRjdKVFdxWGFKaVk4eGRFX1dyZVI4NEdQdFd5R3lWa294Z0lKbVFfSklpRlcwVUxSWG9TOEtRTktTN3FGMA?oc=5",
@@ -1178,27 +1202,6 @@
     ],
     "ref": "",
     "base_score": 3.5
-  },
-  {
-    "id": "8414d8def435",
-    "title": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ2VVd3Q2dmtEemNJeUY3RUwwaUF1VTc5cXRTaDdYdXB2SDZFczdaZTY0ZnlDUWI4MV9JSlZ1SjZmRkVzUFVRbXM0OWtwTWVMWXVjUUhHbXdxa2tORC15bENvNVBMT0M4WFZZWmx5QlFKOE1FS25iRWFMYnhSMmU2LWhQYVB2bDJ0djJhbjVYaHEzbGdzazhoSUFjbGdSVVFGd3NtQWl5M3VEYjBBU2lrX3VrMHdLSGg3SHZheWM0SXpkb08tc0MxdFhoMnZUdWp3TDVVNW1aRQ?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-11-27T16:12:45+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Africa",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 5.5
   },
   {
     "id": "d243e0e2a7eb",
