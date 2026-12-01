@@ -311,6 +311,21 @@ def test_papers_lookup_failure_skips_untitled():
     assert papers == []
 
 
+def test_rank_spreads_outlets():
+    items = [{"domain": d, "score": sc, "published_at": "2026-11-30"} for d, sc in
+             [("cidrap.umn.edu", 8), ("cidrap.umn.edu", 7.9), ("cidrap.umn.edu", 7.8), ("wlky.com", 7.5)]]
+    assert [i["domain"] for i in news.rank(items, 0.75)][:2] == ["cidrap.umn.edu", "wlky.com"]
+
+
+def test_same_headline_two_domains_kept_once(tmp_path):
+    U = dt.timezone.utc
+    raw = [{"title": "Teesside man's meningitis death: inquest", "link": f"https://www.{d}/news/{n}", "domain": d,
+            "outlet": "BBC", "published": dt.datetime(2026, 11, 30, 12, n, tzinfo=U), "text": "", "feed": "t2_0_0",
+            "tier_hint": 2} for n, d in enumerate(["bbc.com", "bbc.co.uk"])]
+    out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW)
+    assert len(out) == 1
+
+
 def test_news_drops_journal_articles(tmp_path):
     U = dt.timezone.utc
     raw = [{"title": "Measles outbreak seroprevalence study", "link": "https://www.medrxiv.org/content/10.1101/x",

@@ -93,6 +93,13 @@ def find_location(title: str, countries) -> str:
     return f"{m.group(1)} County" if m else ""
 
 
+US_RX = re.compile(r"\bU\.S\.|\bUS\b|\bUnited States\b|\bAmericans?\b")
+
+
+def is_us(location: str, title: str) -> bool:
+    return location in STATES or location.endswith(" County") or bool(US_RX.search(title))
+
+
 def headline_number(title: str) -> int:
     best = 0
     for m in NUMBER.finditer(title):
@@ -234,6 +241,22 @@ def prune_state(st: dict, now: dt.datetime, keep_days: int) -> None:
 
 # --- main pipeline -------------------------------------------------------------------------
 
+def title_key_of(title: str) -> str:
+    return re.sub(r"\W+", " ", title.lower()).strip()
+
+
+def rank(items: list[dict], repeat_penalty: float) -> list[dict]:
+    """Highest score first, but each further item from an outlet already listed counts repeat_penalty less."""
+    order = sorted(items, key=lambda i: (i["score"], i["published_at"]), reverse=True)
+    out, used = [], {}
+    while order:
+        best = max(order, key=lambda i: (i["score"] - repeat_penalty * used.get(i["domain"], 0), i["published_at"]))
+        order.remove(best)
+        out.append(best)
+        used[best["domain"]] = used.get(best["domain"], 0) + 1
+    return out
+
+
 def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: dict | None = None) -> list[dict]:
     overrides = overrides or {}
     pats = compile_terms(cfg["pathogens"])
@@ -244,7 +267,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     window = now - dt.timedelta(days=cfg["window_days"])
     kept = {i["id"]: i for i in st["items"]
             if i["published_at"] >= window.isoformat() and registered_domain(i["domain"]) not in paper_domains}
-    seen_titles = {re.sub(r"\W+", " ", i["title"].lower()).strip() + "|" + i["domain"] for i in kept.values()}
+    seen_titles = {title_key_of(i["title"]) for i in kept.values()}
 
     # oldest first, so the first report of a story claims it; a bigger number or a more authoritative source can replace it
     raw = sorted((r for r in raw if r.get("published")), key=lambda r: r["published"])
@@ -260,7 +283,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         domain = r.get("domain") or registered_domain(canon)
         if registered_domain(domain) in paper_domains:   # journal articles and preprints go to Selected papers by hand
             continue
-        title_key = re.sub(r"\W+", " ", r["title"].lower()).strip() + "|" + domain
+        title_key = title_key_of(r["title"])   # same headline from bbc.com and bbc.co.uk, or a syndicated wire story
         st["urls"][canon] = now.isoformat()
         if title_key in seen_titles:
             continue
@@ -287,6 +310,9 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
                 "pathogens": pathogens, "location": location, "score": 0.0, "is_novel": False,
                 "related": 0, "score_reasons": [], "ref": ov.get("ref", "")}
         score, hits = score_item({**item, "text": r.get("text", "")}, cfg, compiled)
+        if is_us(location, r["title"]):     # the site is about the US, so US stories get a lift
+            score += cfg.get("us_boost", 0.0)
+            hits.append("us")
 
         # novelty and the 48-hour (pathogen, location) clustering, both measured back from this item's own time
         cluster_cut = (r["published"] - dt.timedelta(hours=cfg["cluster_hours"])).isoformat()
@@ -336,7 +362,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     for i in kept.values():
         base = i.setdefault("base_score", i["score"])
         i["score"] = round(base + min(i["related"] * cfg["coverage_weight"], cfg["coverage_cap"]), 2)
-    ranked = sorted(kept.values(), key=lambda i: (i["score"], i["published_at"]), reverse=True)[: cfg["max_items"]]
+    ranked = rank(list(kept.values()), cfg.get("outlet_repeat_penalty", 0.0))[: cfg["max_items"]]
     st["items"] = ranked
     prune_state(st, now, cfg["novelty_days"] + 1)
     return ranked
