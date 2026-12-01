@@ -13,7 +13,7 @@
     "location": "Wisconsin",
     "score": 12.0,
     "is_novel": false,
-    "related": 23,
+    "related": 24,
     "score_reasons": [
       "mortality",
       "policy",
@@ -23,27 +23,27 @@
     "base_score": 9.0
   },
   {
-    "id": "1fc1a3165040",
-    "title": "PAHO: US, Mexico, Bolivia Lose Measles Elimination Status",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTZHa29CZkJCd3JwYkZwd3pHNGdEVm9aSE5mcmhTOWlEODBSNU9NdVVMa1dza1lMbmtURzJoVGpwSEZqU2plUVpMUGd1N0Q2MEUtMnV3aWZVcnBxYnhNQklZMWFOLXVpX2JMUUxqb3V4WnJMQzJnd3FXWWlmNl9Ha3VBY3pHRmdEZU9lemtIRzBzUDZzOVFmLUpJX0R5cDVLQUdNZy1Ga0k0akp1eEE?oc=5",
-    "domain": "medscape.com",
-    "outlet": "Medscape",
-    "tier": "trade",
-    "published_at": "2026-11-26T09:56:17+00:00",
+    "id": "c259acd59a22",
+    "title": "First case of measles confirmed in Wood County",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YLWRZQ0hTdVBXM3B0ZXctNVhva3BOSWVUZG1mS01SWUdkcHBsbWhhX2NKczd6bU42d2xqTUlEVzBVN2N5alFHTl9DWTdJS1dOYVdsaUlFMFROLTloT1ZlcWw0UFZDcVhnX09sNDBBbTlvZkJZV3dhQzNNRk9Qd9IBkgFBVV95cUxNTnk3SDdtakc1bk1KaUZkaDJEVUtUaGVQYUhHS2VUSkM3a1NDRVd6T1dNS3JIaW9tNDZYSnBsMU1Cd2J4SV9BenJXYzZkMWJqc3JqYS1Cak1nTFBiLWQxckNJVHE0UUlmM1JoTFFwSDlGc1JKOXV3Mkl2WkRmZXFyTDYzZDh6Q2Q3cThOZWN0NkFEUQ?oc=5",
+    "domain": "wsaw.com",
+    "outlet": "WSAW",
+    "tier": "local",
+    "published_at": "2026-11-30T21:48:00+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "Bolivia",
-    "score": 9.5,
+    "location": "Wood County",
+    "score": 9.0,
     "is_novel": true,
-    "related": 0,
+    "related": 2,
     "score_reasons": [
-      "policy",
+      "first_local",
       "us",
       "novel"
     ],
     "ref": "",
-    "base_score": 9.5
+    "base_score": 8.5
   },
   {
     "id": "e9a839a61239",
@@ -89,29 +89,6 @@
     ],
     "ref": "",
     "base_score": 9.0
-  },
-  {
-    "id": "c259acd59a22",
-    "title": "First case of measles confirmed in Wood County",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YLWRZQ0hTdVBXM3B0ZXctNVhva3BOSWVUZG1mS01SWUdkcHBsbWhhX2NKczd6bU42d2xqTUlEVzBVN2N5alFHTl9DWTdJS1dOYVdsaUlFMFROLTloT1ZlcWw0UFZDcVhnX09sNDBBbTlvZkJZV3dhQzNNRk9Qd9IBkgFBVV95cUxNTnk3SDdtakc1bk1KaUZkaDJEVUtUaGVQYUhHS2VUSkM3a1NDRVd6T1dNS3JIaW9tNDZYSnBsMU1Cd2J4SV9BenJXYzZkMWJqc3JqYS1Cak1nTFBiLWQxckNJVHE0UUlmM1JoTFFwSDlGc1JKOXV3Mkl2WkRmZXFyTDYzZDh6Q2Q3cThOZWN0NkFEUQ?oc=5",
-    "domain": "wsaw.com",
-    "outlet": "WSAW",
-    "tier": "local",
-    "published_at": "2026-11-30T21:48:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Wood County",
-    "score": 8.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "first_local",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 8.5
   },
   {
     "id": "494365cb9add",
@@ -286,12 +263,101 @@
     "location": "Congo",
     "score": 8.5,
     "is_novel": false,
-    "related": 21,
+    "related": 32,
     "score_reasons": [
       "mortality"
     ],
     "ref": "",
     "base_score": 5.5
+  },
+  {
+    "id": "07f20fa0300f",
+    "title": "Sri Lanka records 114,500 Dengue cases and 83 deaths",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjg5RjY4Q21HVUpOVnM1bFBpQmVpOGp6eld1V3pMUDVmY1U4Qjd1aVpXcnhvSklIMnN6QUxKb2JseWNYQVU3dXFxUDI3SFVtLVl2MHJ2TjBneXpGTnJTYk9IcWdCQkhHeXU2bUF3dXY4UTlRTTZObW9lOXd0a0xGXzNNVUNWZHBhQnlLY1JMNA?oc=5",
+    "domain": "hirunews.lk",
+    "outlet": "Hiru News",
+    "tier": "local",
+    "published_at": "2026-12-01T10:41:15+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "Sri Lanka",
+    "score": 6.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 6.5
+  },
+  {
+    "id": "bc54c35d3bc8",
+    "title": "Bangladesh Measles Outbreak: 8 More Children Die as Dengue Deaths Top 2025 Toll, Straining Hospitals",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb3lKVG93c2NLQmJ5dlVPOXpPaUVocDRrRi1UMC1XMFZmVW91X0txWHluWmhsVTRublVzQ0R6OWY4V1ZCN19TVXVCemdzNVg3dUpWR1pQYW9WLVQ4OXNZVEk0N0NXMUt3SHZHTmJtS21YR0JuNFRQT3BNUDlfa2s3QXdxa2VKSlRjQ2tHdU9ydV84V3NkRVlNakxrRUxTRkpaVnZLbEU4a2tsVXVZQjJHTmxSclYyeUY2UlhQRXNXMDZQYUVOUDZCUGtydkRrOVo4MW54dEJmQU1Wal9senJKZm5jZDU?oc=5",
+    "domain": "techtimes.com",
+    "outlet": "Tech Times",
+    "tier": "local",
+    "published_at": "2026-11-29T03:10:31+00:00",
+    "pathogens": [
+      "Measles",
+      "Dengue"
+    ],
+    "location": "Bangladesh",
+    "score": 6.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 6.5
+  },
+  {
+    "id": "f7f58f63361d",
+    "title": "37 dengue cases, 3 deaths prompt school-wide crackdown in Mandaue",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSEhBZG9IVjZwbnp1czJnMUZ5ZjNTZVVlNklGYTg1ZDFXRnhSRy1kRGEtQ1BlQ0JKU0ttcU13NmFYemZsZjBhZEJiaFRPNzFJTGhka181WmxQbXBwUHZFTkpjUGpxWU82ZjFKUG9nTmp4VGZ2NFhfM0NPTmtZUFlMYWZFU0xReG9BZld0U040QXhBUnVaSlEtOURYbHbSAaoBQVVfeXFMUGZuQXVlSXhSc1NhZ1AxMVZfNnJHQXpxMjBaOVh4ek9xNVg3cW9lRUdYOWJPeF9RNjIyOXJhZFp4M044RUFtYmpDTjFRMW5uYWllSF96a21aNm9FRjlycU0yTUh3R1Rab3IzVXB2RHJPNXFTWG9GMnpfY0x6R3VsVmVVWThLek10a0VzMGxzeVFRWHdHR051Zk9JYnhJX05UWDJrbVJMVTJRaFE?oc=5",
+    "domain": "sunstar.com.ph",
+    "outlet": "SunStar Publishing Inc.",
+    "tier": "local",
+    "published_at": "2026-11-28T12:49:00+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "",
+    "score": 6.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 6.5
+  },
+  {
+    "id": "dcba5c9bea12",
+    "title": "American speaks out from cruise ship amid deadly hantavirus outbreak",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLTBKaTlwWkxCOWJGekhsRDZVSjRzUTk3alp5UzFIWmVWa2QzT1NxNG9PN1JSWWhqbDh6cHFqX0hyVldMUm1rQ0FPWnFBQW1uMUoydk9CQWZIMU15dWdzT2g2M3NwNHdfM0d5a1FCTUJnMnRYZmUxWmN3Q0pOWm5qeEFINFZVSmNnaXAxUlZYMl9xMXh4VzdadGlYQTJhb0N1Y1BIX1FWUUxQMjRXNTdJ0gGwAUFVX3lxTFA4SUprX2RvN2p5QlhRX2RnZ3QyZjJMdG1lTzNtUko3QUtTUm5DbXJKTXVHdGYweVdaZDk1SzZjTGR4NVY1NzlxNjJtZ24zNlJVbXF3MXVrZUwwOHJPM1NhcGlYZmtGQVVvVnQwR2xrNVJJZzM3dVl4QXhhYmM4SDFfMUNxby1pVmNGRkhyM2VGaE0tVVhfMDlvbS1GX1Z3VkIzSk5Ga1RHOEpyeGVwSTdP?oc=5",
+    "domain": "go.com",
+    "outlet": "ABC News - Breaking News, Latest News and Videos",
+    "tier": "national",
+    "published_at": "2026-11-27T03:06:32+00:00",
+    "pathogens": [
+      "Hantavirus"
+    ],
+    "location": "",
+    "score": 6.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 6.5
   },
   {
     "id": "a1a356744520",
@@ -336,27 +402,6 @@
     ],
     "ref": "",
     "base_score": 7.0
-  },
-  {
-    "id": "3cf98c37b103",
-    "title": "Irish authorities report E. coli outbreak at nursery school",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0J2RlpxSDN5X194UWlNeHBLVkxEXzFYcE9XVEdBS0x2MHY1M1NYSlM0bmZESHFvUFNlUWxUZmNiSGlJazg5ZGZuakZPV25CVnNNNTFXbHBwN1puTDZtN1o3M0paby1MQ0FnN2t4eEZYVHdDRUNRVnduN3BGMWFiSEN5Z3V5WllPWGNGSEhWY3Azb3BzRDlfaFYyYzg1ZTA?oc=5",
-    "domain": "foodsafetynews.com",
-    "outlet": "Food Safety News",
-    "tier": "trade",
-    "published_at": "2026-12-01T05:06:15+00:00",
-    "pathogens": [
-      "E. coli"
-    ],
-    "location": "",
-    "score": 6.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 6.0
   },
   {
     "id": "1f32ea866bbf",
@@ -568,6 +613,28 @@
       "Measles"
     ],
     "location": "Porter County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "4f5c82ef3bd1",
+    "title": "Confirmed Measles Cases In Minnesota Now At 228",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZFpIQk5aYzFudFpNZHNEeF9NaXRJRDlMaW9BWW5URnFuU09xdDF1VTVKblR1c2pnSXNDUFVjNndWelIzTFlUSXFTNnU4ZklFMlQ2UDhOcGZ4c0tZb1dJZEthQ3pnWHRzYmt0eEFmLXkwU28yYk5hOEZOOXBjb3VhWUhRdXluSFhaeG9GQXRfTQ?oc=5",
+    "domain": "lakesarearadio.net",
+    "outlet": "Lakes Area Radio",
+    "tier": "local",
+    "published_at": "2026-11-30T19:41:10+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Minnesota",
     "score": 5.5,
     "is_novel": true,
     "related": 0,
@@ -880,27 +947,6 @@
     "base_score": 4.0
   },
   {
-    "id": "d495aa37b608",
-    "title": "We Lost Measles Elimination Status. But We Can Earn It Back",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYUVzbTR5ZWY4OURWSF8zaVJfaFpPeXlXbm9tdl85cVRuMnNaN3hKVUkybEQ3TTJVbm9qN0IyX01UdXluMktxQVhsLVBOYzV3MEVvMXcycTh0VmlrZ1FQbXZXaFgzZm9XNnRyeWF0dTVCR1JlMFNsdlIyTThVSDVrZ3NEMEVyUTY3LXJDZzdPaGFYbVp6N1cxQUZVVDVvQVdtOU1Hc2dmYw?oc=5",
-    "domain": "medscape.com",
-    "outlet": "Medscape",
-    "tier": "trade",
-    "published_at": "2026-11-25T17:18:11+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "base_score": 5.0
-  },
-  {
     "id": "4e537ebb8839",
     "title": "India sends 29 tonne consignment of anti-rabies vaccine, rabies immunoglobulin to Venezuela",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcUxJS0JCV0djVk9hUEpMRzdfMnN1Q1V4bWZuVHVmMFBna01XZTVUamg1emNOVDk3RE8zeVRQRGE4X18xVmpSa2duVGhkVTc4Y1J3YzBCcFYyc2REck55ZUVyNmVTQW9hdE9pbWlzcTJvUUppTTI5VFZlcGxPcWZPV2wzOFhxSW1OR2VJZVllYi1SUUR5ZGJXRDNCTWh6UzExdExsa2hTcTZsTXBTV1NZbHVMdVlQX1B3aXpZQTJOdWNrUTdpb3ZOc2RHcDhvQWc?oc=5",
@@ -933,6 +979,27 @@
       "Dengue"
     ],
     "location": "Ecuador",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 4.0
+  },
+  {
+    "id": "295cf0491070",
+    "title": "Zambia's cholera outbreak claims 83 lives as cases surpass 3,700",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0hzZG9xRTQyLXFiVU90UDJNUHNPWVJ2djdyZ051YWt0WmlIMzVtcFNyTlJFZTBVc05qMUdnRWJoREd5RlhmbWlsVFpsc3FGRkI1bGxGVWp0cGlGSTJGSF9KeHg2WTdabEJ2M3l5SXlFZF9MX2NTX3ZOdU13TjVmbjNhbVBnM3h6a1pKRkVEaEl3N1JHWkh0Q3UtVlIyLUhmWXhR?oc=5",
+    "domain": "ilkha.com",
+    "outlet": "İlke Haber Ajansı",
+    "tier": "local",
+    "published_at": "2026-11-30T19:26:51+00:00",
+    "pathogens": [
+      "Cholera"
+    ],
+    "location": "Zambia",
     "score": 4.0,
     "is_novel": true,
     "related": 0,
@@ -1069,6 +1136,90 @@
     "base_score": 4.5
   },
   {
+    "id": "88734d218ce6",
+    "title": "Dengue: Death toll reaches 535 as 2 more die",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcUFnTkd3UTQ1WDJSdnVkdm5zaWZqbmxfLV9FNXJlRXVpSUNXU3JwUzZ0dkdnaFFwT0Z6REduMnhhcDVtNTlGMTVXVkdrS2s5T1NzT2kxc25TbW84T3ZYTV9nVHNVWFg2RnVSbjRFTGFLbU1QbXBkR2t2VWFKMnpobU5qTExrZ1hPYkhFbXlSa3hpM3h1?oc=5",
+    "domain": "tbsnews.net",
+    "outlet": "The Business Standard",
+    "tier": "local",
+    "published_at": "2026-12-01T10:53:40+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "base_score": 3.5
+  },
+  {
+    "id": "3d6d28ee66b6",
+    "title": "114,500 Dengue Cases and 83 Deaths Reported Islandwide",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2VaR0Q2dFFFSkxqMEtvS2g1NURIRmRSRklmVERJaEVQNFo3OExwSU16TkE1cWJVbDR2ejRySmtPVlBmTno3LUdldnBnc3RyMW5yRjd0d0RudlcydGkzcDNjUVNFNXBEVXo3NFRjUjhpeXlVM2tQV0VoQlh3bzlONFNEY004S0dtdnVRY3RBOVZoY0c1RjItaHVn?oc=5",
+    "domain": "newsfirst.lk",
+    "outlet": "Newsfirst.",
+    "tier": "local",
+    "published_at": "2026-12-01T04:54:54+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "base_score": 3.5
+  },
+  {
+    "id": "621c36334273",
+    "title": "Dengue surge grips provinces as cases, death toll mounts",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLUh0cGZJUGRIMGszRnZtRVcwa3FiTUFzOFRYZzlZRGdzelNtTTZKSTFoSGdrcjRQRjNycFJ4UEllZ0tIblg2Z2Z0LVQtNjNRWEpTRHVzREI1ZVpGR1c2d0piZUdkaWhvUERoNjBjdmwyd3drbEduWGQyTkRfRWVtdXpMT0VBOHlhLXlOcGxkN2ZiUGxsaWZj0gGcAUFVX3lxTFBYQXhKOVBHYnNlNTBDdm5FX2g0YVhUV2FScEk3UE1VZm9pcXBMalV0WUxDcUJjc2Z3SW51d0U4MDBLNWhBUGtKVUhFUHRkM1dkNEQ3VU9UM0VjallxUkhxaHByMHNUN0ZXZVdERlN1TF9IUEgwbHlzd21jUWlZNnkyUl96dkx3VTdUbEY4RzZfaTFzU1hzMzVZY01idg?oc=5",
+    "domain": "inquirer.net",
+    "outlet": "Inquirer.net",
+    "tier": "local",
+    "published_at": "2026-11-30T20:40:00+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "base_score": 3.5
+  },
+  {
+    "id": "c017ad70d94e",
+    "title": "Iloilo City reports 10th dengue death",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONHJtMGZuM184N2Y1OGNpOEtPZUJnQ0h5X0xFMWxDd204bTBDeEZldzhhNGxmYXo5b3czNW11ckNfSDZhQ1hnYTFlM01RWV9SdzVZUGlLUXNQYXJ5VjVEb3ZBc0NIT0k0U2pSS2ZZUDJaSUR1eEtuaVFaamFFeGNOWlhhclpic2w5dERGRV9oT19VR0E5SFE00gGcAUFVX3lxTE5BeUs0UFRiaVZWb0w4bnc0aFg1SUsyMFp3eTAtNk1OYkZRbkpxWWlLd1p3SHZIUVU0NmVPMzNRVDZQT1JVZlJtVWxCbE9JS1habFFxRHV5QV9fSEJLejgtRjdKVFdxWGFKaVk4eGRFX1dyZVI4NEdQdFd5R3lWa294Z0lKbVFfSklpRlcwVUxSWG9TOEtRTktTN3FGMA?oc=5",
+    "domain": "manilatimes.net",
+    "outlet": "The Manila Times",
+    "tier": "local",
+    "published_at": "2026-11-29T16:06:00+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "base_score": 3.5
+  },
+  {
     "id": "6067b9e126c3",
     "title": "Shafaq News..No deaths reported in meningitis cases in Al-Sulaymaniyah, Diyala",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR0FSbHBwbHZNeWZnSUd3RGJ0ZTdpS3Z4dlRXZm9RSVJLRUVPcUNvN3NOMW1Yc0xXdVQwY2xBYjBHR2RlYmdZaUNaNkNJb2ZGM3kxUGdrMzNPcmYtaHotamtkWUNPNUhEUXRTUnZNbmVycFVTazAwUjliTlFFTW5KQmZFVDE5eGFyTDg4bWVranZuSFBQVVJtMTFCWjA?oc=5",
@@ -1111,6 +1262,27 @@
     "base_score": 3.5
   },
   {
+    "id": "dbd66539fc53",
+    "title": "Dengue death toll hits 530, shock syndrome a major killer",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTUV1M2l5S18xNE96Vlo0bGJSUEk5THdfZUpUUXZiMFp3bjFobTZGWDNSTWJaeVhLcWoxYUw3WGhLX3ZUZmE0czFBT0YzWVgxcVVweWg3bnRuckRfLWRsTE5mQmQ2S01DaTRhNTFZTkpzMUp2LVV4dzhkaGRYUFV4RnRLRmpVeUZGZzV0V3JsdTFQeE9mZnBGTDVlMC1tX1nSAaQBQVVfeXFMTnQ2d0NYd0p3LVF2TkRNQ2xyQmF4UHRqQnBOVXktclRicTViSzdNTVBVWHhmRFlJQ1k4NFJFRDZOaGNfT0NqeUtGOXJFN2YxTy11XzE1TTR2blg0UWI4a053MUsxaVRldGVTeGc2bjVMSXhjX29vcl8zXzVUanBielJZSGVxcE5XTU53YldCekxpQjdvOV84Z0EyYlhMdzZHM3F6elM?oc=5",
+    "domain": "dhakatribune.com",
+    "outlet": "Dhaka Tribune",
+    "tier": "local",
+    "published_at": "2026-11-28T13:20:48+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "base_score": 3.5
+  },
+  {
     "id": "8414d8def435",
     "title": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ2VVd3Q2dmtEemNJeUY3RUwwaUF1VTc5cXRTaDdYdXB2SDZFczdaZTY0ZnlDUWI4MV9JSlZ1SjZmRkVzUFVRbXM0OWtwTWVMWXVjUUhHbXdxa2tORC15bENvNVBMT0M4WFZZWmx5QlFKOE1FS25iRWFMYnhSMmU2LWhQYVB2bDJ0djJhbjVYaHEzbGdzazhoSUFjbGdSVVFGd3NtQWl5M3VEYjBBU2lrX3VrMHdLSGg3SHZheWM0SXpkb08tc0MxdFhoMnZUdWp3TDVVNW1aRQ?oc=5",
@@ -1130,173 +1302,5 @@
     ],
     "ref": "",
     "base_score": 5.5
-  },
-  {
-    "id": "d243e0e2a7eb",
-    "title": "Half of adults in long-COVID study report difficulty breathing 4 years later",
-    "url": "https://www.cidrap.umn.edu/covid-19/half-adults-long-covid-study-report-difficulty-breathing-4-years-later",
-    "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
-    "tier": "trade",
-    "published_at": "2026-11-25T17:25:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 6.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "research_coverage",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 6.5
-  },
-  {
-    "id": "9d7d125969fc",
-    "title": "Bangladesh dengue outbreak update, Dengue Shock Syndrome emerges as major threat",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wWXU2X3NZRjF2SkJKV1l6VDZuVEI2bDFFbDdKVkYtMkl1WUdPZ3d0MUNrMnMwZW9fTFVLS0RmYTljVVBsVjJuTEtBblp1eEhMTWJhNXBuODJWXzlfNHY2MnRPcGx3cFdEUDJwZGhjSzBjc25MVmlhN3ljWFA1LUE?oc=5",
-    "domain": "substack.com",
-    "outlet": "Outbreak News Today",
-    "tier": "local",
-    "published_at": "2026-11-28T19:28:36+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "Bangladesh",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "b8b8121d03cf",
-    "title": "Questions mount on RFK Jr.’s plan to regain measles elimination status",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRU1SQmEtY1hpVGJPRVBZTDYxX3FJWmJ2aU9mbzRiNk0wMjBDUHlKUmVSbnA5R3Z2Ti1XcWZsZWFPanJHRGhwc0JLeGllUVZ0UncyTFpPc1FvYS1GRGVyMjFKRU9rei1kbThMU21OTV9uM3paU1J5ZGdsd1JBNndkcFp5YXNVc2dHTVZhM2ExSEZpUdIBlwFBVV95cUxQOFc4TTM5UlhIdjRRTW15MVZPd0lGeEo0M2dUS08zZUc0WFZwUi0xVlY4cTRVakx5Z3YwLV9lS0tGSGN3X0tSU2sxbGl2dV9hOUxHUWRNaU4yRi0wVnJTaUduVndRRW1aOG56bkQ2ckZ3SmxqbUhISXhMd3J1dXRzN0ZpWTluSFkwQjNaeWVTZ2ZvZWNjMkNn?oc=5",
-    "domain": "thehill.com",
-    "outlet": "The Hill",
-    "tier": "national",
-    "published_at": "2026-11-24T23:52:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 4.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "150bcb6a55dd",
-    "title": "Teesside dentist died after meningitis fears dismissed, inquest told",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6SVVwcUdKVk1TMzNaU3JYNldrWDQ3czFlQ3p6UWlFemlXNmVremV6S242T3RyX1NCNHFpdjg1WDRwbkJLSDEySU9oNDJxSnpHa0tWcC1TSFBVbzQ?oc=5",
-    "domain": "bbc.com",
-    "outlet": "BBC",
-    "tier": "national",
-    "published_at": "2026-11-30T17:38:30+00:00",
-    "pathogens": [
-      "Meningitis"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "base_score": 4.5
-  },
-  {
-    "id": "fa45c426ea3d",
-    "title": "Epidemic waves create evolutionary bottlenecks that shape SARS-CoV-2 variants",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaEdvNElnVUFXZHhyaTc5aXNQcGpfcnozbWduWVRZU1pGYkJrX1pZQlhjN0NBUUFaVUpoVnVibWR0dlllYzhjUEZqVk9UM0cycHp3RDR4R3NSSXlnX2VycDQ4VzZsNUxJQkkzOVo5cnZydDBaYTM3YXpvZjExa3ZLWEhWc19FUjFHdlFXUlN2N1ZnZ0NlYVhwNjNEaVlnVlJyWDc0b0JGbGdnY2s3S1N6SjdqcEVfVXZtWnJZdHhBNHowdUU?oc=5",
-    "domain": "news-medical.net",
-    "outlet": "News-Medical",
-    "tier": "trade",
-    "published_at": "2026-11-27T19:14:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [],
-    "ref": "",
-    "base_score": 3.0
-  },
-  {
-    "id": "e94ea07d67c1",
-    "title": "U.S. Screwworm Cases Reach 191 as November Becomes the Worst Month Since the Parasite Returned",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPckUzMmRSVERSUXBvUzZQdVVkWXUwbENpWGI0NUwySDFnSUYzOGFVYU43eGNPbms3NVJBTENhR3FDbW1CclhpbHB6bVl3WFFHLVBYcy1hRnNMUFZjLTZkZE9tdkhBcEgxbk1VU2VyME4wSFc3LWVEYVl6X0RGc29uNlZJc2VGZk50eFhlWk1fbGtkRmpmekM3Mmp4WVdXbXN1cnN6NU1KWXhGMEJuWWJPa3dxV29tY3lMalhMaDlGZmRnWWgwUnpDdmU0Y1NycXdZSjE1ZF9QcDE?oc=5",
-    "domain": "natureworldnews.com",
-    "outlet": "Nature World News",
-    "tier": "local",
-    "published_at": "2026-11-30T17:53:54+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "",
-    "score": 2.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "base_score": 2.5
-  },
-  {
-    "id": "c137bf8a12b8",
-    "title": "Measles is now endemic in the US. So far, the Pacific Northwest has dodged a major outbreak",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOem9kTU5iOEMzb2xjdE92TkszeFp1eVEzMEtxMThGNzM2VnNoRVl0THd0SzVsakRHX0VpME1UVnJudFRhZl9aT3hFa0dvUnNSZzZJMDJYTVpvcUhQSzBrSDEwZEhJOTdyVzFua0duZTIyQ3IyZGs5NHJfX0ZKeS1OZEQ3OGhpbmZs?oc=5",
-    "domain": "opb.org",
-    "outlet": "Oregon Public Broadcasting - OPB",
-    "tier": "local",
-    "published_at": "2026-11-30T14:11:55+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 2.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "base_score": 2.5
-  },
-  {
-    "id": "ee62e4a270f6",
-    "title": "Pakistan reports 10th polio case of 2026",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IWExVblFnazNMZ1lUOEZiYVJERVJwZHN2bGplOUkwbE1LQnVVeDZjTC1hNU1udlBzcG80MjR6a3luN2RDNWhCN0drNWlWMXNscmZkRXBDTlBpdTNaSDNQSDhPSnNkcmp3a0FYMmJReWxwRnpObjZJZ3poLXAwQQ?oc=5",
-    "domain": "substack.com",
-    "outlet": "Outbreak News Today",
-    "tier": "local",
-    "published_at": "2026-11-25T20:25:56+00:00",
-    "pathogens": [
-      "Polio"
-    ],
-    "location": "Pakistan",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 4.0
   }
 ]
