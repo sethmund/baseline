@@ -159,6 +159,12 @@ def test_google_news_outlet_and_title():
     assert items[0]["domain"] == "reuters.com" and items[1]["domain"] == "kxan.com"
 
 
+def test_longest_pathogen_term_wins():
+    pats = news.compile_terms(load_json(CONFIG / "news.json")["pathogens"])
+    assert news.find_pathogens("Rift Valley fever in Kenya", pats) == ["Rift Valley fever"]
+    assert news.find_pathogens("Valley fever cases rise in Arizona", pats) == ["Coccidioidomycosis"]
+
+
 def test_unsafe_links_rejected():
     assert not is_safe_url("javascript:alert(1)")
     assert not is_safe_url("data:text/html,hi")
@@ -206,6 +212,17 @@ def test_news_clusters_by_pathogen_and_place(tmp_path, monkeypatch):
     assert opinion is None or opinion["score"] < reuters["score"]
     for key in ("id", "title", "url", "domain", "tier", "published_at", "pathogens", "score", "is_novel"):
         assert key in reuters
+
+
+def test_clustering_uses_item_time_not_run_time(tmp_path, monkeypatch):
+    U = dt.timezone.utc
+    raw = [{"title": "Wisconsin reports 3rd measles outbreak death", "link": "https://www.cbsnews.com/a", "domain": "cbsnews.com",
+            "outlet": "CBS News", "published": dt.datetime(2026, 11, 24, 21, 39, tzinfo=U), "text": "", "feed": "t2_0_0", "tier_hint": 2},
+           {"title": "Wisconsin confirms 3rd measles-related death as case count reaches 920", "link": "https://www.cidrap.umn.edu/b",
+            "domain": "cidrap.umn.edu", "outlet": "", "published": dt.datetime(2026, 11, 24, 22, 32, tzinfo=U), "text": "",
+            "feed": "cidrap", "tier_hint": 1}]
+    out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW)  # run is 6 days later
+    assert len(out) == 1 and out[0]["domain"] == "cidrap.umn.edu" and out[0]["related"] == 1
 
 
 def test_news_second_run_skips_seen_urls(tmp_path, monkeypatch):

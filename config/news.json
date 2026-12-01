@@ -8,8 +8,9 @@
   "coverage_cap": 2.0,
   "google_news": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=",
   "gdelt": {
-    "enabled": true,
-    "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist&format=json&maxrecords=75&sort=datedesc&timespan=2d&query="
+    "enabled": false,
+    "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist&format=json&maxrecords=75&sort=datedesc&timespan=2d&query=",
+    "_comment": "GDELT rate-limits shared GitHub runner IPs (HTTP 429), so it is off by default. Turn on if you run the pipeline from your own machine."
   },
   "tier_weights": {
     "agency": 4.0,
@@ -241,7 +242,8 @@
     "crimean-congo": "CCHF",
     "eee": "EEE",
     "eastern equine": "EEE",
-    "oropouche virus": "Oropouche"
+    "oropouche virus": "Oropouche",
+    "rift valley fever": "Rift Valley fever"
   },
   "tier3_pathogen_chunks": [
     [

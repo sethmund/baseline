@@ -70,10 +70,15 @@ def compile_terms(terms) -> list[tuple[re.Pattern, str]]:
 
 
 def find_pathogens(text: str, pats) -> list[str]:
-    seen = []
-    for rx, name in pats:
-        if rx.search(text) and name not in seen:
-            seen.append(name)
+    """Longest terms win and claim their text, so "Rift Valley fever" isn't also "valley fever"."""
+    seen, taken = [], []
+    for rx, name in pats:  # already sorted longest first
+        for m in rx.finditer(text):
+            if any(m.start() < b and a < m.end() for a, b in taken):
+                continue
+            taken.append(m.span())
+            if name not in seen:
+                seen.append(name)
     return seen
 
 
@@ -237,8 +242,6 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     compiled = {"signals": [{**s, "rx": re.compile(s["pattern"], re.I)} for s in cfg["signals"]],
                 "noise": [{**s, "rx": re.compile(s["pattern"], re.I)} for s in cfg["noise"]]}
     window = now - dt.timedelta(days=cfg["window_days"])
-    cluster_cut = (now - dt.timedelta(hours=cfg["cluster_hours"])).isoformat()
-    novelty_cut = (now - dt.timedelta(days=cfg["novelty_days"])).isoformat()
     kept = {i["id"]: i for i in st["items"] if i["published_at"] >= window.isoformat()}
     seen_titles = {re.sub(r"\W+", " ", i["title"].lower()).strip() + "|" + i["domain"] for i in kept.values()}
 
@@ -282,7 +285,9 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
                 "related": 0, "signals": [], "ref": ov.get("ref", "")}
         score, hits = score_item({**item, "text": r.get("text", "")}, cfg, compiled)
 
-        # novelty and the 48-hour (pathogen, location) clustering
+        # novelty and the 48-hour (pathogen, location) clustering, both measured back from this item's own time
+        cluster_cut = (r["published"] - dt.timedelta(hours=cfg["cluster_hours"])).isoformat()
+        novelty_cut = (r["published"] - dt.timedelta(days=cfg["novelty_days"])).isoformat()
         primary = pathogens[0] if pathogens else ""
         pair_key = f"{primary}|{location}" if primary and location else ""
         novel = bool(primary) and st["pathogens"].get(primary, "") < novelty_cut
