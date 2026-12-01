@@ -381,6 +381,17 @@ def test_same_death_county_and_state_and_us_total_fold_together(tmp_path):
     assert ob["us_totals"][0]["deaths"] == 12
 
 
+def test_county_then_state_same_death_is_one_news_item(tmp_path):
+    U = dt.timezone.utc
+    mk = lambda t, h, d: {"title": t, "link": f"https://www.{d}/{h}", "domain": d, "outlet": d,
+                          "published": dt.datetime(2026, 11, 30, h, tzinfo=U), "text": "", "feed": "t2_0_0", "tier_hint": 2}
+    for order in (0, 1):
+        raw = [mk("Infant dies from measles in Grant County, marking state's fourth death", 1 + order * 2, "fox47.com"),
+               mk("Wisconsin confirms fourth measles death", 2, "nbcnews.com")]   # order 1: state reports first
+        out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / f"s{order}.json"), NOW)
+        assert len(out) == 1, order
+
+
 def test_clickbait_headline_scores_low():
     cfg = load_json(CONFIG / "news.json")
     compiled = {k: [{**s, "rx": re.compile(s["pattern"], re.I)} for s in cfg[k]] for k in ("boosts", "penalties")}

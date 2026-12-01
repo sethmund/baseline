@@ -273,6 +273,20 @@ def prune_state(st: dict, now: dt.datetime, keep_days: int) -> None:
 
 # --- main pipeline -------------------------------------------------------------------------
 
+def same_death_place(pairs: dict, pathogen: str, deaths: int, when: dt.datetime, want_state: bool) -> str:
+    """A county headline ("Grant County infant dies, state's 4th death") and a state headline ("Wisconsin's 4th
+    measles death") about the same death: find the other place that reported the same count within 3 days."""
+    for key, p in pairs.items():
+        path, place = key.split("|", 1)
+        if path != pathogen or p.get("max_deaths") != deaths or not p.get("deaths_ref"):
+            continue
+        if (place in STATES) != want_state or (not want_state and not place.endswith(" County")):
+            continue
+        if abs(dt.datetime.fromisoformat(p["deaths_ref"]["published_at"]) - when) <= dt.timedelta(days=3):
+            return place
+    return ""
+
+
 def track_outbreak(pairs: dict, key: str, item: dict, deaths: int, death_update: bool, headline_ok: bool = True) -> None:
     """Running record of one (pathogen, place): every report counts, the latest and the highest death count are kept.
     A clickbait headline still counts as a report but never becomes the one shown."""
@@ -394,6 +408,9 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             continue
         location = find_location(r["title"], countries)
         number = headline_number(r["title"])
+        deaths, national = death_count(r["title"])
+        if location.endswith(" County") and deaths and pathogens and not national:
+            location = same_death_place(st["pairs"], pathogens[0], deaths, r["published"], True) or location
         item = {"id": hashlib.sha1(canon.encode()).hexdigest()[:12], "title": r["title"], "url": r["link"],
                 "domain": domain, "outlet": r.get("outlet") or domain, "tier": tier,
                 "published_at": r["published"].astimezone(dt.timezone.utc).replace(microsecond=0).isoformat(),
@@ -420,7 +437,15 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             score += 1.5
             hits.append("milestone")
         # a higher death count is the update that matters most for an ongoing outbreak
-        deaths, national = death_count(r["title"])
+        if location in STATES and deaths and primary and not national:
+            county = same_death_place(st["pairs"], primary, deaths, r["published"], False)
+            if county:     # the county report came first: fold it into this state's record
+                cp = st["pairs"].pop(f"{primary}|{county}")
+                old = kept.pop(cp.get("item_id"), None)
+                if old:
+                    item["related"] += old["related"] + 1
+                if prev:
+                    prev["reports"] = prev.get("reports", 0) + cp.get("reports", 0)
         if national and primary:     # a US total: credit it to the US, not to the state in the headline
             us_key = f"{primary}|United States"
             if deaths > st["pairs"].get(us_key, {}).get("max_deaths", 0):
