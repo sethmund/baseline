@@ -115,6 +115,29 @@
     "base_score": 8.5
   },
   {
+    "id": "86117d8ff1c2",
+    "title": "First case of New World screwworm confirmed in Cameron County; RGV total rises to 11",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZXFsbzcxYVFkOTdmNzg5RkRVTXY0RlZ6SjYxZ25MUTRoMVBLT29nWEMyQ19UcFlXN2x5ZGhvVFNwekxtbXcyRnVDOFBhei1YYjF1ODNzTU1sYWZNSHhvTW9hTFBtRWVTck1LRnBRZ2NHNDRXTEQ3d0ZPZWVyWGVBcmU1TW52Mzk1ZTh0aExkcF9MZFhXbjhQbEhIVG9Cd3hVSWREVm1MaE8wSGg1TW1v?oc=5",
+    "domain": "krgv.com",
+    "outlet": "KRGV",
+    "tier": "local",
+    "published_at": "2026-11-25T04:02:46+00:00",
+    "pathogens": [
+      "Screwworm"
+    ],
+    "location": "Cameron County",
+    "score": 8.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "first_local",
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 8.5
+  },
+  {
     "id": "4d1c95acdca8",
     "title": "West Nile cases reach 24 in Mississippi, with 1 death confirmed",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ21VYl81ZktNbW1VdXQ2cU4xR1paNENGSUNQZ28tWFIxdTViZ0VTYVFBWDdQeGhsdkhDV0lxeHVfOE1YbnBhb0Y4aU9CNG1kbm5MZEI3dlpaU0RSdmlIVVM5WUVOV2VWRHdzQURJQ0FoalBLUGxScm1BNDV0Zmg3a2hRY0FSVHE0c1pv?oc=5",
@@ -569,6 +592,28 @@
       "Measles"
     ],
     "location": "Winona County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "cd5737c4a39e",
+    "title": "Washington County meningococcal disease cases rise",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVW0wZjZTY3ZIOU9IazQ4aGduZjVJVkhxYkxIZ0k3OUlCbVVtaDA0M3Y4WWtxSlhxc3VjVUo4N05TblVQM29xcEtXaUhRSnhvSXRXOGJJaVNwUjU4UkhGUXpuYjdnTFJxMC1jNE5URC1UWFVwWnIxZjdQWUotRXREYUhRaW5yOVlBbkHSAZ4BQVVfeXFMTTN1cUJseHItTWhjMkpTbHIwOGlNeGRTYk12bFNlcFZycHgxaVk2UTNTVWV0Q05mWjhhOHZyMUpfMjFSOU13c2NNSUQtV0F0Z04xZzc3UUtwOUY4Qjc2RnN6TVFWZTVzYWxraXB4YnlENHRUQURIZDJqZE4weW4wRnlkZ1ZsZGVHZnJ2YlQ3UGI1NFZNUXU1cGgyVW9RY2c?oc=5",
+    "domain": "wabi.tv",
+    "outlet": "WABI",
+    "tier": "local",
+    "published_at": "2026-11-30T23:01:00+00:00",
+    "pathogens": [
+      "Meningitis"
+    ],
+    "location": "Washington",
     "score": 5.5,
     "is_novel": true,
     "related": 0,
@@ -1114,6 +1159,27 @@
     "base_score": 4.5
   },
   {
+    "id": "be1466f02f36",
+    "title": "Doctor defends diagnosis before meningitis death",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaXlFS3YtcGpLbXI5dkVUc1RjalBSenk0Vk82M29ycE9wUU9Wdlh4Z1BwMVNXbEZ0cTNkbHAyM0lKR0RnQjd3NEFwakdnOHliWWtTMzctMXhiX0kyYndiaU9GZGxZNmhreE9HM2p5YVF6N0p0cElTSHQtRVJ6ckR6TGlZbmRfaVgyd2c?oc=5",
+    "domain": "yahoo.com",
+    "outlet": "Yahoo News Australia",
+    "tier": "local",
+    "published_at": "2026-12-01T16:33:28+00:00",
+    "pathogens": [
+      "Meningitis"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "base_score": 3.5
+  },
+  {
     "id": "88734d218ce6",
     "title": "Dengue: Death toll reaches 535 as 2 more die",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcUFnTkd3UTQ1WDJSdnVkdm5zaWZqbmxfLV9FNXJlRXVpSUNXU3JwUzZ0dkdnaFFwT0Z6REduMnhhcDVtNTlGMTVXVkdrS2s5T1NzT2kxc25TbW84T3ZYTV9nVHNVWFg2RnVSbjRFTGFLbU1QbXBkR2t2VWFKMnpobU5qTExrZ1hPYkhFbXlSa3hpM3h1?oc=5",
@@ -1238,47 +1304,5 @@
     ],
     "ref": "",
     "base_score": 3.5
-  },
-  {
-    "id": "dbd66539fc53",
-    "title": "Dengue death toll hits 530, shock syndrome a major killer",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTUV1M2l5S18xNE96Vlo0bGJSUEk5THdfZUpUUXZiMFp3bjFobTZGWDNSTWJaeVhLcWoxYUw3WGhLX3ZUZmE0czFBT0YzWVgxcVVweWg3bnRuckRfLWRsTE5mQmQ2S01DaTRhNTFZTkpzMUp2LVV4dzhkaGRYUFV4RnRLRmpVeUZGZzV0V3JsdTFQeE9mZnBGTDVlMC1tX1nSAaQBQVVfeXFMTnQ2d0NYd0p3LVF2TkRNQ2xyQmF4UHRqQnBOVXktclRicTViSzdNTVBVWHhmRFlJQ1k4NFJFRDZOaGNfT0NqeUtGOXJFN2YxTy11XzE1TTR2blg0UWI4a053MUsxaVRldGVTeGc2bjVMSXhjX29vcl8zXzVUanBielJZSGVxcE5XTU53YldCekxpQjdvOV84Z0EyYlhMdzZHM3F6elM?oc=5",
-    "domain": "dhakatribune.com",
-    "outlet": "Dhaka Tribune",
-    "tier": "local",
-    "published_at": "2026-11-28T13:20:48+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "base_score": 3.5
-  },
-  {
-    "id": "8414d8def435",
-    "title": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ2VVd3Q2dmtEemNJeUY3RUwwaUF1VTc5cXRTaDdYdXB2SDZFczdaZTY0ZnlDUWI4MV9JSlZ1SjZmRkVzUFVRbXM0OWtwTWVMWXVjUUhHbXdxa2tORC15bENvNVBMT0M4WFZZWmx5QlFKOE1FS25iRWFMYnhSMmU2LWhQYVB2bDJ0djJhbjVYaHEzbGdzazhoSUFjbGdSVVFGd3NtQWl5M3VEYjBBU2lrX3VrMHdLSGg3SHZheWM0SXpkb08tc0MxdFhoMnZUdWp3TDVVNW1aRQ?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-11-27T16:12:45+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Africa",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 5.5
   }
 ]
