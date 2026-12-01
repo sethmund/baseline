@@ -71,7 +71,7 @@ def test_figure1_spike_is_above_and_missing_is_incomplete():
 
 def test_figure1_ratio_thresholds():
     keys, pos = bs.week_index(2022, (2026, 20))
-    for level, expected in ((1100, "normal"), (1200, "above"), (850, "normal"), (800, "below")):
+    for level, expected in ((1100, "normal"), (1200, "above"), (860, "normal"), (850, "below"), (800, "below")):
         vals = flat_series(1000)
         for w in range(17, 21):
             vals[(2026, w)] = level
