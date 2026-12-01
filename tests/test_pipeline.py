@@ -251,11 +251,72 @@ def test_note_parsing():
     assert n["issue"] == 4 and n["paragraphs"] == ["First para.", "Second para."]
 
 
-def test_papers_require_https():
-    p = content.build_papers({"papers": [{"title": "ok", "url": "https://doi.org/x"},
-                                         {"title": "bad", "url": "http://x.org"},
-                                         {"title": "worse", "url": "javascript:alert(1)"}]})
-    assert [x["title"] for x in p["papers"]] == ["ok"]
+PAPERS_MD = """# comment line
+https://doi.org/10.3201/EID3201.250001
+added: 2026-11-20
+why: First line of why
+that wraps.
+pathogen: Measles
+
+url: https://www.medrxiv.org/content/10.1101/2026.11.20.26312345v2.full
+added: 2026-11-28
+
+https://example.org/no-doi
+title: Hand-entered title
+journal: MMWR
+added: not a date
+
+http://insecure.example.org/paper
+title: Should be dropped
+"""
+
+CROSSREF = {
+    "10.3201/eid3201.250001": {"message": {"type": "journal-article", "title": ["Measles in <i>Somewhere</i>"],
+                               "container-title": ["Emerging Infectious Diseases"],
+                               "published-online": {"date-parts": [[2026, 11, 3]]},
+                               "author": [{"family": "Smith"}, {"family": "Jones"}]}},
+    "10.1101/2026.11.20.26312345": {"message": {"type": "posted-content", "title": ["A preprint"],
+                                    "institution": [{"name": "medRxiv"}], "posted": {"date-parts": [[2026, 11, 21]]},
+                                    "author": [{"family": "Lee"}]}},
+}
+
+
+def test_papers_md_with_doi_lookup_and_cache():
+    calls = []
+
+    def fetch(url):
+        calls.append(url)
+        doi = url.split("/works/", 1)[1]
+        return json.dumps(CROSSREF[doi]).encode()
+
+    entries = content.parse_papers_md(PAPERS_MD)
+    assert len(entries) == 4 and entries[0]["why"] == "First line of why that wraps."
+    cache = {}
+    papers = content.build_papers(entries, cache, fetch)
+    assert [p["title"] for p in papers] == ["A preprint", "Measles in Somewhere", "Hand-entered title"]
+    pre, eid, hand = papers
+    assert pre["preprint"] and pre["journal"] == "medRxiv" and pre["authors"] == "Lee"
+    assert eid["journal"] == "Emerging Infectious Diseases" and eid["published"] == "2026-11-03"
+    assert eid["authors"] == "Smith et al." and eid["pathogen"] == "Measles"
+    assert hand["journal"] == "MMWR" and hand["added"] == "" and hand["doi"] == ""
+    assert len(calls) == 2
+    content.build_papers(entries, cache, fetch)          # cached: no new lookups
+    assert len(calls) == 2
+
+
+def test_papers_lookup_failure_skips_untitled():
+    def fetch(url):
+        raise OSError("offline")
+    papers = content.build_papers(content.parse_papers_md("https://doi.org/10.1000/xyz\n"), {}, fetch)
+    assert papers == []
+
+
+def test_news_drops_journal_articles(tmp_path):
+    U = dt.timezone.utc
+    raw = [{"title": "Measles outbreak seroprevalence study", "link": "https://www.medrxiv.org/content/10.1101/x",
+            "domain": "medrxiv.org", "outlet": "medRxiv", "published": dt.datetime(2026, 11, 28, tzinfo=U),
+            "text": "", "feed": "t1_sites_0", "tier_hint": 1}]
+    assert news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW) == []
 
 
 def test_emerging_trend(tmp_path):
@@ -281,7 +342,7 @@ def test_sample_site_build_is_locked_down(tmp_path, monkeypatch):
     csp = re.search(r'http-equiv="Content-Security-Policy" content="([^"]+)"', index).group(1)
     assert "default-src &#x27;none&#x27;" in csp and "unsafe-inline" not in csp
     # no inline scripts or inline styles anywhere in the templates
-    for page in ("index.html", "respiratory.html", "methods.html", "404.html"):
+    for page in ("index.html", "respiratory.html", "papers.html", "methods.html", "404.html"):
         html = (out / page).read_text()
         assert not re.search(r"<script(?![^>]*\bsrc=)[^>]*>", html), page
         assert "style=" not in html, page

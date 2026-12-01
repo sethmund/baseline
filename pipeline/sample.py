@@ -86,11 +86,13 @@ Run `make data` to pull real CDC NNDSS data, then `make site` to rebuild.
 def sample_content(folder):
     (folder / "emerging").mkdir(parents=True, exist_ok=True)
     (folder / "note.md").write_text(NOTE.format(date=dt.date.today().isoformat()), encoding="utf-8")
-    write_json(folder / "papers.json", {"label": "Selected papers", "digest_url": "", "papers": [
-        {"journal": j, "title": "Sample paper title", "url": "https://example.org/", "why": "Sample: why it matters.",
-         "pathogen": "Pathogen", "place": "Country", "study_type": "Study type"}
-        for j in ("Emerging Infectious Diseases", "Lancet Infectious Diseases", "Clinical Infectious Diseases",
-                  "Eurosurveillance", "Journal of Infectious Diseases", "MMWR")]})
+    blocks = [f"https://example.org/paper-{i}\ntitle: Sample paper title {i + 1}\njournal: {j}\n"
+              f"added: {(dt.date.today() - dt.timedelta(days=3 * i)).isoformat()}\nwhy: Sample: why it matters.\n"
+              f"pathogen: Pathogen\nplace: Country\ntype: Study type\n"
+              for i, j in enumerate(("Emerging Infectious Diseases", "Lancet Infectious Diseases",
+                                     "Clinical Infectious Diseases", "Eurosurveillance",
+                                     "Journal of Infectious Diseases", "MMWR", "medRxiv"))]
+    (folder / "papers.md").write_text("\n".join(blocks), encoding="utf-8")
     today = dt.date.today()
     events = [("sample-growing", "Sample pathogen A", "Country A", "international", [3, 5, 9, 14, 22, 31, 45, 60]),
               ("sample-slowing", "Sample pathogen B", "Region B", "international", [20, 35, 40, 38, 30, 21, 14, 9]),

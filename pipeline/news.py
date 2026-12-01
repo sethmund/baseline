@@ -239,10 +239,12 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     pats = compile_terms(cfg["pathogens"])
     epi = compile_terms(cfg["epi_terms"])
     countries = compile_terms(cfg["locations"])
+    paper_domains = {registered_domain(d) for d in cfg.get("paper_domains", [])}
     compiled = {"signals": [{**s, "rx": re.compile(s["pattern"], re.I)} for s in cfg["signals"]],
                 "noise": [{**s, "rx": re.compile(s["pattern"], re.I)} for s in cfg["noise"]]}
     window = now - dt.timedelta(days=cfg["window_days"])
-    kept = {i["id"]: i for i in st["items"] if i["published_at"] >= window.isoformat()}
+    kept = {i["id"]: i for i in st["items"]
+            if i["published_at"] >= window.isoformat() and registered_domain(i["domain"]) not in paper_domains}
     seen_titles = {re.sub(r"\W+", " ", i["title"].lower()).strip() + "|" + i["domain"] for i in kept.values()}
 
     # oldest first, so the first report of a story claims it; a bigger number or a more authoritative source can replace it
@@ -257,6 +259,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if canon in st["urls"] or ov.get("hide"):
             continue
         domain = r.get("domain") or registered_domain(canon)
+        if registered_domain(domain) in paper_domains:   # journal articles and preprints go to Selected papers by hand
+            continue
         title_key = re.sub(r"\W+", " ", r["title"].lower()).strip() + "|" + domain
         st["urls"][canon] = now.isoformat()
         if title_key in seen_titles:

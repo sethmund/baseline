@@ -100,7 +100,7 @@ def rss(cfg: dict, base: str, issues: list[dict], note: dict) -> str:
 def asset_version() -> str:
     """Short hash of the CSS and JS, added to their URLs so browsers never mix old and new files."""
     h = hashlib.sha256()
-    for f in ("assets/css/site.css", "assets/js/app.js", "assets/js/resp.js"):
+    for f in ("assets/css/site.css", "assets/js/app.js", "assets/js/resp.js", "assets/js/papers.js"):
         h.update((WEB / f).read_bytes())
     return h.hexdigest()[:10]
 
@@ -155,7 +155,7 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
         "OG_IMAGE": html.escape(f"{base}/{og_rel}"), "CSP": html.escape(csp(cfg, extra, prod)),
         "ANALYTICS": tag, "YEAR": str(now_utc().year), "ASSET_V": asset_version(),
     }
-    for page in ("index.html", "respiratory.html", "methods.html", "404.html"):
+    for page in ("index.html", "respiratory.html", "papers.html", "methods.html", "404.html"):
         text = (WEB / page).read_text(encoding="utf-8")
         (out / page).write_text(render(text, values), encoding="utf-8")
 
@@ -165,7 +165,7 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
     (out / "feed.xml").write_text(rss(cfg, base, issues, note), encoding="utf-8")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
     today = dt.date.today().isoformat()
-    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "respiratory.html", "methods.html"))
+    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "respiratory.html", "papers.html", "methods.html"))
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                      f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n',
                                      encoding="utf-8")

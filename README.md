@@ -40,7 +40,7 @@ Everything you edit is in `content/` (format notes in [content/README.md](conten
 | File | What it is |
 |---|---|
 | `content/note.md` | This week's note, in your words |
-| `content/papers.json` | Hand-picked papers, each with a "why it matters" line |
+| `content/papers.md` | Hand-picked papers: paste a link and a "why" line; title, journal and date come from the DOI |
 | `content/emerging/` | Off the chart: one CSV of cumulative counts per tracked event |
 | `content/signals_overrides.json` | Hide, pin, or add a reference point to a news item (keyed by its link) |
 

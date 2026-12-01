@@ -35,13 +35,6 @@
       "eurosurveillance.org",
       "weekly.chinacdc.cn",
       "cidrap.umn.edu",
-      "thelancet.com",
-      "nature.com",
-      "science.org",
-      "jamanetwork.com",
-      "evidence.nejm.org",
-      "nejm.org",
-      "medrxiv.org",
       "fda.gov",
       "usda.gov"
     ],
@@ -80,18 +73,13 @@
     ]
   },
   "require_match_domains": [
-    "nature.com",
-    "science.org",
-    "jamanetwork.com",
-    "medrxiv.org",
     "news-medical.net",
     "biospace.com",
     "medscape.com",
     "healio.com",
     "fiercebiotech.com",
     "fiercepharma.com",
-    "kffhealthnews.org",
-    "thelancet.com"
+    "kffhealthnews.org"
   ],
   "tier1_direct": [
     {
@@ -128,7 +116,6 @@
   ],
   "tier1_site_groups": [
     [
-      "cdc.gov",
       "eurosurveillance.org",
       "paho.org",
       "weekly.chinacdc.cn"
@@ -142,15 +129,7 @@
     ],
     [
       "news-medical.net",
-      "biospace.com",
-      "thelancet.com",
-      "nature.com"
-    ],
-    [
-      "science.org",
-      "jamanetwork.com",
-      "evidence.nejm.org",
-      "medrxiv.org"
+      "biospace.com"
     ]
   ],
   "tier1_topic_query": "(outbreak OR infection OR virus OR bacteria OR vaccine OR pathogen OR epidemic OR antimicrobial)",
@@ -330,6 +309,11 @@
       "name": "opinion",
       "weight": -3.0,
       "pattern": "\\bopinion\\b|\\beditorial\\b|here's how to protect|what you need to know|\\bexplainer\\b|what to know about|\\bq&a\\b"
+    },
+    {
+      "name": "research_coverage",
+      "weight": -1.5,
+      "pattern": "\\bstud(?:y|ies)\\b|\\banalysis (?:finds|shows|suggests)|\\b(?:linked|tied) to\\b|\\bresearchers\\b|\\bsurvey (?:finds|shows)|\\bmeta-analysis\\b"
     }
   ],
   "press_wire_domains": [
@@ -435,5 +419,30 @@
     "Zimbabwe",
     "New York City",
     "NYC"
-  ]
+  ],
+  "paper_domains": [
+    "medrxiv.org",
+    "biorxiv.org",
+    "nature.com",
+    "science.org",
+    "jamanetwork.com",
+    "thelancet.com",
+    "nejm.org",
+    "oup.com",
+    "plos.org",
+    "bmj.com",
+    "sciencedirect.com",
+    "cell.com",
+    "springer.com",
+    "biomedcentral.com",
+    "wiley.com",
+    "mdpi.com",
+    "frontiersin.org",
+    "tandfonline.com",
+    "asm.org",
+    "researchsquare.com",
+    "ssrn.com",
+    "arxiv.org"
+  ],
+  "_paper_domains": "Journals and preprint servers. Their articles stay out of Signals; pick the ones you want for content/papers.md."
 }

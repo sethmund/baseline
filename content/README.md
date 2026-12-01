@@ -15,27 +15,24 @@ Pertussis is still above its range in the Midwest...
 
 Plain text. A blank line starts a new paragraph.
 
-## `papers.json`: selected papers
+## `papers.md`: selected papers
 
-```json
-{
-  "label": "Selected papers",
-  "digest_url": "https://phealthy.org/papers/2027-02-23",
-  "papers": [
-    {
-      "journal": "Emerging Infectious Diseases",
-      "title": "Short version of the title",
-      "url": "https://doi.org/10.3201/eid...",
-      "why": "One line in your words on why it matters.",
-      "pathogen": "Bordetella pertussis",
-      "place": "United States",
-      "study_type": "Surveillance analysis"
-    }
-  ]
-}
+One block per paper, blank line between blocks:
+
+```
+https://doi.org/10.3201/eid3201.250000
+added: 2026-12-01
+why: One or two lines in your words on why it matters.
+pathogen: Measles
+place: United States
+type: Outbreak investigation
 ```
 
-`url` must start with `https://`. Up to 6 show on the homepage.
+Only the link is required. Title, journal, date and first author come from Crossref using the DOI
+(cached in `data/raw/papers_meta.json`, so each DOI is looked up once). Any of `title:`, `journal:`,
+`published:` or `authors:` overrides the lookup. If a link has no DOI in it (some EID article pages),
+add a `doi:` line or a `title:` line. `added` sets the order, newest first. The homepage shows the
+newest 6; `papers.html` lists them all. Pushing a change to this file rebuilds the site.
 
 ## `emerging/`: Off the chart
 

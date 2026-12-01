@@ -379,19 +379,21 @@
     const box = $("papers-list");
     clear(box);
     const papers = ((data && data.papers) || []).slice(0, 6);
-    if (!papers.length) box.appendChild(empty("No papers selected this week."));
+    if (!papers.length) box.appendChild(empty("No papers selected yet."));
     for (const p of papers) {
+      const when = p.published ? fmtMonth(p.published) : "";
       box.appendChild(external(p.url, { class: "paper" },
-        el("span", { class: "paper-journal", text: p.journal }),
+        el("span", { class: "paper-journal" }, p.preprint ? el("span", { class: "tag tag-pre", text: "Preprint" }) : null,
+          [p.journal, when].filter(Boolean).join(" · ")),
         el("span", { class: "paper-title", text: p.title }),
-        p.why ? el("span", { class: "paper-why" }, el("b", { text: "Why it matters: " }), p.why) : null,
-        el("span", { class: "item-src", text: [p.pathogen, p.place, p.study_type].filter(Boolean).join(" · ") })));
+        p.why ? el("span", { class: "paper-why", text: p.why }) : null,
+        el("span", { class: "item-src", text: [p.authors, p.pathogen, p.place, p.study_type].filter(Boolean).join(" · ") })));
     }
-    if (data && data.digest_url) {
-      const link = $("digest-link");
-      link.setAttribute("href", safeHref(data.digest_url));
-      link.hidden = false;
-    }
+    $("papers-all").hidden = !papers.length;
+  }
+  function fmtMonth(iso) {
+    const d = new Date(iso.slice(0, 7) + "-15T12:00:00Z");
+    return isNaN(d) ? "" : d.toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" });
   }
 
   function renderSite(site) {
