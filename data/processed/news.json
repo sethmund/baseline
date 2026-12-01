@@ -147,7 +147,7 @@
     "location": "Congo",
     "score": 8.5,
     "is_novel": false,
-    "related": 36,
+    "related": 37,
     "signals": [
       "mortality"
     ],
@@ -193,93 +193,6 @@
     "related": 2,
     "signals": [
       "first_local",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 7.0
-  },
-  {
-    "id": "98babe9fe8a1",
-    "title": "Factors influencing outbreak and routine vaccination in Nigeria: a qualitative comparative study of adult COVID-19 and childhood measles and malaria programs",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QRzdudmVmNDZtbnFJdVZ6XzFpVC1zVTk5UjU4R2NXRXNET2VKbWlfUmhNakZidGtvR3hEN3lJTWZTbkdWTU5mRmdZMmhOM2NtbXAtNFdjTkpNc3FEZnUtemQwUWdqOFZ4aWZnSFRTUQ?oc=5",
-    "domain": "medrxiv.org",
-    "outlet": "medRxiv",
-    "tier": "agency",
-    "published_at": "2026-12-01T11:03:46+00:00",
-    "pathogens": [
-      "Measles",
-      "Malaria",
-      "COVID-19"
-    ],
-    "location": "Nigeria",
-    "score": 7.0,
-    "is_novel": true,
-    "related": 0,
-    "signals": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 7.0
-  },
-  {
-    "id": "7c55e9f8f33d",
-    "title": "Mathematical modelling of malaria-HIV/AIDS-tuberculosis triple co-infection: dynamics, bifurcation, and Sub-Saharan African data calibration",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TUVhLOG9TeENZNE4xcjg5SkZDOW5VOF8yY2w0SmtMRm1FQThHU0ZNUTBpa0Jpc1F3T0IyRmNLWGo4U1JDMnRIRmpKWjNkTnBlb1VadFFjWUdNYWR5bGFWVVZYd1Q?oc=5",
-    "domain": "nature.com",
-    "outlet": "Nature",
-    "tier": "agency",
-    "published_at": "2026-11-28T09:47:34+00:00",
-    "pathogens": [
-      "Tuberculosis",
-      "Malaria"
-    ],
-    "location": "",
-    "score": 7.0,
-    "is_novel": true,
-    "related": 0,
-    "signals": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 7.0
-  },
-  {
-    "id": "ec74e7dc3bba",
-    "title": "Seroincidence of typhoidal Salmonella infection in eastern Democratic Republic of the Congo: a population-based cross",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xOG5qbUQ5NkRDNVBIcnZHdXFhUkswRlNxWjVNUzk1SDY2VE1uVDhwQVFhWmViTGoxOXpiS0otR2xQV05FR29EZHlrT3h1WjYyaGEza3FBQ0xQTHA2ZGpWa2pGR3JmMjNoY2oyYTdMdks2UGtBc0hmaTBfVQ?oc=5",
-    "domain": "medrxiv.org",
-    "outlet": "medRxiv",
-    "tier": "agency",
-    "published_at": "2026-11-28T03:49:53+00:00",
-    "pathogens": [
-      "Salmonella"
-    ],
-    "location": "Congo",
-    "score": 7.0,
-    "is_novel": true,
-    "related": 0,
-    "signals": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 7.0
-  },
-  {
-    "id": "7a50e5448976",
-    "title": "Comparative genomic landscape of Rift Valley fever virus vaccine and circulating strains: identifying candidate vaccine-associated molecular signatures",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13MmQyQ0Rmdm5McVRkR3FwamFCeFVnbkIyMU9XbnhjNVlXQk9TcmljeHpBeGpfaDBZOFFDYlJteVBxaWxmLXByYUw2QWZmR2NGekhKS0ZxbFVMRGhLenhTVGNFUnA?oc=5",
-    "domain": "nature.com",
-    "outlet": "Nature",
-    "tier": "agency",
-    "published_at": "2026-11-26T17:22:13+00:00",
-    "pathogens": [
-      "Rift Valley fever"
-    ],
-    "location": "",
-    "score": 7.0,
-    "is_novel": true,
-    "related": 0,
-    "signals": [
       "novel"
     ],
     "ref": "",
@@ -350,47 +263,26 @@
     "base_score": 7.0
   },
   {
-    "id": "0009c00720d4",
-    "title": "Researchers estimate 34-fold rise in global dengue cases in past 35 years",
-    "url": "https://www.cidrap.umn.edu/dengue/researchers-estimate-34-fold-rise-global-dengue-cases-past-35-years",
-    "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
-    "tier": "agency",
-    "published_at": "2026-11-24T20:23:00+00:00",
+    "id": "5f2ca08db2a6",
+    "title": "Infant dies from measles in Grant County, marking state's fourth death amid outbreak",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNT0hMZC1HV1lTcEFnd2NtZlN6SUZuamhDSll5dGF1ajJzdjJNNzFENHVZa2lHcFNILUhWN1d3d0JDUVNBaFp0ekd6VU43OUJvVWNVbGFhc0NWUHRFOUZsSEpYZXlObmZZQm83UzhCTEFjUklpUFFJS1J4aFNUX3lYY2FPazdaUnB1YkdiMkg0REN6TjZRc0MzakFiT19QVVFOdm5jbFFkTk52SkRFSWYwakplYXNGcDNZTm1TY25PZTNicVRQZnFpNGl0T0FOeU03M1BpZW5SVC1yMTFSNzltS2l1bGx6X1JiYWUtWFFDeHRyODlkNWlaag?oc=5",
+    "domain": "channel3000.com",
+    "outlet": "Channel 3000",
+    "tier": "local",
+    "published_at": "2026-12-01T20:19:00+00:00",
     "pathogens": [
-      "Dengue"
+      "Measles"
     ],
-    "location": "",
-    "score": 7.0,
+    "location": "Grant County",
+    "score": 6.5,
     "is_novel": true,
     "related": 0,
     "signals": [
+      "mortality",
       "novel"
     ],
     "ref": "",
-    "base_score": 7.0
-  },
-  {
-    "id": "fe05ed7b014f",
-    "title": "Quick takes: Advance access to Ebola vaccine, chlorhexidine cloth shortage, more screwworm in Texas",
-    "url": "https://www.cidrap.umn.edu/ebola/quick-takes-advance-access-ebola-vaccine-chlorhexidine-cloth-shortage-more-screwworm-texas",
-    "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
-    "tier": "agency",
-    "published_at": "2026-11-24T20:10:00+00:00",
-    "pathogens": [
-      "Screwworm",
-      "Ebola"
-    ],
-    "location": "Texas",
-    "score": 7.0,
-    "is_novel": true,
-    "related": 0,
-    "signals": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 7.0
+    "base_score": 6.5
   },
   {
     "id": "07f20fa0300f",
@@ -552,27 +444,6 @@
     "outlet": "cidrap.umn.edu",
     "tier": "agency",
     "published_at": "2026-11-25T19:12:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 0,
-    "signals": [
-      "policy"
-    ],
-    "ref": "",
-    "base_score": 6.0
-  },
-  {
-    "id": "f371bbab0f94",
-    "title": "School-Entry Nonmedical Vaccine Exemptions and County-Level Measles Outbreaks",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jV3ZkWGVsLWtvczFiU1dYTEM4V0FEbGpNekxCa2ZCOHQ4NF9fZjA1VXk3NG9KNXpsTWYyT3NDQmF2R1d4amxIZnFBZlY5ZlAzS3NIdXhNWjNsb1VWX08tVTZXMWdWeVVyemk4bHlFVjVnT1VjUEIw?oc=5",
-    "domain": "jamanetwork.com",
-    "outlet": "JAMA",
-    "tier": "agency",
-    "published_at": "2026-11-25T08:49:51+00:00",
     "pathogens": [
       "Measles"
     ],
@@ -1134,25 +1005,6 @@
     "base_score": 4.0
   },
   {
-    "id": "1a9fd64720d9",
-    "title": "COVID-19 Vaccine Effectiveness and Safety for the 2026-2027 Respiratory Season",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR1NoTzh3SlFmaFptODNfWnU4NV9fZnhyV3llcG1vQWh6MENqUDR2MHJwb1hmY19IQ2l1ZWZKWmpubHRSTjlwTUhnNkV3OGVwZEh4M2ZZQkxuZ09nRm1aQmNnZ2pfR1NiTy1ZMS1mT0dLZjFnSXhBcEg3RUFucjdCOWt2dk5uMHFNZl9IWWo1bjhBSmljWmJnVnZxUGZfdVlkemo0Z0Nhbw?oc=5",
-    "domain": "jamanetwork.com",
-    "outlet": "JAMA",
-    "tier": "agency",
-    "published_at": "2026-12-01T16:10:05+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 4.0,
-    "is_novel": false,
-    "related": 0,
-    "signals": [],
-    "ref": "",
-    "base_score": 4.0
-  },
-  {
     "id": "4e537ebb8839",
     "title": "India sends 29 tonne consignment of anti-rabies vaccine, rabies immunoglobulin to Venezuela",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcUxJS0JCV0djVk9hUEpMRzdfMnN1Q1V4bWZuVHVmMFBna01XZTVUamg1emNOVDk3RE8zeVRQRGE4X18xVmpSa2duVGhkVTc4Y1J3YzBCcFYyc2REck55ZUVyNmVTQW9hdE9pbWlzcTJvUUppTTI5VFZlcGxPcWZPV2wzOFhxSW1OR2VJZVllYi1SUUR5ZGJXRDNCTWh6UzExdExsa2hTcTZsTXBTV1NZbHVMdVlQX1B3aXpZQTJOdWNrUTdpb3ZOc2RHcDhvQWc?oc=5",
@@ -1271,5 +1123,46 @@
     ],
     "ref": "",
     "base_score": 4.0
+  },
+  {
+    "id": "ef5af60771c4",
+    "title": "Wisconsin confirms 4th measles death",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ2ljWWNmTzFlUENNNVFYRHhFaGtTVGFLNlVwX3d4YV9BdWd1OE5DUzFkcGJVT1REMngzWmprdlNPSVlJd3hCZWw0MnJQUVcybDdqNGFUZE1ndlpZaGlCTjdVa3M3R016OG0xUGQ3WGFaal92bEJBakQ5Snl1ZTBaeA?oc=5",
+    "domain": "wmtv15news.com",
+    "outlet": "WMTV 15 NEWS",
+    "tier": "local",
+    "published_at": "2026-12-01T20:20:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Wisconsin",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "signals": [
+      "mortality"
+    ],
+    "ref": "",
+    "base_score": 3.5
+  },
+  {
+    "id": "c5d0069c6c8b",
+    "title": "Terminal lucidity; pneumonic plague; rabies on the rise : What's Health Got to Do with It?",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSTFuT2pTOWxyVHJjbE5kSVJVSkVMcGJQT0ctY2c3SXpaODRPRVFxM2h1SFNGbGdWMVMtVF9mYjFpSmt1bXQzXzA1UTkxbi1ZLUUtZmpJNHM1Nl9sSUE0bnMtMXdmcUx5bmpmYk1HUk9PUmQtYlBLc0xMZW80T084OGhvZEtITzdsTWswMXZ0cXdfSDhBcXVxb0tXOTZkR2p3c3M1a1VoZ0tjblZJZG14bWt3bS1kUjVNZ3NzUjExLVlOQXZkVWpSb0thVnhabjVsWkl2VUhjWGJfcGFs?oc=5",
+    "domain": "npr.org",
+    "outlet": "NPR",
+    "tier": "national",
+    "published_at": "2026-12-01T07:40:04+00:00",
+    "pathogens": [
+      "Rabies",
+      "Plague"
+    ],
+    "location": "",
+    "score": 2.0,
+    "is_novel": false,
+    "related": 0,
+    "signals": [],
+    "ref": "",
+    "base_score": 2.0
   }
 ]
