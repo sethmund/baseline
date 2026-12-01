@@ -1,6 +1,6 @@
-# Baseline · endemicity.org
+# Endemicity · endemicity.org
 
-Weekly US infectious disease surveillance, comparing each disease to its own recent history. *What's normal, what isn't, and by how much.*
+Weekly US infectious disease surveillance, comparing each disease to its own recent history. The weekly report is called Baseline.
 
 The site is static: a Python pipeline turns CDC data and your hand-written content into JSON files, and a plain HTML/CSS/JS page renders them. There is no server, database or framework to maintain.
 
@@ -15,7 +15,7 @@ content/ (you write) ──────┘                   (committed)        
 Requires Python 3.11 or newer.
 
 ```bash
-make setup     # install matplotlib, defusedxml, pytest
+make setup     # install matplotlib, defusedxml, pyarrow, pytest
 make fonts     # download the fonts once (IBM Plex, Source Serif; SIL Open Font License)
 make sample    # build the site from synthetic data, to look at the layout
 make serve     # open http://127.0.0.1:8000
@@ -42,7 +42,7 @@ Everything you edit is in `content/` (format notes in [content/README.md](conten
 | `content/note.md` | This week's note, in your words |
 | `content/papers.md` | Hand-picked papers: paste a link and a "why" line; title, journal and date come from the DOI |
 | `content/emerging/` | Off the chart: one CSV of cumulative counts per tracked event |
-| `content/signals_overrides.json` | Hide, pin, or add a reference point to a news item (keyed by its link) |
+| `content/news_overrides.json` | Hide, pin, or add a reference point to a news item (keyed by its link) |
 
 Commit and push. Once deployment is on, GitHub rebuilds the site by itself.
 
@@ -59,7 +59,7 @@ Each newly published CDC week is archived as first published in `data/raw/nndss/
 
 ## Configuration
 
-- `config/baseline.json`: the ten diseases (by their exact NNDSS label), baseline years, Figure 1 settings. To swap a disease, change its `labels.default`; the exact label strings are in the dataset's `label` column.
+- `config/baseline.json`: the diseases (by their exact NNDSS label), groups, the Rare in the US watchlist, baseline years and thresholds. To swap a disease, change its `labels.default`; the exact label strings are in the dataset's `label` column.
 - `config/news.json`: news sources by tier, pathogen and place dictionaries, scoring weights, windows.
 - `config/site.json`: title, tagline, links, trackers, newsletter form, analytics, security contact.
 

@@ -341,17 +341,17 @@
     if (summary) $("watch-dek").textContent = "Cases reported so far in " + summary.current.year + " vs. the same point in " + prevYear + ".";
   }
 
-  // ---- signals (data/news.json, ranked by the news pipeline) -------------------------
+  // ---- news (data/news.json, ranked by the news pipeline) -------------------------
   const TIER_LABEL = { agency: "Official", trade: "Specialty", wire: "Wire", national: "National", local: "Local" };
   const TIER_GROUP = { agency: "official", trade: "trade", wire: "news", national: "news", local: "news" };
-  const SIGNALS_SHOWN = 12;
+  const NEWS_SHOWN = 12;
 
-  function renderSignals(data, kind) {
-    const box = $("signals-list");
+  function renderNews(data, kind) {
+    const box = $("news-list");
     clear(box);
     const items = (Array.isArray(data) ? data : []).filter((s) => kind === "all" || TIER_GROUP[s.tier] === kind)
-      .slice(0, SIGNALS_SHOWN);
-    if (!items.length) { box.appendChild(empty("No signals right now.")); return; }
+      .slice(0, NEWS_SHOWN);
+    if (!items.length) { box.appendChild(empty("No news right now.")); return; }
     for (const s of items) {
       const meta = [s.pathogens.join(", "), s.location, fmtDate(s.published_at)].filter(Boolean).join(" · ");
       box.appendChild(external(s.url, { class: "item" },
@@ -365,13 +365,13 @@
     }
   }
 
-  function setupSignals(data) {
-    const buttons = document.querySelectorAll("#signal-filters button");
+  function setupNews(data) {
+    const buttons = document.querySelectorAll("#news-filters button");
     buttons.forEach((b) => b.addEventListener("click", () => {
       buttons.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-      renderSignals(data, b.dataset.kind);
+      renderNews(data, b.dataset.kind);
     }));
-    renderSignals(data, "all");
+    renderNews(data, "all");
   }
 
   // ---- papers, trackers, links, subscribe ------------------------------------------
@@ -424,12 +424,12 @@
 
   // ---- boot --------------------------------------------------------------------
   async function main() {
-    const [site, base, note, emerging, signals, papers] = await Promise.all(
+    const [site, base, note, emerging, newsItems, papers] = await Promise.all(
       ["site.json", "baseline.json", "note.json", "emerging.json", "news.json", "papers.json"].map(load));
     renderSite(site);
     renderNote(note);
     renderEmerging(emerging);
-    setupSignals(signals);
+    setupNews(newsItems);
     renderPapers(papers);
     if (base) {
       summary = base;

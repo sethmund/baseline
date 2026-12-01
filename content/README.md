@@ -68,9 +68,9 @@ date,cum_cases,cum_deaths,source_url
 
 The pipeline turns cumulative counts into weekly new cases, then labels the event Growing, Holding or Slowing by comparing the last two weeks to the two before (the threshold is `growth_threshold`, 20% by default). Set `"active": false` and fill `ended` when an event is declared over; it moves to the "Recently ended" line for 60 days.
 
-## `signals_overrides.json`
+## `news_overrides.json`
 
-The signals feed is automatic. Use this file to correct it, keyed by the item's link:
+The News section fills itself. Use this file to correct it, keyed by the item's link:
 
 ```json
 {

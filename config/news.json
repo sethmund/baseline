@@ -282,7 +282,7 @@
     "infection",
     "epidemic"
   ],
-  "signals": [
+  "boosts": [
     {
       "name": "first_local",
       "weight": 3.0,
@@ -304,7 +304,7 @@
       "pattern": "\\b(?:cdc|who|paho|acip)\\b|elimination status|\\bexemptions?\\b|\\bbudget\\b|\\bfunding\\b"
     }
   ],
-  "noise": [
+  "penalties": [
     {
       "name": "opinion",
       "weight": -3.0,
@@ -444,5 +444,5 @@
     "ssrn.com",
     "arxiv.org"
   ],
-  "_paper_domains": "Journals and preprint servers. Their articles stay out of Signals; pick the ones you want for content/papers.md."
+  "_paper_domains": "Journals and preprint servers. Their articles stay out of the News section; add the ones you want to content/papers.md."
 }

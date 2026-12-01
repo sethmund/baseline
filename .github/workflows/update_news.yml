@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["config/news.json", "content/signals_overrides.json"]
+    paths: ["config/news.json", "content/news_overrides.json"]
 
 permissions:
   contents: write

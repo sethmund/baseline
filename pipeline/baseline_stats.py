@@ -9,7 +9,6 @@ are reported alongside.
 """
 from __future__ import annotations
 
-import math
 import statistics
 
 from .common import mmwr_weeks_in_year
@@ -129,9 +128,3 @@ def season(values: dict[Key, int | None], keys: list[Key], pos: dict[Key, int], 
             med.append(None)
     return {"this_year": this_year, "band_lo": lo, "band_hi": hi, "median": med}
 
-
-def log2_position(ratio: float | None) -> float | None:
-    """Helper for tests and the OG image: where a ratio falls on a log2 axis."""
-    if ratio is None or ratio <= 0:
-        return None
-    return math.log2(ratio)

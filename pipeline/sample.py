@@ -114,7 +114,7 @@ def sample_content(folder):
     write_json(folder / "emerging" / "events.json", cfg)
 
 
-def sample_signals(out_dir):
+def sample_news(out_dir):
     now = now_utc()
     kinds = [("official", "WHO Disease Outbreak News"), ("news", "CIDRAP"), ("official", "CDC Emergency Preparedness"),
              ("news", "CIDRAP"), ("official", "ECDC threats reports"), ("news", "CIDRAP")]
@@ -123,7 +123,7 @@ def sample_signals(out_dir):
          "domain": "example.org", "outlet": src, "tier": "agency" if kind == "official" else "national",
          "published_at": (now - dt.timedelta(days=i)).isoformat(), "pathogens": ["Sample disease"],
          "location": "Sample place", "score": 9 - i, "is_novel": i % 3 == 0, "related": i % 3,
-         "signals": [], "ref": "Sample reference point" if i % 2 == 0 else ""}
+         "score_reasons": [], "ref": "Sample reference point" if i % 2 == 0 else ""}
         for i, (kind, src) in enumerate(kinds)])
 
 
@@ -139,4 +139,4 @@ def run() -> None:
     content_dir = SAMPLE / "content"
     sample_content(content_dir)
     content.run(out_dir=out_dir, content_dir=content_dir)
-    sample_signals(out_dir)
+    sample_news(out_dir)

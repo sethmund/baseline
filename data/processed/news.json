@@ -14,13 +14,13 @@
     "score": 11.5,
     "is_novel": true,
     "related": 2,
-    "signals": [
+    "ref": "",
+    "base_score": 11.0,
+    "score_reasons": [
       "mortality",
       "milestone",
       "novel"
-    ],
-    "ref": "",
-    "base_score": 11.0
+    ]
   },
   {
     "id": "494365cb9add",
@@ -38,12 +38,12 @@
     "score": 9.25,
     "is_novel": true,
     "related": 1,
-    "signals": [
+    "ref": "",
+    "base_score": 9.0,
+    "score_reasons": [
       "policy",
       "novel"
-    ],
-    "ref": "",
-    "base_score": 9.0
+    ]
   },
   {
     "id": "0e74773ea5b0",
@@ -60,12 +60,12 @@
     "score": 8.5,
     "is_novel": false,
     "related": 0,
-    "signals": [
+    "ref": "",
+    "base_score": 8.5,
+    "score_reasons": [
       "mortality",
       "policy"
-    ],
-    "ref": "",
-    "base_score": 8.5
+    ]
   },
   {
     "id": "ee42aeaf5cae",
@@ -82,11 +82,11 @@
     "score": 8.5,
     "is_novel": false,
     "related": 42,
-    "signals": [
-      "mortality"
-    ],
     "ref": "",
-    "base_score": 6.5
+    "base_score": 6.5,
+    "score_reasons": [
+      "mortality"
+    ]
   },
   {
     "id": "1fc1a3165040",
@@ -103,12 +103,12 @@
     "score": 8.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
+    "ref": "",
+    "base_score": 8.0,
+    "score_reasons": [
       "policy",
       "novel"
-    ],
-    "ref": "",
-    "base_score": 8.0
+    ]
   },
   {
     "id": "c1bb4eb39200",
@@ -125,13 +125,13 @@
     "score": 8.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
+    "ref": "",
+    "base_score": 8.0,
+    "score_reasons": [
       "mortality",
       "research_coverage",
       "novel"
-    ],
-    "ref": "",
-    "base_score": 8.0
+    ]
   },
   {
     "id": "c259acd59a22",
@@ -148,12 +148,12 @@
     "score": 7.5,
     "is_novel": true,
     "related": 2,
-    "signals": [
+    "ref": "",
+    "base_score": 7.0,
+    "score_reasons": [
       "first_local",
       "novel"
-    ],
-    "ref": "",
-    "base_score": 7.0
+    ]
   },
   {
     "id": "d243e0e2a7eb",
@@ -170,13 +170,13 @@
     "score": 7.5,
     "is_novel": true,
     "related": 0,
-    "signals": [
+    "ref": "",
+    "base_score": 7.5,
+    "score_reasons": [
       "policy",
       "research_coverage",
       "novel"
-    ],
-    "ref": "",
-    "base_score": 7.5
+    ]
   },
   {
     "id": "11cf6a23e3f9",
@@ -193,12 +193,12 @@
     "score": 7.0,
     "is_novel": true,
     "related": 2,
-    "signals": [
+    "ref": "",
+    "base_score": 6.5,
+    "score_reasons": [
       "mortality",
       "novel"
-    ],
-    "ref": "",
-    "base_score": 6.5
+    ]
   },
   {
     "id": "53e9a41f5b6d",
@@ -216,11 +216,11 @@
     "score": 7.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 7.0
+    "base_score": 7.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "80c2f496f329",
@@ -237,11 +237,11 @@
     "score": 7.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 7.0
+    "base_score": 7.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "86117d8ff1c2",
@@ -258,12 +258,12 @@
     "score": 7.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
+    "ref": "",
+    "base_score": 7.0,
+    "score_reasons": [
       "first_local",
       "novel"
-    ],
-    "ref": "",
-    "base_score": 7.0
+    ]
   },
   {
     "id": "5f2ca08db2a6",
@@ -280,12 +280,12 @@
     "score": 6.5,
     "is_novel": true,
     "related": 0,
-    "signals": [
+    "ref": "",
+    "base_score": 6.5,
+    "score_reasons": [
       "mortality",
       "novel"
-    ],
-    "ref": "",
-    "base_score": 6.5
+    ]
   },
   {
     "id": "07f20fa0300f",
@@ -302,12 +302,12 @@
     "score": 6.5,
     "is_novel": true,
     "related": 0,
-    "signals": [
+    "ref": "",
+    "base_score": 6.5,
+    "score_reasons": [
       "mortality",
       "novel"
-    ],
-    "ref": "",
-    "base_score": 6.5
+    ]
   },
   {
     "id": "bc54c35d3bc8",
@@ -325,12 +325,12 @@
     "score": 6.5,
     "is_novel": true,
     "related": 0,
-    "signals": [
+    "ref": "",
+    "base_score": 6.5,
+    "score_reasons": [
       "mortality",
       "novel"
-    ],
-    "ref": "",
-    "base_score": 6.5
+    ]
   },
   {
     "id": "f7f58f63361d",
@@ -347,12 +347,12 @@
     "score": 6.5,
     "is_novel": true,
     "related": 0,
-    "signals": [
+    "ref": "",
+    "base_score": 6.5,
+    "score_reasons": [
       "mortality",
       "novel"
-    ],
-    "ref": "",
-    "base_score": 6.5
+    ]
   },
   {
     "id": "cfa9b0902034",
@@ -369,11 +369,11 @@
     "score": 6.25,
     "is_novel": true,
     "related": 3,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 5.5
+    "base_score": 5.5,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "0ea12c83c42f",
@@ -390,11 +390,11 @@
     "score": 6.25,
     "is_novel": true,
     "related": 3,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 5.5
+    "base_score": 5.5,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "3cf98c37b103",
@@ -411,11 +411,11 @@
     "score": 6.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 6.0
+    "base_score": 6.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "7678ad30fb7f",
@@ -432,11 +432,11 @@
     "score": 6.0,
     "is_novel": false,
     "related": 0,
-    "signals": [
-      "policy"
-    ],
     "ref": "",
-    "base_score": 6.0
+    "base_score": 6.0,
+    "score_reasons": [
+      "policy"
+    ]
   },
   {
     "id": "e9a839a61239",
@@ -453,11 +453,11 @@
     "score": 6.0,
     "is_novel": false,
     "related": 0,
-    "signals": [
-      "policy"
-    ],
     "ref": "",
-    "base_score": 6.0
+    "base_score": 6.0,
+    "score_reasons": [
+      "policy"
+    ]
   },
   {
     "id": "9bb17b0d64ad",
@@ -474,12 +474,12 @@
     "score": 5.75,
     "is_novel": true,
     "related": 1,
-    "signals": [
+    "ref": "",
+    "base_score": 5.5,
+    "score_reasons": [
       "milestone",
       "novel"
-    ],
-    "ref": "",
-    "base_score": 5.5
+    ]
   },
   {
     "id": "8414d8def435",
@@ -496,11 +496,11 @@
     "score": 5.75,
     "is_novel": true,
     "related": 1,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 5.5
+    "base_score": 5.5,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "0ab874b1be48",
@@ -517,11 +517,11 @@
     "score": 5.5,
     "is_novel": true,
     "related": 2,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 5.0
+    "base_score": 5.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "9f220b1cf9e3",
@@ -538,11 +538,11 @@
     "score": 5.5,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 5.5
+    "base_score": 5.5,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "dd49891d9b07",
@@ -559,12 +559,12 @@
     "score": 5.5,
     "is_novel": true,
     "related": 0,
-    "signals": [
+    "ref": "",
+    "base_score": 5.5,
+    "score_reasons": [
       "research_coverage",
       "novel"
-    ],
-    "ref": "",
-    "base_score": 5.5
+    ]
   },
   {
     "id": "1f32ea866bbf",
@@ -581,11 +581,11 @@
     "score": 5.25,
     "is_novel": true,
     "related": 1,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 5.0
+    "base_score": 5.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "0ea1f79240dc",
@@ -602,11 +602,11 @@
     "score": 5.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 5.0
+    "base_score": 5.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "aab118e8c12d",
@@ -623,11 +623,11 @@
     "score": 5.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 5.0
+    "base_score": 5.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "d495aa37b608",
@@ -644,11 +644,11 @@
     "score": 5.0,
     "is_novel": false,
     "related": 0,
-    "signals": [
-      "policy"
-    ],
     "ref": "",
-    "base_score": 5.0
+    "base_score": 5.0,
+    "score_reasons": [
+      "policy"
+    ]
   },
   {
     "id": "02dc4510ae43",
@@ -665,11 +665,11 @@
     "score": 5.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 5.0
+    "base_score": 5.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "df11a693ed77",
@@ -686,11 +686,11 @@
     "score": 4.75,
     "is_novel": true,
     "related": 3,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "64d173e78443",
@@ -707,11 +707,11 @@
     "score": 4.5,
     "is_novel": false,
     "related": 0,
-    "signals": [
-      "mortality"
-    ],
     "ref": "",
-    "base_score": 4.5
+    "base_score": 4.5,
+    "score_reasons": [
+      "mortality"
+    ]
   },
   {
     "id": "8192442fe686",
@@ -728,11 +728,11 @@
     "score": 4.5,
     "is_novel": false,
     "related": 0,
-    "signals": [
-      "mortality"
-    ],
     "ref": "",
-    "base_score": 4.5
+    "base_score": 4.5,
+    "score_reasons": [
+      "mortality"
+    ]
   },
   {
     "id": "d6272dcbcca9",
@@ -749,11 +749,11 @@
     "score": 4.5,
     "is_novel": false,
     "related": 0,
-    "signals": [
-      "clinical_amr"
-    ],
     "ref": "",
-    "base_score": 4.5
+    "base_score": 4.5,
+    "score_reasons": [
+      "clinical_amr"
+    ]
   },
   {
     "id": "a1a356744520",
@@ -770,11 +770,11 @@
     "score": 4.5,
     "is_novel": true,
     "related": 2,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "150bcb6a55dd",
@@ -791,11 +791,11 @@
     "score": 4.5,
     "is_novel": false,
     "related": 0,
-    "signals": [
-      "mortality"
-    ],
     "ref": "",
-    "base_score": 4.5
+    "base_score": 4.5,
+    "score_reasons": [
+      "mortality"
+    ]
   },
   {
     "id": "e057dc05fb56",
@@ -812,11 +812,11 @@
     "score": 4.5,
     "is_novel": true,
     "related": 2,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "90b685217e27",
@@ -833,11 +833,11 @@
     "score": 4.5,
     "is_novel": false,
     "related": 4,
-    "signals": [
-      "mortality"
-    ],
     "ref": "",
-    "base_score": 3.5
+    "base_score": 3.5,
+    "score_reasons": [
+      "mortality"
+    ]
   },
   {
     "id": "72bcc8d63bd0",
@@ -854,11 +854,11 @@
     "score": 4.5,
     "is_novel": false,
     "related": 0,
-    "signals": [
-      "mortality"
-    ],
     "ref": "",
-    "base_score": 4.5
+    "base_score": 4.5,
+    "score_reasons": [
+      "mortality"
+    ]
   },
   {
     "id": "1f2158d2c02a",
@@ -875,12 +875,12 @@
     "score": 4.5,
     "is_novel": false,
     "related": 0,
-    "signals": [
+    "ref": "",
+    "base_score": 4.5,
+    "score_reasons": [
       "policy",
       "research_coverage"
-    ],
-    "ref": "",
-    "base_score": 4.5
+    ]
   },
   {
     "id": "a3cfaaeaa882",
@@ -897,11 +897,11 @@
     "score": 4.25,
     "is_novel": true,
     "related": 1,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "217b4d6a42c6",
@@ -918,11 +918,11 @@
     "score": 4.25,
     "is_novel": true,
     "related": 1,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "e07965b8399c",
@@ -939,11 +939,11 @@
     "score": 4.25,
     "is_novel": true,
     "related": 1,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "2414557ee7a1",
@@ -960,11 +960,11 @@
     "score": 4.25,
     "is_novel": true,
     "related": 1,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "58861a78116d",
@@ -981,11 +981,11 @@
     "score": 4.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "fd7086aad07c",
@@ -1002,11 +1002,11 @@
     "score": 4.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "0fa5878b86b2",
@@ -1023,11 +1023,11 @@
     "score": 4.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "3155cb88741a",
@@ -1044,11 +1044,11 @@
     "score": 4.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "51eebff6cde6",
@@ -1065,11 +1065,11 @@
     "score": 4.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "adccc2ac1b32",
@@ -1086,9 +1086,9 @@
     "score": 4.0,
     "is_novel": false,
     "related": 0,
-    "signals": [],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": []
   },
   {
     "id": "0b1197ad22b5",
@@ -1105,11 +1105,11 @@
     "score": 4.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "56b84ed70ad5",
@@ -1126,11 +1126,11 @@
     "score": 4.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "4f5c82ef3bd1",
@@ -1147,11 +1147,11 @@
     "score": 4.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "fdd82ae85e20",
@@ -1168,11 +1168,11 @@
     "score": 4.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "295cf0491070",
@@ -1189,11 +1189,11 @@
     "score": 4.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "df12202e9796",
@@ -1210,11 +1210,11 @@
     "score": 4.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "9d7d125969fc",
@@ -1231,11 +1231,11 @@
     "score": 4.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "615242ddc9d2",
@@ -1252,11 +1252,11 @@
     "score": 4.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   },
   {
     "id": "c8a2fef0be97",
@@ -1273,10 +1273,10 @@
     "score": 4.0,
     "is_novel": true,
     "related": 0,
-    "signals": [
-      "novel"
-    ],
     "ref": "",
-    "base_score": 4.0
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
+    ]
   }
 ]

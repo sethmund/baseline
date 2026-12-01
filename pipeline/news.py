@@ -198,11 +198,11 @@ def score_item(item: dict, cfg: dict, compiled: dict) -> tuple[float, list[str]]
     hay = item["title"] + " " + item.get("text", "")
     score = cfg["tier_weights"][item["tier"]]
     hits = []
-    for s in compiled["signals"]:
+    for s in compiled["boosts"]:
         if s["rx"].search(hay):
             score += s["weight"]
             hits.append(s["name"])
-    for s in compiled["noise"]:
+    for s in compiled["penalties"]:
         if s["rx"].search(item["title"]):
             score += s["weight"]
             hits.append(s["name"])
@@ -240,8 +240,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     epi = compile_terms(cfg["epi_terms"])
     countries = compile_terms(cfg["locations"])
     paper_domains = {registered_domain(d) for d in cfg.get("paper_domains", [])}
-    compiled = {"signals": [{**s, "rx": re.compile(s["pattern"], re.I)} for s in cfg["signals"]],
-                "noise": [{**s, "rx": re.compile(s["pattern"], re.I)} for s in cfg["noise"]]}
+    compiled = {k: [{**s, "rx": re.compile(s["pattern"], re.I)} for s in cfg[k]] for k in ("boosts", "penalties")}
     window = now - dt.timedelta(days=cfg["window_days"])
     kept = {i["id"]: i for i in st["items"]
             if i["published_at"] >= window.isoformat() and registered_domain(i["domain"]) not in paper_domains}
@@ -286,7 +285,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
                 "domain": domain, "outlet": r.get("outlet") or domain, "tier": tier,
                 "published_at": r["published"].astimezone(dt.timezone.utc).replace(microsecond=0).isoformat(),
                 "pathogens": pathogens, "location": location, "score": 0.0, "is_novel": False,
-                "related": 0, "signals": [], "ref": ov.get("ref", "")}
+                "related": 0, "score_reasons": [], "ref": ov.get("ref", "")}
         score, hits = score_item({**item, "text": r.get("text", "")}, cfg, compiled)
 
         # novelty and the 48-hour (pathogen, location) clustering, both measured back from this item's own time
@@ -306,7 +305,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             hits.append("milestone")
         if ov.get("pin"):
             score += 100
-        item["score"], item["is_novel"], item["signals"] = round(score, 2), novel, hits
+        item["score"], item["is_novel"], item["score_reasons"] = round(score, 2), novel, hits
         item["base_score"] = item["score"]
 
         if prev and prev["last_seen"] >= cluster_cut and prev.get("item_id") in kept:
@@ -322,7 +321,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
                 item["is_novel"] = True
                 item["score"] = round(item["score"] + 3.0, 2)
                 item["base_score"] = item["score"]
-                item["signals"].append("novel")
+                item["score_reasons"].append("novel")
         if pair_key:
             st["pairs"][pair_key] = {"last_seen": item["published_at"], "item_id": item["id"], "tier": tier,
                                      "max_number": max(number, prev.get("max_number", 0) if prev else 0)}
@@ -345,7 +344,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
 
 def run(fetch=http_get, out_dir: Path = PROCESSED, state_path: Path = STATE) -> list[dict]:
     cfg = load_json(CONFIG / "news.json")
-    ov_path = CONTENT / "signals_overrides.json"
+    ov_path = CONTENT / "news_overrides.json"
     overrides = load_json(ov_path).get("overrides", {}) if ov_path.exists() else {}
     now = now_utc()
     raw, errors = fetch_all(cfg, fetch)
