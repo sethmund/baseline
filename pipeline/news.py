@@ -1,0 +1,343 @@
+"""Infectious disease news: three-tier ingestion, dedup, 48-hour story clustering, ranking.
+
+Tier 1  direct RSS from agencies, journals and specialty outlets (plus site-scoped
+        Google News for those without a usable feed)
+Tier 2  wire and national health desks via site-scoped Google News, kept only when
+        a headline or summary names a pathogen or epi term
+Tier 3  keyword-first Google News and GDELT queries that can surface any outlet
+
+Every feed is fetched independently; a dead feed is logged and skipped.
+Only headline, link, outlet and date are published; article text is used for
+matching and scoring, then discarded.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import hashlib
+import json
+import logging
+import re
+import time
+import urllib.parse
+from pathlib import Path
+
+from .common import AREA_NAMES, CONFIG, CONTENT, DATA, PROCESSED, http_get, is_safe_url, load_json, now_utc, write_json
+from .feeds import parse_date, parse_feed, parse_who_don, strip_html
+
+log = logging.getLogger(__name__)
+STATE = DATA / "state" / "news_state.json"
+TRACKING = re.compile(r"^(utm_|fbclid$|gclid$|mc_|ocid$|cmpid$|smid$|ref$|ref_src$|src$|cid$|_ga$|guccounter$|taid$|ito$)")
+NUMBER = re.compile(r"(?<![\w.])(\d{1,3}(?:,\d{3})+|\d+)(?![\w.]|%)")
+COUNTY = re.compile(r"\b([A-Z][a-z]+(?: [A-Z][a-z]+)?) County\b")
+STATES = sorted((n for c, n in AREA_NAMES.items() if c not in ("US", "NYC")), key=len, reverse=True)
+
+
+# --- URLs and domains ------------------------------------------------------------
+
+def canonical_url(url: str) -> str:
+    """Lowercase host, no www, no fragment, no tracking parameters, no trailing slash."""
+    p = urllib.parse.urlsplit(url.strip())
+    host = p.netloc.lower().removeprefix("www.").removeprefix("m.")
+    query = [(k, v) for k, v in urllib.parse.parse_qsl(p.query, keep_blank_values=True) if not TRACKING.match(k.lower())]
+    path = re.sub(r"/+$", "", p.path) or "/"
+    return urllib.parse.urlunsplit(("https" if p.scheme in ("http", "https") else p.scheme, host, path,
+                                    urllib.parse.urlencode(sorted(query)), ""))
+
+
+def registered_domain(host_or_url: str) -> str:
+    host = urllib.parse.urlsplit(host_or_url).netloc if "://" in host_or_url else host_or_url
+    host = host.lower().removeprefix("www.").split(":")[0]
+    parts = host.split(".")
+    if len(parts) >= 3 and parts[-2] in ("co", "com", "org", "gov", "ac") and len(parts[-1]) == 2:
+        return ".".join(parts[-3:])
+    return ".".join(parts[-2:]) if len(parts) >= 2 else host
+
+
+def tier_of(domain: str, cfg: dict) -> str:
+    for tier in ("agency", "trade", "wire", "national"):
+        for d in cfg["domains"][tier]:
+            if domain == d or domain.endswith("." + d) or registered_domain(d) == domain:
+                return tier
+    return "local"
+
+
+# --- matching ----------------------------------------------------------------------
+
+def compile_terms(terms) -> list[tuple[re.Pattern, str]]:
+    items = terms.items() if isinstance(terms, dict) else ((t, t) for t in terms)
+    return [(re.compile(rf"(?<![\w-]){re.escape(k)}(?![\w-])", re.I), v) for k, v in
+            sorted(items, key=lambda kv: -len(kv[0]))]
+
+
+def find_pathogens(text: str, pats) -> list[str]:
+    seen = []
+    for rx, name in pats:
+        if rx.search(text) and name not in seen:
+            seen.append(name)
+    return seen
+
+
+def find_location(title: str, countries) -> str:
+    for s in STATES:
+        if re.search(rf"\b{re.escape(s)}\b", title):
+            return s
+    for rx, name in countries:
+        if rx.search(title):
+            return {"DRC": "Congo", "UK": "United Kingdom", "NYC": "New York City"}.get(name, name)
+    m = COUNTY.search(title)
+    return f"{m.group(1)} County" if m else ""
+
+
+def headline_number(title: str) -> int:
+    best = 0
+    for m in NUMBER.finditer(title):
+        n = int(m.group(1).replace(",", ""))
+        if 1900 <= n <= 2100 and "," not in m.group(1):  # a year, not a count
+            continue
+        best = max(best, n)
+    return best
+
+
+# --- fetching -------------------------------------------------------------------------
+
+def google_news_items(data: bytes) -> list[dict]:
+    """Google News RSS: the real outlet is in <source url=...>; the title ends with ' - Outlet'."""
+    try:
+        from defusedxml import ElementTree as ET  # type: ignore
+    except ImportError:  # pragma: no cover
+        import xml.etree.ElementTree as ET  # noqa: S405
+    root = ET.fromstring(data)
+    out = []
+    for it in root.iter("item"):
+        src = it.find("source")
+        outlet = (src.text or "").strip() if src is not None else ""
+        src_url = src.get("url", "") if src is not None else ""
+        title = strip_html(it.findtext("title", ""))
+        if outlet and title.endswith(" - " + outlet):
+            title = title[: -len(outlet) - 3]
+        out.append({"title": title, "link": (it.findtext("link", "") or "").strip(), "outlet": outlet,
+                    "domain": registered_domain(src_url) if src_url else "",
+                    "published": parse_date(it.findtext("pubDate")), "text": strip_html(it.findtext("description", ""))})
+    return out
+
+
+def gdelt_items(data: bytes) -> list[dict]:
+    obj = json.loads(data or b"{}")
+    out = []
+    for a in obj.get("articles", []):
+        seen = a.get("seendate", "")
+        try:
+            published = dt.datetime.strptime(seen, "%Y%m%dT%H%M%SZ").replace(tzinfo=dt.timezone.utc)
+        except ValueError:
+            published = None
+        url = a.get("url", "")
+        out.append({"title": strip_html(a.get("title", "")), "link": url, "outlet": a.get("domain", ""),
+                    "domain": registered_domain(a.get("domain", "") or url), "published": published, "text": ""})
+    return out
+
+
+def site_query(domains: list[str], terms: str) -> str:
+    return "(" + " OR ".join(f"site:{d}" for d in domains) + ") " + terms + " when:7d"
+
+
+def build_requests(cfg: dict) -> list[dict]:
+    reqs = []
+    for f in cfg["tier1_direct"]:
+        reqs.append({"id": f["id"], "url": f["url"], "kind": f.get("type", "rss"), "tier_hint": 1, "domain": f["domain"]})
+    gn = cfg["google_news"]
+    for i, group in enumerate(cfg["tier1_site_groups"]):
+        q = site_query(group, cfg["tier1_topic_query"])
+        reqs.append({"id": f"t1_sites_{i}", "url": gn + urllib.parse.quote(q), "kind": "gnews", "tier_hint": 1})
+    for i, group in enumerate(cfg["tier2_site_groups"]):
+        for j, chunk in enumerate(cfg["tier3_pathogen_chunks"]):
+            q = site_query(group, "(" + " OR ".join(chunk) + ")")
+            reqs.append({"id": f"t2_{i}_{j}", "url": gn + urllib.parse.quote(q), "kind": "gnews", "tier_hint": 2})
+    for j, chunk in enumerate(cfg["tier3_pathogen_chunks"]):
+        q = "(" + " OR ".join(chunk) + ") " + cfg["tier3_triggers"] + " when:2d"
+        reqs.append({"id": f"t3_gnews_{j}", "url": gn + urllib.parse.quote(q), "kind": "gnews", "tier_hint": 3})
+        if cfg.get("gdelt", {}).get("enabled"):
+            gq = "(" + " OR ".join(chunk) + ") sourcelang:english"
+            reqs.append({"id": f"t3_gdelt_{j}", "url": cfg["gdelt"]["url"] + urllib.parse.quote(gq), "kind": "gdelt",
+                         "tier_hint": 3})
+    return reqs
+
+
+def fetch_all(cfg: dict, fetch=http_get, pause: float = 1.0) -> tuple[list[dict], list[dict]]:
+    items, errors = [], []
+    for r in build_requests(cfg):
+        try:
+            data = fetch(r["url"])
+            if r["kind"] == "gnews":
+                got = google_news_items(data)
+            elif r["kind"] == "gdelt":
+                got = gdelt_items(data)
+            elif r["kind"] == "who_don":
+                got = [{**x, "outlet": "WHO", "domain": r["domain"]} for x in parse_who_don(data)]
+            else:
+                got = [{**x, "outlet": "", "domain": r["domain"]} for x in parse_feed(data)]
+        except Exception as exc:  # one dead feed never stops the run
+            log.warning("feed %s failed: %s", r["id"], str(exc)[:200])
+            errors.append({"feed": r["id"], "error": str(exc)[:200]})
+            continue
+        for g in got:
+            g["feed"], g["tier_hint"] = r["id"], r["tier_hint"]
+        items.extend(got)
+        if pause and r["kind"] in ("gnews", "gdelt"):
+            time.sleep(pause)
+    return items, errors
+
+
+# --- scoring --------------------------------------------------------------------------
+
+def score_item(item: dict, cfg: dict, compiled: dict) -> tuple[float, list[str]]:
+    hay = item["title"] + " " + item.get("text", "")
+    score = cfg["tier_weights"][item["tier"]]
+    hits = []
+    for s in compiled["signals"]:
+        if s["rx"].search(hay):
+            score += s["weight"]
+            hits.append(s["name"])
+    for s in compiled["noise"]:
+        if s["rx"].search(item["title"]):
+            score += s["weight"]
+            hits.append(s["name"])
+    if item["domain"] in cfg["press_wire_domains"] and not re.search(cfg["press_wire_exempt"], hay, re.I):
+        score += cfg["press_wire_penalty"]
+        hits.append("press_wire")
+    return score, hits
+
+
+# --- state ------------------------------------------------------------------------------
+
+def load_state(path: Path = STATE) -> dict:
+    if path.exists():
+        try:
+            st = load_json(path)
+            st.setdefault("urls", {}), st.setdefault("pairs", {}), st.setdefault("pathogens", {}), st.setdefault("items", [])
+            return st
+        except (OSError, ValueError):
+            log.warning("state file unreadable; starting fresh")
+    return {"urls": {}, "pairs": {}, "pathogens": {}, "items": []}
+
+
+def prune_state(st: dict, now: dt.datetime, keep_days: int) -> None:
+    cutoff = (now - dt.timedelta(days=keep_days)).isoformat()
+    st["urls"] = {k: v for k, v in st["urls"].items() if v >= cutoff}
+    st["pairs"] = {k: v for k, v in st["pairs"].items() if v["last_seen"] >= cutoff}
+    st["pathogens"] = {k: v for k, v in st["pathogens"].items() if v >= cutoff}
+
+
+# --- main pipeline -------------------------------------------------------------------------
+
+def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: dict | None = None) -> list[dict]:
+    overrides = overrides or {}
+    pats = compile_terms(cfg["pathogens"])
+    epi = compile_terms(cfg["epi_terms"])
+    countries = compile_terms(cfg["locations"])
+    compiled = {"signals": [{**s, "rx": re.compile(s["pattern"], re.I)} for s in cfg["signals"]],
+                "noise": [{**s, "rx": re.compile(s["pattern"], re.I)} for s in cfg["noise"]]}
+    window = now - dt.timedelta(days=cfg["window_days"])
+    cluster_cut = (now - dt.timedelta(hours=cfg["cluster_hours"])).isoformat()
+    novelty_cut = (now - dt.timedelta(days=cfg["novelty_days"])).isoformat()
+    kept = {i["id"]: i for i in st["items"] if i["published_at"] >= window.isoformat()}
+    seen_titles = {re.sub(r"\W+", " ", i["title"].lower()).strip() + "|" + i["domain"] for i in kept.values()}
+
+    # oldest first, so the first report of a story claims it; a bigger number or a more authoritative source can replace it
+    raw = sorted((r for r in raw if r.get("published")), key=lambda r: r["published"])
+    for r in raw:
+        if r["published"] < window or not r.get("title") or not is_safe_url(r.get("link", "")):
+            continue
+        if r["published"] > now + dt.timedelta(hours=6):
+            r["published"] = now
+        canon = canonical_url(r["link"])
+        ov = overrides.get(r["link"]) or overrides.get(canon) or {}
+        if canon in st["urls"] or ov.get("hide"):
+            continue
+        domain = r.get("domain") or registered_domain(canon)
+        title_key = re.sub(r"\W+", " ", r["title"].lower()).strip() + "|" + domain
+        st["urls"][canon] = now.isoformat()
+        if title_key in seen_titles:
+            continue
+        hay = r["title"] + " " + r.get("text", "")
+        pathogens = find_pathogens(hay, pats)
+        tier = tier_of(domain, cfg)
+        epi_hit = bool(find_pathogens(hay, epi))
+        needs_pathogen = tier in ("wire", "national", "local") or domain in cfg["require_match_domains"]
+        if needs_pathogen and not pathogens:
+            continue
+        if not pathogens and not epi_hit:   # even agency feeds carry non-ID news
+            continue
+        if tier == "local" and not epi_hit:
+            continue
+        location = find_location(r["title"], countries)
+        number = headline_number(r["title"])
+        item = {"id": hashlib.sha1(canon.encode()).hexdigest()[:12], "title": r["title"], "url": r["link"],
+                "domain": domain, "outlet": r.get("outlet") or domain, "tier": tier,
+                "published_at": r["published"].astimezone(dt.timezone.utc).replace(microsecond=0).isoformat(),
+                "pathogens": pathogens, "location": location, "score": 0.0, "is_novel": False,
+                "related": 0, "signals": [], "ref": ov.get("ref", "")}
+        score, hits = score_item({**item, "text": r.get("text", "")}, cfg, compiled)
+
+        # novelty and the 48-hour (pathogen, location) clustering
+        primary = pathogens[0] if pathogens else ""
+        pair_key = f"{primary}|{location}" if primary and location else ""
+        novel = bool(primary) and st["pathogens"].get(primary, "") < novelty_cut
+        prev = st["pairs"].get(pair_key) if pair_key else None
+        if pair_key and (not prev or prev["last_seen"] < novelty_cut):
+            novel = True
+        if novel:
+            score += 3.0
+            hits.append("novel")
+        if prev and number > prev.get("max_number", 0) and prev.get("max_number", 0) > 0:
+            score += 1.5
+            hits.append("milestone")
+        if ov.get("pin"):
+            score += 100
+        item["score"], item["is_novel"], item["signals"] = round(score, 2), novel, hits
+
+        if prev and prev["last_seen"] >= cluster_cut and prev.get("item_id") in kept:
+            bigger = number > prev.get("max_number", 0)
+            better = cfg["tier_rank"][tier] > cfg["tier_rank"].get(prev.get("tier", "local"), 1)
+            if not (bigger or better):
+                kept[prev["item_id"]]["related"] += 1
+                prev["last_seen"] = item["published_at"]
+                continue
+            replaced = kept.pop(prev["item_id"])
+            item["related"] = replaced["related"] + 1
+            if replaced["is_novel"] and not item["is_novel"]:   # the story is still new; it just has a better source now
+                item["is_novel"] = True
+                item["score"] = round(item["score"] + 3.0, 2)
+                item["signals"].append("novel")
+        if pair_key:
+            st["pairs"][pair_key] = {"last_seen": item["published_at"], "item_id": item["id"], "tier": tier,
+                                     "max_number": max(number, prev.get("max_number", 0) if prev else 0)}
+        if primary:
+            st["pathogens"][primary] = max(st["pathogens"].get(primary, ""), item["published_at"])
+        if item["score"] < cfg["min_score"] and not ov.get("pin"):
+            continue
+        kept[item["id"]] = item
+        seen_titles.add(title_key)
+
+    ranked = sorted(kept.values(), key=lambda i: (i["score"], i["published_at"]), reverse=True)[: cfg["max_items"]]
+    st["items"] = ranked
+    prune_state(st, now, cfg["novelty_days"] + 1)
+    return ranked
+
+
+def run(fetch=http_get, out_dir: Path = PROCESSED, state_path: Path = STATE) -> list[dict]:
+    cfg = load_json(CONFIG / "news.json")
+    ov_path = CONTENT / "signals_overrides.json"
+    overrides = load_json(ov_path).get("overrides", {}) if ov_path.exists() else {}
+    now = now_utc()
+    raw, errors = fetch_all(cfg, fetch)
+    st = load_state(state_path)
+    items = process(raw, cfg, st, now, overrides)
+    out_path = out_dir / "news.json"
+    previous = load_json(out_path) if out_path.exists() else None
+    changed = previous != json.loads(json.dumps(items))
+    if changed:
+        write_json(out_path, items)
+        write_json(state_path, st, compact=True)
+    log.info("news: %d items from %d fetched (%d feed errors)%s", len(items), len(raw), len(errors),
+             "" if changed else "; no change")
+    return items

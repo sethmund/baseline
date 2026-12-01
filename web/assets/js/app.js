@@ -341,20 +341,27 @@
     if (summary) $("watch-dek").textContent = "Cases reported so far in " + summary.current.year + " vs. the same point in " + prevYear + ".";
   }
 
-  // ---- signals ---------------------------------------------------------------
+  // ---- signals (data/news.json, ranked by the news pipeline) -------------------------
+  const TIER_LABEL = { agency: "Official", trade: "Specialty", wire: "Wire", national: "National", local: "Local" };
+  const TIER_GROUP = { agency: "official", trade: "trade", wire: "news", national: "news", local: "news" };
+  const SIGNALS_SHOWN = 12;
+
   function renderSignals(data, kind) {
     const box = $("signals-list");
     clear(box);
-    const items = ((data && data.items) || []).filter((s) => kind === "all" || s.kind === kind);
+    const items = (Array.isArray(data) ? data : []).filter((s) => kind === "all" || TIER_GROUP[s.tier] === kind)
+      .slice(0, SIGNALS_SHOWN);
     if (!items.length) { box.appendChild(empty("No signals right now.")); return; }
     for (const s of items) {
-      box.appendChild(external(s.link, { class: "item" },
+      const meta = [s.pathogens.join(", "), s.location, fmtDate(s.published_at)].filter(Boolean).join(" · ");
+      box.appendChild(external(s.url, { class: "item" },
         el("span", { class: "item-meta" },
-          el("span", { class: "tag tag-" + (s.kind === "official" ? "official" : "news"), text: s.kind }),
-          el("span", { text: [s.disease, fmtDate(s.published)].filter(Boolean).join(" · ") })),
+          el("span", { class: "tag tag-" + (s.tier === "agency" ? "official" : "news"), text: TIER_LABEL[s.tier] || s.tier }),
+          s.is_novel ? el("span", { class: "tag tag-new", text: "New" }) : null,
+          el("span", { text: meta })),
         el("span", { class: "item-title", text: s.title }),
         s.ref ? el("span", { class: "item-ref", text: s.ref }) : null,
-        el("span", { class: "item-src", text: s.source + (s.similar ? " · +" + s.similar + " similar" : "") })));
+        el("span", { class: "item-src", text: (s.outlet || s.domain) + (s.related ? " · +" + s.related + " related" : "") })));
     }
   }
 
@@ -416,7 +423,7 @@
   // ---- boot --------------------------------------------------------------------
   async function main() {
     const [site, base, note, emerging, signals, papers] = await Promise.all(
-      ["site.json", "baseline.json", "note.json", "emerging.json", "signals.json", "papers.json"].map(load));
+      ["site.json", "baseline.json", "note.json", "emerging.json", "news.json", "papers.json"].map(load));
     renderSite(site);
     renderNote(note);
     renderEmerging(emerging);

@@ -1,6 +1,6 @@
 PY ?= python3
 
-.PHONY: help setup fonts data signals content site sample serve test all
+.PHONY: help setup fonts data news content site sample serve test all
 
 help:
 	@echo "make setup    install Python packages"
@@ -19,11 +19,12 @@ fonts:
 
 data:
 	$(PY) -m pipeline baseline
-	$(PY) -m pipeline signals
+	$(PY) -m pipeline resp
+	$(PY) -m pipeline news
 	$(PY) -m pipeline content
 
-signals:
-	$(PY) -m pipeline signals
+news:
+	$(PY) -m pipeline news
 
 content:
 	$(PY) -m pipeline content

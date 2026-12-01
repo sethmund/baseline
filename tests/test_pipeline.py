@@ -5,7 +5,7 @@ import re
 import pytest
 
 from pipeline import baseline_stats as bs
-from pipeline import build_site, content, nndss, sample, signals
+from pipeline import build_site, content, feeds, news, nndss, sample
 from pipeline.common import (CONFIG, area_code, is_safe_url, load_json, mmwr_week_end, mmwr_week_of,
                              mmwr_weeks_in_year)
 
@@ -118,7 +118,7 @@ def test_full_compute_on_synthetic_rows():
     assert {w["id"] for w in watch} >= {"ebola", "zika", "chikungunya", "dengue"}
 
 
-# --- signals ---------------------------------------------------------------------
+# --- feeds and news --------------------------------------------------------------
 
 RSS = b"""<?xml version="1.0"?><rss version="2.0"><channel>
 <item><title>Measles outbreak grows in Texas county</title><link>https://example.org/a</link>
@@ -130,12 +130,33 @@ ATOM = b"""<?xml version="1.0"?><feed xmlns="http://www.w3.org/2005/Atom">
 <entry><title>Texas measles outbreak grows</title><link rel="alternate" href="https://example.org/b"/>
 <updated>2026-11-30T12:00:00Z</updated><summary>more cases</summary></entry></feed>"""
 
+GNEWS = b"""<?xml version="1.0"?><rss version="2.0"><channel>
+<item><title>Texas measles cases climb to 120 - Reuters</title><link>https://news.google.com/rss/articles/A1</link>
+<pubDate>Mon, 30 Nov 2026 14:00:00 GMT</pubDate><source url="https://www.reuters.com">Reuters</source></item>
+<item><title>Texas measles outbreak: 95 cases - KXAN</title><link>https://news.google.com/rss/articles/A2</link>
+<pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate><source url="https://www.kxan.com">KXAN</source></item>
+<item><title>Texas measles outbreak reaches 90 cases - KVUE</title><link>https://news.google.com/rss/articles/A3</link>
+<pubDate>Mon, 30 Nov 2026 13:00:00 GMT</pubDate><source url="https://www.kvue.com">KVUE</source></item>
+<item><title>Opinion: what you need to know about measles - CNN</title><link>https://news.google.com/rss/articles/A4</link>
+<pubDate>Mon, 30 Nov 2026 13:30:00 GMT</pubDate><source url="https://www.cnn.com">CNN</source></item>
+<item><title>Stock market rallies - AP News</title><link>https://news.google.com/rss/articles/A5</link>
+<pubDate>Mon, 30 Nov 2026 13:30:00 GMT</pubDate><source url="https://apnews.com">AP News</source></item>
+</channel></rss>"""
+
+NOW = dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc)
+
 
 def test_parse_rss_and_atom():
-    r = signals.parse_feed(RSS)
+    r = feeds.parse_feed(RSS)
     assert r[0]["title"].startswith("Measles") and r[0]["text"] == "12 new cases confirmed"
-    a = signals.parse_feed(ATOM)
+    a = feeds.parse_feed(ATOM)
     assert a[0]["link"] == "https://example.org/b" and a[0]["published"].year == 2026
+
+
+def test_google_news_outlet_and_title():
+    items = news.google_news_items(GNEWS)
+    assert items[0]["title"] == "Texas measles cases climb to 120"
+    assert items[0]["domain"] == "reuters.com" and items[1]["domain"] == "kxan.com"
 
 
 def test_unsafe_links_rejected():
@@ -144,22 +165,66 @@ def test_unsafe_links_rejected():
     assert is_safe_url("https://example.org/x")
 
 
-def test_signals_run_dedupes_and_filters(monkeypatch, tmp_path):
-    monkeypatch.setattr(signals, "PROCESSED", tmp_path)
-    monkeypatch.setattr(signals, "now_utc", lambda: dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc))
-    feeds = {"rss": RSS, "atom": ATOM}
+def test_canonical_url_strips_tracking():
+    a = news.canonical_url("https://www.Example.org/story/?utm_source=x&id=5&fbclid=abc#top")
+    assert a == "https://example.org/story?id=5"
+    assert news.canonical_url("http://m.example.org/story/") == "https://example.org/story"
+
+
+def test_headline_numbers_and_locations():
+    assert news.headline_number("Measles cases hit 1,204 in 2026") == 1204
+    assert news.headline_number("H5N1 in 2026") == 0
+    countries = news.compile_terms(load_json(CONFIG / "news.json")["locations"])
+    assert news.find_location("Ebola spreads in DRC", countries) == "Congo"
+    assert news.find_location("West Nile in Maricopa County", countries) == "Maricopa County"
+    assert news.find_location("New cases in Indiana", countries) == "Indiana"
+
+
+def run_news(tmp_path, monkeypatch, payloads, state=None):
+    cfg = load_json(CONFIG / "news.json")
+    cfg["gdelt"]["enabled"] = False
 
     def fake_fetch(url):
-        return feeds["atom" if "atom" in url else "rss"]
+        if "diseaseoutbreaknews" in url:
+            return b'{"value": []}'
+        return payloads.get("gnews", b"<rss><channel></channel></rss>") if "news.google.com" in url else b"<rss><channel></channel></rss>"
+    raw, errors = news.fetch_all(cfg, fake_fetch, pause=0)
+    st = state if state is not None else news.load_state(tmp_path / "state.json")
+    return news.process(raw, cfg, st, NOW), st
 
-    cfg = load_json(CONFIG / "signals.json")
-    cfg["feeds"] = [{"id": "a", "name": "Official", "type": "rss", "kind": "official", "weight": 3, "url": "https://x/rss"},
-                    {"id": "b", "name": "News", "type": "rss", "kind": "news", "weight": 1, "url": "https://x/atom"}]
-    monkeypatch.setattr(signals, "load_json", lambda p: cfg if p.name == "signals.json" else {"overrides": {}})
-    out = signals.run(fetch=fake_fetch)
-    assert len(out["items"]) == 1, out
-    item = out["items"][0]
-    assert item["source"] == "Official" and item["similar"] == 1 and item["disease"] == "Measles"
+
+def test_news_clusters_by_pathogen_and_place(tmp_path, monkeypatch):
+    items, st = run_news(tmp_path, monkeypatch, {"gnews": GNEWS})
+    titles = [i["title"] for i in items]
+    # Reuters (wire, higher number) beats the local stories about the same Texas measles outbreak
+    assert "Texas measles cases climb to 120" in titles
+    assert not any("KXAN" in i["outlet"] or "KVUE" in i["outlet"] for i in items)
+    reuters = next(i for i in items if i["domain"] == "reuters.com")
+    assert reuters["related"] == 2 and reuters["is_novel"] and reuters["pathogens"] == ["Measles"]
+    assert "Stock market rallies" not in titles                   # no pathogen, dropped
+    opinion = next((i for i in items if i["title"].startswith("Opinion")), None)
+    assert opinion is None or opinion["score"] < reuters["score"]
+    for key in ("id", "title", "url", "domain", "tier", "published_at", "pathogens", "score", "is_novel"):
+        assert key in reuters
+
+
+def test_news_second_run_skips_seen_urls(tmp_path, monkeypatch):
+    items, st = run_news(tmp_path, monkeypatch, {"gnews": GNEWS})
+    again, _ = run_news(tmp_path, monkeypatch, {"gnews": GNEWS}, state=st)
+    assert [i["id"] for i in again] == [i["id"] for i in items]   # nothing duplicated
+    assert not any(i["is_novel"] and i["id"] not in {x["id"] for x in items} for i in again)
+
+
+def test_dead_feed_does_not_stop_run():
+    cfg = load_json(CONFIG / "news.json")
+    cfg["gdelt"]["enabled"] = False
+
+    def flaky(url):
+        if "cidrap" in url:
+            raise OSError("down")
+        return b'{"value": []}' if "diseaseoutbreaknews" in url else b"<rss><channel></channel></rss>"
+    raw, errors = news.fetch_all(cfg, flaky, pause=0)
+    assert [e["feed"] for e in errors] == ["cidrap"]
 
 
 # --- content ------------------------------------------------------------------------
@@ -204,6 +269,7 @@ def test_sample_site_build_is_locked_down(tmp_path, monkeypatch):
         assert not re.search(r"<script(?![^>]*\bsrc=)[^>]*>", html), page
         assert "style=" not in html, page
     assert json.loads((out / "data" / "baseline.json").read_text())["sample"] is True
+    assert isinstance(json.loads((out / "data" / "news.json").read_text()), list)
     assert list((out / "og").glob("*.png"))
     assert not (out / "CNAME").exists()
 

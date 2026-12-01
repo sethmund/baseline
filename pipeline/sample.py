@@ -116,11 +116,13 @@ def sample_signals(out_dir):
     now = now_utc()
     kinds = [("official", "WHO Disease Outbreak News"), ("news", "CIDRAP"), ("official", "CDC Emergency Preparedness"),
              ("news", "CIDRAP"), ("official", "ECDC threats reports"), ("news", "CIDRAP")]
-    write_json(out_dir / "signals.json", {"generated": now.isoformat(), "errors": [], "items": [
-        {"title": f"Sample headline {i + 1} about an outbreak", "link": "https://example.org/",
-         "published": (now - dt.timedelta(days=i)).isoformat(), "source": src, "kind": kind,
-         "disease": "Sample disease", "score": 5, "ref": "Sample reference point" if i % 2 == 0 else "", "similar": i % 3}
-        for i, (kind, src) in enumerate(kinds)]})
+    write_json(out_dir / "news.json", [
+        {"id": f"sample{i}", "title": f"Sample headline {i + 1} about an outbreak", "url": "https://example.org/",
+         "domain": "example.org", "outlet": src, "tier": "agency" if kind == "official" else "national",
+         "published_at": (now - dt.timedelta(days=i)).isoformat(), "pathogens": ["Sample disease"],
+         "location": "Sample place", "score": 9 - i, "is_novel": i % 3 == 0, "related": i % 3,
+         "signals": [], "ref": "Sample reference point" if i % 2 == 0 else ""}
+        for i, (kind, src) in enumerate(kinds)])
 
 
 def run() -> None:

@@ -5,7 +5,7 @@ name: Deploy site
 
 on:
   workflow_run:
-    workflows: ["Update data"]
+    workflows: ["Update data", "Update news"]
     types: [completed]
   push:
     branches: [main]

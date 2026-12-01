@@ -1,0 +1,104 @@
+{
+  "window_days": 7,
+  "max_items": 60,
+  "cluster_hours": 48,
+  "novelty_days": 14,
+  "min_score": 2.0,
+  "google_news": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=",
+  "gdelt": {"enabled": true, "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist&format=json&maxrecords=75&sort=datedesc&timespan=2d&query="},
+
+  "tier_weights": {"agency": 4.0, "trade": 3.0, "wire": 2.5, "national": 2.0, "local": 1.0},
+  "tier_rank":    {"agency": 5, "trade": 4, "wire": 3, "national": 2, "local": 1},
+
+  "domains": {
+    "agency": ["cdc.gov", "who.int", "paho.org", "ecdc.europa.eu", "eurosurveillance.org", "weekly.chinacdc.cn",
+               "cidrap.umn.edu", "thelancet.com", "nature.com", "science.org", "jamanetwork.com",
+               "evidence.nejm.org", "nejm.org", "medrxiv.org", "fda.gov", "usda.gov"],
+    "trade": ["statnews.com", "healio.com", "medscape.com", "foodsafetynews.com", "vax-before-travel.com",
+              "news-medical.net", "biospace.com", "kffhealthnews.org", "fiercebiotech.com", "fiercepharma.com"],
+    "wire": ["reuters.com", "apnews.com"],
+    "national": ["nbcnews.com", "nytimes.com", "theguardian.com", "abcnews.go.com", "abcnews.com", "bbc.com",
+                 "bbc.co.uk", "cbsnews.com", "npr.org", "cnn.com", "thehill.com", "politico.com", "pbs.org",
+                 "washingtonpost.com", "usatoday.com"]
+  },
+  "require_match_domains": ["nature.com", "science.org", "jamanetwork.com", "medrxiv.org", "news-medical.net",
+                            "biospace.com", "medscape.com", "healio.com", "fiercebiotech.com", "fiercepharma.com",
+                            "kffhealthnews.org", "thelancet.com"],
+
+  "tier1_direct": [
+    {"id": "cidrap", "url": "https://www.cidrap.umn.edu/news/all/rss", "domain": "cidrap.umn.edu"},
+    {"id": "who_news", "url": "https://www.who.int/rss-feeds/news-english.xml", "domain": "who.int"},
+    {"id": "who_don", "url": "https://www.who.int/api/news/diseaseoutbreaknews?$orderby=PublicationDateAndTime%20desc&$top=25", "domain": "who.int", "type": "who_don"},
+    {"id": "cdc_emergency", "url": "https://www2c.cdc.gov/podcasts/createrss.asp?c=19&t=r", "domain": "cdc.gov"},
+    {"id": "ecdc_threats", "url": "https://www.ecdc.europa.eu/en/taxonomy/term/1505/feed", "domain": "ecdc.europa.eu"},
+    {"id": "ecdc_epi", "url": "https://www.ecdc.europa.eu/en/taxonomy/term/1310/feed", "domain": "ecdc.europa.eu"}
+  ],
+  "tier1_site_groups": [
+    ["cdc.gov", "eurosurveillance.org", "paho.org", "weekly.chinacdc.cn"],
+    ["statnews.com", "healio.com", "medscape.com", "foodsafetynews.com", "vax-before-travel.com"],
+    ["news-medical.net", "biospace.com", "thelancet.com", "nature.com"],
+    ["science.org", "jamanetwork.com", "evidence.nejm.org", "medrxiv.org"]
+  ],
+  "tier1_topic_query": "(outbreak OR infection OR virus OR bacteria OR vaccine OR pathogen OR epidemic OR antimicrobial)",
+  "tier2_site_groups": [
+    ["reuters.com", "apnews.com", "nbcnews.com", "nytimes.com", "theguardian.com"],
+    ["abcnews.go.com", "bbc.com", "cbsnews.com", "npr.org", "cnn.com"],
+    ["thehill.com", "politico.com", "pbs.org", "washingtonpost.com", "usatoday.com"]
+  ],
+
+  "pathogens": {
+    "measles": "Measles", "ebola": "Ebola", "bundibugyo": "Ebola", "marburg": "Marburg",
+    "cyclospora": "Cyclospora", "cyclosporiasis": "Cyclospora",
+    "legionnaires": "Legionella", "legionella": "Legionella", "powassan": "Powassan", "chandipura": "Chandipura",
+    "chikungunya": "Chikungunya", "dengue": "Dengue", "cholera": "Cholera", "hantavirus": "Hantavirus",
+    "andes virus": "Hantavirus", "mpox": "Mpox", "monkeypox": "Mpox", "h5n1": "H5N1", "bird flu": "H5N1",
+    "avian influenza": "H5N1", "h9n2": "H9N2", "h1n2v": "H1N2v", "botulism": "Botulism",
+    "west nile": "West Nile virus", "vibrio": "Vibrio", "shigella": "Shigella", "oropouche": "Oropouche",
+    "diphtheria": "Diphtheria", "polio": "Polio", "pertussis": "Pertussis", "whooping cough": "Pertussis",
+    "rabies": "Rabies", "screwworm": "Screwworm", "tularemia": "Tularemia", "bourbon virus": "Bourbon virus",
+    "meningitis": "Meningitis", "meningococcal": "Meningitis", "salmonella": "Salmonella", "listeria": "Listeria",
+    "e. coli": "E. coli", "stec": "E. coli", "norovirus": "Norovirus", "hepatitis a": "Hepatitis A",
+    "nipah": "Nipah", "mers": "MERS", "lassa": "Lassa fever", "yellow fever": "Yellow fever", "plague": "Plague",
+    "anthrax": "Anthrax", "candida auris": "Candida auris", "c. auris": "Candida auris", "tuberculosis": "Tuberculosis",
+    "malaria": "Malaria", "zika": "Zika", "covid": "COVID-19", "sars-cov-2": "COVID-19", "rsv": "RSV",
+    "influenza": "Influenza", "flu": "Influenza", "mumps": "Mumps", "valley fever": "Coccidioidomycosis",
+    "crimean-congo": "CCHF", "eee": "EEE", "eastern equine": "EEE", "oropouche virus": "Oropouche"
+  },
+  "tier3_pathogen_chunks": [
+    ["measles", "ebola", "cyclospora", "cyclosporiasis", "legionnaires", "powassan", "chandipura", "chikungunya"],
+    ["dengue", "cholera", "hantavirus", "\"andes virus\"", "mpox", "h5n1", "h9n2", "h1n2v"],
+    ["botulism", "\"west nile\"", "vibrio", "shigella", "oropouche", "diphtheria", "polio", "pertussis"],
+    ["\"whooping cough\"", "rabies", "screwworm", "tularemia", "\"bourbon virus\"", "meningitis"]
+  ],
+  "tier3_triggers": "(outbreak OR cluster OR death OR \"pediatric death\" OR wastewater OR cases OR confirmed OR vaccine OR exemption OR \"elimination status\" OR recall OR \"locally acquired\" OR autochthonous)",
+  "epi_terms": ["outbreak", "cluster", "death", "deaths", "wastewater", "cases", "confirmed", "vaccine", "exemption",
+                "elimination status", "recall", "locally acquired", "autochthonous", "infection", "epidemic"],
+
+  "signals": [
+    {"name": "first_local", "weight": 3.0,
+     "pattern": "\\bfirst (?:locally acquired|local(?:ly)?|human|case|known case|detection)|\\bautochthonous|\\blocally acquired|detected in wastewater|wastewater detect"},
+    {"name": "mortality", "weight": 2.5, "pattern": "\\bdeaths?\\b|\\bdied\\b|\\bdies\\b|\\bfatal|\\bkill(?:s|ed)\\b|pediatric death"},
+    {"name": "clinical_amr", "weight": 2.5,
+     "pattern": "\\bphase (?:2|3|ii|iii)\\b|\\bfda (?:approv|clears|authoriz)|\\bapproves?\\b.*\\b(?:vaccine|drug|treatment)|antimicrobial resist|drug[- ]resistant|\\bamr\\b|carbapenem"},
+    {"name": "policy", "weight": 2.0,
+     "pattern": "\\b(?:cdc|who|paho|acip)\\b|elimination status|\\bexemptions?\\b|\\bbudget\\b|\\bfunding\\b"}
+  ],
+  "noise": [
+    {"name": "opinion", "weight": -3.0,
+     "pattern": "\\bopinion\\b|\\beditorial\\b|here's how to protect|what you need to know|\\bexplainer\\b|what to know about|\\bq&a\\b"}
+  ],
+  "press_wire_domains": ["prnewswire.com", "businesswire.com", "globenewswire.com"],
+  "press_wire_penalty": -2.0,
+  "press_wire_exempt": "\\bphase (?:2|3|ii|iii)\\b|efficacy",
+
+  "locations": ["Africa", "Asia", "Europe", "Latin America", "Afghanistan", "Angola", "Argentina", "Australia",
+    "Bangladesh", "Bolivia", "Brazil", "Burundi", "Cambodia", "Cameroon", "Canada", "Chad", "Chile", "China",
+    "Colombia", "Cuba", "DRC", "Congo", "Ecuador", "Egypt", "England", "Ethiopia", "France", "Gaza", "Germany",
+    "Ghana", "Guatemala", "Guinea", "Haiti", "Honduras", "India", "Indonesia", "Iran", "Iraq", "Israel", "Italy",
+    "Japan", "Kenya", "Kerala", "Laos", "Lebanon", "Liberia", "Madagascar", "Malawi", "Malaysia", "Mali", "Mexico",
+    "Mongolia", "Morocco", "Mozambique", "Myanmar", "Nepal", "Netherlands", "Nicaragua", "Niger", "Nigeria",
+    "Pakistan", "Panama", "Peru", "Philippines", "Poland", "Puerto Rico", "Romania", "Russia", "Rwanda",
+    "Saudi Arabia", "Senegal", "Sierra Leone", "Somalia", "South Africa", "South Korea", "South Sudan", "Spain",
+    "Sri Lanka", "Sudan", "Syria", "Taiwan", "Tanzania", "Thailand", "Turkey", "Uganda", "Ukraine",
+    "United Kingdom", "UK", "Venezuela", "Vietnam", "Yemen", "Zambia", "Zimbabwe", "New York City", "NYC"]
+}

@@ -1,0 +1,49 @@
+name: Update news
+
+on:
+  schedule:
+    - cron: "23 */2 * * *"   # every 2 hours
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["config/news.json", "content/signals_overrides.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      # Individual dead feeds are logged and skipped inside the script; this step only
+      # fails on a real bug, and then nothing is committed and the live site keeps the last good file.
+      - name: Fetch, dedupe and rank
+        run: python -m pipeline news
+
+      - name: Commit if new items
+        run: |
+          git config user.name "baseline-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/processed/news.json data/state/news_state.json
+          if git diff --cached --quiet; then
+            echo "No new items."
+            exit 0
+          fi
+          git commit -m "news: update $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull --rebase --quiet && git push && exit 0
+            sleep 5
+          done
+          exit 1

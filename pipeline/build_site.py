@@ -16,7 +16,7 @@ from . import og_image
 from .common import CONFIG, PROCESSED, SITE, WEB, is_safe_url, load_json, now_utc, write_json
 
 log = logging.getLogger(__name__)
-DATA_FILES = ["baseline.json", "signals.json", "emerging.json", "papers.json", "note.json",
+DATA_FILES = ["baseline.json", "news.json", "emerging.json", "papers.json", "note.json",
               "forecasts.json", "rt.json", "wastewater.json"]
 TOKEN = re.compile(r"\{\{([A-Z_]+)\}\}")
 SAFE_CODE = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
