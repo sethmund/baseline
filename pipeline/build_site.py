@@ -131,8 +131,11 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
     if (data_dir / "baseline.json").exists():
         summary = load_json(data_dir / "baseline.json")
         cur = summary["current"]
-        og_rel = f"og/baseline-{cur['year']}-w{cur['week']:02d}.png"
-        og_image.render(summary, cfg["title"], out / og_rel)
+        try:
+            og_image.render(summary, cfg["title"], out / f"og/baseline-{cur['year']}-w{cur['week']:02d}.png")
+            og_rel = f"og/baseline-{cur['year']}-w{cur['week']:02d}.png"
+        except ImportError:
+            log.warning("matplotlib is not installed; using the default social card image")
 
     tag, extra = analytics(cfg, prod)
     values = {
