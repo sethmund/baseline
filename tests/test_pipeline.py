@@ -113,6 +113,7 @@ def test_full_compute_on_synthetic_rows():
     assert summary["results"]["US"]["pertussis"]["status"] == "above"
     assert len(areas["US"]["season"]["pertussis"]["this_year"]) == mmwr_weeks_in_year(2026)
     watch = summary["watchlist"]
+    assert all("off_chart" in w for w in watch)
     assert watch[0]["id"] == "measles" and watch[0]["ytd"] > 0
     assert "measles" not in summary["results"]["US"]
     assert {w["id"] for w in watch} >= {"ebola", "zika", "chikungunya", "dengue"}

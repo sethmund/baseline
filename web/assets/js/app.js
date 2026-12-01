@@ -316,27 +316,35 @@
     return chart;
   }
 
+  // Watchlist diseases. One running far above last year (off_chart, set by the pipeline) is shown as a large
+  // card under Off the chart; the rest stay in the Rare in the US grid.
   function renderWatch() {
-    const box = $("watch-list"), zero = $("watch-zero");
+    const box = $("watch-list"), zero = $("watch-zero"), cards = $("emerging-cards");
     clear(box);
+    for (const old of cards.querySelectorAll(".tile-off")) old.remove();
     const list = (summary && summary.watchlist) || [];
-    const withCases = list.filter((w) => w.ytd);
-    const none = list.filter((w) => !w.ytd);
     const prevYear = summary ? summary.current.year - 1 : "";
-    withCases.forEach((w, i) => {
-      const lead = i === 0 && w.id === "measles";
-      const where = w.states.slice(0, lead ? 5 : 2).map((s) => s.name + " " + fmtNum(s.ytd)).join(" · ");
-      const more = w.n_states - Math.min(w.states.length, lead ? 5 : 2);
-      box.appendChild(el("article", { class: "tile" + (lead ? " tile-lead" : ""),
+    const tile = (w, big) => {
+      const where = w.states.slice(0, big ? 5 : 2).map((s) => s.name + " " + fmtNum(s.ytd)).join(" · ");
+      const more = w.n_states - Math.min(w.states.length, big ? 5 : 2);
+      const prev = fmtNum(w.prev_ytd) + " by this week of " + prevYear;
+      return el("article", { class: "tile" + (big ? " tile-lead tile-off" : ""),
         "aria-label": w.name + ": " + fmtNum(w.ytd) + " cases this year, " + fmtNum(w.prev_ytd) + " by this week of " + prevYear },
         el("span", { class: "tile-name", text: w.name }),
         el("span", { class: "tile-num", text: fmtNum(w.ytd) }),
-        el("span", { class: "tile-vs", text: fmtNum(w.prev_ytd) + " by this week of " + prevYear }),
+        big && w.ratio ? el("span", { class: "tile-ratio", text: w.ratio + "× last year" }) : null,
+        el("span", { class: "tile-vs", text: prev }),
         el("span", { class: "tile-vs", text: fmtNum(w.last4) + " in the last 4 weeks" }),
-        weeklyBars(w.weekly, lead ? "#f2804f" : "#c9c7be", lead ? 64 : 36),
-        where ? el("span", { class: "tile-where", text: where + (more > 0 ? " · +" + more + " more" : "") }) : null));
-    });
-    if (!withCases.length) box.appendChild(el("p", { class: "empty", text: "No rare conditions reported this year." }));
+        weeklyBars(w.weekly, big ? "#f2804f" : "#c9c7be", big ? 64 : 36),
+        where ? el("span", { class: "tile-where", text: where + (more > 0 ? " · +" + more + " more" : "") }) : null);
+    };
+    const off = list.filter((w) => w.ytd && w.off_chart);
+    const rare = list.filter((w) => w.ytd && !w.off_chart);
+    const none = list.filter((w) => !w.ytd);
+    for (const w of off) cards.appendChild(tile(w, true));
+    if (off.length) cards.hidden = false;
+    for (const w of rare) box.appendChild(tile(w, false));
+    if (!rare.length) box.appendChild(el("p", { class: "empty", text: "No rare conditions reported this year." }));
     zero.textContent = none.length ? "No US cases this year: " + none.map((w) => w.name).join(", ") + "." : "";
     if (summary) $("watch-dek").textContent = "Cases so far in " + summary.current.year + ", compared with the same week of " + prevYear + ".";
   }

@@ -165,6 +165,7 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .watch { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0 24px; margin-top: 12px; }
 .tile { display: flex; flex-direction: column; gap: 4px; padding: 12px 0 14px; border-top: 1px solid #3a3a38; }
 .tile-lead { grid-column: span 2; }
+.tile-ratio { font-family: var(--mono); font-size: 15px; font-weight: 600; color: var(--hot); }
 .tile-name { font-family: var(--cond); font-size: 20px; font-weight: 700; }
 .tile-num { font-family: var(--mono); font-size: 30px; font-weight: 600; line-height: 1.1; }
 .tile-lead .tile-num { font-size: 44px; color: var(--hot); }

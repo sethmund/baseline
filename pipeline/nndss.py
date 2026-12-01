@@ -135,9 +135,12 @@ def build_watchlist(rows: list[dict], cfg: dict, current: tuple[int, int]) -> li
                 if v is not None:
                     dest_map = a[dest]
                     dest_map[code] = dest_map.get(code, 0) + v
+    rule = cfg.get("off_chart", {"min_ratio": 2.0, "min_cases": 50})
     out = []
     for w in cfg.get("watchlist", []):
         a = acc[w["id"]]
+        ytd, prev = a["ytd"].get("US"), a["prev_ytd"].get("US")
+        off = bool(ytd and ytd >= rule["min_cases"] and (not prev or ytd >= rule["min_ratio"] * prev))
         weekly = a["weekly"] + [None] * (n_weeks - week)
         last4 = [v for v in a["weekly"][-4:] if v is not None]
         states = sorted(((c, n) for c, n in a["ytd"].items() if c != "US" and n > 0), key=lambda x: -x[1])
@@ -145,13 +148,10 @@ def build_watchlist(rows: list[dict], cfg: dict, current: tuple[int, int]) -> li
                     "ytd": a["ytd"].get("US"), "prev_ytd": a["prev_ytd"].get("US"),
                     "last4": sum(last4) if last4 else None, "weekly": weekly,
                     "states": [{"id": c, "name": AREA_NAMES[c], "ytd": n} for c, n in states[:8]],
-                    "n_states": len(states)})
-    out.sort(key=lambda x: (w_first(x), -(x["ytd"] or 0)))
+                    "n_states": len(states), "off_chart": off,
+                    "ratio": round(ytd / prev, 1) if ytd and prev else None})
+    out.sort(key=lambda x: (not x["off_chart"], -(x["ytd"] or 0)))
     return out
-
-
-def w_first(item: dict) -> int:
-    return 0 if item["id"] == "measles" else 1
 
 
 def latest_week(series, cfg) -> tuple[int, int]:

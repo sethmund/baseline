@@ -330,6 +330,11 @@
   ],
   "_labels_comment": "labels maps a year (as a string) to the NNDSS label, or list of labels to add together, used that year; 'default' covers every other year. Matching ignores upper/lower case. Left out on purpose: syphilis (case definition changed in 2026), Lyme disease (not weekly; definition changed in 2022), conditions published only in some baseline years (babesiosis, ehrlichiosis), and conditions that almost never occur (they appear in Signals instead).",
   "_watchlist_comment": "Rare, imported or outbreak-driven conditions with no meaningful baseline. Shown in Off the chart as cases reported so far this year (CDC's cumulative count) against the same point last year. Only the current year's label matters.",
+  "off_chart": {
+    "min_ratio": 2.0,
+    "min_cases": 50
+  },
+  "_off_chart": "A watchlist disease moves from Rare in the US to Off the chart when its count so far this year is at least min_ratio times last year's by the same week, and at least min_cases.",
   "watchlist": [
     {
       "id": "measles",
