@@ -46,6 +46,28 @@
     ]
   },
   {
+    "id": "bdb1fa9b12dc",
+    "title": "US CDC reports 12 measles-related deaths in 2026, Wisconsin records fourth fatality",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbk9LcGp2WkNEUVp3TlkyX2cyZ3RYZXdCdVBWaGpYV2xtTzVFblc3M1ZXY1hDQ1psSnhjaGJvWUJBT3ptVW1Pdk5ZLWNmN0tiNmhlcmVYQlRrYmFDeFk3QVN4MEJaQVVtWjVsTS1iX2V6S0Y0ZHA1MU9UNXFsZjhGdHlwSEE4dk54TVR0OE9hUGdaZHUxMjB1LXcyYW9kR1lSM1RIWmM0RjlZUXdXMTR4YkdOV1lxTnBR?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-01T20:58:45+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Wisconsin",
+    "score": 9.0,
+    "is_novel": false,
+    "related": 20,
+    "score_reasons": [
+      "mortality",
+      "policy"
+    ],
+    "ref": "",
+    "base_score": 7.0
+  },
+  {
     "id": "0e74773ea5b0",
     "title": "Historic low in measles deaths, but immunization gaps threaten progress",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ0FoRW9CcGlKSVhLVk1vTEFZYUlxeUgzRmxmRTdBelRqNzJPS2Nqb2NhX0xpUXYzY2d2bGpEb2F0ZlhMTmhvUll3c2hNOXdMWGl4d0VGVTZXZTZWZFU0UlB5UTdRUlJxUDdabmNKd085SlN3eXcwNnVYMG05RGVMQUVyT0psSHE1azJHLWE0MWVwaFVJcV9JbWNmYXY5ald2TXRkMzVn?oc=5",
@@ -81,7 +103,7 @@
     "location": "Congo",
     "score": 8.5,
     "is_novel": false,
-    "related": 42,
+    "related": 43,
     "ref": "",
     "base_score": 6.5,
     "score_reasons": [
@@ -277,9 +299,9 @@
       "Measles"
     ],
     "location": "Grant County",
-    "score": 6.5,
+    "score": 6.75,
     "is_novel": true,
-    "related": 0,
+    "related": 1,
     "ref": "",
     "base_score": 6.5,
     "score_reasons": [
@@ -819,27 +841,6 @@
     ]
   },
   {
-    "id": "90b685217e27",
-    "title": "Third measles relate death reported in Wisconsin",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZDNxclU3TkRkQWZjNDZ2TWpMR2Z0QkhXWllWZnc4OHk5VldtNEtySnZOSWZtVllHN08wRlBfUlgyMWFRTGdEQUVyLXlSOXlXUXlxS2M3aWFZbGF4d3IzMmNqeHJVdzNTTlJwS3BQX0JDYVcwMGU4ZC15SUNSN2p5QU5zS09fZklLQndKNVk2QXV5Ql9oa09tUDhRaklVMUw5M05XZzgzOFBwVUZFZTgzRDRoR2F3bjhvcWZRY1A0cGdzbWZlOFhoNTlBU3lnLTJib0FYZ01MdzUyMEVtMDRB?oc=5",
-    "domain": "beloitdailynews.com",
-    "outlet": "Beloit Daily News",
-    "tier": "local",
-    "published_at": "2026-11-29T20:30:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Wisconsin",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 4,
-    "ref": "",
-    "base_score": 3.5,
-    "score_reasons": [
-      "mortality"
-    ]
-  },
-  {
     "id": "72bcc8d63bd0",
     "title": "Celebrity eagle Jackie’s death from bird flu offers window into pandemic",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNS0xWLUpyanBocU1YbG9ybTlWRngxcFNlamdMamtva2lIZTYwaEdvamhndWFFWGRzeUZ6VUFhcEh6cDhkTWxXaVRjem1pYTlOLWtyLURzSEtESUxka1JMYjhDNVdDeDBSVFRXRHJsYnF3d0tMQWJySFd0UVdnT1lzcXBEQUR6bUdJSnpwOGdLcHVkZmhsbEdJejRpbzQ5aGNEMkFlMFNmN2ttQTBmM2ZhbTBoajBES3dxbUxjdWJJMWprYTZEZEU4dEVOamxYNWNabndtQUJNUQ?oc=5",
@@ -880,6 +881,27 @@
     "score_reasons": [
       "policy",
       "research_coverage"
+    ]
+  },
+  {
+    "id": "fd7086aad07c",
+    "title": "Meningitis cases identified in London as UK health security authority warns of serious disease risk",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX1BIMFhDX0VEb0JxTmNWck51Y29KUzY3SlJpOXdKNDB2V3IyUXBwb1UwNVJhbTRVOEp3VUhTWHk4anRId0JPYnIxSEY3WjVvZWtsNHd2djJjMlJzNzNPUjVuY0FwZjRyRG9UXzFLUV9GQnc5bkxUZHBVLVkwenhBQnU1Q3ZvM2d6aFA4eXMyUzBMMXFBMGpCUzNWdEtLb1I5bWVCLVFwWTg1MGQ0OGFEZFZidzRhQTY0eXJBaFhUcXJsc25XLS1LLVVFZ2psSU9wbmhYaXFR?oc=5",
+    "domain": "aa.com.tr",
+    "outlet": "Anadolu Ajansı",
+    "tier": "local",
+    "published_at": "2026-12-01T18:03:34+00:00",
+    "pathogens": [
+      "Meningitis"
+    ],
+    "location": "United Kingdom",
+    "score": 4.25,
+    "is_novel": true,
+    "related": 1,
+    "ref": "",
+    "base_score": 4.0,
+    "score_reasons": [
+      "novel"
     ]
   },
   {
@@ -978,27 +1000,6 @@
       "Measles"
     ],
     "location": "Boone County",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "ref": "",
-    "base_score": 4.0,
-    "score_reasons": [
-      "novel"
-    ]
-  },
-  {
-    "id": "fd7086aad07c",
-    "title": "Meningitis cases identified in London as UK health security authority warns of serious disease risk",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX1BIMFhDX0VEb0JxTmNWck51Y29KUzY3SlJpOXdKNDB2V3IyUXBwb1UwNVJhbTRVOEp3VUhTWHk4anRId0JPYnIxSEY3WjVvZWtsNHd2djJjMlJzNzNPUjVuY0FwZjRyRG9UXzFLUV9GQnc5bkxUZHBVLVkwenhBQnU1Q3ZvM2d6aFA4eXMyUzBMMXFBMGpCUzNWdEtLb1I5bWVCLVFwWTg1MGQ0OGFEZFZidzRhQTY0eXJBaFhUcXJsc25XLS1LLVVFZ2psSU9wbmhYaXFR?oc=5",
-    "domain": "aa.com.tr",
-    "outlet": "Anadolu Ajansı",
-    "tier": "local",
-    "published_at": "2026-12-01T18:03:34+00:00",
-    "pathogens": [
-      "Meningitis"
-    ],
-    "location": "United Kingdom",
     "score": 4.0,
     "is_novel": true,
     "related": 0,
