@@ -273,8 +273,9 @@ def prune_state(st: dict, now: dt.datetime, keep_days: int) -> None:
 
 # --- main pipeline -------------------------------------------------------------------------
 
-def track_outbreak(pairs: dict, key: str, item: dict, deaths: int, death_update: bool) -> None:
-    """Running record of one (pathogen, place): every report counts, the latest and the highest death count are kept."""
+def track_outbreak(pairs: dict, key: str, item: dict, deaths: int, death_update: bool, headline_ok: bool = True) -> None:
+    """Running record of one (pathogen, place): every report counts, the latest and the highest death count are kept.
+    A clickbait headline still counts as a report but never becomes the one shown."""
     p = pairs.setdefault(key, {"first_seen": item["published_at"], "item_id": item["id"], "tier": item["tier"],
                                "max_number": 0})
     p.setdefault("first_seen", item["published_at"])
@@ -282,27 +283,48 @@ def track_outbreak(pairs: dict, key: str, item: dict, deaths: int, death_update:
     ref = {k: item[k] for k in ("title", "url", "outlet", "published_at")}
     if item["published_at"] >= p.get("last_seen", ""):
         p["last_seen"] = item["published_at"]
+    if (headline_ok or "latest" not in p) and item["published_at"] >= p.get("latest", {}).get("published_at", ""):
         p["latest"] = ref
     if death_update:
         p["max_deaths"] = deaths
         p["deaths_ref"] = ref
 
 
-def outbreaks(st: dict, cfg: dict, now: dt.datetime) -> list[dict]:
-    """Ongoing outbreaks for the outbreaks page: places with a death report or several reports, newest news first."""
+def outbreaks(st: dict, cfg: dict, now: dt.datetime) -> dict:
+    """Ongoing outbreaks for the outbreaks page: places with a death report or several reports, newest first.
+    A national death total isn't a row of its own; it's listed separately as a US total. A county row whose
+    death count matches a state's (same pathogen, within 3 days) is the same death, so it folds into the state."""
     cut = (now - dt.timedelta(days=cfg["novelty_days"])).isoformat()
-    out = []
+    rows, national = [], {}
     for key, p in st["pairs"].items():
         if p.get("last_seen", "") < cut or "latest" not in p:
             continue
-        if not (p.get("max_deaths") or p.get("reports", 0) >= cfg.get("outbreak_min_reports", 3)):
-            continue
         pathogen, place = key.split("|", 1)
-        out.append({"pathogen": pathogen, "place": place, "us": is_us(place, place), "reports": p.get("reports", 0),
-                    "first_seen": p["first_seen"], "last_seen": p["last_seen"], "deaths": p.get("max_deaths", 0),
-                    "deaths_ref": p.get("deaths_ref"), "latest": p["latest"]})
-    out.sort(key=lambda o: ((o["deaths_ref"] or {}).get("published_at", "") or o["last_seen"], o["reports"]), reverse=True)
-    return out
+        if place == "United States":
+            if p.get("max_deaths"):
+                national[pathogen] = {"pathogen": pathogen, "deaths": p["max_deaths"], "ref": p.get("deaths_ref")}
+            continue
+        rows.append({"pathogen": pathogen, "place": place, "us": is_us(place, place), "reports": p.get("reports", 0),
+                     "first_seen": p.get("first_seen", p["last_seen"]), "last_seen": p["last_seen"],
+                     "deaths": p.get("max_deaths", 0), "deaths_ref": p.get("deaths_ref"), "latest": p["latest"]})
+
+    def day(r):
+        return dt.datetime.fromisoformat((r["deaths_ref"] or {}).get("published_at") or r["last_seen"])
+    for county in [r for r in rows if r["place"].endswith(" County") and r["deaths"]]:
+        for state in rows:
+            if (state is not county and state["pathogen"] == county["pathogen"] and state["place"] in STATES
+                    and state["deaths"] == county["deaths"] and abs(day(state) - day(county)) <= dt.timedelta(days=3)):
+                state["reports"] += county["reports"]
+                state["first_seen"] = min(state["first_seen"], county["first_seen"])
+                if county["latest"]["published_at"] > state["latest"]["published_at"]:
+                    state["latest"] = county["latest"]
+                state["last_seen"] = max(state["last_seen"], county["last_seen"])
+                rows.remove(county)
+                break
+    min_reports = cfg.get("outbreak_min_reports", 3)
+    out = [r for r in rows if r["deaths"] or r["reports"] >= min_reports]
+    out.sort(key=lambda r: r["last_seen"], reverse=True)
+    return {"outbreaks": out, "us_totals": sorted(national.values(), key=lambda n: -n["deaths"])}
 
 
 def title_key_of(title: str) -> str:
@@ -417,7 +439,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
 
         prev_seen = prev.get("last_seen", "") if prev else ""
         if pair_key:
-            track_outbreak(st["pairs"], pair_key, item, deaths, death_update)
+            track_outbreak(st["pairs"], pair_key, item, deaths, death_update, "clickbait" not in hits)
         # a newer death count also retires the older report of the same outbreak, however old it is
         if prev and prev.get("item_id") in kept and (prev_seen >= cluster_cut or death_update):
             bigger = number > prev.get("max_number", 0) or death_update
@@ -466,7 +488,7 @@ def run(fetch=http_get, out_dir: Path = PROCESSED, state_path: Path = STATE) -> 
     if changed:
         write_json(out_path, items)
         write_json(state_path, st, compact=True)
-        write_json(out_dir / "outbreaks.json", {"generated": now.isoformat(), "outbreaks": outbreaks(st, cfg, now)})
+        write_json(out_dir / "outbreaks.json", {"generated": now.isoformat(), **outbreaks(st, cfg, now)})
     log.info("news: %d items from %d fetched (%d feed errors)%s", len(items), len(raw), len(errors),
              "" if changed else "; no change")
     return items

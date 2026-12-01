@@ -300,6 +300,9 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 @media (max-width: 560px) { .paper-row { grid-template-columns: 1fr; gap: 4px; } }
 
 /* outbreaks */
+.ob-totals { margin-top: 20px; display: flex; flex-direction: column; gap: 6px; }
+.ob-total { margin: 0; font-size: 16px; }
+.ob-total .ob-link { font-size: 16px; font-weight: 400; }
 .ob-list { list-style: none; margin: 16px 0 0; padding: 0; border-top: 2px solid var(--ink); }
 .ob-row { display: grid; grid-template-columns: minmax(180px, 1.1fr) 150px minmax(0, 3fr); gap: 24px; padding: 20px 0; border-bottom: 1px solid var(--rule); align-items: start; }
 .ob-name { display: flex; flex-direction: column; gap: 4px; }

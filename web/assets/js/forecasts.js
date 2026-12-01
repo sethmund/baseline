@@ -1,4 +1,4 @@
-/* Endemicity · Respiratory: forecasts, Rt, wastewater. Text from data is inserted as text only. */
+/* Endemicity · Forecasts page: forecast hub ensembles, Rt, wastewater. Text from data is inserted as text only. */
 "use strict";
 
 (function () {

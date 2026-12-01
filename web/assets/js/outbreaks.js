@@ -60,6 +60,18 @@
     for (const o of shown) box.appendChild(row(o));
   }
 
+  function renderTotals(totals) {
+    const box = $("ob-totals");
+    if (!totals.length) { box.hidden = true; return; }
+    box.appendChild(el("span", { class: "ob-label", text: "US totals" }));
+    for (const t of totals) {
+      box.appendChild(el("p", { class: "ob-total" },
+        el("b", { text: `${t.pathogen}: ${t.deaths.toLocaleString("en-US")} ${t.deaths === 1 ? "death" : "deaths"}` }),
+        t.ref ? " · " : null, t.ref ? link(t.ref) : null,
+        t.ref ? el("span", { class: "item-src", text: ` ${t.ref.outlet}, ${day(t.ref.published_at)}` }) : null));
+    }
+  }
+
   async function main() {
     let data = null;
     try {
@@ -67,6 +79,7 @@
       data = r.ok ? await r.json() : null;
     } catch (e) { data = null; }
     const list = (data && data.outbreaks) || [];
+    renderTotals((data && data.us_totals) || []);
     if (data && data.generated) $("strip-updated").textContent = "Updated " + day(data.generated);
     const buttons = document.querySelectorAll("#ob-filters button");
     buttons.forEach((b) => b.addEventListener("click", () => {

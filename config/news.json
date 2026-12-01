@@ -322,6 +322,11 @@
       "name": "research_coverage",
       "weight": -1.5,
       "pattern": "\\bstud(?:y|ies)\\b|\\banalysis (?:finds|shows|suggests)|\\b(?:linked|tied) to\\b|\\bresearchers\\b|\\bsurvey (?:finds|shows)|\\bmeta-analysis\\b"
+    },
+    {
+      "name": "clickbait",
+      "weight": -5.0,
+      "pattern": "^(?:were|have|did|are|is|should|could|can|do|does|will) you\\b|\\b(?:these|the) (?:\\d+|two|three|four|five|six|seven|eight|nine|ten|\\w+est) (?:places|things|ways|signs|symptoms|spots|locations|states|foods)\\b|\\bhere'?s (?:what|where|how|why|who)\\b|\\byou (?:need|should|must) (?:to )?know\\b|\\bwhat we know\\b|\\beverything (?:to|you) (?:need to )?know\\b|\\bwhat it means for you\\b|\\byou won'?t believe\\b|\\b(?:could|might) you\\b|\\bcheck (?:if|whether) you\\b"
     }
   ],
   "press_wire_domains": [
