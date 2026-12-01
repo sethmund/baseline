@@ -1,4 +1,4 @@
-# The Baseline · phealthy.org
+# Baseline · phealthy.org
 
 Weekly US infectious disease surveillance, comparing each disease to its own recent history. *What's normal, what isn't, and by how much.*
 

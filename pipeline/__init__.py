@@ -1,1 +1,1 @@
-"""PHealthy / The Baseline data pipeline."""
+"""PHealthy / Baseline data pipeline."""

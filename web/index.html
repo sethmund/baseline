@@ -32,7 +32,7 @@
       <span class="tagline">{{TAGLINE}}</span>
     </a>
     <nav aria-label="Main" class="nav">
-      <a href="#baseline">The Baseline</a>
+      <a href="#baseline">Baseline</a>
       <a href="#emerging">Emerging</a>
       <a href="#signals">Signals</a>
       <a href="#papers">Papers</a>
@@ -65,7 +65,7 @@
 
     <div class="controls">
       <ul class="legend" aria-label="Chart legend">
-        <li><span class="sw sw-band"></span>Range, baseline years</li>
+        <li><span class="sw sw-band"></span><span id="legend-band">Baseline years</span></li>
         <li><span class="sw sw-median"></span>Median</li>
         <li><span class="sw sw-line"></span><span id="legend-year">This year</span></li>
       </ul>
@@ -75,18 +75,16 @@
       <span id="area-help" class="visually-hidden">Changes every chart on the page to the selected state.</span>
     </div>
     <div id="panels" aria-live="polite"></div>
-    <p class="fine" id="panels-note"></p>
   </section>
 
   <section id="figure" aria-labelledby="fig-title">
-    <div class="kicker" id="fig-title">Figure 1 · Last 4 weeks vs. the same weeks in prior years</div>
+    <div class="kicker" id="fig-title">Figure 1 · Last 4 weeks vs. baseline</div>
     <div class="fig-head" aria-hidden="true">
       <span class="fig-name">Disease</span>
       <span class="fig-axis"><span>0.25×</span><span>0.5×</span><span class="one">1×</span><span>2×</span><span>4×</span></span>
       <span class="fig-ratio">Ratio</span>
     </div>
     <div id="fig-rows"></div>
-    <p class="fine-serif">The shaded band is each disease's historical limits (mean ± 2 SD of past 4-week totals), after MMWR's Figure I. <a href="methods.html">How this is calculated</a>.</p>
   </section>
 
   <section id="emerging" class="dark" aria-labelledby="emerging-title">
@@ -101,7 +99,7 @@
     <div class="ended" id="emerging-ended"></div>
     <div class="watch-head">
       <h3 class="kicker">Rare in the US</h3>
-      <p class="watch-dek" id="watch-dek">Cases reported to CDC so far this year, against the same point last year.</p>
+      <p class="watch-dek" id="watch-dek"></p>
     </div>
     <div class="watch" id="watch-list"></div>
     <p class="watch-zero" id="watch-zero"></p>
@@ -110,7 +108,6 @@
   <section id="subscribe" class="subscribe" aria-labelledby="subscribe-title">
     <div class="subscribe-copy">
       <h2 id="subscribe-title">Get {{PRODUCT}} every week.</h2>
-      <p>The chart, the note, and the papers worth your time.</p>
     </div>
     <div class="subscribe-actions" id="subscribe-actions">
       <a class="rss" href="feed.xml">RSS feed</a>
@@ -152,7 +149,7 @@
 <footer class="wrap footer">
   <div class="footer-about">
     <div class="kicker">About &amp; methods</div>
-    <p>{{AUTHOR}} is an epidemiologist. Counts are provisional NNDSS weekly reports as first published by CDC. <a href="methods.html">Read the methods.</a></p>
+    <p>Data: CDC NNDSS provisional weekly reports. <a href="methods.html">Methods</a></p>
   </div>
   <nav class="footer-links" aria-label="Elsewhere" id="footer-links"></nav>
 </footer>

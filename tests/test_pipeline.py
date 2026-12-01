@@ -69,15 +69,13 @@ def test_figure1_spike_is_above_and_missing_is_incomplete():
     assert bs.figure1(vals, keys, pos, (2026, 20), [2023, 2024, 2025])["status"] == "incomplete"
 
 
-def test_figure1_min_change():
-    vals = flat_series(1000)
-    for i, y in enumerate((2023, 2024, 2025)):
-        vals[(y, 20)] = 1000 + i
-    for w in range(17, 21):
-        vals[(2026, w)] = 1100  # outside very narrow limits, but only 1.1x
+def test_figure1_ratio_thresholds():
     keys, pos = bs.week_index(2022, (2026, 20))
-    assert bs.figure1(vals, keys, pos, (2026, 20), [2023, 2024, 2025])["status"] == "above"
-    assert bs.figure1(vals, keys, pos, (2026, 20), [2023, 2024, 2025], min_change=0.25)["status"] == "normal"
+    for level, expected in ((1100, "normal"), (1200, "above"), (850, "normal"), (800, "below")):
+        vals = flat_series(1000)
+        for w in range(17, 21):
+            vals[(2026, w)] = level
+        assert bs.figure1(vals, keys, pos, (2026, 20), [2023, 2024, 2025])["status"] == expected, level
 
 
 def test_figure1_sparse():

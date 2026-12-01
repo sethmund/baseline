@@ -1,4 +1,4 @@
-/* PHealthy · The Baseline
+/* PHealthy · Baseline
  * Renders the JSON in data/ into the page. External text (feed headlines,
  * your content files) is only ever inserted as text nodes, never as HTML.
  */
@@ -7,9 +7,9 @@
 (function () {
   const SVG = "http://www.w3.org/2000/svg";
   const STATUS = {
-    above: { text: "Above normal", cls: "st-above" },
-    below: { text: "Below normal", cls: "st-below" },
-    normal: { text: "Normal", cls: "" },
+    above: { text: "Above baseline", cls: "st-above" },
+    below: { text: "Below baseline", cls: "st-below" },
+    normal: { text: "At baseline", cls: "" },
     sparse: { text: "Too few cases", cls: "" },
     no_history: { text: "No baseline", cls: "" },
     incomplete: { text: "Data missing", cls: "" },
@@ -86,12 +86,12 @@
   function renderHeadline(code) {
     const res = summary.results[code] || {};
     const vals = Object.values(res);
-    const normal = vals.filter((r) => r.status === "normal").length;
+    const above = vals.filter((r) => r.status === "above").length;
     const assessable = vals.filter((r) => ["normal", "above", "below"].includes(r.status)).length;
     const name = summary.areas.find((a) => a.id === code).name;
     const where = code === "US" ? "" : "In " + name + ", ";
-    const lead = where ? where + normal : String(normal);
-    $("headline").textContent = lead + " of " + assessable + " diseases are within their normal range this week.";
+    $("headline").textContent = where + (above ? above + " of " + assessable : (where ? "no" : "No")) +
+      (above === 1 ? " disease is" : " diseases are") + " above baseline this week.";
   }
 
   function line(values, x, y) {
@@ -132,7 +132,7 @@
       "stroke-dasharray": "3 3", "vector-effect": "non-scaling-stroke" }));
     chart.appendChild(svg("path", { d: line(season.this_year, x, y), fill: "none", stroke: inkFor(result.status),
       "stroke-width": 2.4, "vector-effect": "non-scaling-stroke" }));
-    const label = disease.name + ": " + ratioText(result.ratio) + " of normal for this time of year. " + st.text + ".";
+    const label = disease.name + ": " + ratioText(result.ratio) + " of baseline. " + st.text + ".";
     return el("article", { class: "panel", "aria-label": label },
       el("div", { class: "panel-top" },
         el("span", { class: "panel-name", text: disease.name, title: disease.name }),
@@ -168,7 +168,10 @@
     // flagged diseases first, then everything else by category
     const flagged = (r) => r && (r.status === "above" || r.status === "below");
     const ordered = order(code).filter((d) => data.season[d.id]);
-    const sections = [{ name: "Outside the normal range", items: ordered.filter((d) => flagged(data.results[d.id])) }];
+    const sections = [
+      { name: "Above baseline", items: ordered.filter((d) => data.results[d.id].status === "above") },
+      { name: "Below baseline", items: ordered.filter((d) => data.results[d.id].status === "below") },
+    ];
     for (const g of summary.groups || []) {
       sections.push({ name: g.name, items: ordered.filter((d) => d.group === g.id && !flagged(data.results[d.id])) });
     }
@@ -219,8 +222,8 @@
     $("strip-updated").textContent = "Updated " + fmtDate(summary.generated);
     $("legend-year").textContent = String(cur.year);
     $("sample-banner").hidden = !summary.sample;
-    $("panels-note").textContent = "Diseases outside their range come first; the rest are grouped by category and sorted by distance from normal. Baseline years: " + summary.baseline_years.join(", ") +
-      ". Lines are " + summary.smooth_weeks + "-week averages of counts as first reported.";
+    const yrs = summary.baseline_years;
+    $("legend-band").textContent = "Range, " + yrs[0] + "–" + yrs[yrs.length - 1];
     const select = $("area-select");
     for (const a of summary.areas) select.appendChild(el("option", { value: a.id, text: a.name }));
     const start = areaFromUrl(summary.areas);
@@ -241,7 +244,7 @@
     const paras = (note && note.paragraphs) || [];
     if (!paras.length) { box.appendChild(el("p", { text: "No note this week." })); return; }
     paras.forEach((p) => box.appendChild(el("p", { text: p })));
-    if (note.issue) $("strip-issue").textContent = "The Baseline · No. " + note.issue;
+    if (note.issue) $("strip-issue").textContent = "Baseline · No. " + note.issue;
   }
 
   // ---- emerging ------------------------------------------------------------------
@@ -335,8 +338,7 @@
     });
     if (!withCases.length) box.appendChild(el("p", { class: "empty", text: "No rare conditions reported this year." }));
     zero.textContent = none.length ? "No US cases reported this year: " + none.map((w) => w.name).join(", ") + "." : "";
-    if (summary) $("watch-dek").textContent = "Cases reported to CDC so far in " + summary.current.year +
-      ", against the same point in " + prevYear + ". Weekly reports shown as bars.";
+    if (summary) $("watch-dek").textContent = "Cases reported so far in " + summary.current.year + " vs. the same point in " + prevYear + ".";
   }
 
   // ---- signals ---------------------------------------------------------------

@@ -83,7 +83,7 @@ def rss(cfg: dict, base: str, issues: list[dict], note: dict) -> str:
     items = []
     for i in sorted(issues, key=lambda x: (x["year"], x["week"]), reverse=True)[:30]:
         h = i["headline"]
-        title = f"{cfg['product']}, week {i['week']} of {i['year']}: {h['normal']} of {h['total']} within normal range"
+        title = f"{cfg['product']}, week {i['week']} of {i['year']}: {h['above']} of {h['total']} above baseline"
         link = f"{base}/?week={i['year']}-{i['week']:02d}"
         pub = dt.datetime.fromisoformat(i["published"]).strftime("%a, %d %b %Y %H:%M:%S +0000")
         desc = f"{h['above']} above normal, {h['below']} below normal. Week ending {i['week_ending']}."

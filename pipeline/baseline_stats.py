@@ -3,7 +3,9 @@
 Figure 1 follows MMWR's old "Figure I" method: the current 4-week total is
 compared with 4-week totals from the same point in each baseline year, plus
 the 4-week periods just before and after it (3 per year). The ratio is
-current / mean(history); the historical limits are mean +/- 2 SD.
+current / mean(history). A disease is above baseline at a ratio of 1.2 or
+more and below baseline at 0.8 or less; the historical limits (mean +/- 2 SD)
+are reported alongside.
 """
 from __future__ import annotations
 
@@ -48,7 +50,7 @@ def window_sum(values: dict[Key, int | None], keys: list[Key], end: int, n: int)
 
 def figure1(values: dict[Key, int | None], keys: list[Key], pos: dict[Key, int], current: Key,
             baseline_years: list[int], n: int = 4, sd_mult: float = 2.0, min_mean: float = 5.0,
-            min_change: float = 0.0) -> dict:
+            above: float = 1.2, below: float = 0.8) -> dict:
     cur_total = window_sum(values, keys, pos[current], n)
     history: list[int] = []
     for year in baseline_years:
@@ -62,7 +64,7 @@ def figure1(values: dict[Key, int | None], keys: list[Key], pos: dict[Key, int],
                 history.append(s)
 
     out = {"current": cur_total, "n_hist": len(history), "mean": None, "sd": None,
-           "ratio": None, "lo": None, "hi": None, "status": None}
+           "ratio": None, "lo": None, "hi": None, "beyond_limits": None, "status": None}
     if cur_total is None:
         out["status"] = "incomplete"
         return out
@@ -85,9 +87,11 @@ def figure1(values: dict[Key, int | None], keys: list[Key], pos: dict[Key, int],
     out["hi"] = round(upper / mean, 3)
     out["lo"] = round(max(lower, 0.0) / mean, 3)
     ratio = cur_total / mean
-    if cur_total > upper and ratio >= 1 + min_change:
+    out["beyond_limits"] = cur_total > upper or cur_total < lower
+    shown = round(ratio, 1)  # compare what readers see: 1.19 prints as 1.2x, so it counts as 1.2x
+    if shown >= above:
         out["status"] = "above"
-    elif cur_total < lower and ratio <= 1 / (1 + min_change):
+    elif shown <= below:
         out["status"] = "below"
     else:
         out["status"] = "normal"
