@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T23:04:42+00:00",
+  "generated": "2026-12-01T23:05:36+00:00",
   "outbreaks": [
     {
       "pathogen": "Measles",
@@ -195,6 +195,27 @@
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tUDkzWUprZGNncFJ0Rko0SlpvWUJBX3RZaUpDRDlxYWZkdi1hal9vNnBIY1lRMjlMN1BxM09oZWRjdEdDc1pCYS1ORVpsQzRZM1NoaG5lNGp4cGpBaGFoaUFJRW9CdExRNUlXUnhCV1E?oc=5",
         "outlet": "OnFocus",
         "published_at": "2026-12-01T13:54:18+00:00"
+      }
+    },
+    {
+      "pathogen": "Measles",
+      "place": "Virginia",
+      "us": true,
+      "reports": 2,
+      "first_seen": "2026-11-30T23:24:19+00:00",
+      "last_seen": "2026-12-01T01:57:21+00:00",
+      "deaths": 1,
+      "deaths_ref": {
+        "title": "Virginia Reports First Measles Death in 2026",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFM5VFlTdEdZUUQyZUR1OU1pRXgyeVVFTjM1TzJJVW91SGpuM1JiT3NlX0F0OFB5TG9uWWNJTEd0Vmw5MHJEb0hMMXg0aHRKaUVYOHRQWmtBTUJqU1dmU3ZzUEdzRnNacmF1bzVKdmRnRGxkOG9HTVo0LTMxTUc0M3NtMkZsZWdpc0F1aFM4clJIQVluLXR4Vi12VWdnajZDNU5CRFJsaElPSS1sckVnOUpPTk1hbzFyUWtDNnFSdw?oc=5",
+        "outlet": "Respiratory Therapy",
+        "published_at": "2026-12-01T01:57:21+00:00"
+      },
+      "latest": {
+        "title": "Virginia Reports First Measles Death in 2026",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFM5VFlTdEdZUUQyZUR1OU1pRXgyeVVFTjM1TzJJVW91SGpuM1JiT3NlX0F0OFB5TG9uWWNJTEd0Vmw5MHJEb0hMMXg0aHRKaUVYOHRQWmtBTUJqU1dmU3ZzUEdzRnNacmF1bzVKdmRnRGxkOG9HTVo0LTMxTUc0M3NtMkZsZWdpc0F1aFM4clJIQVluLXR4Vi12VWdnajZDNU5CRFJsaElPSS1sckVnOUpPTk1hbzFyUWtDNnFSdw?oc=5",
+        "outlet": "Respiratory Therapy",
+        "published_at": "2026-12-01T01:57:21+00:00"
       }
     },
     {
