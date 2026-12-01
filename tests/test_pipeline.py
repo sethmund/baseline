@@ -199,10 +199,53 @@ def test_sample_site_build_is_locked_down(tmp_path, monkeypatch):
     csp = re.search(r'http-equiv="Content-Security-Policy" content="([^"]+)"', index).group(1)
     assert "default-src &#x27;none&#x27;" in csp and "unsafe-inline" not in csp
     # no inline scripts or inline styles anywhere in the templates
-    for page in ("index.html", "methods.html", "404.html"):
+    for page in ("index.html", "respiratory.html", "methods.html", "404.html"):
         html = (out / page).read_text()
         assert not re.search(r"<script(?![^>]*\bsrc=)[^>]*>", html), page
         assert "style=" not in html, page
     assert json.loads((out / "data" / "baseline.json").read_text())["sample"] is True
     assert list((out / "og").glob("*.png"))
     assert not (out / "CNAME").exists()
+
+
+# --- respiratory -------------------------------------------------------------------
+
+from pipeline import resp  # noqa: E402
+
+
+def test_wval_categories_match_cdc_cut_points():
+    assert resp.category("SARS-CoV-2", 2.6) == "Very Low"
+    assert resp.category("SARS-CoV-2", 2.61) == "Low"
+    assert resp.category("Influenza A virus", 15.7) == "Very High"
+    assert resp.category("RSV", 5.0) == "Moderate"
+
+
+def test_quantile_rows_keep_us_forecast_horizons_only():
+    rows = [
+        {"location": "US", "target": "t", "output_type": "quantile", "horizon": "-1", "output_type_id": "0.5",
+         "target_end_date": "2026-11-21", "value": "9"},
+        {"location": "US", "target": "t", "output_type": "quantile", "horizon": "0", "output_type_id": "0.50",
+         "target_end_date": "2026-11-28", "value": "10"},
+        {"location": "01", "target": "t", "output_type": "quantile", "horizon": "0", "output_type_id": "0.5",
+         "target_end_date": "2026-11-28", "value": "99"},
+        {"location": "US", "target": "t", "output_type": "pmf", "horizon": "0", "output_type_id": "increase",
+         "target_end_date": "2026-11-28", "value": "0.3"},
+    ]
+    assert resp.quantile_rows(rows, "t") == {"2026-11-28": {"0.5": 10.0}}
+
+
+def test_validators_reject_bad_output():
+    bad = {"hubs": [{"id": "flu", "targets": {"ed": {"ensemble": [{"date": "2026-12-05", "q025": 0.1, "q50": 0.05, "q975": 0.2}]}}}]}
+    with pytest.raises(ValueError):
+        resp.validate_forecasts(bad)
+    with pytest.raises(ValueError):
+        resp.validate_rt({"estimates": [{"lower": 1.2, "median": 1.0, "upper": 1.3}]})
+
+
+def test_failed_source_keeps_previous_file(tmp_path):
+    (tmp_path / "rt.json").write_text('{"keep": true}')
+
+    def boom():
+        raise OSError("network down")
+    assert resp.build_one("rt", boom, resp.validate_rt, tmp_path) is False
+    assert json.loads((tmp_path / "rt.json").read_text()) == {"keep": True}
