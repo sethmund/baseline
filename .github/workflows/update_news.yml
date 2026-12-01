@@ -43,7 +43,7 @@ jobs:
           fi
           git commit -m "news: update $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do
-            git pull --rebase --quiet && git push && exit 0
+            git pull --rebase -X theirs --quiet && git push && exit 0
             sleep 5
           done
           exit 1
