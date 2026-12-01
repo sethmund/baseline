@@ -1,0 +1,336 @@
+"""Respiratory page: CDC forecast hub ensembles, CFA Rt estimates, NWSS wastewater levels.
+
+Everything here is deterministic. Each module writes its own JSON; if a
+source fails or its output doesn't pass validation, the previous file is
+kept and the failure is logged, so the site always shows the last good data.
+"""
+from __future__ import annotations
+
+import csv
+import datetime as dt
+import io
+import json
+import logging
+import math
+import os
+import statistics
+import urllib.parse
+from collections import defaultdict
+from pathlib import Path
+
+from .common import AREA_BY_KEY, AREA_NAMES, AREAS, PROCESSED, http_get, normalize_area, now_utc, write_if_changed
+
+log = logging.getLogger(__name__)
+
+HUBS = [
+    {"id": "flu", "name": "Influenza", "repo": "cdcepi/FluSight-forecast-hub", "ensemble": "FluSight-ensemble",
+     "targets": {"hosp": "wk inc flu hosp", "ed": "wk inc flu prop ed visits"},
+     "observed": {"hosp": ("csv", "target-data/target-hospital-admissions.csv", "date", "value"),
+                  "ed": ("csv", "target-data/target-ed-visits-prop.csv", "date", "value")}},
+    {"id": "covid", "name": "COVID-19", "repo": "CDCgov/covid19-forecast-hub", "ensemble": "CovidHub-ensemble",
+     "targets": {"hosp": "wk inc covid hosp", "ed": "wk inc covid prop ed visits"},
+     "observed": {"hosp": ("csv", "target-data/covid-hospital-admissions.csv", "target_end_date", "value"),
+                  "ed": ("parquet", "target-data/time-series.parquet", None, None)}},
+    {"id": "rsv", "name": "RSV", "repo": "CDCgov/rsv-forecast-hub", "ensemble": "RSVHub-ensemble",
+     "targets": {"hosp": "wk inc rsv hosp", "ed": "wk inc rsv prop ed visits"},
+     "observed": {"hosp": ("parquet", "target-data/time-series.parquet", None, None),
+                  "ed": ("parquet", "target-data/time-series.parquet", None, None)}},
+]
+QUANTILES = {"0.025": "q025", "0.25": "q25", "0.5": "q50", "0.75": "q75", "0.975": "q975"}
+OBSERVED_WEEKS = 26
+SKIP_MODELS = ("baseline", "base_seasonal", "_cat", "lop_norm", "trained_", "ens_q", "HJudge", "equal_cat", "dist_cat")
+
+
+def check(ok: bool, msg: str) -> None:
+    if not ok:
+        raise ValueError(msg)
+
+
+def gh_headers() -> dict:
+    token = os.environ.get("GITHUB_TOKEN")
+    return {"Authorization": f"Bearer {token}"} if token else {}
+
+
+def raw_url(repo: str, path: str) -> str:
+    return f"https://raw.githubusercontent.com/{repo}/main/{urllib.parse.quote(path)}"
+
+
+def repo_tree(repo: str) -> list[str]:
+    data = json.loads(http_get(f"https://api.github.com/repos/{repo}/git/trees/main?recursive=1", headers=gh_headers()))
+    return [t["path"] for t in data.get("tree", []) if t.get("type") == "blob"]
+
+
+def read_table(kind: str, data: bytes) -> list[dict]:
+    if kind == "csv":
+        return list(csv.DictReader(io.StringIO(data.decode("utf-8"))))
+    import pyarrow.parquet as pq  # optional dependency, only needed for parquet sources
+    return pq.read_table(io.BytesIO(data)).to_pylist()
+
+
+def as_date(v) -> str:
+    return v.isoformat()[:10] if hasattr(v, "isoformat") else str(v)[:10]
+
+
+def observed_series(hub: dict, key: str, cache: dict) -> list[list]:
+    """National weekly observations for one target, oldest first."""
+    kind, path, date_col, value_col = hub["observed"][key]
+    if path not in cache:
+        cache[path] = read_table(kind, http_get(raw_url(hub["repo"], path), timeout=180))
+    rows = cache[path]
+    if not rows:
+        return []
+    cols = rows[0].keys()
+    if date_col is None:  # hubverse time-series: pick columns by name
+        date_col = next(c for c in ("target_end_date", "date") if c in cols)
+        value_col = next(c for c in ("observation", "value") if c in cols)
+    out = {}
+    as_of_col = "as_of" if "as_of" in cols else None
+    latest_as_of = max((as_date(r[as_of_col]) for r in rows), default=None) if as_of_col else None
+    for r in rows:
+        if str(r.get("location")) != "US":
+            continue
+        if "target" in cols and r.get("target") != hub["targets"][key]:
+            continue
+        if as_of_col and as_date(r[as_of_col]) != latest_as_of:
+            continue
+        try:
+            out[as_date(r[date_col])] = float(r[value_col])
+        except (TypeError, ValueError):
+            continue
+    series = sorted(out.items())[-OBSERVED_WEEKS:]
+    return [[d, v] for d, v in series]
+
+
+def quantile_rows(rows: list[dict], target: str) -> dict:
+    """{target_end_date: {quantile: value}} for the US."""
+    out: dict = defaultdict(dict)
+    for r in rows:
+        if str(r.get("location")) != "US" or r.get("target") != target or r.get("output_type") != "quantile":
+            continue
+        try:
+            h = int(float(r["horizon"]))
+            if h < 0:
+                continue
+            q = f"{float(r['output_type_id']):g}"
+            out[as_date(r["target_end_date"])][q] = float(r["value"])
+        except (KeyError, TypeError, ValueError):
+            continue
+    return out
+
+
+def forecasts() -> dict:
+    out = {"generated": now_utc().isoformat(), "hubs": []}
+    for hub in HUBS:
+        tree = repo_tree(hub["repo"])
+        ens_files = sorted(p for p in tree if p.startswith(f"model-output/{hub['ensemble']}/"))
+        if not ens_files:
+            raise ValueError(f"no ensemble files in {hub['repo']}")
+        latest = ens_files[-1]
+        ref = Path(latest).name[:10]
+        ens_rows = read_table("csv" if latest.endswith(".csv") else "parquet", http_get(raw_url(hub["repo"], latest)))
+
+        # every other model that submitted for the same reference date
+        model_rows = {}
+        for p in tree:
+            parts = p.split("/")
+            if (len(parts) == 3 and parts[0] == "model-output" and parts[2].startswith(ref)
+                    and parts[1] != hub["ensemble"] and not any(s in parts[1] for s in SKIP_MODELS)
+                    and parts[2].endswith((".csv", ".parquet"))):
+                try:
+                    model_rows[parts[1]] = read_table("csv" if p.endswith(".csv") else "parquet",
+                                                      http_get(raw_url(hub["repo"], p), timeout=120))
+                except Exception as exc:  # a broken team file shouldn't sink the hub
+                    log.warning("skipping %s: %s", p, exc)
+
+        cache: dict = {}
+        targets = {}
+        for key, target in hub["targets"].items():
+            ens = quantile_rows(ens_rows, target)
+            if not ens:
+                continue
+            try:
+                observed = observed_series(hub, key, cache)
+            except Exception as exc:
+                log.warning("%s %s observed data failed: %s", hub["id"], key, exc)
+                observed = []
+            fan = [{"date": d, **{QUANTILES[q]: qs[q] for q in QUANTILES if q in qs}} for d, qs in sorted(ens.items())]
+            models = []
+            for mid, rows in sorted(model_rows.items()):
+                med = [[d, qs["0.5"]] for d, qs in sorted(quantile_rows(rows, target).items()) if "0.5" in qs]
+                if med:
+                    models.append({"id": mid, "median": med})
+            targets[key] = {"target": target, "observed": observed, "ensemble": fan, "models": models}
+        out["hubs"].append({"id": hub["id"], "name": hub["name"], "repo": hub["repo"], "ensemble": hub["ensemble"],
+                            "reference_date": ref, "targets": targets})
+        log.info("%s: ensemble %s, %d other models", hub["id"], ref, len(model_rows))
+    return out
+
+
+def validate_forecasts(obj: dict) -> None:
+    check(obj["hubs"], "no hubs")
+    for hub in obj["hubs"]:
+        check(hub["targets"], f"{hub['id']}: no targets")
+        for key, t in hub["targets"].items():
+            check(t["ensemble"], f"{hub['id']} {key}: empty ensemble")
+            dates = [f["date"] for f in t["ensemble"]]
+            check(dates == sorted(dates), "ensemble dates out of order")
+            for f in t["ensemble"]:
+                vals = [f[k] for k in ("q025", "q25", "q50", "q75", "q975") if k in f]
+                check(all(math.isfinite(v) and v >= 0 for v in vals), "bad quantile value")
+                check(vals == sorted(vals), f"{hub['id']} {key}: quantiles not increasing")
+                if key == "ed":
+                    check(all(v <= 1 for v in vals), "ED proportion above 1")
+
+
+# --- Rt (CFA) -------------------------------------------------------------------
+
+RT_DATASET = "ahfs-x44r"
+
+
+def soql(dataset: str, params: dict) -> list[dict]:
+    url = f"https://data.cdc.gov/resource/{dataset}.json?" + urllib.parse.urlencode(params)
+    headers = {}
+    if os.environ.get("SOCRATA_APP_TOKEN"):
+        headers["X-App-Token"] = os.environ["SOCRATA_APP_TOKEN"]
+    return json.loads(http_get(url, headers=headers, timeout=120))
+
+
+def rt() -> dict:
+    latest = soql(RT_DATASET, {"$select": "max(origin_date) as d"})[0]["d"]
+    rows = soql(RT_DATASET, {"$where": f"origin_date = '{latest}' AND hsa_code IS NULL AND county_code IS NULL",
+                             "$limit": "50000"})
+    best: dict = {}
+    for r in rows:
+        try:
+            med, lo, hi = float(r["median"]), float(r["lower_95"]), float(r["upper_95"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        level = (r.get("estimate_level") or "").lower()
+        code = "US" if "nation" in level or (r.get("state_code") or "").upper() == "US" else (r.get("state_code") or "").upper()
+        if code != "US" and code not in AREA_NAMES:
+            code = AREA_BY_KEY.get(normalize_area(r.get("state_name", "")), "")
+        if not code:
+            continue
+        disease = (r.get("disease") or "").strip()
+        key = (disease, code)
+        target = as_date(r.get("target_date", ""))
+        # keep the estimate closest to the origin date (the nowcast), not later forecast horizons
+        if target > as_date(latest):
+            continue
+        if key not in best or target > best[key]["date"]:
+            best[key] = {"disease": disease, "area": code, "name": AREA_NAMES.get(code, code), "date": target,
+                         "median": round(med, 3), "lower": round(lo, 3), "upper": round(hi, 3),
+                         "p_growing": round(float(r.get("p_growing") or 0), 3), "category": r.get("category", "")}
+    diseases = sorted({d for d, _ in best})
+    return {"generated": now_utc().isoformat(), "origin_date": as_date(latest), "source": RT_DATASET,
+            "diseases": diseases, "estimates": sorted(best.values(), key=lambda x: (x["disease"], -x["median"]))}
+
+
+def validate_rt(obj: dict) -> None:
+    check(obj["estimates"], "no Rt estimates")
+    for e in obj["estimates"]:
+        check(0 < e["lower"] <= e["median"] <= e["upper"] < 10, f"implausible Rt {e}")
+
+
+# --- Wastewater (NWSS WVAL) ------------------------------------------------------
+
+WVAL_DATASET = "atcp-73re"
+# CDC's category cut points (upper bound of Very Low, Low, Moderate, High), read from the dataset itself
+WVAL_CUTS = {"SARS-CoV-2": [2.6, 4.9, 7.9, 11.6], "Influenza A virus": [2.4, 5.5, 10.2, 15.6], "RSV": [1.7, 3.4, 5.4, 8.1]}
+CATEGORIES = ["Very Low", "Low", "Moderate", "High", "Very High"]
+WW_WEEKS = 26
+
+
+def category(pathogen: str, value: float) -> str:
+    for cut, name in zip(WVAL_CUTS[pathogen], CATEGORIES):
+        if value <= cut:
+            return name
+    return CATEGORIES[-1]
+
+
+def wastewater() -> dict:
+    latest = soql(WVAL_DATASET, {"$select": "max(week_end) as d"})[0]["d"][:10]
+    start = (dt.date.fromisoformat(latest) - dt.timedelta(weeks=WW_WEEKS - 1)).isoformat()
+    rows, offset = [], 0
+    while True:
+        page = soql(WVAL_DATASET, {"$select": "state_territory,site,week_end,pathogen_target,site_wval",
+                                   "$where": f"week_end >= '{start}'", "$limit": "50000", "$offset": str(offset),
+                                   "$order": "week_end,site,pathogen_target"})
+        rows.extend(page)
+        if len(page) < 50000:
+            break
+        offset += 50000
+    vals: dict = defaultdict(list)   # (pathogen, area, week) -> site values
+    for r in rows:
+        p = r.get("pathogen_target")
+        if p not in WVAL_CUTS:
+            continue
+        try:
+            v = float(r["site_wval"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if not math.isfinite(v) or v > 1e4:  # the dataset contains a few corrupt, astronomically large values
+            continue
+        wk = as_date(r["week_end"])
+        vals[(p, "US", wk)].append(v)
+        code = AREA_BY_KEY.get(normalize_area(r.get("state_territory", "")))
+        if code:
+            vals[(p, code, wk)].append(v)
+    weeks = sorted({k[2] for k in vals})
+    out = {"generated": now_utc().isoformat(), "source": WVAL_DATASET, "latest_week": weeks[-1] if weeks else None,
+           "weeks": weeks, "cuts": WVAL_CUTS, "pathogens": []}
+    for p in WVAL_CUTS:
+        national = []
+        for w in weeks:
+            v = vals.get((p, "US", w))
+            national.append(round(statistics.median(v), 2) if v else None)
+        states = []
+        for code, _, name in AREAS[1:]:
+            series = [vals.get((p, code, w)) for w in weeks]
+            last = series[-1]
+            if not last:
+                continue
+            now = statistics.median(last)
+            earlier = series[-4] if len(series) >= 4 else None
+            change = None
+            if earlier:
+                before = statistics.median(earlier)
+                change = round((now - before) / before, 3) if before > 0 else None
+            states.append({"area": code, "name": name, "wval": round(now, 2), "level": category(p, now),
+                           "sites": len(last), "change_3wk": change})
+        out["pathogens"].append({"id": p, "national": national,
+                                 "national_level": category(p, national[-1]) if national and national[-1] is not None else None,
+                                 "states": states})
+    return out
+
+
+def validate_wastewater(obj: dict) -> None:
+    check(obj["weeks"] and obj["weeks"] == sorted(obj["weeks"]), "bad weeks")
+    for p in obj["pathogens"]:
+        check(len(p["national"]) == len(obj["weeks"]), "series length mismatch")
+        check(bool(p["states"]), f"{p['id']}: no states")
+        for s in p["states"]:
+            check(0 <= s["wval"] < 1e4, "implausible WVAL")
+
+
+# --- runner -------------------------------------------------------------------------
+
+def build_one(name: str, fn, validate, out_dir: Path) -> bool:
+    path = out_dir / f"{name}.json"
+    try:
+        obj = fn()
+        validate(obj)
+    except Exception as exc:
+        log.warning("%s failed (%s); keeping the previous %s", name, exc, path.name if path.exists() else "file (none yet)")
+        return False
+    write_if_changed(path, obj, compact=True)
+    log.info("%s updated", name)
+    return True
+
+
+def run(out_dir: Path = PROCESSED) -> dict:
+    return {name: build_one(name, fn, val, out_dir) for name, fn, val in (
+        ("forecasts", forecasts, validate_forecasts),
+        ("rt", rt, validate_rt),
+        ("wastewater", wastewater, validate_wastewater),
+    )}
