@@ -29,7 +29,7 @@ def render(summary: dict, title: str, path: Path) -> Path:
     fig.text(0.05, 0.9, f"{title.upper()}  ·  BASELINE  ·  MMWR WEEK {cur['week']}, {cur['year']}",
              fontsize=13, family="monospace", color=INK, weight="bold")
     label = "SAMPLE DATA" if summary.get("sample") else f"week ending {cur['week_ending']}"
-    fig.text(0.05, 0.75, f"{head['above']} of {head['total']} diseases above baseline",
+    fig.text(0.05, 0.75, f"{head['above']} of {head['total'] - head.get('other', 0)} diseases above baseline",
              fontsize=30, color=INK, weight="bold")
     fig.text(0.05, 0.69, f"Last 4 weeks vs. the same weeks in {', '.join(map(str, summary['baseline_years']))} · {label}",
              fontsize=13, color="#444444")

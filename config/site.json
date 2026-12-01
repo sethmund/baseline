@@ -1,12 +1,12 @@
 {
-  "title": "PHealthy",
-  "tagline": "What's normal, what isn't, and by how much.",
+  "title": "Endemicity",
+  "tagline": "Infectious disease in the US, measured against its own normal.",
   "product": "Baseline",
   "description": "Weekly US infectious disease surveillance, compared against each disease's own recent history. By Seth Edmunds, PhD, MPH.",
   "author": "Seth Edmunds, PhD, MPH",
-  "base_url": "https://phealthy.org",
+  "base_url": "https://endemicity.org",
   "local_url": "http://127.0.0.1:8000",
-  "custom_domain": "phealthy.org",
+  "custom_domain": "endemicity.org",
   "links": {
     "bluesky": "https://bsky.app/profile/phealthy.bsky.social",
     "reddit": "https://www.reddit.com/r/ID_News/",

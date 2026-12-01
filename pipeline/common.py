@@ -22,7 +22,7 @@ RAW = DATA / "raw"
 WEB = ROOT / "web"
 SITE = ROOT / "site"
 
-USER_AGENT = "phealthy-baseline/1.0 (+https://github.com/sethmund/baseline)"
+USER_AGENT = "endemicity-baseline/1.0 (+https://github.com/sethmund/baseline)"
 MAX_RESPONSE_BYTES = 20 * 1024 * 1024
 
 

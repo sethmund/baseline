@@ -106,7 +106,7 @@ def crossref_meta(msg: dict) -> dict:
 
 
 def lookup_doi(doi: str, fetch=None) -> dict | None:
-    fetch = fetch or (lambda u: http_get(u, headers={"User-Agent": "Baseline (https://phealthy.org)"},
+    fetch = fetch or (lambda u: http_get(u, headers={"User-Agent": "Baseline (https://endemicity.org)"},
                                         timeout=20, attempts=2))
     try:
         return crossref_meta(json.loads(fetch("https://api.crossref.org/works/" + urllib.parse.quote(doi, safe="/:;()._-")))["message"])

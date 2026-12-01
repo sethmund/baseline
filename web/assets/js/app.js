@@ -1,4 +1,4 @@
-/* PHealthy · Baseline
+/* Endemicity · Baseline
  * Renders the JSON in data/ into the page. External text (feed headlines,
  * your content files) is only ever inserted as text nodes, never as HTML.
  */

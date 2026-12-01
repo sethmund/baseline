@@ -1,10 +1,10 @@
-# Going live on phealthy.org
+# Going live on endemicity.org
 
 The site is built and published by GitHub Actions to GitHub Pages, with Cloudflare handling DNS, HTTPS headers and (optionally) analytics. Allow about an hour, most of it waiting for DNS and certificates.
 
 ## 1. Register the domain
 
-Buy `phealthy.org` at Cloudflare Registrar. Turn on 2FA for your Cloudflare account.
+Buy `endemicity.org` at Cloudflare Registrar. Turn on 2FA for your Cloudflare account.
 
 ## 2. Turn on GitHub Pages
 
@@ -19,11 +19,11 @@ The repository must be public for free GitHub Pages.
 
 ## 3. Verify the domain with GitHub (do this before adding DNS)
 
-**Your GitHub profile > Settings > Pages > Add a domain:** `phealthy.org`. GitHub gives you a TXT record; add it in Cloudflare DNS and click Verify. This prevents a domain takeover if Pages is ever switched off.
+**Your GitHub profile > Settings > Pages > Add a domain:** `endemicity.org`. GitHub gives you a TXT record; add it in Cloudflare DNS and click Verify. This prevents a domain takeover if Pages is ever switched off.
 
 ## 4. Point DNS at GitHub Pages
 
-In Cloudflare > `phealthy.org` > DNS, add these with **Proxy status: DNS only (grey cloud)** for now:
+In Cloudflare > `endemicity.org` > DNS, add these with **Proxy status: DNS only (grey cloud)** for now:
 
 | Type | Name | Content |
 |---|---|---|
@@ -37,9 +37,9 @@ In Cloudflare > `phealthy.org` > DNS, add these with **Proxy status: DNS only (g
 | AAAA | @ | 2606:50c0:8003::153 |
 | CNAME | www | sethmund.github.io |
 
-Then in the repo: **Settings > Pages > Custom domain:** `phealthy.org`, save, wait for the DNS check, and tick **Enforce HTTPS** once GitHub has issued the certificate (can take up to an hour).
+Then in the repo: **Settings > Pages > Custom domain:** `endemicity.org`, save, wait for the DNS check, and tick **Enforce HTTPS** once GitHub has issued the certificate (can take up to an hour).
 
-The production build writes `CNAME` and uses `base_url` from `config/site.json`, so social cards and the RSS feed point at phealthy.org.
+The production build writes `CNAME` and uses `base_url` from `config/site.json`, so social cards and the RSS feed point at endemicity.org.
 
 ## 5. Turn on the Cloudflare proxy and security headers
 
@@ -67,14 +67,14 @@ Check the result at https://securityheaders.com and https://observatory.mozilla.
 
 Pick one; both are free for a site this size, cookieless, and need no consent banner.
 
-- **Cloudflare Web Analytics** (simplest with the proxy on): Cloudflare > Analytics & Logs > Web Analytics > add `phealthy.org` with automatic setup. Nothing to change in the repo. To use the JS snippet instead, set `"provider": "cloudflare"` and `"cloudflare_token"` in `config/site.json`.
+- **Cloudflare Web Analytics** (simplest with the proxy on): Cloudflare > Analytics & Logs > Web Analytics > add `endemicity.org` with automatic setup. Nothing to change in the repo. To use the JS snippet instead, set `"provider": "cloudflare"` and `"cloudflare_token"` in `config/site.json`.
 - **GoatCounter**: create a site at goatcounter.com, then set `"provider": "goatcounter"` and `"goatcounter_code": "<your code>"`.
 
 Analytics only loads in production builds, never in local previews. The page's Content Security Policy is updated automatically to allow it.
 
 ## 7. Bluesky handle
 
-Bluesky > Settings > Account > Handle > I have my own domain > `phealthy.org`. Add the `_atproto` TXT record it shows to Cloudflare DNS, then verify. Your followers and posts carry over.
+Optional. To give the site its own Bluesky account, create one and set its handle to `endemicity.org`: Settings > Account > Handle > I have my own domain. Add the `_atproto` TXT record it shows to Cloudflare DNS, then verify. Your personal @phealthy account stays as it is.
 
 The social card image changes file name every week (`og/baseline-YYYY-wNN.png`), so each new Bluesky post of the homepage shows that week's chart.
 
@@ -92,7 +92,7 @@ Create a list with a provider that offers an HTML embed form (e.g. Buttondown), 
 
 | | `make site` + `make serve` | Deploy workflow |
 |---|---|---|
-| Base URL | `http://127.0.0.1:8000` | `https://phealthy.org` |
+| Base URL | `http://127.0.0.1:8000` | `https://endemicity.org` |
 | Analytics | never | if configured |
 | `CNAME` file | no | yes |
 | Headers | sent by `scripts/serve.py` | sent by Cloudflare |

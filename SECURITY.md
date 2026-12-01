@@ -19,7 +19,7 @@ The site is static files on GitHub Pages behind Cloudflare. There is no login, d
 - No cookies. Analytics is off by default; the supported options (Cloudflare Web Analytics, GoatCounter) are cookieless.
 
 **Domain**
-- Verify `phealthy.org` in your GitHub account (Settings > Pages > Verified domains). This stops anyone else's GitHub Pages site from claiming your domain if Pages is ever turned off.
+- Verify `endemicity.org` in your GitHub account (Settings > Pages > Verified domains). This stops anyone else's GitHub Pages site from claiming your domain if Pages is ever turned off.
 - Turn on Cloudflare registrar lock and 2FA on Cloudflare and GitHub.
 
 **Repository and automation**

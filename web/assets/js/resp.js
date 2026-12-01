@@ -1,4 +1,4 @@
-/* PHealthy · Respiratory: forecasts, Rt, wastewater. Text from data is inserted as text only. */
+/* Endemicity · Respiratory: forecasts, Rt, wastewater. Text from data is inserted as text only. */
 "use strict";
 
 (function () {

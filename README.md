@@ -1,4 +1,4 @@
-# Baseline · phealthy.org
+# Baseline · endemicity.org
 
 Weekly US infectious disease surveillance, comparing each disease to its own recent history. *What's normal, what isn't, and by how much.*
 
@@ -6,7 +6,7 @@ The site is static: a Python pipeline turns CDC data and your hand-written conte
 
 ```
 CDC NNDSS (data.cdc.gov) ──┐
-WHO / CDC / ECDC / CIDRAP ─┤──► pipeline/ ──► data/processed/*.json ──► site/ ──► GitHub Pages ──► phealthy.org
+WHO / CDC / ECDC / CIDRAP ─┤──► pipeline/ ──► data/processed/*.json ──► site/ ──► GitHub Pages ──► endemicity.org
 content/ (you write) ──────┘                   (committed)              (built)
 ```
 
@@ -75,12 +75,12 @@ data/processed JSON the site reads (committed; updated by Actions)
 data/raw/      weekly CDC archive
 scripts/       serve.py (local preview), get_fonts.py
 tests/         pytest
-docs/          DEPLOY.md: going live on phealthy.org
+docs/          DEPLOY.md: going live on endemicity.org
 ```
 
 ## Going live
 
-See [docs/DEPLOY.md](docs/DEPLOY.md). In short: point phealthy.org at GitHub Pages, set `DEPLOY_ENABLED=true`, add security headers at Cloudflare.
+See [docs/DEPLOY.md](docs/DEPLOY.md). In short: point endemicity.org at GitHub Pages, set `DEPLOY_ENABLED=true`, add security headers at Cloudflare.
 
 ## Security
 
