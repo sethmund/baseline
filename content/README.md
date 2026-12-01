@@ -1,0 +1,85 @@
+# Content you edit by hand
+
+Everything in this folder is written by you. The pipeline reads it, checks it, and copies it into the site.
+
+## `note.md`: the weekly note
+
+Two header lines, a `---`, then the note:
+
+```
+issue: 12
+date: 2027-02-23
+---
+Pertussis is still above its range in the Midwest...
+```
+
+Plain text. A blank line starts a new paragraph.
+
+## `papers.json`: selected papers
+
+```json
+{
+  "label": "Selected papers",
+  "digest_url": "https://phealthy.org/papers/2027-02-23",
+  "papers": [
+    {
+      "journal": "Emerging Infectious Diseases",
+      "title": "Short version of the title",
+      "url": "https://doi.org/10.3201/eid...",
+      "why": "One line in your words on why it matters.",
+      "pathogen": "Bordetella pertussis",
+      "place": "United States",
+      "study_type": "Surveillance analysis"
+    }
+  ]
+}
+```
+
+`url` must start with `https://`. Up to 6 show on the homepage.
+
+## `emerging/`: Off the chart
+
+`emerging/events.json` lists tracked events. Each event has a CSV of cumulative counts named after its `id`.
+
+```json
+{
+  "growth_threshold": 0.2,
+  "events": [
+    {
+      "id": "ebola-drc-2026",
+      "pathogen": "Ebola (Bundibugyo)",
+      "place": "DRC and Uganda",
+      "scope": "international",
+      "declared": "2026-05-15",
+      "active": true,
+      "ended": "",
+      "what_it_means": "CDC rates the risk to the US public as low.",
+      "source_name": "WHO DON",
+      "source_url": "https://www.who.int/emergencies/disease-outbreak-news"
+    }
+  ]
+}
+```
+
+`emerging/ebola-drc-2026.csv`, one row per situation report, cumulative numbers:
+
+```
+date,cum_cases,cum_deaths,source_url
+2026-05-15,12,4,https://...
+2026-05-19,31,9,https://...
+```
+
+The pipeline turns cumulative counts into weekly new cases, then labels the event Growing, Holding or Slowing by comparing the last two weeks to the two before (the threshold is `growth_threshold`, 20% by default). Set `"active": false` and fill `ended` when an event is declared over; it moves to the "Recently ended" line for 60 days.
+
+## `signals_overrides.json`
+
+The signals feed is automatic. Use this file to correct it, keyed by the item's link:
+
+```json
+{
+  "overrides": {
+    "https://www.cidrap.umn.edu/...": {"ref": "Highest for this week since 2019", "pin": true},
+    "https://example.org/irrelevant": {"hide": true}
+  }
+}
+```

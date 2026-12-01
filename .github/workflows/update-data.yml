@@ -1,0 +1,64 @@
+name: Update data
+
+on:
+  schedule:
+    - cron: "17 14 * * *"   # daily: picks up CDC's weekly NNDSS release whenever it lands
+    - cron: "41 */6 * * *"  # every 6 hours: signals feeds
+  workflow_dispatch:
+    inputs:
+      job:
+        description: What to update
+        type: choice
+        options: [all, baseline, signals, content]
+        default: all
+  push:
+    branches: [main]
+    paths: ["content/**", "config/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Baseline (CDC NNDSS)
+        if: >-
+          github.event.schedule == '17 14 * * *' ||
+          (github.event_name == 'workflow_dispatch' && (inputs.job == 'all' || inputs.job == 'baseline'))
+        env:
+          SOCRATA_APP_TOKEN: ${{ secrets.SOCRATA_APP_TOKEN }}
+        run: python -m pipeline baseline
+
+      - name: Signals
+        if: >-
+          github.event.schedule == '41 */6 * * *' ||
+          (github.event_name == 'workflow_dispatch' && (inputs.job == 'all' || inputs.job == 'signals'))
+        run: python -m pipeline signals
+
+      - name: Content (note, papers, emerging)
+        run: python -m pipeline content
+
+      - name: Commit changes
+        run: |
+          git config user.name "baseline-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/processed data/raw
+          if git diff --cached --quiet; then
+            echo "No data changes."
+            exit 0
+          fi
+          git commit -m "data: update $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

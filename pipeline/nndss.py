@@ -1,0 +1,182 @@
+"""Fetch CDC NNDSS weekly data and build the Baseline JSON files."""
+from __future__ import annotations
+
+import json
+import logging
+import os
+import urllib.parse
+from collections import defaultdict
+from pathlib import Path
+
+from . import baseline_stats as bs
+from .common import (AREA_NAMES, AREAS, CONFIG, PROCESSED, RAW, area_code, http_get, load_json,
+                     mmwr_week_end, now_utc, write_if_changed, write_json, write_json_gz)
+
+log = logging.getLogger(__name__)
+PAGE = 50000
+MISSING_FLAGS = {"U", "N", "NN", "NP", "NC"}
+
+
+def label_for(disease: dict, year: int) -> str:
+    labels = disease["labels"]
+    return labels.get(str(year), labels["default"])
+
+
+def soql_quote(s: str) -> str:
+    return "'" + s.replace("'", "''") + "'"
+
+
+def fetch_rows(cfg: dict, years: list[int]) -> list[dict]:
+    """Pull the configured diseases for the given years from Socrata, paging as needed."""
+    src = cfg["source"]
+    labels = sorted({label_for(d, y) for d in cfg["diseases"] for y in years})
+    where = (f"year in({','.join(soql_quote(str(y)) for y in years)}) "
+             f"AND label in({','.join(soql_quote(lab) for lab in labels)})")
+    headers = {"Accept": "application/json"}
+    token = os.environ.get("SOCRATA_APP_TOKEN")
+    if token:
+        headers["X-App-Token"] = token
+    rows: list[dict] = []
+    offset = 0
+    while True:
+        params = {
+            "$select": "states,year,week,label,m1,m1_flag,m3,m3_flag",
+            "$where": where,
+            "$order": "year,week,label,states",
+            "$limit": str(PAGE),
+            "$offset": str(offset),
+        }
+        url = f"https://{src['domain']}/resource/{src['dataset']}.json?" + urllib.parse.urlencode(params)
+        page = json.loads(http_get(url, headers=headers, timeout=120))
+        if not isinstance(page, list):
+            raise ValueError("unexpected Socrata response")
+        rows.extend(page)
+        log.info("fetched %d rows (offset %d)", len(page), offset)
+        if len(page) < PAGE:
+            return rows
+        offset += PAGE
+
+
+def parse_count(value, flag) -> int | None:
+    """NNDSS cells: a number, '-' (no cases, i.e. 0), or a code meaning missing."""
+    if value not in (None, ""):
+        try:
+            return int(round(float(value)))
+        except (TypeError, ValueError):
+            return None
+    flag = (flag or "").strip()
+    if flag == "-":
+        return 0
+    return None
+
+
+def build_series(rows: list[dict], cfg: dict):
+    """series[disease_id][area_code][(year, week)] = count or None."""
+    by_label: dict[tuple[str, int], str] = {}
+    years = {int(r["year"]) for r in rows if r.get("year")}
+    for d in cfg["diseases"]:
+        for y in years:
+            by_label[(label_for(d, y), y)] = d["id"]
+    series: dict = defaultdict(lambda: defaultdict(dict))
+    for r in rows:
+        try:
+            year, week = int(r["year"]), int(float(r["week"]))
+        except (KeyError, TypeError, ValueError):
+            continue
+        did = by_label.get((r.get("label", ""), year))
+        code = area_code(r.get("states", ""))
+        if did is None or code is None:
+            continue
+        series[did][code][(year, week)] = parse_count(r.get("m1"), r.get("m1_flag"))
+    return series
+
+
+def latest_week(series, cfg) -> tuple[int, int]:
+    keys = [k for d in cfg["diseases"] for k in series.get(d["id"], {}).get("US", {})]
+    if not keys:
+        raise ValueError("no national rows found; check labels and area names")
+    return max(keys)
+
+
+def archive_week(rows: list[dict], current: tuple[int, int], raw_dir: Path = RAW / "nndss") -> Path | None:
+    """Keep the rows for each newly published week, as first published."""
+    year, week = current
+    path = raw_dir / str(year) / f"week-{week:02d}.json.gz"
+    if path.exists():
+        return None
+    subset = [r for r in rows if r.get("year") == str(year) and int(float(r.get("week", 0))) == week]
+    write_json_gz(path, {"fetched": now_utc().isoformat(), "rows": subset})
+    return path
+
+
+def compute(series, cfg: dict, *, sample: bool = False) -> tuple[dict, dict[str, dict]]:
+    current = latest_week(series, cfg)
+    keys, pos = bs.week_index(cfg["first_year"], current)
+    years, n = cfg["baseline_years"], cfg["window_weeks"]
+    summary_results: dict[str, dict] = {}
+    area_files: dict[str, dict] = {}
+    for code, _, _ in AREAS:
+        area_res, area_season = {}, {}
+        for d in cfg["diseases"]:
+            values = series.get(d["id"], {}).get(code, {})
+            if not values:
+                continue
+            area_res[d["id"]] = bs.figure1(values, keys, pos, current, years, n,
+                                           cfg["sd_multiplier"], cfg["min_hist_mean"])
+            area_season[d["id"]] = bs.season(values, keys, pos, current, years, cfg["smooth_weeks"])
+        if area_res:
+            summary_results[code] = area_res
+            area_files[code] = {"area": code, "name": AREA_NAMES[code], "current": list(current),
+                                "results": area_res, "season": area_season}
+
+    us = summary_results.get("US", {})
+    counts = defaultdict(int)
+    for r in us.values():
+        counts[r["status"]] += 1
+    summary = {
+        "sample": sample,
+        "generated": now_utc().isoformat(),
+        "source": cfg["source"],
+        "current": {"year": current[0], "week": current[1],
+                    "week_ending": mmwr_week_end(*current).isoformat()},
+        "baseline_years": years,
+        "window_weeks": n,
+        "sd_multiplier": cfg["sd_multiplier"],
+        "smooth_weeks": cfg["smooth_weeks"],
+        "diseases": [{"id": d["id"], "name": d["name"], "group": d.get("group", "")} for d in cfg["diseases"]],
+        "areas": [{"id": c, "name": AREA_NAMES[c]} for c, _, _ in AREAS if c in summary_results],
+        "headline": {"total": len(us), "normal": counts["normal"], "above": counts["above"],
+                     "below": counts["below"], "other": len(us) - counts["normal"] - counts["above"] - counts["below"]},
+        "results": summary_results,
+    }
+    return summary, area_files
+
+
+def write_outputs(summary: dict, area_files: dict[str, dict], out_dir: Path = PROCESSED) -> None:
+    if not write_if_changed(out_dir / "baseline.json", summary, compact=True):
+        log.info("no new NNDSS data; baseline unchanged")
+        return
+    areas_dir = out_dir / "areas"
+    for code, obj in area_files.items():
+        write_json(areas_dir / f"{code}.json", obj, compact=True)
+    issues_path = out_dir / "issues.json"
+    issues = json.loads(issues_path.read_text()) if issues_path.exists() else []
+    cur = summary["current"]
+    if not summary["sample"] and not any(i["year"] == cur["year"] and i["week"] == cur["week"] for i in issues):
+        issues.append({"year": cur["year"], "week": cur["week"], "week_ending": cur["week_ending"],
+                       "headline": summary["headline"], "published": summary["generated"]})
+        write_json(issues_path, issues)
+
+
+def run() -> dict:
+    cfg = load_json(CONFIG / "baseline.json")
+    years = list(range(cfg["first_year"], now_utc().year + 1))
+    rows = fetch_rows(cfg, years)
+    series = build_series(rows, cfg)
+    summary, area_files = compute(series, cfg)
+    archived = archive_week(rows, (summary["current"]["year"], summary["current"]["week"]))
+    if archived:
+        log.info("archived %s", archived)
+    write_outputs(summary, area_files)
+    log.info("baseline built for %s week %s", summary["current"]["year"], summary["current"]["week"])
+    return summary

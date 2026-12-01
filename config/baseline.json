@@ -1,0 +1,29 @@
+{
+  "source": {
+    "domain": "data.cdc.gov",
+    "dataset": "x9gk-5huc",
+    "name": "CDC NNDSS Weekly Data",
+    "url": "https://data.cdc.gov/Public-Health-Surveillance/NNDSS-Weekly-Data/x9gk-5huc"
+  },
+  "first_year": 2022,
+  "baseline_years": [2023, 2024, 2025],
+  "_baseline_years_comment": "x9gk-5huc starts in 2022. 2020-2022 are excluded as pandemic-distorted. Add years as they become available; MMWR's Figure I used 5.",
+  "window_weeks": 4,
+  "sd_multiplier": 2,
+  "min_hist_mean": 5,
+  "_min_hist_mean_comment": "4-week totals averaging below this (and a current total below it) are flagged 'too few cases' instead of above/below.",
+  "smooth_weeks": 3,
+  "diseases": [
+    {"id": "pertussis", "name": "Pertussis", "group": "vaccine-preventable", "labels": {"default": "Pertussis"}},
+    {"id": "salmonellosis", "name": "Salmonellosis", "group": "enteric", "labels": {"default": "Salmonellosis (excluding Salmonella Typhi infection and Salmonella Paratyphi infection)"}},
+    {"id": "campylobacteriosis", "name": "Campylobacteriosis", "group": "enteric", "labels": {"default": "Campylobacteriosis"}},
+    {"id": "stec", "name": "STEC", "group": "enteric", "labels": {"default": "Shiga toxin-producing Escherichia coli (STEC)"}},
+    {"id": "shigellosis", "name": "Shigellosis", "group": "enteric", "labels": {"default": "Shigellosis"}},
+    {"id": "cryptosporidiosis", "name": "Cryptosporidiosis", "group": "enteric", "labels": {"default": "Cryptosporidiosis"}},
+    {"id": "giardiasis", "name": "Giardiasis", "group": "enteric", "labels": {"default": "Giardiasis"}},
+    {"id": "legionellosis", "name": "Legionellosis", "group": "environmental", "labels": {"default": "Legionellosis"}},
+    {"id": "ipd", "name": "Invasive pneumococcal disease", "group": "vaccine-preventable", "labels": {"default": "Invasive pneumococcal disease, all ages, Confirmed"}},
+    {"id": "mumps", "name": "Mumps", "group": "vaccine-preventable", "labels": {"default": "Mumps"}}
+  ],
+  "_labels_comment": "labels maps a year (as a string) to the NNDSS label used that year; 'default' covers every other year. Use this when CDC renames a condition, e.g. {\"default\": \"Varicella disease\", \"2022\": \"Varicella morbidity\"}. Avoid diseases whose case definition changed inside the baseline years."
+}

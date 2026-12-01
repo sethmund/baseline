@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="{{CSP}}">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Methods · {{TITLE}}</title>
+<meta name="description" content="How {{PRODUCT}} compares each disease to its own history.">
+<link rel="canonical" href="{{BASE_URL}}/methods.html">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Methods · {{TITLE}}">
+<meta property="og:image" content="{{OG_IMAGE}}">
+<link rel="stylesheet" href="assets/css/site.css">
+{{ANALYTICS}}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="./"><span class="wordmark">{{TITLE}}<span class="dot">.</span></span><span class="tagline">{{TAGLINE}}</span></a>
+    <nav aria-label="Main" class="nav"><a href="./">Home</a><a href="./#subscribe" class="nav-cta">Subscribe</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <article class="prose">
+    <h1>Methods</h1>
+
+    <h2>Data</h2>
+    <p>Weekly counts come from CDC's National Notifiable Diseases Surveillance System (NNDSS), dataset <a href="https://data.cdc.gov/Public-Health-Surveillance/NNDSS-Weekly-Data/x9gk-5huc">x9gk-5huc</a> on data.cdc.gov. Each week's count is used exactly as CDC first published it. Those first reports are incomplete, because health departments keep sending cases for weeks afterward, but the baseline years were also counted from their first reports, so the comparison is like with like.</p>
+    <p>A cell CDC marks as unavailable (U), not reportable (N), not nationally notifiable (NN) or not published (NP) is treated as missing, not as zero. A dash means no cases were reported and counts as zero.</p>
+
+    <h2>Figure 1</h2>
+    <p>This follows the method CDC used for MMWR's Figure I. For each disease, the current 4-week total is compared with 4-week totals from the baseline years: the same 4 weeks, the 4 weeks before them, and the 4 weeks after them. That gives three comparison periods per baseline year.</p>
+    <ul>
+      <li><b>Ratio</b>: the current 4-week total divided by the mean of the comparison totals.</li>
+      <li><b>Historical limits</b>: the mean plus or minus 2 standard deviations of the comparison totals, shown as the shaded band.</li>
+      <li><b>Above or below normal</b>: the current total falls outside those limits.</li>
+      <li><b>Too few cases</b>: both the current total and the historical mean are under 5, too small to call either way.</li>
+    </ul>
+
+    <h2>Baseline years</h2>
+    <p>The baseline uses 2023, 2024 and 2025. The 2020 to 2022 seasons are left out because COVID-19 changed both transmission and testing for many of these diseases. CDC's weekly dataset on data.cdc.gov starts in 2022, so the baseline will grow to five years as more years are published.</p>
+    <p>Reporting has also become more complete over time, which pushes recent counts up a little relative to older ones. Keep that in mind when a disease sits just above its range.</p>
+
+    <h2>Seasonal panels</h2>
+    <p>Each small chart shows this year's weekly counts against the range of the baseline years for the same week, using 3-week averages to smooth out reporting noise. The gray band runs from the lowest to the highest baseline year, and the dashed line is their median.</p>
+
+    <h2>Which diseases</h2>
+    <p>A disease is included only when CDC publishes it weekly and its case definition stayed the same across the baseline years. Diseases reported only annually, and diseases whose definitions changed recently (Lyme disease in 2022, syphilis in 2026), are left out because a comparison with earlier years would measure the definition change, not the disease.</p>
+
+    <h2>Off the chart</h2>
+    <p>Emerging events have no baseline. Their counts are entered by hand from official situation reports, one row per report. Weekly new cases come from differences in the cumulative totals. An event is labeled growing or slowing when the last two weeks differ from the two weeks before by more than 20%.</p>
+
+    <h2>Signals</h2>
+    <p>Signals are collected automatically from official and news feeds, grouped when several outlets report the same thing, and ranked by source and topic. Only the headline, source and link are shown. Each item links to the original.</p>
+
+    <h2>Code and data</h2>
+    <p>The pipeline, every processed data file, and an archive of each week's CDC data as first published are on <a href="https://github.com/sethmund/baseline">GitHub</a>.</p>
+  </article>
+</main>
+<footer class="wrap footer"><div class="footer-about"><p>© {{YEAR}} {{AUTHOR}}</p></div></footer>
+</body>
+</html>

@@ -1,0 +1,20 @@
+# build output (rebuilt by `make site` and by the deploy workflow)
+site/
+
+# synthetic data for layout work
+data/sample/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# local secrets and editor files
+.env
+.env.*
+*.local.json
+.DS_Store
+.vscode/
+.idea/

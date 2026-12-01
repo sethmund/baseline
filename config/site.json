@@ -1,0 +1,48 @@
+{
+  "title": "PHealthy",
+  "tagline": "What's normal, what isn't, and by how much.",
+  "product": "The Baseline",
+  "description": "Weekly US infectious disease surveillance, compared against each disease's own recent history. By Seth Edmunds, PhD, MPH.",
+  "author": "Seth Edmunds, PhD, MPH",
+  "base_url": "https://phealthy.org",
+  "local_url": "http://127.0.0.1:8000",
+  "custom_domain": "phealthy.org",
+  "links": {
+    "bluesky": "https://bsky.app/profile/phealthy.bsky.social",
+    "reddit": "https://www.reddit.com/r/ID_News/",
+    "github": "https://github.com/sethmund"
+  },
+  "trackers": [
+    {
+      "name": "North America measles tracker",
+      "url": "https://sethmund.github.io/measles-map/",
+      "blurb": "Lab-confirmed cases across the US, Canada and Mexico.",
+      "status": "live"
+    },
+    {
+      "name": "State flu forecast",
+      "url": "https://sethmund.github.io/flu_forecast/",
+      "blurb": "Short-range influenza forecasts for every state.",
+      "status": "live"
+    },
+    {
+      "name": "Measles Rt map",
+      "url": "",
+      "blurb": "How fast measles is spreading, by jurisdiction.",
+      "status": "in development"
+    }
+  ],
+  "subscribe": {
+    "form_action": "",
+    "email_field_name": "email",
+    "_comment": "Paste your newsletter provider's embed form URL here (e.g. Buttondown). Empty hides the email form and shows RSS only."
+  },
+  "analytics": {
+    "provider": "",
+    "goatcounter_code": "",
+    "cloudflare_token": "",
+    "_comment": "provider: '' (off), 'goatcounter', or 'cloudflare'. Only loaded in production builds."
+  },
+  "security_contact": "",
+  "_security_contact_comment": "An email or URL for security reports, e.g. mailto:you@example.org. Empty skips security.txt."
+}

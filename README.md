@@ -1,0 +1,86 @@
+# The Baseline · phealthy.org
+
+Weekly US infectious disease surveillance, comparing each disease to its own recent history. *What's normal, what isn't, and by how much.*
+
+The site is static: a Python pipeline turns CDC data and your hand-written content into JSON files, and a plain HTML/CSS/JS page renders them. There is no server, database or framework to maintain.
+
+```
+CDC NNDSS (data.cdc.gov) ──┐
+WHO / CDC / ECDC / CIDRAP ─┤──► pipeline/ ──► data/processed/*.json ──► site/ ──► GitHub Pages ──► phealthy.org
+content/ (you write) ──────┘                   (committed)              (built)
+```
+
+## Run it locally
+
+Requires Python 3.11 or newer.
+
+```bash
+make setup     # install matplotlib, defusedxml, pytest
+make fonts     # download the fonts once (IBM Plex, Source Serif; SIL Open Font License)
+make sample    # build the site from synthetic data, to look at the layout
+make serve     # open http://127.0.0.1:8000
+```
+
+With real data:
+
+```bash
+make data      # pull CDC NNDSS + signals feeds, rebuild content
+make site      # build site/ from data/processed
+make serve
+```
+
+No `make` (e.g. Windows)? Use the commands directly: `python -m pipeline baseline`, `python -m pipeline signals`, `python -m pipeline content`, `python -m pipeline site`, `python scripts/serve.py`.
+
+`make sample` writes to `data/sample/` and shows a yellow "Sample data" banner, so synthetic numbers never end up in the real files.
+
+## Your weekly routine
+
+Everything you edit is in `content/` (format notes in [content/README.md](content/README.md)):
+
+| File | What it is |
+|---|---|
+| `content/note.md` | This week's note, in your words |
+| `content/papers.json` | Hand-picked papers, each with a "why it matters" line |
+| `content/emerging/` | Off the chart: one CSV of cumulative counts per tracked event |
+| `content/signals_overrides.json` | Hide, pin, or add a reference point to an automatic signal |
+
+Commit and push. Once deployment is on, GitHub rebuilds the site by itself.
+
+## What runs automatically
+
+| Workflow | When | What |
+|---|---|---|
+| `update-data.yml` | daily, every 6 h, and when `content/` changes | pulls CDC data (commits only when CDC publishes a new week), refreshes signals, rebuilds content |
+| `deploy.yml` | after each data update, or when code changes | builds and publishes the site. **Off** until you set `DEPLOY_ENABLED` |
+| `ci.yml` | every push and pull request | tests + sample build |
+
+Each newly published CDC week is archived as first published in `data/raw/nndss/`, in case CDC revises or withdraws the dataset.
+
+## Configuration
+
+- `config/baseline.json`: the ten diseases (by their exact NNDSS label), baseline years, Figure 1 settings. To swap a disease, change its `labels.default`; the exact label strings are in the dataset's `label` column.
+- `config/signals.json`: feeds, scoring terms, how many signals to show.
+- `config/site.json`: title, tagline, links, trackers, newsletter form, analytics, security contact.
+
+## Layout
+
+```
+config/        settings you edit
+content/       writing you edit each week
+pipeline/      Python: nndss.py (CDC), baseline_stats.py (Figure 1 math), signals.py,
+               content.py (note, papers, emerging), og_image.py, build_site.py
+web/           page templates, CSS, JS
+data/processed JSON the site reads (committed; updated by Actions)
+data/raw/      weekly CDC archive
+scripts/       serve.py (local preview), get_fonts.py
+tests/         pytest
+docs/          DEPLOY.md: going live on phealthy.org
+```
+
+## Going live
+
+See [docs/DEPLOY.md](docs/DEPLOY.md). In short: point phealthy.org at GitHub Pages, set `DEPLOY_ENABLED=true`, add security headers at Cloudflare.
+
+## Security
+
+See [SECURITY.md](SECURITY.md).

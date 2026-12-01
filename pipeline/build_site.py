@@ -1,0 +1,170 @@
+"""Assemble the static site in site/ from web/ templates and processed data."""
+from __future__ import annotations
+
+import datetime as dt
+import html
+import json
+import logging
+import re
+import shutil
+import urllib.parse
+from pathlib import Path
+from xml.sax.saxutils import escape as xml_escape
+
+from . import og_image
+from .common import CONFIG, PROCESSED, SITE, WEB, is_safe_url, load_json, now_utc, write_json
+
+log = logging.getLogger(__name__)
+DATA_FILES = ["baseline.json", "signals.json", "emerging.json", "papers.json", "note.json"]
+TOKEN = re.compile(r"\{\{([A-Z_]+)\}\}")
+SAFE_CODE = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
+
+
+def origin(url: str) -> str:
+    p = urllib.parse.urlparse(url)
+    return f"{p.scheme}://{p.netloc}" if p.scheme == "https" and p.netloc else ""
+
+
+def analytics(cfg: dict, prod: bool) -> tuple[str, dict]:
+    """The analytics tag (production only) and the CSP sources it needs."""
+    a = cfg.get("analytics", {})
+    provider = a.get("provider", "")
+    if not prod or not provider:
+        return "", {}
+    if provider == "goatcounter" and SAFE_CODE.match(a.get("goatcounter_code", "")):
+        code = a["goatcounter_code"]
+        endpoint = f"https://{code}.goatcounter.com"
+        tag = (f'<script data-goatcounter="{endpoint}/count" async src="https://gc.zgo.at/count.js"></script>')
+        return tag, {"script": ["https://gc.zgo.at"], "connect": [endpoint], "img": [endpoint]}
+    if provider == "cloudflare" and SAFE_CODE.match(a.get("cloudflare_token", "")):
+        token = json.dumps({"token": a["cloudflare_token"]})
+        tag = (f"<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
+               f"data-cf-beacon='{html.escape(token, quote=False)}'></script>")
+        return tag, {"script": ["https://static.cloudflareinsights.com"],
+                     "connect": ["https://cloudflareinsights.com"]}
+    log.warning("analytics provider %r is set but its code is missing or invalid; skipping", provider)
+    return "", {}
+
+
+def csp(cfg: dict, extra: dict, prod: bool) -> str:
+    form = origin(cfg.get("subscribe", {}).get("form_action", ""))
+    parts = [
+        "default-src 'none'",
+        "script-src " + " ".join(["'self'", *extra.get("script", [])]),
+        "style-src 'self'",
+        "img-src " + " ".join(["'self'", "data:", *extra.get("img", [])]),
+        "font-src 'self'",
+        "connect-src " + " ".join(["'self'", *extra.get("connect", [])]),
+        "manifest-src 'self'",
+        "base-uri 'none'",
+        "form-action " + " ".join(["'self'", *([form] if form else [])]),
+    ]
+    if prod:
+        parts.append("upgrade-insecure-requests")
+    return "; ".join(parts)
+
+
+def public_config(cfg: dict) -> dict:
+    trackers = [{"name": t["name"], "blurb": t.get("blurb", ""), "status": t.get("status", ""),
+                 "url": t["url"] if is_safe_url(t.get("url", "")) else ""} for t in cfg.get("trackers", [])]
+    sub = cfg.get("subscribe", {})
+    form = sub.get("form_action", "")
+    return {
+        "title": cfg["title"], "tagline": cfg["tagline"], "product": cfg["product"], "author": cfg["author"],
+        "links": {k: v for k, v in cfg.get("links", {}).items() if is_safe_url(v)},
+        "trackers": trackers,
+        "subscribe": {"form_action": form if form.startswith("https://") else "",
+                      "field": re.sub(r"[^a-z_]", "", sub.get("email_field_name", "email")) or "email"},
+    }
+
+
+def rss(cfg: dict, base: str, issues: list[dict], note: dict) -> str:
+    items = []
+    for i in sorted(issues, key=lambda x: (x["year"], x["week"]), reverse=True)[:30]:
+        h = i["headline"]
+        title = f"{cfg['product']}, week {i['week']} of {i['year']}: {h['normal']} of {h['total']} within normal range"
+        link = f"{base}/?week={i['year']}-{i['week']:02d}"
+        pub = dt.datetime.fromisoformat(i["published"]).strftime("%a, %d %b %Y %H:%M:%S +0000")
+        desc = f"{h['above']} above normal, {h['below']} below normal. Week ending {i['week_ending']}."
+        items.append(f"<item><title>{xml_escape(title)}</title><link>{xml_escape(link)}</link>"
+                     f"<guid isPermaLink=\"false\">baseline-{i['year']}-{i['week']:02d}</guid>"
+                     f"<pubDate>{pub}</pubDate><description>{xml_escape(desc)}</description></item>")
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
+            f"<title>{xml_escape(cfg['title'] + ' · ' + cfg['product'])}</title><link>{xml_escape(base)}/</link>"
+            f"<description>{xml_escape(cfg['description'])}</description><language>en-us</language>"
+            + "".join(items) + "</channel></rss>\n")
+
+
+def render(template: str, values: dict[str, str]) -> str:
+    def sub(m):
+        key = m.group(1)
+        if key not in values:
+            raise KeyError(f"template token {key} has no value")
+        return values[key]
+    return TOKEN.sub(sub, template)
+
+
+def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> Path:
+    cfg = load_json(CONFIG / "site.json")
+    base = (cfg["base_url"] if prod else cfg["local_url"]).rstrip("/")
+    if out.exists():
+        shutil.rmtree(out)
+    shutil.copytree(WEB / "assets", out / "assets")
+
+    (out / "data" / "areas").mkdir(parents=True)
+    missing = []
+    for name in DATA_FILES:
+        src = data_dir / name
+        if src.exists():
+            shutil.copy2(src, out / "data" / name)
+        else:
+            missing.append(name)
+    for f in sorted((data_dir / "areas").glob("*.json")):
+        if re.match(r"^[A-Z]{2,3}\.json$", f.name):
+            shutil.copy2(f, out / "data" / "areas" / f.name)
+    if missing:
+        log.warning("missing data files (site will show empty states): %s", ", ".join(missing))
+    write_json(out / "data" / "site.json", public_config(cfg))
+
+    og_rel = "assets/img/og-default.png"
+    summary = None
+    if (data_dir / "baseline.json").exists():
+        summary = load_json(data_dir / "baseline.json")
+        cur = summary["current"]
+        og_rel = f"og/baseline-{cur['year']}-w{cur['week']:02d}.png"
+        og_image.render(summary, cfg["title"], out / og_rel)
+
+    tag, extra = analytics(cfg, prod)
+    values = {
+        "TITLE": html.escape(cfg["title"]), "TAGLINE": html.escape(cfg["tagline"]),
+        "PRODUCT": html.escape(cfg["product"]), "DESCRIPTION": html.escape(cfg["description"]),
+        "AUTHOR": html.escape(cfg["author"]), "BASE_URL": html.escape(base),
+        "OG_IMAGE": html.escape(f"{base}/{og_rel}"), "CSP": html.escape(csp(cfg, extra, prod)),
+        "ANALYTICS": tag, "YEAR": str(now_utc().year),
+    }
+    for page in ("index.html", "methods.html", "404.html"):
+        text = (WEB / page).read_text(encoding="utf-8")
+        (out / page).write_text(render(text, values), encoding="utf-8")
+
+    issues_path = data_dir / "issues.json"
+    issues = load_json(issues_path) if issues_path.exists() else []
+    note = load_json(data_dir / "note.json") if (data_dir / "note.json").exists() else {}
+    (out / "feed.xml").write_text(rss(cfg, base, issues, note), encoding="utf-8")
+    (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
+    today = dt.date.today().isoformat()
+    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "methods.html"))
+    (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+                                     f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n',
+                                     encoding="utf-8")
+    contact = cfg.get("security_contact", "")
+    if contact.startswith(("mailto:", "https://")):
+        expires = (now_utc() + dt.timedelta(days=365)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        (out / ".well-known").mkdir()
+        (out / ".well-known" / "security.txt").write_text(
+            f"Contact: {contact}\nExpires: {expires}\nPreferred-Languages: en\nCanonical: {base}/.well-known/security.txt\n",
+            encoding="utf-8")
+    (out / ".nojekyll").write_text("", encoding="utf-8")
+    if prod and cfg.get("custom_domain"):
+        (out / "CNAME").write_text(cfg["custom_domain"].strip() + "\n", encoding="utf-8")
+    log.info("site built in %s (%s)", out, "production" if prod else "local")
+    return out
