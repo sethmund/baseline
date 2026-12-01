@@ -14,6 +14,8 @@
   "_baseline_years_comment": "x9gk-5huc starts in 2022. 2020-2022 are excluded as pandemic-distorted. Add years as they become available; MMWR's Figure I used 5.",
   "window_weeks": 4,
   "sd_multiplier": 2,
+  "min_change": 0.25,
+  "_min_change_comment": "Also require at least this relative change (0.25 = 1.25x above or 0.8x below) before flagging. Stops very common diseases with narrow limits (chlamydia, gonorrhea) being flagged for small shifts.",
   "min_hist_mean": 5,
   "_min_hist_mean_comment": "4-week totals averaging below this (and a current total below it) are flagged 'too few cases' instead of above/below.",
   "smooth_weeks": 3,
@@ -88,7 +90,7 @@
     },
     {
       "id": "ipd",
-      "name": "Invasive pneumococcal disease",
+      "name": "Pneumococcal (IPD)",
       "group": "vaccine",
       "labels": {
         "default": "Invasive pneumococcal disease, all ages, Confirmed"
@@ -96,7 +98,7 @@
     },
     {
       "id": "hib",
-      "name": "H. influenzae, invasive",
+      "name": "H. influenzae",
       "group": "vaccine",
       "labels": {
         "default": "Haemophilus influenzae, invasive disease, All ages, all serotypes"
@@ -104,7 +106,7 @@
     },
     {
       "id": "meningococcal",
-      "name": "Meningococcal disease",
+      "name": "Meningococcal",
       "group": "vaccine",
       "labels": {
         "default": "Meningococcal disease, All serogroups"
@@ -136,7 +138,7 @@
     },
     {
       "id": "hus",
-      "name": "HUS (post-diarrheal)",
+      "name": "HUS",
       "group": "enteric",
       "labels": {
         "default": "Hemolytic uremic syndrome post-diarrheal"
@@ -192,7 +194,7 @@
     },
     {
       "id": "typhoid",
-      "name": "Typhoid fever",
+      "name": "Typhoid",
       "group": "enteric",
       "labels": {
         "default": "Salmonella Typhi infection"
@@ -216,7 +218,7 @@
     },
     {
       "id": "flu_peds_deaths",
-      "name": "Flu deaths in children",
+      "name": "Pediatric flu deaths",
       "group": "respiratory",
       "labels": {
         "default": "Influenza-associated pediatric mortality"
@@ -224,7 +226,7 @@
     },
     {
       "id": "strep_tss",
-      "name": "Streptococcal toxic shock",
+      "name": "Strep TSS",
       "group": "respiratory",
       "labels": {
         "default": "Streptococcal toxic shock syndrome"
@@ -232,7 +234,7 @@
     },
     {
       "id": "cocci",
-      "name": "Coccidioidomycosis",
+      "name": "Valley fever",
       "group": "respiratory",
       "labels": {
         "default": "Coccidioidomycosis, Total",
@@ -318,7 +320,7 @@
     },
     {
       "id": "candida_auris",
-      "name": "Candida auris (clinical)",
+      "name": "C. auris",
       "group": "amr",
       "labels": {
         "default": "Candida auris, clinical"

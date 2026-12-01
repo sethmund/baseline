@@ -185,7 +185,7 @@ def compute(series, cfg: dict, *, sample: bool = False, rows: list[dict] | None 
             if not values:
                 continue
             area_res[d["id"]] = bs.figure1(values, keys, pos, current, years, n,
-                                           cfg["sd_multiplier"], cfg["min_hist_mean"])
+                                           cfg["sd_multiplier"], cfg["min_hist_mean"], cfg.get("min_change", 0.0))
             area_season[d["id"]] = bs.season(values, keys, pos, current, years, cfg["smooth_weeks"])
         if area_res:
             summary_results[code] = area_res
@@ -205,6 +205,7 @@ def compute(series, cfg: dict, *, sample: bool = False, rows: list[dict] | None 
         "baseline_years": years,
         "window_weeks": n,
         "sd_multiplier": cfg["sd_multiplier"],
+        "min_change": cfg.get("min_change", 0.0),
         "smooth_weeks": cfg["smooth_weeks"],
         "groups": cfg.get("groups", []),
         "diseases": [{"id": d["id"], "name": d["name"], "group": d.get("group", "")} for d in cfg["diseases"]],

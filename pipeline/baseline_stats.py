@@ -47,7 +47,8 @@ def window_sum(values: dict[Key, int | None], keys: list[Key], end: int, n: int)
 
 
 def figure1(values: dict[Key, int | None], keys: list[Key], pos: dict[Key, int], current: Key,
-            baseline_years: list[int], n: int = 4, sd_mult: float = 2.0, min_mean: float = 5.0) -> dict:
+            baseline_years: list[int], n: int = 4, sd_mult: float = 2.0, min_mean: float = 5.0,
+            min_change: float = 0.0) -> dict:
     cur_total = window_sum(values, keys, pos[current], n)
     history: list[int] = []
     for year in baseline_years:
@@ -83,9 +84,10 @@ def figure1(values: dict[Key, int | None], keys: list[Key], pos: dict[Key, int],
     out["ratio"] = round(cur_total / mean, 3)
     out["hi"] = round(upper / mean, 3)
     out["lo"] = round(max(lower, 0.0) / mean, 3)
-    if cur_total > upper:
+    ratio = cur_total / mean
+    if cur_total > upper and ratio >= 1 + min_change:
         out["status"] = "above"
-    elif cur_total < lower:
+    elif cur_total < lower and ratio <= 1 / (1 + min_change):
         out["status"] = "below"
     else:
         out["status"] = "normal"

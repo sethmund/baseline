@@ -135,7 +135,7 @@
     const label = disease.name + ": " + ratioText(result.ratio) + " of normal for this time of year. " + st.text + ".";
     return el("article", { class: "panel", "aria-label": label },
       el("div", { class: "panel-top" },
-        el("span", { class: "panel-name", text: disease.name }),
+        el("span", { class: "panel-name", text: disease.name, title: disease.name }),
         el("span", { class: "panel-ratio " + st.cls, text: ratioText(result.ratio) })),
       chart,
       el("div", { class: "panel-foot" },
