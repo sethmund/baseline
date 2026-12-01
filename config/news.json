@@ -10,6 +10,10 @@
   "_outlet_repeat_penalty": "Each further item from the same outlet loses this much when ranking, so one prolific source can't fill the list.",
   "us_boost": 1.5,
   "_us_boost": "Added when a headline names a US state, a county, or the US.",
+  "death_update_boost": 2.0,
+  "_death_update_boost": "Added when a headline reports a higher death count than any earlier report for the same pathogen and place. That report also replaces the older one.",
+  "outbreak_min_reports": 3,
+  "_outbreak_min_reports": "An outbreak appears on outbreaks.html once it has a death report or this many reports in the last 14 days.",
   "google_news": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=",
   "gdelt": {
     "enabled": false,

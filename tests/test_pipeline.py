@@ -335,6 +335,34 @@ def test_agency_search_hits_dropped_but_feeds_kept(tmp_path):
     assert [i["title"][:3] for i in out] == ["HAN"]
 
 
+@pytest.mark.parametrize("title,n,national", [
+    ("Wisconsin confirms its 3rd measles-related death as its 2026 case count reaches 920", 3, False),
+    ("Infant dies from measles in Grant County, marking state's fourth death", 4, False),
+    ("Ebola deaths top 6,000 in DR Congo", 6000, False),
+    ("Dengue: Death toll reaches 535 as 2 more die", 535, False),
+    ("Wisconsin baby dies from congenital measles as CDC now tallies 12 US deaths", 12, True),
+    ("2 more deaths reported", 0, False),
+    ("In-hospital flu shots linked to lower 1-year death rate", 0, False),
+    ("Dengue Deaths Top 2025 Toll", 0, False),
+])
+def test_death_count(title, n, national):
+    assert news.death_count(title) == (n, national)
+
+
+def test_higher_death_count_replaces_older_report(tmp_path):
+    U = dt.timezone.utc
+    mk = lambda t, d, day: {"title": t, "link": f"https://www.{d}/{day}", "domain": d, "outlet": d,
+                            "published": dt.datetime(2026, 11, day, tzinfo=U), "text": "", "feed": "t2_0_0", "tier_hint": 2}
+    raw = [mk("Wisconsin reports 3rd measles death", "nbcnews.com", 24),
+           mk("Wisconsin measles outbreak: 4th death reported", "wsaw.com", 29)]   # 5 days later, lower tier
+    st = news.load_state(tmp_path / "s.json")
+    out = news.process(raw, load_json(CONFIG / "news.json"), st, NOW)
+    assert [i["domain"] for i in out] == ["wsaw.com"] and out[0]["related"] == 1
+    assert "death_update" in out[0]["score_reasons"]
+    ob = news.outbreaks(st, load_json(CONFIG / "news.json"), NOW)
+    assert ob[0]["place"] == "Wisconsin" and ob[0]["deaths"] == 4 and ob[0]["reports"] == 2
+
+
 def test_news_drops_journal_articles(tmp_path):
     U = dt.timezone.utc
     raw = [{"title": "Measles outbreak seroprevalence study", "link": "https://www.medrxiv.org/content/10.1101/x",
@@ -366,7 +394,7 @@ def test_sample_site_build_is_locked_down(tmp_path, monkeypatch):
     csp = re.search(r'http-equiv="Content-Security-Policy" content="([^"]+)"', index).group(1)
     assert "default-src &#x27;none&#x27;" in csp and "unsafe-inline" not in csp
     # no inline scripts or inline styles anywhere in the templates
-    for page in ("index.html", "respiratory.html", "papers.html", "methods.html", "404.html"):
+    for page in ("index.html", "respiratory.html", "outbreaks.html", "papers.html", "methods.html", "404.html"):
         html = (out / page).read_text()
         assert not re.search(r"<script(?![^>]*\bsrc=)[^>]*>", html), page
         assert "style=" not in html, page

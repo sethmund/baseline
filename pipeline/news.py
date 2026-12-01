@@ -100,6 +100,37 @@ def is_us(location: str, title: str) -> bool:
     return location in STATES or location.endswith(" County") or bool(US_RX.search(title))
 
 
+ORDINAL_WORDS = {"first": 1, "second": 2, "third": 3, "fourth": 4, "fifth": 5, "sixth": 6, "seventh": 7,
+                 "eighth": 8, "ninth": 9, "tenth": 10}
+_N = r"(\d{1,3}(?:,\d{3})+|\d+)"
+DEATH_RX = [
+    re.compile(_N + r"(?:st|nd|rd|th)\b[\w\s-]{0,30}?\bdeath", re.I),                       # 4th measles death
+    re.compile(r"\b(" + "|".join(ORDINAL_WORDS) + r")\b[\w\s-]{0,30}?\bdeath", re.I),          # third measles-related death
+    re.compile(r"\bdeaths?\b[\w\s]{0,15}?\b(?:tops?|exceeds?|surpass(?:es)?|reach(?:es)?|rises? to|climbs? to|hits?|pass(?:es)?)\s+"
+               + _N, re.I),                                                                    # deaths top 6,000
+    re.compile(r"\bdeath toll\b[\w\s]{0,12}?\b(?:to|at|reaches|hits|of)\s+" + _N, re.I),      # death toll reaches 535
+    re.compile(r"(?<![\w.,-])" + _N + r"\s+(?!more\b)(?:[A-Za-z]+\s){0,2}?deaths?\b", re.I),    # 83 deaths, 1 death
+]
+
+
+NATIONAL_RX = re.compile(r"\bU\.?S\.?\b|\bnation(?:al|wide)\b|\bcountry\b", re.I)
+
+
+def death_count(title: str) -> tuple[int, bool]:
+    """The cumulative death count a headline reports (0 if none), and whether it's a national total
+    ("CDC tallies 12 US deaths" is about the US, not the state the headline starts with).
+    "2 more deaths" is an increment, so it's skipped."""
+    best, national = 0, False
+    for rx in DEATH_RX:
+        for m in rx.finditer(title):
+            g = m.group(1).lower()
+            n = ORDINAL_WORDS.get(g) or int(g.replace(",", ""))
+            if (1900 <= n <= 2100 and "," not in g) or n <= best:
+                continue
+            best, national = n, bool(NATIONAL_RX.search(m.group(0)))
+    return best, national
+
+
 def headline_number(title: str) -> int:
     best = 0
     for m in NUMBER.finditer(title):
@@ -241,6 +272,38 @@ def prune_state(st: dict, now: dt.datetime, keep_days: int) -> None:
 
 # --- main pipeline -------------------------------------------------------------------------
 
+def track_outbreak(pairs: dict, key: str, item: dict, deaths: int, death_update: bool) -> None:
+    """Running record of one (pathogen, place): every report counts, the latest and the highest death count are kept."""
+    p = pairs.setdefault(key, {"first_seen": item["published_at"], "item_id": item["id"], "tier": item["tier"],
+                               "max_number": 0})
+    p.setdefault("first_seen", item["published_at"])
+    p["reports"] = p.get("reports", 0) + 1
+    ref = {k: item[k] for k in ("title", "url", "outlet", "published_at")}
+    if item["published_at"] >= p.get("last_seen", ""):
+        p["last_seen"] = item["published_at"]
+        p["latest"] = ref
+    if death_update:
+        p["max_deaths"] = deaths
+        p["deaths_ref"] = ref
+
+
+def outbreaks(st: dict, cfg: dict, now: dt.datetime) -> list[dict]:
+    """Ongoing outbreaks for the outbreaks page: places with a death report or several reports, newest news first."""
+    cut = (now - dt.timedelta(days=cfg["novelty_days"])).isoformat()
+    out = []
+    for key, p in st["pairs"].items():
+        if p.get("last_seen", "") < cut or "latest" not in p:
+            continue
+        if not (p.get("max_deaths") or p.get("reports", 0) >= cfg.get("outbreak_min_reports", 3)):
+            continue
+        pathogen, place = key.split("|", 1)
+        out.append({"pathogen": pathogen, "place": place, "us": is_us(place, ""), "reports": p.get("reports", 0),
+                    "first_seen": p["first_seen"], "last_seen": p["last_seen"], "deaths": p.get("max_deaths", 0),
+                    "deaths_ref": p.get("deaths_ref"), "latest": p["latest"]})
+    out.sort(key=lambda o: ((o["deaths_ref"] or {}).get("published_at", "") or o["last_seen"], o["reports"]), reverse=True)
+    return out
+
+
 def title_key_of(title: str) -> str:
     return re.sub(r"\W+", " ", title.lower()).strip()
 
@@ -333,17 +396,33 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if prev and number > prev.get("max_number", 0) and prev.get("max_number", 0) > 0:
             score += 1.5
             hits.append("milestone")
+        # a higher death count is the update that matters most for an ongoing outbreak
+        deaths, national = death_count(r["title"])
+        if national and primary:     # a US total: credit it to the US, not to the state in the headline
+            us_key = f"{primary}|United States"
+            if deaths > st["pairs"].get(us_key, {}).get("max_deaths", 0):
+                track_outbreak(st["pairs"], us_key, item, deaths, True)
+                score += cfg.get("death_update_boost", 0.0)
+                hits.append("death_update")
+            deaths = 0
+        death_update = bool(pair_key) and deaths > (prev.get("max_deaths", 0) if prev else 0)
+        if death_update:
+            score += cfg.get("death_update_boost", 0.0)
+            hits.append("death_update")
         if ov.get("pin"):
             score += 100
         item["score"], item["is_novel"], item["score_reasons"] = round(score, 2), novel, hits
         item["base_score"] = item["score"]
 
-        if prev and prev["last_seen"] >= cluster_cut and prev.get("item_id") in kept:
-            bigger = number > prev.get("max_number", 0)
+        prev_seen = prev.get("last_seen", "") if prev else ""
+        if pair_key:
+            track_outbreak(st["pairs"], pair_key, item, deaths, death_update)
+        # a newer death count also retires the older report of the same outbreak, however old it is
+        if prev and prev.get("item_id") in kept and (prev_seen >= cluster_cut or death_update):
+            bigger = number > prev.get("max_number", 0) or death_update
             better = cfg["tier_rank"][tier] > cfg["tier_rank"].get(prev.get("tier", "local"), 1)
             if not (bigger or better):
                 kept[prev["item_id"]]["related"] += 1
-                prev["last_seen"] = item["published_at"]
                 continue
             replaced = kept.pop(prev["item_id"])
             item["related"] = replaced["related"] + 1
@@ -353,8 +432,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
                 item["base_score"] = item["score"]
                 item["score_reasons"].append("novel")
         if pair_key:
-            st["pairs"][pair_key] = {"last_seen": item["published_at"], "item_id": item["id"], "tier": tier,
-                                     "max_number": max(number, prev.get("max_number", 0) if prev else 0)}
+            st["pairs"][pair_key].update({"item_id": item["id"], "tier": tier,
+                                          "max_number": max(number, prev.get("max_number", 0) if prev else 0)})
         if primary:
             st["pathogens"][primary] = max(st["pathogens"].get(primary, ""), item["published_at"])
         if item["score"] < cfg["min_score"] and not ov.get("pin"):
@@ -386,6 +465,7 @@ def run(fetch=http_get, out_dir: Path = PROCESSED, state_path: Path = STATE) -> 
     if changed:
         write_json(out_path, items)
         write_json(state_path, st, compact=True)
+        write_json(out_dir / "outbreaks.json", {"generated": now.isoformat(), "outbreaks": outbreaks(st, cfg, now)})
     log.info("news: %d items from %d fetched (%d feed errors)%s", len(items), len(raw), len(errors),
              "" if changed else "; no change")
     return items
