@@ -199,28 +199,6 @@
     "base_score": 7.0
   },
   {
-    "id": "fe05ed7b014f",
-    "title": "Quick takes: Advance access to Ebola vaccine, chlorhexidine cloth shortage, more screwworm in Texas",
-    "url": "https://www.cidrap.umn.edu/ebola/quick-takes-advance-access-ebola-vaccine-chlorhexidine-cloth-shortage-more-screwworm-texas",
-    "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
-    "tier": "agency",
-    "published_at": "2026-11-24T20:10:00+00:00",
-    "pathogens": [
-      "Screwworm",
-      "Ebola"
-    ],
-    "location": "Texas",
-    "score": 7.25,
-    "is_novel": true,
-    "related": 1,
-    "signals": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 7.0
-  },
-  {
     "id": "98babe9fe8a1",
     "title": "Factors influencing outbreak and routine vaccination in Nigeria: a qualitative comparative study of adult COVID-19 and childhood measles and malaria programs",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QRzdudmVmNDZtbnFJdVZ6XzFpVC1zVTk5UjU4R2NXRXNET2VKbWlfUmhNakZidGtvR3hEN3lJTWZTbkdWTU5mRmdZMmhOM2NtbXAtNFdjTkpNc3FEZnUtemQwUWdqOFZ4aWZnSFRTUQ?oc=5",
@@ -244,26 +222,26 @@
     "base_score": 7.0
   },
   {
-    "id": "11cf6a23e3f9",
-    "title": "Iraq Meningitis Outbreak: Wasit Suspends Classes With 15 Deaths Reported; Health Ministry Objects",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTlM0cXQ3Rzk2TlpRS1BSV29uMzJjcHRDNjRkZ1ctMUpHR0VDSnlnMkpQY1MwT3lkTWtFd1ZpVUZVd0JteUx6S0R6VjFJY3kzemNLWmdGSFRyVkZPYXRQY1lrTlhVSHhlNUtpTXV6SG1Ka2JiV0lXdGlRMjhUNVA2VVNXYUxfc1NCRlFsMDdLTXBLcWIyZkJya0RKd2N2YXFiQ0pJb0E4WE1TV3F4NTFsY1JDVzJXdWZ3bXB6TmdKLTNJUEtXc1pLMFFMSnZwSU1MWHZSZUFoRHpocGpkT0E?oc=5",
-    "domain": "techtimes.com",
-    "outlet": "Tech Times",
-    "tier": "local",
-    "published_at": "2026-11-29T02:59:46+00:00",
+    "id": "7c55e9f8f33d",
+    "title": "Mathematical modelling of malaria-HIV/AIDS-tuberculosis triple co-infection: dynamics, bifurcation, and Sub-Saharan African data calibration",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TUVhLOG9TeENZNE4xcjg5SkZDOW5VOF8yY2w0SmtMRm1FQThHU0ZNUTBpa0Jpc1F3T0IyRmNLWGo4U1JDMnRIRmpKWjNkTnBlb1VadFFjWUdNYWR5bGFWVVZYd1Q?oc=5",
+    "domain": "nature.com",
+    "outlet": "Nature",
+    "tier": "agency",
+    "published_at": "2026-11-28T09:47:34+00:00",
     "pathogens": [
-      "Meningitis"
+      "Tuberculosis",
+      "Malaria"
     ],
-    "location": "Iraq",
+    "location": "",
     "score": 7.0,
     "is_novel": true,
-    "related": 2,
+    "related": 0,
     "signals": [
-      "mortality",
       "novel"
     ],
     "ref": "",
-    "base_score": 6.5
+    "base_score": 7.0
   },
   {
     "id": "ec74e7dc3bba",
@@ -277,6 +255,27 @@
       "Salmonella"
     ],
     "location": "Congo",
+    "score": 7.0,
+    "is_novel": true,
+    "related": 0,
+    "signals": [
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 7.0
+  },
+  {
+    "id": "7a50e5448976",
+    "title": "Comparative genomic landscape of Rift Valley fever virus vaccine and circulating strains: identifying candidate vaccine-associated molecular signatures",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13MmQyQ0Rmdm5McVRkR3FwamFCeFVnbkIyMU9XbnhjNVlXQk9TcmljeHpBeGpfaDBZOFFDYlJteVBxaWxmLXByYUw2QWZmR2NGekhKS0ZxbFVMRGhLenhTVGNFUnA?oc=5",
+    "domain": "nature.com",
+    "outlet": "Nature",
+    "tier": "agency",
+    "published_at": "2026-11-26T17:22:13+00:00",
+    "pathogens": [
+      "Rift Valley fever"
+    ],
+    "location": "",
     "score": 7.0,
     "is_novel": true,
     "related": 0,
@@ -351,28 +350,6 @@
     "base_score": 7.0
   },
   {
-    "id": "86117d8ff1c2",
-    "title": "First case of New World screwworm confirmed in Cameron County; RGV total rises to 11",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZXFsbzcxYVFkOTdmNzg5RkRVTXY0RlZ6SjYxZ25MUTRoMVBLT29nWEMyQ19UcFlXN2x5ZGhvVFNwekxtbXcyRnVDOFBhei1YYjF1ODNzTU1sYWZNSHhvTW9hTFBtRWVTck1LRnBRZ2NHNDRXTEQ3d0ZPZWVyWGVBcmU1TW52Mzk1ZTh0aExkcF9MZFhXbjhQbEhIVG9Cd3hVSWREVm1MaE8wSGg1TW1v?oc=5",
-    "domain": "krgv.com",
-    "outlet": "KRGV",
-    "tier": "local",
-    "published_at": "2026-11-25T04:02:46+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "Cameron County",
-    "score": 7.0,
-    "is_novel": true,
-    "related": 0,
-    "signals": [
-      "first_local",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 7.0
-  },
-  {
     "id": "0009c00720d4",
     "title": "Researchers estimate 34-fold rise in global dengue cases in past 35 years",
     "url": "https://www.cidrap.umn.edu/dengue/researchers-estimate-34-fold-rise-global-dengue-cases-past-35-years",
@@ -384,6 +361,28 @@
       "Dengue"
     ],
     "location": "",
+    "score": 7.0,
+    "is_novel": true,
+    "related": 0,
+    "signals": [
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 7.0
+  },
+  {
+    "id": "fe05ed7b014f",
+    "title": "Quick takes: Advance access to Ebola vaccine, chlorhexidine cloth shortage, more screwworm in Texas",
+    "url": "https://www.cidrap.umn.edu/ebola/quick-takes-advance-access-ebola-vaccine-chlorhexidine-cloth-shortage-more-screwworm-texas",
+    "domain": "cidrap.umn.edu",
+    "outlet": "cidrap.umn.edu",
+    "tier": "agency",
+    "published_at": "2026-11-24T20:10:00+00:00",
+    "pathogens": [
+      "Screwworm",
+      "Ebola"
+    ],
+    "location": "Texas",
     "score": 7.0,
     "is_novel": true,
     "related": 0,
@@ -820,17 +819,17 @@
     "base_score": 5.0
   },
   {
-    "id": "df11a693ed77",
-    "title": "Gaza Meningitis Outbreak: Nearly 400 Cases in a Month, Many of Them Infants",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMGpSQkNBMnFyZ1NtNzl2SEhCY3VQRlcxbGRQM1pEOXBUSWpmZGhaMnVmMWRvMXNkdGhuR2U4dExiNUVZazE5M004alZOVVlqM0NrclBucmZpRXdfd200Y3RuSTA5ZHBHcnNiVjZmSnZKR1NONjZYc3JQalVYT3pvQ0FMaGxJTUsySk9iMGxqWGhFdVpROEprWHFYVzhseHl4MTI1Y1k3S0Q4VTdNckc4ZnRZYXdsbnR4akZUQkx3?oc=5",
-    "domain": "lavocedinewyork.com",
-    "outlet": "La Voce di New York",
+    "id": "2c8895a22251",
+    "title": "Iraq Reports 4,358 Meningitis Cases; Urgent Meeting Set for Tomorrow",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mNlJUYWxRMlF3Zno0RGV1bUFydkhJLUlXSnNJNENUS3RlSXpacVFtaENDQVVtNThSVTBpN1BFWDBYYm1pSGkyMHRmUWVqdTBHLVdXcExZeFdvQmpt?oc=5",
+    "domain": "kurdistantv.net",
+    "outlet": "Kurdistan TV",
     "tier": "local",
-    "published_at": "2026-11-25T11:41:26+00:00",
+    "published_at": "2026-11-28T19:53:16+00:00",
     "pathogens": [
       "Meningitis"
     ],
-    "location": "Gaza",
+    "location": "Iraq",
     "score": 4.75,
     "is_novel": true,
     "related": 3,
@@ -967,6 +966,48 @@
     "base_score": 4.5
   },
   {
+    "id": "374026d779d4",
+    "title": "Meningitis outbreak confirmed in UK schools as vaccination offered to pupils",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnVqWU1HOVlGWDNkYlp5NFhicjJ3SE5ZZ3p5UVpXNEphQkhkTDQydzdaT09MUFN5c3N4UmJka3ZjUk9qLXVQS2VpSlU4bkxtVlFBOENIUDRBSmZGUXVqSFVpZmxNNWNwaXA5QmdIU0cweWVxN0JfbEt4dmFaWlp0enFRczI0U0E?oc=5",
+    "domain": "thesun.co.uk",
+    "outlet": "The Sun",
+    "tier": "local",
+    "published_at": "2026-12-01T15:10:00+00:00",
+    "pathogens": [
+      "Meningitis"
+    ],
+    "location": "United Kingdom",
+    "score": 4.25,
+    "is_novel": true,
+    "related": 1,
+    "signals": [
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 4.0
+  },
+  {
+    "id": "3155cb88741a",
+    "title": "Nogales port of entry reopens to Mexican cattle amid screwworm cases in Arizona",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3hiX1l3SFBPZTZlS2UwMFJGYzlIcHhWdU9ob2U3akpHSkoxOWM1TjA5b1Vxb0xDcC1qMUV1OGxWZHAzMTYyXzlsbTg2c1BvQkNYRjBpRVpodWxRdDlYS2pzUU9TQ216dHl5TU9NU1VlU29qa2J6TEVLdFlJU2t4aUs0cVpRODFGZFBmbzkyWmJrWFR6WWxFbWZacEdOd1Y1U3FBYnlR0gG6AUFVX3lxTE40NjU5blpuVjM0RHcxVUM3d3JWYWNDN09MaVJqbnRqVVVKZU1LUWIwUUxzLWhQeEJpRHlOdGRYY2cwVTBnODdwTlZNeWlLTDZaLU9zRlZ0eHlKYUc0NDA3VHVHOGJVUWY5QXY1dkRzU09hcnk5V0JpSEpSZUt1QWlyZThPTHA1X3hOR011eEdnTWhqa0VYUVNCV1VjSjIxWjFaaC1Idk90Q2hZUDBhaWVUNzB4M3VUaXpHUQ?oc=5",
+    "domain": "kold.com",
+    "outlet": "KOLD",
+    "tier": "local",
+    "published_at": "2026-12-01T01:06:00+00:00",
+    "pathogens": [
+      "Screwworm"
+    ],
+    "location": "Arizona",
+    "score": 4.25,
+    "is_novel": true,
+    "related": 1,
+    "signals": [
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 4.0
+  },
+  {
     "id": "a3cfaaeaa882",
     "title": "Measles cases surpass 300 in Indiana, continue rising in Kentucky",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jcnZGVDJ4Y1RWM0pTYk5iX0lJNnozZDZtWFdOMnhpQjZ5bjg4ei11bGQ0Mm9laGpqNG1KRVRDR0tfcFlPbzdQSkVub1daNHdWMVAza1NMb29GME5UcUt1NFR0UnVFYkFqVDBIcXpvb2JHWEQ2ZlFtYW9WWnpQUQ?oc=5",
@@ -1051,6 +1092,27 @@
     "base_score": 4.0
   },
   {
+    "id": "200511929001",
+    "title": "Meningitis cases rising in Gaza amid water crisis, UN says",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaVYwNFdCQ1F2WlJNcHFEUHR1NnZtZndocTN2NVdFc1hVcHhmT1BDak9haTcxZ3JDQW5rMG5wTTlacW00QldpNjBKZG5xTFRZY0llVzlLTThNeE9UcXZwd1ZUZWMyRnc2ai1jamNLSm1fTUUxdHhfRDlaT3dGU181OGFHUkxva0dfX0VnMjUzYmN6UUZnRTRfVlY1X2hkdUlCTng2bVk2bXd5akhnYUZxZG03VFNCTDJKOGc?oc=5",
+    "domain": "vaticannews.va",
+    "outlet": "Vatican News",
+    "tier": "local",
+    "published_at": "2026-11-26T14:22:31+00:00",
+    "pathogens": [
+      "Meningitis"
+    ],
+    "location": "Gaza",
+    "score": 4.25,
+    "is_novel": true,
+    "related": 1,
+    "signals": [
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 4.0
+  },
+  {
     "id": "58861a78116d",
     "title": "Boone County Warns Public of Measles Outbreak",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeHBIV3JuTFM0NkVlQ08tYWJGaXhyb0dsaUJXLVpuSkxaaGZKVmNfUnVNTVdfRlNCczBkRWtIUHlxU0k2Nk91QUdEVGlnQ1VRR1RsLWhBU19lSG9QRW1mbGJSZldBLXE3V3ZZaC1KZEFiN2gxQVBOODAxREJXREFtQTJYSQ?oc=5",
@@ -1062,27 +1124,6 @@
       "Measles"
     ],
     "location": "Boone County",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "signals": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "fd7086aad07c",
-    "title": "Meningitis cases identified in London as UK health security authority warns of serious disease risk",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX1BIMFhDX0VEb0JxTmNWck51Y29KUzY3SlJpOXdKNDB2V3IyUXBwb1UwNVJhbTRVOEp3VUhTWHk4anRId0JPYnIxSEY3WjVvZWtsNHd2djJjMlJzNzNPUjVuY0FwZjRyRG9UXzFLUV9GQnc5bkxUZHBVLVkwenhBQnU1Q3ZvM2d6aFA4eXMyUzBMMXFBMGpCUzNWdEtLb1I5bWVCLVFwWTg1MGQ0OGFEZFZidzRhQTY0eXJBaFhUcXJsc25XLS1LLVVFZ2psSU9wbmhYaXFR?oc=5",
-    "domain": "aa.com.tr",
-    "outlet": "Anadolu Ajansı",
-    "tier": "local",
-    "published_at": "2026-12-01T18:03:34+00:00",
-    "pathogens": [
-      "Meningitis"
-    ],
-    "location": "United Kingdom",
     "score": 4.0,
     "is_novel": true,
     "related": 0,
@@ -1112,6 +1153,27 @@
     "base_score": 4.0
   },
   {
+    "id": "4e537ebb8839",
+    "title": "India sends 29 tonne consignment of anti-rabies vaccine, rabies immunoglobulin to Venezuela",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcUxJS0JCV0djVk9hUEpMRzdfMnN1Q1V4bWZuVHVmMFBna01XZTVUamg1emNOVDk3RE8zeVRQRGE4X18xVmpSa2duVGhkVTc4Y1J3YzBCcFYyc2REck55ZUVyNmVTQW9hdE9pbWlzcTJvUUppTTI5VFZlcGxPcWZPV2wzOFhxSW1OR2VJZVllYi1SUUR5ZGJXRDNCTWh6UzExdExsa2hTcTZsTXBTV1NZbHVMdVlQX1B3aXpZQTJOdWNrUTdpb3ZOc2RHcDhvQWc?oc=5",
+    "domain": "inshorts.com",
+    "outlet": "Inshorts",
+    "tier": "local",
+    "published_at": "2026-12-01T16:09:59+00:00",
+    "pathogens": [
+      "Rabies"
+    ],
+    "location": "Venezuela",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "signals": [
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 4.0
+  },
+  {
     "id": "0fa5878b86b2",
     "title": "Ecuador Reports Over 50,000 Dengue Cases by November 21",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3Y2NHRQUGZ1bUx5THRhaGotSzBYYmFzMmxnT1lwTlA0LWRJTlJfZG9IM01uYjNTcHR5c3VMcldOb2xPVnNGUUxLRkZBa0VQaTd2eS1NS1VFaGRyTXhxU0VZNWdHUlJ1eWR1WmM4ZTRjMnlPVTVjSDd3R1hZSGNJTUVGOGpjNFRTS3Fwd2xn?oc=5",
@@ -1123,27 +1185,6 @@
       "Dengue"
     ],
     "location": "Ecuador",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "signals": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "3155cb88741a",
-    "title": "Nogales port of entry reopens to Mexican cattle amid screwworm cases in Arizona",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3hiX1l3SFBPZTZlS2UwMFJGYzlIcHhWdU9ob2U3akpHSkoxOWM1TjA5b1Vxb0xDcC1qMUV1OGxWZHAzMTYyXzlsbTg2c1BvQkNYRjBpRVpodWxRdDlYS2pzUU9TQ216dHl5TU9NU1VlU29qa2J6TEVLdFlJU2t4aUs0cVpRODFGZFBmbzkyWmJrWFR6WWxFbWZacEdOd1Y1U3FBYnlR0gG6AUFVX3lxTE40NjU5blpuVjM0RHcxVUM3d3JWYWNDN09MaVJqbnRqVVVKZU1LUWIwUUxzLWhQeEJpRHlOdGRYY2cwVTBnODdwTlZNeWlLTDZaLU9zRlZ0eHlKYUc0NDA3VHVHOGJVUWY5QXY1dkRzU09hcnk5V0JpSEpSZUt1QWlyZThPTHA1X3hOR011eEdnTWhqa0VYUVNCV1VjSjIxWjFaaC1Idk90Q2hZUDBhaWVUNzB4M3VUaXpHUQ?oc=5",
-    "domain": "kold.com",
-    "outlet": "KOLD",
-    "tier": "local",
-    "published_at": "2026-12-01T01:06:00+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "Arizona",
     "score": 4.0,
     "is_novel": true,
     "related": 0,
@@ -1222,48 +1263,6 @@
       "Measles"
     ],
     "location": "Utah",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "signals": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "295cf0491070",
-    "title": "Zambia's cholera outbreak claims 83 lives as cases surpass 3,700",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0hzZG9xRTQyLXFiVU90UDJNUHNPWVJ2djdyZ051YWt0WmlIMzVtcFNyTlJFZTBVc05qMUdnRWJoREd5RlhmbWlsVFpsc3FGRkI1bGxGVWp0cGlGSTJGSF9KeHg2WTdabEJ2M3l5SXlFZF9MX2NTX3ZOdU13TjVmbjNhbVBnM3h6a1pKRkVEaEl3N1JHWkh0Q3UtVlIyLUhmWXhR?oc=5",
-    "domain": "ilkha.com",
-    "outlet": "İlke Haber Ajansı",
-    "tier": "local",
-    "published_at": "2026-11-30T19:26:51+00:00",
-    "pathogens": [
-      "Cholera"
-    ],
-    "location": "Zambia",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "signals": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "51eebff6cde6",
-    "title": "Vermont measles outbreak hits 13 cases, state’s worst since 1993",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFlIcWpndzZ3SS1YQWdVbm91TXM4ZWRjWU5xemYyaVdzeEIzSGFZb1g0LV95ZXo4NFllSFJIUGd4RlFaanNBS01VaDhpZXFPeWpaaXpXVTF0M1RzZklFazZ6Z3hIcUlJUHdZcUVHcVlHa25hRUt2YUljd2JWbkZWWDZnelVpczNa?oc=5",
-    "domain": "bostonglobe.com",
-    "outlet": "The Boston Globe",
-    "tier": "local",
-    "published_at": "2026-11-30T18:33:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Vermont",
     "score": 4.0,
     "is_novel": true,
     "related": 0,
