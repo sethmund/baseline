@@ -14,7 +14,7 @@ SHAPES = {
     "campylobacteriosis": (28, 0.8, 700, 0.95), "stec": (31, 1.4, 110, 0.55),
     "shigellosis": (33, 0.4, 150, 1.0), "cryptosporidiosis": (33, 2.0, 80, 1.05),
     "giardiasis": (30, 0.5, 130, 0.9), "legionellosis": (32, 1.6, 50, 1.35),
-    "ipd": (2, 1.0, 160, 1.05), "mumps": (14, 0.5, 2, 0.8),
+    "ipd": (2, 1.0, 160, 1.05), "mumps": (14, 0.5, 2, 0.8), "measles": (12, 0.6, 4, 9.0),
 }
 
 
@@ -51,7 +51,7 @@ def synthetic_rows(cfg: dict, current: tuple[int, int], seed: int = 7) -> list[d
                 state_counts["US"] = sum(state_counts.values())
                 for code, n in state_counts.items():
                     row = {"states": raw_names[code], "year": str(year), "week": str(week),
-                           "label": nndss.label_for(d, year)}
+                           "label": nndss.labels_for(d, year)[0]}
                     if n == 0:
                         row["m1_flag"] = "-"
                     else:

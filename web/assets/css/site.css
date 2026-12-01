@@ -93,6 +93,9 @@ section { margin-top: 64px; }
 select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1px solid var(--ink); background: var(--paper); color: var(--ink); min-height: 44px; }
 
 /* small multiples */
+.panel-group { margin-top: 28px; }
+.panel-group:first-child { margin-top: 0; }
+.panel-group-title { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding-bottom: 8px; }
 .panels { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); border-top: 2px solid var(--ink); }
 .panel { display: flex; flex-direction: column; gap: 6px; padding: 14px 14px 12px 0; border-bottom: 1px solid var(--rule); }
 .panel-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }

@@ -83,10 +83,16 @@ def test_parse_count_flags():
     assert nndss.parse_count(None, "NP") is None
 
 
-def test_label_by_year():
-    d = {"labels": {"default": "Varicella disease", "2022": "Varicella morbidity"}}
-    assert nndss.label_for(d, 2022) == "Varicella morbidity"
-    assert nndss.label_for(d, 2025) == "Varicella disease"
+def test_label_by_year_and_summing():
+    d = {"id": "m", "labels": {"default": ["Measles, Indigenous", "Measles, Imported"], "2022": "Measles"}}
+    assert nndss.labels_for(d, 2022) == ["Measles"]
+    assert nndss.labels_for(d, 2025) == ["Measles, Indigenous", "Measles, Imported"]
+    rows = [{"states": "U.S. Residents", "year": "2025", "week": "3", "label": "MEASLES, INDIGENOUS", "m1": "4"},
+            {"states": "U.S. Residents", "year": "2025", "week": "3", "label": "Measles, Imported", "m1_flag": "-"},
+            {"states": "Indiana", "year": "2025", "week": "3", "label": "Measles, Imported", "m1_flag": "U"},
+            {"states": "Indiana", "year": "2025", "week": "3", "label": "Measles, Indigenous", "m1": "2"}]
+    s = nndss.build_series(rows, {"diseases": [d]})
+    assert s["m"]["US"][(2025, 3)] == 4 and s["m"]["IN"][(2025, 3)] == 2
 
 
 def test_full_compute_on_synthetic_rows():

@@ -36,7 +36,7 @@ jobs:
 
       - name: Baseline (CDC NNDSS)
         if: >-
-          github.event.schedule == '17 14 * * *' ||
+          github.event.schedule == '17 14 * * *' || github.event_name == 'push' ||
           (github.event_name == 'workflow_dispatch' && (inputs.job == 'all' || inputs.job == 'baseline'))
         env:
           SOCRATA_APP_TOKEN: ${{ secrets.SOCRATA_APP_TOKEN }}

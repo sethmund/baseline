@@ -17,9 +17,15 @@ PAGE = 50000
 MISSING_FLAGS = {"U", "N", "NN", "NP", "NC"}
 
 
-def label_for(disease: dict, year: int) -> str:
+def labels_for(disease: dict, year: int) -> list[str]:
+    """The NNDSS label(s) for a disease in a given year; several labels are added together."""
     labels = disease["labels"]
-    return labels.get(str(year), labels["default"])
+    value = labels.get(str(year), labels["default"])
+    return [value] if isinstance(value, str) else list(value)
+
+
+def norm_label(label: str) -> str:
+    return " ".join(label.upper().split())
 
 
 def soql_quote(s: str) -> str:
@@ -29,9 +35,9 @@ def soql_quote(s: str) -> str:
 def fetch_rows(cfg: dict, years: list[int]) -> list[dict]:
     """Pull the configured diseases for the given years from Socrata, paging as needed."""
     src = cfg["source"]
-    labels = sorted({label_for(d, y) for d in cfg["diseases"] for y in years})
+    labels = sorted({norm_label(lab) for d in cfg["diseases"] for y in years for lab in labels_for(d, y)})
     where = (f"year in({','.join(soql_quote(str(y)) for y in years)}) "
-             f"AND label in({','.join(soql_quote(lab) for lab in labels)})")
+             f"AND upper(label) in({','.join(soql_quote(lab) for lab in labels)})")
     headers = {"Accept": "application/json"}
     token = os.environ.get("SOCRATA_APP_TOKEN")
     if token:
@@ -76,18 +82,27 @@ def build_series(rows: list[dict], cfg: dict):
     years = {int(r["year"]) for r in rows if r.get("year")}
     for d in cfg["diseases"]:
         for y in years:
-            by_label[(label_for(d, y), y)] = d["id"]
+            for lab in labels_for(d, y):
+                by_label[(norm_label(lab), y)] = d["id"]
     series: dict = defaultdict(lambda: defaultdict(dict))
     for r in rows:
         try:
             year, week = int(r["year"]), int(float(r["week"]))
         except (KeyError, TypeError, ValueError):
             continue
-        did = by_label.get((r.get("label", ""), year))
+        did = by_label.get((norm_label(r.get("label", "")), year))
         code = area_code(r.get("states", ""))
         if did is None or code is None:
             continue
-        series[did][code][(year, week)] = parse_count(r.get("m1"), r.get("m1_flag"))
+        value = parse_count(r.get("m1"), r.get("m1_flag"))
+        cell = series[did][code]
+        key = (year, week)
+        # several labels can feed one disease (e.g. measles indigenous + imported):
+        # add the reported parts, and stay missing only if every part is missing
+        if key in cell and cell[key] is not None:
+            cell[key] += value or 0
+        else:
+            cell[key] = value
     return series
 
 
@@ -143,6 +158,7 @@ def compute(series, cfg: dict, *, sample: bool = False) -> tuple[dict, dict[str,
         "window_weeks": n,
         "sd_multiplier": cfg["sd_multiplier"],
         "smooth_weeks": cfg["smooth_weeks"],
+        "groups": cfg.get("groups", []),
         "diseases": [{"id": d["id"], "name": d["name"], "group": d.get("group", "")} for d in cfg["diseases"]],
         "areas": [{"id": c, "name": AREA_NAMES[c]} for c, _, _ in AREAS if c in summary_results],
         "headline": {"total": len(us), "normal": counts["normal"], "above": counts["above"],

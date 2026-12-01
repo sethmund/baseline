@@ -13,17 +13,55 @@
   "min_hist_mean": 5,
   "_min_hist_mean_comment": "4-week totals averaging below this (and a current total below it) are flagged 'too few cases' instead of above/below.",
   "smooth_weeks": 3,
+  "groups": [
+    {"id": "vaccine", "name": "Vaccine-preventable"},
+    {"id": "enteric", "name": "Enteric and foodborne"},
+    {"id": "respiratory", "name": "Respiratory and invasive bacterial"},
+    {"id": "vector", "name": "Vector-borne and zoonotic"},
+    {"id": "sti", "name": "Sexually transmitted and bloodborne"},
+    {"id": "amr", "name": "Antimicrobial resistance"}
+  ],
   "diseases": [
-    {"id": "pertussis", "name": "Pertussis", "group": "vaccine-preventable", "labels": {"default": "Pertussis"}},
+    {"id": "measles", "name": "Measles", "group": "vaccine", "labels": {"default": ["Measles, Indigenous", "Measles, Imported"]}},
+    {"id": "pertussis", "name": "Pertussis", "group": "vaccine", "labels": {"default": "Pertussis"}},
+    {"id": "mumps", "name": "Mumps", "group": "vaccine", "labels": {"default": "Mumps"}},
+    {"id": "varicella", "name": "Varicella", "group": "vaccine", "labels": {"default": "Varicella disease", "2022": "Varicella morbidity", "2023": ["Varicella morbidity", "Varicella disease"]}},
+    {"id": "hepatitis_a", "name": "Hepatitis A", "group": "vaccine", "labels": {"default": "Hepatitis A, Confirmed", "2022": "Hepatitis, A, acute", "2023": ["Hepatitis, A, acute", "Hepatitis A, Confirmed"]}},
+    {"id": "ipd", "name": "Invasive pneumococcal disease", "group": "vaccine", "labels": {"default": "Invasive pneumococcal disease, all ages, Confirmed"}},
+    {"id": "hib", "name": "H. influenzae, invasive", "group": "vaccine", "labels": {"default": "Haemophilus influenzae, invasive disease, All ages, all serotypes"}},
+    {"id": "meningococcal", "name": "Meningococcal disease", "group": "vaccine", "labels": {"default": "Meningococcal disease, All serogroups"}},
+
     {"id": "salmonellosis", "name": "Salmonellosis", "group": "enteric", "labels": {"default": "Salmonellosis (excluding Salmonella Typhi infection and Salmonella Paratyphi infection)"}},
     {"id": "campylobacteriosis", "name": "Campylobacteriosis", "group": "enteric", "labels": {"default": "Campylobacteriosis"}},
     {"id": "stec", "name": "STEC", "group": "enteric", "labels": {"default": "Shiga toxin-producing Escherichia coli (STEC)"}},
+    {"id": "hus", "name": "HUS (post-diarrheal)", "group": "enteric", "labels": {"default": "Hemolytic uremic syndrome post-diarrheal"}},
     {"id": "shigellosis", "name": "Shigellosis", "group": "enteric", "labels": {"default": "Shigellosis"}},
     {"id": "cryptosporidiosis", "name": "Cryptosporidiosis", "group": "enteric", "labels": {"default": "Cryptosporidiosis"}},
     {"id": "giardiasis", "name": "Giardiasis", "group": "enteric", "labels": {"default": "Giardiasis"}},
-    {"id": "legionellosis", "name": "Legionellosis", "group": "environmental", "labels": {"default": "Legionellosis"}},
-    {"id": "ipd", "name": "Invasive pneumococcal disease", "group": "vaccine-preventable", "labels": {"default": "Invasive pneumococcal disease, all ages, Confirmed"}},
-    {"id": "mumps", "name": "Mumps", "group": "vaccine-preventable", "labels": {"default": "Mumps"}}
+    {"id": "cyclosporiasis", "name": "Cyclosporiasis", "group": "enteric", "labels": {"default": "Cyclosporiasis"}},
+    {"id": "listeriosis", "name": "Listeriosis", "group": "enteric", "labels": {"default": "Listeriosis, Confirmed"}},
+    {"id": "vibriosis", "name": "Vibriosis", "group": "enteric", "labels": {"default": "Vibriosis (any species of the family Vibrionaceae, other than toxigenic Vibrio cholerae O1 or O139), Confirmed"}},
+    {"id": "typhoid", "name": "Typhoid fever", "group": "enteric", "labels": {"default": "Salmonella Typhi infection"}},
+
+    {"id": "legionellosis", "name": "Legionellosis", "group": "respiratory", "labels": {"default": "Legionellosis"}},
+    {"id": "tuberculosis", "name": "Tuberculosis", "group": "respiratory", "labels": {"default": "Tuberculosis"}},
+    {"id": "flu_peds_deaths", "name": "Flu deaths in children", "group": "respiratory", "labels": {"default": "Influenza-associated pediatric mortality"}},
+    {"id": "strep_tss", "name": "Streptococcal toxic shock", "group": "respiratory", "labels": {"default": "Streptococcal toxic shock syndrome"}},
+    {"id": "cocci", "name": "Coccidioidomycosis", "group": "respiratory", "labels": {"default": "Coccidioidomycosis, Total", "2022": "Coccidioidomycosis"}},
+
+    {"id": "west_nile", "name": "West Nile virus", "group": "vector", "labels": {"default": "Arboviral diseases, West Nile virus disease"}},
+    {"id": "malaria", "name": "Malaria", "group": "vector", "labels": {"default": "Malaria"}},
+    {"id": "dengue", "name": "Dengue", "group": "vector", "labels": {"default": "Dengue virus infections, Dengue"}},
+    {"id": "tularemia", "name": "Tularemia", "group": "vector", "labels": {"default": "Tularemia"}},
+    {"id": "q_fever", "name": "Q fever", "group": "vector", "labels": {"default": "Q fever, Total"}},
+
+    {"id": "gonorrhea", "name": "Gonorrhea", "group": "sti", "labels": {"default": "Gonorrhea"}},
+    {"id": "chlamydia", "name": "Chlamydia", "group": "sti", "labels": {"default": "Chlamydia trachomatis infection"}},
+    {"id": "mpox", "name": "Mpox", "group": "sti", "labels": {"default": "Mpox"}},
+    {"id": "hepatitis_b_acute", "name": "Hepatitis B, acute", "group": "sti", "labels": {"default": "Hepatitis B, acute, Confirmed", "2022": "Hepatitis, B, acute", "2023": ["Hepatitis, B, acute", "Hepatitis B, acute"]}},
+    {"id": "hepatitis_c_acute", "name": "Hepatitis C, acute", "group": "sti", "labels": {"default": "Hepatitis C, acute, Confirmed"}},
+
+    {"id": "candida_auris", "name": "Candida auris (clinical)", "group": "amr", "labels": {"default": "Candida auris, clinical"}}
   ],
-  "_labels_comment": "labels maps a year (as a string) to the NNDSS label used that year; 'default' covers every other year. Use this when CDC renames a condition, e.g. {\"default\": \"Varicella disease\", \"2022\": \"Varicella morbidity\"}. Avoid diseases whose case definition changed inside the baseline years."
+  "_labels_comment": "labels maps a year (as a string) to the NNDSS label, or list of labels to add together, used that year; 'default' covers every other year. Matching ignores upper/lower case. Left out on purpose: syphilis (case definition changed in 2026), Lyme disease (not weekly; definition changed in 2022), conditions published only in some baseline years (babesiosis, ehrlichiosis), and conditions that almost never occur (they appear in Signals instead)."
 }

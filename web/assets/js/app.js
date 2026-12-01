@@ -65,7 +65,10 @@
     return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
   }
   function fmtNum(n) { return n === null || n === undefined ? "–" : Number(n).toLocaleString("en-US"); }
-  function ratioText(r) { return r === null || r === undefined ? "–" : r.toFixed(1) + "×"; }
+  function ratioText(r) {
+    if (r === null || r === undefined) return "–";
+    return (r >= 10 ? r.toFixed(0) : r.toFixed(1)) + "×";
+  }
   function axisPos(r) { return Math.max(0, Math.min(100, 50 + 25 * Math.log2(Math.max(r, 1e-6)))); }
   function inkFor(status) { return status === "above" ? ABOVE : status === "below" ? BELOW : INK; }
   function empty(text) { return el("p", { class: "empty", text: text }); }
@@ -162,8 +165,21 @@
     const data = areaCache[code];
     clear(box);
     if (!data) { box.appendChild(empty("No weekly series for this area yet.")); return; }
-    for (const d of order(code)) {
-      if (data.season[d.id]) box.appendChild(panel(d, data.results[d.id], data.season[d.id]));
+    // flagged diseases first, then everything else by category
+    const flagged = (r) => r && (r.status === "above" || r.status === "below");
+    const ordered = order(code).filter((d) => data.season[d.id]);
+    const sections = [{ name: "Outside the normal range", items: ordered.filter((d) => flagged(data.results[d.id])) }];
+    for (const g of summary.groups || []) {
+      sections.push({ name: g.name, items: ordered.filter((d) => d.group === g.id && !flagged(data.results[d.id])) });
+    }
+    const known = new Set((summary.groups || []).map((g) => g.id));
+    sections.push({ name: "Other", items: ordered.filter((d) => !known.has(d.group) && !flagged(data.results[d.id])) });
+    for (const sec of sections) {
+      if (!sec.items.length) continue;
+      const grid = el("div", { class: "panels" });
+      sec.items.forEach((d) => grid.appendChild(panel(d, data.results[d.id], data.season[d.id])));
+      box.appendChild(el("div", { class: "panel-group" },
+        el("h3", { class: "panel-group-title", text: sec.name + " · " + sec.items.length }), grid));
     }
   }
 
@@ -203,7 +219,7 @@
     $("strip-updated").textContent = "Updated " + fmtDate(summary.generated);
     $("legend-year").textContent = String(cur.year);
     $("sample-banner").hidden = !summary.sample;
-    $("panels-note").textContent = "Sorted by distance from normal. Baseline years: " + summary.baseline_years.join(", ") +
+    $("panels-note").textContent = "Diseases outside their range come first; the rest are grouped by category and sorted by distance from normal. Baseline years: " + summary.baseline_years.join(", ") +
       ". Lines are " + summary.smooth_weeks + "-week averages of counts as first reported.";
     const select = $("area-select");
     for (const a of summary.areas) select.appendChild(el("option", { value: a.id, text: a.name }));
