@@ -1,7 +1,7 @@
 """Command line: python -m pipeline <command>
 
   baseline   fetch CDC NNDSS data and rebuild the baseline JSON
-  news       fetch, dedupe and rank infectious disease news (Signals)
+  news       fetch, dedupe and rank infectious disease news (the News section)
   resp       forecast hub ensembles, CFA Rt, NWSS wastewater (respiratory page)
   content    rebuild note, papers and emerging events from content/
   site       build site/ for local preview      (--prod for the real domain)
