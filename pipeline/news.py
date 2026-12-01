@@ -65,7 +65,7 @@ def tier_of(domain: str, cfg: dict) -> str:
 
 def compile_terms(terms) -> list[tuple[re.Pattern, str]]:
     items = terms.items() if isinstance(terms, dict) else ((t, t) for t in terms)
-    return [(re.compile(rf"(?<![\w-]){re.escape(k)}(?![\w-])", re.I), v) for k, v in
+    return [(re.compile(rf"(?<![\w]){re.escape(k)}(?![\w])", re.I), v) for k, v in
             sorted(items, key=lambda kv: -len(kv[0]))]
 
 
@@ -166,7 +166,7 @@ def fetch_all(cfg: dict, fetch=http_get, pause: float = 1.0) -> tuple[list[dict]
     items, errors = [], []
     for r in build_requests(cfg):
         try:
-            data = fetch(r["url"])
+            data = fetch(r["url"]) if fetch is not http_get else http_get(r["url"], timeout=30, attempts=2)
             if r["kind"] == "gnews":
                 got = google_news_items(data)
             elif r["kind"] == "gdelt":
@@ -183,7 +183,7 @@ def fetch_all(cfg: dict, fetch=http_get, pause: float = 1.0) -> tuple[list[dict]
             g["feed"], g["tier_hint"] = r["id"], r["tier_hint"]
         items.extend(got)
         if pause and r["kind"] in ("gnews", "gdelt"):
-            time.sleep(pause)
+            time.sleep(pause * (6 if r["kind"] == "gdelt" else 1))  # GDELT allows one request per 5 seconds
     return items, errors
 
 
@@ -267,6 +267,10 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             continue
         if not pathogens and not epi_hit:   # even agency feeds carry non-ID news
             continue
+        # search results (not an outlet's own feed) also surface evergreen pages, trainings and travel
+        # pages from agency sites, so those need both a pathogen and an epi term
+        if r["tier_hint"] == 1 and r["feed"].startswith("t1_sites") and not (pathogens and epi_hit):
+            continue
         if tier == "local" and not epi_hit:
             continue
         location = find_location(r["title"], countries)
@@ -294,6 +298,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if ov.get("pin"):
             score += 100
         item["score"], item["is_novel"], item["signals"] = round(score, 2), novel, hits
+        item["base_score"] = item["score"]
 
         if prev and prev["last_seen"] >= cluster_cut and prev.get("item_id") in kept:
             bigger = number > prev.get("max_number", 0)
@@ -307,6 +312,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             if replaced["is_novel"] and not item["is_novel"]:   # the story is still new; it just has a better source now
                 item["is_novel"] = True
                 item["score"] = round(item["score"] + 3.0, 2)
+                item["base_score"] = item["score"]
                 item["signals"].append("novel")
         if pair_key:
             st["pairs"][pair_key] = {"last_seen": item["published_at"], "item_id": item["id"], "tier": tier,
@@ -318,6 +324,10 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         kept[item["id"]] = item
         seen_titles.add(title_key)
 
+    # coverage: a story many outlets are reporting ranks a little higher (capped)
+    for i in kept.values():
+        base = i.setdefault("base_score", i["score"])
+        i["score"] = round(base + min(i["related"] * cfg["coverage_weight"], cfg["coverage_cap"]), 2)
     ranked = sorted(kept.values(), key=lambda i: (i["score"], i["published_at"]), reverse=True)[: cfg["max_items"]]
     st["items"] = ranked
     prune_state(st, now, cfg["novelty_days"] + 1)
