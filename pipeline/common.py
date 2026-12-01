@@ -6,6 +6,8 @@ import gzip
 import json
 import os
 import tempfile
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -62,13 +64,23 @@ def write_json_gz(path: Path, obj) -> None:
         json.dump(obj, f, separators=(",", ":"))
 
 
-def http_get(url: str, *, headers: dict | None = None, timeout: int = 60) -> bytes:
-    """GET a URL over HTTPS with a size cap. Raises on non-2xx."""
+def http_get(url: str, *, headers: dict | None = None, timeout: int = 60, attempts: int = 4) -> bytes:
+    """GET a URL over HTTPS with a size cap, retrying dropped connections and server errors."""
     if urllib.parse.urlparse(url).scheme != "https":
         raise ValueError(f"refusing non-https URL: {url}")
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:  # noqa: S310 (https enforced above)
-        data = resp.read(MAX_RESPONSE_BYTES + 1)
+    for attempt in range(1, attempts + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:  # noqa: S310 (https enforced above)
+                data = resp.read(MAX_RESPONSE_BYTES + 1)
+            break
+        except urllib.error.HTTPError as exc:
+            if exc.code < 500 and exc.code != 429 or attempt == attempts:
+                raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if attempt == attempts:
+                raise
+        time.sleep(5 * attempt)
     if len(data) > MAX_RESPONSE_BYTES:
         raise ValueError(f"response from {url} exceeds {MAX_RESPONSE_BYTES} bytes")
     return data
