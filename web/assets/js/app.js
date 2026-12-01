@@ -10,7 +10,7 @@
     above: { text: "Above baseline", cls: "st-above" },
     below: { text: "Below baseline", cls: "st-below" },
     normal: { text: "At baseline", cls: "" },
-    sparse: { text: "Too few cases", cls: "" },
+    sparse: { text: "Too few to compare", cls: "" },
     no_history: { text: "No baseline", cls: "" },
     incomplete: { text: "Data missing", cls: "" },
   };
@@ -262,7 +262,7 @@
     const colors = { growing: ["#f2804f", "rgba(242,128,79,0.18)"], slowing: ["#8fb2f2", "rgba(143,178,242,0.18)"],
       holding: ["#c9c7be", "rgba(201,199,190,0.14)"] };
     const active = (data && data.active) || [];
-    if (!active.length) box.appendChild(el("p", { class: "empty", text: "Nothing off the chart right now." }));
+    box.hidden = !active.length;
     for (const ev of active) {
       const [stroke, fill] = colors[ev.status] || colors.holding;
       const chart = svg("svg", { viewBox: "0 0 260 60", preserveAspectRatio: "none", "aria-hidden": "true", focusable: "false" });
@@ -328,17 +328,17 @@
       const where = w.states.slice(0, lead ? 5 : 2).map((s) => s.name + " " + fmtNum(s.ytd)).join(" · ");
       const more = w.n_states - Math.min(w.states.length, lead ? 5 : 2);
       box.appendChild(el("article", { class: "tile" + (lead ? " tile-lead" : ""),
-        "aria-label": w.name + ": " + fmtNum(w.ytd) + " cases reported this year, " + fmtNum(w.prev_ytd) + " at this point in " + prevYear },
+        "aria-label": w.name + ": " + fmtNum(w.ytd) + " cases this year, " + fmtNum(w.prev_ytd) + " by this week of " + prevYear },
         el("span", { class: "tile-name", text: w.name }),
         el("span", { class: "tile-num", text: fmtNum(w.ytd) }),
-        el("span", { class: "tile-vs", text: "vs " + fmtNum(w.prev_ytd) + " at this point in " + prevYear +
-          " · last 4 wks " + fmtNum(w.last4) }),
+        el("span", { class: "tile-vs", text: fmtNum(w.prev_ytd) + " by this week of " + prevYear }),
+        el("span", { class: "tile-vs", text: fmtNum(w.last4) + " in the last 4 weeks" }),
         weeklyBars(w.weekly, lead ? "#f2804f" : "#c9c7be", lead ? 64 : 36),
         where ? el("span", { class: "tile-where", text: where + (more > 0 ? " · +" + more + " more" : "") }) : null));
     });
     if (!withCases.length) box.appendChild(el("p", { class: "empty", text: "No rare conditions reported this year." }));
-    zero.textContent = none.length ? "No US cases reported this year: " + none.map((w) => w.name).join(", ") + "." : "";
-    if (summary) $("watch-dek").textContent = "Cases reported so far in " + summary.current.year + " vs. the same point in " + prevYear + ".";
+    zero.textContent = none.length ? "No US cases this year: " + none.map((w) => w.name).join(", ") + "." : "";
+    if (summary) $("watch-dek").textContent = "Cases so far in " + summary.current.year + ", compared with the same week of " + prevYear + ".";
   }
 
   // ---- news (data/news.json, ranked by the news pipeline) -------------------------
