@@ -19,8 +19,8 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/css/site.css">
-<script src="assets/js/app.js" defer></script>
+<link rel="stylesheet" href="assets/css/site.css?v={{ASSET_V}}">
+<script src="assets/js/app.js?v={{ASSET_V}}" defer></script>
 {{ANALYTICS}}
 </head>
 <body>
@@ -99,6 +99,12 @@
     </div>
     <div class="cards" id="emerging-cards"></div>
     <div class="ended" id="emerging-ended"></div>
+    <div class="watch-head">
+      <h3 class="kicker">Rare in the US</h3>
+      <p class="watch-dek" id="watch-dek">Cases reported to CDC so far this year, against the same point last year.</p>
+    </div>
+    <div class="watch" id="watch-list"></div>
+    <p class="watch-zero" id="watch-zero"></p>
   </section>
 
   <section id="subscribe" class="subscribe" aria-labelledby="subscribe-title">

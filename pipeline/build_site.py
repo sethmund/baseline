@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import html
 import json
 import logging
@@ -95,6 +96,14 @@ def rss(cfg: dict, base: str, issues: list[dict], note: dict) -> str:
             + "".join(items) + "</channel></rss>\n")
 
 
+def asset_version() -> str:
+    """Short hash of the CSS and JS, added to their URLs so browsers never mix old and new files."""
+    h = hashlib.sha256()
+    for f in ("assets/css/site.css", "assets/js/app.js"):
+        h.update((WEB / f).read_bytes())
+    return h.hexdigest()[:10]
+
+
 def render(template: str, values: dict[str, str]) -> str:
     def sub(m):
         key = m.group(1)
@@ -143,7 +152,7 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
         "PRODUCT": html.escape(cfg["product"]), "DESCRIPTION": html.escape(cfg["description"]),
         "AUTHOR": html.escape(cfg["author"]), "BASE_URL": html.escape(base),
         "OG_IMAGE": html.escape(f"{base}/{og_rel}"), "CSP": html.escape(csp(cfg, extra, prod)),
-        "ANALYTICS": tag, "YEAR": str(now_utc().year),
+        "ANALYTICS": tag, "YEAR": str(now_utc().year), "ASSET_V": asset_version(),
     }
     for page in ("index.html", "methods.html", "404.html"):
         text = (WEB / page).read_text(encoding="utf-8")

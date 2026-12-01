@@ -29,8 +29,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def end_headers(self):
         for k, v in HEADERS.items():
             self.send_header(k, v)
-        if self.path.split("?")[0].endswith(".json"):
-            self.send_header("Cache-Control", "no-cache")
+        self.send_header("Cache-Control", "no-cache")  # local preview: always show the latest build
         super().end_headers()
 
     def send_error(self, code, message=None, explain=None):

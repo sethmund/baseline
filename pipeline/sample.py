@@ -57,6 +57,20 @@ def synthetic_rows(cfg: dict, current: tuple[int, int], seed: int = 7) -> list[d
                     else:
                         row["m1"] = str(n)
                     rows.append(row)
+    for i, w in enumerate(cfg.get("watchlist", [])):
+        level = [3.0, 1.5, 0.4, 0.1][min(i, 3)] if i < 6 else 0.0
+        ytd, prev = 0, 0
+        for week in range(1, current[1] + 1):
+            n = poisson(rng, level * (8 if w["id"] == "measles" and week > 20 else 1))
+            ytd += n
+            prev += poisson(rng, level)
+            row = {"states": "U.S. Residents", "year": str(current[0]), "week": str(week),
+                   "label": nndss.labels_for(w, current[0])[0], "m3": str(ytd), "m4": str(prev)}
+            row.update({"m1": str(n)} if n else {"m1_flag": "-"})
+            rows.append(row)
+            if week == current[1] and ytd:
+                rows.append({"states": "Texas", "year": str(current[0]), "week": str(week),
+                             "label": row["label"], "m3": str(ytd // 2), "m1_flag": "-"})
     return rows
 
 
@@ -115,7 +129,7 @@ def run() -> None:
     current = mmwr_week_of(today - dt.timedelta(days=14))
     rows = synthetic_rows(cfg, current)
     series = nndss.build_series(rows, cfg)
-    summary, area_files = nndss.compute(series, cfg, sample=True)
+    summary, area_files = nndss.compute(series, cfg, sample=True, rows=rows)
     out_dir = SAMPLE / "processed"
     nndss.write_outputs(summary, area_files, out_dir)
     content_dir = SAMPLE / "content"

@@ -35,7 +35,8 @@ def soql_quote(s: str) -> str:
 def fetch_rows(cfg: dict, years: list[int]) -> list[dict]:
     """Pull the configured diseases for the given years from Socrata, paging as needed."""
     src = cfg["source"]
-    labels = sorted({norm_label(lab) for d in cfg["diseases"] for y in years for lab in labels_for(d, y)})
+    labels = sorted({norm_label(lab) for d in cfg["diseases"] + cfg.get("watchlist", [])
+                     for y in years for lab in labels_for(d, y)})
     where = (f"year in({','.join(soql_quote(str(y)) for y in years)}) "
              f"AND upper(label) in({','.join(soql_quote(lab) for lab in labels)})")
     headers = {"Accept": "application/json"}
@@ -46,7 +47,7 @@ def fetch_rows(cfg: dict, years: list[int]) -> list[dict]:
     offset = 0
     while True:
         params = {
-            "$select": "states,year,week,label,m1,m1_flag,m3,m3_flag",
+            "$select": "states,year,week,label,m1,m1_flag,m3,m3_flag,m4,m4_flag",
             "$where": where,
             "$order": "year,week,label,states",
             "$limit": str(PAGE),
@@ -106,6 +107,53 @@ def build_series(rows: list[dict], cfg: dict):
     return series
 
 
+def build_watchlist(rows: list[dict], cfg: dict, current: tuple[int, int]) -> list[dict]:
+    """Rare conditions: cases reported so far this year (CDC's cumulative count) vs the same point last year."""
+    year, week = current
+    lookup = {norm_label(lab): w["id"] for w in cfg.get("watchlist", []) for lab in labels_for(w, year)}
+    n_weeks = bs.mmwr_weeks_in_year(year)
+    acc: dict = {w["id"]: {"weekly": [None] * week, "ytd": {}, "prev_ytd": {}} for w in cfg.get("watchlist", [])}
+    for r in rows:
+        if r.get("year") != str(year):
+            continue
+        wid = lookup.get(norm_label(r.get("label", "")))
+        code = area_code(r.get("states", ""))
+        if wid is None or code is None:
+            continue
+        try:
+            wk = int(float(r["week"]))
+        except (KeyError, TypeError, ValueError):
+            continue
+        a = acc[wid]
+        if code == "US" and 1 <= wk <= week:
+            v = parse_count(r.get("m1"), r.get("m1_flag"))
+            if v is not None:
+                a["weekly"][wk - 1] = (a["weekly"][wk - 1] or 0) + v
+        if wk == week:
+            for field, flag, dest in (("m3", "m3_flag", "ytd"), ("m4", "m4_flag", "prev_ytd")):
+                v = parse_count(r.get(field), r.get(flag))
+                if v is not None:
+                    dest_map = a[dest]
+                    dest_map[code] = dest_map.get(code, 0) + v
+    out = []
+    for w in cfg.get("watchlist", []):
+        a = acc[w["id"]]
+        weekly = a["weekly"] + [None] * (n_weeks - week)
+        last4 = [v for v in a["weekly"][-4:] if v is not None]
+        states = sorted(((c, n) for c, n in a["ytd"].items() if c != "US" and n > 0), key=lambda x: -x[1])
+        out.append({"id": w["id"], "name": w["name"], "group": w.get("group", ""),
+                    "ytd": a["ytd"].get("US"), "prev_ytd": a["prev_ytd"].get("US"),
+                    "last4": sum(last4) if last4 else None, "weekly": weekly,
+                    "states": [{"id": c, "name": AREA_NAMES[c], "ytd": n} for c, n in states[:8]],
+                    "n_states": len(states)})
+    out.sort(key=lambda x: (w_first(x), -(x["ytd"] or 0)))
+    return out
+
+
+def w_first(item: dict) -> int:
+    return 0 if item["id"] == "measles" else 1
+
+
 def latest_week(series, cfg) -> tuple[int, int]:
     keys = [k for d in cfg["diseases"] for k in series.get(d["id"], {}).get("US", {})]
     if not keys:
@@ -124,7 +172,7 @@ def archive_week(rows: list[dict], current: tuple[int, int], raw_dir: Path = RAW
     return path
 
 
-def compute(series, cfg: dict, *, sample: bool = False) -> tuple[dict, dict[str, dict]]:
+def compute(series, cfg: dict, *, sample: bool = False, rows: list[dict] | None = None) -> tuple[dict, dict[str, dict]]:
     current = latest_week(series, cfg)
     keys, pos = bs.week_index(cfg["first_year"], current)
     years, n = cfg["baseline_years"], cfg["window_weeks"]
@@ -164,6 +212,7 @@ def compute(series, cfg: dict, *, sample: bool = False) -> tuple[dict, dict[str,
         "headline": {"total": len(us), "normal": counts["normal"], "above": counts["above"],
                      "below": counts["below"], "other": len(us) - counts["normal"] - counts["above"] - counts["below"]},
         "results": summary_results,
+        "watchlist": build_watchlist(rows or [], cfg, current),
     }
     return summary, area_files
 
@@ -189,7 +238,7 @@ def run() -> dict:
     years = list(range(cfg["first_year"], now_utc().year + 1))
     rows = fetch_rows(cfg, years)
     series = build_series(rows, cfg)
-    summary, area_files = compute(series, cfg)
+    summary, area_files = compute(series, cfg, rows=rows)
     archived = archive_week(rows, (summary["current"]["year"], summary["current"]["week"]))
     if archived:
         log.info("archived %s", archived)

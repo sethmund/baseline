@@ -98,11 +98,15 @@ def test_label_by_year_and_summing():
 def test_full_compute_on_synthetic_rows():
     cfg = load_json(CONFIG / "baseline.json")
     rows = sample.synthetic_rows(cfg, (2026, 40))
-    summary, areas = nndss.compute(nndss.build_series(rows, cfg), cfg, sample=True)
+    summary, areas = nndss.compute(nndss.build_series(rows, cfg), cfg, sample=True, rows=rows)
     assert summary["current"]["week"] == 40
     assert summary["headline"]["total"] == len(cfg["diseases"])
     assert summary["results"]["US"]["pertussis"]["status"] == "above"
     assert len(areas["US"]["season"]["pertussis"]["this_year"]) == mmwr_weeks_in_year(2026)
+    watch = summary["watchlist"]
+    assert watch[0]["id"] == "measles" and watch[0]["ytd"] > 0
+    assert "measles" not in summary["results"]["US"]
+    assert {w["id"] for w in watch} >= {"ebola", "zika", "chikungunya", "dengue"}
 
 
 # --- signals ---------------------------------------------------------------------

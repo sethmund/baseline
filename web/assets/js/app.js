@@ -297,6 +297,48 @@
     }
   }
 
+  // ---- rare in the US (from the NNDSS summary) -------------------------------------
+  function weeklyBars(values, color, height) {
+    const vals = values.map((v) => (v === null || v === undefined ? 0 : v));
+    const last = values.reduce((acc, v, i) => (v === null || v === undefined ? acc : i), -1);
+    const max = Math.max(1, ...vals);
+    const n = values.length, w = 260 / n;
+    const chart = svg("svg", { viewBox: "0 0 260 " + height, preserveAspectRatio: "none", "aria-hidden": "true", focusable: "false" });
+    chart.appendChild(svg("rect", { x: 0, y: height - 1, width: 260, height: 1, fill: "#3a3a38" }));
+    vals.forEach((v, i) => {
+      if (i > last || v <= 0) return;
+      const h = Math.max(1.5, (v / max) * (height - 2));
+      chart.appendChild(svg("rect", { x: (i * w).toFixed(2), y: (height - h).toFixed(2), width: Math.max(w - 1, 1).toFixed(2), height: h.toFixed(2), fill: color }));
+    });
+    return chart;
+  }
+
+  function renderWatch() {
+    const box = $("watch-list"), zero = $("watch-zero");
+    clear(box);
+    const list = (summary && summary.watchlist) || [];
+    const withCases = list.filter((w) => w.ytd);
+    const none = list.filter((w) => !w.ytd);
+    const prevYear = summary ? summary.current.year - 1 : "";
+    withCases.forEach((w, i) => {
+      const lead = i === 0 && w.id === "measles";
+      const where = w.states.slice(0, lead ? 5 : 2).map((s) => s.name + " " + fmtNum(s.ytd)).join(" · ");
+      const more = w.n_states - Math.min(w.states.length, lead ? 5 : 2);
+      box.appendChild(el("article", { class: "tile" + (lead ? " tile-lead" : ""),
+        "aria-label": w.name + ": " + fmtNum(w.ytd) + " cases reported this year, " + fmtNum(w.prev_ytd) + " at this point in " + prevYear },
+        el("span", { class: "tile-name", text: w.name }),
+        el("span", { class: "tile-num", text: fmtNum(w.ytd) }),
+        el("span", { class: "tile-vs", text: "vs " + fmtNum(w.prev_ytd) + " at this point in " + prevYear +
+          " · last 4 wks " + fmtNum(w.last4) }),
+        weeklyBars(w.weekly, lead ? "#f2804f" : "#c9c7be", lead ? 64 : 36),
+        where ? el("span", { class: "tile-where", text: where + (more > 0 ? " · +" + more + " more" : "") }) : null));
+    });
+    if (!withCases.length) box.appendChild(el("p", { class: "empty", text: "No rare conditions reported this year." }));
+    zero.textContent = none.length ? "No US cases reported this year: " + none.map((w) => w.name).join(", ") + "." : "";
+    if (summary) $("watch-dek").textContent = "Cases reported to CDC so far in " + summary.current.year +
+      ", against the same point in " + prevYear + ". Weekly reports shown as bars.";
+  }
+
   // ---- signals ---------------------------------------------------------------
   function renderSignals(data, kind) {
     const box = $("signals-list");
@@ -381,6 +423,7 @@
     if (base) {
       summary = base;
       setupBaseline();
+      renderWatch();
     } else {
       $("headline").textContent = "No baseline data yet.";
       $("strip-week").textContent = "Run the pipeline to load CDC data.";
