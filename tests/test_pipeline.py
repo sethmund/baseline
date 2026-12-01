@@ -344,6 +344,9 @@ def test_agency_search_hits_dropped_but_feeds_kept(tmp_path):
     ("2 more deaths reported", 0, False),
     ("In-hospital flu shots linked to lower 1-year death rate", 0, False),
     ("Dengue Deaths Top 2025 Toll", 0, False),
+    ("Wisconsin reports fourth measles-related death as outbreak surpasses 1,100 cases", 4, False),
+    ("Ebola deaths in Congo exceed 6,000, government data show", 6000, False),
+    ("Measles deaths top 300 cases", 0, False),
 ])
 def test_death_count(title, n, national):
     assert news.death_count(title) == (n, national)
