@@ -108,7 +108,7 @@ DEATH_RX = [
     re.compile(r"\b(" + "|".join(ORDINAL_WORDS) + r")\b[\w\s-]{0,30}?\bdeath", re.I),          # third measles-related death
     re.compile(r"\bdeaths?\s+(?:in\s+[A-Z][\w.]*(?:\s+[A-Z][\w.]*)?\s+|have\s+|now\s+)?"
                r"(?:tops?|exceeds?|surpass(?:es)?|reach(?:es)?|rises? to|climbs? to|hits?|pass(?:es)?)\s+"
-               + _N + r"(?![\d,])(?!\s*(?:cases|infections|people|patients))", re.I),                  # deaths top 6,000
+               + _N + r"(?!\d|,\d)(?!\s*(?:cases|infections|people|patients))", re.I),                  # deaths top 6,000
     re.compile(r"\bdeath toll\b[\w\s]{0,12}?\b(?:to|at|reaches|hits|of)\s+" + _N, re.I),      # death toll reaches 535
     re.compile(r"(?<![\w.,-])" + _N + r"\s+(?!more\b)(?:[A-Za-z]+\s){0,2}?deaths?\b", re.I),    # 83 deaths, 1 death
 ]
