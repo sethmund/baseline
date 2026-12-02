@@ -417,7 +417,7 @@ def test_sample_site_build_is_locked_down(tmp_path, monkeypatch):
     csp = re.search(r'http-equiv="Content-Security-Policy" content="([^"]+)"', index).group(1)
     assert "default-src &#x27;none&#x27;" in csp and "unsafe-inline" not in csp
     # no inline scripts or inline styles anywhere in the templates
-    for page in ("index.html", "advanced.html", "papers.html", "methods.html", "404.html"):
+    for page in ("index.html", "advanced.html", "reading.html", "methods.html", "404.html"):
         html = (out / page).read_text()
         assert not re.search(r"<script(?![^>]*\bsrc=)[^>]*>", html), page
         assert "style=" not in html, page

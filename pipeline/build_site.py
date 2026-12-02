@@ -109,7 +109,7 @@ def books_html(path: Path | None = None) -> str:
     esc = html.escape
     items = "".join(f'<li title="{esc(t)}"><span class="book-title">{esc(t.split(":", 1)[0])}</span>'
                     f'<span class="book-author">{esc(a)}</span></li>' for t, a in books)
-    return f'<ul class="books">{items}</ul>'
+    return f'<ul class="books scroll-list" tabindex="0" aria-label="Recommended books, scrollable">{items}</ul>'
 
 
 def trackers_html(cfg: dict) -> str:
@@ -212,13 +212,13 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
         "ANALYTICS": tag, "YEAR": str(now_utc().year), "ASSET_V": asset_version(),
         "FOOTER": footer(cfg), "TRACKERS": trackers_html(cfg), "BOOKS": books_html(),
     }
-    for page in ("index.html", "advanced.html", "forecasts.html", "respiratory.html", "papers.html", "methods.html", "404.html"):
+    for page in ("index.html", "advanced.html", "forecasts.html", "respiratory.html", "reading.html", "papers.html", "methods.html", "404.html"):
         text = (WEB / page).read_text(encoding="utf-8")
         (out / page).write_text(render(text, values), encoding="utf-8")
 
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
     today = dt.date.today().isoformat()
-    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "advanced.html", "papers.html", "methods.html"))
+    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "advanced.html", "reading.html", "methods.html"))
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                      f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n',
                                      encoding="utf-8")

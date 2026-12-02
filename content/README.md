@@ -32,7 +32,7 @@ Only the link is required. Title, journal, date and first author come from Cross
 (cached in `data/raw/papers_meta.json`, so each DOI is looked up once). Any of `title:`, `journal:`,
 `published:` or `authors:` overrides the lookup. If a link has no DOI in it (some EID article pages),
 add a `doi:` line or a `title:` line. `added` sets the order, newest first. The homepage shows the
-newest 6; `papers.html` lists them all. Pushing a change to this file rebuilds the site.
+newest 6; `reading.html` lists them all, with the books from `books.md`. Pushing a change to this file rebuilds the site.
 
 ## `news_overrides.json`
 
