@@ -1,4 +1,4 @@
-"""Social card (Open Graph) image, 1200x630 PNG: the site header, this week's headline and Off the chart.
+"""Social card (Open Graph) image, 1200x630 PNG: the site header, this week's headline and In focus.
 
 Bluesky and other sites copy the card image when a link is posted, so each week gets its own file name and
 every new post shows that week's card. The card is an HTML page drawn with the site's own fonts and
@@ -33,7 +33,7 @@ def find_chrome() -> str | None:
 
 
 def off_chart_items(summary: dict) -> list[dict]:
-    """The same items the homepage shows under Off the chart, in the same order."""
+    """The same items the homepage shows under In focus, in the same order."""
     items = []
     for w in summary.get("watchlist", []):
         if not w.get("ytd"):
@@ -75,7 +75,7 @@ def card_html(summary: dict, title: str, tagline: str) -> str:
                   f'<div class="num">{it["ytd"]:,}</div>{ratio}{prev}'
                   f'{bars_svg(it["weekly"]) if big else ""}</div>')
     if not cards:
-        cards = '<div class="vs">Nothing off the chart this week.</div>'
+        cards = '<div class="vs">Nothing in focus this week.</div>'
     font = lambda f: (FONTS / f).as_uri()
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face {{ font-family: Mono; src: url("{font('IBMPlexMono-Regular.woff2')}"); font-weight: 400; }}
@@ -111,7 +111,7 @@ h1 {{ font-family: Cond, "Arial Narrow", sans-serif; font-weight: 700; font-size
 <main>
   <section><div class="strip">MMWR week {cur['week']} · ending {e(ending)}</div>
   <h1>{head['above']} of {total} diseases are above baseline this week.</h1></section>
-  <section class="dark"><div class="kicker">OFF THE CHART</div>{cards}</section>
+  <section class="dark"><div class="kicker">IN FOCUS</div>{cards}</section>
 </main></body></html>"""
 
 
