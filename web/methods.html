@@ -28,7 +28,7 @@
 
     <h2>Data</h2>
     <p>Weekly counts come from CDC's National Notifiable Diseases Surveillance System (NNDSS), dataset <a href="https://data.cdc.gov/Public-Health-Surveillance/NNDSS-Weekly-Data/x9gk-5huc">x9gk-5huc</a> on data.cdc.gov. Each week's count is used exactly as CDC first published it. Those first reports are incomplete, because health departments keep sending cases for weeks afterward, but the baseline years were also counted from their first reports, so the comparison is like with like.</p>
-    <p>A cell CDC marks as unavailable (U), not reportable (N), not nationally notifiable (NN) or not published (NP) is treated as missing, not as zero. A dash means no cases were reported and counts as zero.</p>
+    <p>A cell CDC marks as unavailable (U), not reportable (N), not nationally notifiable (NN), not published (NP) or not cumulated (NC) is treated as missing, not as zero. A dash means no cases were reported and counts as zero.</p>
 
     <h2>Above and below baseline</h2>
     <p>This follows the method CDC used for MMWR's Figure I. For each disease, the current 4-week total is compared with 4-week totals from the baseline years: the same 4 weeks, the 4 weeks before them, and the 4 weeks after them. That gives three comparison periods per baseline year.</p>
@@ -46,10 +46,10 @@
     <p>Each small chart shows this year's weekly counts against the range of the baseline years for the same week, using 3-week averages to smooth out reporting noise. The gray band runs from the lowest to the highest baseline year, and the dashed line is their median.</p>
 
     <h2>Which diseases</h2>
-    <p>A disease is included only when CDC publishes it weekly and its case definition stayed the same across the baseline years. Diseases reported only annually, and diseases whose definitions changed recently (Lyme disease in 2022, syphilis in 2026), are left out because a comparison with earlier years would measure the definition change, not the disease.</p>
+    <p>A disease is included only when CDC publishes it weekly and its case definition stayed the same across the baseline years. Diseases reported only annually, and diseases whose definitions changed recently (Lyme disease in 2022, syphilis in 2026), are left out because a comparison with earlier years would measure the definition change, not the disease. Mpox is missing from part of the baseline period, so its ratio uses 6 comparison periods instead of 9.</p>
 
     <h2>Off the chart</h2>
-    <p>Emerging events have no baseline. Their counts are entered by hand from official situation reports, one row per report. Weekly new cases come from differences in the cumulative totals. An event is labeled growing or slowing when the last two weeks differ from the two weeks before by more than 20%.</p>
+    <p>Emerging events have no baseline. Their counts are entered by hand from official situation reports, one row per report. Weekly new cases come from differences in the cumulative totals. An event is labeled growing or slowing when the last two weeks differ from the two weeks before by more than 20%, and holding otherwise.</p>
 
     <h2>Watchlist</h2>
     <p>Rare and imported diseases have no useful baseline, because a ratio built on a handful of cases says nothing. They're tracked by CDC's count of cases reported so far this year, compared with the count by the same week last year.</p>
@@ -64,13 +64,14 @@
     <p><b>Forecasts</b> are the ensembles CDC publishes from the FluSight, COVID-19 and RSV Forecast Hubs, for weekly hospital admissions (NHSN) and the share of emergency department visits (NSSP), national level, with their 50% and 95% prediction intervals. Individual models are every other model that submitted for the same week, shown as their medians. Reported values are the hubs' own target data.</p>
     <p><b>Rt</b> is CDC CFA's estimate from emergency department visits, taken as is: the most recent estimate for each state with its 95% interval. A state is drawn orange when CFA puts the probability of growth at 75% or more and blue at 25% or less.</p>
     <p><b>Wastewater</b> uses CDC NWSS's wastewater viral activity level (WVAL), which compares each site to its own low levels over the past two years. State and national values are the median across sites, placed in CDC's five categories using CDC's cut points. Arrows compare the latest week with three weeks earlier, ±25%.</p>
-    <p>Nothing on this page is modeled here. If a source is down, the last good copy stays up.</p>
+    <p id="flu"><b>State flu forecast</b> is my own model, not a CDC product. It forecasts weekly NHSN flu admissions per 100,000 for every state, 0 to 3 weeks ahead, from a joint latent-incidence model fit with an extended Kalman filter. Each state has a latent log incidence with an AR(1) growth rate, observed through NHSN admissions, influenza A wastewater (WVAL) and ILINet. Wastewater is treated as a signal with its own scale, lag and floor, not as a shedding model. Parameters are pooled across states. In a backtest over 32 reference dates, its weighted interval score was 0.82 of the FluSight baseline's (the FluSight ensemble's was 0.65), and its 95% intervals covered 95% of observations. Code: <a href="https://github.com/sethmund/flu_forecast">flu_forecast</a>.</p>
+    <p>Everything else on this page is CDC's, taken as published. If a source is down, the last good copy stays up.</p>
 
     <h2 id="news">News</h2>
     <p>News items are collected automatically from official and news feeds, grouped when several outlets report the same thing, and ranked by source and topic. Only the headline, source and link are shown. Each item links to the original.</p>
 
     <h2>Code and data</h2>
-    <p>The pipeline, every processed data file, and an archive of each week's CDC data as first published are on <a href="https://github.com/sethmund/baseline">GitHub</a>.</p>
+    <p>The pipeline, every processed data file, and an archive of each week's CDC data as first published (starting with week 46 of 2026) are on <a href="https://github.com/sethmund/baseline">GitHub</a>.</p>
   </article>
 </main>
 {{FOOTER}}
