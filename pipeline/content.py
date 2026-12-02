@@ -1,7 +1,6 @@
-"""Hand-written content: weekly note, selected papers, emerging events."""
+"""Hand-written content: weekly note and selected papers."""
 from __future__ import annotations
 
-import csv
 import datetime as dt
 import json
 import logging
@@ -9,7 +8,7 @@ import re
 import urllib.parse
 from pathlib import Path
 
-from .common import (CONTENT, PROCESSED, RAW, http_get, is_safe_url, load_json, mmwr_week_end, mmwr_week_of,
+from .common import (CONTENT, PROCESSED, RAW, http_get, is_safe_url, load_json,
                      now_utc, write_if_changed)
 from .feeds import strip_html
 
@@ -151,94 +150,6 @@ def build_papers(entries: list[dict], cache: dict, fetch=None) -> list[dict]:
     return papers
 
 
-# --- emerging events -----------------------------------------------------------
-
-def read_counts(path: Path) -> list[tuple[dt.date, int, int | None, str]]:
-    rows = []
-    with open(path, newline="", encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            try:
-                day = dt.date.fromisoformat(r["date"].strip())
-                cases = int(float(r["cum_cases"]))
-            except (KeyError, ValueError, AttributeError):
-                continue
-            deaths_raw = (r.get("cum_deaths") or "").strip()
-            deaths = int(float(deaths_raw)) if deaths_raw else None
-            rows.append((day, cases, deaths, (r.get("source_url") or "").strip()))
-    return sorted(rows)
-
-
-def weekly_new(rows, start: dt.date, end: dt.date) -> list[dict]:
-    """Carry the latest cumulative count to each MMWR week end, then difference."""
-    if not rows:
-        return []
-    weeks = []
-    wk_end = mmwr_week_end(*mmwr_week_of(start))
-    last_end = mmwr_week_end(*mmwr_week_of(end))
-    prev, i, cum = 0, 0, 0
-    while wk_end <= last_end:
-        while i < len(rows) and rows[i][0] <= wk_end:
-            cum = rows[i][1]
-            i += 1
-        weeks.append({"week_ending": wk_end.isoformat(), "new": max(cum - prev, 0)})
-        prev = max(prev, cum)
-        wk_end += dt.timedelta(days=7)
-    return weeks
-
-
-def trend(weeks: list[dict], threshold: float) -> tuple[str, float | None]:
-    if len(weeks) < 4:
-        return "holding", None
-    last2 = sum(w["new"] for w in weeks[-2:])
-    prev2 = sum(w["new"] for w in weeks[-4:-2])
-    if prev2 == 0:
-        return ("growing" if last2 > 0 else "holding"), None
-    change = (last2 - prev2) / prev2
-    if change > threshold:
-        return "growing", change
-    if change < -threshold:
-        return "slowing", change
-    return "holding", change
-
-
-def build_emerging(cfg: dict, folder: Path, today: dt.date) -> dict:
-    threshold = float(cfg.get("growth_threshold", 0.2))
-    active, ended = [], []
-    for ev in cfg.get("events", []):
-        eid = str(ev.get("id", ""))
-        if not eid.replace("-", "").replace("_", "").isalnum():
-            log.warning("skipping event with unsafe id %r", eid)
-            continue
-        base = {"id": eid, "pathogen": clean(ev.get("pathogen"), 80), "place": clean(ev.get("place"), 80),
-                "scope": clean(ev.get("scope", "international"), 30),
-                "source_name": clean(ev.get("source_name"), 80),
-                "source_url": ev.get("source_url", "") if is_safe_url(ev.get("source_url", "")) else ""}
-        if not ev.get("active", True):
-            end = ev.get("ended", "")
-            try:
-                if end and (today - dt.date.fromisoformat(end)).days <= ENDED_VISIBLE_DAYS:
-                    ended.append({**base, "ended": end})
-            except ValueError:
-                pass
-            continue
-        path = folder / f"{eid}.csv"
-        rows = read_counts(path) if path.exists() else []
-        try:
-            declared = dt.date.fromisoformat(ev.get("declared", ""))
-        except ValueError:
-            declared = rows[0][0] if rows else today
-        weeks = weekly_new(rows, declared, today)
-        status, change = trend(weeks, threshold)
-        latest = rows[-1] if rows else None
-        active.append({**base, "declared": declared.isoformat(), "day": (today - declared).days,
-                       "cases": latest[1] if latest else None, "deaths": latest[2] if latest else None,
-                       "updated": latest[0].isoformat() if latest else "",
-                       "stale": bool(latest and (today - latest[0]).days > 14),
-                       "status": status, "change": None if change is None else round(change, 3),
-                       "weekly": weeks[-12:], "what_it_means": clean(ev.get("what_it_means"), 300)})
-    return {"generated": now_utc().isoformat(), "active": active, "ended": ended}
-
-
 def run(out_dir: Path = PROCESSED, content_dir: Path = CONTENT, fetch=None) -> None:
     note_path = content_dir / "note.md"
     note = parse_note(note_path.read_text(encoding="utf-8")) if note_path.exists() else {"paragraphs": []}
@@ -251,6 +162,4 @@ def run(out_dir: Path = PROCESSED, content_dir: Path = CONTENT, fetch=None) -> N
     write_if_changed(out_dir / "papers.json", {"papers": papers})
     if cache:
         write_if_changed(cache_path, dict(sorted(cache.items())))
-    events = load_json(content_dir / "emerging" / "events.json")
-    write_if_changed(out_dir / "emerging.json", build_emerging(events, content_dir / "emerging", dt.date.today()))
     log.info("content built")

@@ -33,7 +33,6 @@
     </a>
     <nav aria-label="Main" class="nav">
       <a href="#baseline">Baseline</a>
-      <a href="#emerging">Emerging</a>
       <a href="#news">News</a>
       <a href="papers.html">Papers</a>
       <a href="advanced.html">Advanced</a>
@@ -70,21 +69,6 @@
     </div>
   </section>
 
-  <section id="emerging" class="dark" aria-labelledby="emerging-title">
-    <div class="section-head">
-      <div>
-        <div class="kicker hot">Emerging</div>
-        <h2 id="emerging-title">Off the chart</h2>
-      </div>
-    </div>
-    <div class="cards" id="emerging-cards"></div>
-    <div class="ended" id="emerging-ended"></div>
-    <div class="hc" id="hc" hidden>
-      <h3 class="kicker">High priority</h3>
-      <div class="watch" id="hc-list"></div>
-    </div>
-  </section>
-
   <section id="news" aria-labelledby="news-title">
     <div class="section-head">
       <div>
@@ -102,7 +86,20 @@
   </section>
 
   <section id="baseline" aria-labelledby="baseline-title">
-    <h2 class="visually-hidden" id="baseline-title">Baseline</h2>
+    <div class="section-head">
+      <div>
+        <div class="kicker">Baseline</div>
+        <h2 id="baseline-title">Weekly baseline</h2>
+      </div>
+    </div>
+    <div class="dark offchart" id="offchart" hidden>
+      <h3 class="kicker hot">Off the chart</h3>
+      <div class="cards" id="offchart-cards"></div>
+      <div class="hc" id="hc" hidden>
+        <h3 class="kicker">High priority</h3>
+        <div class="watch" id="hc-list"></div>
+      </div>
+    </div>
     <div class="controls">
       <ul class="legend" aria-label="Chart legend">
         <li><span class="sw sw-band"></span><span id="legend-band">Baseline years</span></li>
