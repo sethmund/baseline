@@ -40,7 +40,7 @@ jobs:
           if [ ! -f web/assets/fonts/IBMPlexMono-Regular.woff2 ]; then python scripts/get_fonts.py || echo "fonts unavailable; using system fonts"; fi
       - run: python -m pipeline site --prod
       - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
