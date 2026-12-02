@@ -561,3 +561,14 @@ def test_county_from_foreign_outlet_dropped(tmp_path):
            mk("First measles case confirmed in Langlade County", "wsaw.com", "WSAW", 2)]
     out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW)
     assert [i["domain"] for i in out] == ["wsaw.com"]
+
+
+def test_books_parse_and_sort(tmp_path):
+    from pipeline import build_site
+    f = tmp_path / "books.md"
+    f.write_text("# comment\nThe Ghost Map: A Subtitle — Steven Johnson\nAnd the Band Played On — Randy Shilts\nno dash here\n",
+                 encoding="utf-8")
+    assert build_site.parse_books(f.read_text()) == [("And the Band Played On", "Randy Shilts"),
+                                                      ("The Ghost Map: A Subtitle", "Steven Johnson")]
+    out = build_site.books_html(f)
+    assert out.count("<li") == 2 and '<span class="book-title">The Ghost Map</span>' in out
