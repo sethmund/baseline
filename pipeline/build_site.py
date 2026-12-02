@@ -75,6 +75,7 @@ def public_config(cfg: dict) -> dict:
     form = sub.get("form_action", "")
     return {
         "title": cfg["title"], "tagline": cfg["tagline"], "product": cfg["product"], "author": cfg["author"],
+        "email": cfg.get("email", "") if re.fullmatch(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[a-z]{2,}", cfg.get("email", "")) else "",
         "links": {k: v for k, v in cfg.get("links", {}).items() if is_safe_url(v)},
         "trackers": trackers,
         "subscribe": {"form_action": form if form.startswith("https://") else "",

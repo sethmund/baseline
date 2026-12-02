@@ -7,6 +7,7 @@
   "base_url": "https://endemicity.org",
   "local_url": "http://127.0.0.1:8000",
   "custom_domain": "endemicity.org",
+  "email": "seth@endemicity.org",
   "links": {
     "bluesky": "https://bsky.app/profile/phealthy.bsky.social",
     "linkedin": "https://www.linkedin.com/in/seth-edmunds-phd-mph-3a141b5b",
@@ -44,6 +45,6 @@
     "cloudflare_token": "",
     "_comment": "provider: '' (off), 'goatcounter', or 'cloudflare'. Only loaded in production builds."
   },
-  "security_contact": "",
+  "security_contact": "mailto:seth@endemicity.org",
   "_security_contact_comment": "An email or URL for security reports, e.g. mailto:you@example.org. Empty skips security.txt."
 }
