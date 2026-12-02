@@ -401,7 +401,9 @@
     const links = $("footer-links");
     clear(links);
     const names = { bluesky: "Bluesky", reddit: "Reddit · r/ID_News", github: "GitHub", kofi: "Support on Ko-fi" };
-    for (const [k, url] of Object.entries(site.links || {})) links.appendChild(external(url, {}, names[k] || k));
+    for (const [k, url] of Object.entries(site.links || {})) {
+      if (k !== "kofi") links.appendChild(external(url, {}, names[k] || k));   // Ko-fi has its own button
+    }
     links.appendChild(el("a", { href: "feed.xml", text: "RSS" }));
 
     const sub = site.subscribe || {};

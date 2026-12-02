@@ -284,3 +284,11 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .tile-surge .tile-num { font-size: 36px; color: var(--hot); }
 .hc { margin-top: 28px; padding-top: 18px; border-top: 1px solid #3a3a38; }
 #rare { margin-top: 48px; }
+
+/* support */
+.support { margin-top: 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.support p { margin: 0; flex: 1 1 280px; max-width: 420px; }
+.footer .kofi, .kofi { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px; background: var(--hot);
+        color: var(--ink); font-family: var(--mono); font-size: 14px; font-weight: 600; text-transform: uppercase;
+        text-decoration: none; }
+.footer .kofi:hover, .footer .kofi:focus-visible { background: var(--ink); color: var(--paper); }
