@@ -49,6 +49,49 @@ def trend(p_grow: float) -> str:
             "Not changing" if p_grow >= 0.25 else "Likely declining" if p_grow >= 0.1 else "Declining")
 
 
+ENS_QUANTILES = [0.025, 0.25, 0.5, 0.75, 0.975]
+ENS_CATEGORIES = {"large_decrease": "Large decrease", "decrease": "Decrease", "stable": "Stable",
+                  "increase": "Increase", "large_increase": "Large increase"}
+
+
+def ensemble(hub: Path, ref: str) -> dict:
+    """FluSight ensemble for one reference date: {location: {"fc": 4 horizons x 5 quantiles, "cat": label}}.
+
+    cat is the ensemble's most likely rate-change category at horizon 1 (CDC's own trend target)."""
+    import pandas as pd
+    f = hub / "model-output" / "FluSight-ensemble" / f"{ref}-FluSight-ensemble.csv"
+    if not f.exists():
+        log.warning("no FluSight ensemble file for %s", ref)
+        return {}
+    d = pd.read_csv(f, dtype={"location": str, "output_type_id": str})
+    out: dict[str, dict] = {}
+    q = d[(d.target == "wk inc flu hosp") & (d.output_type == "quantile") & (d.horizon >= 0)].copy()
+    q["qv"] = q.output_type_id.astype(float).round(3)
+    for loc, g in q.groupby("location"):
+        by = {(int(h), qv): float(v) for h, qv, v in zip(g.horizon, g.qv, g.value)}
+        fc = [[round(by[(h, x)], 1) if (h, x) in by else None for x in ENS_QUANTILES] for h in range(4)]
+        out[loc] = {"fc": fc, "cat": None}
+    c = d[(d.target == "wk flu hosp rate change") & (d.output_type == "pmf") & (d.horizon == 1)]
+    for loc, g in c.groupby("location"):
+        best = g.loc[g.value.idxmax(), "output_type_id"]
+        out.setdefault(loc, {"fc": None, "cat": None})["cat"] = ENS_CATEGORIES.get(best)
+    return out
+
+
+def ens_fields(e: dict | None, k: float, last) -> dict:
+    """Per-state ensemble fields for flu.json, on the same footing as the model's fc/fc_rate/chg2."""
+    fc = (e or {}).get("fc")
+    med = [q[2] if q else None for q in fc] if fc else None
+    ok = last is not None and last == last   # not NaN
+    return {
+        "ens_fc": fc,
+        "ens_rate": [None if v is None else round(v * k, 2) for v in med] if med else None,
+        "ens_chg2": (None if not med or med[1] is None or not ok
+                     else round(100 * (med[1] - last) / max(last, 1), 1)),
+        "ens_trend": (e or {}).get("cat"),
+    }
+
+
 def forecast() -> dict:
     import numpy as np
     import pandas as pd
@@ -75,12 +118,7 @@ def forecast() -> dict:
     rng = np.random.default_rng(7)
     rt_now = m.growth_to_rt(g_mu[:, None] + g_sd[:, None] * rng.standard_normal((len(g_mu), 4000)))
 
-    ens = bt.hub_forecasts("FluSight-ensemble", [str(ref.date())])
-    ens_med = {}
-    if len(ens):
-        e = ens[np.isclose(ens.output_type_id, 0.5)]
-        for (loc, h), v in e.set_index(["location", "horizon"]).value.items():
-            ens_med.setdefault(loc, [None] * 4)[int(h)] = round(float(v))
+    ens = ensemble(bt.HUB, str(ref.date()))
 
     def num(v, d=1):
         return None if v is None or np.isnan(v) else round(float(v), d)
@@ -107,7 +145,7 @@ def forecast() -> dict:
             "chg2": None if not last or np.isnan(last) else num(100 * (qs[2, 1] - last) / max(last, 1)),
             "rt": [num(x, 3) for x in np.quantile(rt_now[li], [0.05, 0.5, 0.95])],
             "p_grow": round(pg, 3), "trend": trend(pg),
-            "ens": ens_med.get(row.location),
+            **ens_fields(ens.get(row.location), k, None if np.isnan(last) else float(last)),
             "last": None if np.isnan(last) else int(last),
             "last_rate": None if np.isnan(last) else num(last * k, 2),
         }
