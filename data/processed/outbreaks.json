@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-01T23:24:11+00:00",
+  "generated": "2026-12-02T13:53:35+00:00",
   "outbreaks": [
     {
       "pathogen": "Measles",
       "place": "Wisconsin",
       "us": true,
-      "reports": 26,
+      "reports": 37,
       "first_seen": "2026-12-01T07:06:26+00:00",
-      "last_seen": "2026-12-01T22:52:00+00:00",
+      "last_seen": "2026-12-02T11:03:49+00:00",
       "deaths": 4,
       "deaths_ref": {
         "title": "Grant Co. infant becomes Wisconsin's 4th measles death, case count now 1,141",
@@ -16,17 +16,134 @@
         "published_at": "2026-12-01T20:28:00+00:00"
       },
       "latest": {
-        "title": "Wisconsin confirms 4th measles death",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWZDQmdqN2UwYUtLOWt5dXZtS1dyTllvcDZkV2hCeUpaRURzWjdPSG5PNUwxeWFoM21oVGFwNWU0RTU5RTcwcTNsQldxY2dGRHU2Z1ZmWVc0Qi1TUjNxTDdaY3I0dmI1ZTBXZ3ZLak8xWE9JVmJZNUlVc0hDSVlDNU1GZ2kteTVw?oc=5",
-        "outlet": "WMTV 15 NEWS",
-        "published_at": "2026-12-01T22:52:00+00:00"
+        "title": "Wisconsin reports first U.S. newborn death from congenital measles since 2025 outbreak began",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdlYzOWYzbmNCOTJtRU0yQjhUZG43Y0VVNEZkVXdWcldNNXBzeG54MnoyMTNHZlRLQXVJbUdUTjlGWVVOQUh5TWtIdWJEMnhsOXNxZktVenNrbmpFSVZCcE40Wnhoa0ZlTUpSTUF0Mkphb0cxZGhRRnRrT2UxWUViMEFzNk53TktKMVE?oc=5",
+        "outlet": "Mezha.net",
+        "published_at": "2026-12-02T11:03:49+00:00"
+      }
+    },
+    {
+      "pathogen": "Measles",
+      "place": "Indiana",
+      "us": true,
+      "reports": 6,
+      "first_seen": "2026-11-30T22:48:58+00:00",
+      "last_seen": "2026-12-02T10:20:56+00:00",
+      "deaths": 0,
+      "deaths_ref": null,
+      "latest": {
+        "title": "Measles Cases Growing in Indiana, Warsaw Schools to Host Clinic Today",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjNkcUdtTmRST2RaSTVXN2NGczRxWEUzNk9fR0p2MEZ1ZUtfT2RCVzA1R1dpOGVfajlXN3RLMU9jYkxFTHZJS1o5ZG53NUNRRTlLRG1qRm1MTTNNMUJMQWt1RVVjNThpV3lHY1pBSW1wbkhabmxhQzJmVnNEVW5PNThOeHNfWmk1QTlSdUphQVE0bWl6SFNQODNFck9OVmJX?oc=5",
+        "outlet": "News Now Warsaw",
+        "published_at": "2026-12-02T10:20:56+00:00"
+      }
+    },
+    {
+      "pathogen": "Meningitis",
+      "place": "Gaza",
+      "us": false,
+      "reports": 10,
+      "first_seen": "2026-11-25T11:41:26+00:00",
+      "last_seen": "2026-12-02T10:16:44+00:00",
+      "deaths": 0,
+      "deaths_ref": null,
+      "latest": {
+        "title": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMmRwdE1aWUtVbG41a2x6Qlh3R3A4YlJZUGNwb3R2cnJ1YnVJdXdhckRZZGRMUkZST0wxMlJYY3hXZkdiU09ycElDNXVtdGVPNThmUC1jb18zWHNFWVNLRFZBT3pmRmVYTXdfQi1FYmFxT2JyejZFRGNmbkhkNFplVTFJRTdVTjBvRkxwSjJXNjh3MU9sOEZfQVBoN1Z3V0VTcVRiY2psZEFzVmhrdHY40gG0AUFVX3lxTE9aWjAtMldyT3dDdWQ1dlNIazYwMFZQNVNEcVFaV3A0MTM2RmNXYVk2a1pELUxGUl9KaG9lczEtSmZuNWMzaHFWQzZkNVp0QVdGRmZTTTQza3UzNVJhdkxreU1BbFJPbnJJYnIyaG9BeE1oWjdsNmgzbkpucnpPVjQtZWlzMDVKVXFZT2FQUkpzR0p6NDBBM3dGYWpObTNSNWVWaDV6SVRvVXlvSV9PaTZTMzZ1Tg?oc=5",
+        "outlet": "Al Jazeera",
+        "published_at": "2026-12-02T10:16:44+00:00"
+      }
+    },
+    {
+      "pathogen": "Ebola",
+      "place": "Congo",
+      "us": false,
+      "reports": 31,
+      "first_seen": "2026-11-25T19:26:22+00:00",
+      "last_seen": "2026-12-02T10:15:01+00:00",
+      "deaths": 6000,
+      "deaths_ref": {
+        "title": "Ebola deaths in Congo exceed 6,000, government data show",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaW9LWmRkbXU0N0xYX1JuWkVYVjhpTkliblIwSmZYa0pLWEU3S2w0ektOQlFqVW03bWgyTkxZV1JVeVFLQWhHZ0xTakt0aHRUV1VPY0FhNzFIMm1JLW1hVDhfUTlEOVdwMFIycUpLdEhPLVhoRTBIUEJROXFjWFNjY3pDYlFBbVNiVnV6OERzMTJadjlwR09Vd29pN0lwNWQ3dmF6eWdVcHR4LUxvM0Y1QkhCRHllMnFWSmRHbXZBR2UzQQ?oc=5",
+        "outlet": "Reuters",
+        "published_at": "2026-11-29T12:25:57+00:00"
+      },
+      "latest": {
+        "title": "Aid cuts, neglected infrastructure worsened Congo Ebola outbreak, Oxfam says",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSzh1ejdrX1FsdG1xaEFYRjgzaC1kN2RsMS1DV0lsRXA4bC1DSmxNUUlVZVJjc0pkc0hIZW9hMy1DQ2pmMV9oTlBHZjY1bk95Q3hWcUlXSWticWFWM2pQNkM2M3ZjTEExaC1WNHAwT1RPZ0NKbkdONC1aRmZoa0VzWWt1cE05NHdNWVhySGl6Y2hhMUc4QmdibFZRV2M3Nkh5QklzQ0kzcTRJUXMtTXpuQzNpR1VKZ1k0TlBVT3Q2Vy1wbW15U0pYLUZaOVJIbGFFZmEzQURuTW8xbmpBSTF3?oc=5",
+        "outlet": "Reuters",
+        "published_at": "2026-12-02T10:15:01+00:00"
+      }
+    },
+    {
+      "pathogen": "Meningitis",
+      "place": "United Kingdom",
+      "us": false,
+      "reports": 5,
+      "first_seen": "2026-12-01T18:03:34+00:00",
+      "last_seen": "2026-12-02T09:45:00+00:00",
+      "deaths": 0,
+      "deaths_ref": null,
+      "latest": {
+        "title": "UK Health Agency Confirms Meningitis Cases In South London, Offers Vaccines To School Pupils, Staff",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSUNydFRaN0tURVBmRno0eUdGRGxLU0IzUkZxUk9LdW9JNko0bHQ1bW9nMmROMHVLS2RUUmgtSXJPVmtGWGJwcnp6MVVWblI2Z0llQk9GVjVISFMtUlNLOVlKeHJoN0VKLUNjaVY1STF5VGw4cUc0RjI0UThyLWR6YVhCZlNhTDhLeGo4RUhUdE9vWXpoWGZrcHcyOHdTbUV1QUQwYk53MFQweVJSZGo3SmZ6SG5ZdEFFLVdXYjJFcGJzZw?oc=5",
+        "outlet": "Sahara Reporters",
+        "published_at": "2026-12-02T09:45:00+00:00"
+      }
+    },
+    {
+      "pathogen": "Measles",
+      "place": "Pennsylvania",
+      "us": true,
+      "reports": 4,
+      "first_seen": "2026-11-30T20:12:59+00:00",
+      "last_seen": "2026-12-02T09:00:00+00:00",
+      "deaths": 0,
+      "deaths_ref": null,
+      "latest": {
+        "title": "Amid historic measles outbreak, top state lawmaker pushes to tighten Pennsylvania’s vaccine laws",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTnJ5T1dmLTlIODZ2cTNPWF8zZDdpdFNzdHFHM3lIWWZPOVdJUDJnRm5xOVVyNTJ2T2FyVFJSOEJvR08zOUZta1JWOVI4alhGQ2o4cFl1NHRWTDkwUmFXSHotMm1PZ2VBZE1WVl9XM3A0cHBDdWFHRktpZW50blIxSWtHUDkyN0xXLWR2djlybkFQeDlPZXdoYnZUV3dLdTNWcmpVTEhnWnhtOW8?oc=5",
+        "outlet": "Pittsburgh Post-Gazette",
+        "published_at": "2026-12-02T09:00:00+00:00"
+      }
+    },
+    {
+      "pathogen": "Rabies",
+      "place": "Venezuela",
+      "us": false,
+      "reports": 3,
+      "first_seen": "2026-12-01T16:09:59+00:00",
+      "last_seen": "2026-12-02T07:14:21+00:00",
+      "deaths": 0,
+      "deaths_ref": null,
+      "latest": {
+        "title": "India Sends 29-Tonne Rabies Vaccine Aid to Venezuela",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcGluaFhvRjlvMkhia1paVXFmdENINmtiSXEzMG5aYnlUU2xtQVhnVWxHYXpZQWpENVMzV3NEMFp3X3M3YXYzYXhWaC1hQUZXZk02amhmY1hYUldVcmFTQkZNQkFJUkJ6bXNIRFkzaUR4M2F5NjVZUDN4NXBqdHQ3OFV5SkZjb0k3aXJqcXpneTY2SC1UT3lTMGdWeTItb1ZKaThKVzdkSmtteUF0SmdsME5vOEJINXM?oc=5",
+        "outlet": "Utkarsh Classes",
+        "published_at": "2026-12-02T07:14:21+00:00"
+      }
+    },
+    {
+      "pathogen": "Measles",
+      "place": "Kentucky",
+      "us": true,
+      "reports": 3,
+      "first_seen": "2026-11-30T23:34:00+00:00",
+      "last_seen": "2026-12-01T23:28:26+00:00",
+      "deaths": 0,
+      "deaths_ref": null,
+      "latest": {
+        "title": "New measles cases spread across 5 Kentucky counties, hospitializations rise",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZEFCM2VDTWxrWS01a2dBQy1zRjRrdmJxdFBpSVdQdmRmSzhFM29JNFFPVDJXV01rNFk0emk2UndNbUVzVGhyVEJfNnBxeE94cmJVNmQ1eVFZNFU5aVd4cWVra0VHVFo0TlR2Zl9WMWJ4UDgzcEVZMjU5WWVETU9wN0pHMFZSa2RYeXlMT1hIaDhPVHhYSWpxTm1zaVoyZGhkeFhJTG1DZlV3UFQ3aFdKcdIBtgFBVV95cUxPMlZPVU1XbGoxbzFudGM3SEhiV2NHTktuMzIzM1dGUDZaMHZZbjVWd1Q5YWJtSENCcldqeDdZR0pyWmc0RUE1RS1vMU03UWQyaFhVaGxweEJpNHVLa00wSVlMcDJoX3lkVGdZcmJoR2Y0Yi1rc1dEUktOSWZfRVJJdEZmM0JuUzBqU193b3NrUzdKYkwzR2FYMlpSVk1iWUx5bTQ2VTBpeUlvRldmbUkzN0dOYktqUQ?oc=5",
+        "outlet": "FOX 56 News",
+        "published_at": "2026-12-01T23:28:26+00:00"
       }
     },
     {
       "pathogen": "Measles",
       "place": "Maryland",
       "us": true,
-      "reports": 4,
+      "reports": 5,
       "first_seen": "2026-12-01T03:46:00+00:00",
       "last_seen": "2026-12-01T22:14:17+00:00",
       "deaths": 0,
@@ -36,22 +153,6 @@
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxQmZxZ3JsZWVxM0FyY053cDVsaUc0UHlLVkVLVmNSb3hXR2FMeVoxeEgwdkVROVNlWmpZUjFpdTRPUFZfTGlDeEpIZjZOdXNTMmoyVVEyd2ZuSGpwU0tjVm5KeGtkZWpxQ0pqMjFWVGUxSlZ5U0tzLV9R?oc=5",
         "outlet": "CASRAI",
         "published_at": "2026-12-01T21:03:38+00:00"
-      }
-    },
-    {
-      "pathogen": "Measles",
-      "place": "Indiana",
-      "us": true,
-      "reports": 4,
-      "first_seen": "2026-11-30T22:48:58+00:00",
-      "last_seen": "2026-12-01T22:00:00+00:00",
-      "deaths": 0,
-      "deaths_ref": null,
-      "latest": {
-        "title": "'No reason this should have happened' | Local doctors weigh in on Indiana measles outbreak",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN0M3emFkWk5XUmlZWWlGTTMxN1F4RWVOXy1wcm1CR25pTGxucGFBVlVCV2JKaEhlVzZTTE1KYkExd3FwZXhWeEVodFBJR2R6X2ZfcnNlUTJValRKZ1J0b3JONG5HS09DVFVyR3FwS1gxcWg5RnFielNXeDFDbl9rTXpfTk1MR2pielA1UkJ5OGlHc2tSbFhfOFpEdnlpbFoyZlowclpR?oc=5",
-        "outlet": "nwitimes.com",
-        "published_at": "2026-12-01T22:00:00+00:00"
       }
     },
     {
@@ -76,56 +177,19 @@
       }
     },
     {
-      "pathogen": "Ebola",
-      "place": "Congo",
-      "us": false,
-      "reports": 26,
-      "first_seen": "2026-11-25T19:26:22+00:00",
-      "last_seen": "2026-12-01T20:35:00+00:00",
-      "deaths": 6000,
-      "deaths_ref": {
-        "title": "Ebola deaths in Congo exceed 6,000, government data show",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaW9LWmRkbXU0N0xYX1JuWkVYVjhpTkliblIwSmZYa0pLWEU3S2w0ektOQlFqVW03bWgyTkxZV1JVeVFLQWhHZ0xTakt0aHRUV1VPY0FhNzFIMm1JLW1hVDhfUTlEOVdwMFIycUpLdEhPLVhoRTBIUEJROXFjWFNjY3pDYlFBbVNiVnV6OERzMTJadjlwR09Vd29pN0lwNWQ3dmF6eWdVcHR4LUxvM0Y1QkhCRHllMnFWSmRHbXZBR2UzQQ?oc=5",
-        "outlet": "Reuters",
-        "published_at": "2026-11-29T12:25:57+00:00"
-      },
-      "latest": {
-        "title": "First vaccine designed to protect against a rare virus that causes Ebola begins testing in Congo",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzhQOTlZOXl6WFVfSU1ZbVhyUXM0X2JyWVpTSXZ5OVYyNHdkWFFxRTZzRlZiUVNhLXgwU2JHUG1SOEJub1dOZ3JZSmplaWNEbWlEcW1uRFVWbDE2Q2dGTl9JVkt3M0ZVcmM2VXBtY3NuQUVJVmw2Y0lnVDBYNFNCZG5IT0hmUlFzeEJ0N3N3?oc=5",
-        "outlet": "AP News",
-        "published_at": "2026-12-01T20:35:00+00:00"
-      }
-    },
-    {
-      "pathogen": "Meningitis",
-      "place": "Gaza",
-      "us": false,
-      "reports": 8,
-      "first_seen": "2026-11-25T11:41:26+00:00",
-      "last_seen": "2026-12-01T16:30:10+00:00",
-      "deaths": 0,
-      "deaths_ref": null,
-      "latest": {
-        "title": "ABS-CBN News. . MENINGITIS CASES SURGE AMONG INFANTS IN GAZA Infants in Gaza are increasingly affected by meningitis amid overcrowded shelters, poor sanitation, and unsafe drinking water.",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQWg1RVJVdDNoQzVHT1ZKRXA3Z1VJOVlFQmJJNzd0OGpmVlNYZmYzaDI5bElDVXdFcTRjZktUM3VpX25wQ0VGemluQVJja0R6Y2o5TWJDRGJ5VEhoTGo4Ym5yUC1kekVBSndDcW56cWxOUFRJdThIdlVpWmNUcVpvSFRiU0g1VjZtNHpmOVE5V09fMWNpOEtKTXcwUUlaTkd5ZW1IaVhrM3B0V0ZKS2hQOThZLVRSSlhRbmlXOVIzNUVKMEF6djJpNF9kR0xXNE9vS0FsaTNlLWo?oc=5",
-        "outlet": "Facebook",
-        "published_at": "2026-12-01T16:30:10+00:00"
-      }
-    },
-    {
-      "pathogen": "Measles",
-      "place": "Pennsylvania",
+      "pathogen": "Screwworm",
+      "place": "Arizona",
       "us": true,
       "reports": 3,
-      "first_seen": "2026-11-30T20:12:59+00:00",
-      "last_seen": "2026-12-01T15:59:41+00:00",
+      "first_seen": "2026-12-01T01:06:00+00:00",
+      "last_seen": "2026-12-01T20:27:02+00:00",
       "deaths": 0,
       "deaths_ref": null,
       "latest": {
-        "title": "More than 1,700 measles cases confirmed in Pennsylvania, health officials",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR0JSM3FEXzNycndETy1rY2RycTJQRWZJUUhYZnB3VE1lM0RkeVN0Q3JYaU9nWkVHTTAtMW1PalJFeFhwYzdCV1A1T0JLTkdtNWdKUUhtMllQUDV3aDlZV1otMUEwZWtYYnlxdjVVTk9kZUo0V2ROZy02NGdyVzVPcy11U3BhemFibFl0VXRxUEY0ZjBnRENDRkljb9IBoAFBVV95cUxOYzd6WW95a2YzeTl4THRwRmhRS1QwV1ppU0pTaHdlQm9SWm84UVdsdy1iSmM2eUdid2NsV1JJaEdlOTI3SUFFSmlvQTljTHY5Ynl2RWRES2hfTzV6WnhsT1BGbnR4S05pdDAtbHh2azNtRlZ3c3VYZEpHZFhzWm1ILTZ2cWdTYWZnbEFtYzg0bFFhZEU0V0NFblFMR3NTNzJS?oc=5",
-        "outlet": "6abc Philadelphia",
-        "published_at": "2026-12-01T15:59:41+00:00"
+        "title": "First cases of screwworm found in Arizona livestock",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcEUweVNhWlVEb0dneW1fek9ITl84Q2tsXzNZaFFVUzVLbHctejNrVS1oYjNpXzhOVWZQSHdvc3Z4N211Sy1QZFg1ZEpUWTlOX3I4TUxSOTdVa0FpUmZlMUN1TGp3dElmeGpuT1oxSEtQN3F3TVlxbXJkUWpzN1RiUnd0RzFFNkRFNmRFdmZsSQ?oc=5",
+        "outlet": "Arizona PBS",
+        "published_at": "2026-12-01T20:27:02+00:00"
       }
     },
     {
