@@ -22,8 +22,8 @@
     }
   ],
   "subscribe": {
-    "form_action": "",
-    "email_field_name": "email",
+    "form_action": "https://app.kit.com/forms/10275755/subscriptions",
+    "email_field_name": "email_address",
     "_comment": "Paste your newsletter provider's embed form URL here (e.g. Buttondown). Empty hides the email form and shows RSS only."
   },
   "analytics": {
