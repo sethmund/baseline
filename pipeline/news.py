@@ -203,6 +203,8 @@ def build_requests(cfg: dict) -> list[dict]:
             gq = "(" + " OR ".join(chunk) + ") sourcelang:english"
             reqs.append({"id": f"t3_gdelt_{j}", "url": cfg["gdelt"]["url"] + urllib.parse.quote(gq), "kind": "gdelt",
                          "tier_hint": 3})
+    for k, q in enumerate(cfg.get("policy", {}).get("queries", [])):
+        reqs.append({"id": f"t3_policy_{k}", "url": gn + urllib.parse.quote(q + " when:2d"), "kind": "gnews", "tier_hint": 3})
     return reqs
 
 
@@ -241,7 +243,13 @@ def score_item(item: dict, cfg: dict, compiled: dict) -> tuple[float, list[str]]
         if s["rx"].search(hay):
             score += s["weight"]
             hits.append(s["name"])
+    policy = item.get("topic") == "policy"
+    if policy:
+        score += cfg.get("policy", {}).get("boost", 0.0)
+        hits.append("policy_topic")
     for s in compiled["penalties"]:
+        if policy and s["name"] == "research_coverage":   # a study on exemptions or a trial result is the story here
+            continue
         if s["rx"].search(item["title"]):
             score += s["weight"]
             hits.append(s["name"])
@@ -313,6 +321,31 @@ def rank(items: list[dict], repeat_penalty: float) -> list[dict]:
     return out
 
 
+STOP = {"the", "a", "an", "of", "to", "for", "in", "on", "and", "as", "with", "over", "at", "by", "from", "is", "after"}
+
+
+def same_story(a: str, b: str, threshold: float = 0.5) -> bool:
+    """Two headlines share at least half their content words."""
+    wa, wb = ({w for w in re.findall(r"[a-z0-9]+", s.lower()) if w not in STOP} for s in (a, b))
+    return bool(wa and wb) and len(wa & wb) / len(wa | wb) >= threshold
+
+
+def reserve(ranked: list[dict], n: int, slots: int) -> list[dict]:
+    """The top n, with up to `slots` policy stories kept even if outbreak news would crowd them out."""
+    top = ranked[:n]
+    have = sum(1 for i in top if i.get("topic") == "policy")
+    extra = [i for i in ranked[n:] if i.get("topic") == "policy"][: max(0, slots - have)]
+    if not extra:
+        return top
+    drop = set()
+    for i in reversed(top):
+        if len(drop) == len(extra):
+            break
+        if i.get("topic") != "policy":
+            drop.add(i["id"])
+    return [i for i in top if i["id"] not in drop] + extra[: len(drop)]
+
+
 def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: dict | None = None) -> list[dict]:
     overrides = overrides or {}
     pats = compile_terms(cfg["pathogens"])
@@ -322,9 +355,16 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     feed_only = {registered_domain(d) for d in cfg.get("feed_only_domains", [])}
     direct_ids = {f["id"] for f in cfg["tier1_direct"]}
     compiled = {k: [{**s, "rx": re.compile(s["pattern"], re.I)} for s in cfg[k]] for k in ("boosts", "penalties")}
+    pol = cfg.get("policy", {})
+    policy_rx = re.compile(pol["pattern"], re.I) if pol.get("pattern") else None
+    anchor_rx = re.compile(pol["anchors"], re.I) if pol.get("anchors") else None
     window = now - dt.timedelta(days=cfg["window_days"])
     kept = {i["id"]: i for i in st["items"]
             if i["published_at"] >= window.isoformat() and registered_domain(i["domain"]) not in paper_domains}
+    for i in kept.values():   # items carried over from runs before the policy topic existed
+        if "topic" not in i:
+            i["topic"] = "policy" if (policy_rx and policy_rx.search(i["title"]) and
+                                      (i["pathogens"] or (anchor_rx and anchor_rx.search(i["title"])))) else ""
     seen_titles = {title_key_of(i["title"]) for i in kept.values()}
 
     # oldest first, so the first report of a story claims it; a bigger number or a more authoritative source can replace it
@@ -351,27 +391,33 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         pathogens = find_pathogens(hay, pats)
         tier = tier_of(domain, cfg)
         epi_hit = bool(find_pathogens(hay, epi))
+        # vaccines, policy and clinical: their own section, so they skip the outbreak filters below
+        is_policy = bool(policy_rx and policy_rx.search(r["title"]) and
+                         (pathogens or (anchor_rx and anchor_rx.search(hay))))
         needs_pathogen = tier in ("wire", "national", "local") or domain in cfg["require_match_domains"]
-        if needs_pathogen and not pathogens:
+        if needs_pathogen and not pathogens and not is_policy:
             continue
-        if not pathogens and not epi_hit:   # even agency feeds carry non-ID news
+        if not pathogens and not epi_hit and not is_policy:   # even agency feeds carry non-ID news
             continue
         # search results (not an outlet's own feed) also surface evergreen pages, trainings and travel
         # pages from agency sites, so those need both a pathogen and an epi term
-        if r["tier_hint"] == 1 and r["feed"].startswith("t1_sites") and not (pathogens and epi_hit):
+        if r["tier_hint"] == 1 and r["feed"].startswith("t1_sites") and not (pathogens and epi_hit) and not is_policy:
             continue
-        if tier == "local" and not epi_hit:
+        if tier == "local" and not epi_hit and not is_policy:
             continue
         location = find_location(r["title"], countries)
         number = headline_number(r["title"])
         deaths, national = death_count(r["title"])
+        if is_policy:   # a policy story never counts as an outbreak's death update
+            deaths, national = 0, False
         if location.endswith(" County") and deaths and pathogens and not national:
             location = same_death_place(st["pairs"], pathogens[0], deaths, r["published"], True) or location
         item = {"id": hashlib.sha1(canon.encode()).hexdigest()[:12], "title": r["title"], "url": r["link"],
                 "domain": domain, "outlet": r.get("outlet") or domain, "tier": tier,
                 "published_at": r["published"].astimezone(dt.timezone.utc).replace(microsecond=0).isoformat(),
                 "pathogens": pathogens, "location": location, "score": 0.0, "is_novel": False,
-                "related": 0, "score_reasons": [], "ref": ov.get("ref", "")}
+                "related": 0, "score_reasons": [], "ref": ov.get("ref", ""),
+                "topic": "policy" if is_policy else ""}
         score, hits = score_item({**item, "text": r.get("text", "")}, cfg, compiled)
         if is_us(location, r["title"]):     # the site is about the US, so US stories get a lift
             score += cfg.get("us_boost", 0.0)
@@ -382,6 +428,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         novelty_cut = (r["published"] - dt.timedelta(days=cfg["novelty_days"])).isoformat()
         primary = pathogens[0] if pathogens else ""
         pair_key = f"{primary}|{location}" if primary and location else ""
+        if is_policy:   # policy stories never join an outbreak's thread; they group by headline overlap instead
+            pair_key = ""
         novel = bool(primary) and st["pathogens"].get(primary, "") < novelty_cut
         prev = st["pairs"].get(pair_key) if pair_key else None
         if pair_key and (not prev or prev["last_seen"] < novelty_cut):
@@ -433,6 +481,15 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
                 item["score"] = round(item["score"] + 3.0, 2)
                 item["base_score"] = item["score"]
                 item["score_reasons"].append("novel")
+        if is_policy:
+            twin = next((k for k in kept.values() if k.get("topic") == "policy" and k["published_at"] >= cluster_cut
+                         and same_story(k["title"], item["title"])), None)
+            if twin:
+                if cfg["tier_rank"][tier] <= cfg["tier_rank"].get(twin["tier"], 1):
+                    twin["related"] += 1
+                    continue
+                kept.pop(twin["id"])
+                item["related"] = twin["related"] + 1
         if pair_key:
             st["pairs"][pair_key].update({"item_id": item["id"], "tier": tier,
                                           "max_number": max(number, prev.get("max_number", 0) if prev else 0)})
@@ -447,7 +504,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     for i in kept.values():
         base = i.setdefault("base_score", i["score"])
         i["score"] = round(base + min(i["related"] * cfg["coverage_weight"], cfg["coverage_cap"]), 2)
-    ranked = rank(list(kept.values()), cfg.get("outlet_repeat_penalty", 0.0))[: cfg["max_items"]]
+    ranked = reserve(rank(list(kept.values()), cfg.get("outlet_repeat_penalty", 0.0)), cfg["max_items"],
+                     cfg.get("policy", {}).get("slots", 0))
     st["items"] = ranked
     prune_state(st, now, cfg["novelty_days"] + 1)
     return ranked

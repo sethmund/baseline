@@ -488,3 +488,42 @@ def test_flu_trend_labels():
     from pipeline import flu
     assert [flu.trend(p) for p in (0.95, 0.8, 0.5, 0.2, 0.05)] == \
         ["Growing", "Likely growing", "Not changing", "Likely declining", "Declining"]
+
+
+def test_policy_stories_get_their_own_topic(tmp_path):
+    U = dt.timezone.utc
+    mk = lambda t, d, h: {"title": t, "link": f"https://www.{d}/{h}", "domain": d, "outlet": d, "text": "",
+                          "published": dt.datetime(2026, 11, 28, h, tzinfo=U), "feed": "t3_policy_0", "tier_hint": 3}
+    raw = [mk("UT Launches New Flu Forecasting Center With Support From CDC", "cns.utexas.edu", 1),
+           mk("Nonmedical measles vaccine exemptions for kindergarteners tied to 16% higher risk of outbreaks", "cidrap.umn.edu", 2),
+           mk("Gavi set to restore malaria vaccine funding for countries", "reuters.com", 3),
+           mk("South Carolina senator proposes mandatory measles vaccines for students", "live5news.com", 4),
+           mk("Measles encephalitis case in South Carolina as anti-vaccine sentiment grows", "the-independent.com", 5),
+           mk("Elon Musk, State Department workers to be deposed over DOGE dismantling USAID", "axios.com", 6),
+           mk("South Carolina measles outbreak grows to 950 cases", "wyff4.com", 7),          # outbreak news, not policy
+           mk("Measles outbreak spreads among unvaccinated children in Utah", "ksl.com", 8),  # 'unvaccinated' isn't policy
+           mk("Senate passes farm bill after long debate", "nbcnews.com", 9)]               # policy word, no ID anchor
+    out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW)
+    topic = {i["title"]: i["topic"] for i in out}
+    assert sum(1 for v in topic.values() if v == "policy") == 6
+    assert topic["South Carolina measles outbreak grows to 950 cases"] == ""
+    assert topic["Measles outbreak spreads among unvaccinated children in Utah"] == ""
+    assert "Senate passes farm bill after long debate" not in topic
+    ex = next(i for i in out if i["domain"] == "cidrap.umn.edu")
+    assert "research_coverage" not in ex["score_reasons"]
+
+
+def test_reserve_keeps_policy_slots():
+    items = [{"id": str(k), "topic": "policy" if k >= 8 else ""} for k in range(12)]
+    top = news.reserve(items, 6, 3)
+    assert len(top) == 6 and [i["id"] for i in top if i["topic"] == "policy"] == ["8", "9", "10"]
+
+
+def test_same_policy_story_from_two_outlets_kept_once(tmp_path):
+    U = dt.timezone.utc
+    mk = lambda t, d, h: {"title": t, "link": f"https://www.{d}/{h}", "domain": d, "outlet": d, "text": "",
+                          "published": dt.datetime(2026, 11, 28, h, tzinfo=U), "feed": "t3_policy_0", "tier_hint": 3}
+    raw = [mk("Gavi set to restore malaria vaccine funding for countries", "wral.com", 1),
+           mk("Gavi to restore malaria vaccine funding for African countries", "reuters.com", 2)]
+    out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW)
+    assert [i["domain"] for i in out] == ["reuters.com"] and out[0]["related"] == 1
