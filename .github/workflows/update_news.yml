@@ -2,7 +2,9 @@ name: Update news
 
 on:
   schedule:
-    - cron: "23 */6 * * *"   # every 6 hours
+    # Midnight, 6 am, noon and 6 pm Eastern. Cron runs in UTC, so both the EST and EDT hours are listed
+    # and the gate job below keeps only the run that lands on one of those Eastern hours.
+    - cron: "3 4,5,10,11,16,17,22,23 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -16,7 +18,20 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+    steps:
+      - id: check
+        run: |
+          hour=$(TZ=America/New_York date +%-H)
+          if [ "${{ github.event_name }}" != "schedule" ] || [ $((hour % 6)) -eq 0 ]; then echo "go=true" >> "$GITHUB_OUTPUT"; else echo "go=false" >> "$GITHUB_OUTPUT"; fi
+          echo "Eastern hour: $hour"
+
   news:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -36,7 +51,7 @@ jobs:
         run: |
           git config user.name "baseline-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/processed/news.json data/processed/outbreaks.json data/state/news_state.json
+          git add data/processed/news.json data/state/news_state.json
           if git diff --cached --quiet; then
             echo "No new items."
             exit 0

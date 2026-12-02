@@ -30,12 +30,11 @@
     <p>Weekly counts come from CDC's National Notifiable Diseases Surveillance System (NNDSS), dataset <a href="https://data.cdc.gov/Public-Health-Surveillance/NNDSS-Weekly-Data/x9gk-5huc">x9gk-5huc</a> on data.cdc.gov. Each week's count is used exactly as CDC first published it. Those first reports are incomplete, because health departments keep sending cases for weeks afterward, but the baseline years were also counted from their first reports, so the comparison is like with like.</p>
     <p>A cell CDC marks as unavailable (U), not reportable (N), not nationally notifiable (NN) or not published (NP) is treated as missing, not as zero. A dash means no cases were reported and counts as zero.</p>
 
-    <h2>Figure 1</h2>
+    <h2>Above and below baseline</h2>
     <p>This follows the method CDC used for MMWR's Figure I. For each disease, the current 4-week total is compared with 4-week totals from the baseline years: the same 4 weeks, the 4 weeks before them, and the 4 weeks after them. That gives three comparison periods per baseline year.</p>
     <ul>
       <li><b>Ratio</b>: the current 4-week total divided by the mean of the comparison totals.</li>
       <li><b>Above or below baseline</b>: a ratio of 1.2 or more, or 0.8 or less.</li>
-      <li><b>Historical limits</b>: the mean plus or minus 2 standard deviations of the comparison totals, shown as the shaded band in Figure 1.</li>
       <li><b>Too few to compare</b>: both the current total and the historical mean are under 5.</li>
     </ul>
 
@@ -52,8 +51,14 @@
     <h2>Off the chart</h2>
     <p>Emerging events have no baseline. Their counts are entered by hand from official situation reports, one row per report. Weekly new cases come from differences in the cumulative totals. An event is labeled growing or slowing when the last two weeks differ from the two weeks before by more than 20%.</p>
 
-    <h2>Rare in the US</h2>
-    <p>Rare, imported and outbreak-driven conditions, measles included, have no useful baseline: a ratio against a handful of cases says nothing, and a large outbreak would flatten every other chart. These are shown instead as CDC's own count of cases reported so far this year, next to the count at the same point last year, with the weekly reports as a small chart. Conditions with no reported US cases this year are listed by name.</p>
+    <h2>Watchlist</h2>
+    <p>Rare and imported diseases have no useful baseline, because a ratio built on a handful of cases says nothing. They're tracked by CDC's count of cases reported so far this year, compared with the count by the same week last year.</p>
+    <ul>
+      <li><b>Off the chart</b>: a disease whose US count so far this year is at least twice last year's by the same week, with 50 or more cases. A state gets its own card at twice its own count last year, with 100 or more cases.</li>
+      <li><b>Single-case alerts</b>: diseases where one case starts an outbreak investigation (foodborne botulism, novel influenza A, polio and the viral hemorrhagic fevers), shown whenever a case is reported this year.</li>
+      <li><b>Rare in the US</b>: everything else on the watchlist. Conditions with no US cases this year are listed by name.</li>
+    </ul>
+    <p>Weekly counts for mosquito-borne diseases such as dengue arrive weeks late, so for those only the year-to-date count is shown.</p>
 
     <h2 id="forecasts">Forecasts page</h2>
     <p><b>Forecasts</b> are the ensembles CDC publishes from the FluSight, COVID-19 and RSV Forecast Hubs, for weekly hospital admissions (NHSN) and the share of emergency department visits (NSSP), national level, with their 50% and 95% prediction intervals. Individual models are every other model that submitted for the same week, shown as their medians. Reported values are the hubs' own target data.</p>
@@ -64,13 +69,10 @@
     <h2 id="news">News</h2>
     <p>News items are collected automatically from official and news feeds, grouped when several outlets report the same thing, and ranked by source and topic. Only the headline, source and link are shown. Each item links to the original.</p>
 
-    <h2 id="outbreaks">Outbreaks</h2>
-    <p>The outbreaks page groups the same news by pathogen and place, such as measles in Wisconsin. A place appears once it has a death report, or three or more reports, in the last 14 days. The death count is the highest a headline has reported for that pathogen and place, so it can lag the official count and can include suspected deaths. A national total (for example, deaths across the US) is counted for the US, not for the state named in the same headline. A report with a higher death count also replaces the older report in News.</p>
-
     <h2>Code and data</h2>
     <p>The pipeline, every processed data file, and an archive of each week's CDC data as first published are on <a href="https://github.com/sethmund/baseline">GitHub</a>.</p>
   </article>
 </main>
-<footer class="wrap footer"><div class="footer-about"><p>© {{YEAR}} {{AUTHOR}}</p></div></footer>
+<footer class="wrap footer"><div class="footer-about"><p>© {{YEAR}} {{AUTHOR}} · <a href="https://ko-fi.com/sethedmunds" rel="noopener noreferrer" target="_blank">Support on Ko-fi</a></p></div></footer>
 </body>
 </html>

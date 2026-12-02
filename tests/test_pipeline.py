@@ -363,8 +363,7 @@ def test_higher_death_count_replaces_older_report(tmp_path):
     out = news.process(raw, load_json(CONFIG / "news.json"), st, NOW)
     assert [i["domain"] for i in out] == ["wsaw.com"] and out[0]["related"] == 1
     assert "death_update" in out[0]["score_reasons"]
-    ob = news.outbreaks(st, load_json(CONFIG / "news.json"), NOW)["outbreaks"]
-    assert ob[0]["place"] == "Wisconsin" and ob[0]["deaths"] == 4 and ob[0]["reports"] == 2
+    assert st["pairs"]["Measles|Wisconsin"]["max_deaths"] == 4
 
 
 def test_same_death_county_and_state_and_us_total_fold_together(tmp_path):
@@ -373,13 +372,12 @@ def test_same_death_county_and_state_and_us_total_fold_together(tmp_path):
                        "published": dt.datetime(2026, 11, 30, h, tzinfo=U), "text": "", "feed": "t2_0_0", "tier_hint": 2}
     st = news.load_state(tmp_path / "s.json")
     cfg = load_json(CONFIG / "news.json")
-    news.process([mk("Grant Co. infant becomes Wisconsin's 4th measles death", 1),
+    out = news.process([mk("Grant Co. infant becomes Wisconsin's 4th measles death", 1),
                   mk("Infant dies from measles in Grant County, marking state's fourth death", 2),
                   mk("Wisconsin baby dies from congenital measles as CDC now tallies 12 US deaths", 3)], cfg, st, NOW)
-    ob = news.outbreaks(st, cfg, NOW)
-    assert [(o["place"], o["deaths"]) for o in ob["outbreaks"]] == [("Wisconsin", 4)]
-    assert ob["outbreaks"][0]["reports"] == 3
-    assert ob["us_totals"][0]["deaths"] == 12
+    assert len(out) == 1
+    assert st["pairs"]["Measles|Wisconsin"]["max_deaths"] == 4
+    assert st["pairs"]["Measles|United States"]["max_deaths"] == 12
 
 
 def test_county_then_state_same_death_is_one_news_item(tmp_path):
@@ -433,7 +431,7 @@ def test_sample_site_build_is_locked_down(tmp_path, monkeypatch):
     csp = re.search(r'http-equiv="Content-Security-Policy" content="([^"]+)"', index).group(1)
     assert "default-src &#x27;none&#x27;" in csp and "unsafe-inline" not in csp
     # no inline scripts or inline styles anywhere in the templates
-    for page in ("index.html", "forecasts.html", "outbreaks.html", "papers.html", "methods.html", "404.html"):
+    for page in ("index.html", "forecasts.html", "papers.html", "methods.html", "404.html"):
         html = (out / page).read_text()
         assert not re.search(r"<script(?![^>]*\bsrc=)[^>]*>", html), page
         assert "style=" not in html, page

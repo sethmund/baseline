@@ -14,7 +14,7 @@
     no_history: { text: "No baseline", cls: "" },
     incomplete: { text: "Data missing", cls: "" },
   };
-  const INK = "#0e0e0e", BAND = "#dddad0", MED = "#6e6b62", ABOVE = "#e2551f", BELOW = "#1e4fb8", GREY = "#8c897f";
+  const INK = "#0e0e0e", BAND = "#dddad0", MED = "#6e6b62", ABOVE = "#e2551f", BELOW = "#1e4fb8";
 
   // ---- helpers --------------------------------------------------------------
   function el(tag, attrs, ...kids) {
@@ -69,7 +69,6 @@
     if (r === null || r === undefined) return "–";
     return (r >= 10 ? r.toFixed(0) : r.toFixed(1)) + "×";
   }
-  function axisPos(r) { return Math.max(0, Math.min(100, 50 + 25 * Math.log2(Math.max(r, 1e-6)))); }
   function inkFor(status) { return status === "above" ? ABOVE : status === "below" ? BELOW : INK; }
   function empty(text) { return el("p", { class: "empty", text: text }); }
 
@@ -161,60 +160,25 @@
 
   async function renderArea(code) {
     renderHeadline(code);
-    renderFigure(code);
     const box = $("panels");
     if (!areaCache[code]) areaCache[code] = await load("areas/" + code + ".json");
     const data = areaCache[code];
     clear(box);
     if (!data) { box.appendChild(empty("No weekly series for this area yet.")); return; }
-    // flagged diseases first, then everything else by category
-    const flagged = (r) => r && (r.status === "above" || r.status === "below");
     const ordered = order(code).filter((d) => data.season[d.id]);
+    const st = (d) => data.results[d.id].status;
     const sections = [
-      { name: "Above baseline", items: ordered.filter((d) => data.results[d.id].status === "above") },
-      { name: "Below baseline", items: ordered.filter((d) => data.results[d.id].status === "below") },
+      { name: "Above baseline", items: ordered.filter((d) => st(d) === "above") },
+      { name: "Below baseline", items: ordered.filter((d) => st(d) === "below") },
+      { name: "At baseline", items: ordered.filter((d) => st(d) === "normal") },
+      { name: "Can't compare", items: ordered.filter((d) => !["above", "below", "normal"].includes(st(d))) },
     ];
-    for (const g of summary.groups || []) {
-      sections.push({ name: g.name, items: ordered.filter((d) => d.group === g.id && !flagged(data.results[d.id])) });
-    }
-    const known = new Set((summary.groups || []).map((g) => g.id));
-    sections.push({ name: "Other", items: ordered.filter((d) => !known.has(d.group) && !flagged(data.results[d.id])) });
     for (const sec of sections) {
       if (!sec.items.length) continue;
       const grid = el("div", { class: "panels" });
       sec.items.forEach((d) => grid.appendChild(panel(d, data.results[d.id], data.season[d.id])));
       box.appendChild(el("div", { class: "panel-group" },
         el("h3", { class: "panel-group-title", text: sec.name + " · " + sec.items.length }), grid));
-    }
-  }
-
-  function renderFigure(code) {
-    const box = $("fig-rows");
-    clear(box);
-    const res = summary.results[code] || {};
-    for (const d of order(code)) {
-      const r = res[d.id];
-      const row = el("div", { class: "fig-row" }, el("span", { class: "fig-name", text: d.name }));
-      const bar = el("span", { class: "fig-bar", "aria-hidden": "true" });
-      if (r.ratio) {
-        const lo = axisPos(Math.max(r.lo || 0.25, 0.25)), hi = axisPos(Math.min(r.hi || 4, 4));
-        const limits = el("span", { class: "fig-limits" });
-        limits.style.left = lo + "%";
-        limits.style.width = Math.max(hi - lo, 0) + "%";
-        bar.appendChild(limits);
-        const p = axisPos(r.ratio);
-        const val = el("span", { class: "fig-val" });
-        val.style.left = Math.min(p, 50) + "%";
-        val.style.width = Math.max(Math.abs(p - 50), 0.6) + "%";
-        val.style.background = r.status === "above" ? ABOVE : r.status === "below" ? BELOW : GREY;
-        bar.appendChild(val);
-      }
-      bar.appendChild(el("span", { class: "fig-one" }));
-      row.appendChild(bar);
-      const st = STATUS[r.status] || STATUS.incomplete;
-      row.appendChild(el("span", { class: "fig-ratio " + st.cls, text: r.ratio ? ratioText(r.ratio) : st.text }));
-      row.appendChild(el("span", { class: "visually-hidden", text: st.text }));
-      box.appendChild(row);
     }
   }
 
@@ -436,7 +400,7 @@
     }
     const links = $("footer-links");
     clear(links);
-    const names = { bluesky: "Bluesky", reddit: "Reddit · r/ID_News", github: "GitHub" };
+    const names = { bluesky: "Bluesky", reddit: "Reddit · r/ID_News", github: "GitHub", kofi: "Support on Ko-fi" };
     for (const [k, url] of Object.entries(site.links || {})) links.appendChild(external(url, {}, names[k] || k));
     links.appendChild(el("a", { href: "feed.xml", text: "RSS" }));
 

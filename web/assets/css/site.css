@@ -107,28 +107,7 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .st-below { color: var(--below); }
 .st-flag { font-weight: 600; }
 
-/* figure 1 */
-#figure { margin-top: 56px; }
-.fig-head, .fig-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; }
-.fig-head { padding: 14px 0 8px; border-bottom: 1px solid var(--ink); font-family: var(--mono); font-size: 11px; color: #444; text-transform: uppercase; }
-.fig-name { flex: 1 1 220px; }
-.fig-axis { flex: 999 1 420px; display: flex; justify-content: space-between; }
-.fig-axis .one { font-weight: 600; color: var(--ink); }
-.fig-ratio { flex: 0 0 64px; text-align: right; }
-.fig-row { padding: 8px 0; border-bottom: 1px solid var(--rule); }
-.fig-row .fig-name { font-size: 16px; font-weight: 600; }
-.fig-bar { flex: 999 1 420px; position: relative; height: 18px; }
-.fig-bar span { position: absolute; }
-.fig-limits { top: 0; bottom: 0; background: #e2dfd5; }
-.fig-one { left: 50%; top: -3px; bottom: -3px; width: 2px; background: var(--ink); }
-.fig-val { top: 4px; height: 10px; }
-.fig-row .fig-ratio { font-family: var(--mono); font-size: 14px; font-weight: 600; }
-
 @media (max-width: 640px) {
-  .fig-head, .fig-row { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "name ratio" "bar bar"; gap: 6px 12px; }
-  .fig-head .fig-name, .fig-row .fig-name { grid-area: name; }
-  .fig-head .fig-ratio, .fig-row .fig-ratio { grid-area: ratio; }
-  .fig-axis, .fig-bar { grid-area: bar; }
   .panels { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .panel { padding-right: 10px; }
   .panel-name { font-size: 15px; }
@@ -300,25 +279,6 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .paper-row .paper-title { color: var(--ink); }
 .paper-row .paper-why { margin: 0; }
 @media (max-width: 560px) { .paper-row { grid-template-columns: 1fr; gap: 4px; } }
-
-/* outbreaks */
-.ob-totals { margin-top: 20px; display: flex; flex-direction: column; gap: 6px; }
-.ob-total { margin: 0; font-size: 16px; }
-.ob-total .ob-link { font-size: 16px; font-weight: 400; }
-.ob-list { list-style: none; margin: 16px 0 0; padding: 0; border-top: 2px solid var(--ink); }
-.ob-row { display: grid; grid-template-columns: minmax(180px, 1.1fr) 150px minmax(0, 3fr); gap: 24px; padding: 20px 0; border-bottom: 1px solid var(--rule); align-items: start; }
-.ob-name { display: flex; flex-direction: column; gap: 4px; }
-.ob-pathogen { font-family: var(--cond); font-size: 24px; font-weight: 700; line-height: 1.15; }
-.ob-place { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
-.ob-deaths { display: flex; flex-direction: column; }
-.ob-num { font-family: var(--mono); font-size: 30px; font-weight: 600; line-height: 1; color: var(--above); }
-.ob-unit { font-family: var(--mono); font-size: 12px; color: var(--muted); margin-top: 4px; }
-.ob-none .ob-unit { margin-top: 6px; }
-.ob-news { display: flex; flex-direction: column; gap: 10px; }
-.ob-item { margin: 0; display: flex; flex-direction: column; gap: 3px; }
-.ob-label { font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
-.ob-link { color: var(--ink); font-size: 17px; line-height: 1.35; font-weight: 600; }
-@media (max-width: 760px) { .ob-row { grid-template-columns: 1fr auto; gap: 12px 16px; } .ob-news { grid-column: 1 / -1; } .ob-deaths { align-items: flex-end; } }
 
 /* off the chart: state surges and high-consequence */
 .tile-surge .tile-num { font-size: 36px; color: var(--hot); }
