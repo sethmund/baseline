@@ -405,6 +405,7 @@
     for (const [k, url] of Object.entries(site.links || {})) {
       if (k !== "kofi") links.appendChild(external(url, {}, names[k] || k));   // Ko-fi has its own button
     }
+    if (site.email) links.appendChild(el("a", { href: "mailto:" + site.email, text: "Email" }));
     links.appendChild(el("a", { href: "feed.xml", text: "RSS" }));
 
     const sub = site.subscribe || {};
