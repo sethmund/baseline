@@ -2,71 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="{{CSP}}">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Selected papers · {{TITLE}}</title>
-<meta name="description" content="Infectious disease papers worth reading, picked by an epidemiologist, with a line on why each one matters.">
-<link rel="canonical" href="{{BASE_URL}}/papers.html">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<meta property="og:title" content="Selected papers · {{TITLE}}">
-<meta property="og:image" content="{{OG_IMAGE}}">
-<link rel="stylesheet" href="assets/css/site.css?v={{ASSET_V}}">
-<script src="assets/js/papers.js?v={{ASSET_V}}" defer></script>
-{{ANALYTICS}}
+<meta http-equiv="refresh" content="0; url=reading.html">
+<link rel="canonical" href="{{BASE_URL}}/reading.html">
+<title>Moved · {{TITLE}}</title>
+<meta name="robots" content="noindex">
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="topbar">
-  <div class="wrap topbar-inner">
-    <a class="brand" href="./">
-      <span class="wordmark">{{TITLE}}<span class="dot">.</span></span>
-      <span class="tagline">{{TAGLINE}}</span>
-    </a>
-    <nav aria-label="Main" class="nav">
-      <a href="./#baseline">Baseline</a>
-      <a href="./#news">News</a>
-      <a href="papers.html" aria-current="page">Papers</a>
-      <a href="advanced.html">Advanced</a>
-      <a class="nav-cta" href="https://ko-fi.com/sethedmunds" rel="noopener noreferrer" target="_blank">Support</a>
-    </nav>
-  </div>
-</header>
-
-<main id="main" class="wrap">
-  <div class="strip">
-    <span>Selected papers</span>
-    <span id="papers-count"></span>
-    <span class="strip-right" id="strip-updated"></span>
-  </div>
-  <noscript><p class="noscript">This list needs JavaScript. The data is in <a href="data/papers.json">data/papers.json</a>.</p></noscript>
-
-  <section class="section-first" aria-labelledby="papers-title">
-    <div class="section-head">
-      <div>
-        <div class="kicker">Selected papers</div>
-        <h2 id="papers-title">Worth reading</h2>
-      </div>
-      <label class="search"><span class="visually-hidden">Filter papers</span>
-        <input type="search" id="papers-filter" placeholder="Filter papers" autocomplete="off">
-      </label>
-    </div>
-    <div id="papers-archive"></div>
-  </section>
-<p class="fine">Picked by hand from infectious disease journals and preprint servers. Inclusion isn't endorsement; preprints haven't been peer reviewed.</p>
-
-  <section id="books" aria-labelledby="books-title">
-    <div class="section-head">
-      <div>
-        <div class="kicker">Books</div>
-        <h2 id="books-title">Recommended reading</h2>
-      </div>
-    </div>
-    {{BOOKS}}
-  </section>
-</main>
-
-{{FOOTER}}
-</body>
+<body><p>This page moved to <a href="reading.html">Reading</a>.</p></body>
 </html>
