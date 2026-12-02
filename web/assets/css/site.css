@@ -196,6 +196,7 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 @media (max-width: 640px) { .footer { background-size: calc(100% - 36px) 3px; } }
 .footer-about p { font-size: 18px; margin-top: 8px; max-width: 680px; }
 .footer-about a { text-decoration: underline; }
+.footer-about .fine { font-size: 12px; margin-top: 22px; }
 .footer-links { flex: 1 1 220px; display: flex; flex-direction: column; font-family: var(--mono); font-size: 14px; }
 .footer-links a { padding: 11px 0; border-bottom: 1px solid var(--rule); }
 .footer-links a:last-child { border-bottom: 0; }

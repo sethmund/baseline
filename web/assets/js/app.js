@@ -399,14 +399,6 @@
       tbox.appendChild(!t.url ? el("div", { class: "tracker" }, ...kids)
         : local ? el("a", { class: "tracker", href: t.url }, ...kids) : external(t.url, { class: "tracker" }, ...kids));
     }
-    const links = $("footer-links");
-    clear(links);
-    const names = { bluesky: "Bluesky", linkedin: "LinkedIn", github: "GitHub", kofi: "Support on Ko-fi" };
-    for (const [k, url] of Object.entries(site.links || {})) {
-      if (k !== "kofi") links.appendChild(external(url, {}, names[k] || k));   // Ko-fi has its own button
-    }
-    if (site.email) links.appendChild(el("a", { href: "mailto:" + site.email, text: "Email" }));
-    links.appendChild(el("a", { href: "feed.xml", text: "RSS" }));
 
     const sub = site.subscribe || {};
     if (sub.form_action) {
