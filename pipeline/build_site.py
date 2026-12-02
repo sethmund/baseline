@@ -83,6 +83,36 @@ def public_config(cfg: dict) -> dict:
     }
 
 
+KOFI_ICON = ('<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">'
+             '<path d="M3 8h14v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8zm14 1h1.5a2.5 2.5 0 0 1 0 5H17" fill="none" '
+             'stroke="currentColor" stroke-width="2"/><path d="M10 11.2c-1-1.1-2.6-.4-2.6.9 0 1.2 1.5 2.2 2.6 3 '
+             '1.1-.8 2.6-1.8 2.6-3 0-1.3-1.6-2-2.6-.9z" fill="currentColor"/></svg>')
+
+
+def footer(cfg: dict) -> str:
+    """One footer for every page, built from config/site.json. Root-relative links so it works on 404.html too."""
+    pub = public_config(cfg)
+    links, email = pub["links"], pub["email"]
+    esc = html.escape
+    ext = lambda url, text: f'<a href="{esc(url)}" rel="noopener noreferrer" target="_blank">{esc(text)}</a>'
+    nav = ['<a href="/methods.html">Methods</a>']
+    if email:
+        nav.append(f'<a href="mailto:{esc(email)}">Email</a>')
+    names = {"bluesky": "Bluesky", "linkedin": "LinkedIn", "github": "GitHub"}
+    nav += [ext(links[k], v) for k, v in names.items() if k in links]
+    nav.append('<a href="/feed.xml">RSS</a>')
+    contact = (f'<p>Contact: <a href="mailto:{esc(email)}">{esc(email)}</a></p>' if email else "")
+    kofi = (f'<div class="support"><p>{esc(cfg["title"])} is free and has no ads. If it\'s useful to you, '
+            f'you can chip in.</p><a class="kofi" href="{esc(links["kofi"])}" rel="noopener noreferrer" '
+            f'target="_blank">{KOFI_ICON} Support on Ko-fi</a></div>' if "kofi" in links else "")
+    return ('<footer class="wrap footer" id="contact">\n  <div class="footer-about">\n'
+            '    <div class="kicker">About &amp; contact</div>\n'
+            f'    <p>Written by {esc(cfg["author"])}. Data from CDC; see <a href="/methods.html">Methods</a>.</p>\n'
+            f'    {contact}\n    {kofi}\n'
+            f'    <p class="fine">© {now_utc().year} {esc(cfg["author"])}</p>\n  </div>\n'
+            f'  <nav class="footer-links" aria-label="Elsewhere">{"".join(nav)}</nav>\n</footer>')
+
+
 def rss(cfg: dict, base: str, issues: list[dict], note: dict) -> str:
     items = []
     for i in sorted(issues, key=lambda x: (x["year"], x["week"]), reverse=True)[:30]:
@@ -161,6 +191,7 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
         "AUTHOR": html.escape(cfg["author"]), "BASE_URL": html.escape(base),
         "OG_IMAGE": html.escape(f"{base}/{og_rel}"), "CSP": html.escape(csp(cfg, extra, prod)),
         "ANALYTICS": tag, "YEAR": str(now_utc().year), "ASSET_V": asset_version(),
+        "FOOTER": footer(cfg),
     }
     for page in ("index.html", "forecasts.html", "respiratory.html", "papers.html", "methods.html", "404.html"):
         text = (WEB / page).read_text(encoding="utf-8")
