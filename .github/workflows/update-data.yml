@@ -56,7 +56,7 @@ jobs:
           (github.event_name == 'workflow_dispatch' && (inputs.job == 'all' || inputs.job == 'flu'))
         run: python -m pipeline flu
 
-      - name: Content (note, papers, emerging)
+      - name: Content (note, papers)
         run: python -m pipeline content
 
       - name: Commit changes

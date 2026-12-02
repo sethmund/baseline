@@ -40,8 +40,8 @@ Everything you edit is in `content/` (format notes in [content/README.md](conten
 | File | What it is |
 |---|---|
 | `content/note.md` | This week's note, in your words |
+| `content/books.md` | Recommended reading: one 'Title — Author' per line |
 | `content/papers.md` | Hand-picked papers: paste a link and a "why" line; title, journal and date come from the DOI |
-| `content/emerging/` | Off the chart: one CSV of cumulative counts per tracked event |
 | `content/news_overrides.json` | Hide, pin, or add a reference point to a news item (keyed by its link) |
 
 Commit and push. Once deployment is on, GitHub rebuilds the site by itself.
@@ -69,7 +69,7 @@ Each newly published CDC week is archived as first published in `data/raw/nndss/
 config/        settings you edit
 content/       writing you edit each week
 pipeline/      Python: nndss.py (CDC), baseline_stats.py (Figure 1 math), news.py, feeds.py, resp.py,
-               content.py (note, papers, emerging), og_image.py, build_site.py
+               content.py (note, papers), og_image.py, build_site.py
 web/           page templates, CSS, JS
 data/processed JSON the site reads (committed; updated by Actions)
 data/raw/      weekly CDC archive

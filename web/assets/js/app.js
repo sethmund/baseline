@@ -212,59 +212,6 @@
     paras.forEach((p) => box.appendChild(el("p", { text: p })));
   }
 
-  // ---- emerging ------------------------------------------------------------------
-  function curve(weekly) {
-    const vals = weekly.map((w) => w.new);
-    const max = Math.max(1, ...vals) * 1.1;
-    const n = Math.max(vals.length - 1, 1);
-    const pts = vals.map((v, i) => ((i / n) * 260).toFixed(1) + "," + (58 - (v / max) * 54).toFixed(1));
-    return { line: "M" + pts.join(" L"), area: "M0,60 L" + pts.join(" L") + " L260,60 Z" };
-  }
-
-  function renderEmerging(data) {
-    const box = $("emerging-cards");
-    clear(box);
-    const colors = { growing: ["#f2804f", "rgba(242,128,79,0.18)"], slowing: ["#8fb2f2", "rgba(143,178,242,0.18)"],
-      holding: ["#c9c7be", "rgba(201,199,190,0.14)"] };
-    const active = (data && data.active) || [];
-    box.hidden = !active.length;
-    for (const ev of active) {
-      const [stroke, fill] = colors[ev.status] || colors.holding;
-      const chart = svg("svg", { viewBox: "0 0 260 60", preserveAspectRatio: "none", "aria-hidden": "true", focusable: "false" });
-      if (ev.weekly && ev.weekly.length > 1) {
-        const c = curve(ev.weekly);
-        chart.appendChild(svg("path", { d: c.area, fill: fill }));
-        chart.appendChild(svg("path", { d: c.line, fill: "none", stroke: stroke, "stroke-width": 2.4, "vector-effect": "non-scaling-stroke" }));
-      }
-      const change = ev.change === null || ev.change === undefined ? "–" : (ev.change > 0 ? "+" : "") + Math.round(ev.change * 100) + "%";
-      const card = el("article", { class: "card" },
-        el("div", { class: "card-top" },
-          el("span", { class: "chip chip-" + ev.status, text: ev.status }),
-          el("span", { text: ev.scope })),
-        el("h3", { text: ev.pathogen + " · " + ev.place }),
-        el("div", { class: "card-meta", text: "Day " + ev.day + " since declared · weekly new cases" }),
-        chart,
-        el("dl", { class: "stats" },
-          el("div", {}, el("dt", { text: "Cases" }), el("dd", { text: fmtNum(ev.cases) })),
-          el("div", {}, el("dt", { text: "Deaths" }), el("dd", { text: fmtNum(ev.deaths) })),
-          el("div", {}, el("dt", { text: "Last 2 wks" }), el("dd", { text: change }))),
-        ev.what_it_means ? el("p", { class: "means" }, el("b", { text: "What it means here: " }), ev.what_it_means) : null,
-        el("div", { class: "card-src" },
-          ev.source_url ? external(ev.source_url, {}, ev.source_name || "Source") : (ev.source_name || ""),
-          " · updated " + (fmtDate(ev.updated) || "–") + (ev.stale ? " · no new report in 14+ days" : "")));
-      box.appendChild(card);
-    }
-    const ended = (data && data.ended) || [];
-    const endedBox = $("emerging-ended");
-    clear(endedBox);
-    if (ended.length) {
-      endedBox.appendChild(document.createTextNode("Recently ended: " +
-        ended.map((e) => e.pathogen + ", " + e.place + " (declared over " + fmtDate(e.ended) + ")").join(" · ")));
-    } else {
-      endedBox.hidden = true;
-    }
-  }
-
   // ---- rare in the US (from the NNDSS summary) -------------------------------------
   function weeklyBars(values, color, height) {
     const vals = values.map((v) => (v === null || v === undefined ? 0 : v));
@@ -281,11 +228,11 @@
     return chart;
   }
 
-  // Watchlist diseases. Off the chart (top of the page) gets: diseases running far above last year nationally,
+  // Watchlist diseases. Off the chart (in Weekly baseline) gets: diseases running far above last year nationally,
   // states running far above their own last year, and high-consequence diseases with any case this year.
   // Everything else stays in Rare in the US further down.
   function renderWatch() {
-    const box = $("watch-list"), zero = $("watch-zero"), cards = $("emerging-cards"), hcBox = $("hc-list");
+    const box = $("watch-list"), zero = $("watch-zero"), cards = $("offchart-cards"), hcBox = $("hc-list");
     clear(box);
     clear(hcBox);
     for (const old of cards.querySelectorAll(".tile-off")) old.remove();
@@ -321,9 +268,10 @@
     const shown = new Set([...off, ...surging, ...hc].map((w) => w.id));
     for (const w of off) cards.appendChild(tile(w, "big"));
     for (const w of surging) for (const st of w.state_surges) cards.appendChild(surgeTile(w, st));
-    if (off.length || surging.length) cards.hidden = false;
+    cards.hidden = !(off.length || surging.length);
     for (const w of hc) hcBox.appendChild(tile(w, "small"));
     $("hc").hidden = !hc.length;
+    $("offchart").hidden = !(off.length || surging.length || hc.length);
 
     const rare = list.filter((w) => w.ytd && !shown.has(w.id));
     const none = list.filter((w) => !w.ytd);
@@ -405,11 +353,10 @@
 
   // ---- boot --------------------------------------------------------------------
   async function main() {
-    const [site, base, note, emerging, newsItems, papers] = await Promise.all(
-      ["site.json", "baseline.json", "note.json", "emerging.json", "news.json", "papers.json"].map(load));
+    const [site, base, note, newsItems, papers] = await Promise.all(
+      ["site.json", "baseline.json", "note.json", "news.json", "papers.json"].map(load));
     renderSite(site);
     renderNote(note);
-    renderEmerging(emerging);
     setupNews(newsItems);
     renderPapers(papers);
     if (base) {
