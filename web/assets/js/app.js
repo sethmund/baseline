@@ -286,12 +286,19 @@
   const TIER_GROUP = { agency: "official", trade: "news", wire: "news", national: "news", local: "news" };
   const inKind = (s, kind) => kind === "all" || (kind === "policy" ? s.topic === "policy" : TIER_GROUP[s.tier] === kind);
   const NEWS_SHOWN = 12;
+  const NEWS_SHOWN_PHONE = 6;
+  const isPhone = () => window.matchMedia("(max-width: 640px)").matches;
 
-  function renderNews(data, kind) {
+  function renderNews(data, kind, all) {
     const box = $("news-list");
     clear(box);
-    const items = (Array.isArray(data) ? data : []).filter((s) => inKind(s, kind))
-      .slice(0, NEWS_SHOWN);
+    const matching = (Array.isArray(data) ? data : []).filter((s) => inKind(s, kind));
+    const items = matching.slice(0, all || !isPhone() ? NEWS_SHOWN : NEWS_SHOWN_PHONE);
+    const more = $("news-more");
+    if (more) {
+      more.hidden = items.length >= Math.min(matching.length, NEWS_SHOWN);
+      more.onclick = () => renderNews(data, kind, true);
+    }
     if (!items.length) { box.appendChild(empty("No news right now.")); return; }
     for (const s of items) {
       const meta = [s.pathogens.join(", "), s.location, fmtDate(s.published_at)].filter(Boolean).join(" · ");
