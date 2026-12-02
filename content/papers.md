@@ -66,4 +66,5 @@ why: Adapting the Freyja pipeline to wastewater whole-genome amplicon sequencing
 
 https://doi.org/10.15585/mmwr.mm7545a2
 added: 2026-12-02
+journal: MMWR
 why: U.S. multimodal surveillance for July 2025–June 2026 documented an unusually late RSV peak (week ending February 28, 2026; 170,000–340,000 estimated hospitalizations) alongside bimodal SARS-CoV-2 waves (130,000–240,000 hospitalizations). Shifting RSV seasonality favors regionally flexible timing for maternal vaccination and infant monoclonal antibody administration over rigid autumn windows.
