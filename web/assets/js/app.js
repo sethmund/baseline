@@ -367,7 +367,7 @@
     renderNews(data, "all");
   }
 
-  // ---- papers, trackers, links, subscribe ------------------------------------------
+  // ---- papers, links, subscribe ------------------------------------------
   function renderPapers(data) {
     const box = $("papers-list");
     clear(box);
@@ -391,15 +391,6 @@
 
   function renderSite(site) {
     if (!site) return;
-    const tbox = $("trackers-list");
-    clear(tbox);
-    for (const t of site.trackers || []) {
-      const kids = [el("span", { class: "tracker-name", text: t.name + (t.url ? " →" : "") }),
-        el("span", { text: t.blurb }), el("span", { class: "tracker-status", text: t.status })];
-      const local = t.url && !/^https?:/.test(t.url);
-      tbox.appendChild(!t.url ? el("div", { class: "tracker" }, ...kids)
-        : local ? el("a", { class: "tracker", href: t.url }, ...kids) : external(t.url, { class: "tracker" }, ...kids));
-    }
 
     const sub = site.subscribe || {};
     if (sub.form_action) {
