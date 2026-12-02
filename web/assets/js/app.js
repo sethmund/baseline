@@ -330,7 +330,7 @@
     for (const w of rare) box.appendChild(tile(w, "small"));
     if (!rare.length) box.appendChild(el("p", { class: "empty", text: "No other rare conditions reported this year." }));
     zero.textContent = none.length ? "No US cases this year: " + none.map((w) => w.name).join(", ") + "." : "";
-    if (summary) $("watch-dek").textContent = "Cases so far in " + summary.current.year + ", compared with the same week of " + prevYear + ".";
+    if (summary) $("watch-dek").textContent = "Year to date, " + summary.current.year + " vs. " + prevYear;
   }
 
   // ---- news (data/news.json, ranked by the news pipeline) -------------------------

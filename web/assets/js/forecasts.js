@@ -337,27 +337,23 @@
     const codes = Object.keys(flu.states).filter((k) => k !== "US");
     const q = at(s.fc, last);
     const chg = q && us.last ? 100 * (q[2] - us.last) / us.last : null;
-    const head = chg === null ? "" : "US flu admissions are forecast to " + (chg >= 0 ? "rise" : "fall") + " about " +
-      fmtN(Math.abs(chg)) + "% by the week ending " + fmtDate(us.fc_dates[last]) + ". ";
+    const head = chg === null ? "" : "US flu admissions: " + (chg >= 0 ? "up" : "down") + " about " +
+      fmtN(Math.abs(chg)) + "% by " + fmtDate(us.fc_dates[last]) + ". ";
     if (isEns()) {
       const up = codes.filter((k) => /increase/i.test(flu.states[k].ens_trend || "")).length;
       const down = codes.filter((k) => /decrease/i.test(flu.states[k].ens_trend || "")).length;
-      $("flu-lede").textContent = head + "The FluSight ensemble's most likely 2-week change is an increase in " + up + " of " +
-        codes.length + " states and territories, and a decrease in " + down + ".";
-      $("flu-meta").textContent = "Forecast: CDC FluSight ensemble, reference date " + fmtDate(flu.reference_date, { year: "numeric" }) +
-        ". Trend is the ensemble's most likely rate-change category two weeks out.";
+      $("flu-lede").textContent = head + "Increasing in " + up + " of " + codes.length + " states and territories, decreasing in " + down + ".";
+      $("flu-meta").textContent = "CDC FluSight ensemble, " + fmtDate(flu.reference_date, { year: "numeric" }) + ".";
       return;
     }
     const growing = codes.filter((k) => /growing/i.test(flu.states[k].trend)).length;
     const declining = codes.filter((k) => /declining/i.test(flu.states[k].trend)).length;
-    $("flu-lede").textContent = head + "In " + growing + " of " + codes.length +
-      " states and territories flu is growing or likely growing, and in " + declining + " it is declining or likely declining.";
+    $("flu-lede").textContent = head + "Growing in " + growing + " of " + codes.length + " states and territories, declining in " + declining + ".";
     const bt = flu.backtest && flu.backtest.models;
     const rel = (id) => (bt || []).find((m) => m.model === id);
     const me = rel("joint"), ens = rel("FluSight-ensemble");
-    $("flu-meta").textContent = "Model: joint latent-incidence model of NHSN admissions, influenza A wastewater and ILINet, data through the week ending " +
-      fmtDate(flu.data_through, { year: "numeric" }) + "." + (me && ens ? " In backtesting over 32 weeks its error was " + me.rel_wis.toFixed(2) +
-      "× the FluSight baseline model's, against " + ens.rel_wis.toFixed(2) + "× for the FluSight ensemble, so treat it as a second opinion." : "");
+    $("flu-meta").textContent = "My model, data through " + fmtDate(flu.data_through, { year: "numeric" }) + "." +
+      (me && ens ? " Backtest WIS " + me.rel_wis.toFixed(2) + "× FluSight baseline (ensemble " + ens.rel_wis.toFixed(2) + "×)." : "");
   }
   function setupFlu() {
     if (!flu || !flu.states || !flu.states.US) { $("flu").hidden = true; return; }
@@ -432,8 +428,7 @@
     const group = $("rt-disease");
     clear(group);
     if (!rt || !rt.estimates.length) { $("rt-rows").appendChild(el("p", { class: "empty", text: "No Rt estimates yet." })); return; }
-    $("rt-meta").textContent = "CDC CFA estimates from ED visits, as of " + fmtDate(rt.origin_date, { year: "numeric" }) +
-      ". Bars are 95% intervals; orange when infections are probably growing, blue when probably declining.";
+    $("rt-meta").textContent = "CDC CFA, " + fmtDate(rt.origin_date, { year: "numeric" }) + ". 95% intervals.";
     rt.diseases.forEach((d, i) => group.appendChild(el("button", { type: "button", "aria-pressed": String(i === 0), "data-d": d, text: d })));
     buttons(group, (b) => { renderRt(b.dataset.d); rtMap(b.dataset.d); });
     renderRt(rt.diseases[0]);
@@ -517,8 +512,7 @@
     const nat = $("ww-national");
     clear(nat);
     if (!ww || !ww.pathogens) { nat.appendChild(el("p", { class: "empty", text: "No wastewater data yet." })); return; }
-    $("ww-meta").textContent = "CDC NWSS, week ending " + fmtDate(ww.latest_week, { year: "numeric" }) +
-      ". Median across sites. Arrows compare with three weeks earlier (±25%).";
+    $("ww-meta").textContent = "CDC NWSS, week ending " + fmtDate(ww.latest_week, { year: "numeric" }) + ".";
     for (const p of ww.pathogens) {
       nat.appendChild(el("div", { class: "ww-card" },
         el("div", { class: "ww-top" },
