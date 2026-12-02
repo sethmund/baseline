@@ -98,9 +98,8 @@ def footer(cfg: dict) -> str:
     nav = ['<a href="/methods.html">Methods</a>']
     if email:
         nav.append(f'<a href="mailto:{esc(email)}">Email</a>')
-    names = {"bluesky": "Bluesky", "linkedin": "LinkedIn", "github": "GitHub"}
+    names = {"bluesky": "Bluesky", "github": "GitHub"}
     nav += [ext(links[k], v) for k, v in names.items() if k in links]
-    nav.append('<a href="/feed.xml">RSS</a>')
     contact = (f'<p>Contact: <a href="mailto:{esc(email)}">{esc(email)}</a></p>' if email else "")
     kofi = (f'<div class="support"><p>{esc(cfg["title"])} is free and has no ads. If it\'s useful to you, '
             f'you can chip in.</p><a class="kofi" href="{esc(links["kofi"])}" rel="noopener noreferrer" '
@@ -111,24 +110,6 @@ def footer(cfg: dict) -> str:
             f'    {contact}\n    {kofi}\n'
             f'    <p class="fine">© {now_utc().year} {esc(cfg["author"])}</p>\n  </div>\n'
             f'  <nav class="footer-links" aria-label="Elsewhere">{"".join(nav)}</nav>\n</footer>')
-
-
-def rss(cfg: dict, base: str, issues: list[dict], note: dict) -> str:
-    items = []
-    for i in sorted(issues, key=lambda x: (x["year"], x["week"]), reverse=True)[:30]:
-        h = i["headline"]
-        title = (f"{cfg['product']}, week {i['week']} of {i['year']}: "
-                 f"{h['above']} of {h['total'] - h.get('other', 0)} above baseline")
-        link = f"{base}/?week={i['year']}-{i['week']:02d}"
-        pub = dt.datetime.fromisoformat(i["published"]).strftime("%a, %d %b %Y %H:%M:%S +0000")
-        desc = f"{h['above']} above baseline, {h['below']} below baseline. Week ending {i['week_ending']}."
-        items.append(f"<item><title>{xml_escape(title)}</title><link>{xml_escape(link)}</link>"
-                     f"<guid isPermaLink=\"false\">baseline-{i['year']}-{i['week']:02d}</guid>"
-                     f"<pubDate>{pub}</pubDate><description>{xml_escape(desc)}</description></item>")
-    return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
-            f"<title>{xml_escape(cfg['title'] + ' · ' + cfg['product'])}</title><link>{xml_escape(base)}/</link>"
-            f"<description>{xml_escape(cfg['description'])}</description><language>en-us</language>"
-            + "".join(items) + "</channel></rss>\n")
 
 
 def asset_version() -> str:
@@ -197,10 +178,6 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
         text = (WEB / page).read_text(encoding="utf-8")
         (out / page).write_text(render(text, values), encoding="utf-8")
 
-    issues_path = data_dir / "issues.json"
-    issues = load_json(issues_path) if issues_path.exists() else []
-    note = load_json(data_dir / "note.json") if (data_dir / "note.json").exists() else {}
-    (out / "feed.xml").write_text(rss(cfg, base, issues, note), encoding="utf-8")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
     today = dt.date.today().isoformat()
     urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "forecasts.html", "papers.html", "methods.html"))
