@@ -38,7 +38,7 @@
     "location": "Congo",
     "score": 11.5,
     "is_novel": true,
-    "related": 30,
+    "related": 33,
     "score_reasons": [
       "mortality",
       "novel"
@@ -117,6 +117,29 @@
     "base_score": 8.5
   },
   {
+    "id": "c259acd59a22",
+    "title": "First case of measles confirmed in Wood County",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YLWRZQ0hTdVBXM3B0ZXctNVhva3BOSWVUZG1mS01SWUdkcHBsbWhhX2NKczd6bU42d2xqTUlEVzBVN2N5alFHTl9DWTdJS1dOYVdsaUlFMFROLTloT1ZlcWw0UFZDcVhnX09sNDBBbTlvZkJZV3dhQzNNRk9Qd9IBkgFBVV95cUxNTnk3SDdtakc1bk1KaUZkaDJEVUtUaGVQYUhHS2VUSkM3a1NDRVd6T1dNS3JIaW9tNDZYSnBsMU1Cd2J4SV9BenJXYzZkMWJqc3JqYS1Cak1nTFBiLWQxckNJVHE0UUlmM1JoTFFwSDlGc1JKOXV3Mkl2WkRmZXFyTDYzZDh6Q2Q3cThOZWN0NkFEUQ?oc=5",
+    "domain": "wsaw.com",
+    "outlet": "WSAW",
+    "tier": "local",
+    "published_at": "2026-11-30T21:48:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Wood County",
+    "score": 8.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "first_local",
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 8.5
+  },
+  {
     "id": "07f20fa0300f",
     "title": "Sri Lanka records 114,500 Dengue cases and 83 deaths",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjg5RjY4Q21HVUpOVnM1bFBpQmVpOGp6eld1V3pMUDVmY1U4Qjd1aVpXcnhvSklIMnN6QUxKb2JseWNYQVU3dXFxUDI3SFVtLVl2MHJ2TjBneXpGTnJTYk9IcWdCQkhHeXU2bUF3dXY4UTlRTTZObW9lOXd0a0xGXzNNVUNWZHBhQnlLY1JMNA?oc=5",
@@ -135,29 +158,6 @@
       "mortality",
       "novel",
       "death_update"
-    ],
-    "ref": "",
-    "base_score": 8.5
-  },
-  {
-    "id": "c259acd59a22",
-    "title": "First case of measles confirmed in Wood County",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YLWRZQ0hTdVBXM3B0ZXctNVhva3BOSWVUZG1mS01SWUdkcHBsbWhhX2NKczd6bU42d2xqTUlEVzBVN2N5alFHTl9DWTdJS1dOYVdsaUlFMFROLTloT1ZlcWw0UFZDcVhnX09sNDBBbTlvZkJZV3dhQzNNRk9Qd9IBkgFBVV95cUxNTnk3SDdtakc1bk1KaUZkaDJEVUtUaGVQYUhHS2VUSkM3a1NDRVd6T1dNS3JIaW9tNDZYSnBsMU1Cd2J4SV9BenJXYzZkMWJqc3JqYS1Cak1nTFBiLWQxckNJVHE0UUlmM1JoTFFwSDlGc1JKOXV3Mkl2WkRmZXFyTDYzZDh6Q2Q3cThOZWN0NkFEUQ?oc=5",
-    "domain": "wsaw.com",
-    "outlet": "WSAW",
-    "tier": "local",
-    "published_at": "2026-11-30T21:48:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Wood County",
-    "score": 8.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "first_local",
-      "us",
-      "novel"
     ],
     "ref": "",
     "base_score": 8.5
@@ -387,6 +387,28 @@
     "base_score": 6.5
   },
   {
+    "id": "a3cfaaeaa882",
+    "title": "Measles cases surpass 300 in Indiana, continue rising in Kentucky",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jcnZGVDJ4Y1RWM0pTYk5iX0lJNnozZDZtWFdOMnhpQjZ5bjg4ei11bGQ0Mm9laGpqNG1KRVRDR0tfcFlPbzdQSkVub1daNHdWMVAza1NMb29GME5UcUt1NFR0UnVFYkFqVDBIcXpvb2JHWEQ2ZlFtYW9WWnpQUQ?oc=5",
+    "domain": "wlky.com",
+    "outlet": "WLKY",
+    "tier": "local",
+    "published_at": "2026-11-30T23:34:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Kentucky",
+    "score": 6.25,
+    "is_novel": true,
+    "related": 3,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 5.5
+  },
+  {
     "id": "9f220b1cf9e3",
     "title": "Kenya breached constitution by allowing US-backed Ebola quarantine site, court says",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZDBoRkxJaS1TY2lyN3lEMzhtTU84ZFhWN1RMbWQzai0wWTZUVG05Y2MxTFluQmVycnBfdXVRZWhlSzZTTldvcmVySjd3V0lfX3N5MExFSHo3VTQ5WmZrTzRfT1RTNnZjRHVXYzNhMDlTcUNzdVptSVg3cHpQaEpLcFpHblhFU25hVWYxbFlzY1FNU0ZKbC01NXZ6alNmN2pGWkRmblBVZ3JxajNQb2VXSmRTSGluakI1Y1VuUjlzZGp0d1U1bzY4?oc=5",
@@ -441,28 +463,6 @@
       "Screwworm"
     ],
     "location": "Arizona",
-    "score": 6.0,
-    "is_novel": true,
-    "related": 2,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "a3cfaaeaa882",
-    "title": "Measles cases surpass 300 in Indiana, continue rising in Kentucky",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jcnZGVDJ4Y1RWM0pTYk5iX0lJNnozZDZtWFdOMnhpQjZ5bjg4ei11bGQ0Mm9laGpqNG1KRVRDR0tfcFlPbzdQSkVub1daNHdWMVAza1NMb29GME5UcUt1NFR0UnVFYkFqVDBIcXpvb2JHWEQ2ZlFtYW9WWnpQUQ?oc=5",
-    "domain": "wlky.com",
-    "outlet": "WLKY",
-    "tier": "local",
-    "published_at": "2026-11-30T23:34:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Kentucky",
     "score": 6.0,
     "is_novel": true,
     "related": 2,
@@ -695,6 +695,28 @@
     "base_score": 5.5
   },
   {
+    "id": "4f5c82ef3bd1",
+    "title": "Confirmed Measles Cases In Minnesota Now At 228",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZFpIQk5aYzFudFpNZHNEeF9NaXRJRDlMaW9BWW5URnFuU09xdDF1VTVKblR1c2pnSXNDUFVjNndWelIzTFlUSXFTNnU4ZklFMlQ2UDhOcGZ4c0tZb1dJZEthQ3pnWHRzYmt0eEFmLXkwU28yYk5hOEZOOXBjb3VhWUhRdXluSFhaeG9GQXRfTQ?oc=5",
+    "domain": "lakesarearadio.net",
+    "outlet": "Lakes Area Radio",
+    "tier": "local",
+    "published_at": "2026-11-30T19:41:10+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Minnesota",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 5.5
+  },
+  {
     "id": "2414557ee7a1",
     "title": "Measles cases continue to increase across Florida, US",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOajVPZDQ0b0dRZEZJSm5na0huaUFKdHc2VjNVcVpDd0RvMmNYQWJCTVlnVm1tWU1QMUVSdWt6U0d3X2FQVlNFWU9fVXdjTEx5dHZ0WFhlV3FkNDA3WDVXZzVGMHNpampud3FDTmR1V0RVSGM2UFVxUF9haURkOGRpWXdkRFFGMmFuc2E0cE1mSXZaUUIwcXhsR3AyNjQ2MXBEcEtSNUNNMk5UTlFqbkQ2RQ?oc=5",
@@ -761,6 +783,27 @@
     "base_score": 5.5
   },
   {
+    "id": "fd7086aad07c",
+    "title": "Meningitis cases identified in London as UK health security authority warns of serious disease risk",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX1BIMFhDX0VEb0JxTmNWck51Y29KUzY3SlJpOXdKNDB2V3IyUXBwb1UwNVJhbTRVOEp3VUhTWHk4anRId0JPYnIxSEY3WjVvZWtsNHd2djJjMlJzNzNPUjVuY0FwZjRyRG9UXzFLUV9GQnc5bkxUZHBVLVkwenhBQnU1Q3ZvM2d6aFA4eXMyUzBMMXFBMGpCUzNWdEtLb1I5bWVCLVFwWTg1MGQ0OGFEZFZidzRhQTY0eXJBaFhUcXJsc25XLS1LLVVFZ2psSU9wbmhYaXFR?oc=5",
+    "domain": "aa.com.tr",
+    "outlet": "Anadolu Ajansı",
+    "tier": "local",
+    "published_at": "2026-12-01T18:03:34+00:00",
+    "pathogens": [
+      "Meningitis"
+    ],
+    "location": "United Kingdom",
+    "score": 5.25,
+    "is_novel": true,
+    "related": 5,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 4.0
+  },
+  {
     "id": "7678ad30fb7f",
     "title": "PAHO calls for stronger surveillance amid increase in mpox cases in the Americas",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV3hfd3lWaVpUSFM3S19STldsUTQyRXlXVGltcVRmSERCMGMzdXhhdzB5bTlyNUREUTZUc1JRRDdPa0FMRGh4cVNoZGdLUWwtVWMyNjRjTXZBeVhnVzFLV2szNFZMWWV6bi1BN2xlT3pVYUtfZ1BRVVJKc2hJX19DQVpwTUdYV3RWVGYxS1VLUUxoTTZBYzU5bUtHdWYydUc5Q0swNEF4eWs1dw?oc=5",
@@ -780,27 +823,6 @@
     ],
     "ref": "",
     "base_score": 6.0
-  },
-  {
-    "id": "fd7086aad07c",
-    "title": "Meningitis cases identified in London as UK health security authority warns of serious disease risk",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX1BIMFhDX0VEb0JxTmNWck51Y29KUzY3SlJpOXdKNDB2V3IyUXBwb1UwNVJhbTRVOEp3VUhTWHk4anRId0JPYnIxSEY3WjVvZWtsNHd2djJjMlJzNzNPUjVuY0FwZjRyRG9UXzFLUV9GQnc5bkxUZHBVLVkwenhBQnU1Q3ZvM2d6aFA4eXMyUzBMMXFBMGpCUzNWdEtLb1I5bWVCLVFwWTg1MGQ0OGFEZFZidzRhQTY0eXJBaFhUcXJsc25XLS1LLVVFZ2psSU9wbmhYaXFR?oc=5",
-    "domain": "aa.com.tr",
-    "outlet": "Anadolu Ajansı",
-    "tier": "local",
-    "published_at": "2026-12-01T18:03:34+00:00",
-    "pathogens": [
-      "Meningitis"
-    ],
-    "location": "United Kingdom",
-    "score": 5.0,
-    "is_novel": true,
-    "related": 4,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 4.0
   },
   {
     "id": "aab118e8c12d",
@@ -845,6 +867,27 @@
     ],
     "ref": "",
     "base_score": 7.0
+  },
+  {
+    "id": "ec3707d251d3",
+    "title": "Teesside dentist 'not confused' before meningitis death",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0teklsbHJxNVRMUFRpbHB0ZGU5SFphZkMxa0ctZE5HaVlGSm9pckZTbWY5M3dCYmtjNFowdU12Z2xRRURCREJwS0R2eE9QdG5QbDZiZEl5b2tXMDEtRVE?oc=5",
+    "domain": "bbc.co.uk",
+    "outlet": "BBC",
+    "tier": "national",
+    "published_at": "2026-12-02T14:00:03+00:00",
+    "pathogens": [
+      "Meningitis"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "base_score": 4.5
   },
   {
     "id": "ac60ae65b8be",
@@ -1226,6 +1269,27 @@
     "base_score": 3.5
   },
   {
+    "id": "be1466f02f36",
+    "title": "Doctor defends diagnosis before meningitis death",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaXlFS3YtcGpLbXI5dkVUc1RjalBSenk0Vk82M29ycE9wUU9Wdlh4Z1BwMVNXbEZ0cTNkbHAyM0lKR0RnQjd3NEFwakdnOHliWWtTMzctMXhiX0kyYndiaU9GZGxZNmhreE9HM2p5YVF6N0p0cElTSHQtRVJ6ckR6TGlZbmRfaVgyd2c?oc=5",
+    "domain": "yahoo.com",
+    "outlet": "Yahoo News Australia",
+    "tier": "local",
+    "published_at": "2026-12-01T16:33:28+00:00",
+    "pathogens": [
+      "Meningitis"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "base_score": 3.5
+  },
+  {
     "id": "88734d218ce6",
     "title": "Dengue: Death toll reaches 535 as 2 more die",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcUFnTkd3UTQ1WDJSdnVkdm5zaWZqbmxfLV9FNXJlRXVpSUNXU3JwUzZ0dkdnaFFwT0Z6REduMnhhcDVtNTlGMTVXVkdrS2s5T1NzT2kxc25TbW84T3ZYTV9nVHNVWFg2RnVSbjRFTGFLbU1QbXBkR2t2VWFKMnpobU5qTExrZ1hPYkhFbXlSa3hpM3h1?oc=5",
@@ -1233,69 +1297,6 @@
     "outlet": "The Business Standard",
     "tier": "local",
     "published_at": "2026-12-01T10:53:40+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "base_score": 3.5
-  },
-  {
-    "id": "ec4a22d899f1",
-    "title": "114,500 Dengue Cases and 83 Deaths Reported Islandwide",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb0VIRE5DT2VfM3JZcXh3b1dKb002MVI0TUtiMGxEQ3l0TGt2NDZub3JNRTAwaGJDelk4T3BtUWJHOUxEdG5PcVFaSlcwUC1jbmRPZmlXWExoZlA1SnA5b1o4U3lQTFFXcHByVm5aWUZ1b3VoWnYtNmhhOEJjZEdVcm1yVzF4UFZ1cTZpcHJhbWpVcUYt?oc=5",
-    "domain": "newsfirst.lk",
-    "outlet": "Newsfirst.",
-    "tier": "local",
-    "published_at": "2026-12-01T04:52:00+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "base_score": 3.5
-  },
-  {
-    "id": "621c36334273",
-    "title": "Dengue surge grips provinces as cases, death toll mounts",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLUh0cGZJUGRIMGszRnZtRVcwa3FiTUFzOFRYZzlZRGdzelNtTTZKSTFoSGdrcjRQRjNycFJ4UEllZ0tIblg2Z2Z0LVQtNjNRWEpTRHVzREI1ZVpGR1c2d0piZUdkaWhvUERoNjBjdmwyd3drbEduWGQyTkRfRWVtdXpMT0VBOHlhLXlOcGxkN2ZiUGxsaWZj0gGcAUFVX3lxTFBYQXhKOVBHYnNlNTBDdm5FX2g0YVhUV2FScEk3UE1VZm9pcXBMalV0WUxDcUJjc2Z3SW51d0U4MDBLNWhBUGtKVUhFUHRkM1dkNEQ3VU9UM0VjallxUkhxaHByMHNUN0ZXZVdERlN1TF9IUEgwbHlzd21jUWlZNnkyUl96dkx3VTdUbEY4RzZfaTFzU1hzMzVZY01idg?oc=5",
-    "domain": "inquirer.net",
-    "outlet": "Inquirer.net",
-    "tier": "local",
-    "published_at": "2026-11-30T20:40:00+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "base_score": 3.5
-  },
-  {
-    "id": "c017ad70d94e",
-    "title": "Iloilo City reports 10th dengue death",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONHJtMGZuM184N2Y1OGNpOEtPZUJnQ0h5X0xFMWxDd204bTBDeEZldzhhNGxmYXo5b3czNW11ckNfSDZhQ1hnYTFlM01RWV9SdzVZUGlLUXNQYXJ5VjVEb3ZBc0NIT0k0U2pSS2ZZUDJaSUR1eEtuaVFaamFFeGNOWlhhclpic2w5dERGRV9oT19VR0E5SFE00gGcAUFVX3lxTE5BeUs0UFRiaVZWb0w4bnc0aFg1SUsyMFp3eTAtNk1OYkZRbkpxWWlLd1p3SHZIUVU0NmVPMzNRVDZQT1JVZlJtVWxCbE9JS1habFFxRHV5QV9fSEJLejgtRjdKVFdxWGFKaVk4eGRFX1dyZVI4NEdQdFd5R3lWa294Z0lKbVFfSklpRlcwVUxSWG9TOEtRTktTN3FGMA?oc=5",
-    "domain": "manilatimes.net",
-    "outlet": "The Manila Times",
-    "tier": "local",
-    "published_at": "2026-11-29T16:06:00+00:00",
     "pathogens": [
       "Dengue"
     ],
