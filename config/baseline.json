@@ -336,7 +336,7 @@
     "state_min_cases": 100,
     "driver_share": 0.5
   },
-  "_off_chart": "A watchlist disease goes to Off the chart when its count so far this year is at least min_ratio times last year's by the same week and at least min_cases. A single state does the same at state_min_cases. high_consequence diseases appear there whenever any case is reported this year. late_weekly marks diseases whose weekly counts arrive weeks late, so the last-4-weeks line is hidden. driver_share: an above-baseline panel names the state behind it when that state has at least this share of the US count.",
+  "_off_chart": "A watchlist disease goes to Off the chart when its count so far this year is at least min_ratio times last year's by the same week and at least min_cases. A single state does the same at state_min_cases. high_consequence diseases (one case starts an investigation) appear there whenever any case is reported this year. late_weekly marks diseases whose weekly counts arrive weeks late, so the last-4-weeks line is hidden. driver_share: an above-baseline panel names the state behind it when that state has at least this share of the US count.",
   "watchlist": [
     {
       "id": "measles",
@@ -511,7 +511,6 @@
       "labels": {
         "default": "Yellow fever"
       },
-      "high_consequence": true,
       "late_weekly": true
     },
     {
@@ -520,8 +519,7 @@
       "group": "zoonotic",
       "labels": {
         "default": "Plague"
-      },
-      "high_consequence": true
+      }
     },
     {
       "id": "anthrax",
@@ -529,8 +527,7 @@
       "group": "zoonotic",
       "labels": {
         "default": "Anthrax"
-      },
-      "high_consequence": true
+      }
     },
     {
       "id": "rabies",
@@ -538,8 +535,7 @@
       "group": "zoonotic",
       "labels": {
         "default": "Rabies, Human"
-      },
-      "high_consequence": true
+      }
     }
   ]
 }
