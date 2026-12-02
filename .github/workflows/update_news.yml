@@ -4,7 +4,7 @@ on:
   schedule:
     # Midnight, 6 am, noon and 6 pm Eastern. Cron runs in UTC, so both the EST and EDT hours are listed
     # and the gate job below keeps only the run that lands on one of those Eastern hours.
-    - cron: "3 4,5,10,11,16,17,22,23 * * *"
+    - cron: "7 4,5,10,11,16,17,22,23 * * *"
   workflow_dispatch:
   push:
     branches: [main]

@@ -2,7 +2,7 @@ name: Update data
 
 on:
   schedule:
-    - cron: "11 14 * * *"   # daily: picks up CDC's weekly NNDSS release whenever it lands
+    - cron: "13 14 * * *"   # daily: picks up CDC's weekly NNDSS release whenever it lands
   workflow_dispatch:
     inputs:
       job:
@@ -35,7 +35,7 @@ jobs:
 
       - name: Baseline (CDC NNDSS)
         if: >-
-          github.event.schedule == '11 14 * * *' || github.event_name == 'push' ||
+          github.event.schedule == '13 14 * * *' || github.event_name == 'push' ||
           (github.event_name == 'workflow_dispatch' && (inputs.job == 'all' || inputs.job == 'baseline'))
         env:
           SOCRATA_APP_TOKEN: ${{ secrets.SOCRATA_APP_TOKEN }}
@@ -43,7 +43,7 @@ jobs:
 
       - name: Respiratory (forecast hubs, Rt, wastewater)
         if: >-
-          github.event.schedule == '11 14 * * *' ||
+          github.event.schedule == '13 14 * * *' ||
           (github.event_name == 'workflow_dispatch' && (inputs.job == 'all' || inputs.job == 'resp'))
         env:
           SOCRATA_APP_TOKEN: ${{ secrets.SOCRATA_APP_TOKEN }}
@@ -52,7 +52,7 @@ jobs:
 
       - name: State flu forecast (model fit, about 2 minutes)
         if: >-
-          github.event.schedule == '11 14 * * *' ||
+          github.event.schedule == '13 14 * * *' ||
           (github.event_name == 'workflow_dispatch' && (inputs.job == 'all' || inputs.job == 'flu'))
         run: python -m pipeline flu
 
