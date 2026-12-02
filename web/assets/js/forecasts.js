@@ -367,7 +367,7 @@
     const codes = Object.keys(flu.states).filter((k) => k !== "US").sort((a, b) => flu.states[a].name.localeCompare(flu.states[b].name));
     const weeks = $("flu-weeks");
     clear(weeks);
-    us.fc_dates.forEach((d, i) => weeks.appendChild(el("button", { type: "button", "data-w": i, "aria-pressed": String(i === fluWeek), text: "Week of " + fmtDate(d) })));
+    us.fc_dates.forEach((d, i) => weeks.appendChild(el("button", { type: "button", "data-w": i, "aria-pressed": String(i === fluWeek), text: fmtDate(d) })));
     buttons(weeks, (b) => { fluWeek = +b.dataset.w; paintFlu(); });
     buttons($("flu-measure"), (b) => { fluMeasure = b.dataset.m; paintFlu(); });
     const pick = $("flu-pick");
