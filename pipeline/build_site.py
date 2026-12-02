@@ -67,7 +67,7 @@ def csp(cfg: dict, extra: dict, prod: bool) -> str:
 
 
 def public_config(cfg: dict) -> dict:
-    def link_ok(u: str) -> bool:   # an https link, or a page on this site such as forecasts.html#flu
+    def link_ok(u: str) -> bool:   # an https link, or a page on this site such as advanced.html#flu
         return is_safe_url(u) or bool(re.fullmatch(r"[a-z0-9_-]+\.html(#[a-z0-9-]+)?", u))
     trackers = [{"name": t["name"], "blurb": t.get("blurb", ""), "status": t.get("status", ""),
                  "url": t["url"] if link_ok(t.get("url", "")) else ""} for t in cfg.get("trackers", [])]
@@ -87,6 +87,21 @@ KOFI_ICON = ('<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"
              '<path d="M3 8h14v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8zm14 1h1.5a2.5 2.5 0 0 1 0 5H17" fill="none" '
              'stroke="currentColor" stroke-width="2"/><path d="M10 11.2c-1-1.1-2.6-.4-2.6.9 0 1.2 1.5 2.2 2.6 3 '
              '1.1-.8 2.6-1.8 2.6-3 0-1.3-1.6-2-2.6-.9z" fill="currentColor"/></svg>')
+
+
+def trackers_html(cfg: dict) -> str:
+    """The Trackers section on the Advanced page: projects that live on their own sites."""
+    items = [t for t in public_config(cfg)["trackers"] if t["url"]]
+    if not items:
+        return ""
+    esc = html.escape
+    cards = "".join(
+        f'<a class="tracker" href="{esc(t["url"])}" rel="noopener noreferrer" target="_blank">'
+        f'<span class="tracker-name">{esc(t["name"])} →</span><span>{esc(t["blurb"])}</span>'
+        f'<span class="tracker-status">{esc(t["status"])}</span></a>' for t in items)
+    return ('<section id="trackers" aria-labelledby="trackers-title">\n'
+            '    <div class="kicker" id="trackers-title">Trackers</div>\n'
+            f'    <div class="grid3">{cards}</div>\n  </section>')
 
 
 def footer(cfg: dict) -> str:
@@ -172,15 +187,15 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
         "AUTHOR": html.escape(cfg["author"]), "BASE_URL": html.escape(base),
         "OG_IMAGE": html.escape(f"{base}/{og_rel}"), "CSP": html.escape(csp(cfg, extra, prod)),
         "ANALYTICS": tag, "YEAR": str(now_utc().year), "ASSET_V": asset_version(),
-        "FOOTER": footer(cfg),
+        "FOOTER": footer(cfg), "TRACKERS": trackers_html(cfg),
     }
-    for page in ("index.html", "forecasts.html", "respiratory.html", "papers.html", "methods.html", "404.html"):
+    for page in ("index.html", "advanced.html", "forecasts.html", "respiratory.html", "papers.html", "methods.html", "404.html"):
         text = (WEB / page).read_text(encoding="utf-8")
         (out / page).write_text(render(text, values), encoding="utf-8")
 
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
     today = dt.date.today().isoformat()
-    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "forecasts.html", "papers.html", "methods.html"))
+    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "advanced.html", "papers.html", "methods.html"))
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                      f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n',
                                      encoding="utf-8")
