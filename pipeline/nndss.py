@@ -141,6 +141,12 @@ def build_watchlist(rows: list[dict], cfg: dict, current: tuple[int, int]) -> li
         a = acc[w["id"]]
         ytd, prev = a["ytd"].get("US"), a["prev_ytd"].get("US")
         off = bool(ytd and ytd >= rule["min_cases"] and (not prev or ytd >= rule["min_ratio"] * prev))
+        surges = []
+        for c, n in a["ytd"].items():
+            p_ = a["prev_ytd"].get(c, 0)
+            if c != "US" and n >= rule.get("state_min_cases", 100) and n >= rule["min_ratio"] * p_:
+                surges.append({"id": c, "name": AREA_NAMES[c], "ytd": n, "prev_ytd": p_,
+                               "ratio": round(n / p_, 1) if p_ else None})
         weekly = a["weekly"] + [None] * (n_weeks - week)
         last4 = [v for v in a["weekly"][-4:] if v is not None]
         states = sorted(((c, n) for c, n in a["ytd"].items() if c != "US" and n > 0), key=lambda x: -x[1])
@@ -149,6 +155,8 @@ def build_watchlist(rows: list[dict], cfg: dict, current: tuple[int, int]) -> li
                     "last4": sum(last4) if last4 else None, "weekly": weekly,
                     "states": [{"id": c, "name": AREA_NAMES[c], "ytd": n} for c, n in states[:8]],
                     "n_states": len(states), "off_chart": off,
+                    "state_surges": sorted(surges, key=lambda x: -x["ytd"]),
+                    "high_consequence": bool(w.get("high_consequence")), "late_weekly": bool(w.get("late_weekly")),
                     "ratio": round(ytd / prev, 1) if ytd and prev else None})
     out.sort(key=lambda x: (not x["off_chart"], -(x["ytd"] or 0)))
     return out
@@ -194,6 +202,14 @@ def compute(series, cfg: dict, *, sample: bool = False, rows: list[dict] | None 
                                 "results": area_res, "season": area_season}
 
     us = summary_results.get("US", {})
+    share = cfg.get("off_chart", {}).get("driver_share", 0.5)
+    for did, r in us.items():   # name the state behind an above-baseline US count, when one state is most of it
+        if r["status"] != "above" or not r.get("current"):
+            continue
+        best = max(((c, res[did]["current"]) for c, res in summary_results.items()
+                    if c != "US" and did in res and res[did].get("current")), key=lambda x: x[1], default=None)
+        if best and best[1] >= share * r["current"]:
+            r["driver"] = {"id": best[0], "name": AREA_NAMES[best[0]], "current": best[1]}
     counts = defaultdict(int)
     for r in us.values():
         counts[r["status"]] += 1

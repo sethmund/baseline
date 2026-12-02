@@ -55,7 +55,7 @@
   <div class="sample-banner" id="sample-banner" hidden>Sample data. Every number on this page is synthetic.</div>
   <noscript><p class="noscript">The charts on this page need JavaScript. The data files are in <a href="data/baseline.json">data/</a>.</p></noscript>
 
-  <section id="baseline" class="section-first" aria-labelledby="headline">
+  <section id="top" class="section-first" aria-labelledby="headline">
     <div class="hero">
       <h1 id="headline">This week's baseline</h1>
       <aside class="note" aria-label="This week's note">
@@ -64,7 +64,27 @@
         <p class="note-byline">{{AUTHOR}}</p>
       </aside>
     </div>
+  </section>
 
+  <section id="emerging" class="dark" aria-labelledby="emerging-title">
+    <div class="section-head">
+      <div>
+        <div class="kicker hot">Emerging</div>
+        <h2 id="emerging-title">Off the chart</h2>
+        <p class="dek">Diseases that are new, or rare but running far above last year. There's no useful baseline for these, so they're tracked by their counts.</p>
+      </div>
+    </div>
+    <div class="cards" id="emerging-cards"></div>
+    <div class="ended" id="emerging-ended"></div>
+    <div class="hc" id="hc" hidden>
+      <h3 class="kicker">High-consequence</h3>
+      <p class="watch-dek">Rare enough that every case reported this year matters.</p>
+      <div class="watch" id="hc-list"></div>
+    </div>
+  </section>
+
+  <section id="baseline" aria-labelledby="baseline-title">
+    <h2 class="visually-hidden" id="baseline-title">Baseline</h2>
     <div class="controls">
       <ul class="legend" aria-label="Chart legend">
         <li><span class="sw sw-band"></span><span id="legend-band">Baseline years</span></li>
@@ -89,19 +109,13 @@
     <div id="fig-rows"></div>
   </section>
 
-  <section id="emerging" class="dark" aria-labelledby="emerging-title">
+  <section id="rare" class="dark" aria-labelledby="rare-title">
     <div class="section-head">
       <div>
-        <div class="kicker hot">Emerging</div>
-        <h2 id="emerging-title">Off the chart</h2>
-        <p class="dek">Diseases that are new, or rare but running far above last year. There's no useful baseline for these, so they're tracked by weekly counts.</p>
+        <div class="kicker hot">Watchlist</div>
+        <h2 id="rare-title">Rare in the US</h2>
+        <p class="dek" id="watch-dek"></p>
       </div>
-    </div>
-    <div class="cards" id="emerging-cards"></div>
-    <div class="ended" id="emerging-ended"></div>
-    <div class="watch-head">
-      <h3 class="kicker">Rare in the US</h3>
-      <p class="watch-dek" id="watch-dek"></p>
     </div>
     <div class="watch" id="watch-list"></div>
     <p class="watch-zero" id="watch-zero"></p>

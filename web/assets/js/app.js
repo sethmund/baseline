@@ -141,7 +141,9 @@
       el("div", { class: "panel-foot" },
         el("span", { text: "Jan" }),
         el("span", { class: "st-flag " + st.cls, text: st.text.toUpperCase() }),
-        el("span", { text: "Dec" })));
+        el("span", { text: "Dec" })),
+      result.driver ? el("span", { class: "panel-driver",
+        text: "Mostly " + result.driver.name + " (" + fmtNum(result.driver.current) + " of " + fmtNum(result.current) + ")" }) : null);
   }
 
   function order(code) {
@@ -316,35 +318,54 @@
     return chart;
   }
 
-  // Watchlist diseases. One running far above last year (off_chart, set by the pipeline) is shown as a large
-  // card under Off the chart; the rest stay in the Rare in the US grid.
+  // Watchlist diseases. Off the chart (top of the page) gets: diseases running far above last year nationally,
+  // states running far above their own last year, and high-consequence diseases with any case this year.
+  // Everything else stays in Rare in the US further down.
   function renderWatch() {
-    const box = $("watch-list"), zero = $("watch-zero"), cards = $("emerging-cards");
+    const box = $("watch-list"), zero = $("watch-zero"), cards = $("emerging-cards"), hcBox = $("hc-list");
     clear(box);
+    clear(hcBox);
     for (const old of cards.querySelectorAll(".tile-off")) old.remove();
     const list = (summary && summary.watchlist) || [];
     const prevYear = summary ? summary.current.year - 1 : "";
-    const tile = (w, big) => {
-      const where = w.states.slice(0, big ? 5 : 2).map((s) => s.name + " " + fmtNum(s.ytd)).join(" · ");
-      const more = w.n_states - Math.min(w.states.length, big ? 5 : 2);
-      const prev = fmtNum(w.prev_ytd) + " by this week of " + prevYear;
+    const since = (n) => fmtNum(n) + " by this week of " + prevYear;
+    const tile = (w, size) => {
+      const big = size === "big", nStates = big ? 5 : 2;
+      const where = w.states.slice(0, nStates).map((s) => s.name + " " + fmtNum(s.ytd)).join(" · ");
+      const more = w.n_states - Math.min(w.states.length, nStates);
+      const weekly = !w.late_weekly;   // mosquito-borne counts arrive weeks late, so recent weeks would mislead
       return el("article", { class: "tile" + (big ? " tile-lead tile-off" : ""),
-        "aria-label": w.name + ": " + fmtNum(w.ytd) + " cases this year, " + fmtNum(w.prev_ytd) + " by this week of " + prevYear },
+        "aria-label": w.name + ": " + fmtNum(w.ytd) + " cases this year, " + since(w.prev_ytd) },
         el("span", { class: "tile-name", text: w.name }),
         el("span", { class: "tile-num", text: fmtNum(w.ytd) }),
         big && w.ratio ? el("span", { class: "tile-ratio", text: w.ratio + "× last year" }) : null,
-        el("span", { class: "tile-vs", text: prev }),
-        el("span", { class: "tile-vs", text: fmtNum(w.last4) + " in the last 4 weeks" }),
-        weeklyBars(w.weekly, big ? "#f2804f" : "#c9c7be", big ? 64 : 36),
+        el("span", { class: "tile-vs", text: since(w.prev_ytd) }),
+        weekly ? el("span", { class: "tile-vs", text: fmtNum(w.last4) + " in the last 4 weeks" }) : null,
+        weekly ? weeklyBars(w.weekly, big ? "#f2804f" : "#c9c7be", big ? 64 : 36) : null,
         where ? el("span", { class: "tile-where", text: where + (more > 0 ? " · +" + more + " more" : "") }) : null);
     };
+    const surgeTile = (w, st) => el("article", { class: "tile tile-off tile-surge",
+        "aria-label": w.name + " in " + st.name + ": " + fmtNum(st.ytd) + " cases this year, " + since(st.prev_ytd) },
+      el("span", { class: "tile-name", text: w.name + " · " + st.name }),
+      el("span", { class: "tile-num", text: fmtNum(st.ytd) }),
+      el("span", { class: "tile-ratio", text: st.ratio ? st.ratio + "× last year" : "none by this week last year" }),
+      el("span", { class: "tile-vs", text: since(st.prev_ytd) }),
+      el("span", { class: "tile-where", text: "US total " + fmtNum(w.ytd) + " · " + since(w.prev_ytd) }));
+
     const off = list.filter((w) => w.ytd && w.off_chart);
-    const rare = list.filter((w) => w.ytd && !w.off_chart);
+    const surging = list.filter((w) => w.ytd && !w.off_chart && (w.state_surges || []).length);
+    const hc = list.filter((w) => w.ytd && w.high_consequence && !w.off_chart);
+    const shown = new Set([...off, ...surging, ...hc].map((w) => w.id));
+    for (const w of off) cards.appendChild(tile(w, "big"));
+    for (const w of surging) for (const st of w.state_surges) cards.appendChild(surgeTile(w, st));
+    if (off.length || surging.length) cards.hidden = false;
+    for (const w of hc) hcBox.appendChild(tile(w, "small"));
+    $("hc").hidden = !hc.length;
+
+    const rare = list.filter((w) => w.ytd && !shown.has(w.id));
     const none = list.filter((w) => !w.ytd);
-    for (const w of off) cards.appendChild(tile(w, true));
-    if (off.length) cards.hidden = false;
-    for (const w of rare) box.appendChild(tile(w, false));
-    if (!rare.length) box.appendChild(el("p", { class: "empty", text: "No rare conditions reported this year." }));
+    for (const w of rare) box.appendChild(tile(w, "small"));
+    if (!rare.length) box.appendChild(el("p", { class: "empty", text: "No other rare conditions reported this year." }));
     zero.textContent = none.length ? "No US cases this year: " + none.map((w) => w.name).join(", ") + "." : "";
     if (summary) $("watch-dek").textContent = "Cases so far in " + summary.current.year + ", compared with the same week of " + prevYear + ".";
   }

@@ -332,9 +332,11 @@
   "_watchlist_comment": "Rare, imported or outbreak-driven conditions with no meaningful baseline. Shown in Off the chart as cases reported so far this year (CDC's cumulative count) against the same point last year. Only the current year's label matters.",
   "off_chart": {
     "min_ratio": 2.0,
-    "min_cases": 50
+    "min_cases": 50,
+    "state_min_cases": 100,
+    "driver_share": 0.5
   },
-  "_off_chart": "A watchlist disease moves from Rare in the US to Off the chart when its count so far this year is at least min_ratio times last year's by the same week, and at least min_cases.",
+  "_off_chart": "A watchlist disease goes to Off the chart when its count so far this year is at least min_ratio times last year's by the same week and at least min_cases. A single state does the same at state_min_cases. high_consequence diseases appear there whenever any case is reported this year. late_weekly marks diseases whose weekly counts arrive weeks late, so the last-4-weeks line is hidden. driver_share: an above-baseline panel names the state behind it when that state has at least this share of the US count.",
   "watchlist": [
     {
       "id": "measles",
@@ -356,7 +358,8 @@
           "Dengue virus infections, Dengue",
           "Dengue virus infections, Severe dengue"
         ]
-      }
+      },
+      "late_weekly": true
     },
     {
       "id": "chikungunya",
@@ -364,7 +367,8 @@
       "group": "travel",
       "labels": {
         "default": "Arboviral diseases, Chikungunya virus disease"
-      }
+      },
+      "late_weekly": true
     },
     {
       "id": "zika",
@@ -372,7 +376,8 @@
       "group": "travel",
       "labels": {
         "default": "Zika virus disease, non-congenital"
-      }
+      },
+      "late_weekly": true
     },
     {
       "id": "oropouche",
@@ -380,7 +385,8 @@
       "group": "travel",
       "labels": {
         "default": "Oropouche, non-congenital"
-      }
+      },
+      "late_weekly": true
     },
     {
       "id": "novel_flu",
@@ -388,7 +394,8 @@
       "group": "zoonotic",
       "labels": {
         "default": "Novel Influenza A virus infections, Total"
-      }
+      },
+      "high_consequence": true
     },
     {
       "id": "hps",
@@ -404,7 +411,8 @@
       "group": "zoonotic",
       "labels": {
         "default": "Arboviral diseases, Eastern equine encephalitis virus disease"
-      }
+      },
+      "late_weekly": true
     },
     {
       "id": "powassan",
@@ -412,7 +420,8 @@
       "group": "zoonotic",
       "labels": {
         "default": "Arboviral diseases, Powassan virus disease"
-      }
+      },
+      "late_weekly": true
     },
     {
       "id": "botulism",
@@ -420,7 +429,8 @@
       "group": "other",
       "labels": {
         "default": "Botulism, Foodborne"
-      }
+      },
+      "high_consequence": true
     },
     {
       "id": "tetanus",
@@ -447,7 +457,8 @@
           "Poliomyelitis, paralytic",
           "Poliovirus infection, nonparalytic"
         ]
-      }
+      },
+      "high_consequence": true
     },
     {
       "id": "cholera",
@@ -463,7 +474,8 @@
       "group": "vhf",
       "labels": {
         "default": "Viral hemorrhagic fevers, Ebola virus"
-      }
+      },
+      "high_consequence": true
     },
     {
       "id": "marburg",
@@ -471,7 +483,8 @@
       "group": "vhf",
       "labels": {
         "default": "Viral hemorrhagic fevers, Marburg virus"
-      }
+      },
+      "high_consequence": true
     },
     {
       "id": "lassa",
@@ -479,7 +492,8 @@
       "group": "vhf",
       "labels": {
         "default": "Viral hemorrhagic fevers, Lassa virus"
-      }
+      },
+      "high_consequence": true
     },
     {
       "id": "cchf",
@@ -487,7 +501,8 @@
       "group": "vhf",
       "labels": {
         "default": "Viral hemorrhagic fevers, Crimean-Congo hemorrhagic fever virus"
-      }
+      },
+      "high_consequence": true
     },
     {
       "id": "yellow_fever",
@@ -495,7 +510,9 @@
       "group": "travel",
       "labels": {
         "default": "Yellow fever"
-      }
+      },
+      "high_consequence": true,
+      "late_weekly": true
     },
     {
       "id": "plague",
@@ -503,7 +520,8 @@
       "group": "zoonotic",
       "labels": {
         "default": "Plague"
-      }
+      },
+      "high_consequence": true
     },
     {
       "id": "anthrax",
@@ -511,7 +529,8 @@
       "group": "zoonotic",
       "labels": {
         "default": "Anthrax"
-      }
+      },
+      "high_consequence": true
     },
     {
       "id": "rabies",
@@ -519,7 +538,8 @@
       "group": "zoonotic",
       "labels": {
         "default": "Rabies, Human"
-      }
+      },
+      "high_consequence": true
     }
   ]
 }
