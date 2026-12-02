@@ -13,7 +13,7 @@
     "location": "Wisconsin",
     "score": 12.5,
     "is_novel": true,
-    "related": 48,
+    "related": 50,
     "score_reasons": [
       "mortality",
       "us",
@@ -264,6 +264,30 @@
     "topic": ""
   },
   {
+    "id": "4855f7acc03a",
+    "title": "'Real-life consequences': Pennsylvania Gov. Shapiro, RFK Jr. spar over measles-associated deaths",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTJ5Ukw2X0ZnT1VaWVdSaklNd2lEWGl2VmR6NncyeDBMYzhMamwwcHBsWURQYmxBT3hYdjN5Y1FjdUtrRjNxMHQ4R2hfd296amhSVTFta2FsUUJ2TjJLYkE3dW9aWTRVYnVNeHRHM01sY195NEY5MXZxUXZhUEU1UnVHM2NmWjN4eXpiYUMteTFaZGpjN3VtTjRTNjBQY19wN21MNNIBqgFBVV95cUxPRTUwYmhwOUcyV2R1b1RTV0Ytek95RkRyYnUwRjBRMDRkTUw2dXdyRnVNWHpJR0Nvd2hZVWl2V0pVRXJWQjNyY3FITXdBb0JMN0twbXRGYW43ZFR3SmZkb3JXQmw0VGNDVTB5eHFXeE1TMl9tVW85WUFiTk9MOGtVVEZCelphTUdhWDY0YVprem81ZG5BcG5DTVlsT1AxeFZYQ2h3RGxCeGU2dw?oc=5",
+    "domain": "abcnews.com",
+    "outlet": "ABC News - Breaking News, Latest News and Videos",
+    "tier": "national",
+    "published_at": "2026-12-01T06:29:24+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Pennsylvania",
+    "score": 7.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 7.5
+  },
+  {
     "id": "9bb17b0d64ad",
     "title": "Webb County has 11 active screwworm cases, USDA says",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUlJtd1BCYmNTdUNDaVNxMGFjLVlCa0tfOXp6dUpKM0FQYXpLVW1qTkVsdmhWRS1POVZtbXpTNDlxd2MwS2tDMjVDbEZFZ2NCUklSNnVNTEVsVV9hQl9obHJyXzBEZW14WUhqd3JWVmtXWUFoajNLUjJrLTh2MGZtdXdFWUU1ZVJ0YnZR0gGfAUFVX3lxTE90LVEwUUljZkFXdkxCbHFSd3dySmhqZWtvZElzOEJ2aVZqV1I0NHFaeFZ3aEptY3kwaDJOVW5XVjgwQWRzVjZNTzhwYktoVTYyRHJheVFCclQtaUQyQlE2X0kzUmJiTnJVcDltTnRMRVE5OWN5Tk9LRHI3cGwxU1NfRDlzckhSQ2R3T2k4OVdxWWtVOF9nWUVPdWd4ek1VYw?oc=5",
@@ -288,30 +312,6 @@
     "topic": ""
   },
   {
-    "id": "f9b62d8da918",
-    "title": "Elon Musk Accuses USAID of Funding COVID-19 Research In Wuhan, Says It 'Killed Millions of People' and Shut Down the World",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVXA3VTl5TV9zclp4emNvMmV0dW1KQ0Jad2RxNkZUSGRsV3ZLcXNRV2U1RnI2bmVpdVdDRkhEMkJKM3B4ZHBrNjBPLUFjVTIzVml5enFybHA3dmJzTDh5aUkyeGxibElKUjVPNXlVeWdHdjdvRHFreFlzTTc1a3NtNTNvMERoenZkR1E3NE1oWUZWd0YzM3c?oc=5",
-    "domain": "yahoo.com",
-    "outlet": "Yahoo",
-    "tier": "local",
-    "published_at": "2026-12-01T22:30:05+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 7.0
-  },
-  {
     "id": "0e83cc0dbcca",
     "title": "Flu cases rise across the US as CDC reports 4.6 million illnesses and 3,400 deaths this season",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOW0zNXctVHk2Qk9TWTB3U3FqOUtPaXhSWGw3SnNqT2xLVGdxTkMtcXJCNW5YbW9iVzl1Si1fZmtvN3hqdFJwZTI4OGwxNmc1UUhCQ25ZSEpQVC1sbW9lYjJUdk44Y3FKQnBBdVh3WEFYZXhXSWUtaDJ1TUFUUjBJTGpHbkQtbzhaQ2ZDejl2d0dwZXBpamhxaTVRWHhzTEE2MnVtQjlDSXFwUFRmTmdqU0hZSQ?oc=5",
@@ -333,52 +333,6 @@
     ],
     "ref": "",
     "topic": "",
-    "base_score": 7.0
-  },
-  {
-    "id": "a7ac96272b4d",
-    "title": "Musk Accuses USAID of Funding COVID-19 Research Linked to Millions of Deaths",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQmhZSEl1Z1FsNGI1UW83Q0NvYlFQMjZCbklPUnNVWURhejZhcTdPYUtnemY4NDVqdmZ3V1VhZTNXV0w0clhFSXowWGJPX19vNnBKYU1aNlRJZ1V1WVZkTENBazZPRjlVMm1MVEZPWDNCR3NJV0RUZUVRYzRmcms2b3FwWVBiRndfbFo4ZUFNblY0eW5UOHB3UFpyRTl4b3VtNTk4QmhpYl9iRTlyR0RJ?oc=5",
-    "domain": "therealmediang.com",
-    "outlet": "Real Broadcasting Network",
-    "tier": "local",
-    "published_at": "2026-12-01T10:35:01+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 7.0
-  },
-  {
-    "id": "b2ea184656e2",
-    "title": "Lawrence: Elon Musk will never shed a tear for those who died after USAID cuts",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOXlPQy13Ny1fUGMwU3JSUVNBY2c0V09GSWxJZHlSemVqdnRNS0JYejNkRkRSWlp1NVNnOEs1WTRqREo4WXNUT1dRNUZBOWg5TVJwVUpENU5lVmJIQzZRelJQX3lJcjJrNTdjUC1zR3hVUXNWa3p5Uk5SQ0t0ZURuWFB2amhydEJlcXRlQ0JQV05LTXNlLXNDZTc3MWxPTXJyb0VQMVQxT1FYUmlCb0w1SmhiWXZ3MktRd05XQy1pYndWSnZpMjFIaVF3?oc=5",
-    "domain": "ms.now",
-    "outlet": "MS NOW",
-    "tier": "local",
-    "published_at": "2026-12-01T04:15:41+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
     "base_score": 7.0
   },
   {
@@ -543,24 +497,23 @@
     "topic": ""
   },
   {
-    "id": "efe362726b16",
-    "title": "Two Rhabdomyolysis-Linked Marathon Deaths In The US: Is Long COVID Driving The Risk?",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQd3VhUFN4T0lhWHVNM0hRQXlydGpKSjhKS1FFdGpHcmFtZUQ3WlBSZkY0ZFZnak1JS1ZsZ1ltdnhGbFg2aVlzR1R4RDVuQzZXV2ZsVG44OEFnLXNHOW56a09tUFpTb0t4WEEtZGEtWUpaYlZqY3NDZUswZkVhaDQzYk9GNUYxMXN0ZTdnOEg0S1Vud2lpdm5CQmJRaVlCMFhVY3FiWDZ0TEREUjVsSU9SXzBKSExNUVlkSkNGbDl4WnlUd1N0Y0pCUXpfRE1YeDlPNHRUVkNhMnBodHVhdGRIZFFR?oc=5",
-    "domain": "healthandme.com",
-    "outlet": "Health and Me",
-    "tier": "local",
-    "published_at": "2026-12-01T16:30:00+00:00",
+    "id": "d36888b675d3",
+    "title": "Funding cuts threaten global progress against HIV and tuberculosis",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0RFa0NFUmQ4Y0ZvbnRqNGJlWWVNNW55em5ja1lLVFFSLTRtYi00RElaZ2xDSWR5cVU3RnJFSE01Ync5d3NUbDB2Z3NySWZEVTVrUUNRTzRyUEpmVWkxR19hU1Rlb3VrLWo3cnZ4Rm5CdFBCekxxOTZySWxEbFJlczdjQlZhdUVUeGN0Qi1qaXBMck5aSmM2TTlPLWNRY3ZHQ2x4b3JvdlAxZUMtdGpia2xvYm0?oc=5",
+    "domain": "news-medical.net",
+    "outlet": "News-Medical",
+    "tier": "trade",
+    "published_at": "2026-12-01T03:14:00+00:00",
     "pathogens": [
-      "COVID-19"
+      "Tuberculosis"
     ],
     "location": "",
     "score": 6.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "mortality",
-      "policy_topic",
-      "us"
+      "policy",
+      "policy_topic"
     ],
     "ref": "",
     "topic": "policy",
@@ -679,50 +632,6 @@
     ],
     "ref": "",
     "topic": "",
-    "base_score": 6.0
-  },
-  {
-    "id": "b60a5d064f9a",
-    "title": "New USAID Documents Spark Debate Over U.S. Funding for Hungarian Media",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3lHZWlmUFJMN1BmMl84ejRyUlBaMlNjamlMNXZFZjAtTXE4X3dCQW1tN0M3czUweS03WjhGVGpYQ2JnMEhhR2x0aGl5WVRPbmcxSUJUc280VHJteU1xb2ZmS0JSa0xxU0MzU2UxYWw3Z0hFaGtrNXVsRHlrci1ZcjhiSTZOeXV1N2xMNml1RnB1aW9UNDFoX0FR?oc=5",
-    "domain": "hungarytoday.hu",
-    "outlet": "Hungary Today",
-    "tier": "local",
-    "published_at": "2026-12-02T14:33:48+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.0
-  },
-  {
-    "id": "434847ff0543",
-    "title": "Jindo County Shingles Vaccinations Suspended... Park Geumrye: \"Health Funding Must Not Be Cut\"",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TZnZNa2xraVNnS0RjWFVMRlljOTliNEE1M0U4TDUtNU5hbG0xYm50b0NuS1NKenVFWkhhSjg2VGdldGhENHVXbEJxNzR2SVVGNjRFR010ZEJFT3IwRGZIZzRwczU?oc=5",
-    "domain": "asiae.co.kr",
-    "outlet": "아시아경제",
-    "tier": "local",
-    "published_at": "2026-12-02T13:15:28+00:00",
-    "pathogens": [],
-    "location": "Jindo County",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
     "base_score": 6.0
   },
   {
@@ -1068,27 +977,6 @@
     "topic": ""
   },
   {
-    "id": "a0d097124d09",
-    "title": "RFK Jr. says NIH cuts are 'painful,' won't commit to backing CDC director's vaccine guidance",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOGV1dmNyZTNOeHRHem0wSkFMSk5YQmg0Y09EODR4UEFLVkI0T2otRGNaTVpzNzUtNWdwbU95N2E1QWFidUFIQ3RHR0tnWi1rYzVGTDVlX1d2aFc1el9TNW5UVzNWWG9DZXRWU1JrUnJOYVM3RTB2dUhBY2NmcTJEbnU5NWxQXzNZRmxKSjlxN3rSAZYBQVVfeXFMTTZCeWhoRkR3QVVYOTd5THBjTFAtRUg4eVpURzNxeHhubGcydTd6bUdvYkFNS0t5QnB2X1RoUUk2eEVKTWRUN0ZRb2RnU2lLV0tZN0FUandWQ1kyRzZEc1daTXNhOFlhbHdrTGxHX0JtcXk2T010NDY4Nm9LUnlmbmhYM0dBYi16bnNRUkZvcVE3RHZLYjNR?oc=5",
-    "domain": "abcnews.com",
-    "outlet": "ABC News - Breaking News, Latest News and Videos",
-    "tier": "national",
-    "published_at": "2026-12-01T03:42:20+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.5
-  },
-  {
     "id": "217b4d6a42c6",
     "title": "Measles case confirmed in Winona County",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CcVRfVndsYU80Z3RubVhwbkZFR2VIM1paQnhrTXl6cEFrSm0wT2w0c05tSEltSGRhQUl4NVYybkgtSi14R3JtTXJwSUlpWlBWMUgtVUsxUmFJalFBY1pMcFlBa0lVVm1wbjktYzhTY092bnRXUEdrMdIBjAFBVV95cUxNOWZEQlJHNEZ6R2dnajRHV1FBVGUxTC13MThvZmNmeV9tRlZzN0JURXBkQXNlYThKM1JMRG9LNUI0TldZcWl5UVNiMnMzOWJLUFdFaXJ0M0JrVjVRNDRZQUF3YlVwc2pjcE1keEJ0WmlfZjg3aENSMFo0bDRreFRrNVljdXhxajdhQTRWQw?oc=5",
@@ -1247,25 +1135,26 @@
     "topic": "policy"
   },
   {
-    "id": "1ad4522e42ac",
-    "title": "Elon Musk Insists 'Zero' Died From USAID Cuts Despite Studies",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81eFFfMTl2T0w2RTh6QjlxbG5SSGN3TGhKemhTUFdoT2pabldHekRYZEM4aTB5TXNVcEVoMDUwVEh6ZEwxQ0tsWVdCUVI4bTdLaEFvR2g3TWRKYnNMZHQ5X1hNWHNmdHowWDdOUDhFVkh5VElhVERxLUlLcUZMdw?oc=5",
-    "domain": "okmagazine.com",
-    "outlet": "OK Magazine",
+    "id": "4e537ebb8839",
+    "title": "India sends 29 tonne consignment of anti-rabies vaccine, rabies immunoglobulin to Venezuela",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcUxJS0JCV0djVk9hUEpMRzdfMnN1Q1V4bWZuVHVmMFBna01XZTVUamg1emNOVDk3RE8zeVRQRGE4X18xVmpSa2duVGhkVTc4Y1J3YzBCcFYyc2REck55ZUVyNmVTQW9hdE9pbWlzcTJvUUppTTI5VFZlcGxPcWZPV2wzOFhxSW1OR2VJZVllYi1SUUR5ZGJXRDNCTWh6UzExdExsa2hTcTZsTXBTV1NZbHVMdVlQX1B3aXpZQTJOdWNrUTdpb3ZOc2RHcDhvQWc?oc=5",
+    "domain": "inshorts.com",
+    "outlet": "Inshorts",
     "tier": "local",
-    "published_at": "2026-12-01T20:58:45+00:00",
-    "pathogens": [],
-    "location": "",
+    "published_at": "2026-12-01T16:09:59+00:00",
+    "pathogens": [
+      "Rabies"
+    ],
+    "location": "Venezuela",
     "score": 5.0,
-    "is_novel": false,
-    "related": 0,
+    "is_novel": true,
+    "related": 4,
     "score_reasons": [
-      "mortality",
-      "policy_topic"
+      "novel"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 5.0
+    "base_score": 4.0,
+    "topic": "policy"
   },
   {
     "id": "f0952b7aec39",
@@ -1314,38 +1203,16 @@
     "base_score": 5.5
   },
   {
-    "id": "4e537ebb8839",
-    "title": "India sends 29 tonne consignment of anti-rabies vaccine, rabies immunoglobulin to Venezuela",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcUxJS0JCV0djVk9hUEpMRzdfMnN1Q1V4bWZuVHVmMFBna01XZTVUamg1emNOVDk3RE8zeVRQRGE4X18xVmpSa2duVGhkVTc4Y1J3YzBCcFYyc2REck55ZUVyNmVTQW9hdE9pbWlzcTJvUUppTTI5VFZlcGxPcWZPV2wzOFhxSW1OR2VJZVllYi1SUUR5ZGJXRDNCTWh6UzExdExsa2hTcTZsTXBTV1NZbHVMdVlQX1B3aXpZQTJOdWNrUTdpb3ZOc2RHcDhvQWc?oc=5",
-    "domain": "inshorts.com",
-    "outlet": "Inshorts",
-    "tier": "local",
-    "published_at": "2026-12-01T16:09:59+00:00",
-    "pathogens": [
-      "Rabies"
-    ],
-    "location": "Venezuela",
-    "score": 4.75,
-    "is_novel": true,
-    "related": 3,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 4.0,
-    "topic": "policy"
-  },
-  {
-    "id": "ae5f3b53e233",
-    "title": "USAID media funding claim, Schumer rumors — and more",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oUWJhUFVxY2VmblFRcDBZM0xocUJhWlNmWkVtaHI3WWhOUGdVRVc3clZEaWNqSm5aeTR5TnRWREpCRWxhVXFKVU4wTTlGeGZt?oc=5",
-    "domain": "snopes.com",
-    "outlet": "Snopes.com",
-    "tier": "local",
-    "published_at": "2026-12-02T16:29:54+00:00",
+    "id": "a0d097124d09",
+    "title": "RFK Jr. says NIH cuts are 'painful,' won't commit to backing CDC director's vaccine guidance",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOGV1dmNyZTNOeHRHem0wSkFMSk5YQmg0Y09EODR4UEFLVkI0T2otRGNaTVpzNzUtNWdwbU95N2E1QWFidUFIQ3RHR0tnWi1rYzVGTDVlX1d2aFc1el9TNW5UVzNWWG9DZXRWU1JrUnJOYVM3RTB2dUhBY2NmcTJEbnU5NWxQXzNZRmxKSjlxN3rSAZYBQVVfeXFMTTZCeWhoRkR3QVVYOTd5THBjTFAtRUg4eVpURzNxeHhubGcydTd6bUdvYkFNS0t5QnB2X1RoUUk2eEVKTWRUN0ZRb2RnU2lLV0tZN0FUandWQ1kyRzZEc1daTXNhOFlhbHdrTGxHX0JtcXk2T010NDY4Nm9LUnlmbmhYM0dBYi16bnNRUkZvcVE3RHZLYjNR?oc=5",
+    "domain": "abcnews.com",
+    "outlet": "ABC News - Breaking News, Latest News and Videos",
+    "tier": "national",
+    "published_at": "2026-12-01T03:42:20+00:00",
     "pathogens": [],
     "location": "",
-    "score": 4.5,
+    "score": 5.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
@@ -1354,7 +1221,7 @@
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 4.5
+    "base_score": 5.5
   },
   {
     "id": "ec3707d251d3",
@@ -1377,5 +1244,113 @@
     "ref": "",
     "base_score": 4.5,
     "topic": ""
+  },
+  {
+    "id": "2e26940a7371",
+    "title": "Access to tuberculosis treatment remains a priority for people with HIV",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OUjVGWHQ4MTRPZlJrcTUtdEJhYTZmU3J5Wm9lTDdrZlEyOXRCT1ptVjVXM0RKZnFUOG4tdU80V3phRVJ4ZFRQeVNwQlU2VTRFZ3VQZ2luZGdiRVFR?oc=5",
+    "domain": "eurekalert.org",
+    "outlet": "EurekAlert!",
+    "tier": "local",
+    "published_at": "2026-12-01T01:44:01+00:00",
+    "pathogens": [
+      "Tuberculosis"
+    ],
+    "location": "",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.0
+  },
+  {
+    "id": "c488c28be48d",
+    "title": "FDA: 3 young women may have died from COVID-19 vaccines",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYUduUXNyNENiaF81Q3hnUnpMRXFJZUFyX0xfWkVxa0E1d0lWQ3NuOUt5cFlsbWdrUU9Nem5MbDA3cGxiRWxCZk8wVUtMNi1tNXhFeFZEUWNqNk1sY29uaXFETnZCSUdwZW9FSmRIR0Rzc1pJNmNDY19ZZ1dfT3FwOFJFNDVmMTMyNXkxLVVn?oc=5",
+    "domain": "signalscv.com",
+    "outlet": "Santa Clarita Valley Signal",
+    "tier": "local",
+    "published_at": "2026-11-30T22:13:38+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
+    "id": "651664886eb5",
+    "title": "Nonmedical school vaccine exemptions and the risk of measles outbreaks: Here we go again",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMFlZWld2bG1uT3ZMREZGSzFTNjFWYnh5WUdVWTQxYnpEVG5FQnZHWmhKYlZ4SFU2bW9UMTNfamItVzNsUk1ld1BhQUhrUTlKMjNjMk9yYmhrQ0pTeXFFVUg1a0JqYzJhcFg2V0lWODdOVEdVOXpYQW1TNUNDWVRjQnhkdWQ0VEZnS0s1QXlETFNtYy1TaXNycUtJNGphajNrUWdGRnNDSzc5WkpBOTlVa2F1a3h6aG5mTVNnZWVB?oc=5",
+    "domain": "sciencebasedmedicine.org",
+    "outlet": "Science-Based Medicine",
+    "tier": "local",
+    "published_at": "2026-11-30T20:09:48+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
+  },
+  {
+    "id": "308b8413843a",
+    "title": "Idaho's falling vaccination rate raises measles concerns",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeGRsT09WUXB2NFo1ZDRkWmxOUXFBSmVULXhUb1d5cEdqRndhdGdSYVVJdktveVNsblRvWXVPcF9kLV9ta09ISmtuYXU2V3pXZ2IyNXJOMlppMmJXTG0xZWlySU9JbnY2NmV2d1FmOFdQRTlLc3dnczdZenZIT045RFhJUTVzbGJ5MzBqLU9xb05MeEE5UTJGOHVGMVlCSmVjVnlmX2tDTDUyQVZLa0NlWGNoem9XWGNHdTV6RlZnc19QQ2NONFFkT2hXUjFrVEE0NlRjaXRjZWxVVWdEbWs5c2M3TFM?oc=5",
+    "domain": "idahostatejournal.com",
+    "outlet": "Idaho State Journal",
+    "tier": "local",
+    "published_at": "2026-11-30T20:00:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Idaho",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 2.5
+  },
+  {
+    "id": "844d12189c35",
+    "title": "Last year's 'super flu' was not deadlier in ICU patients, data show",
+    "url": "https://www.cidrap.umn.edu/influenza-variants/last-years-super-flu-was-not-deadlier-icu-patients-data-show",
+    "domain": "cidrap.umn.edu",
+    "outlet": "cidrap.umn.edu",
+    "tier": "trade",
+    "published_at": "2026-12-02T13:01:00+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.0
   }
 ]
