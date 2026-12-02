@@ -228,7 +228,7 @@
     return chart;
   }
 
-  // Watchlist diseases. Off the chart (in Weekly baseline) gets: diseases running far above last year nationally,
+  // Watchlist diseases. In focus (under the headline) gets: diseases running far above last year nationally,
   // states running far above their own last year, and high-consequence diseases with any case this year.
   // Everything else stays in Rare in the US further down.
   function renderWatch() {
