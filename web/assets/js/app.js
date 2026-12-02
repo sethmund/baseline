@@ -335,13 +335,14 @@
 
   // ---- news (data/news.json, ranked by the news pipeline) -------------------------
   const TIER_LABEL = { agency: "Official", trade: "Specialty", wire: "Wire", national: "National", local: "Local" };
-  const TIER_GROUP = { agency: "official", trade: "trade", wire: "news", national: "news", local: "news" };
+  const TIER_GROUP = { agency: "official", trade: "news", wire: "news", national: "news", local: "news" };
+  const inKind = (s, kind) => kind === "all" || (kind === "policy" ? s.topic === "policy" : TIER_GROUP[s.tier] === kind);
   const NEWS_SHOWN = 12;
 
   function renderNews(data, kind) {
     const box = $("news-list");
     clear(box);
-    const items = (Array.isArray(data) ? data : []).filter((s) => kind === "all" || TIER_GROUP[s.tier] === kind)
+    const items = (Array.isArray(data) ? data : []).filter((s) => inKind(s, kind))
       .slice(0, NEWS_SHOWN);
     if (!items.length) { box.appendChild(empty("No news right now.")); return; }
     for (const s of items) {

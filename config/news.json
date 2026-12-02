@@ -75,7 +75,10 @@
       "politico.com",
       "pbs.org",
       "washingtonpost.com",
-      "usatoday.com"
+      "usatoday.com",
+      "axios.com",
+      "the-independent.com",
+      "independent.co.uk"
     ]
   },
   "require_match_domains": [
@@ -461,5 +464,20 @@
     "who.int",
     "ecdc.europa.eu"
   ],
-  "_feed_only_domains": "Agencies with their own feeds above. Search results from these sites are mostly evergreen topic and update pages, so only their feeds are used."
+  "_feed_only_domains": "Agencies with their own feeds above. Search results from these sites are mostly evergreen topic and update pages, so only their feeds are used.",
+  "policy": {
+    "_comment": "Vaccines, policy and clinical stories. A headline matching 'pattern' is tagged policy when it also names a pathogen, or its headline or summary matches 'anchors'. Policy stories skip the outbreak filters, cluster only with other policy stories, aren't penalized as research coverage, and get up to 'slots' places in the list. 'queries' are extra Google News searches (last 2 days) that surface them.",
+    "pattern": "\\bvaccin|\\bimmuni[sz]|\\bexemptions?\\b|\\bmandat|\\bacip\\b|\\bfunding\\b|\\bbudgets?\\b|\\bcuts?\\b|\\blayoffs?\\b|\\blegislat|\\bbills?\\b|\\blaws?\\b|\\bsenators?\\b|\\blawmakers?\\b|\\bgovernor\\b|\\bpolic(?:y|ies)\\b|\\bforecast|\\bfda\\b|\\bapprov|\\bclinical trials?\\b|\\bphase (?:1|2|3|i|ii|iii)\\b|\\btreatments?\\b|\\bantivirals?\\b|\\bantibiotics?\\b|\\bmonoclonal|\\bencephalitis\\b|\\blong covid\\b|\\bguidance\\b|\\brecommend|\\bdoge\\b|\\busaid\\b|\\bpepfar\\b|\\bgavi\\b|\\bnih\\b|\\bhhs\\b|\\brfk\\b",
+    "anchors": "\\bvaccin|\\bimmuni[sz]|\\bcdc\\b|\\bacip\\b|\\busaid\\b|\\bpepfar\\b|\\bgavi\\b|\\binfectious\\b|\\boutbreaks?\\b|\\bepidemics?\\b|\\bpandemics?\\b|global health",
+    "boost": 1.5,
+    "slots": 15,
+    "queries": [
+      "(vaccine OR vaccines OR vaccination OR immunization) (exemption OR exemptions OR mandate OR bill OR law OR policy OR funding OR ACIP OR lawmakers OR senator)",
+      "(ACIP OR \"vaccine schedule\" OR \"vaccine advisory\" OR \"anti-vaccine\" OR \"vaccination rates\" OR \"vaccine hesitancy\")",
+      "(USAID OR PEPFAR OR Gavi OR \"global health\") (funding OR cuts OR DOGE OR budget OR aid)",
+      "(CDC OR \"public health\") (funding OR cuts OR layoffs OR budget OR grant OR \"forecasting center\") (infectious OR flu OR outbreak OR disease)",
+      "(FDA OR \"clinical trial\" OR \"phase 3\") (vaccine OR antiviral OR antibiotic OR monoclonal)",
+      "(encephalitis OR \"long COVID\" OR complications) (measles OR flu OR COVID OR dengue)"
+    ]
+  }
 }
