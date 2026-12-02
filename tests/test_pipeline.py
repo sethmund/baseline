@@ -527,3 +527,14 @@ def test_same_policy_story_from_two_outlets_kept_once(tmp_path):
            mk("Gavi to restore malaria vaccine funding for African countries", "reuters.com", 2)]
     out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW)
     assert [i["domain"] for i in out] == ["reuters.com"] and out[0]["related"] == 1
+
+
+def test_usaid_politics_needs_an_established_outlet(tmp_path):
+    U = dt.timezone.utc
+    mk = lambda t, d, h: {"title": t, "link": f"https://www.{d}/{h}", "domain": d, "outlet": d, "text": "",
+                          "published": dt.datetime(2026, 11, 28, h, tzinfo=U), "feed": "t3_policy_2", "tier_hint": 3}
+    raw = [mk("New USAID Documents Spark Debate Over U.S. Funding for Hungarian Media", "hungarytoday.hu", 1),
+           mk("Elon Musk Accuses USAID of Funding COVID-19 Research In Wuhan", "yahoo.com", 2),
+           mk("Elon Musk, State Department workers to be deposed over DOGE dismantling USAID", "axios.com", 3)]
+    out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW)
+    assert [i["domain"] for i in out] == ["axios.com"]
