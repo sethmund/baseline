@@ -78,6 +78,22 @@
     </div>
   </section>
 
+  <section id="news" aria-labelledby="news-title">
+    <div class="section-head">
+      <div>
+        <div class="kicker">News</div>
+        <h2 id="news-title">Daily news</h2>
+      </div>
+      <div class="filters" role="group" aria-label="Filter news" id="news-filters">
+        <button type="button" data-kind="all" aria-pressed="true">All</button>
+        <button type="button" data-kind="official" aria-pressed="false">Official</button>
+        <button type="button" data-kind="policy" aria-pressed="false">Vaccines &amp; policy</button>
+        <button type="button" data-kind="news" aria-pressed="false">News</button>
+      </div>
+    </div>
+    <div class="grid3" id="news-list"></div>
+  </section>
+
   <section id="baseline" aria-labelledby="baseline-title">
     <h2 class="visually-hidden" id="baseline-title">Baseline</h2>
     <div class="controls">
@@ -113,22 +129,6 @@
     <div class="subscribe-actions" id="subscribe-actions">
       <a class="follow-link" href="https://bsky.app/profile/endemicity.org" rel="noopener noreferrer" target="_blank">Follow on Bluesky</a>
     </div>
-  </section>
-
-  <section id="news" aria-labelledby="news-title">
-    <div class="section-head">
-      <div>
-        <div class="kicker">News</div>
-        <h2 id="news-title">New reports</h2>
-      </div>
-      <div class="filters" role="group" aria-label="Filter news" id="news-filters">
-        <button type="button" data-kind="all" aria-pressed="true">All</button>
-        <button type="button" data-kind="official" aria-pressed="false">Official</button>
-        <button type="button" data-kind="policy" aria-pressed="false">Vaccines &amp; policy</button>
-        <button type="button" data-kind="news" aria-pressed="false">News</button>
-      </div>
-    </div>
-    <div class="grid3" id="news-list"></div>
   </section>
 
   <section id="papers" aria-labelledby="papers-title">
