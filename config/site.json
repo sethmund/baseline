@@ -40,8 +40,8 @@
     "_comment": "Paste your newsletter provider's embed form URL here (e.g. Buttondown). Empty hides the email form and shows RSS only."
   },
   "analytics": {
-    "provider": "",
-    "goatcounter_code": "",
+    "provider": "goatcounter",
+    "goatcounter_code": "endemicity",
     "cloudflare_token": "",
     "_comment": "provider: '' (off), 'goatcounter', or 'cloudflare'. Only loaded in production builds."
   },
