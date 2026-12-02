@@ -408,20 +408,6 @@ def test_news_drops_journal_articles(tmp_path):
     assert news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW) == []
 
 
-def test_emerging_trend(tmp_path):
-    (tmp_path / "ev.csv").write_text("date,cum_cases,cum_deaths,source_url\n"
-                                     "2026-10-03,5,0,\n2026-10-10,10,1,\n2026-10-17,20,1,\n"
-                                     "2026-10-24,40,2,\n2026-10-31,80,3,\n")
-    cfg = {"events": [{"id": "ev", "pathogen": "X", "place": "Y", "declared": "2026-10-01", "active": True},
-                      {"id": "../etc", "pathogen": "bad"}]}
-    out = content.build_emerging(cfg, tmp_path, dt.date(2026, 11, 1))
-    assert len(out["active"]) == 1
-    ev = out["active"][0]
-    assert ev["status"] == "growing" and ev["cases"] == 80 and ev["day"] == 31
-
-
-# --- site ---------------------------------------------------------------------------
-
 def test_sample_site_build_is_locked_down(tmp_path, monkeypatch):
     monkeypatch.setattr(sample, "SAMPLE", tmp_path / "sample")
     sample.run()

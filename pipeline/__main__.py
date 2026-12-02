@@ -4,7 +4,7 @@
   news       fetch, dedupe and rank infectious disease news (the News section)
   resp       forecast hub ensembles, CFA Rt, NWSS wastewater (Forecasts page)
   flu        state flu forecast model (Forecasts page; about 2 minutes)
-  content    rebuild note, papers and emerging events from content/
+  content    rebuild note and papers from content/
   site       build site/ for local preview      (--prod for the real domain)
   sample     build synthetic data in data/sample/ for layout work
   all        baseline + resp + flu + news + content + site

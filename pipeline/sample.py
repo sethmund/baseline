@@ -84,7 +84,7 @@ Run `make data` to pull real CDC NNDSS data, then `make site` to rebuild.
 
 
 def sample_content(folder):
-    (folder / "emerging").mkdir(parents=True, exist_ok=True)
+    folder.mkdir(parents=True, exist_ok=True)
     (folder / "note.md").write_text(NOTE.format(date=dt.date.today().isoformat()), encoding="utf-8")
     blocks = [f"https://example.org/paper-{i}\ntitle: Sample paper title {i + 1}\njournal: {j}\n"
               f"added: {(dt.date.today() - dt.timedelta(days=3 * i)).isoformat()}\nwhy: Sample: why it matters.\n"
@@ -93,25 +93,6 @@ def sample_content(folder):
                                      "Clinical Infectious Diseases", "Eurosurveillance",
                                      "Journal of Infectious Diseases", "MMWR", "medRxiv"))]
     (folder / "papers.md").write_text("\n".join(blocks), encoding="utf-8")
-    today = dt.date.today()
-    events = [("sample-growing", "Sample pathogen A", "Country A", "international", [3, 5, 9, 14, 22, 31, 45, 60]),
-              ("sample-slowing", "Sample pathogen B", "Region B", "international", [20, 35, 40, 38, 30, 21, 14, 9]),
-              ("sample-holding", "Sample pathogen C", "State C", "united states", [4, 5, 4, 6, 5, 5, 6, 5])]
-    cfg = {"growth_threshold": 0.2, "events": []}
-    for eid, pathogen, place, scope, weekly in events:
-        start = today - dt.timedelta(weeks=len(weekly))
-        cfg["events"].append({"id": eid, "pathogen": pathogen, "place": place, "scope": scope,
-                              "declared": start.isoformat(), "active": True,
-                              "what_it_means": "Sample text about what this means for the US.",
-                              "source_name": "Sample source", "source_url": "https://example.org/"})
-        cum, lines = 0, ["date,cum_cases,cum_deaths,source_url"]
-        for i, n in enumerate(weekly):
-            cum += n
-            lines.append(f"{(start + dt.timedelta(weeks=i + 1)).isoformat()},{cum},{cum // 10},https://example.org/")
-        (folder / "emerging" / f"{eid}.csv").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    cfg["events"].append({"id": "sample-ended", "pathogen": "Sample pathogen D", "place": "Country D",
-                          "active": False, "ended": (today - dt.timedelta(days=20)).isoformat()})
-    write_json(folder / "emerging" / "events.json", cfg)
 
 
 def sample_news(out_dir):
