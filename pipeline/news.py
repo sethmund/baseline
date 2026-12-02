@@ -244,7 +244,7 @@ def score_item(item: dict, cfg: dict, compiled: dict) -> tuple[float, list[str]]
             score += s["weight"]
             hits.append(s["name"])
     policy = item.get("topic") == "policy"
-    if policy:
+    if policy and item["tier"] != "local":
         score += cfg.get("policy", {}).get("boost", 0.0)
         hits.append("policy_topic")
     for s in compiled["penalties"]:
@@ -321,13 +321,28 @@ def rank(items: list[dict], repeat_penalty: float) -> list[dict]:
     return out
 
 
-STOP = {"the", "a", "an", "of", "to", "for", "in", "on", "and", "as", "with", "over", "at", "by", "from", "is", "after"}
+STOP = {"the", "a", "an", "of", "to", "for", "in", "on", "and", "as", "with", "over", "at", "by", "from", "is", "after",
+        "it", "its", "says", "said", "say", "new", "be", "are", "was", "were", "will", "has", "have", "that", "this", "s"}
 
 
-def same_story(a: str, b: str, threshold: float = 0.5) -> bool:
-    """Two headlines share at least half their content words."""
-    wa, wb = ({w for w in re.findall(r"[a-z0-9]+", s.lower()) if w not in STOP} for s in (a, b))
-    return bool(wa and wb) and len(wa & wb) / len(wa | wb) >= threshold
+def same_story(a: str, b: str) -> bool:
+    """Two headlines tell the same story: half their content words in common, or the shorter one
+    (five words or more) mostly contained in the longer, as when one outlet adds a quote to the headline."""
+    stem = lambda w: w[:-1][:5] if w.endswith("s") and len(w) > 3 else w[:5]   # vaccine/vaccination, case/cases
+    wa, wb = ({stem(w) for w in re.findall(r"[a-z0-9]+", s.lower()) if w not in STOP} for s in (a, b))
+    if not (wa and wb):
+        return False
+    shared = len(wa & wb)
+    return shared / len(wa | wb) >= 0.5 or (min(len(wa), len(wb)) >= 5 and shared / min(len(wa), len(wb)) >= 0.7)
+
+
+CC_OK = {"us", "tv", "fm", "io"}   # two-letter endings US outlets use
+
+
+def foreign_outlet(domain: str, outlet: str) -> bool:
+    """A country-code domain (asiae.co.kr) or a non-Latin outlet name."""
+    tld = domain.rsplit(".", 1)[-1].lower()
+    return (len(tld) == 2 and tld not in CC_OK) or bool(re.search(r"[^\x00-\u024f]", outlet or ""))
 
 
 def reserve(ranked: list[dict], n: int, slots: int) -> list[dict]:
@@ -358,13 +373,41 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     pol = cfg.get("policy", {})
     policy_rx = re.compile(pol["pattern"], re.I) if pol.get("pattern") else None
     anchor_rx = re.compile(pol["anchors"], re.I) if pol.get("anchors") else None
+    outlet_rx = re.compile(pol["outlet_anchors"], re.I) if pol.get("outlet_anchors") else None
+
+    def policy_topic(title: str, hay: str, pathogens: list, tier: str) -> bool:
+        if not (policy_rx and policy_rx.search(title)):
+            return False
+        if pathogens or (anchor_rx and anchor_rx.search(hay)):
+            return True
+        # agency names and USAID on their own pull in politics; trust them only from established outlets
+        return tier != "local" and bool(outlet_rx and outlet_rx.search(hay))
     window = now - dt.timedelta(days=cfg["window_days"])
     kept = {i["id"]: i for i in st["items"]
             if i["published_at"] >= window.isoformat() and registered_domain(i["domain"]) not in paper_domains}
-    for i in kept.values():   # items carried over from runs before the policy topic existed
-        if "topic" not in i:
-            i["topic"] = "policy" if (policy_rx and policy_rx.search(i["title"]) and
-                                      (i["pathogens"] or (anchor_rx and anchor_rx.search(i["title"])))) else ""
+    for k in list(kept):   # re-check carried-over items against the current rules
+        i = kept[k]
+        if i["location"].endswith(" County") and foreign_outlet(i["domain"], i["outlet"]):
+            del kept[k]
+            continue
+        was = i.get("topic") == "policy"
+        i["topic"] = "policy" if policy_topic(i["title"], i["title"], i["pathogens"], i["tier"]) else ""
+        if was and not i["topic"] and not i["pathogens"]:   # only got in as policy
+            del kept[k]
+        elif i["topic"] and i["tier"] == "local" and any(   # weak local policy stories from before these penalties
+                s["name"] in ("question_headline", "political_claim") and s["rx"].search(i["title"])
+                for s in compiled["penalties"]):
+            del kept[k]
+    # stored policy stories from earlier runs may repeat each other; keep the best source of each
+    best = []
+    for i in sorted((i for i in kept.values() if i["topic"] == "policy"),
+                    key=lambda i: (-cfg["tier_rank"].get(i["tier"], 1), -i.get("base_score", i["score"]))):
+        twin = next((b for b in best if same_story(b["title"], i["title"])), None)
+        if twin:
+            twin["related"] += i["related"] + 1
+            del kept[i["id"]]
+        else:
+            best.append(i)
     seen_titles = {title_key_of(i["title"]) for i in kept.values()}
 
     # oldest first, so the first report of a story claims it; a bigger number or a more authoritative source can replace it
@@ -392,8 +435,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         tier = tier_of(domain, cfg)
         epi_hit = bool(find_pathogens(hay, epi))
         # vaccines, policy and clinical: their own section, so they skip the outbreak filters below
-        is_policy = bool(policy_rx and policy_rx.search(r["title"]) and
-                         (pathogens or (anchor_rx and anchor_rx.search(hay))))
+        is_policy = policy_topic(r["title"], hay, pathogens, tier)
         needs_pathogen = tier in ("wire", "national", "local") or domain in cfg["require_match_domains"]
         if needs_pathogen and not pathogens and not is_policy:
             continue
@@ -406,6 +448,9 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if tier == "local" and not epi_hit and not is_policy:
             continue
         location = find_location(r["title"], countries)
+        # a county with no state or country named: only a US outlet makes it a US county; otherwise we can't place it
+        if location.endswith(" County") and foreign_outlet(domain, r.get("outlet", "")):
+            continue
         number = headline_number(r["title"])
         deaths, national = death_count(r["title"])
         if is_policy:   # a policy story never counts as an outbreak's death update
@@ -419,6 +464,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
                 "related": 0, "score_reasons": [], "ref": ov.get("ref", ""),
                 "topic": "policy" if is_policy else ""}
         score, hits = score_item({**item, "text": r.get("text", "")}, cfg, compiled)
+        if is_policy and tier == "local" and {"question_headline", "political_claim"} & set(hits):
+            continue   # small outlets' takes on policy fights: leave those out
         if is_us(location, r["title"]):     # the site is about the US, so US stories get a lift
             score += cfg.get("us_boost", 0.0)
             hits.append("us")
@@ -482,7 +529,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
                 item["base_score"] = item["score"]
                 item["score_reasons"].append("novel")
         if is_policy:
-            twin = next((k for k in kept.values() if k.get("topic") == "policy" and k["published_at"] >= cluster_cut
+            twin = next((k for k in kept.values() if k.get("topic") == "policy"   # policy stories echo for days
                          and same_story(k["title"], item["title"])), None)
             if twin:
                 if cfg["tier_rank"][tier] <= cfg["tier_rank"].get(twin["tier"], 1):

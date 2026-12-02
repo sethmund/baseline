@@ -328,6 +328,16 @@
       "name": "clickbait",
       "weight": -5.0,
       "pattern": "^(?:were|have|did|are|is|should|could|can|do|does|will) you\\b|\\b(?:these|the) (?:\\d+|two|three|four|five|six|seven|eight|nine|ten|\\w+est) (?:places|things|ways|signs|symptoms|spots|locations|states|foods)\\b|\\bhere'?s (?:what|where|how|why|who)\\b|\\byou (?:need|should|must) (?:to )?know\\b|\\bwhat we know\\b|\\beverything (?:to|you) (?:need to )?know\\b|\\bwhat it means for you\\b|\\byou won'?t believe\\b|\\b(?:could|might) you\\b|\\bcheck (?:if|whether) you\\b"
+    },
+    {
+      "name": "question_headline",
+      "weight": -2.0,
+      "pattern": "\\?\\s*$"
+    },
+    {
+      "name": "political_claim",
+      "weight": -2.5,
+      "pattern": "\\baccus(?:es|ed|ing)\\b|\\binsists?\\b|\\brumou?rs?\\b|\\bclaims? (?:that|it|usaid|vaccines?)\\b|\\bconspiracy\\b"
     }
   ],
   "press_wire_domains": [
@@ -466,18 +476,19 @@
   ],
   "_feed_only_domains": "Agencies with their own feeds above. Search results from these sites are mostly evergreen topic and update pages, so only their feeds are used.",
   "policy": {
-    "_comment": "Vaccines, policy and clinical stories. A headline matching 'pattern' is tagged policy when it also names a pathogen, or its headline or summary matches 'anchors'. Policy stories skip the outbreak filters, cluster only with other policy stories, aren't penalized as research coverage, and get up to 'slots' places in the list. 'queries' are extra Google News searches (last 2 days) that surface them.",
+    "_comment": "Vaccines, policy and clinical stories. A headline matching 'pattern' is tagged policy when it also names a pathogen, or its headline or summary matches 'anchors', or (from official, specialty, wire or national outlets only) 'outlet_anchors'. Policy stories skip the outbreak filters, group with each other by headline overlap, aren't penalized as research coverage, and keep up to 'slots' places. 'boost' doesn't apply to local outlets. 'queries' are extra Google News searches (last 2 days).",
     "pattern": "\\bvaccin|\\bimmuni[sz]|\\bexemptions?\\b|\\bmandat|\\bacip\\b|\\bfunding\\b|\\bbudgets?\\b|\\bcuts?\\b|\\blayoffs?\\b|\\blegislat|\\bbills?\\b|\\blaws?\\b|\\bsenators?\\b|\\blawmakers?\\b|\\bgovernor\\b|\\bpolic(?:y|ies)\\b|\\bforecast|\\bfda\\b|\\bapprov|\\bclinical trials?\\b|\\bphase (?:1|2|3|i|ii|iii)\\b|\\btreatments?\\b|\\bantivirals?\\b|\\bantibiotics?\\b|\\bmonoclonal|\\bencephalitis\\b|\\blong covid\\b|\\bguidance\\b|\\brecommend|\\bdoge\\b|\\busaid\\b|\\bpepfar\\b|\\bgavi\\b|\\bnih\\b|\\bhhs\\b|\\brfk\\b",
-    "anchors": "\\bvaccin|\\bimmuni[sz]|\\bcdc\\b|\\bacip\\b|\\busaid\\b|\\bpepfar\\b|\\bgavi\\b|\\binfectious\\b|\\boutbreaks?\\b|\\bepidemics?\\b|\\bpandemics?\\b|global health",
+    "anchors": "\\bvaccin|\\bimmuni[sz]|\\bacip\\b|\\bpepfar\\b|\\bgavi\\b|\\binfectious\\b|\\boutbreaks?\\b|\\bepidemics?\\b|\\bpandemics?\\b",
     "boost": 1.5,
     "slots": 15,
     "queries": [
       "(vaccine OR vaccines OR vaccination OR immunization) (exemption OR exemptions OR mandate OR bill OR law OR policy OR funding OR ACIP OR lawmakers OR senator)",
       "(ACIP OR \"vaccine schedule\" OR \"vaccine advisory\" OR \"anti-vaccine\" OR \"vaccination rates\" OR \"vaccine hesitancy\")",
-      "(USAID OR PEPFAR OR Gavi OR \"global health\") (funding OR cuts OR DOGE OR budget OR aid)",
+      "(USAID OR PEPFAR OR Gavi OR \"global health\") (funding OR cuts OR budget OR aid) (HIV OR malaria OR vaccine OR tuberculosis OR health)",
       "(CDC OR \"public health\") (funding OR cuts OR layoffs OR budget OR grant OR \"forecasting center\") (infectious OR flu OR outbreak OR disease)",
       "(FDA OR \"clinical trial\" OR \"phase 3\") (vaccine OR antiviral OR antibiotic OR monoclonal)",
       "(encephalitis OR \"long COVID\" OR complications) (measles OR flu OR COVID OR dengue)"
-    ]
+    ],
+    "outlet_anchors": "\\busaid\\b|\\bcdc\\b|\\bnih\\b|\\bhhs\\b|global health"
   }
 }
