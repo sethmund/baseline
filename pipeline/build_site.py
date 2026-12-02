@@ -13,7 +13,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
 from . import og_image
-from .common import CONFIG, PROCESSED, SITE, WEB, is_safe_url, load_json, now_utc, write_json
+from .common import CONFIG, CONTENT, PROCESSED, SITE, WEB, is_safe_url, load_json, now_utc, write_json
 
 log = logging.getLogger(__name__)
 DATA_FILES = ["baseline.json", "news.json", "emerging.json", "papers.json", "note.json", "flu.json",
@@ -87,6 +87,29 @@ KOFI_ICON = ('<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"
              '<path d="M3 8h14v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8zm14 1h1.5a2.5 2.5 0 0 1 0 5H17" fill="none" '
              'stroke="currentColor" stroke-width="2"/><path d="M10 11.2c-1-1.1-2.6-.4-2.6.9 0 1.2 1.5 2.2 2.6 3 '
              '1.1-.8 2.6-1.8 2.6-3 0-1.3-1.6-2-2.6-.9z" fill="currentColor"/></svg>')
+
+
+def parse_books(text: str) -> list[tuple[str, str]]:
+    """content/books.md: 'Title — Author' per line; # lines ignored. Sorted by title, ignoring a leading article."""
+    out = []
+    for line in text.splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or " — " not in line:
+            continue
+        title, author = (s.strip() for s in line.split(" — ", 1))
+        out.append((title, author))
+    return sorted(out, key=lambda ta: re.sub(r"^(?:the|a|an)\s+", "", ta[0].lower()))
+
+
+def books_html(path: Path | None = None) -> str:
+    path = path or CONTENT / "books.md"
+    books = parse_books(path.read_text(encoding="utf-8")) if path.exists() else []
+    if not books:
+        return ""
+    esc = html.escape
+    items = "".join(f'<li title="{esc(t)}"><span class="book-title">{esc(t.split(":", 1)[0])}</span>'
+                    f'<span class="book-author">{esc(a)}</span></li>' for t, a in books)
+    return f'<ul class="books">{items}</ul>'
 
 
 def trackers_html(cfg: dict) -> str:
@@ -187,7 +210,7 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
         "AUTHOR": html.escape(cfg["author"]), "BASE_URL": html.escape(base),
         "OG_IMAGE": html.escape(f"{base}/{og_rel}"), "CSP": html.escape(csp(cfg, extra, prod)),
         "ANALYTICS": tag, "YEAR": str(now_utc().year), "ASSET_V": asset_version(),
-        "FOOTER": footer(cfg), "TRACKERS": trackers_html(cfg),
+        "FOOTER": footer(cfg), "TRACKERS": trackers_html(cfg), "BOOKS": books_html(),
     }
     for page in ("index.html", "advanced.html", "forecasts.html", "respiratory.html", "papers.html", "methods.html", "404.html"):
         text = (WEB / page).read_text(encoding="utf-8")
