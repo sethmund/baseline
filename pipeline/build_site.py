@@ -143,10 +143,13 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
         summary = load_json(data_dir / "baseline.json")
         cur = summary["current"]
         try:
-            og_image.render(summary, cfg["title"], out / f"og/baseline-{cur['year']}-w{cur['week']:02d}.png")
-            og_rel = f"og/baseline-{cur['year']}-w{cur['week']:02d}.png"
+            png = og_image.render(summary, cfg["title"], out / "og" / "card.png", cfg["tagline"])
+            # a content hash in the name, so Bluesky never reuses an older card it has cached
+            digest = hashlib.sha256(png.read_bytes()).hexdigest()[:8]
+            og_rel = f"og/baseline-{cur['year']}-w{cur['week']:02d}-{digest}.png"
+            png.rename(out / og_rel)
         except ImportError:
-            log.warning("matplotlib is not installed; using the default social card image")
+            log.warning("no Chrome and no matplotlib; using the default social card image")
 
     tag, extra = analytics(cfg, prod)
     values = {
