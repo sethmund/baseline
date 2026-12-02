@@ -68,3 +68,8 @@ https://doi.org/10.15585/mmwr.mm7545a2
 added: 2026-12-02
 journal: MMWR
 why: U.S. multimodal surveillance for July 2025–June 2026 documented an unusually late RSV peak (week ending February 28, 2026; 170,000–340,000 estimated hospitalizations) alongside bimodal SARS-CoV-2 waves (130,000–240,000 hospitalizations). Shifting RSV seasonality favors regionally flexible timing for maternal vaccination and infant monoclonal antibody administration over rigid autumn windows.
+
+https://doi.org/10.64898/2026.11.06.26367422
+added: 2026-12-02
+journal: medRxiv (preprint)
+why: Paired blood and nasal genomes from the MV Hondius 2026 outbreak, placed against a segment-linked collection of human- and rodent-derived Andes virus sequences, put all five person-to-person outbreak lineages independently within geographically structured reservoir diversity, with closest sampled ancestry predating detection and only eight nonsynonymous changes total across the outbreak stem branches, none recurrent. PoW-transformed dating pushes the sampled M-segment root to roughly 16,500 years before present (95% HPD, 4,500–60,500), so outbreak risk likely tracks ecological opportunity for old reservoir lineages rather than repeated recent adaptation, and surveillance should not narrow to descendants of previously recognized outbreak viruses.
