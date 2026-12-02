@@ -292,3 +292,24 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
         color: var(--ink); font-family: var(--mono); font-size: 14px; font-weight: 600; text-transform: uppercase;
         text-decoration: none; }
 .footer .kofi:hover, .footer .kofi:focus-visible { background: var(--ink); color: var(--paper); }
+
+/* state maps (forecasts page) */
+.map-wrap { max-width: 860px; margin: 12px 0 0; }
+.us-map { width: 100%; height: auto; display: block; }
+.us-map .st { stroke: var(--paper); stroke-width: 0.8; }
+.us-map .st[tabindex="0"] { cursor: pointer; }
+.us-map .st:hover, .us-map .st:focus-visible { stroke: var(--ink); stroke-width: 1.6; outline: none; }
+.us-map .st.sel { stroke: var(--ink); stroke-width: 2.2; }
+.map-legend { margin: 6px 0 18px; }
+.sw-box { width: 14px; height: 14px; border: 1px solid rgba(0,0,0,0.08); }
+.sw-ens { width: 10px; height: 10px; border: 2px solid #1e4fb8; border-radius: 50%; }
+.dek-ink { margin-top: 10px; max-width: 760px; font-size: 18px; }
+.flu-weeks { margin-top: 14px; }
+.flu-detail { margin-top: 18px; border-top: 2px solid var(--ink); padding-top: 16px; }
+.flu-detail .picker { margin-left: 0; }
+.flu-kv { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px 24px; margin: 16px 0 10px; }
+.flu-kv b { display: block; font-family: var(--mono); font-size: 22px; font-weight: 600; }
+.flu-kv span { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.flu-svg { width: 100%; height: auto; max-width: 900px; }
+.flu-svg .ax { font-family: var(--mono); font-size: 11px; fill: #555; }
+.legend-title { font-family: var(--mono); font-size: 12px; color: var(--muted); }

@@ -9,7 +9,7 @@
   "custom_domain": "endemicity.org",
   "links": {
     "bluesky": "https://bsky.app/profile/phealthy.bsky.social",
-    "reddit": "https://www.reddit.com/r/ID_News/",
+    "linkedin": "https://www.linkedin.com/in/seth-edmunds-phd-mph-3a141b5b",
     "github": "https://github.com/sethmund",
     "kofi": "https://ko-fi.com/sethedmunds"
   },
@@ -22,15 +22,15 @@
     },
     {
       "name": "State flu forecast",
-      "url": "https://sethmund.github.io/flu_forecast/",
-      "blurb": "Short-range influenza forecasts for every state.",
+      "url": "forecasts.html#flu",
+      "blurb": "My model's 4-week flu admission forecasts for every state, next to the FluSight ensemble.",
       "status": "live"
     },
     {
-      "name": "Measles Rt map",
-      "url": "",
-      "blurb": "How fast measles is spreading, by jurisdiction.",
-      "status": "in development"
+      "name": "Rt by state",
+      "url": "forecasts.html#rt",
+      "blurb": "CDC CFA's estimates of how fast COVID-19, flu and RSV are spreading in each state.",
+      "status": "live"
     }
   ],
   "subscribe": {

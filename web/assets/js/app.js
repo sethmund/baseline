@@ -210,7 +210,6 @@
     const paras = (note && note.paragraphs) || [];
     if (!paras.length) { box.appendChild(el("p", { text: "No note this week." })); return; }
     paras.forEach((p) => box.appendChild(el("p", { text: p })));
-    if (note.issue) $("strip-issue").textContent = "Baseline · No. " + note.issue;
   }
 
   // ---- emerging ------------------------------------------------------------------
@@ -396,11 +395,13 @@
     for (const t of site.trackers || []) {
       const kids = [el("span", { class: "tracker-name", text: t.name + (t.url ? " →" : "") }),
         el("span", { text: t.blurb }), el("span", { class: "tracker-status", text: t.status })];
-      tbox.appendChild(t.url ? external(t.url, { class: "tracker" }, ...kids) : el("div", { class: "tracker" }, ...kids));
+      const local = t.url && !/^https?:/.test(t.url);
+      tbox.appendChild(!t.url ? el("div", { class: "tracker" }, ...kids)
+        : local ? el("a", { class: "tracker", href: t.url }, ...kids) : external(t.url, { class: "tracker" }, ...kids));
     }
     const links = $("footer-links");
     clear(links);
-    const names = { bluesky: "Bluesky", reddit: "Reddit · r/ID_News", github: "GitHub", kofi: "Support on Ko-fi" };
+    const names = { bluesky: "Bluesky", linkedin: "LinkedIn", github: "GitHub", kofi: "Support on Ko-fi" };
     for (const [k, url] of Object.entries(site.links || {})) {
       if (k !== "kofi") links.appendChild(external(url, {}, names[k] || k));   // Ko-fi has its own button
     }

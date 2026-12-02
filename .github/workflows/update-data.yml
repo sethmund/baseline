@@ -8,7 +8,7 @@ on:
       job:
         description: What to update
         type: choice
-        options: [all, baseline, resp, content]
+        options: [all, baseline, resp, flu, content]
         default: all
   push:
     branches: [main]
@@ -49,6 +49,12 @@ jobs:
           SOCRATA_APP_TOKEN: ${{ secrets.SOCRATA_APP_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python -m pipeline resp
+
+      - name: State flu forecast (model fit, about 2 minutes)
+        if: >-
+          github.event.schedule == '17 14 * * *' ||
+          (github.event_name == 'workflow_dispatch' && (inputs.job == 'all' || inputs.job == 'flu'))
+        run: python -m pipeline flu
 
       - name: Content (note, papers, emerging)
         run: python -m pipeline content

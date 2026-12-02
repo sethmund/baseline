@@ -482,3 +482,9 @@ def test_failed_source_keeps_previous_file(tmp_path):
         raise OSError("network down")
     assert resp.build_one("rt", boom, resp.validate_rt, tmp_path) is False
     assert json.loads((tmp_path / "rt.json").read_text()) == {"keep": True}
+
+
+def test_flu_trend_labels():
+    from pipeline import flu
+    assert [flu.trend(p) for p in (0.95, 0.8, 0.5, 0.2, 0.05)] == \
+        ["Growing", "Likely growing", "Not changing", "Likely declining", "Declining"]

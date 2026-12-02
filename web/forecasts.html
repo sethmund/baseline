@@ -64,6 +64,37 @@
     <div class="fc-grid" id="fc-grid"></div>
   </section>
 
+  <section id="flu" aria-labelledby="flu-title">
+    <div class="section-head">
+      <div>
+        <div class="kicker">State flu forecast</div>
+        <h2 id="flu-title">Flu admissions by state</h2>
+      </div>
+      <div class="filters" role="group" aria-label="Map shows" id="flu-measure">
+        <button type="button" data-m="rate" aria-pressed="true">Per 100k</button>
+        <button type="button" data-m="chg" aria-pressed="false">2-week change</button>
+        <button type="button" data-m="trend" aria-pressed="false">Trend</button>
+      </div>
+    </div>
+    <p class="dek-ink" id="flu-lede"></p>
+    <div class="filters flu-weeks" role="group" aria-label="Forecast week" id="flu-weeks"></div>
+    <div class="map-wrap"><svg class="us-map" id="flu-map" viewBox="20 0 920 520" role="img" aria-label="Map of the state flu forecast"></svg></div>
+    <ul class="legend map-legend" id="flu-legend" aria-label="Map legend"></ul>
+    <div class="flu-detail">
+      <label class="picker">State <select id="flu-pick"></select></label>
+      <div class="flu-kv" id="flu-kv"></div>
+      <div id="flu-chart"></div>
+      <ul class="legend fc-legend" aria-label="Chart legend">
+        <li><span class="sw sw-obs"></span>Reported (NHSN)</li>
+        <li><span class="sw sw-med"></span>Model median</li>
+        <li><span class="sw sw-50"></span>50% interval</li>
+        <li><span class="sw sw-95"></span>95% interval</li>
+        <li><span class="sw sw-ens"></span>FluSight ensemble median</li>
+      </ul>
+    </div>
+    <p class="fine" id="flu-meta"></p>
+  </section>
+
   <section id="rt" aria-labelledby="rt-title">
     <div class="section-head">
       <div>
@@ -73,6 +104,8 @@
       <div class="filters" role="group" aria-label="Disease" id="rt-disease"></div>
     </div>
     <p class="fine" id="rt-meta"></p>
+    <div class="map-wrap"><svg class="us-map" id="rt-map" viewBox="20 0 920 520" role="img" aria-label="Map of Rt by state"></svg></div>
+    <ul class="legend map-legend" id="rt-legend" aria-label="Map legend"></ul>
     <div id="rt-rows" class="rt-rows"></div>
   </section>
 

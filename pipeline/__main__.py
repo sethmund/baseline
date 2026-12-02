@@ -2,11 +2,12 @@
 
   baseline   fetch CDC NNDSS data and rebuild the baseline JSON
   news       fetch, dedupe and rank infectious disease news (the News section)
-  resp       forecast hub ensembles, CFA Rt, NWSS wastewater (respiratory page)
+  resp       forecast hub ensembles, CFA Rt, NWSS wastewater (Forecasts page)
+  flu        state flu forecast model (Forecasts page; about 2 minutes)
   content    rebuild note, papers and emerging events from content/
   site       build site/ for local preview      (--prod for the real domain)
   sample     build synthetic data in data/sample/ for layout work
-  all        baseline + resp + news + content + site
+  all        baseline + resp + flu + news + content + site
 """
 from __future__ import annotations
 
@@ -14,14 +15,14 @@ import argparse
 import logging
 import sys
 
-from . import build_site, content, news, nndss, resp, sample
+from . import build_site, content, flu, news, nndss, resp, sample
 from .common import PROCESSED, SAMPLE
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="pipeline", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["baseline", "news", "resp", "content", "site", "sample", "all"])
+    ap.add_argument("command", choices=["baseline", "news", "resp", "flu", "content", "site", "sample", "all"])
     ap.add_argument("--prod", action="store_true", help="build for the production domain (analytics, CNAME)")
     ap.add_argument("--sample", action="store_true", help="build the site from data/sample instead of real data")
     ap.add_argument("-v", "--verbose", action="store_true")
@@ -43,6 +44,8 @@ def main(argv: list[str] | None = None) -> int:
         news.run()
     if args.command in ("resp", "all"):
         resp.run()
+    if args.command in ("flu", "all"):
+        flu.run()
     if args.command in ("content", "all"):
         content.run()
     if args.command in ("site", "all"):

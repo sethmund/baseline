@@ -16,7 +16,7 @@ from . import og_image
 from .common import CONFIG, PROCESSED, SITE, WEB, is_safe_url, load_json, now_utc, write_json
 
 log = logging.getLogger(__name__)
-DATA_FILES = ["baseline.json", "news.json", "emerging.json", "papers.json", "note.json",
+DATA_FILES = ["baseline.json", "news.json", "emerging.json", "papers.json", "note.json", "flu.json",
               "forecasts.json", "rt.json", "wastewater.json"]
 TOKEN = re.compile(r"\{\{([A-Z_]+)\}\}")
 SAFE_CODE = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
@@ -67,8 +67,10 @@ def csp(cfg: dict, extra: dict, prod: bool) -> str:
 
 
 def public_config(cfg: dict) -> dict:
+    def link_ok(u: str) -> bool:   # an https link, or a page on this site such as forecasts.html#flu
+        return is_safe_url(u) or bool(re.fullmatch(r"[a-z0-9_-]+\.html(#[a-z0-9-]+)?", u))
     trackers = [{"name": t["name"], "blurb": t.get("blurb", ""), "status": t.get("status", ""),
-                 "url": t["url"] if is_safe_url(t.get("url", "")) else ""} for t in cfg.get("trackers", [])]
+                 "url": t["url"] if link_ok(t.get("url", "")) else ""} for t in cfg.get("trackers", [])]
     sub = cfg.get("subscribe", {})
     form = sub.get("form_action", "")
     return {

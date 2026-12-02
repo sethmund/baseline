@@ -1,4 +1,4 @@
-/* Endemicity · Forecasts page: forecast hub ensembles, Rt, wastewater. Text from data is inserted as text only. */
+/* Endemicity · Forecasts page: forecast hub ensembles, state flu forecast, Rt, wastewater. Text from data is inserted as text only. */
 "use strict";
 
 (function () {
@@ -159,6 +159,157 @@
     }
   }
 
+  // ---- shared state map ----------------------------------------------------------------
+  // geometry: assets/geo/states.json, state name -> SVG path (Albers USA with AK, HI and PR insets)
+  let PATHS = null;
+  function drawMap(svgEl, fillFor, titleFor, onPick) {
+    clear(svgEl);
+    for (const [name, d] of Object.entries(PATHS || {})) {
+      const path = svg("path", { d, class: "st", fill: fillFor(name) || "#e6e4dc", tabindex: onPick ? 0 : -1, "data-n": name });
+      const t = svg("title", {});
+      t.textContent = titleFor(name);
+      path.appendChild(t);
+      svgEl.appendChild(path);
+    }
+    if (onPick && !svgEl.dataset.wired) {
+      svgEl.dataset.wired = "1";
+      const pick = (e) => { const p = e.target.closest(".st"); if (p) onPick(p.dataset.n); };
+      svgEl.addEventListener("click", pick);
+      svgEl.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(e); } });
+    }
+  }
+  function legend(box, items) {
+    clear(box);
+    for (const [label, color] of items) {
+      const sw = el("span", { class: "sw sw-box" });
+      sw.style.background = color;
+      box.appendChild(el("li", {}, sw, label));
+    }
+  }
+  const TREND = [["Declining", "#1e4fb8"], ["Likely declining", "#8fa9dc"], ["Not changing", "#dddad0"],
+    ["Likely growing", "#f2a07b"], ["Growing", "#e2551f"]];
+  const TREND_COLOR = Object.fromEntries(TREND.map(([k, c]) => [k.toLowerCase(), c]));   // CFA capitalizes these differently
+
+  // ---- state flu forecast ------------------------------------------------------------
+  let flu = null, fluMeasure = "rate", fluWeek = 1, fluSel = "US";
+  const RATE = [[0.5, "#f7e3d6"], [1, "#f4c4a6"], [2, "#ee9a70"], [3, "#e2551f"], [5, "#b23a10"], [Infinity, "#6e2208"]];
+  const RATE_L = ["under 0.5", "0.5–1", "1–2", "2–3", "3–5", "5 or more"];
+  const CHG = [[-30, "#1e4fb8"], [-10, "#8fa9dc"], [10, "#dddad0"], [30, "#f2a07b"], [Infinity, "#e2551f"]];
+  const CHG_L = ["down 30% or more", "down 10–30%", "within 10%", "up 10–30%", "up 30% or more"];
+  const binColor = (v, scale) => scale.find(([t]) => v < t)[1];
+  const fmtN = (v, d) => v === null || v === undefined ? "–" :
+    Number(v).toLocaleString("en-US", { maximumFractionDigits: d || 0, minimumFractionDigits: d || 0 });
+
+  function fluByName() {
+    const out = {};
+    for (const [code, st] of Object.entries(flu.states)) out[st.name] = code;
+    return out;
+  }
+  function fluFill(st) {
+    if (!st) return null;
+    if (fluMeasure === "rate") return st.fc_rate[fluWeek] === null ? null : binColor(st.fc_rate[fluWeek], RATE);
+    if (fluMeasure === "chg") return st.chg2 === null ? null : binColor(st.chg2, CHG);
+    return TREND_COLOR[st.trend.toLowerCase()];
+  }
+  function fluTitle(st) {
+    if (!st) return "";
+    if (fluMeasure === "rate") return st.name + ": " + fmtN(st.fc_rate[fluWeek], 2) + " admissions per 100k (median " + fmtN(st.fc[fluWeek][2]) + ")";
+    if (fluMeasure === "chg") return st.name + ": " + (st.chg2 === null ? "–" : (st.chg2 > 0 ? "+" : "") + fmtN(st.chg2) + "%") + " in 2 weeks";
+    return st.name + ": " + st.trend.toLowerCase() + ", Rt " + fmtN(st.rt[1], 2);
+  }
+  function paintFlu() {
+    const byName = fluByName();
+    const us = flu.states.US;
+    drawMap($("flu-map"), (n) => fluFill(flu.states[byName[n]]), (n) => fluTitle(flu.states[byName[n]]),
+      (n) => byName[n] && selectFlu(byName[n]));
+    for (const p of $("flu-map").querySelectorAll(".st")) p.classList.toggle("sel", byName[p.dataset.n] === fluSel);
+    $("flu-weeks").hidden = fluMeasure !== "rate";
+    if (fluMeasure === "rate") {
+      legend($("flu-legend"), RATE_L.map((l, i) => [l, RATE[i][1]]));
+      $("flu-legend").prepend(el("li", { class: "legend-title", text: "Median forecast per 100k, week ending " + fmtDate(us.fc_dates[fluWeek]) + ":" }));
+    }
+    else if (fluMeasure === "chg") legend($("flu-legend"), CHG_L.map((l, i) => [l, CHG[i][1]]));
+    else legend($("flu-legend"), TREND);
+  }
+  function fluChart(st) {
+    const W = 760, H = 260, L = 52, R = 10, T = 12, B = 26;
+    const n = st.hosp.length, N = n + st.fc.length;
+    const vals = st.hosp.filter((v) => v !== null).concat(st.fit.map((f) => f[1]), st.fc.map((f) => f[3]), (st.ens || []).filter((v) => v !== null));
+    const top = Math.max(5, ...vals) * 1.15, step = niceStep(top, 4), max = Math.ceil(top / step) * step;
+    const x = (i) => L + (i / (N - 1)) * (W - L - R), y = (v) => T + (1 - Math.min(v, max) / max) * (H - T - B);
+    const g = svg("svg", { viewBox: `0 0 ${W} ${H}`, class: "fc-svg flu-svg", role: "img", "aria-label": st.name + " flu admissions and forecast" });
+    for (let v = 0; v <= max + step / 2; v += step) {
+      g.appendChild(svg("line", { x1: L, x2: W - R, y1: y(v), y2: y(v), stroke: v ? RULE : INK, "stroke-width": v ? 1 : 1.2 }));
+      const t = svg("text", { x: L - 6, y: y(v) + 4, "text-anchor": "end", class: "ax" });
+      t.textContent = v >= 1000 ? fmtN(v / 1000, v % 1000 ? 1 : 0) + "k" : fmtN(v);
+      g.appendChild(t);
+    }
+    const dates = st.dates.concat(st.fc_dates);
+    dates.forEach((d, i) => {
+      if ((N - 1 - i) % 6) return;
+      const t = svg("text", { x: x(i), y: H - 6, "text-anchor": i === N - 1 ? "end" : "middle", class: "ax" });
+      t.textContent = fmtDate(d);
+      g.appendChild(t);
+    });
+    g.appendChild(svg("line", { x1: x(n - 0.5), x2: x(n - 0.5), y1: T, y2: H - B, stroke: GREY, "stroke-dasharray": "3 3" }));
+    const pts = (arr) => arr.map(([i, v]) => x(i) + "," + y(v)).join(" ");
+    const anchor = [n - 1, st.fit[n - 1][1]];
+    const band = (a, b) => pts([anchor].concat(st.fc.map((f, h) => [n + h, f[a]]))) + " " +
+      pts(st.fc.map((f, h) => [n + h, f[b]]).reverse());
+    g.appendChild(svg("polygon", { points: pts(st.fit.map((f, i) => [i, f[0]])) + " " + pts(st.fit.map((f, i) => [i, f[2]]).reverse()), fill: HOT, opacity: 0.1 }));
+    g.appendChild(svg("polygon", { points: band(0, 4), fill: HOT, opacity: 0.16 }));
+    g.appendChild(svg("polygon", { points: band(1, 3), fill: HOT, opacity: 0.32 }));
+    g.appendChild(svg("polyline", { points: pts([anchor].concat(st.fc.map((f, h) => [n + h, f[2]]))), fill: "none", stroke: HOT, "stroke-width": 2.2, "stroke-dasharray": "5 3" }));
+    st.hosp.forEach((v, i) => { if (v !== null) g.appendChild(svg("circle", { cx: x(i), cy: y(v), r: 2.6, fill: INK })); });
+    g.appendChild(svg("polyline", { points: pts(st.hosp.map((v, i) => [i, v]).filter((p) => p[1] !== null)), fill: "none", stroke: INK, "stroke-width": 1.2 }));
+    (st.ens || []).forEach((v, h) => { if (v !== null) g.appendChild(svg("circle", { cx: x(n + h), cy: y(v), r: 4, fill: "none", stroke: BLUE, "stroke-width": 2 })); });
+    return g;
+  }
+  function selectFlu(code) {
+    fluSel = code;
+    const st = flu.states[code];
+    $("flu-pick").value = code;
+    const box = $("flu-kv");
+    clear(box);
+    const last = st.fc.length - 1;
+    [[fmtN(st.last), "admissions, week ending " + fmtDate(flu.data_through)],
+     [fmtN(st.fc[last][2]), "median forecast, week ending " + fmtDate(st.fc_dates[last])],
+     [fmtN(st.fc[last][0]) + "–" + fmtN(st.fc[last][4]), "95% interval"],
+     [fmtN(st.rt[1], 2), "Rt · " + st.trend.toLowerCase()],
+     [st.ens && st.ens[last] !== null ? fmtN(st.ens[last]) : "–", "FluSight ensemble median"]]
+      .forEach(([b, t]) => box.appendChild(el("div", {}, el("b", { text: b }), el("span", { text: t }))));
+    const c = $("flu-chart");
+    clear(c);
+    c.appendChild(fluChart(st));
+    paintFlu();
+  }
+  function setupFlu() {
+    if (!flu || !flu.states || !flu.states.US) { $("flu").hidden = true; return; }
+    const us = flu.states.US, last = us.fc.length - 1;
+    const codes = Object.keys(flu.states).filter((k) => k !== "US").sort((a, b) => flu.states[a].name.localeCompare(flu.states[b].name));
+    const growing = codes.filter((k) => /growing/i.test(flu.states[k].trend)).length;
+    const declining = codes.filter((k) => /declining/i.test(flu.states[k].trend)).length;
+    const chg = 100 * (us.fc[last][2] - us.last) / us.last;
+    $("flu-lede").textContent = "US flu admissions are forecast to " + (chg >= 0 ? "rise" : "fall") + " about " +
+      fmtN(Math.abs(chg)) + "% by the week ending " + fmtDate(us.fc_dates[last]) + ". In " + growing + " of " + codes.length +
+      " states and territories flu is growing or likely growing, and in " + declining + " it is declining or likely declining.";
+    const weeks = $("flu-weeks");
+    clear(weeks);
+    us.fc_dates.forEach((d, i) => weeks.appendChild(el("button", { type: "button", "data-w": i, "aria-pressed": String(i === fluWeek), text: "Week of " + fmtDate(d) })));
+    buttons(weeks, (b) => { fluWeek = +b.dataset.w; paintFlu(); });
+    buttons($("flu-measure"), (b) => { fluMeasure = b.dataset.m; paintFlu(); });
+    const pick = $("flu-pick");
+    ["US"].concat(codes).forEach((k) => pick.appendChild(el("option", { value: k, text: flu.states[k].name })));
+    pick.addEventListener("change", () => selectFlu(pick.value));
+    const bt = flu.backtest && flu.backtest.models;
+    const rel = (id) => (bt || []).find((m) => m.model === id);
+    const me = rel("joint"), ens = rel("FluSight-ensemble");
+    $("flu-meta").textContent = "Model: joint latent-incidence model of NHSN admissions, influenza A wastewater and ILINet, data through the week ending " +
+      fmtDate(flu.data_through, { year: "numeric" }) + "." + (me && ens ? " In backtesting over 32 weeks its error was " + me.rel_wis.toFixed(2) +
+      "× the FluSight baseline model's, against " + ens.rel_wis.toFixed(2) + "× for the FluSight ensemble, so treat it as a second opinion." : "");
+    selectFlu("US");
+  }
+
   // ---- Rt ----------------------------------------------------------------------------
   let rt = null;
   const RT_MIN = 0.6, RT_MAX = 1.4;
@@ -198,6 +349,14 @@
     });
   }
 
+  function rtMap(disease) {
+    const by = {};
+    for (const e of rt.estimates) if (e.disease === disease) by[e.name] = e;
+    drawMap($("rt-map"), (n) => by[n] && TREND_COLOR[by[n].category.toLowerCase()],
+      (n) => by[n] ? n + ": Rt " + by[n].median.toFixed(2) + " (" + by[n].lower.toFixed(2) + "–" + by[n].upper.toFixed(2) + "), " + by[n].category.toLowerCase() : n + ": no estimate");
+    legend($("rt-legend"), TREND.concat([["No estimate", "#f1f0ea"]]));
+  }
+
   function setupRt() {
     const group = $("rt-disease");
     clear(group);
@@ -205,8 +364,9 @@
     $("rt-meta").textContent = "CDC CFA estimates from ED visits, as of " + fmtDate(rt.origin_date, { year: "numeric" }) +
       ". Bars are 95% intervals; orange when infections are probably growing, blue when probably declining.";
     rt.diseases.forEach((d, i) => group.appendChild(el("button", { type: "button", "aria-pressed": String(i === 0), "data-d": d, text: d })));
-    buttons(group, (b) => renderRt(b.dataset.d));
+    buttons(group, (b) => { renderRt(b.dataset.d); rtMap(b.dataset.d); });
     renderRt(rt.diseases[0]);
+    rtMap(rt.diseases[0]);
   }
 
   // ---- wastewater -------------------------------------------------------------------
@@ -299,11 +459,16 @@
   }
 
   async function main() {
-    [fc, rt, ww] = await Promise.all(["forecasts.json", "rt.json", "wastewater.json"].map(load));
+    [fc, rt, ww, flu] = await Promise.all(["forecasts.json", "rt.json", "wastewater.json", "flu.json"].map(load));
+    try {
+      const r = await fetch("assets/geo/states.json");
+      PATHS = r.ok ? await r.json() : null;
+    } catch (e) { PATHS = null; }
     const stamps = [fc, rt, ww].filter(Boolean).map((o) => o.generated).sort();
     $("strip-updated").textContent = stamps.length ? "Updated " + fmtDate(stamps[stamps.length - 1], { year: "numeric" }) : "";
     buttons($("fc-target"), (b) => { fcKey = b.dataset.target; renderForecasts(); });
     renderForecasts();
+    setupFlu();
     setupRt();
     setupWastewater();
   }

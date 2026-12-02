@@ -1,6 +1,9 @@
 # build output (rebuilt by `make site` and by the deploy workflow)
 site/
 
+# source data the flu model clones each run
+.cache/
+
 # synthetic data for layout work
 data/sample/
 

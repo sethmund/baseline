@@ -1,0 +1,79 @@
+{
+ "note": "32 reference dates, all locations, horizons 0-3; WIS relative to FluSight baseline. From sethmund/flu_forecast scripts/run_backtest.py.",
+ "models": [
+  {
+   "model": "FluSight-ensemble",
+   "rel_wis": 0.648,
+   "cov50": null,
+   "cov95": null
+  },
+  {
+   "model": "joint",
+   "rel_wis": 0.816,
+   "cov50": 0.528,
+   "cov95": 0.949
+  },
+  {
+   "model": "nhsn_ili",
+   "rel_wis": 0.84,
+   "cov50": 0.528,
+   "cov95": 0.951
+  },
+  {
+   "model": "nhsn_ww",
+   "rel_wis": 0.861,
+   "cov50": 0.528,
+   "cov95": 0.95
+  },
+  {
+   "model": "nhsn_only",
+   "rel_wis": 0.897,
+   "cov50": 0.531,
+   "cov95": 0.953
+  },
+  {
+   "model": "FluSight-baseline",
+   "rel_wis": 1.0,
+   "cov50": null,
+   "cov95": null
+  }
+ ],
+ "by_horizon": {
+  "FluSight-baseline": {
+   "0.0": 1.0,
+   "1.0": 1.0,
+   "2.0": 1.0,
+   "3.0": 1.0
+  },
+  "FluSight-ensemble": {
+   "0.0": 0.592,
+   "1.0": 0.633,
+   "2.0": 0.661,
+   "3.0": 0.67
+  },
+  "joint": {
+   "0.0": 0.567,
+   "1.0": 0.708,
+   "2.0": 0.844,
+   "3.0": 0.969
+  },
+  "nhsn_ili": {
+   "0.0": 0.593,
+   "1.0": 0.735,
+   "2.0": 0.869,
+   "3.0": 0.99
+  },
+  "nhsn_only": {
+   "0.0": 0.76,
+   "1.0": 0.833,
+   "2.0": 0.907,
+   "3.0": 0.99
+  },
+  "nhsn_ww": {
+   "0.0": 0.709,
+   "1.0": 0.789,
+   "2.0": 0.873,
+   "3.0": 0.964
+  }
+ }
+}
