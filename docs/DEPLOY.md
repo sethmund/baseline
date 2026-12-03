@@ -39,7 +39,7 @@ In Cloudflare > `endemicity.org` > DNS, add these with **Proxy status: DNS only 
 
 Then in the repo: **Settings > Pages > Custom domain:** `endemicity.org`, save, wait for the DNS check, and tick **Enforce HTTPS** once GitHub has issued the certificate (can take up to an hour).
 
-The production build writes `CNAME` and uses `base_url` from `config/site.json`, so social cards and the RSS feed point at endemicity.org.
+The production build writes `CNAME` and uses `base_url` from `config/site.json`, so social cards and links point at endemicity.org.
 
 ## 5. Turn on the Cloudflare proxy and security headers
 
@@ -74,13 +74,13 @@ Analytics only loads in production builds, never in local previews. The page's C
 
 ## 7. Bluesky handle
 
-Optional. To give the site its own Bluesky account, create one and set its handle to `endemicity.org`: Settings > Account > Handle > I have my own domain. Add the `_atproto` TXT record it shows to Cloudflare DNS, then verify. Your personal @phealthy account stays as it is.
+The site's Bluesky account uses the handle `endemicity.org`. To set it up again: Settings > Account > Handle > I have my own domain. Add the `_atproto` TXT record it shows to Cloudflare DNS, then verify. Your personal @phealthy account stays as it is.
 
 The social card image changes file name every week (`og/baseline-YYYY-wNN.png`), so each new Bluesky post of the homepage shows that week's chart.
 
 ## 8. Newsletter (optional)
 
-Create a list with a provider that offers an HTML embed form (e.g. Buttondown), and put its form URL in `config/site.json` under `subscribe.form_action`. The email form appears next to the RSS link; empty keeps RSS only.
+The signup bar on the homepage posts to a Kit form. To use a different form, put its HTML-embed form URL in `config/site.json` under `subscribe.form_action` (and the email field name under `email_field_name`). Empty hides the email field; the Bluesky link stays.
 
 ## 9. Repository settings worth turning on
 

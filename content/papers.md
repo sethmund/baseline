@@ -12,7 +12,7 @@
 #   type: Outbreak investigation
 #
 # Optional overrides: title, journal, published, authors, doi (when the link has no DOI in it).
-# The homepage shows the newest 6. papers.html shows all of them.
+# The homepage shows the newest 6. reading.html shows all of them.
 
 https://doi.org/10.3201/eid3212.260243
 
