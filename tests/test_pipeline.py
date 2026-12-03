@@ -577,3 +577,27 @@ def test_new_covid_variant_story_kept_and_boosted(tmp_path):
             "feed": "t1_sites_0", "tier_hint": 1}]
     out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW)
     assert out and "new_variant" in out[0]["score_reasons"]
+
+
+@pytest.mark.parametrize("title,domain,kept", [
+    ("A new COVID-19 variant is driving up cases in the US. Here's what to know", "wral.com", True),
+    ("What to know about the new 'Perijove' Covid variant", "boston25news.com", True),
+    ("5 signs of meningitis you can mistake for a cold", "dailymail.co.uk", False),
+])
+def test_explainers_of_real_news_survive_listicles_dont(tmp_path, title, domain, kept):
+    U = dt.timezone.utc
+    raw = [{"title": title, "link": f"https://www.{domain}/x", "domain": domain, "outlet": domain, "text": "",
+            "published": dt.datetime(2026, 11, 30, 9, tzinfo=U), "feed": "t3_gnews_0", "tier_hint": 3}]
+    out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW)
+    assert bool(out) is kept
+    if kept and "variant" in title.lower() and "new" in title.lower():
+        assert "new_variant" in out[0]["score_reasons"]
+
+
+def test_filtered_story_is_reconsidered_next_run(tmp_path):
+    U = dt.timezone.utc
+    raw = [{"title": "Stock market rallies on jobs data", "link": "https://www.apnews.com/x", "domain": "apnews.com",
+            "outlet": "AP", "text": "", "published": dt.datetime(2026, 11, 30, 9, tzinfo=U), "feed": "t3_gnews_0", "tier_hint": 3}]
+    st = news.load_state(tmp_path / "s.json")
+    assert news.process(raw, load_json(CONFIG / "news.json"), st, NOW) == []
+    assert "https://www.apnews.com/x" not in st["urls"] and not any("apnews.com/x" in u for u in st["urls"])
