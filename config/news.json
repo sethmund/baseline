@@ -7,6 +7,8 @@
   "coverage_weight": 0.25,
   "coverage_cap": 3.0,
   "outlet_repeat_penalty": 0.75,
+  "half_life_hours": 36,
+  "_half_life_comment": "Ranking discounts each story by age: its score counts half after half_life_hours, a quarter after twice that. Scores themselves aren't changed.",
   "_outlet_repeat_penalty": "Each further item from the same outlet loses this much when ranking, so one prolific source can't fill the list.",
   "us_boost": 1.5,
   "_us_boost": "Added when a headline names a US state, a county, or the US.",
@@ -289,7 +291,12 @@
     "locally acquired",
     "autochthonous",
     "infection",
-    "epidemic"
+    "epidemic",
+    "variant",
+    "variants",
+    "subvariant",
+    "new strain",
+    "lineage"
   ],
   "boosts": [
     {
@@ -311,6 +318,11 @@
       "name": "policy",
       "weight": 2.0,
       "pattern": "\\b(?:cdc|who|paho|acip)\\b|elimination status|\\bexemptions?\\b|\\bbudget\\b|\\bfunding\\b"
+    },
+    {
+      "name": "new_variant",
+      "weight": 2.0,
+      "pattern": "\\b(?:new|emerging)\\s+(?:\\w+\\s+)?(?:variant|subvariant|strain|lineage)\\b|\\bvariant (?:of concern|under monitoring|of interest)\\b"
     }
   ],
   "penalties": [

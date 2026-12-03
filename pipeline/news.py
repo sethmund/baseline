@@ -309,12 +309,23 @@ def title_key_of(title: str) -> str:
     return re.sub(r"\W+", " ", title.lower()).strip()
 
 
-def rank(items: list[dict], repeat_penalty: float) -> list[dict]:
-    """Highest score first, but each further item from an outlet already listed counts repeat_penalty less."""
-    order = sorted(items, key=lambda i: (i["score"], i["published_at"]), reverse=True)
+def freshness(item: dict, now: dt.datetime, half_life_h: float) -> float:
+    """1 for a story published now, 0.5 after one half-life, 0.25 after two."""
+    if not half_life_h:
+        return 1.0
+    age_h = max(0.0, (now - dt.datetime.fromisoformat(item["published_at"])).total_seconds() / 3600)
+    return 0.5 ** (age_h / half_life_h)
+
+
+def rank(items: list[dict], repeat_penalty: float, now: dt.datetime | None = None, half_life_h: float = 0.0) -> list[dict]:
+    """Highest score first, discounted by age, and each further item from an outlet already listed counts
+    repeat_penalty less."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    eff = {id(i): i["score"] * freshness(i, now, half_life_h) for i in items}
+    order = sorted(items, key=lambda i: (eff[id(i)], i["published_at"]), reverse=True)
     out, used = [], {}
     while order:
-        best = max(order, key=lambda i: (i["score"] - repeat_penalty * used.get(i["domain"], 0), i["published_at"]))
+        best = max(order, key=lambda i: (eff[id(i)] - repeat_penalty * used.get(i["domain"], 0), i["published_at"]))
         order.remove(best)
         out.append(best)
         used[best["domain"]] = used.get(best["domain"], 0) + 1
@@ -551,7 +562,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     for i in kept.values():
         base = i.setdefault("base_score", i["score"])
         i["score"] = round(base + min(i["related"] * cfg["coverage_weight"], cfg["coverage_cap"]), 2)
-    ranked = reserve(rank(list(kept.values()), cfg.get("outlet_repeat_penalty", 0.0)), cfg["max_items"],
+    ranked = reserve(rank(list(kept.values()), cfg.get("outlet_repeat_penalty", 0.0), now,
+                          cfg.get("half_life_hours", 0.0)), cfg["max_items"],
                      cfg.get("policy", {}).get("slots", 0))
     st["items"] = ranked
     prune_state(st, now, cfg["novelty_days"] + 1)
