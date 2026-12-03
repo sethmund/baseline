@@ -558,3 +558,22 @@ def test_books_parse_and_sort(tmp_path):
                                                       ("The Ghost Map: A Subtitle", "Steven Johnson")]
     out = build_site.books_html(f)
     assert out.count("<li") == 2 and '<span class="book-title">The Ghost Map</span>' in out
+
+
+def test_fresh_story_outranks_old_bigger_one():
+    U = dt.timezone.utc
+    now = dt.datetime(2026, 12, 3, 12, tzinfo=U)
+    old = {"id": "a", "score": 9.5, "domain": "a.com", "published_at": (now - dt.timedelta(hours=170)).isoformat()}
+    big = {"id": "b", "score": 12.0, "domain": "b.com", "published_at": (now - dt.timedelta(hours=12)).isoformat()}
+    new = {"id": "c", "score": 7.0, "domain": "c.com", "published_at": (now - dt.timedelta(hours=2)).isoformat()}
+    assert [i["id"] for i in news.rank([old, big, new], 0.75, now, 36)] == ["b", "c", "a"]
+    assert [i["id"] for i in news.rank([old, big, new], 0.75, now, 0)] == ["b", "a", "c"]   # no decay: old order
+
+
+def test_new_covid_variant_story_kept_and_boosted(tmp_path):
+    U = dt.timezone.utc
+    raw = [{"title": "New COVID variant spreading fast in the US, CDC says", "link": "https://www.statnews.com/x",
+            "domain": "statnews.com", "outlet": "STAT", "text": "", "published": dt.datetime(2026, 11, 30, 9, tzinfo=U),
+            "feed": "t1_sites_0", "tier_hint": 1}]
+    out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW)
+    assert out and "new_variant" in out[0]["score_reasons"]
