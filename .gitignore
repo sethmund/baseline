@@ -1,6 +1,9 @@
 # build output (rebuilt by `make site` and by the deploy workflow)
 site/
 
+# county shapes, downloaded by scripts/get_geo.py
+web/assets/geo/counties-10m.json
+
 # source data the flu model clones each run
 .cache/
 

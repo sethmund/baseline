@@ -223,7 +223,26 @@ def rt() -> dict:
                          "p_growing": round(float(r.get("p_growing") or 0), 3), "category": r.get("category", "")}
     diseases = sorted({d for d, _ in best})
     return {"generated": now_utc().isoformat(), "origin_date": as_date(latest), "source": RT_DATASET,
-            "diseases": diseases, "estimates": sorted(best.values(), key=lambda x: (x["disease"], -x["median"]))}
+            "diseases": diseases, "estimates": sorted(best.values(), key=lambda x: (x["disease"], -x["median"])),
+            "counties": county_trends(latest)}
+
+
+RT_CODES = {"growing": "G", "likely growing": "g", "not changing": "n", "likely declining": "d", "declining": "D"}
+
+
+def county_trends(origin: str) -> dict:
+    """CFA's HSA-level trend category, one row per county: {disease: {county FIPS: code}}. Codes as in RT_CODES;
+    counties CFA didn't estimate are left out. Only categories are published at this level, not Rt values."""
+    rows = soql(RT_DATASET, {"$select": "disease,county_code,category",
+                             "$where": f"origin_date = '{origin}' AND target_date = '{origin}' AND county_code IS NOT NULL",
+                             "$limit": "50000"})
+    out: dict = defaultdict(dict)
+    for r in rows:
+        code = RT_CODES.get((r.get("category") or "").strip().lower())
+        fips = (r.get("county_code") or "").strip()
+        if code and len(fips) == 5 and fips.isdigit():
+            out[(r.get("disease") or "").strip()][fips] = code
+    return dict(out)
 
 
 def validate_rt(obj: dict) -> None:
@@ -297,7 +316,8 @@ def wastewater() -> dict:
                 before = statistics.median(earlier)
                 change = round((now - before) / before, 3) if before > 0 else None
             states.append({"area": code, "name": name, "wval": round(now, 2), "level": category(p, now),
-                           "sites": len(last), "change_3wk": change})
+                           "sites": len(last), "change_3wk": change,
+                           "series": [round(statistics.median(v), 2) if v else None for v in series]})
         out["pathogens"].append({"id": p, "national": national,
                                  "national_level": category(p, national[-1]) if national and national[-1] is not None else None,
                                  "states": states})
