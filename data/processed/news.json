@@ -13,7 +13,7 @@
     "location": "Wisconsin",
     "score": 12.0,
     "is_novel": true,
-    "related": 56,
+    "related": 70,
     "score_reasons": [
       "mortality",
       "us",
@@ -24,27 +24,98 @@
     "base_score": 9.0
   },
   {
-    "id": "ee42aeaf5cae",
-    "title": "Ebola deaths top 6,000 in DR Congo as vaccine enters new phase of testing",
-    "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-top-6000-dr-congo-vaccine-enters-new-phase-testing",
-    "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
-    "tier": "trade",
-    "published_at": "2026-11-30T20:24:00+00:00",
+    "id": "92b8a31c3049",
+    "title": "Pennsylvania reports 1,771 measles cases as outbreak spreads",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObk14RWhxRjFTMDNqVXp4NlcwcnFFa05pN2F1bVlxVU5feVZ4Ulc1QTFDOTBYZE5ndlI2bFFZc2FCaEVNcDNqbEtXdF9RbmVtbFdGbTNWZzYxUlNzQTA5blV0emU1T21UN3ZXWjdNeE55a0t1WjJBTUctZzJrTWZxaHI0cnJieDB0dXlkbm0tZkFCX2Y4MXdtRmZZOWJfWEttMUNLUkF1aHE1RlBXVVE?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-02T19:58:44+00:00",
     "pathogens": [
-      "Ebola"
+      "Measles"
     ],
-    "location": "Congo",
-    "score": 11.5,
+    "location": "Pennsylvania",
+    "score": 10.75,
     "is_novel": true,
-    "related": 37,
+    "related": 9,
     "score_reasons": [
-      "mortality",
+      "us",
+      "milestone",
       "novel"
     ],
     "ref": "",
-    "base_score": 8.5,
-    "topic": "policy"
+    "topic": "",
+    "base_score": 8.5
+  },
+  {
+    "id": "7f6576c227d1",
+    "title": "How many Americans have died of measles? CDC and states disagree on the toll",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObmJpcklpU2liaDJFdjFWRHgxdl9FdHF2M0pVWEdNWEVJR2toVENwWHU3NnBrQzVYeGxLUFc5MC1hVnNiRlRraHZmWVRoeXRZLUl1Nk1sTWFZTUxkRlVUNlpwTzNJN1JjQXg4MDVYWFJPck95YW0tYlE3NkQ0VUNUWWUzLWRTc01uNVgyR0xvRkl5cHo4WTUwS1hhMkh6WXZva0E?oc=5",
+    "domain": "nbcnews.com",
+    "outlet": "NBC News",
+    "tier": "national",
+    "published_at": "2026-12-02T22:56:26+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 8.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.0
+  },
+  {
+    "id": "5ae5c5f6e1a4",
+    "title": "Report describes 5 human avian flu cases in Oregon, Washington",
+    "url": "https://www.cidrap.umn.edu/avian-influenza-bird-flu/report-describes-5-human-avian-flu-cases-oregon-washington",
+    "domain": "cidrap.umn.edu",
+    "outlet": "cidrap.umn.edu",
+    "tier": "trade",
+    "published_at": "2026-12-02T20:27:00+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "Washington",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
+    "id": "132b70535089",
+    "title": "PAHO urges Caribbean Immunization Managers to stay vigilant as Measles cases rise in the Americas",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZTY0TFFnaEhFSjVRNnlmVXhXbkdMWHpvWWo0bDV1RXc0Si1tSFItS2s2WFhZUXVDR1FxTnhTcTJLVWtmWkt0R0h2bC1PUzhTN2RKdmk2NldGSEtvckRBTFlYd2hlSG9iV0pEYmRqQU9ITXZnOWNXV2tVZ3ZaTGJVb3dpZXJnTmUwTDgtV0h4T2NxRXBjdnNGcmpBeTRub2ZLQlE3cVRUc3N5MzhobFBwRWZoZF9CUUxDYmJXcHpOT2o?oc=5",
+    "domain": "paho.org",
+    "outlet": "Pan American Health Organization (PAHO)",
+    "tier": "agency",
+    "published_at": "2026-12-02T14:16:23+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 7.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 7.5
   },
   {
     "id": "4d1c95acdca8",
@@ -72,407 +143,48 @@
     "topic": ""
   },
   {
-    "id": "92b8a31c3049",
-    "title": "Pennsylvania reports 1,771 measles cases as outbreak spreads",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObk14RWhxRjFTMDNqVXp4NlcwcnFFa05pN2F1bVlxVU5feVZ4Ulc1QTFDOTBYZE5ndlI2bFFZc2FCaEVNcDNqbEtXdF9RbmVtbFdGbTNWZzYxUlNzQTA5blV0emU1T21UN3ZXWjdNeE55a0t1WjJBTUctZzJrTWZxaHI0cnJieDB0dXlkbm0tZkFCX2Y4MXdtRmZZOWJfWEttMUNLUkF1aHE1RlBXVVE?oc=5",
+    "id": "071261e765a9",
+    "title": "COMMENTARY: Spain tightens poultry restrictions to prevent bird flu spread",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQVJpMV9VSkNnS1BRbnN1TWt2c3MydnBjZTJMVE9iNVR2dm5wazdiXzBvMWU0Q3pQeGFHX2E0SEJjZTJGZjZ2cFBMaWw4VEVPMm1mNk1QT0Z0ZFNkTkhPUlRUbVVtb2wyeFFnSTFCWDhOLVNFOTBBMzhJWFJ1WU83U2FSNk4xazh0QzJuQU9tTlQybnAtZU10LUFha3llbjdBbjBkNHZUdEZWcWh5ZHI2RXBnd1lRVTIxTl94S2Z1Mk4zemRWVHZVeHYtYw?oc=5",
     "domain": "reuters.com",
     "outlet": "Reuters",
     "tier": "wire",
-    "published_at": "2026-12-02T19:58:44+00:00",
+    "published_at": "2026-12-03T11:17:13+00:00",
     "pathogens": [
-      "Measles"
+      "H5N1"
     ],
-    "location": "Pennsylvania",
-    "score": 9.75,
+    "location": "Spain",
+    "score": 5.5,
     "is_novel": true,
-    "related": 5,
+    "related": 0,
     "score_reasons": [
-      "us",
-      "milestone",
       "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 8.5
+    "base_score": 5.5
   },
   {
-    "id": "1fc1a3165040",
-    "title": "PAHO: US, Mexico, Bolivia Lose Measles Elimination Status",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTZHa29CZkJCd3JwYkZwd3pHNGdEVm9aSE5mcmhTOWlEODBSNU9NdVVMa1dza1lMbmtURzJoVGpwSEZqU2plUVpMUGd1N0Q2MEUtMnV3aWZVcnBxYnhNQklZMWFOLXVpX2JMUUxqb3V4WnJMQzJnd3FXWWlmNl9Ha3VBY3pHRmdEZU9lemtIRzBzUDZzOVFmLUpJX0R5cDVLQUdNZy1Ga0k0akp1eEE?oc=5",
-    "domain": "medscape.com",
-    "outlet": "Medscape",
-    "tier": "trade",
-    "published_at": "2026-11-26T09:56:17+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Bolivia",
-    "score": 9.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 9.5,
-    "topic": ""
-  },
-  {
-    "id": "11cf6a23e3f9",
-    "title": "Iraq Meningitis Outbreak: Wasit Suspends Classes With 15 Deaths Reported; Health Ministry Objects",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTlM0cXQ3Rzk2TlpRS1BSV29uMzJjcHRDNjRkZ1ctMUpHR0VDSnlnMkpQY1MwT3lkTWtFd1ZpVUZVd0JteUx6S0R6VjFJY3kzemNLWmdGSFRyVkZPYXRQY1lrTlhVSHhlNUtpTXV6SG1Ka2JiV0lXdGlRMjhUNVA2VVNXYUxfc1NCRlFsMDdLTXBLcWIyZkJya0RKd2N2YXFiQ0pJb0E4WE1TV3F4NTFsY1JDVzJXdWZ3bXB6TmdKLTNJUEtXc1pLMFFMSnZwSU1MWHZSZUFoRHpocGpkT0E?oc=5",
-    "domain": "techtimes.com",
-    "outlet": "Tech Times",
-    "tier": "local",
-    "published_at": "2026-11-29T02:59:46+00:00",
-    "pathogens": [
-      "Meningitis"
-    ],
-    "location": "Iraq",
-    "score": 9.0,
-    "is_novel": true,
-    "related": 2,
-    "score_reasons": [
-      "mortality",
-      "novel",
-      "death_update"
-    ],
-    "ref": "",
-    "base_score": 8.5,
-    "topic": ""
-  },
-  {
-    "id": "c259acd59a22",
-    "title": "First case of measles confirmed in Wood County",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YLWRZQ0hTdVBXM3B0ZXctNVhva3BOSWVUZG1mS01SWUdkcHBsbWhhX2NKczd6bU42d2xqTUlEVzBVN2N5alFHTl9DWTdJS1dOYVdsaUlFMFROLTloT1ZlcWw0UFZDcVhnX09sNDBBbTlvZkJZV3dhQzNNRk9Qd9IBkgFBVV95cUxNTnk3SDdtakc1bk1KaUZkaDJEVUtUaGVQYUhHS2VUSkM3a1NDRVd6T1dNS3JIaW9tNDZYSnBsMU1Cd2J4SV9BenJXYzZkMWJqc3JqYS1Cak1nTFBiLWQxckNJVHE0UUlmM1JoTFFwSDlGc1JKOXV3Mkl2WkRmZXFyTDYzZDh6Q2Q3cThOZWN0NkFEUQ?oc=5",
-    "domain": "wsaw.com",
-    "outlet": "WSAW",
-    "tier": "local",
-    "published_at": "2026-11-30T21:48:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Wood County",
-    "score": 8.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "first_local",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 8.5,
-    "topic": ""
-  },
-  {
-    "id": "494365cb9add",
-    "title": "Quick takes: 2nd avian flu case in Oregon, alternative gonorrhea treatment, dengue in Florida, Japanese encephalitis vaccine",
-    "url": "https://www.cidrap.umn.edu/avian-influenza-bird-flu/quick-takes-2nd-avian-flu-case-oregon-alternative-gonorrhea-treatment",
-    "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
-    "tier": "trade",
-    "published_at": "2026-11-30T17:35:00+00:00",
-    "pathogens": [
-      "Dengue",
-      "Influenza"
-    ],
-    "location": "Florida",
-    "score": 9.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 9.5,
-    "topic": "policy"
-  },
-  {
-    "id": "07f20fa0300f",
-    "title": "Sri Lanka records 114,500 Dengue cases and 83 deaths",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjg5RjY4Q21HVUpOVnM1bFBpQmVpOGp6eld1V3pMUDVmY1U4Qjd1aVpXcnhvSklIMnN6QUxKb2JseWNYQVU3dXFxUDI3SFVtLVl2MHJ2TjBneXpGTnJTYk9IcWdCQkhHeXU2bUF3dXY4UTlRTTZObW9lOXd0a0xGXzNNVUNWZHBhQnlLY1JMNA?oc=5",
-    "domain": "hirunews.lk",
-    "outlet": "Hiru News",
-    "tier": "local",
-    "published_at": "2026-12-01T10:41:15+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "Sri Lanka",
-    "score": 8.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "novel",
-      "death_update"
-    ],
-    "ref": "",
-    "base_score": 8.5,
-    "topic": ""
-  },
-  {
-    "id": "0e74773ea5b0",
-    "title": "Historic low in measles deaths, but immunization gaps threaten progress",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ0FoRW9CcGlKSVhLVk1vTEFZYUlxeUgzRmxmRTdBelRqNzJPS2Nqb2NhX0xpUXYzY2d2bGpEb2F0ZlhMTmhvUll3c2hNOXdMWGl4d0VGVTZXZTZWZFU0UlB5UTdRUlJxUDdabmNKd085SlN3eXcwNnVYMG05RGVMQUVyT0psSHE1azJHLWE0MWVwaFVJcV9JbWNmYXY5ald2TXRkMzVn?oc=5",
-    "domain": "paho.org",
-    "outlet": "Pan American Health Organization (PAHO)",
-    "tier": "agency",
-    "published_at": "2026-11-30T21:18:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 8.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "base_score": 8.5,
-    "topic": "policy"
-  },
-  {
-    "id": "7f6576c227d1",
-    "title": "How many Americans have died of measles? CDC and states disagree on the toll",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObmJpcklpU2liaDJFdjFWRHgxdl9FdHF2M0pVWEdNWEVJR2toVENwWHU3NnBrQzVYeGxLUFc5MC1hVnNiRlRraHZmWVRoeXRZLUl1Nk1sTWFZTUxkRlVUNlpwTzNJN1JjQXg4MDVYWFJPck95YW0tYlE3NkQ0VUNUWWUzLWRTc01uNVgyR0xvRkl5cHo4WTUwS1hhMkh6WXZva0E?oc=5",
-    "domain": "nbcnews.com",
-    "outlet": "NBC News",
+    "id": "79dcf69de689",
+    "title": "Health officials redefine what counts as a measles death as cases mount",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY1Rwd1M2SXpteU9oVnVzNkVidjEwMGQxQXBlUXdxcFhlVVpVX3JILWJJWjM0U2tNVlpfVVJST1VnZzVvMS16MzdaU0pnZWVVREJ0TWJHaE9xWktDM24xZUMzWmk2cThWQXJwc0QwNHc1eFRud0x4SG5uYy0yNVo2SGJvbml1VVgtOVQ2OFp6MXdUN2x0bzc1dkIzYmJlOGdFQnUzeGwtYXA1eFpZWGk2TkJFdw?oc=5",
+    "domain": "washingtonpost.com",
+    "outlet": "The Washington Post",
     "tier": "national",
-    "published_at": "2026-12-02T22:56:26+00:00",
+    "published_at": "2026-12-03T11:42:08+00:00",
     "pathogens": [
       "Measles"
     ],
     "location": "",
-    "score": 8.0,
+    "score": 4.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "mortality",
-      "policy",
-      "us"
+      "mortality"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 8.0
-  },
-  {
-    "id": "96b5fa0596ce",
-    "title": "Utah family raises awareness of West Nile virus after mother's death",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHVlckJnNGN3bDQ1SmFlQTRRMjdxSXRvZVhOeUlOOHBhVm9xYXZYUWY3QkNJSk9OMkVmU25BeG84eE9Ic3VrX1htSzRZX3c2cUpPSG9HeWdnWUUxelZ5OENQTTlYcnhyajVtbTNwVzJkYWxCV1hCVjJ6Y3Z3d0ZRQnZoUV9QcHF3bTBiSDZNaWpRTG5LOUlvVmlwbHRUanljaV9ocWNxcw?oc=5",
-    "domain": "ksl.com",
-    "outlet": "KSL News",
-    "tier": "local",
-    "published_at": "2026-12-02T00:13:03+00:00",
-    "pathogens": [
-      "West Nile virus"
-    ],
-    "location": "Utah",
-    "score": 8.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 8.0,
-    "topic": ""
-  },
-  {
-    "id": "4855f7acc03a",
-    "title": "'Real-life consequences': Pennsylvania Gov. Shapiro, RFK Jr. spar over measles-associated deaths",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTJ5Ukw2X0ZnT1VaWVdSaklNd2lEWGl2VmR6NncyeDBMYzhMamwwcHBsWURQYmxBT3hYdjN5Y1FjdUtrRjNxMHQ4R2hfd296amhSVTFta2FsUUJ2TjJLYkE3dW9aWTRVYnVNeHRHM01sY195NEY5MXZxUXZhUEU1UnVHM2NmWjN4eXpiYUMteTFaZGpjN3VtTjRTNjBQY19wN21MNNIBqgFBVV95cUxPRTUwYmhwOUcyV2R1b1RTV0Ytek95RkRyYnUwRjBRMDRkTUw2dXdyRnVNWHpJR0Nvd2hZVWl2V0pVRXJWQjNyY3FITXdBb0JMN0twbXRGYW43ZFR3SmZkb3JXQmw0VGNDVTB5eHFXeE1TMl9tVW85WUFiTk9MOGtVVEZCelphTUdhWDY0YVprem81ZG5BcG5DTVlsT1AxeFZYQ2h3RGxCeGU2dw?oc=5",
-    "domain": "abcnews.com",
-    "outlet": "ABC News - Breaking News, Latest News and Videos",
-    "tier": "national",
-    "published_at": "2026-12-01T06:29:24+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Pennsylvania",
-    "score": 7.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 7.5
-  },
-  {
-    "id": "a1f5d7fe1d04",
-    "title": "FDA increases enforcement on imports because of Salmonella, pesticides, illegal colors",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcEpRR3BKbHFxTDBULTJoaVpRQW9ReG9tVm9NSDVPS0dZV0tVX0JkYzMxVXNQc0VfTE5CSzNqWmVHVV9acEdXLS1obUdQejdRemhGZHJ2Uy1fY01FQVpuekdnb1lwd1d5RDJUelZmNjN4XzljZWJhZVd4RUhOd2NjMHBfeEIyejUyQ0RDZmtkMDZwc0FQUWZIQTJoVmFHLWVxeEc4X0Nfd1BvRHdvRUtFUUJCN2trbXhYZTN3RzM3d3FSZw?oc=5",
-    "domain": "foodsafetynews.com",
-    "outlet": "Food Safety News",
-    "tier": "trade",
-    "published_at": "2026-11-30T11:44:48+00:00",
-    "pathogens": [
-      "Salmonella"
-    ],
-    "location": "",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 7.5
-  },
-  {
-    "id": "9bb17b0d64ad",
-    "title": "Webb County has 11 active screwworm cases, USDA says",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUlJtd1BCYmNTdUNDaVNxMGFjLVlCa0tfOXp6dUpKM0FQYXpLVW1qTkVsdmhWRS1POVZtbXpTNDlxd2MwS2tDMjVDbEZFZ2NCUklSNnVNTEVsVV9hQl9obHJyXzBEZW14WUhqd3JWVmtXWUFoajNLUjJrLTh2MGZtdXdFWUU1ZVJ0YnZR0gGfAUFVX3lxTE90LVEwUUljZkFXdkxCbHFSd3dySmhqZWtvZElzOEJ2aVZqV1I0NHFaeFZ3aEptY3kwaDJOVW5XVjgwQWRzVjZNTzhwYktoVTYyRHJheVFCclQtaUQyQlE2X0kzUmJiTnJVcDltTnRMRVE5OWN5Tk9LRHI3cGwxU1NfRDlzckhSQ2R3T2k4OVdxWWtVOF9nWUVPdWd4ek1VYw?oc=5",
-    "domain": "kgns.tv",
-    "outlet": "KGNS",
-    "tier": "local",
-    "published_at": "2026-12-01T18:25:00+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "Webb County",
-    "score": 7.25,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "milestone",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 7.0,
-    "topic": ""
-  },
-  {
-    "id": "0e83cc0dbcca",
-    "title": "Flu cases rise across the US as CDC reports 4.6 million illnesses and 3,400 deaths this season",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOW0zNXctVHk2Qk9TWTB3U3FqOUtPaXhSWGw3SnNqT2xLVGdxTkMtcXJCNW5YbW9iVzl1Si1fZmtvN3hqdFJwZTI4OGwxNmc1UUhCQ25ZSEpQVC1sbW9lYjJUdk44Y3FKQnBBdVh3WEFYZXhXSWUtaDJ1TUFUUjBJTGpHbkQtbzhaQ2ZDejl2d0dwZXBpamhxaTVRWHhzTEE2MnVtQjlDSXFwUFRmTmdqU0hZSQ?oc=5",
-    "domain": "wtol.com",
-    "outlet": "wtol.com",
-    "tier": "local",
-    "published_at": "2026-12-01T15:46:00+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.0
-  },
-  {
-    "id": "56bf3c33c4a0",
-    "title": "UK flu vaccine: Who should get it this winter and why?",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52MEFac3hlUGNDd3hqbzNHSVR3aGU1N3A5dEJMeDBMN0xWN2JOTl85enVmdjlvTFdhSFZMbG4tQUtQVFlsY0g0V25qWm1vTUt1SUczM19tb2NUWGs?oc=5",
-    "domain": "bbc.com",
-    "outlet": "BBC",
-    "tier": "national",
-    "published_at": "2026-11-28T01:03:11+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "United Kingdom",
-    "score": 7.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 7.0,
-    "topic": "policy"
-  },
-  {
-    "id": "132b70535089",
-    "title": "PAHO urges Caribbean Immunization Managers to stay vigilant as Measles cases rise in the Americas",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZTY0TFFnaEhFSjVRNnlmVXhXbkdMWHpvWWo0bDV1RXc0Si1tSFItS2s2WFhZUXVDR1FxTnhTcTJLVWtmWkt0R0h2bC1PUzhTN2RKdmk2NldGSEtvckRBTFlYd2hlSG9iV0pEYmRqQU9ITXZnOWNXV2tVZ3ZaTGJVb3dpZXJnTmUwTDgtV0h4T2NxRXBjdnNGcmpBeTRub2ZLQlE3cVRUc3N5MzhobFBwRWZoZF9CUUxDYmJXcHpOT2o?oc=5",
-    "domain": "paho.org",
-    "outlet": "Pan American Health Organization (PAHO)",
-    "tier": "agency",
-    "published_at": "2026-12-02T14:16:23+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 7.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 7.5
-  },
-  {
-    "id": "a3cfaaeaa882",
-    "title": "Measles cases surpass 300 in Indiana, continue rising in Kentucky",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jcnZGVDJ4Y1RWM0pTYk5iX0lJNnozZDZtWFdOMnhpQjZ5bjg4ei11bGQ0Mm9laGpqNG1KRVRDR0tfcFlPbzdQSkVub1daNHdWMVAza1NMb29GME5UcUt1NFR0UnVFYkFqVDBIcXpvb2JHWEQ2ZlFtYW9WWnpQUQ?oc=5",
-    "domain": "wlky.com",
-    "outlet": "WLKY",
-    "tier": "local",
-    "published_at": "2026-11-30T23:34:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Kentucky",
-    "score": 6.75,
-    "is_novel": true,
-    "related": 5,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 5.5,
-    "topic": ""
-  },
-  {
-    "id": "a1a356744520",
-    "title": "Indiana tops 300 measles cases in 2026",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS1E4RUZyQWtaOXlmS0hFa2dibW1tbmpYemxKNE5qUnNVLWd0SXJiRkt5QkloclRKS05GbFJvRUZaLUFWVmdmVUdZNExoWkNYaklmb3hwMDJBbmo2ejZod0kyWURPMjdlNEdwRUpaT3ZOakdRX2YzUkZlVTNVcThkUS11SHJwT3hVVWE4?oc=5",
-    "domain": "indianapublicradio.org",
-    "outlet": "Indiana Public Radio",
-    "tier": "local",
-    "published_at": "2026-11-30T22:48:58+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Indiana",
-    "score": 6.75,
-    "is_novel": true,
-    "related": 5,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 5.5,
-    "topic": ""
+    "base_score": 4.5
   },
   {
     "id": "6ec2d1b97a01",
@@ -521,347 +233,26 @@
     "topic": ""
   },
   {
-    "id": "52439409a587",
-    "title": "New World screwworm cases in South Texas climb to 9, prompting livestock restrictions and rancher outreach",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLVVITlNSd0Z0dUQ2SFJXYU9YVnQySHFITDFGRHRuXzB5VXI1d3doN0R0VEw1Ui05RDlUNklKOHRGMG1LY3VVVy12TlBxRlE1eXlxd09QUV9HRWNqZXIzdzNhUlgyeWdHazgxWkJ2ei1LMzBhVlJpaXF1VXd4MTBxWkhoZzZlOUVOZlhuU21HOEtqcC0zMmtYYzV0RWlHOVlOaDFFWFRTdzJVbmtVZTA3eHVTOFVnY2NYcTYzNG9jekk0OWpCQXBadkYxU0lsY2hzeURlVXMzMDFkRjJNUjFfVm1nN01OSmlfRmtudTBJQ2Rzb1Z3NWc0?oc=5",
-    "domain": "newsbreak.com",
-    "outlet": "NewsBreak: Local News & Alerts",
-    "tier": "local",
-    "published_at": "2026-12-02T12:58:42+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "Texas",
-    "score": 6.5,
-    "is_novel": true,
-    "related": 4,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 5.5,
-    "topic": ""
-  },
-  {
-    "id": "d36888b675d3",
-    "title": "Funding cuts threaten global progress against HIV and tuberculosis",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0RFa0NFUmQ4Y0ZvbnRqNGJlWWVNNW55em5ja1lLVFFSLTRtYi00RElaZ2xDSWR5cVU3RnJFSE01Ync5d3NUbDB2Z3NySWZEVTVrUUNRTzRyUEpmVWkxR19hU1Rlb3VrLWo3cnZ4Rm5CdFBCekxxOTZySWxEbFJlczdjQlZhdUVUeGN0Qi1qaXBMck5aSmM2TTlPLWNRY3ZHQ2x4b3JvdlAxZUMtdGpia2xvYm0?oc=5",
-    "domain": "news-medical.net",
-    "outlet": "News-Medical",
+    "id": "fe6d60102c7f",
+    "title": "Fiji, measles, and vaccines: The investigations Democrats are launching into RFK Jr.",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVE1pcVFDRjBEWkhfejlQZmZwRUhCb0pvRHFfWkR5Zkk1akZ1aS1TR0lhQkVaVUtUYTd5OE9ZMUN2ckVvZHBpN3M5TUFUaHBQOHg5RkoyTU01OUs4X1dRaWZlckdQLTFBWjExMTZQVTViOFVBNk15MUlOcG93aFd3OVJleEhHUXZMYzV3?oc=5",
+    "domain": "statnews.com",
+    "outlet": "STAT",
     "tier": "trade",
-    "published_at": "2026-12-01T03:14:00+00:00",
+    "published_at": "2026-12-03T09:33:45+00:00",
     "pathogens": [
-      "Tuberculosis"
+      "Measles"
     ],
     "location": "",
-    "score": 6.5,
+    "score": 4.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "policy",
       "policy_topic"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 6.5
-  },
-  {
-    "id": "1f32ea866bbf",
-    "title": "As measles returns, Virginia needs to step up to protect children",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcDdYMnJwSFkyNGpFSlpYajkzZEZqZ1g4dXhZbzZWRFZfWC1ReU4yTlJqdFEtbHVWejY0YUZ0LVlUc3ZUNU9RbDdOOEFDRE04TzQxYWJJMmpzZ0RfTlVlLVJkUVRRZW4wS3hGUmdTOXY4WVc0VzBtcm5DZUFRbFJ6Z2wxRFdlYTdHQnVKRzBFeWdaODhqREtMaEJoMGZNUmRyR0JyTDU5NEI?oc=5",
-    "domain": "washingtonpost.com",
-    "outlet": "The Washington Post",
-    "tier": "national",
-    "published_at": "2026-11-30T23:24:19+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Virginia",
-    "score": 6.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 6.5,
-    "topic": ""
-  },
-  {
-    "id": "f7f58f63361d",
-    "title": "37 dengue cases, 3 deaths prompt school-wide crackdown in Mandaue",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSEhBZG9IVjZwbnp1czJnMUZ5ZjNTZVVlNklGYTg1ZDFXRnhSRy1kRGEtQ1BlQ0JKU0ttcU13NmFYemZsZjBhZEJiaFRPNzFJTGhka181WmxQbXBwUHZFTkpjUGpxWU82ZjFKUG9nTmp4VGZ2NFhfM0NPTmtZUFlMYWZFU0xReG9BZld0U040QXhBUnVaSlEtOURYbHbSAaoBQVVfeXFMUGZuQXVlSXhSc1NhZ1AxMVZfNnJHQXpxMjBaOVh4ek9xNVg3cW9lRUdYOWJPeF9RNjIyOXJhZFp4M044RUFtYmpDTjFRMW5uYWllSF96a21aNm9FRjlycU0yTUh3R1Rab3IzVXB2RHJPNXFTWG9GMnpfY0x6R3VsVmVVWThLek10a0VzMGxzeVFRWHdHR051Zk9JYnhJX05UWDJrbVJMVTJRaFE?oc=5",
-    "domain": "sunstar.com.ph",
-    "outlet": "SunStar Publishing Inc.",
-    "tier": "local",
-    "published_at": "2026-11-28T12:49:00+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "",
-    "score": 6.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 6.5,
-    "topic": ""
-  },
-  {
-    "id": "dcba5c9bea12",
-    "title": "American speaks out from cruise ship amid deadly hantavirus outbreak",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLTBKaTlwWkxCOWJGekhsRDZVSjRzUTk3alp5UzFIWmVWa2QzT1NxNG9PN1JSWWhqbDh6cHFqX0hyVldMUm1rQ0FPWnFBQW1uMUoydk9CQWZIMU15dWdzT2g2M3NwNHdfM0d5a1FCTUJnMnRYZmUxWmN3Q0pOWm5qeEFINFZVSmNnaXAxUlZYMl9xMXh4VzdadGlYQTJhb0N1Y1BIX1FWUUxQMjRXNTdJ0gGwAUFVX3lxTFA4SUprX2RvN2p5QlhRX2RnZ3QyZjJMdG1lTzNtUko3QUtTUm5DbXJKTXVHdGYweVdaZDk1SzZjTGR4NVY1NzlxNjJtZ24zNlJVbXF3MXVrZUwwOHJPM1NhcGlYZmtGQVVvVnQwR2xrNVJJZzM3dVl4QXhhYmM4SDFfMUNxby1pVmNGRkhyM2VGaE0tVVhfMDlvbS1GX1Z3VkIzSk5Ga1RHOEpyeGVwSTdP?oc=5",
-    "domain": "go.com",
-    "outlet": "ABC News - Breaking News, Latest News and Videos",
-    "tier": "national",
-    "published_at": "2026-11-27T03:06:32+00:00",
-    "pathogens": [
-      "Hantavirus"
-    ],
-    "location": "",
-    "score": 6.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 6.5,
-    "topic": ""
-  },
-  {
-    "id": "c7cc7c22a568",
-    "title": "5 signs of deadly meningitis B that you can mistake for a cold - as new outbreak confirmed in UK schools",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVWlOLTZ5RFcyUm5iZTA5WWRDR2JLdjBPRzZEZng0VFZtaU5OVGtfNUlXUzVPb1lxTHJ5b2p6Ymh1ZHNDSlcyUEM2ejRZdjRjTXlGS0N4Ny1xX3Jmc2JZMzhrUjVYQWtDN05ZdklHMmpqSmRuOEVCQkRtaFVFZ3p0aXhvb05McFpRSEtSMThB?oc=5",
-    "domain": "thesun.co.uk",
-    "outlet": "The Sun",
-    "tier": "local",
-    "published_at": "2026-12-02T10:05:00+00:00",
-    "pathogens": [
-      "Meningitis"
-    ],
-    "location": "United Kingdom",
-    "score": 6.25,
-    "is_novel": true,
-    "related": 9,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 4.0,
-    "topic": ""
-  },
-  {
-    "id": "9f220b1cf9e3",
-    "title": "Kenya breached constitution by allowing US-backed Ebola quarantine site, court says",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZDBoRkxJaS1TY2lyN3lEMzhtTU84ZFhWN1RMbWQzai0wWTZUVG05Y2MxTFluQmVycnBfdXVRZWhlSzZTTldvcmVySjd3V0lfX3N5MExFSHo3VTQ5WmZrTzRfT1RTNnZjRHVXYzNhMDlTcUNzdVptSVg3cHpQaEpLcFpHblhFU25hVWYxbFlzY1FNU0ZKbC01NXZ6alNmN2pGWkRmblBVZ3JxajNQb2VXSmRTSGluakI1Y1VuUjlzZGp0d1U1bzY4?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-11-27T03:21:44+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Kenya",
-    "score": 7.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 7.0,
-    "topic": ""
-  },
-  {
-    "id": "5ae5c5f6e1a4",
-    "title": "Report describes 5 human avian flu cases in Oregon, Washington",
-    "url": "https://www.cidrap.umn.edu/avian-influenza-bird-flu/report-describes-5-human-avian-flu-cases-oregon-washington",
-    "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
-    "tier": "trade",
-    "published_at": "2026-12-02T20:27:00+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "Washington",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
-    "id": "3155cb88741a",
-    "title": "Nogales port of entry reopens to Mexican cattle amid screwworm cases in Arizona",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3hiX1l3SFBPZTZlS2UwMFJGYzlIcHhWdU9ob2U3akpHSkoxOWM1TjA5b1Vxb0xDcC1qMUV1OGxWZHAzMTYyXzlsbTg2c1BvQkNYRjBpRVpodWxRdDlYS2pzUU9TQ216dHl5TU9NU1VlU29qa2J6TEVLdFlJU2t4aUs0cVpRODFGZFBmbzkyWmJrWFR6WWxFbWZacEdOd1Y1U3FBYnlR0gG6AUFVX3lxTE40NjU5blpuVjM0RHcxVUM3d3JWYWNDN09MaVJqbnRqVVVKZU1LUWIwUUxzLWhQeEJpRHlOdGRYY2cwVTBnODdwTlZNeWlLTDZaLU9zRlZ0eHlKYUc0NDA3VHVHOGJVUWY5QXY1dkRzU09hcnk5V0JpSEpSZUt1QWlyZThPTHA1X3hOR011eEdnTWhqa0VYUVNCV1VjSjIxWjFaaC1Idk90Q2hZUDBhaWVUNzB4M3VUaXpHUQ?oc=5",
-    "domain": "kold.com",
-    "outlet": "KOLD",
-    "tier": "local",
-    "published_at": "2026-12-01T01:06:00+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "Arizona",
-    "score": 6.0,
-    "is_novel": true,
-    "related": 2,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 5.5,
-    "topic": ""
-  },
-  {
-    "id": "80573dc5306d",
-    "title": "Valneva secures up to $75M defense contract for US supply of vaccine Ixiaro",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRGF0UUl0YVZrdXNiWVM1dUdJTjRDdHFWSDN2QVFCUFZqSW05SkdmQm9ybHc5ZEFsRjRZUm5ZNTZRcFEtcmo5ZWZ0bVhUc19CdEZGaE04Qkg5Q0VJeVJycE9YRC1oUDFMNEdFb01uZ3VKMkVaQjM1Y2NPdnpiWG1LSFN2ek1mX0g1U1dLX1ZCY0ZWLWs3MUpvby1qTHNwZw?oc=5",
-    "domain": "fiercepharma.com",
-    "outlet": "Fierce Pharma",
-    "tier": "trade",
-    "published_at": "2026-11-30T20:20:11+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.0
-  },
-  {
-    "id": "418f2a3dec58",
-    "title": "Dog among 4 new screwworm cases in Hidalgo County",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORW1sSkpOYVJNdnExdzR0clZnUlZJUUp5dWRtdjRJdkxlX211T1FIdDZaY01KM2dEaUU4RE5NcUUwNTdCUl94LXBQWHFyX25mNEc1N0RlMkVBY3lxSUh2N2FCNE1hYVhaOTRIRVhIN0x2RUtKSkRHT19CTlNGSjdQQ0FIZ0k?oc=5",
-    "domain": "krgv.com",
-    "outlet": "KRGV",
-    "tier": "local",
-    "published_at": "2026-12-02T18:19:25+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "Hidalgo County",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "51eebff6cde6",
-    "title": "Vermont measles outbreak hits 13 cases, state’s worst since 1993",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFlIcWpndzZ3SS1YQWdVbm91TXM4ZWRjWU5xemYyaVdzeEIzSGFZb1g0LV95ZXo4NFllSFJIUGd4RlFaanNBS01VaDhpZXFPeWpaaXpXVTF0M1RzZklFazZ6Z3hIcUlJUHdZcUVHcVlHa25hRUt2YUljd2JWbkZWWDZnelVpczNa?oc=5",
-    "domain": "bostonglobe.com",
-    "outlet": "The Boston Globe",
-    "tier": "local",
-    "published_at": "2026-11-30T23:35:01+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Vermont",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 5.5,
-    "topic": ""
-  },
-  {
-    "id": "4f5c82ef3bd1",
-    "title": "Confirmed Measles Cases In Minnesota Now At 228",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZFpIQk5aYzFudFpNZHNEeF9NaXRJRDlMaW9BWW5URnFuU09xdDF1VTVKblR1c2pnSXNDUFVjNndWelIzTFlUSXFTNnU4ZklFMlQ2UDhOcGZ4c0tZb1dJZEthQ3pnWHRzYmt0eEFmLXkwU28yYk5hOEZOOXBjb3VhWUhRdXluSFhaeG9GQXRfTQ?oc=5",
-    "domain": "lakesarearadio.net",
-    "outlet": "Lakes Area Radio",
-    "tier": "local",
-    "published_at": "2026-11-30T19:41:10+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Minnesota",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 5.5,
-    "topic": ""
-  },
-  {
-    "id": "e07965b8399c",
-    "title": "State sees 400 measles cases this year as outbreaks in northeast Ohio continue to spread",
-    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNDlIR1hIZFRtZUFYcDd6QW1DZHFOek5INmE5VXpPeERIXzk2RllGN1BJZTc1THdzMXZ0dmgxOTRMX3FBWmx1TFpOUzdrXzN1QUpTTnJ5RGt5NUI2a3JiOEtsYlM2T29PTWVWbGtjWEJwbzBTVDlHRUo0TFl3SDlHV1puYmd0SW1HaUYzM2tFSU1WOE5fbGlMMjNTcE9WeVRwR3pTMUYxV1lGejZidWdUVnZCMnc5UzB2TjhkVzJwYnpReEFIS1U2cE5ncnlPZS0ySDNuSnEzRnFqY0stODRKVGNVaW9kZnpISUU0NVl0aDFDeGp0MWRvWFRVTUZwcnQ0VUkybWhsZw?oc=5",
-    "domain": "daytondailynews.com",
-    "outlet": "Dayton Daily News",
-    "tier": "local",
-    "published_at": "2026-11-30T18:51:51+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Ohio",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 5.5,
-    "topic": ""
-  },
-  {
-    "id": "bc54c35d3bc8",
-    "title": "Bangladesh Measles Outbreak: 8 More Children Die as Dengue Deaths Top 2025 Toll, Straining Hospitals",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb3lKVG93c2NLQmJ5dlVPOXpPaUVocDRrRi1UMC1XMFZmVW91X0txWHluWmhsVTRublVzQ0R6OWY4V1ZCN19TVXVCemdzNVg3dUpWR1pQYW9WLVQ4OXNZVEk0N0NXMUt3SHZHTmJtS21YR0JuNFRQT3BNUDlfa2s3QXdxa2VKSlRjQ2tHdU9ydV84V3NkRVlNakxrRUxTRkpaVnZLbEU4a2tsVXVZQjJHTmxSclYyeUY2UlhQRXNXMDZQYUVOUDZCUGtydkRrOVo4MW54dEJmQU1Wal9senJKZm5jZDU?oc=5",
-    "domain": "techtimes.com",
-    "outlet": "Tech Times",
-    "tier": "local",
-    "published_at": "2026-11-29T03:10:31+00:00",
-    "pathogens": [
-      "Measles",
-      "Dengue"
-    ],
-    "location": "Bangladesh",
-    "score": 6.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 6.5,
-    "topic": ""
+    "base_score": 4.5
   },
   {
     "id": "91aa3f861d61",
@@ -887,6 +278,168 @@
     "base_score": 5.5
   },
   {
+    "id": "212cdf39dbf0",
+    "title": "First measles cases of 2026 confirmed in St. Croix County amid state outbreak",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONkdfZ2Rwd0ptV0xUZXBrYkYyVVc5NXNDU3ZMd3d2ZjJ4RVFDZUNkWE9aeTZneG5kQUxxZ19KS3pWRzk2Skh1NloxaXRON3dsYmtWZjA4UDJBc0hpei1HT014T0tJekIwcGhkZV9tLXJvNTRmeE1RM2RleWg1bkxCMi1haVhMT0MtWFdxMzZDeklCXzgzNWZMTEZQanhLVnBIZW1FR29pLVVXRFYta1NMemhqWENFVW81NWoydG41ZE90endmSkhmcmpsclZ5UnBoTExzV0FNd3VWYTNoTlpDb09HWmplNDhTUWotN1lhVlg4eEpNMFZ0UXZB?oc=5",
+    "domain": "hudsonstarobserver.com",
+    "outlet": "Hudson Star Observer",
+    "tier": "local",
+    "published_at": "2026-12-02T22:27:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Croix County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "798a542479ce",
+    "title": "Seneca County measles cases rise to 158, 17 residents hospitalized",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQTFQZUVZdEE3S3F0ZXZfMTB5SnlwcFpFYUJ0dThZdHZUcW1iQVcwc1BPNDQyNF9pSUF6RlNTenNQaS1iQ2Jkb2FVclRWYm9lRGxlQXUxUzRaeUk3Mk9KenByanlBTm42cGVEMzRwX3B5eUE3ek95VXhEd1lUYTV6dTQxWkN0SzVydmJrTTZ4NzNCZGlvTlk3RTVsQVNkNV8xN2FXaWo3dG45NnZVQ0HSAbMBQVVfeXFMT2gzSkM0TDZDN2ZkbjdoeWd6RmotS3FPOE9DcVppRG5ZSldDanZFeUNuamNIZXZrSjViSl9JRWp1T2lhYlFuTVVpYWs1emhxekc2N0loNzNmWmV3MllwWXBjTG1xR3d0Z3ZaSHVRbWtWWWNJMUl5NzNYYXpOSHpVQlllUUhIcnRWSGxSUV9tWFd3VXppLVNRa3VaUXFZY2NFakd0bmRXOTAwQmx5TVUxajV0NGM?oc=5",
+    "domain": "rochesterfirst.com",
+    "outlet": "RochesterFirst",
+    "tier": "local",
+    "published_at": "2026-12-02T20:05:47+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Seneca County",
+    "score": 5.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "52439409a587",
+    "title": "New World screwworm cases in South Texas climb to 9, prompting livestock restrictions and rancher outreach",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLVVITlNSd0Z0dUQ2SFJXYU9YVnQySHFITDFGRHRuXzB5VXI1d3doN0R0VEw1Ui05RDlUNklKOHRGMG1LY3VVVy12TlBxRlE1eXlxd09QUV9HRWNqZXIzdzNhUlgyeWdHazgxWkJ2ei1LMzBhVlJpaXF1VXd4MTBxWkhoZzZlOUVOZlhuU21HOEtqcC0zMmtYYzV0RWlHOVlOaDFFWFRTdzJVbmtVZTA3eHVTOFVnY2NYcTYzNG9jekk0OWpCQXBadkYxU0lsY2hzeURlVXMzMDFkRjJNUjFfVm1nN01OSmlfRmtudTBJQ2Rzb1Z3NWc0?oc=5",
+    "domain": "newsbreak.com",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "tier": "local",
+    "published_at": "2026-12-02T12:58:42+00:00",
+    "pathogens": [
+      "Screwworm"
+    ],
+    "location": "Texas",
+    "score": 6.5,
+    "is_novel": true,
+    "related": 4,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 5.5,
+    "topic": ""
+  },
+  {
+    "id": "418f2a3dec58",
+    "title": "Dog among 4 new screwworm cases in Hidalgo County",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORW1sSkpOYVJNdnExdzR0clZnUlZJUUp5dWRtdjRJdkxlX211T1FIdDZaY01KM2dEaUU4RE5NcUUwNTdCUl94LXBQWHFyX25mNEc1N0RlMkVBY3lxSUh2N2FCNE1hYVhaOTRIRVhIN0x2RUtKSkRHT19CTlNGSjdQQ0FIZ0k?oc=5",
+    "domain": "krgv.com",
+    "outlet": "KRGV",
+    "tier": "local",
+    "published_at": "2026-12-02T18:19:25+00:00",
+    "pathogens": [
+      "Screwworm"
+    ],
+    "location": "Hidalgo County",
+    "score": 5.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "af505a34acd3",
+    "title": "Lancaster County's 2026 measles cases top 600; 37 people sickened in the past week",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNb0ZKY242WHhkNHVIMElVd2pjeWJ2YkhGR2RLdDFkLWxOdkMyQ1RBRzN0YWJxNXRkbHM3SnczNWJvUGo0Z3hOc21KX0dHQWlYSEl2ZnZHWWhFandHTFNxclJ2MDlaWmkzTktyeU9vRG9jSnhzNGVSSVd4U0pWOXRKWXo0LW5oNDYxTzY5RVBKc0pkTjRJRzY0ZzNiTTk0UEJKbGNHbkRSck5MSFJXbjRSdC1lYWliaXBSU0RYUXJCNEtjejBqenp5TEZ6VW56Tlk4ZGNSMnNwbWxhQkZQTWtHZEdhMmVaSkc3b3JKSDJJMlhlTldGV1lOQ2lOcmZhc2c?oc=5",
+    "domain": "lancasteronline.com",
+    "outlet": "LancasterOnline",
+    "tier": "local",
+    "published_at": "2026-12-02T20:34:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Lancaster County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "c7d50537eedd",
+    "title": "Where Chester County Measles Cases Stand With Outbreak Ongoing",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcWVzTG11bFo4Y0tUcWp0Qk1MR0FpSXpEc1VSbzZ0aGlkVjVhSWdkYXF4VlBQVkVPdUlVY3pmV3FTUTZfYW1XWURyV2pTal9Tb3MxckFYbHRsU2NqNmgyY21VbU9NMzJuQ016OWlzVEo4RndfNlFoaHlGaHN4SnQ1b2lZOVprd1QwRXZhb3plbk03RmEtbTMtVl8wOVZjZC05MXfSAboBQVVfeXFMUHF4YkRXalZPVXlVUXlzR2w5YndmcGJiQ2QyWldRZ01lN2NqV0R1RXA3M1VYY1djajZDa1hrOGdNQWduRFpxVEsyTXkxOHJnUmd1TzBUdFF2c2I0TU9xOHZMeUtqb0hyTWNWUV9IWnhMakxxQ0Z5NHNsNUQ1azBTaTc4U2JTWEJxeUVLQXQyYUFqcGZtLXJMMkVSY1FDQUJTeXpIc3IyWlVJbjNraUticWFrcmQtMkp5NjJB?oc=5",
+    "domain": "patch.com",
+    "outlet": "Patch",
+    "tier": "local",
+    "published_at": "2026-12-02T20:19:25+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Where Chester County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "96b5fa0596ce",
+    "title": "Utah family raises awareness of West Nile virus after mother's death",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHVlckJnNGN3bDQ1SmFlQTRRMjdxSXRvZVhOeUlOOHBhVm9xYXZYUWY3QkNJSk9OMkVmU25BeG84eE9Ic3VrX1htSzRZX3c2cUpPSG9HeWdnWUUxelZ5OENQTTlYcnhyajVtbTNwVzJkYWxCV1hCVjJ6Y3Z3d0ZRQnZoUV9QcHF3bTBiSDZNaWpRTG5LOUlvVmlwbHRUanljaV9ocWNxcw?oc=5",
+    "domain": "ksl.com",
+    "outlet": "KSL News",
+    "tier": "local",
+    "published_at": "2026-12-02T00:13:03+00:00",
+    "pathogens": [
+      "West Nile virus"
+    ],
+    "location": "Utah",
+    "score": 8.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 8.0,
+    "topic": ""
+  },
+  {
     "id": "779b40756ae0",
     "title": "Michigan measles cases on track to triple, state says. How to stay safe",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRHVqSDRnT19IWVhobUN0OG5zS1hwNGZXZTFSSUx5b0ZEMUdBWjJJZDVRTllfQjdJMWhOUDU4T0xkaGxtOV9fbzljZlhCREVlbmlON29PM19kTGxsM2tsVlhBNjZhSVBfZ1E0U2RpbFl4WTZyUmtZNEQ3b1RPYS1zS0pnYVpOd0tVRGVIcDV2cVd5N00tYWlZcGlERmIxZ2hjUi15V3oxSFZVbjhrS3RfdGFKUkpvZ2JXZU1GR2lhZE9GdE1rLTVWTWhJYkRYMEJKSWJLNlhvUTlDd2RTNGJseVVIVQ?oc=5",
@@ -908,6 +461,164 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "c316ce560144",
+    "title": "First measles case confirmed in Langlade County",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTE5jQ3hVNW00NXpvZXE5TkhCNzR1Q25WUEx2Z1FXSHJXZ2hCVVJrREU5eUpuNUo3bDJBbXoxV1FJWERaalZFMzlKMEFmZll6blE4bUFnTThpd2RTZGx3c2MxeXczcm1ZY29XRWg2YW9Mb1FscUp2aGVwRjBCZFBvSUV1QdIBlwFBVV95cUxOZ05XTWVkeVBhdWlWUDBCWjZhR1V1WGpXa1RXalRkMTlxRWlxLUt1dU13WDhGNERqbkp2am5pOHhnVExESURqLVp0Z1lxeWhEQ1NsenRrdXFwdFJhTUxZbENJTkRoQ3MtbjZhdTNLMElIUGlEaFhqTlRiVVMxa1pzanJsbThsOHhsQkxDZ0NRZkJjZDZzTTZv?oc=5",
+    "domain": "wsaw.com",
+    "outlet": "WSAW",
+    "tier": "local",
+    "published_at": "2026-12-02T18:25:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Langlade County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "c7cc7c22a568",
+    "title": "5 signs of deadly meningitis B that you can mistake for a cold - as new outbreak confirmed in UK schools",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVWlOLTZ5RFcyUm5iZTA5WWRDR2JLdjBPRzZEZng0VFZtaU5OVGtfNUlXUzVPb1lxTHJ5b2p6Ymh1ZHNDSlcyUEM2ejRZdjRjTXlGS0N4Ny1xX3Jmc2JZMzhrUjVYQWtDN05ZdklHMmpqSmRuOEVCQkRtaFVFZ3p0aXhvb05McFpRSEtSMThB?oc=5",
+    "domain": "thesun.co.uk",
+    "outlet": "The Sun",
+    "tier": "local",
+    "published_at": "2026-12-02T10:05:00+00:00",
+    "pathogens": [
+      "Meningitis"
+    ],
+    "location": "United Kingdom",
+    "score": 6.25,
+    "is_novel": true,
+    "related": 9,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 4.0,
+    "topic": ""
+  },
+  {
+    "id": "021ebada8c76",
+    "title": "Report Suspected Cases of Screwworm",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeUNBVzBNaXg1cXBPaEo5YWZEU3J2SVNIdjJkMGNQOGdhSTlkVTNvdzMyakxRTEltUUZScTFKbkVtQnNzWF8wMDd6eXV0WElMNHpBcHNva05lYWtGN25tZFlkU1dOUTR4MVdWY0hGSlRhcENCSEVfQTVOS2RjYU8zN3FoR0hGZ1R0dWtSTHp5cUo5RVE4ZXdISzFiRV94VWRUckZMRHVpaHVxUlp4S3h5U0hTdC1pSGlRN1dyUUQzVHJMU1Zn?oc=5",
+    "domain": "usda.gov",
+    "outlet": "Animal and Plant Health Inspection Service (.gov)",
+    "tier": "agency",
+    "published_at": "2026-12-03T08:51:05+00:00",
+    "pathogens": [
+      "Screwworm"
+    ],
+    "location": "",
+    "score": 4.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
+    "id": "f8e78cc30184",
+    "title": "As measles cases and deaths grow across Wisconsin, doctors urge vaccination",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSktxY3otR3hoMG0wMUxNdkRwOE1STXJKck9VYWtvbVlLdnRudVFwLVRmWS1WS3ZzYzZCTDlTN1ZRTUJjMUxjSzdIY0RjRHE0eDZmNThTSjNDTW9MNHFSRmFQTFFKTE8wZnRzaXhrSFJIOFJPWDhJaTI5SWhIUlpwTVhzbTJsVjhOODhSVy1iZFFHWXE2OVhB?oc=5",
+    "domain": "wpr.org",
+    "outlet": "WPR",
+    "tier": "local",
+    "published_at": "2026-12-02T21:14:08+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Wisconsin",
+    "score": 5.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 5.0
+  },
+  {
+    "id": "3a1bf65d0752",
+    "title": "US loses measles elimination status amid rising cases and declining vaccination rates",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0hqdFludDlrSW5DOGtxZTRiQzhTSzNsb21mcGkzakVfMDMxWGNkcGkxQ25RZTBSamJnMll1blllck9PSWRTS2x2eWhCSmE1aktYMUttNnhJbXBpLTRIUXJLajFXbkhPamxSamZNNGlTQloycHZuekV5bGdtWnZwRTluWmFPbS1CWDJXZC1aeEFrZU1vWk9xY2V3NWR6ZmJQeS03SjdBZmRoN0E3bmc?oc=5",
+    "domain": "thesun.my",
+    "outlet": "The Sun Malaysia",
+    "tier": "local",
+    "published_at": "2026-12-03T01:50:52+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
+    "id": "54311b1205ef",
+    "title": "407 malaria, 1,282 dengue and 41 chikungunya cases recorded in Delhi till Nov 28: MCD",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN1VsYWJySXhRZ2RhZnV2dGt0bTVERE9BYnpudXFmSVp6T0JEd28xQ2FHNVoxMS1VMU1ad1p6TnNYbmJ2czZqQktFQW44b1U4SnpkWHlhLVlTakJ5WERiOENBZHdZMk1WZE1TcUdmb0M3eGc4aGJ2NFAyR0hPakJyZDMtZjMyZlJNX1hhMVRlZmx1UF9sZmJ1c2NrRVdoeXMxeEljNGttNmVUbE1HNUFiSWNYQ2hLTzdKUlBqR3RpQjdQMVlU0gHKAUFVX3lxTE1jd0hHU2FrdDAwb0dWdXd3V29CVEpaYjRWbnFvVHV4a3BId3hHNGI1QUNEWE0xUzFreGJoVXF0V1ZxZ0R1WGtwcUxtSnZPVFB1RnlkUHBfdzdLVkVwUWtwQjktU0hSQm04V1NleVV5bE5zY2Vrd3VJMGk0UHVub2lXcHFpd204SjFadjdvMFlzc1ltU2E1RFJuT01VcHpBSThBWHVmRnUyRU8wa19kZl9ReGxmNXJrbTFJZGtkc1dCM3pwaDVxX0NOdHc?oc=5",
+    "domain": "cnbctv18.com",
+    "outlet": "CNBC TV18",
+    "tier": "local",
+    "published_at": "2026-12-03T04:57:56+00:00",
+    "pathogens": [
+      "Chikungunya",
+      "Malaria",
+      "Dengue"
+    ],
+    "location": "",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
+    "id": "89afea7f0d9a",
+    "title": "First newborn dies of congenital measles in U.S.",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdzU0ZGMxdWNUZDgzZmJudGxMWmkwVmh1d003ZmVMRkg4TkRrUHBITGNtQVU5aHBWS3NBc0tabS1ZSGFZcmFpZHZ0T0FlVkM2YktSYkxqSVJGX25XLUtrUVlaNUUySGFFWU5ZS3NBaWptVXI0Z0VjTUx1N0U2Y293UV9ERUVxaU92cWtBeEdObW0zX0ZXaEFYZ0pn?oc=5",
+    "domain": "nbcnews.com",
+    "outlet": "NBC News",
+    "tier": "national",
+    "published_at": "2026-12-02T18:00:13+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 6.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
   },
   {
     "id": "10dc96529b8d",
@@ -933,6 +644,50 @@
     "topic": ""
   },
   {
+    "id": "c5b990b697c9",
+    "title": "Syria reports three confirmed Polio cases and 366 suspected cases",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTmFubFpXa0JKRFlxQnBYZmloWE9OT191djREbGtNRXZmamxwc2ptckFmcG50TXNWS01VbVl2MTFfSWstcHhjdGtNWGQ5RUZETDV1VThEMnlwX2J5VjB1eS1xVHk0M2VNSmtadGNtenB1Rzg0VXBtMEJsLU5DeGl0bnY0QjlSV1FQTzdlLW1ES2lDS3Jy?oc=5",
+    "domain": "hawarnews.com",
+    "outlet": "ANHA",
+    "tier": "local",
+    "published_at": "2026-12-03T03:53:56+00:00",
+    "pathogens": [
+      "Polio"
+    ],
+    "location": "Syria",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
+    "id": "76db721be3ca",
+    "title": "Fourth death connected to measles outbreak reported",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbTlkQUtXS20zUTVmc0tPV2FMUEVBMWhRRmlFUURtaVNyUjRTQ1EzZDllZG1mM19WVUlNcTI1Z1ozVmxydmg1aDV5WGNFNVJsdVpRU2l4aHRRVkpVLWRQeDA2OHpDUDNXUlpxQ0xOTzZJZjN6YzZsdW1MWUk1ZXJaNWd4cjRBengtN3BrSjV6M3QxRmxleUR3YQ?oc=5",
+    "domain": "plymouth-review.com",
+    "outlet": "Plymouth Review",
+    "tier": "local",
+    "published_at": "2026-12-03T10:41:04+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
     "id": "163ece47d5cb",
     "title": "Probable measles cases reported in Lawrence County",
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMU1KX3dGeWg1VHhjbHVOZHdyVmRDb21yRDNFdEc0UGtmOGxlTkt6cElCSmFMNDcwMzEzT21va2NxMW9lUW4yN2JUaFdpOFN6dUlaVElyM3Z2TXkzN3VtOXVtSjNKXzRQdDZldXRKNEkxaktMMU5HVHJsTy15WTdXQlRLSGZhU0pvS1pXalp0X3JvYkN5MVlFNTdjOHdaYnV6MVFNUy0yYXVJdWxXRWdwSW9SQWRMeGdWbUNYN3BETl9MOXhFNG5pSmJpbm50OUJ5d1E3bW4yemZibGw0?oc=5",
@@ -956,6 +711,167 @@
     "base_score": 5.5
   },
   {
+    "id": "51d17670e1c7",
+    "title": "Nigeria records 8,000 cervical cancer deaths yearly as Tinubu extends HPV vaccination to young women",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcWctNDVydDJNb2xFemtJS3Q5Q3g4cjdjUHctQ0o5NTFQbkRobXlfX0pJTWtydFdYcm1xZGYwNGNlWmJrdjY4NmxJZzB4dWZwV1NzUVIwNjNwUmRfdzVEbThWREQ0NnViR3FQS211bjFiNy1TcEF5MkJlTFVVZVdnRVJQLTl3MDRLQ2x4MEMtU2I0Z0JyZFF0X0JYek80bGpKemVtSlRTMFpSZF83ZVE5ZFQ2THhNeFJUdGhPV0t1QnRBZk95SW5ranhZTjUtSmVJSXfSAdcBQVVfeXFMTlZzYzZBWHpBdng1NW5Ja1oyWHdUQllTUUIzYWpuYmZtTGRvZmw5VEVMalIwMVlrbVdmeFZILUhNZjByMmE1S2l5M3R1OWJmVUx3SGJMdWdjRmFfeVB6eUxHSGhubnVIbGc1bk11dGNuRVRfU2JnVDhONlRVM2t3YzJVTVdCcm5ScC1kTWdkUDg4dzVJTDNkQVpQSDIwMzBLVjc3YjRPM3R0TnRIZG9pNFVJWkdPRnk5eElQdGlOaE9qeUdvaUJWeUZtT0x2Y2JzZF9fSDZOUDA?oc=5",
+    "domain": "vanguardngr.com",
+    "outlet": "Vanguard News",
+    "tier": "local",
+    "published_at": "2026-12-02T15:22:30+00:00",
+    "pathogens": [],
+    "location": "Nigeria",
+    "score": 5.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 5.0
+  },
+  {
+    "id": "382518639e89",
+    "title": "Pennsylvania state representatives plan to introduce legislation to combat measles outbreak",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2pFLVQ3eEN0UXE2T3NMLWF4VER2TzlOZzFMVlFJdldDTERqcWtNR1hhUC1XbjNLMWFXVk92VFVLWW5EeEpFM01LSlRyMC1ZT1k5STk5dDZreWZVdWZ1LWVUSE5ZSGxNUEw4Y29kRXdZYlNOQWxrQV9LSlprZmo0VGxOR1QzQ1doM3hzRDdoOVBIaFRoc2VLSWoyR0FmLUluejd6XzFMQUMxSWdzRWpkS2VHTW8wQTNob1l0VTlLc3VGWXpDak5hb0FHaGwzZw?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "published_at": "2026-12-02T22:36:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Pennsylvania",
+    "score": 5.25,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 5.0
+  },
+  {
+    "id": "07f20fa0300f",
+    "title": "Sri Lanka records 114,500 Dengue cases and 83 deaths",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjg5RjY4Q21HVUpOVnM1bFBpQmVpOGp6eld1V3pMUDVmY1U4Qjd1aVpXcnhvSklIMnN6QUxKb2JseWNYQVU3dXFxUDI3SFVtLVl2MHJ2TjBneXpGTnJTYk9IcWdCQkhHeXU2bUF3dXY4UTlRTTZObW9lOXd0a0xGXzNNVUNWZHBhQnlLY1JMNA?oc=5",
+    "domain": "hirunews.lk",
+    "outlet": "Hiru News",
+    "tier": "local",
+    "published_at": "2026-12-01T10:41:15+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "Sri Lanka",
+    "score": 8.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "novel",
+      "death_update"
+    ],
+    "ref": "",
+    "base_score": 8.5,
+    "topic": ""
+  },
+  {
+    "id": "9bb17b0d64ad",
+    "title": "Webb County has 11 active screwworm cases, USDA says",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUlJtd1BCYmNTdUNDaVNxMGFjLVlCa0tfOXp6dUpKM0FQYXpLVW1qTkVsdmhWRS1POVZtbXpTNDlxd2MwS2tDMjVDbEZFZ2NCUklSNnVNTEVsVV9hQl9obHJyXzBEZW14WUhqd3JWVmtXWUFoajNLUjJrLTh2MGZtdXdFWUU1ZVJ0YnZR0gGfAUFVX3lxTE90LVEwUUljZkFXdkxCbHFSd3dySmhqZWtvZElzOEJ2aVZqV1I0NHFaeFZ3aEptY3kwaDJOVW5XVjgwQWRzVjZNTzhwYktoVTYyRHJheVFCclQtaUQyQlE2X0kzUmJiTnJVcDltTnRMRVE5OWN5Tk9LRHI3cGwxU1NfRDlzckhSQ2R3T2k4OVdxWWtVOF9nWUVPdWd4ek1VYw?oc=5",
+    "domain": "kgns.tv",
+    "outlet": "KGNS",
+    "tier": "local",
+    "published_at": "2026-12-01T18:25:00+00:00",
+    "pathogens": [
+      "Screwworm"
+    ],
+    "location": "Webb County",
+    "score": 7.25,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "us",
+      "milestone",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 7.0,
+    "topic": ""
+  },
+  {
+    "id": "03e018500512",
+    "title": "CDC head outlines five-point plan to restore US measles elimination status",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZmZHYkNjai1INnFjbnFYVlliYkxHeE9sMTF1MlRtU1FVNjlfelhOU3JGWGU5VE9BeGxkbFF1bnpkZ3FvT1BtSGVCRlpHUHJ3NERaTmdWUkpyTkEteXl4WEl2LVVVaThuRElaMXQ0SnN0Yno2dVhSd0U2b0RCLWVZZ1RLWkpWeDVhOWU3Uk15bWRLVC1uVjE1RUMyLW9yZ0hOWnE5OXM4ZWc1ckVCem9CV1h2UG42eGlyLUNnSWNSVUN0QQ?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-02T23:25:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 6.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
+  },
+  {
+    "id": "89543fc22141",
+    "title": "Rise in mpox cases leads public health push for vaccination : KPBS Midday Edition",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSndPY2t5QVFxS3hrVXU3UWROTDVYRWtNUjF5eWg3N2RXczhpVUFsWEtfbGdhdXdWeS1nZUNGcnFWMEhjRDYyd2lFSUp0MzNqOEt4U29MUmNDQ1V6dFBUQmE0TFR6X1BUS3BkbDU0SW01VW1JS091MkJDeVV5dDdxLW1DRVpGVl9xNWFDQnZpNGttN2dvMXFKb0g3cE1KTGF1X3lTa3doQzN0VTRpTE8tV2hienVYQThsZXpQVjlCWEtIT3Yxd3Ixbl9iRTFaeWo4RGRRa2RkU1NBUQ?oc=5",
+    "domain": "npr.org",
+    "outlet": "NPR",
+    "tier": "national",
+    "published_at": "2026-12-03T06:56:23+00:00",
+    "pathogens": [
+      "Mpox"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
+    "id": "0e83cc0dbcca",
+    "title": "Flu cases rise across the US as CDC reports 4.6 million illnesses and 3,400 deaths this season",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOW0zNXctVHk2Qk9TWTB3U3FqOUtPaXhSWGw3SnNqT2xLVGdxTkMtcXJCNW5YbW9iVzl1Si1fZmtvN3hqdFJwZTI4OGwxNmc1UUhCQ25ZSEpQVC1sbW9lYjJUdk44Y3FKQnBBdVh3WEFYZXhXSWUtaDJ1TUFUUjBJTGpHbkQtbzhaQ2ZDejl2d0dwZXBpamhxaTVRWHhzTEE2MnVtQjlDSXFwUFRmTmdqU0hZSQ?oc=5",
+    "domain": "wtol.com",
+    "outlet": "wtol.com",
+    "tier": "local",
+    "published_at": "2026-12-01T15:46:00+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "",
+    "score": 7.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
+  },
+  {
     "id": "71ad841bef01",
     "title": "Confirmed measles case in Franklin County",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rNWNJYWVhRlNwbTgwUDNDTnBydHBueS1IbHBwblZxenJhTWt1SFFqT2hLWWJIeFBSeW42R01Ra0JfX3NUb25hbVRKRHVjbVh2NEdkcWp3aG9aSC1BQmVxZjJKNWNSYU1HSm9zaG9tLWFpdk9KYWZWaXB3?oc=5",
@@ -977,6 +893,73 @@
     "ref": "",
     "base_score": 5.5,
     "topic": ""
+  },
+  {
+    "id": "4855f7acc03a",
+    "title": "'Real-life consequences': Pennsylvania Gov. Shapiro, RFK Jr. spar over measles-associated deaths",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTJ5Ukw2X0ZnT1VaWVdSaklNd2lEWGl2VmR6NncyeDBMYzhMamwwcHBsWURQYmxBT3hYdjN5Y1FjdUtrRjNxMHQ4R2hfd296amhSVTFta2FsUUJ2TjJLYkE3dW9aWTRVYnVNeHRHM01sY195NEY5MXZxUXZhUEU1UnVHM2NmWjN4eXpiYUMteTFaZGpjN3VtTjRTNjBQY19wN21MNNIBqgFBVV95cUxPRTUwYmhwOUcyV2R1b1RTV0Ytek95RkRyYnUwRjBRMDRkTUw2dXdyRnVNWHpJR0Nvd2hZVWl2V0pVRXJWQjNyY3FITXdBb0JMN0twbXRGYW43ZFR3SmZkb3JXQmw0VGNDVTB5eHFXeE1TMl9tVW85WUFiTk9MOGtVVEZCelphTUdhWDY0YVprem81ZG5BcG5DTVlsT1AxeFZYQ2h3RGxCeGU2dw?oc=5",
+    "domain": "abcnews.com",
+    "outlet": "ABC News - Breaking News, Latest News and Videos",
+    "tier": "national",
+    "published_at": "2026-12-01T06:29:24+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Pennsylvania",
+    "score": 7.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 7.5
+  },
+  {
+    "id": "35a934cabe56",
+    "title": "New E. coli outbreak identified; investigations into other outbreaks closed",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYlFvc0tQNlZDVWtWMUZ3aHd6YW1VdXV4eGZ3bzRLX1RNaXFHWHBWQkVHLTNnYmwtZ0JBU0dqaFFNUTJyMnNfVDNpazVvMFc4bzV2X2FSdmJQSktGUXhhczdZS0NfZUZSMHZmWlEtTmJ2ajU0OWpLRGFVWTJia04wQ2M3S2U4X0Q4WUtOU25pSFlicTFqMW5PNzR0dld3RlVMcGhqRG52V0hZTjk1ZWdOMEd6dw?oc=5",
+    "domain": "foodsafetynews.com",
+    "outlet": "Food Safety News",
+    "tier": "trade",
+    "published_at": "2026-12-03T05:06:55+00:00",
+    "pathogens": [
+      "E. coli"
+    ],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.0
+  },
+  {
+    "id": "ee42aeaf5cae",
+    "title": "Ebola deaths top 6,000 in DR Congo as vaccine enters new phase of testing",
+    "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-top-6000-dr-congo-vaccine-enters-new-phase-testing",
+    "domain": "cidrap.umn.edu",
+    "outlet": "cidrap.umn.edu",
+    "tier": "trade",
+    "published_at": "2026-11-30T20:24:00+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Congo",
+    "score": 11.5,
+    "is_novel": true,
+    "related": 37,
+    "score_reasons": [
+      "mortality",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 8.5,
+    "topic": "policy"
   },
   {
     "id": "a12980f45851",
@@ -1025,185 +1008,24 @@
     "topic": ""
   },
   {
-    "id": "217b4d6a42c6",
-    "title": "Measles case confirmed in Winona County",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CcVRfVndsYU80Z3RubVhwbkZFR2VIM1paQnhrTXl6cEFrSm0wT2w0c05tSEltSGRhQUl4NVYybkgtSi14R3JtTXJwSUlpWlBWMUgtVUsxUmFJalFBY1pMcFlBa0lVVm1wbjktYzhTY092bnRXUEdrMdIBjAFBVV95cUxNOWZEQlJHNEZ6R2dnajRHV1FBVGUxTC13MThvZmNmeV9tRlZzN0JURXBkQXNlYThKM1JMRG9LNUI0TldZcWl5UVNiMnMzOWJLUFdFaXJ0M0JrVjVRNDRZQUF3YlVwc2pjcE1keEJ0WmlfZjg3aENSMFo0bDRreFRrNVljdXhxajdhQTRWQw?oc=5",
-    "domain": "kttc.com",
-    "outlet": "KTTC | Rochester, MN",
-    "tier": "local",
-    "published_at": "2026-11-30T23:19:00+00:00",
+    "id": "b45c4c356014",
+    "title": "Oxfam report shows neglect and missing aid gave Ebola outbreak a head start",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZWRodnFBOXVmOVM0MnR2dTlJQWpsU1RTdVNsUTNQS0xlQ0tXWDBQbWNYVVpXbWF3dTRZU2s2cTh2UklRLXlWVWdlZWZsT2d3TjNKRnZHdVJCX1RpWTVYUTlSVGt0ajZpdTBEUWdLMVJOQWZkMTMxOWIyRVdCRzVrWXdRbEp6eV90aDczME9feXM5MVIzMmw5SHJSMDdDN01xQlE4R0o3WDZ6dw?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-02T21:42:00+00:00",
     "pathogens": [
-      "Measles"
-    ],
-    "location": "Winona County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 5.5,
-    "topic": ""
-  },
-  {
-    "id": "0b1197ad22b5",
-    "title": "17-month-old unvaccinated child confirmed measles case in Porter County",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc0ZMaFhfdU1WNDZfNURIbmtqMjJTM081cjNwN0dEVnozbjl4MWZnTjNWWWM4OXBCTGU1S0RvTEhjMkNDYmRGbjRCbjVDMUh5bS1vamJkcEJMWmZGRUVTWkk5dGRXUTlnOUxNanhpLTVtODNvOWxIMlZhMERvdzF3Y05pX0dWcWZnY0FFb1IxUjV3NEVvamZLNVpFRllFeWwteGlNcTJyTnVLS3RRci1xNk5MX2U?oc=5",
-    "domain": "chicagotribune.com",
-    "outlet": "Chicago Tribune",
-    "tier": "local",
-    "published_at": "2026-11-30T20:10:45+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Porter County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 5.5,
-    "topic": ""
-  },
-  {
-    "id": "2414557ee7a1",
-    "title": "Measles cases continue to increase across Florida, US",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOajVPZDQ0b0dRZEZJSm5na0huaUFKdHc2VjNVcVpDd0RvMmNYQWJCTVlnVm1tWU1QMUVSdWt6U0d3X2FQVlNFWU9fVXdjTEx5dHZ0WFhlV3FkNDA3WDVXZzVGMHNpampud3FDTmR1V0RVSGM2UFVxUF9haURkOGRpWXdkRFFGMmFuc2E0cE1mSXZaUUIwcXhsR3AyNjQ2MXBEcEtSNUNNMk5UTlFqbkQ2RQ?oc=5",
-    "domain": "heraldtribune.com",
-    "outlet": "Sarasota Herald-Tribune",
-    "tier": "local",
-    "published_at": "2026-11-30T16:46:39+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Florida",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 5.5,
-    "topic": ""
-  },
-  {
-    "id": "c8a2fef0be97",
-    "title": "Mpox cases double in San Diego County, officials urge two-dose vaccine",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNng5dFZrdE1kNGxsS1I0R0F3d2ZpRVVUMW1kNndqUlBnUXl5WjlnV250TE9RaHF2dUNJTkZCeUt5Q1JKSElFeExzSFR2czYyOVN2VVVJVE5ndUpDVjkteXVsQ29LYUVaWk1VcHNCVHVvNUhISklmMDF6b3pPRlNDdUJ0VmhBOW1qWVJRSExySUt2U25KQ1gwSEVsZmk0ZDR1SWhMd0NmbXVUSXpONVpRR2hLcWVJa1lXRF81dGxGNjNwVy1DdExnVms4LUVvSFhreV9SeVlfZkR5QmJvXzZ3WWlCTzVzZw?oc=5",
-    "domain": "cbs8.com",
-    "outlet": "cbs8.com",
-    "tier": "local",
-    "published_at": "2026-11-27T20:03:00+00:00",
-    "pathogens": [
-      "Mpox"
-    ],
-    "location": "San Diego County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 5.5,
-    "topic": "policy"
-  },
-  {
-    "id": "e6326c56ffe3",
-    "title": "Texas family takes ByHeart founders to court over baby botulism outbreak",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVks4T1BRM0R0d2xfZDlQU2xVOVNPbEctOHBHVy1iZ182cGFkUlFCNEphMHdDV2lMTXdFbHFWZ1hEQlI2dmZmS3RoLUgzcHZ0WFQ0Qjd4OGppYldJM25YOWhwVURkd0lZS3Mxb3RySmt5LWF4SldsMUpDU08yMW44WQ?oc=5",
-    "domain": "chron.com",
-    "outlet": "Chron",
-    "tier": "local",
-    "published_at": "2026-11-27T16:38:04+00:00",
-    "pathogens": [
-      "Botulism"
-    ],
-    "location": "Texas",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 5.5,
-    "topic": ""
-  },
-  {
-    "id": "89afea7f0d9a",
-    "title": "First newborn dies of congenital measles in U.S.",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdzU0ZGMxdWNUZDgzZmJudGxMWmkwVmh1d003ZmVMRkg4TkRrUHBITGNtQVU5aHBWS3NBc0tabS1ZSGFZcmFpZHZ0T0FlVkM2YktSYkxqSVJGX25XLUtrUVlaNUUySGFFWU5ZS3NBaWptVXI0Z0VjTUx1N0U2Y293UV9ERUVxaU92cWtBeEdObW0zX0ZXaEFYZ0pn?oc=5",
-    "domain": "nbcnews.com",
-    "outlet": "NBC News",
-    "tier": "national",
-    "published_at": "2026-12-02T18:00:13+00:00",
-    "pathogens": [
-      "Measles"
+      "Ebola"
     ],
     "location": "",
-    "score": 6.0,
+    "score": 3.0,
     "is_novel": false,
     "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
+    "score_reasons": [],
     "ref": "",
     "topic": "",
-    "base_score": 6.0
-  },
-  {
-    "id": "3cf98c37b103",
-    "title": "Irish authorities report E. coli outbreak at nursery school",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0J2RlpxSDN5X194UWlNeHBLVkxEXzFYcE9XVEdBS0x2MHY1M1NYSlM0bmZESHFvUFNlUWxUZmNiSGlJazg5ZGZuakZPV25CVnNNNTFXbHBwN1puTDZtN1o3M0paby1MQ0FnN2t4eEZYVHdDRUNRVnduN3BGMWFiSEN5Z3V5WllPWGNGSEhWY3Azb3BzRDlfaFYyYzg1ZTA?oc=5",
-    "domain": "foodsafetynews.com",
-    "outlet": "Food Safety News",
-    "tier": "trade",
-    "published_at": "2026-12-01T05:06:15+00:00",
-    "pathogens": [
-      "E. coli"
-    ],
-    "location": "",
-    "score": 6.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 6.0,
-    "topic": ""
-  },
-  {
-    "id": "51d17670e1c7",
-    "title": "Nigeria records 8,000 cervical cancer deaths yearly as Tinubu extends HPV vaccination to young women",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcWctNDVydDJNb2xFemtJS3Q5Q3g4cjdjUHctQ0o5NTFQbkRobXlfX0pJTWtydFdYcm1xZGYwNGNlWmJrdjY4NmxJZzB4dWZwV1NzUVIwNjNwUmRfdzVEbThWREQ0NnViR3FQS211bjFiNy1TcEF5MkJlTFVVZVdnRVJQLTl3MDRLQ2x4MEMtU2I0Z0JyZFF0X0JYek80bGpKemVtSlRTMFpSZF83ZVE5ZFQ2THhNeFJUdGhPV0t1QnRBZk95SW5ranhZTjUtSmVJSXfSAdcBQVVfeXFMTlZzYzZBWHpBdng1NW5Ja1oyWHdUQllTUUIzYWpuYmZtTGRvZmw5VEVMalIwMVlrbVdmeFZILUhNZjByMmE1S2l5M3R1OWJmVUx3SGJMdWdjRmFfeVB6eUxHSGhubnVIbGc1bk11dGNuRVRfU2JnVDhONlRVM2t3YzJVTVdCcm5ScC1kTWdkUDg4dzVJTDNkQVpQSDIwMzBLVjc3YjRPM3R0TnRIZG9pNFVJWkdPRnk5eElQdGlOaE9qeUdvaUJWeUZtT0x2Y2JzZF9fSDZOUDA?oc=5",
-    "domain": "vanguardngr.com",
-    "outlet": "Vanguard News",
-    "tier": "local",
-    "published_at": "2026-12-02T15:22:30+00:00",
-    "pathogens": [],
-    "location": "Nigeria",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.0
+    "base_score": 3.0
   },
   {
     "id": "3f7da5bbed84",
@@ -1228,6 +1050,75 @@
     "topic": "policy"
   },
   {
+    "id": "a1a356744520",
+    "title": "Indiana tops 300 measles cases in 2026",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS1E4RUZyQWtaOXlmS0hFa2dibW1tbmpYemxKNE5qUnNVLWd0SXJiRkt5QkloclRKS05GbFJvRUZaLUFWVmdmVUdZNExoWkNYaklmb3hwMDJBbmo2ejZod0kyWURPMjdlNEdwRUpaT3ZOakdRX2YzUkZlVTNVcThkUS11SHJwT3hVVWE4?oc=5",
+    "domain": "indianapublicradio.org",
+    "outlet": "Indiana Public Radio",
+    "tier": "local",
+    "published_at": "2026-11-30T22:48:58+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Indiana",
+    "score": 7.25,
+    "is_novel": true,
+    "related": 7,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 5.5,
+    "topic": ""
+  },
+  {
+    "id": "783005ed892e",
+    "title": "Ecuador reports over 50,000 dengue cases, 55 deaths through Nov. 21",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVE3SWlzeDI1VTktUDB3S0ZuMnlnTnlseC1ocXlhM0ZkLXF6VG10cmw5dF9yMlk2a1hJdFZLN0txbmpDLUJpYjVDZ3h3ZEdBOUtyeWRpQ3RKRFNUeE5LYUo1djl1SllrbHZsUGdPRlNPRUd0VDNSRWNWZm5POWFNYl9UbkpndDU0UHdIckxOT2hSSjF6c1lrVGU4TTgxc1pOcE1mS1YwcG5PMlhqSkFheVZKN2ZZRW1kUlE0?oc=5",
+    "domain": "ghanaweb.com",
+    "outlet": "GhanaWeb",
+    "tier": "local",
+    "published_at": "2026-12-01T12:59:08+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "Ecuador",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "death_update"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "d36888b675d3",
+    "title": "Funding cuts threaten global progress against HIV and tuberculosis",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0RFa0NFUmQ4Y0ZvbnRqNGJlWWVNNW55em5ja1lLVFFSLTRtYi00RElaZ2xDSWR5cVU3RnJFSE01Ync5d3NUbDB2Z3NySWZEVTVrUUNRTzRyUEpmVWkxR19hU1Rlb3VrLWo3cnZ4Rm5CdFBCekxxOTZySWxEbFJlczdjQlZhdUVUeGN0Qi1qaXBMck5aSmM2TTlPLWNRY3ZHQ2x4b3JvdlAxZUMtdGpia2xvYm0?oc=5",
+    "domain": "news-medical.net",
+    "outlet": "News-Medical",
+    "tier": "trade",
+    "published_at": "2026-12-01T03:14:00+00:00",
+    "pathogens": [
+      "Tuberculosis"
+    ],
+    "location": "",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.5
+  },
+  {
     "id": "4e537ebb8839",
     "title": "India sends 29 tonne consignment of anti-rabies vaccine, rabies immunoglobulin to Venezuela",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcUxJS0JCV0djVk9hUEpMRzdfMnN1Q1V4bWZuVHVmMFBna01XZTVUamg1emNOVDk3RE8zeVRQRGE4X18xVmpSa2duVGhkVTc4Y1J3YzBCcFYyc2REck55ZUVyNmVTQW9hdE9pbWlzcTJvUUppTTI5VFZlcGxPcWZPV2wzOFhxSW1OR2VJZVllYi1SUUR5ZGJXRDNCTWh6UzExdExsa2hTcTZsTXBTV1NZbHVMdVlQX1B3aXpZQTJOdWNrUTdpb3ZOc2RHcDhvQWc?oc=5",
@@ -1248,6 +1139,51 @@
     "ref": "",
     "base_score": 4.0,
     "topic": "policy"
+  },
+  {
+    "id": "a3cfaaeaa882",
+    "title": "Measles cases surpass 300 in Indiana, continue rising in Kentucky",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jcnZGVDJ4Y1RWM0pTYk5iX0lJNnozZDZtWFdOMnhpQjZ5bjg4ei11bGQ0Mm9laGpqNG1KRVRDR0tfcFlPbzdQSkVub1daNHdWMVAza1NMb29GME5UcUt1NFR0UnVFYkFqVDBIcXpvb2JHWEQ2ZlFtYW9WWnpQUQ?oc=5",
+    "domain": "wlky.com",
+    "outlet": "WLKY",
+    "tier": "local",
+    "published_at": "2026-11-30T23:34:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Kentucky",
+    "score": 6.75,
+    "is_novel": true,
+    "related": 5,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 5.5,
+    "topic": ""
+  },
+  {
+    "id": "c989c024bb2a",
+    "title": "US extends public health rule allowing entry restrictions on green card holders amid Ebola outbreak | Hindustan Times",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVkh4bk5XM3lzTzRNOXhqZ0VfWnZPcVZFQ3E1N056X1d4aWZibXc4T2ltUlpfY2ZBTzRtM0dwRi01ZlgybVlNTkNkSURyUjU1R3ZhM0twS0JCc2paYmtmNmhoWjc4QUNIY2dqUVBkNG1VSFo3SW1LOGEtanFBZ0ZVZEFQN1JHOUJQdHN4c2pPTVBGS3U1ZHlpOFd1ZVZBbDIxMXNDSmdDYjhYenF5c05WWlczdDBjc1ctMUN6U2V3UGpEaDJQQWQzMGtDdmJuVktYUjNCTG0xZXI2cUE0UGdCOVZucl9HR0NYYk5zdFJlaUhnVXNWNTVqa2VPbE13U0HSAYQCQVVfeXFMTjFlQUlZbm9rMm1JM3BPSml1eTk1N09LSl9teTZEa2FBVGd1Nmk0elZvWnRrVjhRRXZSWEc3dWZuMlJvWGtBVXNRM1JhX3FlT1hTbThPYUJaTkRhT3RKNHJZdlF2Z2pZNV9BbWNkT0c2MEdKc2dFSVZubzFKOGltTm1XX0VYT1Z6cEZncE01VFViU1Q3OWpjMjFDdUN3aFRmMERzb2ZUcVFLZmF3SGR1bFlVWEd6ZVdscWxlSG9CUTgyVEhEcmFUTGxoLWFEb05FU3JwUkpnMzdBd0Q2am5YcGpWNXhGRU1IZ0RoMzJ3dS1uX1ZjclVrR3RfOHdqbllJYXZROG4?oc=5",
+    "domain": "hindustantimes.com",
+    "outlet": "Hindustan Times",
+    "tier": "local",
+    "published_at": "2026-12-03T02:48:47+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.5
   },
   {
     "id": "f0952b7aec39",
@@ -1273,116 +1209,162 @@
     "base_score": 5.0
   },
   {
-    "id": "c316ce560144",
-    "title": "First measles case confirmed in Langlade County",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTE5jQ3hVNW00NXpvZXE5TkhCNzR1Q25WUEx2Z1FXSHJXZ2hCVVJrREU5eUpuNUo3bDJBbXoxV1FJWERaalZFMzlKMEFmZll6blE4bUFnTThpd2RTZGx3c2MxeXczcm1ZY29XRWg2YW9Mb1FscUp2aGVwRjBCZFBvSUV1QdIBlwFBVV95cUxOZ05XTWVkeVBhdWlWUDBCWjZhR1V1WGpXa1RXalRkMTlxRWlxLUt1dU13WDhGNERqbkp2am5pOHhnVExESURqLVp0Z1lxeWhEQ1NsenRrdXFwdFJhTUxZbENJTkRoQ3MtbjZhdTNLMElIUGlEaFhqTlRiVVMxa1pzanJsbThsOHhsQkxDZ0NRZkJjZDZzTTZv?oc=5",
-    "domain": "wsaw.com",
-    "outlet": "WSAW",
+    "id": "5ff10d2d85b7",
+    "title": "Virginia health officials urge MMR vaccination as state measles cases hit 233",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOa2JWTVhmNm15WEtOZll0b3M2LW5XSU5tNjRmZnNMM3E1WkphYXMzMzRCbTNiNGxuQ2diNzQyOWJGMWotSHRDYUVKY1lETk05Rnp2cHQ5cGlXY0I4UkcyWnpvMGp3clFfX3E0Zng4VlFDZ242MExfTkpsY0FnTjhhMmxZUEh6QU5PMm1CaFFyTGFKR19obXJuZDZXU2hQQWpWM09qaXRrUVNreDF4SzN5X3lYS1hTU2kzRllncDNaWUFwNGpGYXItalFWOFRKUFlmclhEZnRHaHd4YnJmTUtsUzZxQ0dwZmlpLWVSYTgxd2JPUkRtN2ZZ?oc=5",
+    "domain": "13newsnow.com",
+    "outlet": "13newsnow.com",
     "tier": "local",
-    "published_at": "2026-12-02T18:25:00+00:00",
+    "published_at": "2026-12-03T00:38:00+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "Langlade County",
-    "score": 5.5,
-    "is_novel": true,
+    "location": "Virginia",
+    "score": 2.5,
+    "is_novel": false,
     "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 2.5
+  },
+  {
+    "id": "3155cb88741a",
+    "title": "Nogales port of entry reopens to Mexican cattle amid screwworm cases in Arizona",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3hiX1l3SFBPZTZlS2UwMFJGYzlIcHhWdU9ob2U3akpHSkoxOWM1TjA5b1Vxb0xDcC1qMUV1OGxWZHAzMTYyXzlsbTg2c1BvQkNYRjBpRVpodWxRdDlYS2pzUU9TQ216dHl5TU9NU1VlU29qa2J6TEVLdFlJU2t4aUs0cVpRODFGZFBmbzkyWmJrWFR6WWxFbWZacEdOd1Y1U3FBYnlR0gG6AUFVX3lxTE40NjU5blpuVjM0RHcxVUM3d3JWYWNDN09MaVJqbnRqVVVKZU1LUWIwUUxzLWhQeEJpRHlOdGRYY2cwVTBnODdwTlZNeWlLTDZaLU9zRlZ0eHlKYUc0NDA3VHVHOGJVUWY5QXY1dkRzU09hcnk5V0JpSEpSZUt1QWlyZThPTHA1X3hOR011eEdnTWhqa0VYUVNCV1VjSjIxWjFaaC1Idk90Q2hZUDBhaWVUNzB4M3VUaXpHUQ?oc=5",
+    "domain": "kold.com",
+    "outlet": "KOLD",
+    "tier": "local",
+    "published_at": "2026-12-01T01:06:00+00:00",
+    "pathogens": [
+      "Screwworm"
+    ],
+    "location": "Arizona",
+    "score": 6.0,
+    "is_novel": true,
+    "related": 2,
     "score_reasons": [
       "us",
       "novel"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 5.5
+    "base_score": 5.5,
+    "topic": ""
   },
   {
-    "id": "a0d097124d09",
-    "title": "RFK Jr. says NIH cuts are 'painful,' won't commit to backing CDC director's vaccine guidance",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOGV1dmNyZTNOeHRHem0wSkFMSk5YQmg0Y09EODR4UEFLVkI0T2otRGNaTVpzNzUtNWdwbU95N2E1QWFidUFIQ3RHR0tnWi1rYzVGTDVlX1d2aFc1el9TNW5UVzNWWG9DZXRWU1JrUnJOYVM3RTB2dUhBY2NmcTJEbnU5NWxQXzNZRmxKSjlxN3rSAZYBQVVfeXFMTTZCeWhoRkR3QVVYOTd5THBjTFAtRUg4eVpURzNxeHhubGcydTd6bUdvYkFNS0t5QnB2X1RoUUk2eEVKTWRUN0ZRb2RnU2lLV0tZN0FUandWQ1kyRzZEc1daTXNhOFlhbHdrTGxHX0JtcXk2T010NDY4Nm9LUnlmbmhYM0dBYi16bnNRUkZvcVE3RHZLYjNR?oc=5",
-    "domain": "abcnews.com",
-    "outlet": "ABC News - Breaking News, Latest News and Videos",
-    "tier": "national",
-    "published_at": "2026-12-01T03:42:20+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.5
-  },
-  {
-    "id": "3a1bf65d0752",
-    "title": "US loses measles elimination status amid rising cases and declining vaccination rates",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0hqdFludDlrSW5DOGtxZTRiQzhTSzNsb21mcGkzakVfMDMxWGNkcGkxQ25RZTBSamJnMll1blllck9PSWRTS2x2eWhCSmE1aktYMUttNnhJbXBpLTRIUXJLajFXbkhPamxSamZNNGlTQloycHZuekV5bGdtWnZwRTluWmFPbS1CWDJXZC1aeEFrZU1vWk9xY2V3NWR6ZmJQeS03SjdBZmRoN0E3bmc?oc=5",
-    "domain": "thesun.my",
-    "outlet": "The Sun Malaysia",
+    "id": "c259acd59a22",
+    "title": "First case of measles confirmed in Wood County",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YLWRZQ0hTdVBXM3B0ZXctNVhva3BOSWVUZG1mS01SWUdkcHBsbWhhX2NKczd6bU42d2xqTUlEVzBVN2N5alFHTl9DWTdJS1dOYVdsaUlFMFROLTloT1ZlcWw0UFZDcVhnX09sNDBBbTlvZkJZV3dhQzNNRk9Qd9IBkgFBVV95cUxNTnk3SDdtakc1bk1KaUZkaDJEVUtUaGVQYUhHS2VUSkM3a1NDRVd6T1dNS3JIaW9tNDZYSnBsMU1Cd2J4SV9BenJXYzZkMWJqc3JqYS1Cak1nTFBiLWQxckNJVHE0UUlmM1JoTFFwSDlGc1JKOXV3Mkl2WkRmZXFyTDYzZDh6Q2Q3cThOZWN0NkFEUQ?oc=5",
+    "domain": "wsaw.com",
+    "outlet": "WSAW",
     "tier": "local",
-    "published_at": "2026-12-03T01:50:52+00:00",
+    "published_at": "2026-11-30T21:48:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Wood County",
+    "score": 8.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "first_local",
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 8.5,
+    "topic": ""
+  },
+  {
+    "id": "4f5c82ef3bd1",
+    "title": "Confirmed Measles Cases In Minnesota Now At 228",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZFpIQk5aYzFudFpNZHNEeF9NaXRJRDlMaW9BWW5URnFuU09xdDF1VTVKblR1c2pnSXNDUFVjNndWelIzTFlUSXFTNnU4ZklFMlQ2UDhOcGZ4c0tZb1dJZEthQ3pnWHRzYmt0eEFmLXkwU28yYk5hOEZOOXBjb3VhWUhRdXluSFhaeG9GQXRfTQ?oc=5",
+    "domain": "lakesarearadio.net",
+    "outlet": "Lakes Area Radio",
+    "tier": "local",
+    "published_at": "2026-11-30T19:41:10+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Minnesota",
+    "score": 6.25,
+    "is_novel": true,
+    "related": 3,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 5.5,
+    "topic": ""
+  },
+  {
+    "id": "51eebff6cde6",
+    "title": "Vermont measles outbreak hits 13 cases, state’s worst since 1993",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFlIcWpndzZ3SS1YQWdVbm91TXM4ZWRjWU5xemYyaVdzeEIzSGFZb1g0LV95ZXo4NFllSFJIUGd4RlFaanNBS01VaDhpZXFPeWpaaXpXVTF0M1RzZklFazZ6Z3hIcUlJUHdZcUVHcVlHa25hRUt2YUljd2JWbkZWWDZnelVpczNa?oc=5",
+    "domain": "bostonglobe.com",
+    "outlet": "The Boston Globe",
+    "tier": "local",
+    "published_at": "2026-11-30T23:35:01+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Vermont",
+    "score": 5.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 5.5,
+    "topic": ""
+  },
+  {
+    "id": "0e74773ea5b0",
+    "title": "Historic low in measles deaths, but immunization gaps threaten progress",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ0FoRW9CcGlKSVhLVk1vTEFZYUlxeUgzRmxmRTdBelRqNzJPS2Nqb2NhX0xpUXYzY2d2bGpEb2F0ZlhMTmhvUll3c2hNOXdMWGl4d0VGVTZXZTZWZFU0UlB5UTdRUlJxUDdabmNKd085SlN3eXcwNnVYMG05RGVMQUVyT0psSHE1azJHLWE0MWVwaFVJcV9JbWNmYXY5ald2TXRkMzVn?oc=5",
+    "domain": "paho.org",
+    "outlet": "Pan American Health Organization (PAHO)",
+    "tier": "agency",
+    "published_at": "2026-11-30T21:18:00+00:00",
     "pathogens": [
       "Measles"
     ],
     "location": "",
-    "score": 4.5,
+    "score": 8.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "policy",
-      "us"
+      "mortality",
+      "policy"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
+    "base_score": 8.5,
+    "topic": "policy"
   },
   {
-    "id": "03e018500512",
-    "title": "CDC head outlines five-point plan to restore US measles elimination status",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZmZHYkNjai1INnFjbnFYVlliYkxHeE9sMTF1MlRtU1FVNjlfelhOU3JGWGU5VE9BeGxkbFF1bnpkZ3FvT1BtSGVCRlpHUHJ3NERaTmdWUkpyTkEteXl4WEl2LVVVaThuRElaMXQ0SnN0Yno2dVhSd0U2b0RCLWVZZ1RLWkpWeDVhOWU3Uk15bWRLVC1uVjE1RUMyLW9yZ0hOWnE5OXM4ZWc1ckVCem9CV1h2UG42eGlyLUNnSWNSVUN0QQ?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-12-02T23:25:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
+    "id": "80573dc5306d",
+    "title": "Valneva secures up to $75M defense contract for US supply of vaccine Ixiaro",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRGF0UUl0YVZrdXNiWVM1dUdJTjRDdHFWSDN2QVFCUFZqSW05SkdmQm9ybHc5ZEFsRjRZUm5ZNTZRcFEtcmo5ZWZ0bVhUc19CdEZGaE04Qkg5Q0VJeVJycE9YRC1oUDFMNEdFb01uZ3VKMkVaQjM1Y2NPdnpiWG1LSFN2ek1mX0g1U1dLX1ZCY0ZWLWs3MUpvby1qTHNwZw?oc=5",
+    "domain": "fiercepharma.com",
+    "outlet": "Fierce Pharma",
+    "tier": "trade",
+    "published_at": "2026-11-30T20:20:11+00:00",
+    "pathogens": [],
     "location": "",
     "score": 6.0,
     "is_novel": false,
     "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.0
-  },
-  {
-    "id": "382518639e89",
-    "title": "Pennsylvania state representatives plan to introduce legislation to combat measles outbreak",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2pFLVQ3eEN0UXE2T3NMLWF4VER2TzlOZzFMVlFJdldDTERqcWtNR1hhUC1XbjNLMWFXVk92VFVLWW5EeEpFM01LSlRyMC1ZT1k5STk5dDZreWZVdWZ1LWVUSE5ZSGxNUEw4Y29kRXdZYlNOQWxrQV9LSlprZmo0VGxOR1QzQ1doM3hzRDdoOVBIaFRoc2VLSWoyR0FmLUluejd6XzFMQUMxSWdzRWpkS2VHTW8wQTNob1l0VTlLc3VGWXpDak5hb0FHaGwzZw?oc=5",
-    "domain": "cbsnews.com",
-    "outlet": "CBS News",
-    "tier": "national",
-    "published_at": "2026-12-02T22:36:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Pennsylvania",
-    "score": 5.25,
-    "is_novel": false,
-    "related": 1,
     "score_reasons": [
       "policy_topic",
       "us"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 5.0
+    "base_score": 6.0
   }
 ]
