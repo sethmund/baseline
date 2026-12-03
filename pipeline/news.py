@@ -438,8 +438,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if registered_domain(domain) in feed_only and r["feed"] not in direct_ids:   # topic pages found by search
             continue
         title_key = title_key_of(r["title"])   # same headline from bbc.com and bbc.co.uk, or a syndicated wire story
-        st["urls"][canon] = now.isoformat()
         if title_key in seen_titles:
+            st["urls"][canon] = now.isoformat()
             continue
         hay = r["title"] + " " + r.get("text", "")
         pathogens = find_pathogens(hay, pats)
@@ -462,6 +462,9 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         # a county with no state or country named: only a US outlet makes it a US county; otherwise we can't place it
         if location.endswith(" County") and foreign_outlet(domain, r.get("outlet", "")):
             continue
+        # remembered from here on: a story the filters above turned away is looked at again next run,
+        # so a rule change (a new term, a new search) can still pick it up
+        st["urls"][canon] = now.isoformat()
         number = headline_number(r["title"])
         deaths, national = death_count(r["title"])
         if is_policy:   # a policy story never counts as an outbreak's death update

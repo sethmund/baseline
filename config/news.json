@@ -273,9 +273,37 @@
       "tularemia",
       "\"bourbon virus\"",
       "meningitis"
+    ],
+    [
+      "covid",
+      "\"sars-cov-2\"",
+      "influenza",
+      "rsv",
+      "\"bird flu\"",
+      "\"avian influenza\""
+    ],
+    [
+      "salmonella",
+      "listeria",
+      "\"e. coli\"",
+      "norovirus",
+      "\"hepatitis a\"",
+      "mumps",
+      "\"valley fever\"",
+      "\"candida auris\""
+    ],
+    [
+      "nipah",
+      "marburg",
+      "mers",
+      "lassa",
+      "\"yellow fever\"",
+      "plague",
+      "anthrax",
+      "zika"
     ]
   ],
-  "tier3_triggers": "(outbreak OR cluster OR death OR \"pediatric death\" OR wastewater OR cases OR confirmed OR vaccine OR exemption OR \"elimination status\" OR recall OR \"locally acquired\" OR autochthonous)",
+  "tier3_triggers": "(outbreak OR cluster OR death OR \"pediatric death\" OR wastewater OR cases OR confirmed OR vaccine OR exemption OR \"elimination status\" OR recall OR \"locally acquired\" OR autochthonous OR variant OR strain OR surge OR hospitalizations)",
   "epi_terms": [
     "outbreak",
     "cluster",
@@ -322,14 +350,14 @@
     {
       "name": "new_variant",
       "weight": 2.0,
-      "pattern": "\\b(?:new|emerging)\\s+(?:\\w+\\s+)?(?:variant|subvariant|strain|lineage)\\b|\\bvariant (?:of concern|under monitoring|of interest)\\b"
+      "pattern": "\\b(?:new|emerging)\\s+(?:[\\w.'\"‘’“”-]+\\s+){0,2}(?:variant|subvariant|strain|lineage)\\b|\\bvariant (?:of concern|under monitoring|of interest)\\b"
     }
   ],
   "penalties": [
     {
       "name": "opinion",
       "weight": -3.0,
-      "pattern": "\\bopinion\\b|\\beditorial\\b|here's how to protect|what you need to know|\\bexplainer\\b|what to know about|\\bq&a\\b"
+      "pattern": "\\bopinion\\b|\\beditorial\\b|here's how to protect|\\bq&a\\b"
     },
     {
       "name": "research_coverage",
@@ -337,9 +365,14 @@
       "pattern": "\\bstud(?:y|ies)\\b|\\banalysis (?:finds|shows|suggests)|\\b(?:linked|tied) to\\b|\\bresearchers\\b|\\bsurvey (?:finds|shows)|\\bmeta-analysis\\b"
     },
     {
+      "name": "explainer",
+      "weight": -2.0,
+      "pattern": "\\bwhat (?:you need )?to know\\b|\\bhere'?s (?:what|where|how|why|who)\\b|\\byou (?:need|should|must) (?:to )?know\\b|\\bwhat we know\\b|\\beverything (?:to|you) (?:need to )?know\\b|\\bexplainer\\b"
+    },
+    {
       "name": "clickbait",
       "weight": -5.0,
-      "pattern": "^(?:were|have|did|are|is|should|could|can|do|does|will) you\\b|\\b(?:these|the) (?:\\d+|two|three|four|five|six|seven|eight|nine|ten|\\w+est) (?:places|things|ways|signs|symptoms|spots|locations|states|foods)\\b|\\bhere'?s (?:what|where|how|why|who)\\b|\\byou (?:need|should|must) (?:to )?know\\b|\\bwhat we know\\b|\\beverything (?:to|you) (?:need to )?know\\b|\\bwhat it means for you\\b|\\byou won'?t believe\\b|\\b(?:could|might) you\\b|\\bcheck (?:if|whether) you\\b"
+      "pattern": "^(?:were|have|did|are|is|should|could|can|do|does|will) you\\b|\\b(?:these|the) (?:\\d+|two|three|four|five|six|seven|eight|nine|ten|\\w+est) (?:places|things|ways|signs|symptoms|spots|locations|states|foods)\\b|\\byou won'?t believe\\b|\\b(?:could|might) you\\b|\\bcheck (?:if|whether) you\\b|\\bwhat it means for you\\b"
     },
     {
       "name": "question_headline",
@@ -502,5 +535,6 @@
       "(encephalitis OR \"long COVID\" OR complications) (measles OR flu OR COVID OR dengue)"
     ],
     "outlet_anchors": "\\busaid\\b|\\bcdc\\b|\\bnih\\b|\\bhhs\\b|global health"
-  }
+  },
+  "_tier3_chunks_comment": "Each chunk becomes one Google News search (with tier3_triggers, last 2 days). Keep each chunk to about 8 terms."
 }
