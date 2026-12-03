@@ -84,9 +84,12 @@
     <div class="map-wrap"><svg class="us-map" id="flu-map" viewBox="20 0 920 520" role="img" aria-label="Map of the state flu forecast"></svg></div>
     <ul class="legend map-legend" id="flu-legend" aria-label="Map legend"></ul>
     <div class="flu-detail">
-      <label class="picker">State <select id="flu-pick"></select></label>
+      <div class="detail-head">
+        <h3 id="flu-chart-title"></h3>
+        <label class="picker">State <select id="flu-pick"></select></label>
+      </div>
       <div class="flu-kv" id="flu-kv"></div>
-      <div id="flu-chart"></div>
+      <div class="flu-chart" id="flu-chart"></div>
       <ul class="legend fc-legend" aria-label="Chart legend" id="flu-chart-legend"></ul>
     </div>
     <p class="fine" id="flu-meta"></p>
@@ -96,14 +99,18 @@
     <div class="section-head">
       <div>
         <div class="kicker">Epidemic trends</div>
-        <h2 id="rt-title">Rt by state</h2>
+        <h2 id="rt-title">Effective transmission number (Rt estimate)</h2>
       </div>
       <div class="filters" role="group" aria-label="Disease" id="rt-disease"></div>
     </div>
     <p class="fine" id="rt-meta"></p>
+    <div class="zoom-bar" id="rt-zoom" hidden>
+      <button type="button" class="linkish" id="rt-back">← All states</button>
+      <span id="rt-zoom-title"></span>
+    </div>
     <div class="map-wrap"><svg class="us-map" id="rt-map" viewBox="20 0 920 520" role="img" aria-label="Map of Rt by state"></svg></div>
     <ul class="legend map-legend" id="rt-legend" aria-label="Map legend"></ul>
-    <div id="rt-rows" class="rt-rows"></div>
+    <div id="rt-rows" class="rt-rows scroll-list" tabindex="0" aria-label="Rt by state, scrollable"></div>
   </section>
 
   <section id="wastewater" aria-labelledby="ww-title">
@@ -112,15 +119,12 @@
         <div class="kicker">Wastewater</div>
         <h2 id="ww-title">Viral activity level</h2>
       </div>
+      <div class="filters" role="group" aria-label="Virus" id="ww-virus"></div>
     </div>
     <p class="fine" id="ww-meta"></p>
-    <div class="ww-national" id="ww-national"></div>
-    <div class="table-wrap">
-      <table class="ww-table" id="ww-table">
-        <thead><tr><th scope="col"><button type="button" data-sort="name">State</button></th></tr></thead>
-        <tbody></tbody>
-      </table>
-    </div>
+    <div class="map-wrap"><svg class="us-map" id="ww-map" viewBox="20 0 920 520" role="img" aria-label="Map of wastewater viral activity by state"></svg></div>
+    <ul class="legend map-legend" id="ww-legend" aria-label="Map legend"></ul>
+    <div class="ww-detail" id="ww-detail"></div>
   </section>
 {{TRACKERS}}
 <p class="fine">Sources: state flu forecast is my own model; CDC FluSight, COVID-19 and RSV Forecast Hubs; CDC CFA epidemic trends; CDC NWSS wastewater viral activity levels. <a href="methods.html#forecasts">Methods</a></p>

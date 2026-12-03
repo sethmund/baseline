@@ -4,7 +4,7 @@ PY ?= python3
 
 help:
 	@echo "make setup    install Python packages"
-	@echo "make fonts    download the site fonts (once)"
+	@echo "make fonts    download the site fonts and county shapes (once)"
 	@echo "make sample   build the site from synthetic data, for layout work"
 	@echo "make data     pull CDC data and news, rebuild content"
 	@echo "make site     build site/ from real data"
@@ -16,6 +16,7 @@ setup:
 
 fonts:
 	$(PY) scripts/get_fonts.py
+	$(PY) scripts/get_geo.py
 
 data:
 	$(PY) -m pipeline baseline

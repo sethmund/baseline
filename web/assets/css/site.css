@@ -227,17 +227,8 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .rt-ci { top: 6px; height: 2px; opacity: 0.6; }
 .rt-pt { top: 3px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; }
 
-.ww-national { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0 32px; margin-top: 12px; }
-.ww-card { border-top: 2px solid var(--ink); padding: 10px 0 14px; }
-.ww-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
-.ww-name { font-family: var(--cond); font-size: 22px; font-weight: 700; }
 .ww-level { font-family: var(--mono); font-size: 11px; font-weight: 600; padding: 2px 6px; text-transform: uppercase; }
 .table-wrap { overflow-x: auto; margin-top: 18px; }
-.ww-table { border-collapse: collapse; width: 100%; min-width: 520px; font-family: var(--mono); font-size: 12px; }
-.ww-table th, .ww-table td { padding: 5px 8px; border-bottom: 1px solid var(--paper); text-align: left; }
-.ww-table thead th { border-bottom: 2px solid var(--ink); }
-.ww-table thead button { font: inherit; font-weight: 600; text-transform: uppercase; background: none; border: 0; padding: 8px 0; cursor: pointer; color: var(--ink); }
-.ww-table tbody th { font-family: var(--serif); font-size: 14px; font-weight: 600; }
 .lv0 { background: #e6e4dc; }
 .lv1 { background: #f7dcc9; }
 .lv2 { background: #f2b48e; }
@@ -277,7 +268,7 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 /* state maps (forecasts page) */
 .map-wrap { max-width: 860px; margin: 12px 0 0; }
 .us-map { width: 100%; height: auto; display: block; }
-.us-map .st { stroke: var(--paper); stroke-width: 0.8; }
+.us-map .st { stroke: #cfcdc4; stroke-width: 0.6; }
 .us-map .st[tabindex="0"] { cursor: pointer; }
 .us-map .st:hover, .us-map .st:focus-visible { stroke: var(--ink); stroke-width: 1.6; outline: none; }
 .us-map .st.sel { stroke: var(--ink); stroke-width: 2.2; }
@@ -286,7 +277,7 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .sw-ens { width: 10px; height: 10px; border: 2px solid #1e4fb8; border-radius: 50%; }
 .dek-ink { margin-top: 10px; max-width: 760px; font-size: 18px; }
 .flu-weeks { margin-top: 14px; }
-.flu-detail { margin-top: 18px; border-top: 2px solid var(--ink); padding-top: 16px; }
+.flu-detail { margin-top: 28px; }
 .flu-detail .picker { margin-left: 0; }
 .flu-kv { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px 24px; margin: 16px 0 10px; }
 .flu-kv b { display: block; font-family: var(--mono); font-size: 22px; font-weight: 600; }
@@ -354,3 +345,15 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
   /* reading lists: a shorter scroll box */
   .scroll-list { max-height: 60vh; }
 }
+
+/* advanced: state detail panels and county zoom */
+.detail-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; }
+.detail-head h3 { font-size: 22px; line-height: 1.2; }
+.flu-chart { max-width: 560px; }
+.ww-detail { margin-top: 28px; }
+.ww-level { display: inline-block; padding: 2px 8px; font-size: 16px; }
+.sw-line { width: 18px; height: 2px; }
+.zoom-bar { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; margin-top: 12px; font-family: var(--mono); font-size: 13px; }
+.us-map .cty { stroke: var(--paper); stroke-width: 0.5; }
+.rt-row.sel { background: #e6e4dc; }
+.rt-rows.scroll-list { max-height: min(60vh, 560px); }
