@@ -16,7 +16,7 @@ from .common import PROCESSED, load_json, now_utc, write_if_changed
 
 log = logging.getLogger(__name__)
 
-MODEL = "PHealthy-JointLatent"
+MODEL = "Endemicity-JointLatent"
 HIST_WEEKS = 26
 SOURCES = [
     ("https://github.com/cdcepi/FluSight-forecast-hub", "FluSight-forecast-hub",

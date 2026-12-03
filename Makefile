@@ -20,6 +20,7 @@ fonts:
 data:
 	$(PY) -m pipeline baseline
 	$(PY) -m pipeline resp
+	$(PY) -m pipeline flu
 	$(PY) -m pipeline news
 	$(PY) -m pipeline content
 

@@ -24,7 +24,7 @@
   "subscribe": {
     "form_action": "https://app.kit.com/forms/10275755/subscriptions",
     "email_field_name": "email_address",
-    "_comment": "Paste your newsletter provider's embed form URL here (e.g. Buttondown). Empty hides the email form and shows RSS only."
+    "_comment": "Kit form (Endemicity Baseline). form_action is the form's subscriptions URL from Kit's HTML embed; empty hides the email field."
   },
   "analytics": {
     "provider": "goatcounter",
