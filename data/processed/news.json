@@ -1,28 +1,27 @@
 [
   {
-    "id": "2dd6b04f0c93",
-    "title": "Measles update: Wisconsin reports congenital measles death; US passes 6,000 cases",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGRFaHNqTWtBdkc2NjRDNUV2cnU5S2tteDZHamFJWjNsYkd3UHVoUjh0LWZOcmJhRzZId0ZkSS1pdkNncUp0bENaQjZyRG9PRGR5VW54RmxzeENOMmowWDNZOExSSTFxcEU1YXBzYURCMG1GTy1GenExMVlyVHNXUkltX0Y4WW44cVBRRVRPcHBLaTY0c1NIekc3YXp5Mm5kb1BRNTlRY0Eyc0VRaThrdQ?oc=5",
-    "domain": "fiercehealthcare.com",
-    "outlet": "Fierce Healthcare",
-    "tier": "local",
-    "published_at": "2026-12-02T17:05:03+00:00",
+    "id": "36d46a5c2f68",
+    "title": "Wisconsin reports first congenital measles death this year",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZFZ3MXI2MzRYc016YWM3OXA0bnVIZ0Vjd3pQems1bU4yZGtLeG9tcC1Rb3h6QkcwcUdyem5GOW1XcG5KMDUtUFZLaXg3UC15UjBQQmpJaVo5ZU5CbVAtcWVNbHpkZEZHZGJWS05aSWQzalFBWXRkTWtmTWFsdGFvNmVYWdIBiAFBVV95cUxPdFlIU0tBdmxXV0lteG1wa1Z5R2UwblN6LUJNelBHdFg2SHJ0Z3lBdFhPazF2N1A1VFk4a25uS0p2cjhOdkQyUnNWWkNCRVdqNVFTVVc3OHRDbGlxa1JpNDdzSGxHTC1oYVhHbkFXMnkyRUVlbVVfX1F1cUFOWmVHQ3pNNWM0d1lQ?oc=5",
+    "domain": "thehill.com",
+    "outlet": "The Hill",
+    "tier": "national",
+    "published_at": "2026-12-03T00:33:00+00:00",
     "pathogens": [
       "Measles"
     ],
     "location": "Wisconsin",
-    "score": 12.5,
+    "score": 12.0,
     "is_novel": true,
-    "related": 50,
+    "related": 56,
     "score_reasons": [
       "mortality",
       "us",
-      "milestone",
       "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 9.5
+    "base_score": 9.0
   },
   {
     "id": "ee42aeaf5cae",
@@ -38,7 +37,7 @@
     "location": "Congo",
     "score": 11.5,
     "is_novel": true,
-    "related": 36,
+    "related": 37,
     "score_reasons": [
       "mortality",
       "novel"
@@ -71,6 +70,30 @@
     "ref": "",
     "base_score": 10.0,
     "topic": ""
+  },
+  {
+    "id": "92b8a31c3049",
+    "title": "Pennsylvania reports 1,771 measles cases as outbreak spreads",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObk14RWhxRjFTMDNqVXp4NlcwcnFFa05pN2F1bVlxVU5feVZ4Ulc1QTFDOTBYZE5ndlI2bFFZc2FCaEVNcDNqbEtXdF9RbmVtbFdGbTNWZzYxUlNzQTA5blV0emU1T21UN3ZXWjdNeE55a0t1WjJBTUctZzJrTWZxaHI0cnJieDB0dXlkbm0tZkFCX2Y4MXdtRmZZOWJfWEttMUNLUkF1aHE1RlBXVVE?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-02T19:58:44+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Pennsylvania",
+    "score": 9.75,
+    "is_novel": true,
+    "related": 5,
+    "score_reasons": [
+      "us",
+      "milestone",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.5
   },
   {
     "id": "1fc1a3165040",
@@ -217,6 +240,30 @@
     "topic": "policy"
   },
   {
+    "id": "7f6576c227d1",
+    "title": "How many Americans have died of measles? CDC and states disagree on the toll",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObmJpcklpU2liaDJFdjFWRHgxdl9FdHF2M0pVWEdNWEVJR2toVENwWHU3NnBrQzVYeGxLUFc5MC1hVnNiRlRraHZmWVRoeXRZLUl1Nk1sTWFZTUxkRlVUNlpwTzNJN1JjQXg4MDVYWFJPck95YW0tYlE3NkQ0VUNUWWUzLWRTc01uNVgyR0xvRkl5cHo4WTUwS1hhMkh6WXZva0E?oc=5",
+    "domain": "nbcnews.com",
+    "outlet": "NBC News",
+    "tier": "national",
+    "published_at": "2026-12-02T22:56:26+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 8.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.0
+  },
+  {
     "id": "96b5fa0596ce",
     "title": "Utah family raises awareness of West Nile virus after mother's death",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHVlckJnNGN3bDQ1SmFlQTRRMjdxSXRvZVhOeUlOOHBhVm9xYXZYUWY3QkNJSk9OMkVmU25BeG84eE9Ic3VrX1htSzRZX3c2cUpPSG9HeWdnWUUxelZ5OENQTTlYcnhyajVtbTNwVzJkYWxCV1hCVjJ6Y3Z3d0ZRQnZoUV9QcHF3bTBiSDZNaWpRTG5LOUlvVmlwbHRUanljaV9ocWNxcw?oc=5",
@@ -241,29 +288,6 @@
     "topic": ""
   },
   {
-    "id": "cfa9b0902034",
-    "title": "Pennsylvania reports 1,707 measles cases as outbreak spreads",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT2tKNmxxaXRybk1rMEVfTGVEMk5qWEd1VGtjUUtlbUFjaEpDandfWS1hby1hS0haQ3lucnhMdHA5OU9nY0V1R0k2MENZajBGS2hNZ0dZVTBYTlVJXzFITWhUand4NTVMdWlBZF9KQ24yRm1zMUZ5RlJpbEFjU2FLWFRtM1BPRjM5MUhXYlFNUzQ1anlrV0Jwc3lHNDlMR29SSzk2bGpOcG1sYzJpRXc?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-11-30T20:12:59+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Pennsylvania",
-    "score": 7.75,
-    "is_novel": true,
-    "related": 3,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 7.0,
-    "topic": ""
-  },
-  {
     "id": "4855f7acc03a",
     "title": "'Real-life consequences': Pennsylvania Gov. Shapiro, RFK Jr. spar over measles-associated deaths",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTJ5Ukw2X0ZnT1VaWVdSaklNd2lEWGl2VmR6NncyeDBMYzhMamwwcHBsWURQYmxBT3hYdjN5Y1FjdUtrRjNxMHQ4R2hfd296amhSVTFta2FsUUJ2TjJLYkE3dW9aWTRVYnVNeHRHM01sY195NEY5MXZxUXZhUEU1UnVHM2NmWjN4eXpiYUMteTFaZGpjN3VtTjRTNjBQY19wN21MNNIBqgFBVV95cUxPRTUwYmhwOUcyV2R1b1RTV0Ytek95RkRyYnUwRjBRMDRkTUw2dXdyRnVNWHpJR0Nvd2hZVWl2V0pVRXJWQjNyY3FITXdBb0JMN0twbXRGYW43ZFR3SmZkb3JXQmw0VGNDVTB5eHFXeE1TMl9tVW85WUFiTk9MOGtVVEZCelphTUdhWDY0YVprem81ZG5BcG5DTVlsT1AxeFZYQ2h3RGxCeGU2dw?oc=5",
@@ -282,6 +306,29 @@
       "mortality",
       "policy_topic",
       "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 7.5
+  },
+  {
+    "id": "a1f5d7fe1d04",
+    "title": "FDA increases enforcement on imports because of Salmonella, pesticides, illegal colors",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcEpRR3BKbHFxTDBULTJoaVpRQW9ReG9tVm9NSDVPS0dZV0tVX0JkYzMxVXNQc0VfTE5CSzNqWmVHVV9acEdXLS1obUdQejdRemhGZHJ2Uy1fY01FQVpuekdnb1lwd1d5RDJUelZmNjN4XzljZWJhZVd4RUhOd2NjMHBfeEIyejUyQ0RDZmtkMDZwc0FQUWZIQTJoVmFHLWVxeEc4X0Nfd1BvRHdvRUtFUUJCN2trbXhYZTN3RzM3d3FSZw?oc=5",
+    "domain": "foodsafetynews.com",
+    "outlet": "Food Safety News",
+    "tier": "trade",
+    "published_at": "2026-11-30T11:44:48+00:00",
+    "pathogens": [
+      "Salmonella"
+    ],
+    "location": "",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic",
+      "novel"
     ],
     "ref": "",
     "topic": "policy",
@@ -589,6 +636,28 @@
     "topic": ""
   },
   {
+    "id": "c7cc7c22a568",
+    "title": "5 signs of deadly meningitis B that you can mistake for a cold - as new outbreak confirmed in UK schools",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVWlOLTZ5RFcyUm5iZTA5WWRDR2JLdjBPRzZEZng0VFZtaU5OVGtfNUlXUzVPb1lxTHJ5b2p6Ymh1ZHNDSlcyUEM2ejRZdjRjTXlGS0N4Ny1xX3Jmc2JZMzhrUjVYQWtDN05ZdklHMmpqSmRuOEVCQkRtaFVFZ3p0aXhvb05McFpRSEtSMThB?oc=5",
+    "domain": "thesun.co.uk",
+    "outlet": "The Sun",
+    "tier": "local",
+    "published_at": "2026-12-02T10:05:00+00:00",
+    "pathogens": [
+      "Meningitis"
+    ],
+    "location": "United Kingdom",
+    "score": 6.25,
+    "is_novel": true,
+    "related": 9,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 4.0,
+    "topic": ""
+  },
+  {
     "id": "9f220b1cf9e3",
     "title": "Kenya breached constitution by allowing US-backed Ebola quarantine site, court says",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZDBoRkxJaS1TY2lyN3lEMzhtTU84ZFhWN1RMbWQzai0wWTZUVG05Y2MxTFluQmVycnBfdXVRZWhlSzZTTldvcmVySjd3V0lfX3N5MExFSHo3VTQ5WmZrTzRfT1RTNnZjRHVXYzNhMDlTcUNzdVptSVg3cHpQaEpLcFpHblhFU25hVWYxbFlzY1FNU0ZKbC01NXZ6alNmN2pGWkRmblBVZ3JxajNQb2VXSmRTSGluakI1Y1VuUjlzZGp0d1U1bzY4?oc=5",
@@ -612,71 +681,27 @@
     "topic": ""
   },
   {
-    "id": "89afea7f0d9a",
-    "title": "First newborn dies of congenital measles in U.S.",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdzU0ZGMxdWNUZDgzZmJudGxMWmkwVmh1d003ZmVMRkg4TkRrUHBITGNtQVU5aHBWS3NBc0tabS1ZSGFZcmFpZHZ0T0FlVkM2YktSYkxqSVJGX25XLUtrUVlaNUUySGFFWU5ZS3NBaWptVXI0Z0VjTUx1N0U2Y293UV9ERUVxaU92cWtBeEdObW0zX0ZXaEFYZ0pn?oc=5",
-    "domain": "nbcnews.com",
-    "outlet": "NBC News",
-    "tier": "national",
-    "published_at": "2026-12-02T18:00:13+00:00",
+    "id": "5ae5c5f6e1a4",
+    "title": "Report describes 5 human avian flu cases in Oregon, Washington",
+    "url": "https://www.cidrap.umn.edu/avian-influenza-bird-flu/report-describes-5-human-avian-flu-cases-oregon-washington",
+    "domain": "cidrap.umn.edu",
+    "outlet": "cidrap.umn.edu",
+    "tier": "trade",
+    "published_at": "2026-12-02T20:27:00+00:00",
     "pathogens": [
-      "Measles"
+      "Influenza"
     ],
-    "location": "",
-    "score": 6.0,
-    "is_novel": false,
+    "location": "Washington",
+    "score": 7.5,
+    "is_novel": true,
     "related": 0,
     "score_reasons": [
-      "mortality",
-      "us"
+      "us",
+      "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 6.0
-  },
-  {
-    "id": "c7cc7c22a568",
-    "title": "5 signs of deadly meningitis B that you can mistake for a cold - as new outbreak confirmed in UK schools",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVWlOLTZ5RFcyUm5iZTA5WWRDR2JLdjBPRzZEZng0VFZtaU5OVGtfNUlXUzVPb1lxTHJ5b2p6Ymh1ZHNDSlcyUEM2ejRZdjRjTXlGS0N4Ny1xX3Jmc2JZMzhrUjVYQWtDN05ZdklHMmpqSmRuOEVCQkRtaFVFZ3p0aXhvb05McFpRSEtSMThB?oc=5",
-    "domain": "thesun.co.uk",
-    "outlet": "The Sun",
-    "tier": "local",
-    "published_at": "2026-12-02T10:05:00+00:00",
-    "pathogens": [
-      "Meningitis"
-    ],
-    "location": "United Kingdom",
-    "score": 6.0,
-    "is_novel": true,
-    "related": 8,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 4.0,
-    "topic": ""
-  },
-  {
-    "id": "3cf98c37b103",
-    "title": "Irish authorities report E. coli outbreak at nursery school",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0J2RlpxSDN5X194UWlNeHBLVkxEXzFYcE9XVEdBS0x2MHY1M1NYSlM0bmZESHFvUFNlUWxUZmNiSGlJazg5ZGZuakZPV25CVnNNNTFXbHBwN1puTDZtN1o3M0paby1MQ0FnN2t4eEZYVHdDRUNRVnduN3BGMWFiSEN5Z3V5WllPWGNGSEhWY3Azb3BzRDlfaFYyYzg1ZTA?oc=5",
-    "domain": "foodsafetynews.com",
-    "outlet": "Food Safety News",
-    "tier": "trade",
-    "published_at": "2026-12-01T05:06:15+00:00",
-    "pathogens": [
-      "E. coli"
-    ],
-    "location": "",
-    "score": 6.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "base_score": 6.0,
-    "topic": ""
+    "base_score": 7.5
   },
   {
     "id": "3155cb88741a",
@@ -837,6 +862,29 @@
     "ref": "",
     "base_score": 6.5,
     "topic": ""
+  },
+  {
+    "id": "91aa3f861d61",
+    "title": "More New World screwworm cases are detected in Texas, New Mexico and Arizona",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd3dkOGhkc2ZKdFBqM1lnSW53RzlSSGFTTmJleUltOFI2WHQ3VmJfZnlzSGM1eUJMNmNsdDhJTDJJdW5RS0Z6UVlWSkt0VWpDZkg4VmlQRTEzT2RVRWp1bGZLR05aYlpCQkVVdkxQMGNZN3N0WFRtTmZkMWpMR29DWQ?oc=5",
+    "domain": "hpj.com",
+    "outlet": "High Plains Journal",
+    "tier": "local",
+    "published_at": "2026-12-02T23:01:32+00:00",
+    "pathogens": [
+      "Screwworm"
+    ],
+    "location": "New Mexico",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "779b40756ae0",
@@ -1092,6 +1140,51 @@
     "topic": ""
   },
   {
+    "id": "89afea7f0d9a",
+    "title": "First newborn dies of congenital measles in U.S.",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdzU0ZGMxdWNUZDgzZmJudGxMWmkwVmh1d003ZmVMRkg4TkRrUHBITGNtQVU5aHBWS3NBc0tabS1ZSGFZcmFpZHZ0T0FlVkM2YktSYkxqSVJGX25XLUtrUVlaNUUySGFFWU5ZS3NBaWptVXI0Z0VjTUx1N0U2Y293UV9ERUVxaU92cWtBeEdObW0zX0ZXaEFYZ0pn?oc=5",
+    "domain": "nbcnews.com",
+    "outlet": "NBC News",
+    "tier": "national",
+    "published_at": "2026-12-02T18:00:13+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 6.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
+  },
+  {
+    "id": "3cf98c37b103",
+    "title": "Irish authorities report E. coli outbreak at nursery school",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0J2RlpxSDN5X194UWlNeHBLVkxEXzFYcE9XVEdBS0x2MHY1M1NYSlM0bmZESHFvUFNlUWxUZmNiSGlJazg5ZGZuakZPV25CVnNNNTFXbHBwN1puTDZtN1o3M0paby1MQ0FnN2t4eEZYVHdDRUNRVnduN3BGMWFiSEN5Z3V5WllPWGNGSEhWY3Azb3BzRDlfaFYyYzg1ZTA?oc=5",
+    "domain": "foodsafetynews.com",
+    "outlet": "Food Safety News",
+    "tier": "trade",
+    "published_at": "2026-12-01T05:06:15+00:00",
+    "pathogens": [
+      "E. coli"
+    ],
+    "location": "",
+    "score": 6.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "base_score": 6.0,
+    "topic": ""
+  },
+  {
     "id": "51d17670e1c7",
     "title": "Nigeria records 8,000 cervical cancer deaths yearly as Tinubu extends HPV vaccination to young women",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcWctNDVydDJNb2xFemtJS3Q5Q3g4cjdjUHctQ0o5NTFQbkRobXlfX0pJTWtydFdYcm1xZGYwNGNlWmJrdjY4NmxJZzB4dWZwV1NzUVIwNjNwUmRfdzVEbThWREQ0NnViR3FQS211bjFiNy1TcEF5MkJlTFVVZVdnRVJQLTl3MDRLQ2x4MEMtU2I0Z0JyZFF0X0JYek80bGpKemVtSlRTMFpSZF83ZVE5ZFQ2THhNeFJUdGhPV0t1QnRBZk95SW5ranhZTjUtSmVJSXfSAdcBQVVfeXFMTlZzYzZBWHpBdng1NW5Ja1oyWHdUQllTUUIzYWpuYmZtTGRvZmw5VEVMalIwMVlrbVdmeFZILUhNZjByMmE1S2l5M3R1OWJmVUx3SGJMdWdjRmFfeVB6eUxHSGhubnVIbGc1bk11dGNuRVRfU2JnVDhONlRVM2t3YzJVTVdCcm5ScC1kTWdkUDg4dzVJTDNkQVpQSDIwMzBLVjc3YjRPM3R0TnRIZG9pNFVJWkdPRnk5eElQdGlOaE9qeUdvaUJWeUZtT0x2Y2JzZF9fSDZOUDA?oc=5",
@@ -1224,133 +1317,72 @@
     "base_score": 5.5
   },
   {
-    "id": "ec3707d251d3",
-    "title": "Teesside dentist 'not confused' before meningitis death",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0teklsbHJxNVRMUFRpbHB0ZGU5SFphZkMxa0ctZE5HaVlGSm9pckZTbWY5M3dCYmtjNFowdU12Z2xRRURCREJwS0R2eE9QdG5QbDZiZEl5b2tXMDEtRVE?oc=5",
-    "domain": "bbc.co.uk",
-    "outlet": "BBC",
-    "tier": "national",
-    "published_at": "2026-12-02T14:00:03+00:00",
+    "id": "3a1bf65d0752",
+    "title": "US loses measles elimination status amid rising cases and declining vaccination rates",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0hqdFludDlrSW5DOGtxZTRiQzhTSzNsb21mcGkzakVfMDMxWGNkcGkxQ25RZTBSamJnMll1blllck9PSWRTS2x2eWhCSmE1aktYMUttNnhJbXBpLTRIUXJLajFXbkhPamxSamZNNGlTQloycHZuekV5bGdtWnZwRTluWmFPbS1CWDJXZC1aeEFrZU1vWk9xY2V3NWR6ZmJQeS03SjdBZmRoN0E3bmc?oc=5",
+    "domain": "thesun.my",
+    "outlet": "The Sun Malaysia",
+    "tier": "local",
+    "published_at": "2026-12-03T01:50:52+00:00",
     "pathogens": [
-      "Meningitis"
+      "Measles"
     ],
     "location": "",
     "score": 4.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "base_score": 4.5,
-    "topic": ""
-  },
-  {
-    "id": "2e26940a7371",
-    "title": "Access to tuberculosis treatment remains a priority for people with HIV",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OUjVGWHQ4MTRPZlJrcTUtdEJhYTZmU3J5Wm9lTDdrZlEyOXRCT1ptVjVXM0RKZnFUOG4tdU80V3phRVJ4ZFRQeVNwQlU2VTRFZ3VQZ2luZGdiRVFR?oc=5",
-    "domain": "eurekalert.org",
-    "outlet": "EurekAlert!",
-    "tier": "local",
-    "published_at": "2026-12-01T01:44:01+00:00",
-    "pathogens": [
-      "Tuberculosis"
-    ],
-    "location": "",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.0
-  },
-  {
-    "id": "c488c28be48d",
-    "title": "FDA: 3 young women may have died from COVID-19 vaccines",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYUduUXNyNENiaF81Q3hnUnpMRXFJZUFyX0xfWkVxa0E1d0lWQ3NuOUt5cFlsbWdrUU9Nem5MbDA3cGxiRWxCZk8wVUtMNi1tNXhFeFZEUWNqNk1sY29uaXFETnZCSUdwZW9FSmRIR0Rzc1pJNmNDY19ZZ1dfT3FwOFJFNDVmMTMyNXkxLVVn?oc=5",
-    "domain": "signalscv.com",
-    "outlet": "Santa Clarita Valley Signal",
-    "tier": "local",
-    "published_at": "2026-11-30T22:13:38+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
-    "id": "651664886eb5",
-    "title": "Nonmedical school vaccine exemptions and the risk of measles outbreaks: Here we go again",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMFlZWld2bG1uT3ZMREZGSzFTNjFWYnh5WUdVWTQxYnpEVG5FQnZHWmhKYlZ4SFU2bW9UMTNfamItVzNsUk1ld1BhQUhrUTlKMjNjMk9yYmhrQ0pTeXFFVUg1a0JqYzJhcFg2V0lWODdOVEdVOXpYQW1TNUNDWVRjQnhkdWQ0VEZnS0s1QXlETFNtYy1TaXNycUtJNGphajNrUWdGRnNDSzc5WkpBOTlVa2F1a3h6aG5mTVNnZWVB?oc=5",
-    "domain": "sciencebasedmedicine.org",
-    "outlet": "Science-Based Medicine",
-    "tier": "local",
-    "published_at": "2026-11-30T20:09:48+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
-  },
-  {
-    "id": "308b8413843a",
-    "title": "Idaho's falling vaccination rate raises measles concerns",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeGRsT09WUXB2NFo1ZDRkWmxOUXFBSmVULXhUb1d5cEdqRndhdGdSYVVJdktveVNsblRvWXVPcF9kLV9ta09ISmtuYXU2V3pXZ2IyNXJOMlppMmJXTG0xZWlySU9JbnY2NmV2d1FmOFdQRTlLc3dnczdZenZIT045RFhJUTVzbGJ5MzBqLU9xb05MeEE5UTJGOHVGMVlCSmVjVnlmX2tDTDUyQVZLa0NlWGNoem9XWGNHdTV6RlZnc19QQ2NONFFkT2hXUjFrVEE0NlRjaXRjZWxVVWdEbWs5c2M3TFM?oc=5",
-    "domain": "idahostatejournal.com",
-    "outlet": "Idaho State Journal",
-    "tier": "local",
-    "published_at": "2026-11-30T20:00:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Idaho",
-    "score": 2.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
+      "policy",
       "us"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 2.5
+    "base_score": 4.5
   },
   {
-    "id": "844d12189c35",
-    "title": "Last year's 'super flu' was not deadlier in ICU patients, data show",
-    "url": "https://www.cidrap.umn.edu/influenza-variants/last-years-super-flu-was-not-deadlier-icu-patients-data-show",
-    "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
-    "tier": "trade",
-    "published_at": "2026-12-02T13:01:00+00:00",
+    "id": "03e018500512",
+    "title": "CDC head outlines five-point plan to restore US measles elimination status",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZmZHYkNjai1INnFjbnFYVlliYkxHeE9sMTF1MlRtU1FVNjlfelhOU3JGWGU5VE9BeGxkbFF1bnpkZ3FvT1BtSGVCRlpHUHJ3NERaTmdWUkpyTkEteXl4WEl2LVVVaThuRElaMXQ0SnN0Yno2dVhSd0U2b0RCLWVZZ1RLWkpWeDVhOWU3Uk15bWRLVC1uVjE1RUMyLW9yZ0hOWnE5OXM4ZWc1ckVCem9CV1h2UG42eGlyLUNnSWNSVUN0QQ?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-02T23:25:00+00:00",
     "pathogens": [
-      "Influenza"
+      "Measles"
     ],
     "location": "",
-    "score": 3.0,
+    "score": 6.0,
     "is_novel": false,
     "related": 0,
-    "score_reasons": [],
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
     "ref": "",
     "topic": "",
-    "base_score": 3.0
+    "base_score": 6.0
+  },
+  {
+    "id": "382518639e89",
+    "title": "Pennsylvania state representatives plan to introduce legislation to combat measles outbreak",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2pFLVQ3eEN0UXE2T3NMLWF4VER2TzlOZzFMVlFJdldDTERqcWtNR1hhUC1XbjNLMWFXVk92VFVLWW5EeEpFM01LSlRyMC1ZT1k5STk5dDZreWZVdWZ1LWVUSE5ZSGxNUEw4Y29kRXdZYlNOQWxrQV9LSlprZmo0VGxOR1QzQ1doM3hzRDdoOVBIaFRoc2VLSWoyR0FmLUluejd6XzFMQUMxSWdzRWpkS2VHTW8wQTNob1l0VTlLc3VGWXpDak5hb0FHaGwzZw?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "published_at": "2026-12-02T22:36:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Pennsylvania",
+    "score": 5.25,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 5.0
   }
 ]
