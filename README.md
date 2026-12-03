@@ -51,7 +51,7 @@ Commit and push. Once deployment is on, GitHub rebuilds the site by itself.
 | Workflow | When | What |
 |---|---|---|
 | `update-data.yml` | daily, and when `content/` changes | CDC NNDSS (commits only when CDC publishes a new week), forecasts, Rt, wastewater, content |
-| `update_news.yml` | midnight, 6 am, noon, 6 pm Eastern | news ingestion, dedup and ranking; commits only when the ranked list changes |
+| `update_news.yml` | every 6 hours (midnight, 6 am, noon, 6 pm Eastern in winter) | news ingestion, dedup and ranking; commits only when the ranked list changes |
 | `deploy.yml` | after each data update, or when code changes | builds and publishes the site. **Off** until you set `DEPLOY_ENABLED` |
 | `ci.yml` | every push and pull request | tests + sample build |
 
