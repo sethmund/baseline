@@ -261,6 +261,48 @@
     return chart;
   }
 
+  // Month labels under a year of weekly bars (MMWR weeks of the current year), every other month.
+  function weekAxis(n) {
+    const cur = summary.current, end = new Date(cur.week_ending + "T12:00:00Z");
+    const axis = el("div", { class: "bar-axis", "aria-hidden": "true" });
+    let prevMonth = -1;
+    for (let i = 0; i < n; i++) {
+      const d = new Date(end.getTime() - 7 * 86400000 * (cur.week - (i + 1)));
+      const m = d.getUTCMonth();
+      if (m !== prevMonth && m % 2 === 0 && d.getUTCFullYear() === cur.year && i < n - 3) {
+        const tick = el("span", { text: d.toLocaleDateString("en-US", { month: "short", timeZone: "UTC" }) });
+        tick.style.left = (100 * i / n).toFixed(2) + "%";
+        axis.appendChild(tick);
+      }
+      prevMonth = m;
+    }
+    return axis;
+  }
+
+  // Baseline diseases kept in In focus whatever their status, with the states running above their own baseline.
+  const PINNED = ["hepatitis_b_acute"];
+  function pinnedTile(id) {
+    const us = (summary.results.US || {})[id];
+    const d = summary.diseases.find((x) => x.id === id);
+    if (!us || !d) return null;
+    const above = us.status === "above";
+    const states = summary.areas
+      .filter((a) => a.id !== "US")
+      .map((a) => ({ name: a.name, r: (summary.results[a.id] || {})[id] }))
+      .filter((x) => x.r && x.r.status === "above" && x.r.current >= 5)
+      .sort((a, b) => b.r.current - a.r.current);
+    const where = states.length
+      ? "Above baseline: " + states.map((x) => x.name + " " + fmtNum(x.r.current) + " (" + ratioText(x.r.ratio) + ")").join(" · ")
+      : "No single state stands out";
+    return el("article", { class: "tile tile-off tile-surge",
+        "aria-label": d.name + ": " + fmtNum(us.current) + " cases in the last 4 weeks, " + ratioText(us.ratio) + " baseline" },
+      el("span", { class: "tile-name", text: d.name }),
+      el("span", { class: "tile-num", text: fmtNum(us.current) }),
+      el("span", { class: "tile-ratio" + (above ? "" : " calm"), text: ratioText(us.ratio) + " baseline" }),
+      el("span", { class: "tile-vs", text: "in the last 4 weeks · " + fmtNum(Math.round(us.mean)) + " usual for this time of year" }),
+      el("span", { class: "tile-where", text: where }));
+  }
+
   // Watchlist diseases. In focus (under the headline) gets: diseases running far above last year nationally,
   // states running far above their own last year, and high-consequence diseases with any case this year.
   // Everything else stays in Rare in the US further down.
@@ -285,6 +327,7 @@
         el("span", { class: "tile-vs", text: since(w.prev_ytd) }),
         weekly ? el("span", { class: "tile-vs", text: fmtNum(w.last4) + " in the last 4 weeks" }) : null,
         weekly ? weeklyBars(w.weekly, big ? cssVar("--hot", "#f2804f") : cssVar("--on-dark-2", "#c9c7be"), big ? 64 : 36) : null,
+        weekly && big ? weekAxis(w.weekly.length) : null,
         where ? el("span", { class: "tile-where", text: where + (more > 0 ? " · +" + more + " more" : "") }) : null);
     };
     const surgeTile = (w, st) => el("article", { class: "tile tile-off tile-surge",
@@ -300,11 +343,16 @@
     const hc = list.filter((w) => w.ytd && w.high_consequence && !w.off_chart);
     const shown = new Set([...off, ...surging, ...hc].map((w) => w.id));
     for (const w of off) cards.appendChild(tile(w, "big"));
-    for (const w of surging) for (const st of w.state_surges) cards.appendChild(surgeTile(w, st));
-    cards.hidden = !(off.length || surging.length);
+    // surges and pinned diseases share one column beside the lead tile
+    const side = el("div", { class: "tile-stack" });
+    for (const w of surging) for (const st of w.state_surges) side.appendChild(surgeTile(w, st));
+    for (const id of PINNED) { const t = pinnedTile(id); if (t) side.appendChild(t); }
+    for (const old of cards.querySelectorAll(".tile-stack")) old.remove();
+    if (side.children.length) cards.appendChild(side);
+    cards.hidden = !(off.length || side.children.length);
     for (const w of hc) hcBox.appendChild(tile(w, "small"));
     $("hc").hidden = !hc.length;
-    $("offchart").hidden = !(off.length || surging.length || hc.length);
+    $("offchart").hidden = !(off.length || side.children.length || hc.length);
 
     const rare = list.filter((w) => w.ytd && !shown.has(w.id));
     const none = list.filter((w) => !w.ytd);

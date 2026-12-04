@@ -350,6 +350,21 @@ def same_story(a: str, b: str) -> bool:
 CC_OK = {"us", "tv", "fm", "io"}   # two-letter endings US outlets use
 
 
+_US_COUNTIES: set[str] | None = None
+
+
+def unplaceable_county(location: str, domain: str, outlet: str) -> bool:
+    """A headline that names only a county ("Mayom County records 100 cholera cases"): keep it as US news only
+    when the county exists in the US and the outlet isn't foreign. Otherwise we can't place it on a map."""
+    global _US_COUNTIES
+    if not location.endswith(" County"):
+        return False
+    if _US_COUNTIES is None:
+        path = CONFIG / "us_counties.json"
+        _US_COUNTIES = set(load_json(path)["counties"]) if path.exists() else set()
+    return foreign_outlet(domain, outlet) or (bool(_US_COUNTIES) and location not in _US_COUNTIES)
+
+
 def foreign_outlet(domain: str, outlet: str) -> bool:
     """A country-code domain (asiae.co.kr) or a non-Latin outlet name."""
     tld = domain.rsplit(".", 1)[-1].lower()
@@ -398,7 +413,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             if i["published_at"] >= window.isoformat() and registered_domain(i["domain"]) not in paper_domains}
     for k in list(kept):   # re-check carried-over items against the current rules
         i = kept[k]
-        if i["location"].endswith(" County") and foreign_outlet(i["domain"], i["outlet"]):
+        if unplaceable_county(i["location"], i["domain"], i["outlet"]):
             del kept[k]
             continue
         was = i.get("topic") == "policy"
@@ -459,8 +474,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if tier == "local" and not epi_hit and not is_policy:
             continue
         location = find_location(r["title"], countries)
-        # a county with no state or country named: only a US outlet makes it a US county; otherwise we can't place it
-        if location.endswith(" County") and foreign_outlet(domain, r.get("outlet", "")):
+        # a county with no state or country named: it has to be a real US county from a US outlet
+        if unplaceable_county(location, domain, r.get("outlet", "")):
             continue
         # remembered from here on: a story the filters above turned away is looked at again next run,
         # so a rule change (a new term, a new search) can still pick it up
