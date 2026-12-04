@@ -1,29 +1,5 @@
 [
   {
-    "id": "dea6aa57ca2b",
-    "title": "Genomic Landscape of Antimicrobial Resistance in Salmonella Kentucky and High-Resolution Delineation of a Corresponding Outbreak — Suzhou City, Jiangsu Province, China, 2023–2026",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hWTNhaHJHNDhxRDUtN1VVaFZPbXNqZ2pmTjVzbmpqLVc1Ul9PZVAySVFNYWN5WEJuOHhtQlRsSGlPS1AzVnNIeDVEVlUtVEpxckpmWWJlM2FVTWZzUTlOR1pQcENaNFJEclFQNmxB?oc=5",
-    "domain": "chinacdc.cn",
-    "outlet": "China CDC Weekly",
-    "tier": "agency",
-    "published_at": "2026-12-04T15:56:15+00:00",
-    "pathogens": [
-      "Salmonella"
-    ],
-    "location": "China",
-    "score": 11.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "clinical_amr",
-      "policy",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 11.5
-  },
-  {
     "id": "d68ad1bd0a50",
     "title": "New Covid variant sweeps US and Canada as UK cases trigger fresh monitoring",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORmNnTGlrVEFWS2pMM0pUSjRmS1BPM1pCYlpSZS1zOUxOaDRTdTB1TEFwVU9TdUViQXdvQzRVc0owV09kdUZCVnhfc01kWENBU21KVUJOMlcybnRHUnZUTDl3TE9Mdl9Xb055ZmNuX2JRUmExci1PVG52TEV2NExSelJzM1k2Q2U4a1VOUXJGXzk2TVB6X3N4YmdialhXZkMwNnFRdEJUTmxGZ29t?oc=5",
@@ -375,6 +351,27 @@
     "base_score": 6.0
   },
   {
+    "id": "acec7a6f357b",
+    "title": "US Supreme Court leaves Maine vaccine laws in place, denies religious exemption",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3pLNENzMUR2X2JGWnNrNHlYTlBwbWpyR3IyS19ldUl1b2xfMHBOR0tQZlJxTGNTQl9jblg3c3dGb2tYWVpBQ2hBaVlsdGhmWl9oQU0zUG9pcm1NV2JoblQ4b2R4VDFMX2QzZU5jSU91YlJRdTRMLVJjWm9MWE9scEZnMFQ?oc=5",
+    "domain": "beinsure.com",
+    "outlet": "Beinsure",
+    "tier": "local",
+    "published_at": "2026-12-04T14:26:15+00:00",
+    "pathogens": [],
+    "location": "Maine",
+    "score": 5.0,
+    "is_novel": false,
+    "related": 2,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
     "id": "01cf1183891d",
     "title": "Aging Better: U.S. loses measles elimination status. What does that mean for Georgia families?| Podcast",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObktKb3lKaEFuV2hDa1Z1TWdCdFg2aHJMMVpQUGtKSXNRalA5dmt1OEdOUDd4TzVpcjFqVk9YUy10bGpvWUxLazl5N3B5c3l4Rlg5SjRvYzIwYnl1d0FrcFZBUnludUhhem01QVpQMkFqeUc0bjl2VUtfSV9maW1EcmpCZ3NwRElDNndpSFlIV0hmMGFlRTNkSTE4dEJfUnE3TndndU85U1Z5anloZ3Z0YllXOEQyeWZyanZVSjliV01GYWtEOVJtblhXNUp6cUNkcEtLNm5uNWtiTU5vVFgtZVllWTYyR3pm0gHoAUFVX3lxTE5uS0pveUpoQW5XaENrVnVNZ0J0WDZockwxWlBQa0pJc1FqUDl2a3U4R05QN3hPNWlyMWpWT1hTLXRsam9ZTEtrOXk3cHlzeXhGWDlKNG9jMjBieXV3QWtwVkFSeW51SGF6bTVBWlAyQWp5RzRuOXZVS19JX2ZpbURyakJnc3BESUM2d2lIWUhXSGYwYWVFM2RJMTh0Ql9ScTdOd2d1TzlTVnlqeWhndnRiWVc4RDJ5ZnJqdlVKOWJXTUZha0Q5Um1uWFc1SnpxQ2RwS0s2bm41a2JNTm9UWC1lWWVZNjJHemY?oc=5",
@@ -445,24 +442,25 @@
     "base_score": 7.0
   },
   {
-    "id": "acec7a6f357b",
-    "title": "US Supreme Court leaves Maine vaccine laws in place, denies religious exemption",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3pLNENzMUR2X2JGWnNrNHlYTlBwbWpyR3IyS19ldUl1b2xfMHBOR0tQZlJxTGNTQl9jblg3c3dGb2tYWVpBQ2hBaVlsdGhmWl9oQU0zUG9pcm1NV2JoblQ4b2R4VDFMX2QzZU5jSU91YlJRdTRMLVJjWm9MWE9scEZnMFQ?oc=5",
-    "domain": "beinsure.com",
-    "outlet": "Beinsure",
-    "tier": "local",
-    "published_at": "2026-12-04T14:26:15+00:00",
-    "pathogens": [],
-    "location": "Maine",
-    "score": 4.75,
+    "id": "3304ff31ec93",
+    "title": "New York records 2nd measles-associated death in unvaccinated child: Officials",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRXBnSjg2aHZtTXg0dURZOXU4dDRvZFUtZUZjdjNQWWtEdEwzUXhMalo3S3d5T190ZVJ3UVJJdENyUFRFTGQydzNBOTRGV1lwX1FkNkJCSFhBQnVoWmhUb3dZLTlDZlV0eXo1ZWR6a2VvdmNaT1VOZUlfVHJBX2RBLTlCXzFudTFqamhlU2FWamFpSDBWTGdSUGRjdnM4MjlH0gGmAUFVX3lxTE12R2ZjUmgtcmtLcE5QYXZsVjEtNUhna0hnSzVCYTBBaDQ5U0p0c2dtMkVEek1xUHdmMjZTNl9uOTN2dVpoS3ZxZThXV0t6YmVSVWhlRUMtVHJld3ZPM25RcHJXZTk2Rmwxa0ZUNkNtWjJRZWxRemJNb2J3bTJFQkdMU19VMXF5c2V1b2VfclJvbFExTkg1dzBBTzNBWlFDM3ZmUXlQOVE?oc=5",
+    "domain": "abcnews.com",
+    "outlet": "ABC News - Breaking News, Latest News and Videos",
+    "tier": "national",
+    "published_at": "2026-12-04T17:07:54+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 4.5,
     "is_novel": false,
-    "related": 1,
+    "related": 0,
     "score_reasons": [
-      "policy",
-      "us"
+      "mortality"
     ],
     "ref": "",
-    "topic": "policy",
+    "topic": "",
     "base_score": 4.5
   },
   {
@@ -622,6 +620,29 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
+  },
+  {
+    "id": "50e73ae71ef2",
+    "title": "U.S. loses measles elimination status as Hamilton County vaccination rates lag",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ1VfRHFXTmtpNXpJWU41WjBEOXZkbjNRTjdYenRyT1VwT0g5X1JyZElhbTlVQm85aHFmWDg3czFnNm1NVklwZlY2Q2t0THVMSmRLOVRUV0dDdk5VODdsODV2aU9oRjBnSVp1RXE1aHZ6cXJIMEFwdVJGdS0xa3luSDRrQnVUYlpRcENsZVZDOVJOb19pM2RiTFBzMnlucjlHZ1dVd1VIMGdoU2lDRkNRVWJJeUxDMlNnM0Z5c2pod2JzbHNhNU1j?oc=5",
+    "domain": "newschannel9.com",
+    "outlet": "WTVC",
+    "tier": "local",
+    "published_at": "2026-12-04T11:08:54+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Hamilton County",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "f495963edf48",
@@ -1273,28 +1294,6 @@
     ],
     "ref": "",
     "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "992c9ae212d3",
-    "title": "Effectiveness and duration of maternal RSVpreF vaccination protection against RSV-associated hospitalisation in infants, Northern Ireland, September 2024 to February 2026",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVVRlNEcxOEV2dGJCSnp6eDd5dXh2c25NTW1XOXNiRGtkb2FPN19mR2dhc2FMTzdTeDJSa2FIY3E4ZTZ4VjRVOVhucHZBWDRYdFVnYmdtZFlIby1vSTJwMkRtcXZNc2tKM0lCa3FpTFpmYVVTZlZiemNsbjhlb2xhSF9VV25fU1U?oc=5",
-    "domain": "eurosurveillance.org",
-    "outlet": "Eurosurveillance",
-    "tier": "agency",
-    "published_at": "2026-12-03T15:41:13+00:00",
-    "pathogens": [
-      "RSV"
-    ],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
     "base_score": 5.5
   },
   {
