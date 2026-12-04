@@ -619,3 +619,13 @@ def test_note_goes_to_the_week_that_was_current_when_written():
     assert build_site.note_for(w46, notes, issues)["issue"] == 1
     assert build_site.note_for(w47, notes, issues)["issue"] == 2
     assert build_site.note_for(w46, notes + [{"issue": 3, "date": "2026-12-09", "week": "2026-W46"}], issues)["issue"] == 3
+
+
+def test_place_in_a_pathogen_name_is_not_the_story_location():
+    countries = news.compile_terms(load_json(CONFIG / "news.json")["locations"])
+    t = ("Genomic Landscape of Antimicrobial Resistance in Salmonella Kentucky and High-Resolution Delineation "
+         "of a Corresponding Outbreak — Suzhou City, Jiangsu Province, China, 2023–2026")
+    assert news.find_location(t, countries) == "China"
+    assert news.find_location("Salmonella outbreak in Ohio linked to cucumbers", countries) == "Ohio"
+    assert news.find_location("Colorado tick fever case reported in Montana", countries) == "Montana"
+    assert news.is_us("", "U.S. measles cases top 6,000")

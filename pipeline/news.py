@@ -82,7 +82,16 @@ def find_pathogens(text: str, pats) -> list[str]:
     return seen
 
 
+# Place names that are part of a pathogen or disease name, not where the story happened:
+# Salmonella serotypes (Salmonella Kentucky, S. enterica serovar Virginia), Colorado tick fever,
+# Crimean-Congo hemorrhagic fever, St. Louis encephalitis.
+NAMED_FOR_PLACE = re.compile(
+    r"\b(?:Salmonella|S\. enterica)(?: enterica)?(?: (?:serovar|serotype|ser\.))? (?:New |North |South |West )?[A-Z][a-z]+"
+    r"|(?i:\bColorado tick fever|\bCrimean[- ]Congo|\bSt\.? Louis encephalitis)")
+
+
 def find_location(title: str, countries) -> str:
+    title = NAMED_FOR_PLACE.sub(" ", title)
     for s in STATES:
         if re.search(rf"\b{re.escape(s)}\b", title):
             return s
@@ -97,7 +106,7 @@ US_RX = re.compile(r"\bU\.S\.|\bUS\b|\bUnited States\b|\bAmericans?\b")
 
 
 def is_us(location: str, title: str) -> bool:
-    return location in STATES or location.endswith(" County") or bool(US_RX.search(title))
+    return location in STATES or location.endswith(" County") or bool(US_RX.search(NAMED_FOR_PLACE.sub(" ", title)))
 
 
 ORDINAL_WORDS = {"first": 1, "second": 2, "third": 3, "fourth": 4, "fifth": 5, "sixth": 6, "seventh": 7,
@@ -413,6 +422,15 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             if i["published_at"] >= window.isoformat() and registered_domain(i["domain"]) not in paper_domains}
     for k in list(kept):   # re-check carried-over items against the current rules
         i = kept[k]
+        loc = find_location(i["title"], countries)   # place rules may have changed since it was stored
+        if loc != i["location"]:
+            i["location"] = loc
+            if "us" in i.get("score_reasons", []) and not is_us(loc, i["title"]):
+                boost = cfg.get("us_boost", 0.0)
+                i["score_reasons"] = [x for x in i["score_reasons"] if x != "us"]
+                i["score"] = round(i["score"] - boost, 3)
+                if "base_score" in i:
+                    i["base_score"] = round(i["base_score"] - boost, 3)
         if unplaceable_county(i["location"], i["domain"], i["outlet"]):
             del kept[k]
             continue
