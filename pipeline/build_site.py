@@ -194,22 +194,37 @@ def week_body(snap: dict, note: dict | None, prev: str | None, nxt: str | None, 
         parts.append('    <aside class="note"><div class="kicker">This week\'s note</div>'
                      + "".join(f"<p>{esc(t)}</p>" for t in note["paragraphs"])
                      + f'<p class="note-byline">{esc(author)}</p></aside>')
-    parts.append('    <h2>United States</h2>')
-    parts.append('    <table class="week-table"><thead><tr><th>Disease</th><th class="num">Last 4 wks</th>'
-                 f'<th class="num hide-phone">Baseline mean</th><th class="num">Ratio</th><th>Status</th></tr></thead>'
-                 f'<tbody>{"".join(trs)}</tbody></table>')
-    parts.append(f'    <p>Baseline years {esc(span)}. Counts are CDC NNDSS provisional data as published that week; '
-                 'see <a href="/methods.html">Methods</a>.</p>')
+    if trs:
+        parts.append('    <h2>United States</h2>')
+        parts.append('    <table class="week-table"><thead><tr><th>Disease</th><th class="num">Last 4 wks</th>'
+                     f'<th class="num hide-phone">Baseline mean</th><th class="num">Ratio</th><th>Status</th></tr></thead>'
+                     f'<tbody>{"".join(trs)}</tbody></table>')
+        parts.append(f'    <p>Baseline years {esc(span)}. Counts are CDC NNDSS provisional data as published that week; '
+                     'see <a href="/methods.html">Methods</a>.</p>')
+    else:
+        parts.append('    <p>The full disease table wasn\'t archived for this week, only the headline counts. '
+                     'See <a href="/methods.html">Methods</a>.</p>')
     nav_prev = f'<a href="/{prev}">← Previous week</a>' if prev else "<span></span>"
     nav_next = f'<a href="/{nxt}">Next week →</a>' if nxt else '<a href="/">This week →</a>'
     parts.append(f'    <nav class="week-nav" aria-label="Weeks">{nav_prev}<a href="/archive.html">All weeks</a>{nav_next}</nav>')
     return "\n".join(parts)
 
 
-def note_for(cur: dict, notes: list[dict]) -> dict | None:
-    """The note written for this week: dated on or after the week's end and before the next week's end."""
-    end = dt.date.fromisoformat(cur["week_ending"])
-    hits = [n for n in notes if n.get("date") and end <= dt.date.fromisoformat(n["date"]) < end + dt.timedelta(days=7)]
+def note_for(cur: dict, notes: list[dict], issues: list[dict]) -> dict | None:
+    """The note written while this week's data was the newest on the site: an explicit `week:` in the note wins,
+    otherwise its date falls on or after this week's publication day and before the next week's."""
+    key = f"{cur['year']}-W{cur['week']:02d}"
+    tagged = [n for n in notes if n.get("week") == key]
+    if tagged:
+        return tagged[-1]
+    pubs = sorted((i["year"], i["week"], i["published"][:10]) for i in issues if i.get("published"))
+    mine = [p for p in pubs if (p[0], p[1]) == (cur["year"], cur["week"])]
+    if not mine:
+        return None
+    start = mine[0][2]
+    later = [p[2] for p in pubs if (p[0], p[1]) > (cur["year"], cur["week"])]
+    end = later[0] if later else "9999-12-31"
+    hits = [n for n in notes if n.get("date") and not n.get("week") and start <= n["date"] < end]
     return hits[-1] if hits else None
 
 
@@ -217,8 +232,15 @@ def build_weeks(data_dir: Path, out: Path, values: dict[str, str]) -> list[str]:
     """One static page per archived week, plus archive.html listing every published week."""
     template = (WEB / "week.html").read_text(encoding="utf-8")
     notes = load_json(data_dir / "notes.json") if (data_dir / "notes.json").exists() else []
-    snaps = [load_json(f) for f in sorted((data_dir / "weeks").glob("*-W[0-9][0-9].json"))]
-    snaps.sort(key=lambda s: (s["current"]["year"], s["current"]["week"]))
+    issues = load_json(data_dir / "issues.json") if (data_dir / "issues.json").exists() else []
+    by_week = {(i["year"], i["week"]): {"current": {"year": i["year"], "week": i["week"], "week_ending": i["week_ending"]},
+                                        "headline": i["headline"], "results": {}, "diseases": []} for i in issues}
+    for f in sorted((data_dir / "weeks").glob("*-W[0-9][0-9].json")):
+        snap = load_json(f)
+        by_week[(snap["current"]["year"], snap["current"]["week"])] = snap   # a full snapshot beats headline-only
+    snaps = [by_week[k] for k in sorted(by_week)]
+    # a headline-only week gets a page only when it has a note to show
+    snaps = [s for s in snaps if s["results"] or note_for(s["current"], notes, issues)]
     slugs = [week_slug(s["current"]) for s in snaps]
     author = html.unescape(values["AUTHOR"])
     for i, snap in enumerate(snaps):
@@ -226,11 +248,10 @@ def build_weeks(data_dir: Path, out: Path, values: dict[str, str]) -> list[str]:
         page = dict(values, PAGE_TITLE=f"Week {cur['week']}, {cur['year']}",
                     PAGE_DESC=html.escape(f"US infectious disease baseline for MMWR week {cur['week']}, {cur['year']}."),
                     PAGE_URL=slugs[i],
-                    PAGE_BODY=week_body(snap, note_for(cur, notes), slugs[i - 1] if i else None,
+                    PAGE_BODY=week_body(snap, note_for(cur, notes, issues), slugs[i - 1] if i else None,
                                         slugs[i + 1] if i + 1 < len(snaps) else None, author))
         (out / slugs[i]).write_text(render(template, page), encoding="utf-8")
 
-    issues = load_json(data_dir / "issues.json") if (data_dir / "issues.json").exists() else []
     have = set(slugs)
     items = []
     for iss in sorted(issues, key=lambda x: (x["year"], x["week"]), reverse=True):
@@ -286,6 +307,18 @@ def render(template: str, values: dict[str, str]) -> str:
     return TOKEN.sub(sub, template)
 
 
+def with_current_flags(summary: dict) -> dict:
+    """Watchlist flags (high_consequence, late_weekly) come from config/baseline.json at build time, so a config
+    change shows on the next deploy instead of waiting for CDC's next data release."""
+    flags = {w["id"]: w for w in load_json(CONFIG / "baseline.json").get("watchlist", [])}
+    for w in summary.get("watchlist", []):
+        c = flags.get(w["id"])
+        if c:
+            w["high_consequence"] = bool(c.get("high_consequence"))
+            w["late_weekly"] = bool(c.get("late_weekly"))
+    return summary
+
+
 def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> Path:
     cfg = load_json(CONFIG / "site.json")
     base = (cfg["base_url"] if prod else cfg["local_url"]).rstrip("/")
@@ -297,7 +330,9 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
     missing = []
     for name in DATA_FILES:
         src = data_dir / name
-        if src.exists():
+        if src.exists() and name == "baseline.json":
+            write_json(out / "data" / name, with_current_flags(load_json(src)))
+        elif src.exists():
             shutil.copy2(src, out / "data" / name)
         else:
             missing.append(name)

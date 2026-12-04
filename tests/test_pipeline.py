@@ -608,3 +608,14 @@ def test_county_only_headlines_need_a_real_us_county():
     assert not news.unplaceable_county("Grant County", "wkow.com", "WKOW")
     assert news.unplaceable_county("Grant County", "asiae.co.kr", "Asia Economy")        # foreign outlet
     assert not news.unplaceable_county("Ohio", "sudanspost.com", "Sudans Post")          # not a county headline
+
+
+def test_note_goes_to_the_week_that_was_current_when_written():
+    issues = [{"year": 2026, "week": 46, "week_ending": "2026-11-21", "published": "2026-12-01T17:45:36+00:00"},
+              {"year": 2026, "week": 47, "week_ending": "2026-11-28", "published": "2026-12-02T19:51:12+00:00"}]
+    notes = [{"issue": 1, "date": "2026-12-01"}, {"issue": 2, "date": "2026-12-04"}]
+    w46 = {"year": 2026, "week": 46, "week_ending": "2026-11-21"}
+    w47 = {"year": 2026, "week": 47, "week_ending": "2026-11-28"}
+    assert build_site.note_for(w46, notes, issues)["issue"] == 1
+    assert build_site.note_for(w47, notes, issues)["issue"] == 2
+    assert build_site.note_for(w46, notes + [{"issue": 3, "date": "2026-12-09", "week": "2026-W46"}], issues)["issue"] == 3
