@@ -184,6 +184,7 @@ def compute(series, cfg: dict, *, sample: bool = False, rows: list[dict] | None 
     current = latest_week(series, cfg)
     keys, pos = bs.week_index(cfg["first_year"], current)
     years, n = cfg["baseline_years"], cfg["window_weeks"]
+    prev_key = keys[pos[current] - 1] if pos[current] > 0 else None
     summary_results: dict[str, dict] = {}
     area_files: dict[str, dict] = {}
     for code, _, _ in AREAS:
@@ -192,9 +193,13 @@ def compute(series, cfg: dict, *, sample: bool = False, rows: list[dict] | None 
             values = series.get(d["id"], {}).get(code, {})
             if not values:
                 continue
-            area_res[d["id"]] = bs.figure1(values, keys, pos, current, years, n,
-                                           cfg["sd_multiplier"], cfg["min_hist_mean"],
-                                           cfg.get("above_ratio", 1.2), cfg.get("below_ratio", 0.8))
+            args = (years, n, cfg["sd_multiplier"], cfg["min_hist_mean"],
+                    cfg.get("above_ratio", 1.2), cfg.get("below_ratio", 0.8))
+            res = bs.figure1(values, keys, pos, current, *args)
+            if prev_key:   # last week's ratio from the same (revised) data, for Biggest moves
+                prev = bs.figure1(values, keys, pos, prev_key, *args)
+                res["prev_ratio"], res["prev_status"] = prev["ratio"], prev["status"]
+            area_res[d["id"]] = res
             area_season[d["id"]] = bs.season(values, keys, pos, current, years, cfg["smooth_weeks"])
         if area_res:
             summary_results[code] = area_res
@@ -236,6 +241,24 @@ def compute(series, cfg: dict, *, sample: bool = False, rows: list[dict] | None 
     return summary, area_files
 
 
+SNAPSHOT_FIELDS = ("status", "ratio", "current", "mean", "prev_ratio", "prev_status")
+
+
+def week_snapshot(summary: dict) -> dict:
+    """The national numbers for one week, kept for the weekly archive pages."""
+    us = summary["results"].get("US", {})
+    return {"current": summary["current"], "generated": summary["generated"], "headline": summary["headline"],
+            "baseline_years": summary["baseline_years"], "diseases": summary["diseases"],
+            "results": {did: {k: r.get(k) for k in SNAPSHOT_FIELDS if k in r} for did, r in us.items()}}
+
+
+def write_week_snapshot(summary: dict, out_dir: Path) -> Path:
+    cur = summary["current"]
+    path = out_dir / "weeks" / f"{cur['year']}-W{cur['week']:02d}.json"
+    write_if_changed(path, week_snapshot(summary))
+    return path
+
+
 def write_outputs(summary: dict, area_files: dict[str, dict], out_dir: Path = PROCESSED) -> None:
     if not write_if_changed(out_dir / "baseline.json", summary, compact=True):
         log.info("no new NNDSS data; baseline unchanged")
@@ -243,6 +266,7 @@ def write_outputs(summary: dict, area_files: dict[str, dict], out_dir: Path = PR
     areas_dir = out_dir / "areas"
     for code, obj in area_files.items():
         write_json(areas_dir / f"{code}.json", obj, compact=True)
+    write_week_snapshot(summary, out_dir)
     issues_path = out_dir / "issues.json"
     issues = json.loads(issues_path.read_text()) if issues_path.exists() else []
     cur = summary["current"]

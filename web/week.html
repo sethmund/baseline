@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="{{CSP}}">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>{{PAGE_TITLE}} · {{TITLE}}</title>
+<meta name="description" content="{{PAGE_DESC}}">
+<link rel="canonical" href="{{BASE_URL}}/{{PAGE_URL}}">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta property="og:title" content="{{PAGE_TITLE}} · {{TITLE}}">
+<meta property="og:image" content="{{OG_IMAGE}}">
+<link rel="stylesheet" href="assets/css/site.css?v={{ASSET_V}}">
+{{ANALYTICS}}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="./"><span class="wordmark">{{TITLE}}<span class="dot">.</span></span><span class="tagline">{{TAGLINE}}</span></a>
+    <nav aria-label="Main" class="nav"><a href="./">Home</a><a class="nav-cta" href="https://ko-fi.com/sethedmunds" rel="noopener noreferrer" target="_blank">Support</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <article class="prose week">
+{{PAGE_BODY}}
+  </article>
+</main>
+{{FOOTER}}
+</body>
+</html>

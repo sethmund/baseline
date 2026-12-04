@@ -146,7 +146,7 @@ def build_papers(entries: list[dict], cache: dict, fetch=None) -> list[dict]:
                        "added": added, "why": clean(e.get("why"), 600),
                        "pathogen": clean(e.get("pathogen"), 80), "place": clean(e.get("place"), 80),
                        "study_type": clean(e.get("type"), 80)})
-    papers.sort(key=lambda p: (p["added"], p["published"]), reverse=True)
+    papers.sort(key=lambda p: (p["published"] or p["added"], p["added"]), reverse=True)  # newest publication first
     return papers
 
 
@@ -154,6 +154,11 @@ def run(out_dir: Path = PROCESSED, content_dir: Path = CONTENT, fetch=None) -> N
     note_path = content_dir / "note.md"
     note = parse_note(note_path.read_text(encoding="utf-8")) if note_path.exists() else {"paragraphs": []}
     write_if_changed(out_dir / "note.json", note)
+    if note.get("issue") and note.get("paragraphs"):   # every issue's note, for the weekly archive
+        notes_path = out_dir / "notes.json"
+        notes = [n for n in (load_json(notes_path) if notes_path.exists() else []) if n.get("issue") != note["issue"]]
+        notes.append(note)
+        write_if_changed(notes_path, sorted(notes, key=lambda n: n["issue"]))
     papers_md = content_dir / "papers.md"
     cache_path = META_CACHE if out_dir == PROCESSED else out_dir / "papers_meta.json"
     cache = load_json(cache_path) if cache_path.exists() else {}

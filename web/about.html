@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="{{CSP}}">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>About · {{TITLE}}</title>
+<meta name="description" content="Who writes Endemicity and why.">
+<link rel="canonical" href="{{BASE_URL}}/about.html">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta property="og:title" content="About · {{TITLE}}">
+<meta property="og:image" content="{{OG_IMAGE}}">
+<link rel="stylesheet" href="assets/css/site.css?v={{ASSET_V}}">
+{{ANALYTICS}}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="./"><span class="wordmark">{{TITLE}}<span class="dot">.</span></span><span class="tagline">{{TAGLINE}}</span></a>
+    <nav aria-label="Main" class="nav"><a href="./">Home</a><a class="nav-cta" href="https://ko-fi.com/sethedmunds" rel="noopener noreferrer" target="_blank">Support</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <article class="prose">
+    <h1>About</h1>
+    <p>I'm Seth Edmunds, an infectious disease epidemiologist. I built Endemicity to show where US notifiable diseases stand each week compared with their own recent history, using CDC's numbers as published.</p>
+
+    <h2>Background</h2>
+    <p>From 2016 to 2020 I was a surveillance epidemiologist (ORISE fellow) in CDC's Enteric Disease Epidemiology Branch. I ran national botulism surveillance, wrote the National Botulism Surveillance Summaries for 2015 to 2019, helped detect and coordinate foodborne outbreak investigations, and deployed to COVID-19 surveillance work in 2020.</p>
+    <p>Before CDC I was a TB epidemiologist at the South Carolina Department of Health and Environmental Control, a technical advisor for The Carter Center's guinea worm eradication program in South Sudan, and a Peace Corps volunteer in Fiji, where I set up a waterborne disease surveillance program for Kadavu province.</p>
+    <p>I have a PhD in epidemiology with a minor in statistics from Indiana University and an MPH from Emory. My dissertation used Bayesian spatial models to estimate SARS-CoV-2 transmission from case and wastewater data, and I taught IU's Introduction to Epidemiology.</p>
+
+    <h2>Selected work</h2>
+    <ul>
+      <li>Comparing wastewater-based and case-based Rt estimates of SARS-CoV-2 transmission in Georgia. <i>Epidemiology and Infection</i>, 2026. <a href="https://doi.org/10.1017/S0950268826101356">doi</a></li>
+      <li>Inadequate refrigeration of some commercial foods is a continued cause of foodborne botulism in the United States, 1994 to 2021. <i>Foodborne Pathogens and Disease</i>, 2022. <a href="https://doi.org/10.1089/fpd.2021.0023">doi</a></li>
+      <li>Notes from the Field: Botulism type B after intravenous methamphetamine use, New Jersey, 2020. <i>MMWR</i>. <a href="https://doi.org/10.15585/mmwr.mm6939a4">doi</a></li>
+    </ul>
+
+    <h2>Independence</h2>
+    <p>Endemicity isn't affiliated with CDC or any health department, and nothing here is medical advice. It's free, has no ads, and is paid for out of pocket and through <a href="https://ko-fi.com/sethedmunds" rel="noopener noreferrer" target="_blank">Ko-fi</a>.</p>
+
+    <h2>Contact</h2>
+    <p>Corrections, questions and data issues: <a href="mailto:seth@endemicity.org">seth@endemicity.org</a>. I'm also on <a href="https://bsky.app/profile/endemicity.org" rel="noopener noreferrer" target="_blank">Bluesky</a>.</p>
+  </article>
+</main>
+{{FOOTER}}
+</body>
+</html>

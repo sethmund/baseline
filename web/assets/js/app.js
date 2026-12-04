@@ -158,8 +158,38 @@
       });
   }
 
+  // Diseases whose ratio moved most since last week (same revised data, window one week earlier).
+  function renderMovers(code) {
+    const res = summary.results[code] || {};
+    const ok = (s) => ["normal", "above", "below"].includes(s);
+    const names = Object.fromEntries(summary.diseases.map((d) => [d.id, d.name]));
+    const list = Object.entries(res)
+      .filter(([, r]) => r.ratio > 0 && r.prev_ratio > 0 && (ok(r.status) || ok(r.prev_status)))
+      .map(([id, r]) => ({ id, r, score: Math.abs(Math.log(r.ratio / r.prev_ratio)),
+        crossed: r.status !== r.prev_status && (ok(r.status) || ok(r.prev_status)) }))
+      .filter((m) => m.crossed || m.score >= 0.03)
+      .sort((a, b) => b.crossed - a.crossed || b.score - a.score)
+      .slice(0, 4);
+    const box = $("mover-list");
+    clear(box);
+    $("movers").hidden = !list.length;
+    for (const m of list) {
+      const r = m.r, up = r.ratio > r.prev_ratio;
+      const st = STATUS[r.status] || { text: "", cls: "" };
+      const pct = Math.round(Math.abs(r.ratio / r.prev_ratio - 1) * 100);
+      const change = m.crossed && ok(r.status) ? "Now " + st.text.toLowerCase() : (up ? "Up " : "Down ") + pct + "%";
+      box.appendChild(el("li", { class: "mover" },
+        el("span", { class: "mover-name", text: names[m.id] || m.id }),
+        el("span", { class: "mover-ratio" }, r.prev_ratio.toFixed(2) + "× → ",
+          el("span", { class: st.cls, text: r.ratio.toFixed(2) + "×" }), up ? " ▲" : " ▼"),
+        el("span", { class: "mover-change", text: change })));
+    }
+  }
+
   async function renderArea(code) {
     renderHeadline(code);
+    renderMovers(code);
+    $("csv-link").setAttribute("href", "data/csv/" + code + ".csv");
     const box = $("panels");
     if (!areaCache[code]) areaCache[code] = await load("areas/" + code + ".json");
     const data = areaCache[code];
@@ -283,8 +313,7 @@
 
   // ---- news (data/news.json, ranked by the news pipeline) -------------------------
   const TIER_LABEL = { agency: "Official", trade: "Specialty", wire: "Wire", national: "National", local: "Local" };
-  const TIER_GROUP = { agency: "official", trade: "news", wire: "news", national: "news", local: "news" };
-  const inKind = (s, kind) => kind === "all" || (kind === "policy" ? s.topic === "policy" : TIER_GROUP[s.tier] === kind);
+  const inKind = (s, kind) => (kind === "policy") === (s.topic === "policy");
   const NEWS_SHOWN = 12;
   const NEWS_SHOWN_PHONE = 6;
   const isPhone = () => window.matchMedia("(max-width: 640px)").matches;
@@ -319,7 +348,7 @@
       buttons.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
       renderNews(data, b.dataset.kind);
     }));
-    renderNews(data, "all");
+    renderNews(data, "outbreaks");
   }
 
   // ---- papers, links, subscribe ------------------------------------------

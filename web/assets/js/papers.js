@@ -1,4 +1,4 @@
-/* Selected papers archive: every paper from data/papers.json, grouped by the month it was picked. */
+/* Selected papers archive: every paper from data/papers.json, newest publication first, grouped by publication month. */
 (function () {
   "use strict";
   function el(tag, attrs, ...kids) {
@@ -31,9 +31,9 @@
   }
 
   function row(p) {
-    const meta = [p.journal, p.published ? month(p.published, { month: "short" }) : ""].filter(Boolean).join(" · ");
+    const meta = p.journal || "";
     return el("li", { class: "paper-row" },
-      el("span", { class: "paper-row-date", text: day(p.added) }),
+      el("span", { class: "paper-row-date", text: day(p.published || p.added) || month(p.published || p.added, { month: "short" }) }),
       el("div", { class: "paper-row-body" },
         el("span", { class: "paper-journal" }, p.preprint ? el("span", { class: "tag tag-pre", text: "Preprint" }) : null, meta),
         el("a", { class: "paper-title", href: safeHref(p.url), rel: "noopener noreferrer", target: "_blank", text: p.title }),
@@ -57,7 +57,7 @@
     }
     let current = null, list = null;
     for (const p of shown) {
-      const m = month(p.added) || "Undated";
+      const m = month(p.published || p.added) || "Undated";
       if (m !== current) {
         current = m;
         box.appendChild(el("h3", { class: "papers-month", text: m }));
@@ -79,7 +79,8 @@
     input.value = fromUrl;
     render(papers, fromUrl);
     input.addEventListener("input", () => render(papers, input.value));
-    if (papers.length && papers[0].added) $("strip-updated").textContent = "Last added " + day(papers[0].added);
+    const lastAdded = papers.map((p) => p.added || "").sort().pop();
+    if (lastAdded) $("strip-updated").textContent = "Last added " + day(lastAdded);
   }
   document.addEventListener("DOMContentLoaded", main);
 })();
