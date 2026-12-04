@@ -40,8 +40,6 @@
       "who.int",
       "paho.org",
       "ecdc.europa.eu",
-      "eurosurveillance.org",
-      "weekly.chinacdc.cn",
       "fda.gov",
       "usda.gov"
     ],
@@ -127,9 +125,7 @@
   ],
   "tier1_site_groups": [
     [
-      "eurosurveillance.org",
-      "paho.org",
-      "weekly.chinacdc.cn"
+      "paho.org"
     ],
     [
       "statnews.com",
@@ -511,7 +507,9 @@
     "asm.org",
     "researchsquare.com",
     "ssrn.com",
-    "arxiv.org"
+    "arxiv.org",
+    "chinacdc.cn",
+    "eurosurveillance.org"
   ],
   "_paper_domains": "Journals and preprint servers. Their articles stay out of the News section; add the ones you want to content/papers.md.",
   "feed_only_domains": [
