@@ -661,3 +661,12 @@ def test_nndss_pull_skipped_only_when_data_and_inputs_unchanged(tmp_path):
     assert not nndss.up_to_date(None, stamp)                          # metadata unavailable: pull
     stamp.write_text(json.dumps({"rows_updated_at": 1764800000, "inputs": "something-else"}))
     assert not nndss.up_to_date(1764800000, stamp)                    # config or code changed
+
+
+def test_link_preview_uses_whole_sentences_of_the_note():
+    a = "Measles deaths are up to 16 by state counts. " * 3
+    out = build_site.preview_text([a.strip(), "Second paragraph here."], limit=100)
+    assert out.endswith(".") and len(out) <= 100
+    assert build_site.preview_text(["Short note."]) == "Short note."
+    assert build_site.preview_text(["x" * 50 + " " + "y" * 400], limit=100).endswith("…")
+    assert build_site.preview_text([]) == ""

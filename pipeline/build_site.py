@@ -245,8 +245,10 @@ def build_weeks(data_dir: Path, out: Path, values: dict[str, str]) -> list[str]:
     author = html.unescape(values["AUTHOR"])
     for i, snap in enumerate(snaps):
         cur = snap["current"]
+        wk_note = note_for(cur, notes, issues)
         page = dict(values, PAGE_TITLE=f"Week {cur['week']}, {cur['year']}",
-                    PAGE_DESC=html.escape(f"US infectious disease baseline for MMWR week {cur['week']}, {cur['year']}."),
+                    PAGE_DESC=html.escape(preview_text((wk_note or {}).get("paragraphs") or [])
+                                          or f"US infectious disease baseline for MMWR week {cur['week']}, {cur['year']}."),
                     PAGE_URL=slugs[i],
                     PAGE_BODY=week_body(snap, note_for(cur, notes, issues), slugs[i - 1] if i else None,
                                         slugs[i + 1] if i + 1 < len(snaps) else None, author))
@@ -307,6 +309,22 @@ def render(template: str, values: dict[str, str]) -> str:
     return TOKEN.sub(sub, template)
 
 
+def preview_text(paragraphs: list[str], limit: int = 300) -> str:
+    """The weekly note, cut to fit a link preview: whole sentences if they fit, else whole words and an ellipsis."""
+    text = " ".join(" ".join(p.split()) for p in paragraphs).strip()
+    if len(text) <= limit:
+        return text
+    sentences = re.split(r"(?<=[.!?])\s+", text)
+    out = ""
+    for s in sentences:
+        if len(out) + len(s) + 1 > limit:
+            break
+        out = (out + " " + s).strip()
+    if out:
+        return out
+    return text[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
 def with_current_flags(summary: dict) -> dict:
     """Watchlist flags (high_consequence, late_weekly) come from config/baseline.json at build time, so a config
     change shows on the next deploy instead of waiting for CDC's next data release."""
@@ -358,7 +376,9 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
             log.warning("no Chrome and no matplotlib; using the default social card image")
 
     tag, extra = analytics(cfg, prod)
+    note = load_json(data_dir / "note.json") if (data_dir / "note.json").exists() else {}
     values = {
+        "NOTE_PREVIEW": html.escape(preview_text(note.get("paragraphs") or []) or cfg["tagline"]),
         "TITLE": html.escape(cfg["title"]), "TAGLINE": html.escape(cfg["tagline"]),
         "PRODUCT": html.escape(cfg["product"]), "DESCRIPTION": html.escape(cfg["description"]),
         "AUTHOR": html.escape(cfg["author"]), "BASE_URL": html.escape(base),
