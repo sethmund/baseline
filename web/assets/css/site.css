@@ -357,3 +357,30 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .us-map .cty { stroke: var(--paper); stroke-width: 0.5; }
 .rt-row.sel { background: #e6e4dc; }
 .rt-rows.scroll-list { max-height: min(60vh, 560px); }
+
+/* weekly archive */
+.week-dek { font-family: var(--mono); font-size: 13px; color: var(--muted); text-transform: uppercase; margin-top: 10px; }
+.week .note { margin-top: 28px; }
+.week-table { width: 100%; border-collapse: collapse; margin-top: 18px; font-size: 15px; }
+.week-table th { font-family: var(--mono); font-size: 12px; font-weight: 600; text-transform: uppercase; text-align: left; color: var(--muted); border-bottom: 2px solid var(--ink); padding: 6px 8px 6px 0; }
+.week-table td { border-bottom: 1px solid var(--rule); padding: 8px 8px 8px 0; vertical-align: top; }
+.week-table .num { font-family: var(--mono); text-align: right; white-space: nowrap; }
+.week-table .st { font-family: var(--mono); font-size: 12px; font-weight: 600; text-transform: uppercase; white-space: nowrap; }
+.week-nav { display: flex; justify-content: space-between; gap: 16px; margin-top: 36px; font-family: var(--mono); font-size: 13px; }
+.archive-list { list-style: none; padding: 0; }
+.archive-list li { display: flex; flex-wrap: wrap; gap: 4px 16px; justify-content: space-between; border-bottom: 1px solid var(--rule); padding: 12px 0; }
+.archive-list .archive-counts { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+.note-more { display: inline-block; margin-top: 6px; font-family: var(--mono); font-size: 12px; text-transform: uppercase; text-decoration: underline; }
+/* biggest moves */
+.movers { margin-top: 28px; }
+.mover-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; list-style: none; padding: 0; margin: 10px 0 0; }
+.mover { border-top: 2px solid var(--ink); padding-top: 8px; }
+.mover-name { display: block; font-family: var(--cond); font-weight: 700; font-size: 18px; }
+.mover-ratio { font-family: var(--mono); font-size: 14px; }
+.mover-change { display: block; font-family: var(--mono); font-size: 12px; text-transform: uppercase; color: var(--muted); }
+.csv-link { font-family: var(--mono); font-size: 12px; text-decoration: underline; }
+@media (max-width: 640px) {
+  .week-table { font-size: 14px; }
+  .week-table .hide-phone { display: none; }
+  .week-table .st { white-space: normal; }
+}

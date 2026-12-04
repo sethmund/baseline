@@ -5,7 +5,7 @@
 # from the DOI. Anything you write yourself replaces the lookup.
 #
 #   https://doi.org/10.3201/eid3201.250000      the paper (a doi.org, journal or medRxiv link)
-#   added: 2026-12-01                           when you picked it (sets the order; newest first)
+#   added: 2026-12-01                           when you picked it (papers are listed newest publication first)
 #   why: One or two lines in your words.
 #   pathogen: Measles
 #   place: United States
@@ -13,6 +13,17 @@
 #
 # Optional overrides: title, journal, published, authors, doi (when the link has no DOI in it).
 # The homepage shows the newest 6. reading.html shows all of them.
+
+https://doi.org/10.1038/s44360-026-00217-8
+added: 2026-12-04
+title: Risk of Ebola Bundibugyo importation and readiness gaps across African countries
+journal: Nature Health
+published: 2026-12-01
+authors: Fanelli et al.
+pathogen: Ebola (Bundibugyo)
+place: Africa
+type: Modeling study
+why: Combines DRC case data with air and land travel and conflict-adjusted travel times to estimate Bundibugyo importation risk for 46 African countries. Neighbouring countries carry 73% of the risk, but Kenya, Ethiopia, South Africa and Nigeria are high risk through regional and air travel while the Republic of the Congo is low. South Sudan, Burundi and the Central African Republic pair high risk with the weakest readiness.
 
 https://doi.org/10.3201/eid3212.260243
 

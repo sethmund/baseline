@@ -133,7 +133,7 @@ def footer(cfg: dict) -> str:
     links, email = pub["links"], pub["email"]
     esc = html.escape
     ext = lambda url, text: f'<a href="{esc(url)}" rel="noopener noreferrer" target="_blank">{esc(text)}</a>'
-    nav = ['<a href="/methods.html">Methods</a>']
+    nav = ['<a href="/about.html">About</a>', '<a href="/archive.html">Archive</a>', '<a href="/methods.html">Methods</a>', '<a href="/privacy.html">Privacy</a>']
     if email:
         nav.append(f'<a href="mailto:{esc(email)}">Email</a>')
     names = {"bluesky": "Bluesky", "github": "GitHub"}
@@ -144,10 +144,129 @@ def footer(cfg: dict) -> str:
             f'target="_blank">{KOFI_ICON} Support on Ko-fi</a></div>' if "kofi" in links else "")
     return ('<footer class="wrap footer" id="contact">\n  <div class="footer-about">\n'
             '    <div class="kicker">About &amp; contact</div>\n'
-            f'    <p>Written by {esc(cfg["author"])}. Data from CDC; see <a href="/methods.html">Methods</a>.</p>\n'
+            f'    <p>Written by <a href="/about.html">{esc(cfg["author"])}</a>. Data from CDC; see <a href="/methods.html">Methods</a>.</p>\n'
             f'    {contact}\n    {kofi}\n'
             f'    <p class="fine">© {now_utc().year} {esc(cfg["author"])}</p>\n  </div>\n'
             f'  <nav class="footer-links" aria-label="Elsewhere">{"".join(nav)}</nav>\n</footer>')
+
+
+STATUS_LABEL = {"above": ("Above baseline", "st-above"), "below": ("Below baseline", "st-below"),
+                "normal": ("At baseline", ""), "sparse": ("Too few to compare", "")}
+STATUS_ORDER = {"above": 0, "below": 1, "normal": 2, "sparse": 3}
+
+
+def week_slug(cur: dict) -> str:
+    return f"week-{cur['year']}-{cur['week']:02d}.html"
+
+
+def fmt_day(iso: str) -> str:
+    d = dt.date.fromisoformat(iso[:10])
+    return f"{d:%b} {d.day}, {d.year}"
+
+
+def fmt_ratio(r) -> str:
+    return f"{r:.1f}×" if isinstance(r, (int, float)) else "–"
+
+
+def week_body(snap: dict, note: dict | None, prev: str | None, nxt: str | None, author: str) -> str:
+    esc = html.escape
+    cur, head = snap["current"], snap["headline"]
+    assessable = head["normal"] + head["above"] + head["below"]
+    names = {d["id"]: d["name"] for d in snap["diseases"]}
+    rows = sorted(snap["results"].items(),
+                  key=lambda kv: (STATUS_ORDER.get(kv[1].get("status"), 9), -(kv[1].get("ratio") or 0)))
+    trs = []
+    for did, r in rows:
+        label, cls = STATUS_LABEL.get(r.get("status"), ("Can't compare", ""))
+        cur_n = r.get("current")
+        mean = r.get("mean")
+        trs.append(f'<tr><td>{esc(names.get(did, did))}</td>'
+                   f'<td class="num">{"–" if cur_n is None else f"{cur_n:,}"}</td>'
+                   f'<td class="num hide-phone">{"–" if mean is None else f"{mean:,.0f}"}</td>'
+                   f'<td class="num">{fmt_ratio(r.get("ratio"))}</td>'
+                   f'<td class="st {cls}">{esc(label)}</td></tr>')
+    yrs = snap.get("baseline_years") or []
+    span = f"{yrs[0]}–{yrs[-1]}" if len(yrs) > 1 else (str(yrs[0]) if yrs else "")
+    parts = [f'    <h1>Week {cur["week"]}, {cur["year"]}</h1>',
+             f'    <p class="week-dek">MMWR week ending {esc(fmt_day(cur["week_ending"]))} · '
+             f'{head["above"]} of {assessable} above baseline · {head["below"]} below</p>']
+    if note and note.get("paragraphs"):
+        parts.append('    <aside class="note"><div class="kicker">This week\'s note</div>'
+                     + "".join(f"<p>{esc(t)}</p>" for t in note["paragraphs"])
+                     + f'<p class="note-byline">{esc(author)}</p></aside>')
+    parts.append('    <h2>United States</h2>')
+    parts.append('    <table class="week-table"><thead><tr><th>Disease</th><th class="num">Last 4 wks</th>'
+                 f'<th class="num hide-phone">Baseline mean</th><th class="num">Ratio</th><th>Status</th></tr></thead>'
+                 f'<tbody>{"".join(trs)}</tbody></table>')
+    parts.append(f'    <p>Baseline years {esc(span)}. Counts are CDC NNDSS provisional data as published that week; '
+                 'see <a href="/methods.html">Methods</a>.</p>')
+    nav_prev = f'<a href="/{prev}">← Previous week</a>' if prev else "<span></span>"
+    nav_next = f'<a href="/{nxt}">Next week →</a>' if nxt else '<a href="/">This week →</a>'
+    parts.append(f'    <nav class="week-nav" aria-label="Weeks">{nav_prev}<a href="/archive.html">All weeks</a>{nav_next}</nav>')
+    return "\n".join(parts)
+
+
+def note_for(cur: dict, notes: list[dict]) -> dict | None:
+    """The note written for this week: dated on or after the week's end and before the next week's end."""
+    end = dt.date.fromisoformat(cur["week_ending"])
+    hits = [n for n in notes if n.get("date") and end <= dt.date.fromisoformat(n["date"]) < end + dt.timedelta(days=7)]
+    return hits[-1] if hits else None
+
+
+def build_weeks(data_dir: Path, out: Path, values: dict[str, str]) -> list[str]:
+    """One static page per archived week, plus archive.html listing every published week."""
+    template = (WEB / "week.html").read_text(encoding="utf-8")
+    notes = load_json(data_dir / "notes.json") if (data_dir / "notes.json").exists() else []
+    snaps = [load_json(f) for f in sorted((data_dir / "weeks").glob("*-W[0-9][0-9].json"))]
+    snaps.sort(key=lambda s: (s["current"]["year"], s["current"]["week"]))
+    slugs = [week_slug(s["current"]) for s in snaps]
+    author = html.unescape(values["AUTHOR"])
+    for i, snap in enumerate(snaps):
+        cur = snap["current"]
+        page = dict(values, PAGE_TITLE=f"Week {cur['week']}, {cur['year']}",
+                    PAGE_DESC=html.escape(f"US infectious disease baseline for MMWR week {cur['week']}, {cur['year']}."),
+                    PAGE_URL=slugs[i],
+                    PAGE_BODY=week_body(snap, note_for(cur, notes), slugs[i - 1] if i else None,
+                                        slugs[i + 1] if i + 1 < len(snaps) else None, author))
+        (out / slugs[i]).write_text(render(template, page), encoding="utf-8")
+
+    issues = load_json(data_dir / "issues.json") if (data_dir / "issues.json").exists() else []
+    have = set(slugs)
+    items = []
+    for iss in sorted(issues, key=lambda x: (x["year"], x["week"]), reverse=True):
+        h = iss["headline"]
+        label = f"Week {iss['week']}, {iss['year']}"
+        slug = week_slug(iss)
+        link = f'<a href="/{slug}">{label}</a>' if slug in have else label
+        items.append(f'<li><span>{link} · ending {html.escape(fmt_day(iss["week_ending"]))}</span>'
+                     f'<span class="archive-counts">{h["above"]} above · {h["below"]} below · {h["normal"]} at baseline</span></li>')
+    body = ('    <h1>Archive</h1>\n    <p>Every week of the baseline as it was published.</p>\n'
+            f'    <ul class="archive-list">{"".join(items) or "<li>No weeks published yet.</li>"}</ul>')
+    page = dict(values, PAGE_TITLE="Archive", PAGE_DESC="Every week of the US infectious disease baseline.",
+                PAGE_URL="archive.html", PAGE_BODY=body)
+    (out / "archive.html").write_text(render(template, page), encoding="utf-8")
+    return slugs
+
+
+def build_csv(data_dir: Path, out: Path) -> None:
+    """data/csv/<area>.csv: each disease's weekly series (3-week averages) and this week's status, long format."""
+    import csv
+    folder = out / "data" / "csv"
+    folder.mkdir(parents=True, exist_ok=True)
+    for f in sorted((data_dir / "areas").glob("*.json")):
+        if not re.match(r"^[A-Z]{2,3}\.json$", f.name):
+            continue
+        area = load_json(f)
+        with open(folder / f"{area['area']}.csv", "w", newline="", encoding="utf-8") as fh:
+            w = csv.writer(fh)
+            w.writerow(["area", "disease", "mmwr_week", "this_year_3wk_avg", "baseline_low", "baseline_median",
+                        "baseline_high", "status_this_week", "ratio_this_week"])
+            for did, season in area["season"].items():
+                r = area["results"].get(did, {})
+                for i, v in enumerate(season.get("this_year", [])):
+                    pick = lambda k: season.get(k, [None] * (i + 1))[i] if i < len(season.get(k, [])) else None  # noqa: E731
+                    w.writerow([area["area"], did, i + 1, v, pick("band_lo"), pick("median"), pick("band_hi"),
+                                r.get("status", ""), r.get("ratio", "")])
 
 
 def asset_version() -> str:
@@ -212,13 +331,16 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
         "ANALYTICS": tag, "YEAR": str(now_utc().year), "ASSET_V": asset_version(),
         "FOOTER": footer(cfg), "TRACKERS": trackers_html(cfg), "BOOKS": books_html(),
     }
-    for page in ("index.html", "advanced.html", "forecasts.html", "respiratory.html", "reading.html", "papers.html", "methods.html", "404.html"):
+    for page in ("index.html", "advanced.html", "forecasts.html", "respiratory.html", "reading.html", "papers.html", "methods.html", "about.html", "privacy.html", "404.html"):
         text = (WEB / page).read_text(encoding="utf-8")
         (out / page).write_text(render(text, values), encoding="utf-8")
 
+    week_pages = build_weeks(data_dir, out, values)
+    build_csv(data_dir, out)
+
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
     today = dt.date.today().isoformat()
-    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "advanced.html", "reading.html", "methods.html"))
+    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "advanced.html", "reading.html", "methods.html", "about.html", "archive.html", *week_pages))
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                      f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n',
                                      encoding="utf-8")

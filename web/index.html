@@ -65,7 +65,12 @@
         <div class="kicker">This week's note</div>
         <div id="note-body"></div>
         <p class="note-byline">{{AUTHOR}}</p>
+        <a class="note-more" href="archive.html">Past weeks</a>
       </aside>
+    </div>
+    <div class="movers" id="movers" hidden>
+      <div class="kicker" id="movers-title">Biggest moves since last week</div>
+      <ul class="mover-list" id="mover-list" aria-labelledby="movers-title"></ul>
     </div>
   </section>
 
@@ -85,10 +90,8 @@
         <h2 id="news-title">Daily news</h2>
       </div>
       <div class="filters" role="group" aria-label="Filter news" id="news-filters">
-        <button type="button" data-kind="all" aria-pressed="true">All</button>
-        <button type="button" data-kind="official" aria-pressed="false">Official</button>
-        <button type="button" data-kind="policy" aria-pressed="false">Vaccines &amp; policy</button>
-        <button type="button" data-kind="news" aria-pressed="false">News</button>
+        <button type="button" data-kind="outbreaks" aria-pressed="true">Outbreaks</button>
+        <button type="button" data-kind="policy" aria-pressed="false">Politics</button>
       </div>
     </div>
     <div class="grid3" id="news-list"></div>
@@ -111,6 +114,7 @@
       <label class="picker">State
         <select id="area-select" aria-describedby="area-help"></select>
       </label>
+      <a class="csv-link" id="csv-link" href="data/csv/US.csv" download>Download CSV</a>
       <span id="area-help" class="visually-hidden">Changes every chart on the page to the selected state.</span>
     </div>
     <div id="panels" aria-live="polite"></div>
