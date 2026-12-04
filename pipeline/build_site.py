@@ -309,20 +309,17 @@ def render(template: str, values: dict[str, str]) -> str:
     return TOKEN.sub(sub, template)
 
 
-def preview_text(paragraphs: list[str], limit: int = 300) -> str:
-    """The weekly note, cut to fit a link preview: whole sentences if they fit, else whole words and an ellipsis."""
+def preview_text(paragraphs: list[str], limit: int = 200) -> str:
+    """The note's first sentence for a link preview. Bluesky and most apps show about two lines of the
+    description, so one sentence reads complete where two would be cut off. A first sentence too long to
+    fit is cut at a word, with an ellipsis."""
     text = " ".join(" ".join(p.split()) for p in paragraphs).strip()
-    if len(text) <= limit:
-        return text
-    sentences = re.split(r"(?<=[.!?])\s+", text)
-    out = ""
-    for s in sentences:
-        if len(out) + len(s) + 1 > limit:
-            break
-        out = (out + " " + s).strip()
-    if out:
-        return out
-    return text[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+    if not text:
+        return ""
+    first = re.split(r"(?<=[.!?])\s+", text, maxsplit=1)[0]
+    if len(first) <= limit:
+        return first
+    return first[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
 
 
 def with_current_flags(summary: dict) -> dict:
