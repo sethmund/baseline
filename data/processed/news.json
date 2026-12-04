@@ -25,6 +25,30 @@
     "base_score": 10.0
   },
   {
+    "id": "a74d108142f7",
+    "title": "Kenya races to trace all contacts after first Ebola death, WHO official says",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbEdvSEM2Tl8zZmRZWF9pbmstU19xTV92U0oxQlgtT0pzZnY0cHdBaUdKTGpZVUQxZmIxNE9JaDM5RWp1NlJXTl9aVm81ZW5oVG1sdEIxendPMTRkSW9Kb2hKNjBOOHlNbHllblktbXpOU3RlamRlX3hfTlktNktYcXNMNEJveEE2MTRuN0pjeWFhdzVPTUtuWmJUUTdXbW54Q24zTVdRMGRQNlk?oc=5",
+    "domain": "un.org",
+    "outlet": "Welcome to the United Nations",
+    "tier": "local",
+    "published_at": "2026-12-04T04:52:10+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Kenya",
+    "score": 7.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "death_update"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "8928c8835d31",
     "title": "Dog in Franklin County, New York, dies following rabies infection",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQnU3a0E0WldQNEc2M090dFhsMWo5Y3pHXzFvdFFLOXNzLXhadTViNEU0NzNzYzFlUld3MmpSVHVnaFJkYVFDQ3ZhWEQtVFpSZEc4QnJBRlB2SzNBSVhZbi05NElNNmZWdDJ5dDdVdUplVnhxWU1vZHlxQjdiem93VkhtZ3hMckEw?oc=5",
@@ -109,7 +133,7 @@
     "location": "Wisconsin",
     "score": 12.0,
     "is_novel": true,
-    "related": 73,
+    "related": 74,
     "score_reasons": [
       "mortality",
       "us",
@@ -118,6 +142,76 @@
     "ref": "",
     "topic": "",
     "base_score": 9.0
+  },
+  {
+    "id": "6fe9879b2ad3",
+    "title": "Major outbreak behind E. coli spike in Germany",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2U1ckpjc3dGYVNJbEM1dUsya3ZUbVdWLUczVUxLWDRVdW9PemY4ZFd3ZVhYeWhUODJpTFYzNXJyQng0cE9kLW4ycHBlYkw1SUZMWFFzWlZTaG9DUDN2ekR2QmJjbjVTdkk3WEJRTzlYSTFySVZqN1NScVEzdlNCaEhxUmtBWERMLVhrV1NB?oc=5",
+    "domain": "foodsafetynews.com",
+    "outlet": "Food Safety News",
+    "tier": "trade",
+    "published_at": "2026-12-04T05:06:51+00:00",
+    "pathogens": [
+      "E. coli"
+    ],
+    "location": "Germany",
+    "score": 6.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
+  },
+  {
+    "id": "01cf1183891d",
+    "title": "Aging Better: U.S. loses measles elimination status. What does that mean for Georgia families?| Podcast",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObktKb3lKaEFuV2hDa1Z1TWdCdFg2aHJMMVpQUGtKSXNRalA5dmt1OEdOUDd4TzVpcjFqVk9YUy10bGpvWUxLazl5N3B5c3l4Rlg5SjRvYzIwYnl1d0FrcFZBUnludUhhem01QVpQMkFqeUc0bjl2VUtfSV9maW1EcmpCZ3NwRElDNndpSFlIV0hmMGFlRTNkSTE4dEJfUnE3TndndU85U1Z5anloZ3Z0YllXOEQyeWZyanZVSjliV01GYWtEOVJtblhXNUp6cUNkcEtLNm5uNWtiTU5vVFgtZVllWTYyR3pm0gHoAUFVX3lxTE5uS0pveUpoQW5XaENrVnVNZ0J0WDZockwxWlBQa0pJc1FqUDl2a3U4R05QN3hPNWlyMWpWT1hTLXRsam9ZTEtrOXk3cHlzeXhGWDlKNG9jMjBieXV3QWtwVkFSeW51SGF6bTVBWlAyQWp5RzRuOXZVS19JX2ZpbURyakJnc3BESUM2d2lIWUhXSGYwYWVFM2RJMTh0Ql9ScTdOd2d1TzlTVnlqeWhndnRiWVc4RDJ5ZnJqdlVKOWJXTUZha0Q5Um1uWFc1SnpxQ2RwS0s2bm41a2JNTm9UWC1lWWVZNjJHemY?oc=5",
+    "domain": "atlantanewsfirst.com",
+    "outlet": "Atlanta News First",
+    "tier": "local",
+    "published_at": "2026-12-03T16:28:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Georgia",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
+    "id": "92b8a31c3049",
+    "title": "Pennsylvania reports 1,771 measles cases as outbreak spreads",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObk14RWhxRjFTMDNqVXp4NlcwcnFFa05pN2F1bVlxVU5feVZ4Ulc1QTFDOTBYZE5ndlI2bFFZc2FCaEVNcDNqbEtXdF9RbmVtbFdGbTNWZzYxUlNzQTA5blV0emU1T21UN3ZXWjdNeE55a0t1WjJBTUctZzJrTWZxaHI0cnJieDB0dXlkbm0tZkFCX2Y4MXdtRmZZOWJfWEttMUNLUkF1aHE1RlBXVVE?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-02T19:58:44+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Pennsylvania",
+    "score": 11.0,
+    "is_novel": true,
+    "related": 10,
+    "score_reasons": [
+      "us",
+      "milestone",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.5
   },
   {
     "id": "fe3b2e8d7b87",
@@ -142,28 +236,27 @@
     "base_score": 7.0
   },
   {
-    "id": "92b8a31c3049",
-    "title": "Pennsylvania reports 1,771 measles cases as outbreak spreads",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObk14RWhxRjFTMDNqVXp4NlcwcnFFa05pN2F1bVlxVU5feVZ4Ulc1QTFDOTBYZE5ndlI2bFFZc2FCaEVNcDNqbEtXdF9RbmVtbFdGbTNWZzYxUlNzQTA5blV0emU1T21UN3ZXWjdNeE55a0t1WjJBTUctZzJrTWZxaHI0cnJieDB0dXlkbm0tZkFCX2Y4MXdtRmZZOWJfWEttMUNLUkF1aHE1RlBXVVE?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-12-02T19:58:44+00:00",
+    "id": "c41b1e7f80a1",
+    "title": "Macon County Health Department announces confirmed case of measles",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcWFlR0l6UkxPdnRGMVphRmFUOU0yTVdQZndjbzVWUEFuLUVrYWU1YkxtY3dTNWZlMm1qYWhkNFVSc2ZlQUdTZGNpM1hTR1d1WExhUE5RZ0FYQ2J3M1Z6UEgya3I4ZG5MQ0tTUnRQdTZkY2wzbGdWZzVvbHNXb1Mxdy0wSmdSRTNpdk5wMTJreGhqdVZHNHFuWk4waFFzZXFrNDNMSHRjY3VYMk9pV0VGOVpzOWpRbEFJbGs0VXc5UkJKVi1BZlZ4NGhaS29zU0hhdFVGYzQxejF0U3dtYU5jWXZFTG9LUWNNX01Cd056TQ?oc=5",
+    "domain": "komu.com",
+    "outlet": "KOMU 8",
+    "tier": "local",
+    "published_at": "2026-12-04T01:47:00+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "Pennsylvania",
-    "score": 10.75,
+    "location": "Macon County",
+    "score": 5.75,
     "is_novel": true,
-    "related": 9,
+    "related": 1,
     "score_reasons": [
       "us",
-      "milestone",
       "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 8.5
+    "base_score": 5.5
   },
   {
     "id": "c0d748963e03",
@@ -189,27 +282,25 @@
     "base_score": 5.5
   },
   {
-    "id": "c41b1e7f80a1",
-    "title": "Macon County Health Department announces confirmed case of measles",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcWFlR0l6UkxPdnRGMVphRmFUOU0yTVdQZndjbzVWUEFuLUVrYWU1YkxtY3dTNWZlMm1qYWhkNFVSc2ZlQUdTZGNpM1hTR1d1WExhUE5RZ0FYQ2J3M1Z6UEgya3I4ZG5MQ0tTUnRQdTZkY2wzbGdWZzVvbHNXb1Mxdy0wSmdSRTNpdk5wMTJreGhqdVZHNHFuWk4waFFzZXFrNDNMSHRjY3VYMk9pV0VGOVpzOWpRbEFJbGs0VXc5UkJKVi1BZlZ4NGhaS29zU0hhdFVGYzQxejF0U3dtYU5jWXZFTG9LUWNNX01Cd056TQ?oc=5",
-    "domain": "komu.com",
-    "outlet": "KOMU 8",
+    "id": "d42b39d27bc7",
+    "title": "Supreme Court Rejects Maine Parent's Vaccine Exemption Appeal",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oZXUxRkNldHU5OHhxNGdpb0hITVkxV0VVdjFDbGhYSjV1QXlqY3Y3M016QkJwQWhnbXJmVl9YWnU3RmhTQVlnXzZrVU40dU5vQTZWcF9BakJsN0FNLThOWXpySWF0SnpjQ29aVlJ3?oc=5",
+    "domain": "cwibc.co.id",
+    "outlet": "cwibc.co.id",
     "tier": "local",
-    "published_at": "2026-12-04T01:47:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Macon County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
+    "published_at": "2026-12-04T01:14:46+00:00",
+    "pathogens": [],
+    "location": "Maine",
+    "score": 5.75,
+    "is_novel": false,
+    "related": 5,
     "score_reasons": [
-      "us",
-      "novel"
+      "policy",
+      "us"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 5.5
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "98b32aba25da",
@@ -353,27 +444,6 @@
     "base_score": 5.5
   },
   {
-    "id": "d42b39d27bc7",
-    "title": "Supreme Court Rejects Maine Parent's Vaccine Exemption Appeal",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oZXUxRkNldHU5OHhxNGdpb0hITVkxV0VVdjFDbGhYSjV1QXlqY3Y3M016QkJwQWhnbXJmVl9YWnU3RmhTQVlnXzZrVU40dU5vQTZWcF9BakJsN0FNLThOWXpySWF0SnpjQ29aVlJ3?oc=5",
-    "domain": "cwibc.co.id",
-    "outlet": "cwibc.co.id",
-    "tier": "local",
-    "published_at": "2026-12-04T01:14:46+00:00",
-    "pathogens": [],
-    "location": "Maine",
-    "score": 5.25,
-    "is_novel": false,
-    "related": 3,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
     "id": "52b45f796c01",
     "title": "Measles outbreak in Orleans County grows to 15 cases",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWHotTFN1RnRuTWNodk5FT1dPLUZUM1c4OXlKZ09aSGFKYW1ZM001VkJuaEQybnhpX0NXaHpXcVdxS2w1SDd5MEVER3FfalBuSnh0REtPcDF1azVhTlpEMEx2NGRPQWw2ektTUGZtV0NCazQxYjY5ODdPb3ZWQWdJMFZfRVh6dw?oc=5",
@@ -395,6 +465,29 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "a248386a5b95",
+    "title": "New COVID-19 variant Perijove is spreading in US",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NMUp2ZkxaandMM3BjZmQwTEZnTGs4ZzVXMjBNc01UMmZvLW5nalBLdnBwZUtQM3RCcFNibUZ4bnViWHJkbllfY1pMcUE4M3NXQjFYOUktdC1BZHZmbUppampILTA5M0hLNmItNjU1SUPSAXZBVV95cUxQdkoya19UZzBEQmRmN3Y0OGxDOEFQWldNS0JVaWxYRFJRNURUTkNIT0FGTmhkVmlBbGpfZGhFcEcxS2txZmZIT3RMTmw4N0VvVk9rNkZGWDBMMkRNRURQcWxyRi1GZG1nbzZmbmxWMVZNYzJqZFV3?oc=5",
+    "domain": "newsnationnow.com",
+    "outlet": "NewsNation",
+    "tier": "local",
+    "published_at": "2026-12-04T07:06:09+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "new_variant",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
   },
   {
     "id": "e78354fd325d",
@@ -490,6 +583,29 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "0b0c3e0eb6cf",
+    "title": "Perijove Covid: Symptoms and Spread of New Variant in the US",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb2c2T3piRndELXFxZjB4Z1hKdWp6aEFPT29xaHNBaHkza0NkbUlSb1FrY0lMMFlpNXZrX08wNk1OS0tMOVBxN0VMSXRfdDdObE1vWERQNWt3Tk1nd1Q1dVdwX1htWXY4eWpNWTFHY251NXplUWpOV0RNSmF1NWQxR011alhDTTB0a1FvZDQzSkxDVFFm?oc=5",
+    "domain": "indianewsnetwork.com",
+    "outlet": "India News Network",
+    "tier": "local",
+    "published_at": "2026-12-04T05:42:56+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "new_variant",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
   },
   {
     "id": "1ca410c230a5",
@@ -605,6 +721,29 @@
     "base_score": 5.5
   },
   {
+    "id": "43ba1a5901c0",
+    "title": "South Carolina reports jump in flu hospitalizations as cases top 9,500",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVg4RVM5WlVpeHFhLTBaU2NSTm14ODVYcm90LXpyT0VDQzBIdGxERzFOTjBhTDZnVlFDLXZ3UWR4U1ZadlFpY0t0d1hGZjZmRFRFZXhZc0NPMjVaWkFqYnlFT1d1Z3c2LUdYVnh2emNlRGQ5ai01WGVkc1h5cVRud0pRU0ZGYXRxd3JvbjVhUjFXdXhZc3E4NC1EazRsdGRwb3hjTkFGY1FVdDFoMlE?oc=5",
+    "domain": "abccolumbia.com",
+    "outlet": "ABC Columbia",
+    "tier": "local",
+    "published_at": "2026-12-03T16:55:14+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "South Carolina",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "08139fea1a6c",
     "title": "Measles case confirmed in Trempealeau County",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNUd4RlNaWnQtdThsd3Rid0pWYm94NDMyQ0FqMlpjNjlOcWFPQWwxSVBMekVCZU9kcjhSQTVSd3REV0tDTFk4T0tFaXlIZ2pLTUE3VWp0ek5tcUJxa3d1SFE1aGFSSHBfTUtneVVwMVVJNEd0MFBSWHN0eTJLSExWVC0tTUNjdzUxaS16bnRyTEE4aVZSdlU0Uy1PVjh4MU1lRW41a2xGZUIwakxiMmZKUDdGc01sWEJKTGVIZ2lGN0N2ZFRmWEFEcWM3LU84alFVTWc?oc=5",
@@ -626,6 +765,48 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "af895a2dcf51",
+    "title": "Ebola disease: Multi-country outbreak 2026",
+    "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026",
+    "domain": "ecdc.europa.eu",
+    "outlet": "ecdc.europa.eu",
+    "tier": "agency",
+    "published_at": "2026-12-04T09:09:01+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "",
+    "score": 4.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
+    "id": "d6ea72e42d80",
+    "title": "West Nile virus cases hit record high in France as seven die",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc0o5WlVVQlZvdEhZdFgzcElSQjBaNWpycWdyQkdWU3ZNQloyN3dfQmk3UlEtdXYtSURSdVk3NE9sVmRrZ2FoZ0dJVHNzRjcyQVlYRlhZeElkVkhqYmZnaXo2QjlpLXVHRlNDMjNHMEsteHdkeF84eXBHTGlzTHpuaEdmYTBKWDJtT0NBdHFjektkWXo4b250VEk1SllJOTB3czZ5VHJieEFOQQ?oc=5",
+    "domain": "connexionfrance.com",
+    "outlet": "connexionfrance",
+    "tier": "local",
+    "published_at": "2026-12-04T08:56:09+00:00",
+    "pathogens": [
+      "West Nile virus"
+    ],
+    "location": "France",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
   },
   {
     "id": "3ba0defad671",
@@ -671,6 +852,29 @@
     "ref": "",
     "topic": "policy",
     "base_score": 5.5
+  },
+  {
+    "id": "9c361fa32f92",
+    "title": "CDC Issues Travel Alert for Venezuela Amid Yellow Fever Cases",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTnQxcFg2TVhUdC1EMTNtTnJYYXJGMzBZVlgwZU0zSjVva3cxZVJZYmUwTmFiMTliT19QS2h4NGRVbmZ6d0dBcXZyVENnVUozU0M2b0VEVTlnV3RSTXliZDVtOWRyWkpGZFp1RzlIOHV2emVmLW1ITkYtM0hnSDMtTVZrbXlHUE10S3VnZk1Jb3BPeEl1UjlsVUVR?oc=5",
+    "domain": "ntd.com",
+    "outlet": "NTD News",
+    "tier": "local",
+    "published_at": "2026-12-03T10:53:38+00:00",
+    "pathogens": [
+      "Yellow fever"
+    ],
+    "location": "Venezuela",
+    "score": 6.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
   },
   {
     "id": "2c59076342c9",
@@ -762,6 +966,50 @@
     "base_score": 4.5
   },
   {
+    "id": "de420a280d72",
+    "title": "Little information included in FDA report about E. coli outbreak",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRElyeHhmWVlmV3d1ZGFaMWZqZHFzaEx3aUxWcGtWZlZqLUNuLWVkRWFfLS1IOFBMQmxrM1RrdG1TTlZ1VmExWlZWRk1zWVhzNnBIZmVROWRTZ3ZLWWZ4N1dObGEyZDlidUczY3owSE1xR0JFNFJmOGZwRk9qWllXWGpmTGZiRXRKNUlNc000a1V0MzdFNjBFSVBsZUlLbF8yN0NNckNB?oc=5",
+    "domain": "foodsafetynews.com",
+    "outlet": "www.foodsafetynews.com",
+    "tier": "trade",
+    "published_at": "2026-12-04T05:07:47+00:00",
+    "pathogens": [
+      "E. coli"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
+    "id": "25f21584e8c1",
+    "title": "Measles Vaccination: What Adults Need to Know",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYTFFS3FlRVEtd0kyQy0yRHRrVHJQdVA1Nm1hT0ZfeDRPMV80TVBLMnJjLUxlT2NyN1NoZy04VDBEVVlqcDlReTNNak9jV2pMR05KMk84dldkaG8tRjBsSzliejhsWDdSM2ZQbG82MWVVWWMtWi1ObFlIWWM4OGYxc1hB?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-03T18:36:31+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
     "id": "7f6576c227d1",
     "title": "How many Americans have died of measles? CDC and states disagree on the toll",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObmJpcklpU2liaDJFdjFWRHgxdl9FdHF2M0pVWEdNWEVJR2toVENwWHU3NnBrQzVYeGxLUFc5MC1hVnNiRlRraHZmWVRoeXRZLUl1Nk1sTWFZTUxkRlVUNlpwTzNJN1JjQXg4MDVYWFJPck95YW0tYlE3NkQ0VUNUWWUzLWRTc01uNVgyR0xvRkl5cHo4WTUwS1hhMkh6WXZva0E?oc=5",
@@ -786,26 +1034,24 @@
     "base_score": 8.0
   },
   {
-    "id": "25f21584e8c1",
-    "title": "Measles Vaccination: What Adults Need to Know",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYTFFS3FlRVEtd0kyQy0yRHRrVHJQdVA1Nm1hT0ZfeDRPMV80TVBLMnJjLUxlT2NyN1NoZy04VDBEVVlqcDlReTNNak9jV2pMR05KMk84dldkaG8tRjBsSzliejhsWDdSM2ZQbG82MWVVWWMtWi1ObFlIWWM4OGYxc1hB?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-03T18:36:31+00:00",
-    "pathogens": [
-      "Measles"
-    ],
+    "id": "8cda678deedb",
+    "title": "GSK launches phase 3 trial of Shingrix vaccine against cardiovascular events",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQZkRpT01TZDNpMm5QQkx6M2lrdGRFdGI5aG9ZdHEzRk1laHhReEVjdG5QbXlMWklBSzd2bFduRU1sc2NTWTY5ZmlxWU44Y2x1bzBibWVlQklyaWExSjlDWnE2b1JZcFZvbWRULUs0Yw?oc=5",
+    "domain": "medwatch.com",
+    "outlet": "medwatch.com",
+    "tier": "local",
+    "published_at": "2026-12-04T07:25:49+00:00",
+    "pathogens": [],
     "location": "",
-    "score": 4.5,
+    "score": 3.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "policy_topic"
+      "clinical_amr"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 4.5
+    "base_score": 3.5
   },
   {
     "id": "8bcfb3f9ab28",
@@ -1010,28 +1256,6 @@
     "base_score": 4.5
   },
   {
-    "id": "071261e765a9",
-    "title": "COMMENTARY: Spain tightens poultry restrictions to prevent bird flu spread",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQVJpMV9VSkNnS1BRbnN1TWt2c3MydnBjZTJMVE9iNVR2dm5wazdiXzBvMWU0Q3pQeGFHX2E0SEJjZTJGZjZ2cFBMaWw4VEVPMm1mNk1QT0Z0ZFNkTkhPUlRUbVVtb2wyeFFnSTFCWDhOLVNFOTBBMzhJWFJ1WU83U2FSNk4xazh0QzJuQU9tTlQybnAtZU10LUFha3llbjdBbjBkNHZUdEZWcWh5ZHI2RXBnd1lRVTIxTl94S2Z1Mk4zemRWVHZVeHYtYw?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-12-03T11:17:13+00:00",
-    "pathogens": [
-      "H5N1"
-    ],
-    "location": "Spain",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "52439409a587",
     "title": "New World screwworm cases in South Texas climb to 9, prompting livestock restrictions and rancher outreach",
     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLVVITlNSd0Z0dUQ2SFJXYU9YVnQySHFITDFGRHRuXzB5VXI1d3doN0R0VEw1Ui05RDlUNklKOHRGMG1LY3VVVy12TlBxRlE1eXlxd09QUV9HRWNqZXIzdzNhUlgyeWdHazgxWkJ2ei1LMzBhVlJpaXF1VXd4MTBxWkhoZzZlOUVOZlhuU21HOEtqcC0zMmtYYzV0RWlHOVlOaDFFWFRTdzJVbmtVZTA3eHVTOFVnY2NYcTYzNG9jekk0OWpCQXBadkYxU0lsY2hzeURlVXMzMDFkRjJNUjFfVm1nN01OSmlfRmtudTBJQ2Rzb1Z3NWc0?oc=5",
@@ -1078,22 +1302,21 @@
     "base_score": 3.5
   },
   {
-    "id": "91aa3f861d61",
-    "title": "More New World screwworm cases are detected in Texas, New Mexico and Arizona",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd3dkOGhkc2ZKdFBqM1lnSW53RzlSSGFTTmJleUltOFI2WHQ3VmJfZnlzSGM1eUJMNmNsdDhJTDJJdW5RS0Z6UVlWSkt0VWpDZkg4VmlQRTEzT2RVRWp1bGZLR05aYlpCQkVVdkxQMGNZN3N0WFRtTmZkMWpMR29DWQ?oc=5",
-    "domain": "hpj.com",
-    "outlet": "High Plains Journal",
-    "tier": "local",
-    "published_at": "2026-12-02T23:01:32+00:00",
+    "id": "071261e765a9",
+    "title": "COMMENTARY: Spain tightens poultry restrictions to prevent bird flu spread",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQVJpMV9VSkNnS1BRbnN1TWt2c3MydnBjZTJMVE9iNVR2dm5wazdiXzBvMWU0Q3pQeGFHX2E0SEJjZTJGZjZ2cFBMaWw4VEVPMm1mNk1QT0Z0ZFNkTkhPUlRUbVVtb2wyeFFnSTFCWDhOLVNFOTBBMzhJWFJ1WU83U2FSNk4xazh0QzJuQU9tTlQybnAtZU10LUFha3llbjdBbjBkNHZUdEZWcWh5ZHI2RXBnd1lRVTIxTl94S2Z1Mk4zemRWVHZVeHYtYw?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-03T11:17:13+00:00",
     "pathogens": [
-      "Screwworm"
+      "H5N1"
     ],
-    "location": "New Mexico",
+    "location": "Spain",
     "score": 5.5,
     "is_novel": true,
     "related": 0,
     "score_reasons": [
-      "us",
       "novel"
     ],
     "ref": "",
@@ -1101,27 +1324,24 @@
     "base_score": 5.5
   },
   {
-    "id": "212cdf39dbf0",
-    "title": "First measles cases of 2026 confirmed in St. Croix County amid state outbreak",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONkdfZ2Rwd0ptV0xUZXBrYkYyVVc5NXNDU3ZMd3d2ZjJ4RVFDZUNkWE9aeTZneG5kQUxxZ19KS3pWRzk2Skh1NloxaXRON3dsYmtWZjA4UDJBc0hpei1HT014T0tJekIwcGhkZV9tLXJvNTRmeE1RM2RleWg1bkxCMi1haVhMT0MtWFdxMzZDeklCXzgzNWZMTEZQanhLVnBIZW1FR29pLVVXRFYta1NMemhqWENFVW81NWoydG41ZE90endmSkhmcmpsclZ5UnBoTExzV0FNd3VWYTNoTlpDb09HWmplNDhTUWotN1lhVlg4eEpNMFZ0UXZB?oc=5",
-    "domain": "hudsonstarobserver.com",
-    "outlet": "Hudson Star Observer",
+    "id": "9e2a3385d162",
+    "title": "Doctor Choi Sui-mui changes legal team: Vaccine exemption certificate case adjourned to next year",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DS3FZN0JjQUJRaDFNQTVTWVZwNi1FbUFIQUJXbDh2dG5LaV9EUmZsMFFrTDNGb0pJSnRoYzhWM25ybWFxRTVxbjBhdDQzNGc2bW9rNVY5N0x6VmpDaEk4b3o5cWo1RHp4WFotbjZlbVRfZ0E3dWxQRFB4aU90M1k?oc=5",
+    "domain": "dotdotnews.com",
+    "outlet": "dotdotnews",
     "tier": "local",
-    "published_at": "2026-12-02T22:27:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Croix County",
-    "score": 5.5,
-    "is_novel": true,
+    "published_at": "2026-12-04T06:15:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "us",
-      "novel"
+      "policy"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 5.5
+    "topic": "policy",
+    "base_score": 3.0
   },
   {
     "id": "4b90be1b3da4",
@@ -1142,230 +1362,5 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
-  },
-  {
-    "id": "798a542479ce",
-    "title": "Seneca County measles cases rise to 158, 17 residents hospitalized",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQTFQZUVZdEE3S3F0ZXZfMTB5SnlwcFpFYUJ0dThZdHZUcW1iQVcwc1BPNDQyNF9pSUF6RlNTenNQaS1iQ2Jkb2FVclRWYm9lRGxlQXUxUzRaeUk3Mk9KenByanlBTm42cGVEMzRwX3B5eUE3ek95VXhEd1lUYTV6dTQxWkN0SzVydmJrTTZ4NzNCZGlvTlk3RTVsQVNkNV8xN2FXaWo3dG45NnZVQ0HSAbMBQVVfeXFMT2gzSkM0TDZDN2ZkbjdoeWd6RmotS3FPOE9DcVppRG5ZSldDanZFeUNuamNIZXZrSjViSl9JRWp1T2lhYlFuTVVpYWs1emhxekc2N0loNzNmWmV3MllwWXBjTG1xR3d0Z3ZaSHVRbWtWWWNJMUl5NzNYYXpOSHpVQlllUUhIcnRWSGxSUV9tWFd3VXppLVNRa3VaUXFZY2NFakd0bmRXOTAwQmx5TVUxajV0NGM?oc=5",
-    "domain": "rochesterfirst.com",
-    "outlet": "RochesterFirst",
-    "tier": "local",
-    "published_at": "2026-12-02T20:05:47+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Seneca County",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "6c60831b1d5c",
-    "title": "Sudden population displacement drives drops in national childhood vaccination rates",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaWlZc0JyX3ptS293MHgtVzcxMFlWeTRtUHlIdmhkRlNPZmNuUzVzWGVyZ0F5NFl1MUZWNEJWY3QxelhZTkxrdzZBV08yR0F1Z1BISENpX0R4amkxN05YODlCZ3lmbGdWZnB2MFJlS0pEbDl4WFZVclp5NVQ0SDhfMThZTE9GVDIwMjlUVWNVRlp2NnhWMXFBYVhYQko5SEllUHdiQW9jTF8xanJPTWFJMklpYlpKTC1lNWVKalA1V1hwQjM3UGVrSEhrMA?oc=5",
-    "domain": "news-medical.net",
-    "outlet": "News-Medical",
-    "tier": "trade",
-    "published_at": "2026-12-03T20:06:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "779b40756ae0",
-    "title": "Michigan measles cases on track to triple, state says. How to stay safe",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRHVqSDRnT19IWVhobUN0OG5zS1hwNGZXZTFSSUx5b0ZEMUdBWjJJZDVRTllfQjdJMWhOUDU4T0xkaGxtOV9fbzljZlhCREVlbmlON29PM19kTGxsM2tsVlhBNjZhSVBfZ1E0U2RpbFl4WTZyUmtZNEQ3b1RPYS1zS0pnYVpOd0tVRGVIcDV2cVd5N00tYWlZcGlERmIxZ2hjUi15V3oxSFZVbjhrS3RfdGFKUkpvZ2JXZU1GR2lhZE9GdE1rLTVWTWhJYkRYMEJKSWJLNlhvUTlDd2RTNGJseVVIVQ?oc=5",
-    "domain": "detroitnews.com",
-    "outlet": "The Detroit News",
-    "tier": "local",
-    "published_at": "2026-12-02T18:55:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Michigan",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "418f2a3dec58",
-    "title": "Dog among 4 new screwworm cases in Hidalgo County",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORW1sSkpOYVJNdnExdzR0clZnUlZJUUp5dWRtdjRJdkxlX211T1FIdDZaY01KM2dEaUU4RE5NcUUwNTdCUl94LXBQWHFyX25mNEc1N0RlMkVBY3lxSUh2N2FCNE1hYVhaOTRIRVhIN0x2RUtKSkRHT19CTlNGSjdQQ0FIZ0k?oc=5",
-    "domain": "krgv.com",
-    "outlet": "KRGV",
-    "tier": "local",
-    "published_at": "2026-12-02T18:19:25+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "Hidalgo County",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "af505a34acd3",
-    "title": "Lancaster County's 2026 measles cases top 600; 37 people sickened in the past week",
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNb0ZKY242WHhkNHVIMElVd2pjeWJ2YkhGR2RLdDFkLWxOdkMyQ1RBRzN0YWJxNXRkbHM3SnczNWJvUGo0Z3hOc21KX0dHQWlYSEl2ZnZHWWhFandHTFNxclJ2MDlaWmkzTktyeU9vRG9jSnhzNGVSSVd4U0pWOXRKWXo0LW5oNDYxTzY5RVBKc0pkTjRJRzY0ZzNiTTk0UEJKbGNHbkRSck5MSFJXbjRSdC1lYWliaXBSU0RYUXJCNEtjejBqenp5TEZ6VW56Tlk4ZGNSMnNwbWxhQkZQTWtHZEdhMmVaSkc3b3JKSDJJMlhlTldGV1lOQ2lOcmZhc2c?oc=5",
-    "domain": "lancasteronline.com",
-    "outlet": "LancasterOnline",
-    "tier": "local",
-    "published_at": "2026-12-02T20:34:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Lancaster County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "b17eb152441a",
-    "title": "CDC Director Schwartz lays out 5-point plan for measles",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRHdJVUZfLXF5ZGx1WV9KSEpnSkpDWWpSOWZpT1JtN0IxYUxkbFBoYmdnZDRSWXNKWUZfaDZxczlFcUNZWFV6eUZBbDVZNWI2eEtkVUk1aFlyTU42NVQyRFZ2MUpHVXpndlRrc3BRbWhVZEJROFViNW9oWTVNZzRxUEh6UdIBiAFBVV95cUxQUUpvY2N1czE5UEhkejQ2Q3hEckFhQk5qcjgtUVk5cU1nSmZaWGVYcUh5bkN2cTA1NTRyNU5EbFJ2V0lZcEJ0Y1pHM3hwbkZvQVI3SU4xSGdPZnZBWUxuZ1pxaG0zZWEtT19oYXB2NGRMSFlmVDRpVnJORWZ5VkFTbUdQT09ibWVM?oc=5",
-    "domain": "thehill.com",
-    "outlet": "The Hill",
-    "tier": "national",
-    "published_at": "2026-12-04T00:52:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 4.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "c7d50537eedd",
-    "title": "Where Chester County Measles Cases Stand With Outbreak Ongoing",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcWVzTG11bFo4Y0tUcWp0Qk1MR0FpSXpEc1VSbzZ0aGlkVjVhSWdkYXF4VlBQVkVPdUlVY3pmV3FTUTZfYW1XWURyV2pTal9Tb3MxckFYbHRsU2NqNmgyY21VbU9NMzJuQ016OWlzVEo4RndfNlFoaHlGaHN4SnQ1b2lZOVprd1QwRXZhb3plbk03RmEtbTMtVl8wOVZjZC05MXfSAboBQVVfeXFMUHF4YkRXalZPVXlVUXlzR2w5YndmcGJiQ2QyWldRZ01lN2NqV0R1RXA3M1VYY1djajZDa1hrOGdNQWduRFpxVEsyTXkxOHJnUmd1TzBUdFF2c2I0TU9xOHZMeUtqb0hyTWNWUV9IWnhMakxxQ0Z5NHNsNUQ1azBTaTc4U2JTWEJxeUVLQXQyYUFqcGZtLXJMMkVSY1FDQUJTeXpIc3IyWlVJbjNraUticWFrcmQtMkp5NjJB?oc=5",
-    "domain": "patch.com",
-    "outlet": "Patch",
-    "tier": "local",
-    "published_at": "2026-12-02T20:19:25+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Where Chester County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "8c3acfd7efd3",
-    "title": "Record hospital admissions for flu put NHS under strain in England",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV2NIbi1UTTItUy11VHVXTmlubWo3dUhPNEpObV9ZU2lUbHNzYl9QQkdoazdnQkdlQzZIb3hERUd4S3NjVUhSLXJMSmUxbm9DVVF5b1FCQ2VVQ1lMb2VjSmxPX3NkMFhIWklNRDdpM0s5bmVoSGRDQXdaSFJ2eDNqTWw0OVVreHV2QTkxQmhsS2RyLUNDME5NUGFfY0RNZUI2UEkyX0g5MFNOMU1QS0VFZnhfNVdZSm1fa3I0ZXNB?oc=5",
-    "domain": "theguardian.com",
-    "outlet": "The Guardian",
-    "tier": "national",
-    "published_at": "2026-12-03T10:16:00+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "England",
-    "score": 5.25,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
-    "id": "f8e78cc30184",
-    "title": "As measles cases and deaths grow across Wisconsin, doctors urge vaccination",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSktxY3otR3hoMG0wMUxNdkRwOE1STXJKck9VYWtvbVlLdnRudVFwLVRmWS1WS3ZzYzZCTDlTN1ZRTUJjMUxjSzdIY0RjRHE0eDZmNThTSjNDTW9MNHFSRmFQTFFKTE8wZnRzaXhrSFJIOFJPWDhJaTI5SWhIUlpwTVhzbTJsVjhOODhSVy1iZFFHWXE2OVhB?oc=5",
-    "domain": "wpr.org",
-    "outlet": "WPR",
-    "tier": "local",
-    "published_at": "2026-12-02T21:14:08+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Wisconsin",
-    "score": 5.25,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.0
-  },
-  {
-    "id": "2da99c5d7cae",
-    "title": "FDA Adds a 35-Case E. coli O145:H28 Outbreak, the Largest on Record in the U.S., With No Food Named. CDC Has Not Touched Its Outbreak Page Since November 25. Here Is Where Things Stand.",
-    "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPenVZeEtzSnVtZzlIMXh6b0Fra2sxejVUMEdjc0JSYTFZTUx1d09XWWxPd1p4ZjBUdExucV9ZZ2pISUR4allSQmU1SDBiai1fdF9RbUdteDBBUU4zQlJJb2NGa3daMlgzTEQ4cDB5Mi1tSU0zWjVkQjRGckluUEZIWDZlZ2dOTlVfVTU3RFg1YmNDRVN4X01KeE9BYW5wcERLZVpIS0E1OVI4a1N6cE5uWFpyWTVQNXhnNXNWb1F1QVMtMWUxY3VkNUFtMzBUWnRqcVNRc3l1SDJ5Z1lwU0VOd0hmbHJOeDR5UTJHbHJ5bXY2V19LYkhyZElSTTQtOVJCRTRvc3I3bzdacHNSR0NGX1Q5bzNTbHlBU0FkbzJ2QXQtWm1mOFNVREhuVVNKTlpZTUlncFp6WXNfVEU?oc=5",
-    "domain": "marlerblog.com",
-    "outlet": "Marler Blog",
-    "tier": "local",
-    "published_at": "2026-12-03T04:42:48+00:00",
-    "pathogens": [
-      "E. coli"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
   }
 ]
