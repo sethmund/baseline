@@ -14,7 +14,10 @@
     no_history: { text: "No baseline", cls: "" },
     incomplete: { text: "Data missing", cls: "" },
   };
-  const INK = "#0e0e0e", BAND = "#dddad0", MED = "#6e6b62", ABOVE = "#e2551f", BELOW = "#1e4fb8";
+  // Colors come from the stylesheet so charts follow light/dark mode.
+  const cssVar = (name, fallback) => (getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback);
+  const INK = cssVar("--ink", "#0e0e0e"), BAND = cssVar("--band", "#dddad0"), MED = cssVar("--median", "#6e6b62"),
+    ABOVE = cssVar("--above-fill", "#e2551f"), BELOW = cssVar("--below", "#1e4fb8");
 
   // ---- helpers --------------------------------------------------------------
   function el(tag, attrs, ...kids) {
@@ -249,7 +252,7 @@
     const max = Math.max(1, ...vals);
     const n = values.length, w = 260 / n;
     const chart = svg("svg", { viewBox: "0 0 260 " + height, preserveAspectRatio: "none", "aria-hidden": "true", focusable: "false" });
-    chart.appendChild(svg("rect", { x: 0, y: height - 1, width: 260, height: 1, fill: "#3a3a38" }));
+    chart.appendChild(svg("rect", { x: 0, y: height - 1, width: 260, height: 1, fill: cssVar("--dark-rule", "#3a3a38") }));
     vals.forEach((v, i) => {
       if (i > last || v <= 0) return;
       const h = Math.max(1.5, (v / max) * (height - 2));
@@ -281,7 +284,7 @@
         big && w.ratio ? el("span", { class: "tile-ratio", text: w.ratio + "× last year" }) : null,
         el("span", { class: "tile-vs", text: since(w.prev_ytd) }),
         weekly ? el("span", { class: "tile-vs", text: fmtNum(w.last4) + " in the last 4 weeks" }) : null,
-        weekly ? weeklyBars(w.weekly, big ? "#f2804f" : "#c9c7be", big ? 64 : 36) : null,
+        weekly ? weeklyBars(w.weekly, big ? cssVar("--hot", "#f2804f") : cssVar("--on-dark-2", "#c9c7be"), big ? 64 : 36) : null,
         where ? el("span", { class: "tile-where", text: where + (more > 0 ? " · +" + more + " more" : "") }) : null);
     };
     const surgeTile = (w, st) => el("article", { class: "tile tile-off tile-surge",
