@@ -629,3 +629,24 @@ def test_place_in_a_pathogen_name_is_not_the_story_location():
     assert news.find_location("Salmonella outbreak in Ohio linked to cucumbers", countries) == "Ohio"
     assert news.find_location("Colorado tick fever case reported in Montana", countries) == "Montana"
     assert news.is_us("", "U.S. measles cases top 6,000")
+
+
+def test_http_get_retries_a_dropped_body(monkeypatch):
+    import http.client
+    import urllib.request
+    from pipeline import common
+    calls = {"n": 0}
+
+    class Resp:
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+        def read(self, n):
+            calls["n"] += 1
+            if calls["n"] == 1:
+                raise http.client.IncompleteRead(b"partial")
+            return b"{}"
+
+    monkeypatch.setattr(urllib.request, "urlopen", lambda req, timeout: Resp())
+    monkeypatch.setattr(common.time, "sleep", lambda s: None)
+    assert common.http_get("https://example.org/x") == b"{}"
+    assert calls["n"] == 2
