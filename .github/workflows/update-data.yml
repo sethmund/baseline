@@ -27,6 +27,19 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 2   # so a push can be compared with the commit before it
+
+      # A push only needs CDC data again when the baseline config changed. Notes, papers and news
+      # config don't, and each NNDSS pull is about 700,000 rows.
+      - name: What changed
+        id: changed
+        if: github.event_name == 'push'
+        run: |
+          if git diff --name-only HEAD~1 HEAD | grep -qx 'config/baseline.json'; then
+            echo "baseline=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
@@ -35,7 +48,7 @@ jobs:
 
       - name: Baseline (CDC NNDSS)
         if: >-
-          github.event.schedule == '13 14 * * *' || github.event_name == 'push' ||
+          github.event.schedule == '13 14 * * *' || steps.changed.outputs.baseline == 'true' ||
           (github.event_name == 'workflow_dispatch' && (inputs.job == 'all' || inputs.job == 'baseline'))
         env:
           SOCRATA_APP_TOKEN: ${{ secrets.SOCRATA_APP_TOKEN }}

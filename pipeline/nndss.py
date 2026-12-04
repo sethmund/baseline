@@ -1,6 +1,7 @@
 """Fetch CDC NNDSS weekly data and build the Baseline JSON files."""
 from __future__ import annotations
 
+import hashlib
 import json
 import logging
 import os
@@ -282,8 +283,42 @@ def write_outputs(summary: dict, area_files: dict[str, dict], out_dir: Path = PR
         write_json(issues_path, issues)
 
 
-def run() -> dict:
+STAMP = RAW / "nndss" / "last_pull.json"
+HERE = Path(__file__).parent
+
+
+def dataset_updated_at(cfg: dict) -> int | None:
+    """When CDC last changed the dataset's rows (Socrata metadata, a few KB). None if we can't tell."""
+    src = cfg["source"]
+    try:
+        meta = json.loads(http_get(f"https://{src['domain']}/api/views/{src['dataset']}.json", timeout=30, attempts=2))
+        return int(meta["rowsUpdatedAt"])
+    except Exception as exc:  # noqa: BLE001 (any failure just means: do the full pull)
+        log.warning("couldn't read dataset metadata (%s); doing a full pull", exc)
+        return None
+
+
+def inputs_hash() -> str:
+    """The config and the code that turn rows into the baseline: if either changes, recompute."""
+    h = hashlib.sha256()
+    for f in (CONFIG / "baseline.json", HERE / "nndss.py", HERE / "baseline_stats.py"):
+        h.update(f.read_bytes())
+    return h.hexdigest()[:16]
+
+
+def up_to_date(updated: int | None, stamp_path: Path = STAMP) -> bool:
+    if updated is None or not stamp_path.exists() or not (PROCESSED / "baseline.json").exists():
+        return False
+    stamp = load_json(stamp_path)
+    return stamp.get("rows_updated_at") == updated and stamp.get("inputs") == inputs_hash()
+
+
+def run() -> dict | None:
     cfg = load_json(CONFIG / "baseline.json")
+    updated = dataset_updated_at(cfg)
+    if up_to_date(updated) and not os.environ.get("NNDSS_FORCE"):
+        log.info("NNDSS unchanged since the last pull; skipping (set NNDSS_FORCE=1 to pull anyway)")
+        return None
     years = list(range(cfg["first_year"], now_utc().year + 1))
     rows = fetch_rows(cfg, years)
     series = build_series(rows, cfg)
@@ -293,4 +328,6 @@ def run() -> dict:
         log.info("archived %s", archived)
     write_outputs(summary, area_files)
     log.info("baseline built for %s week %s", summary["current"]["year"], summary["current"]["week"])
+    if updated is not None:
+        write_json(STAMP, {"rows_updated_at": updated, "inputs": inputs_hash(), "pulled_at": now_utc().isoformat()})
     return summary

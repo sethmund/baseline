@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import datetime as dt
 import gzip
+import http.client
 import json
 import os
 import tempfile
@@ -77,7 +78,8 @@ def http_get(url: str, *, headers: dict | None = None, timeout: int = 60, attemp
         except urllib.error.HTTPError as exc:
             if exc.code < 500 and exc.code != 429 or attempt == attempts:
                 raise
-        except (urllib.error.URLError, TimeoutError, ConnectionError):
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException):
+            # HTTPException covers IncompleteRead: the server closed the connection partway through the body
             if attempt == attempts:
                 raise
         time.sleep(5 * attempt)
