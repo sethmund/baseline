@@ -14,7 +14,10 @@
     no_history: { text: "No baseline", cls: "" },
     incomplete: { text: "Data missing", cls: "" },
   };
-  const INK = "#0e0e0e", BAND = "#dddad0", MED = "#6e6b62", ABOVE = "#e2551f", BELOW = "#1e4fb8";
+  // Colors come from the stylesheet so charts follow light/dark mode.
+  const cssVar = (name, fallback) => (getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback);
+  const INK = cssVar("--ink", "#0e0e0e"), BAND = cssVar("--band", "#dddad0"), MED = cssVar("--median", "#6e6b62"),
+    ABOVE = cssVar("--above-fill", "#e2551f"), BELOW = cssVar("--below", "#1e4fb8");
 
   // ---- helpers --------------------------------------------------------------
   function el(tag, attrs, ...kids) {
@@ -249,13 +252,55 @@
     const max = Math.max(1, ...vals);
     const n = values.length, w = 260 / n;
     const chart = svg("svg", { viewBox: "0 0 260 " + height, preserveAspectRatio: "none", "aria-hidden": "true", focusable: "false" });
-    chart.appendChild(svg("rect", { x: 0, y: height - 1, width: 260, height: 1, fill: "#3a3a38" }));
+    chart.appendChild(svg("rect", { x: 0, y: height - 1, width: 260, height: 1, fill: cssVar("--dark-rule", "#3a3a38") }));
     vals.forEach((v, i) => {
       if (i > last || v <= 0) return;
       const h = Math.max(1.5, (v / max) * (height - 2));
       chart.appendChild(svg("rect", { x: (i * w).toFixed(2), y: (height - h).toFixed(2), width: Math.max(w - 1, 1).toFixed(2), height: h.toFixed(2), fill: color }));
     });
     return chart;
+  }
+
+  // Month labels under a year of weekly bars (MMWR weeks of the current year), every other month.
+  function weekAxis(n) {
+    const cur = summary.current, end = new Date(cur.week_ending + "T12:00:00Z");
+    const axis = el("div", { class: "bar-axis", "aria-hidden": "true" });
+    let prevMonth = -1;
+    for (let i = 0; i < n; i++) {
+      const d = new Date(end.getTime() - 7 * 86400000 * (cur.week - (i + 1)));
+      const m = d.getUTCMonth();
+      if (m !== prevMonth && m % 2 === 0 && d.getUTCFullYear() === cur.year && i < n - 3) {
+        const tick = el("span", { text: d.toLocaleDateString("en-US", { month: "short", timeZone: "UTC" }) });
+        tick.style.left = (100 * i / n).toFixed(2) + "%";
+        axis.appendChild(tick);
+      }
+      prevMonth = m;
+    }
+    return axis;
+  }
+
+  // Baseline diseases kept in In focus whatever their status, with the states running above their own baseline.
+  const PINNED = ["hepatitis_b_acute"];
+  function pinnedTile(id) {
+    const us = (summary.results.US || {})[id];
+    const d = summary.diseases.find((x) => x.id === id);
+    if (!us || !d) return null;
+    const above = us.status === "above";
+    const states = summary.areas
+      .filter((a) => a.id !== "US")
+      .map((a) => ({ name: a.name, r: (summary.results[a.id] || {})[id] }))
+      .filter((x) => x.r && x.r.status === "above" && x.r.current >= 5)
+      .sort((a, b) => b.r.current - a.r.current);
+    const where = states.length
+      ? "Above baseline: " + states.map((x) => x.name + " " + fmtNum(x.r.current) + " (" + ratioText(x.r.ratio) + ")").join(" · ")
+      : "No single state stands out";
+    return el("article", { class: "tile tile-off tile-surge",
+        "aria-label": d.name + ": " + fmtNum(us.current) + " cases in the last 4 weeks, " + ratioText(us.ratio) + " baseline" },
+      el("span", { class: "tile-name", text: d.name }),
+      el("span", { class: "tile-num", text: fmtNum(us.current) }),
+      el("span", { class: "tile-ratio" + (above ? "" : " calm"), text: ratioText(us.ratio) + " baseline" }),
+      el("span", { class: "tile-vs", text: "in the last 4 weeks · " + fmtNum(Math.round(us.mean)) + " usual for this time of year" }),
+      el("span", { class: "tile-where", text: where }));
   }
 
   // Watchlist diseases. In focus (under the headline) gets: diseases running far above last year nationally,
@@ -281,7 +326,8 @@
         big && w.ratio ? el("span", { class: "tile-ratio", text: w.ratio + "× last year" }) : null,
         el("span", { class: "tile-vs", text: since(w.prev_ytd) }),
         weekly ? el("span", { class: "tile-vs", text: fmtNum(w.last4) + " in the last 4 weeks" }) : null,
-        weekly ? weeklyBars(w.weekly, big ? "#f2804f" : "#c9c7be", big ? 64 : 36) : null,
+        weekly ? weeklyBars(w.weekly, big ? cssVar("--hot", "#f2804f") : cssVar("--on-dark-2", "#c9c7be"), big ? 64 : 36) : null,
+        weekly && big ? weekAxis(w.weekly.length) : null,
         where ? el("span", { class: "tile-where", text: where + (more > 0 ? " · +" + more + " more" : "") }) : null);
     };
     const surgeTile = (w, st) => el("article", { class: "tile tile-off tile-surge",
@@ -297,11 +343,16 @@
     const hc = list.filter((w) => w.ytd && w.high_consequence && !w.off_chart);
     const shown = new Set([...off, ...surging, ...hc].map((w) => w.id));
     for (const w of off) cards.appendChild(tile(w, "big"));
-    for (const w of surging) for (const st of w.state_surges) cards.appendChild(surgeTile(w, st));
-    cards.hidden = !(off.length || surging.length);
+    // surges and pinned diseases share one column beside the lead tile
+    const side = el("div", { class: "tile-stack" });
+    for (const w of surging) for (const st of w.state_surges) side.appendChild(surgeTile(w, st));
+    for (const id of PINNED) { const t = pinnedTile(id); if (t) side.appendChild(t); }
+    for (const old of cards.querySelectorAll(".tile-stack")) old.remove();
+    if (side.children.length) cards.appendChild(side);
+    cards.hidden = !(off.length || side.children.length);
     for (const w of hc) hcBox.appendChild(tile(w, "small"));
     $("hc").hidden = !hc.length;
-    $("offchart").hidden = !(off.length || surging.length || hc.length);
+    $("offchart").hidden = !(off.length || side.children.length || hc.length);
 
     const rare = list.filter((w) => w.ytd && !shown.has(w.id));
     const none = list.filter((w) => !w.ytd);
@@ -314,6 +365,17 @@
   // ---- news (data/news.json, ranked by the news pipeline) -------------------------
   const TIER_LABEL = { agency: "Official", trade: "Specialty", wire: "Wire", national: "National", local: "Local" };
   const inKind = (s, kind) => (kind === "policy") === (s.topic === "policy");
+  // A story placed outside the US gets "Global" instead of its outlet tier, so an Indian
+  // paper's story doesn't read as US local news. Official (WHO, CDC) keeps its label.
+  function isAbroad(loc) {
+    if (!loc || !summary) return false;
+    if (loc.endsWith(" County") || loc === "New York City" || loc === "United States") return false;
+    return !summary.areas.some((a) => a.name === loc);
+  }
+  function tierTag(s) {
+    if (s.tier !== "agency" && isAbroad(s.location)) return el("span", { class: "tag tag-global", text: "Global" });
+    return el("span", { class: "tag tag-" + (s.tier === "agency" ? "official" : "news"), text: TIER_LABEL[s.tier] || s.tier });
+  }
   const NEWS_SHOWN = 12;
   const NEWS_SHOWN_PHONE = 6;
   const isPhone = () => window.matchMedia("(max-width: 640px)").matches;
@@ -333,7 +395,7 @@
       const meta = [s.pathogens.join(", "), s.location, fmtDate(s.published_at)].filter(Boolean).join(" · ");
       box.appendChild(external(s.url, { class: "item" },
         el("span", { class: "item-meta" },
-          el("span", { class: "tag tag-" + (s.tier === "agency" ? "official" : "news"), text: TIER_LABEL[s.tier] || s.tier }),
+          tierTag(s),
           s.is_novel ? el("span", { class: "tag tag-new", text: "New" }) : null,
           el("span", { text: meta })),
         el("span", { class: "item-title", text: s.title }),
@@ -393,6 +455,7 @@
       ["site.json", "baseline.json", "note.json", "news.json", "papers.json"].map(load));
     renderSite(site);
     renderNote(note);
+    if (base) summary = base;   // news uses the area names to tell US from abroad
     setupNews(newsItems);
     renderPapers(papers);
     if (base) {

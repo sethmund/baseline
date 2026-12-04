@@ -3,8 +3,12 @@
 
 (function () {
   const SVG = "http://www.w3.org/2000/svg";
-  const INK = "#0e0e0e", HOT = "#e2551f", BLUE = "#1e4fb8", GREY = "#8c897f", RULE = "#cfcdc4";
-  const NO_DATA = "#fbfaf7";   // lighter than every scale's lowest color
+  // Colors come from the stylesheet so charts follow light/dark mode.
+  const cssVar = (name, fallback) => (getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback);
+  const INK = cssVar("--ink", "#0e0e0e"), HOT = cssVar("--above-fill", "#e2551f"), BLUE = cssVar("--below", "#1e4fb8"),
+    GREY = cssVar("--grey", "#8c897f"), RULE = cssVar("--rule", "#cfcdc4");
+  // lighter than every scale's lowest color in light mode, darker than all of them in dark mode
+  const NO_DATA = matchMedia("(prefers-color-scheme: dark)").matches ? "#2c2f36" : "#fbfaf7";
   const WW_NAMES = { "SARS-CoV-2": "COVID-19", "Influenza A virus": "Influenza A", "RSV": "RSV" };
   const LEVELS = ["Very Low", "Low", "Moderate", "High", "Very High"];
 
@@ -399,7 +403,7 @@
     const pt = (p) => (ox + (lon(p) - x0) * k * s).toFixed(1) + "," + (oy + (y1 - p[1]) * s).toFixed(1);
     for (const c of shapes) {
       const d = c.polys.map((poly) => poly.map((r) => "M" + r.map(pt).join("L") + "Z").join("")).join("");
-      const path = svg("path", { d, class: "st cty", fill: fillFor(c.id) || "#e6e4dc" });
+      const path = svg("path", { d, class: "st cty", fill: fillFor(c.id) || cssVar("--band2", "#e6e4dc") });
       const t = svg("title", {});
       t.textContent = titleFor(c);
       path.appendChild(t);
@@ -497,7 +501,7 @@
 
   // ---- wastewater -------------------------------------------------------------------
   let ww = null, wwVirus = null, wwSel = "US";
-  const LV_COLORS = ["#e6e4dc", "#f7dcc9", "#f2b48e", "#e2551f", "#9e2f08"];
+  const LV_COLORS = [cssVar("--band2", "#e6e4dc"), "#f7dcc9", "#f2b48e", "#e2551f", "#9e2f08"];
 
   function wwChart(series, weeks, cuts, label) {
     const W = 420, H = 200, L = 34, R = 8, T = 8, B = 22;

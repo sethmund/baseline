@@ -601,3 +601,10 @@ def test_filtered_story_is_reconsidered_next_run(tmp_path):
     st = news.load_state(tmp_path / "s.json")
     assert news.process(raw, load_json(CONFIG / "news.json"), st, NOW) == []
     assert "https://www.apnews.com/x" not in st["urls"] and not any("apnews.com/x" in u for u in st["urls"])
+
+
+def test_county_only_headlines_need_a_real_us_county():
+    assert news.unplaceable_county("Mayom County", "sudanspost.com", "Sudans Post")      # South Sudan, .com outlet
+    assert not news.unplaceable_county("Grant County", "wkow.com", "WKOW")
+    assert news.unplaceable_county("Grant County", "asiae.co.kr", "Asia Economy")        # foreign outlet
+    assert not news.unplaceable_county("Ohio", "sudanspost.com", "Sudans Post")          # not a county headline
