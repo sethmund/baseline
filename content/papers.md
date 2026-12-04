@@ -23,7 +23,7 @@ authors: Fanelli et al.
 pathogen: Ebola (Bundibugyo)
 place: Africa
 type: Modeling study
-why: Spatial model of the DRC Bundibugyo outbreak using air and land travel, overland trip time and conflict to rank 46 African countries by importation risk. Eleven countries carry 93% of the estimated risk, and South Sudan, Burundi and the Central African Republic pair high risk with low preparedness. Nigeria and Kenya have since reported imported cases.
+why: Combines DRC case data with air and land travel and conflict-adjusted travel times to estimate Bundibugyo importation risk for 46 African countries. Neighbouring countries carry 73% of the risk, but Kenya, Ethiopia, South Africa and Nigeria are high risk through regional and air travel while the Republic of the Congo is low. South Sudan, Burundi and the Central African Republic pair high risk with the weakest readiness.
 
 https://doi.org/10.3201/eid3212.260243
 
