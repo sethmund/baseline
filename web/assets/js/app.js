@@ -365,6 +365,17 @@
   // ---- news (data/news.json, ranked by the news pipeline) -------------------------
   const TIER_LABEL = { agency: "Official", trade: "Specialty", wire: "Wire", national: "National", local: "Local" };
   const inKind = (s, kind) => (kind === "policy") === (s.topic === "policy");
+  // A story placed outside the US gets "Global" instead of its outlet tier, so an Indian
+  // paper's story doesn't read as US local news. Official (WHO, CDC) keeps its label.
+  function isAbroad(loc) {
+    if (!loc || !summary) return false;
+    if (loc.endsWith(" County") || loc === "New York City" || loc === "United States") return false;
+    return !summary.areas.some((a) => a.name === loc);
+  }
+  function tierTag(s) {
+    if (s.tier !== "agency" && isAbroad(s.location)) return el("span", { class: "tag tag-global", text: "Global" });
+    return el("span", { class: "tag tag-" + (s.tier === "agency" ? "official" : "news"), text: TIER_LABEL[s.tier] || s.tier });
+  }
   const NEWS_SHOWN = 12;
   const NEWS_SHOWN_PHONE = 6;
   const isPhone = () => window.matchMedia("(max-width: 640px)").matches;
@@ -384,7 +395,7 @@
       const meta = [s.pathogens.join(", "), s.location, fmtDate(s.published_at)].filter(Boolean).join(" · ");
       box.appendChild(external(s.url, { class: "item" },
         el("span", { class: "item-meta" },
-          el("span", { class: "tag tag-" + (s.tier === "agency" ? "official" : "news"), text: TIER_LABEL[s.tier] || s.tier }),
+          tierTag(s),
           s.is_novel ? el("span", { class: "tag tag-new", text: "New" }) : null,
           el("span", { text: meta })),
         el("span", { class: "item-title", text: s.title }),
@@ -444,6 +455,7 @@
       ["site.json", "baseline.json", "note.json", "news.json", "papers.json"].map(load));
     renderSite(site);
     renderNote(note);
+    if (base) summary = base;   // news uses the area names to tell US from abroad
     setupNews(newsItems);
     renderPapers(papers);
     if (base) {
