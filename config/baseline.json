@@ -446,7 +446,8 @@
       "group": "vaccine",
       "labels": {
         "default": "Rubella"
-      }
+      },
+      "high_consequence": true
     },
     {
       "id": "polio",
@@ -466,7 +467,8 @@
       "group": "other",
       "labels": {
         "default": "Cholera"
-      }
+      },
+      "high_consequence": true
     },
     {
       "id": "ebola",
@@ -511,7 +513,8 @@
       "labels": {
         "default": "Yellow fever"
       },
-      "late_weekly": true
+      "late_weekly": true,
+      "high_consequence": true
     },
     {
       "id": "plague",
@@ -519,7 +522,8 @@
       "group": "zoonotic",
       "labels": {
         "default": "Plague"
-      }
+      },
+      "high_consequence": true
     },
     {
       "id": "anthrax",
@@ -527,7 +531,8 @@
       "group": "zoonotic",
       "labels": {
         "default": "Anthrax"
-      }
+      },
+      "high_consequence": true
     },
     {
       "id": "rabies",
@@ -535,7 +540,8 @@
       "group": "zoonotic",
       "labels": {
         "default": "Rabies, Human"
-      }
+      },
+      "high_consequence": true
     }
   ]
 }
