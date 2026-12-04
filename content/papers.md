@@ -26,6 +26,10 @@ type: Modeling study
 why: Combines DRC case data with air and land travel and conflict-adjusted travel times to estimate Bundibugyo importation risk for 46 African countries. Neighbouring countries carry 73% of the risk, but Kenya, Ethiopia, South Africa and Nigeria are high risk through regional and air travel while the Republic of the Congo is low. South Sudan, Burundi and the Central African Republic pair high risk with the weakest readiness.
 
 https://doi.org/10.3201/eid3212.260243
+pathogen: Jamestown Canyon virus
+place: Illinois
+type: Vector surveillance
+why: Trapping in suburban Chicago forest preserves in 2024 found Jamestown Canyon virus in 33 of 2,029 mosquito pools across 5 species, with the highest infection rates in Anopheles punctipennis and the Aedes stimulans group. Detections ran from late May through July. Illinois has reported only 4 human cases and the recent ones were likely acquired out of state, so local exposure near wooded wetlands may be going unrecognized.
 
 https://doi.org/10.1093/cid/ciag763
 added: 2026-12-02
