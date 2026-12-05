@@ -9,7 +9,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ["web/**", "pipeline/**", "config/**", "scripts/**", "content/books.md"]
+    paths: ["web/**", "pipeline/**", "config/**", "scripts/**", "content/books.md", "content/diseases/**"]
   workflow_dispatch:
 
 permissions:

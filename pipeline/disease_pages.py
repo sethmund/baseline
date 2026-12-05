@@ -1,0 +1,299 @@
+"""One page per disease at disease/<id>/: this year against its baseline, where it's running high, recent news,
+and reference notes (what it is, symptoms, spread, case definition) written by hand in content/diseases/<id>.md.
+Also disease/index.html, an A–Z list."""
+from __future__ import annotations
+
+import datetime as dt
+import html
+import math
+import re
+from pathlib import Path
+
+from .common import CONTENT, load_json
+
+REF_DIR = CONTENT / "diseases"
+esc = html.escape
+STATUS = {"above": ("Above baseline", "st-above"), "below": ("Below baseline", "st-below"),
+          "normal": ("At baseline", ""), "sparse": ("Too few to compare", ""),
+          "no_history": ("No baseline", ""), "incomplete": ("Data missing", "")}
+MONTHS = [(0, "Jan"), (3, "Apr"), (6, "Jul"), (9, "Oct")]
+
+
+# ---- reference notes ----------------------------------------------------------
+
+def parse_reference(text: str) -> dict:
+    """content/diseases/<id>.md: `key: value` lines, a blank line, then `## Heading` sections of paragraphs and
+    `- ` bullets. Inline markdown is limited to *italics*."""
+    meta, sections = {}, []
+    lines = text.splitlines()
+    i = 0
+    while i < len(lines) and lines[i].strip() and not lines[i].startswith("#"):
+        key, _, value = lines[i].partition(":")
+        meta[key.strip().lower()] = value.strip()
+        i += 1
+    current = None
+    for raw in lines[i:]:
+        line = raw.rstrip()
+        if line.startswith("## "):
+            current = {"title": line[3:].strip(), "blocks": []}
+            sections.append(current)
+        elif line.startswith("# ") or not line.strip() or current is None:
+            if current is not None and current["blocks"] and current["blocks"][-1][0] == "p":
+                current["blocks"].append(("break", ""))
+            continue
+        elif line.lstrip().startswith("- "):
+            if not current["blocks"] or current["blocks"][-1][0] != "ul":
+                current["blocks"].append(("ul", []))
+            current["blocks"][-1][1].append(line.lstrip()[2:].strip())
+        else:
+            if current["blocks"] and current["blocks"][-1][0] == "p":
+                current["blocks"][-1] = ("p", current["blocks"][-1][1] + " " + line.strip())
+            else:
+                current["blocks"].append(("p", line.strip()))
+    for s in sections:
+        s["blocks"] = [b for b in s["blocks"] if b[0] != "break"]
+    meta["news"] = [t.strip() for t in meta.get("news", "").split(",") if t.strip()]
+    return {"meta": meta, "sections": sections}
+
+
+def inline(text: str) -> str:
+    return re.sub(r"\*([^*]+)\*", r"<em>\1</em>", esc(text))
+
+
+def load_reference(did: str) -> dict:
+    f = REF_DIR / f"{did}.md"
+    return parse_reference(f.read_text(encoding="utf-8")) if f.exists() else {"meta": {"news": []}, "sections": []}
+
+
+def reference_html(ref: dict) -> str:
+    out = []
+    for s in ref["sections"]:
+        body = "".join(f"<p>{inline(b[1])}</p>" if b[0] == "p" else
+                       "<ul>" + "".join(f"<li>{inline(x)}</li>" for x in b[1]) + "</ul>" for b in s["blocks"])
+        out.append(f'<section class="dz-ref"><h2>{esc(s["title"])}</h2>{body}</section>')
+    links = []
+    meta = ref["meta"]
+    if meta.get("cdc", "").startswith("https://"):
+        links.append(f'<a href="{esc(meta["cdc"])}" rel="noopener noreferrer" target="_blank">CDC disease page</a>')
+    if meta.get("case_definition", "").startswith("https://"):
+        links.append(f'<a href="{esc(meta["case_definition"])}" rel="noopener noreferrer" target="_blank">'
+                     'CDC case definition</a>')
+    if links:
+        out.append(f'<p class="dz-sources">Sources: {" · ".join(links)}</p>')
+    return "\n".join(out)
+
+
+# ---- charts -------------------------------------------------------------------
+
+def _path(values, x, y) -> str:
+    d, pen = [], False
+    for i, v in enumerate(values):
+        if v is None:
+            pen = False
+            continue
+        d.append(("L" if pen else "M") + f"{x(i):.1f},{y(v):.1f}")
+        pen = True
+    return " ".join(d)
+
+
+def _band(lo, hi, x, y) -> str:
+    d, run = [], []
+    def flush():
+        if len(run) > 1:
+            d.append("M" + " L".join(f"{x(i):.1f},{y(hi[i]):.1f}" for i in run) + " L"
+                     + " L".join(f"{x(i):.1f},{y(lo[i]):.1f}" for i in reversed(run)) + " Z")
+        run.clear()
+    for i, v in enumerate(lo):
+        if v is None or hi[i] is None:
+            flush()
+        else:
+            run.append(i)
+    flush()
+    return " ".join(d)
+
+
+def nice_max(v: float) -> float:
+    if v <= 0:
+        return 1
+    mag = 10 ** math.floor(math.log10(v))
+    for step in (1, 2, 2.5, 5, 10):
+        if step * mag >= v:
+            return step * mag
+    return 10 * mag
+
+
+CHART_W, CHART_H = 720, 250
+
+
+def tick(t: float) -> str:
+    """Axis labels kept short enough for a phone: 1500 becomes 1.5k."""
+    return f"{t / 1000:g}k" if t >= 1000 else f"{t:g}"   # plot area; the SVG adds room for labels
+
+
+def season_svg(season: dict, status: str) -> str:
+    """This year (3-week average) against the baseline band and median, drawn like the home page panels but with
+    a y-axis and months. Classes, not inline colors, so it follows dark mode."""
+    vals = [v for v in season["band_hi"] + season["this_year"] if v is not None]
+    top = nice_max(max(vals or [1]) * 1.05)
+    n = len(season["band_hi"])
+    left, w, h = 56, CHART_W, CHART_H
+    x = lambda i: left + i * w / max(n - 1, 1)
+    y = lambda v: 16 + h - v / top * h
+    grid = "".join(f'<line class="dz-grid" x1="{left}" x2="{left + w}" y1="{y(t):.1f}" y2="{y(t):.1f}"/>'
+                   f'<text class="dz-tick" x="{left - 8}" y="{y(t) + 4:.1f}" text-anchor="end">{tick(t)}</text>'
+                   for t in (0, top / 2, top))
+    months = "".join(f'<text class="dz-tick" x="{x(round(m * n / 12)):.1f}" y="{h + 40}">{lab}</text>'
+                     for m, lab in MONTHS)
+    line_cls = {"above": "dz-line up", "below": "dz-line down"}.get(status, "dz-line")
+    return (f'<svg class="dz-chart" viewBox="0 0 {left + w + 8} {h + 50}" role="img" aria-label="Weekly cases this year '
+            f'against the baseline range">{grid}'
+            f'<path class="dz-band" d="{_band(season["band_lo"], season["band_hi"], x, y)}"/>'
+            f'<path class="dz-med" d="{_path(season["median"], x, y)}"/>'
+            f'<path class="{line_cls}" d="{_path(season["this_year"], x, y)}"/>{months}</svg>')
+
+
+def bars_svg(weekly: list) -> str:
+    """Weekly counts this year, for watchlist diseases (too rare for a baseline)."""
+    n = len(weekly)
+    top = nice_max(max([v for v in weekly if v] or [1]))
+    left, w, h = 56, CHART_W, 200
+    bw = w / n
+    y = lambda v: 16 + h - v / top * h
+    bars = "".join(f'<rect class="dz-bar" x="{left + i * bw + 1:.1f}" y="{y(v):.1f}" width="{bw - 2:.1f}" '
+                   f'height="{16 + h - y(v):.1f}"/>' for i, v in enumerate(weekly) if v)
+    grid = "".join(f'<line class="dz-grid" x1="{left}" x2="{left + w}" y1="{y(t):.1f}" y2="{y(t):.1f}"/>'
+                   f'<text class="dz-tick" x="{left - 8}" y="{y(t) + 4:.1f}" text-anchor="end">{tick(t)}</text>'
+                   for t in (0, top))
+    months = "".join(f'<text class="dz-tick" x="{left + round(m * n / 12) * bw:.1f}" y="{h + 40}">{lab}</text>'
+                     for m, lab in MONTHS)
+    return (f'<svg class="dz-chart" viewBox="0 0 {left + w + 8} {h + 50}" role="img" aria-label="Weekly cases this year">'
+            f'{grid}{bars}{months}</svg>')
+
+
+# ---- news ---------------------------------------------------------------------
+
+def news_for(meta: dict, name: str, news: list) -> list:
+    labels = set(meta.get("news") or [name])
+    words = [w.strip().lower() for w in meta.get("news_words", "").split(",") if w.strip()]
+    hits = []
+    for item in news or []:
+        title = item.get("title", "").lower()
+        if labels & set(item.get("pathogens") or []) or any(re.search(rf"\b{re.escape(w)}", title) for w in words):
+            hits.append(item)
+    return hits[:8]
+
+
+def news_html(items: list) -> str:
+    if not items:
+        return ""
+    rows = []
+    for it in items:
+        when = it.get("published_at", "")[:10]
+        try:
+            d = dt.date.fromisoformat(when)
+            when = f"{d:%b} {d.day}"
+        except ValueError:
+            pass
+        url = it.get("url", "")
+        if not url.startswith("https://"):
+            continue
+        rows.append(f'<li><a href="{esc(url)}" rel="noopener noreferrer" target="_blank">{esc(it.get("title", ""))}</a>'
+                    f'<span class="dz-src">{esc(it.get("outlet") or it.get("domain", ""))} · {esc(when)}</span></li>')
+    if not rows:
+        return ""
+    return f'<section class="dz-news"><h2>In the news</h2><ul class="dz-news-list">{"".join(rows)}</ul></section>'
+
+
+# ---- pages --------------------------------------------------------------------
+
+def fmt(n) -> str:
+    return "–" if n is None else f"{n:,.0f}"
+
+
+def stat(label: str, value: str, cls: str = "", sid: str = "") -> str:
+    ident = f' id="{sid}"' if sid else ""
+    return (f'<div class="dz-stat"><span class="dz-stat-k">{esc(label)}</span>'
+            f'<span class="dz-stat-v {cls}"{ident}>{value}</span></div>')
+
+
+def where_html(did: str, areas: dict) -> str:
+    """States running above or below their own baseline this week."""
+    up, down = [], []
+    for code, a in areas.items():
+        if code == "US":
+            continue
+        r = a["results"].get(did) or {}
+        if r.get("status") == "above":
+            up.append((r.get("ratio") or 0, a["name"]))
+        elif r.get("status") == "below":
+            down.append((r.get("ratio") or 0, a["name"]))
+    if not up and not down:
+        return ""
+    row = lambda xs, cls: " · ".join(f'{esc(n)} <span class="{cls}">{r:.1f}×</span>' for r, n in xs)
+    parts = []
+    if up:
+        parts.append(f'<p><span class="dz-where-k">Above</span> {row(sorted(up, reverse=True), "st-above")}</p>')
+    if down:
+        parts.append(f'<p><span class="dz-where-k">Below</span> {row(sorted(down), "st-below")}</p>')
+    return f'<section class="dz-where"><h2>By state</h2>{"".join(parts)}</section>'
+
+
+def baseline_body(d: dict, summary: dict, areas: dict, ref: dict, news: list) -> str:
+    did = d["id"]
+    us = areas["US"]
+    r, season = us["results"][did], us["season"][did]
+    label, cls = STATUS.get(r.get("status"), ("Can't compare", ""))
+    cur = summary["current"]
+    yrs = summary["baseline_years"]
+    ratio = f'{r["ratio"]:.1f}×' if r.get("ratio") else "–"
+    options = "".join(f'<option value="{esc(a["id"])}">{esc(a["name"])}</option>' for a in summary["areas"])
+    return f"""    <p class="dz-crumb"><a href="/">Baseline</a> / <a href="/disease/">Diseases</a></p>
+    <h1>{esc(d["name"])}</h1>
+    <p class="week-dek">MMWR week {cur["week"]}, {cur["year"]} · <span class="{cls}" id="dz-status">{esc(label)}</span></p>
+    <div class="dz-panel" id="dz" data-disease="{esc(did)}">
+      <div class="dz-panel-head">
+        <label class="dz-pick"><span class="visually-hidden">Area</span><select id="dz-area">{options}</select></label>
+        <span class="dz-legend"><span class="lg-line"></span>{cur["year"]}, 3-week average <span class="lg-band"></span>{yrs[0]}–{yrs[-1]} range <span class="lg-med"></span>median</span>
+      </div>
+      <div id="dz-chart">{season_svg(season, r.get("status"))}</div>
+      <div class="dz-stats">{stat("Last 4 weeks", fmt(r.get("current")), sid="dz-last4")}{stat("Usual for these weeks", fmt(r.get("mean")), sid="dz-mean")}{stat("Ratio", ratio, cls, sid="dz-ratio")}</div>
+    </div>
+    {where_html(did, areas)}
+    {news_html(news_for(ref["meta"], d["name"], news))}
+    {reference_html(ref)}"""
+
+
+def watch_body(w: dict, summary: dict, ref: dict, news: list) -> str:
+    cur = summary["current"]
+    states = " · ".join(f'{esc(s["name"])} {s["ytd"]:,}' for s in w.get("states", []))
+    more = w.get("n_states", 0) - len(w.get("states", []))
+    lag = '<p class="dz-note">Counts for this disease reach CDC weeks late, so recent weeks will fill in.</p>' if w.get("late_weekly") else ""
+    return f"""    <p class="dz-crumb"><a href="/">Baseline</a> / <a href="/disease/">Diseases</a></p>
+    <h1>{esc(w["name"])}</h1>
+    <p class="week-dek">MMWR week {cur["week"]}, {cur["year"]} · Watchlist{' · high priority' if w.get("high_consequence") else ''}</p>
+    <div class="dz-panel">
+      <div class="dz-panel-head"><span class="dz-legend">Weekly US cases, {cur["year"]}</span></div>
+      {bars_svg(w.get("weekly") or [])}
+      <div class="dz-stats">{stat(f"{cur['year']} so far", fmt(w.get("ytd")))}{stat(f"By this week of {cur['year'] - 1}", fmt(w.get("prev_ytd")))}{stat("Last 4 weeks", "–" if w.get("late_weekly") else fmt(w.get("last4")))}</div>
+      {lag}
+    </div>
+    {f'<section class="dz-where"><h2>By state</h2><p>{states}{f" · +{more} more" if more > 0 else ""}</p></section>' if states else ""}
+    {news_html(news_for(ref["meta"], w["name"], news))}
+    {reference_html(ref)}"""
+
+
+def description(name: str, r: dict | None, w: dict | None, cur: dict) -> str:
+    if r and r.get("ratio") and r.get("status") in ("above", "below", "normal"):
+        word = {"above": "above", "below": "below", "normal": "at"}[r["status"]]
+        lead = f"{name} is {word} baseline in the US ({r['ratio']:.1f}×), MMWR week {cur['week']}."
+    elif w:
+        lead = f"{name}: {w.get('ytd', 0):,} US cases in {cur['year']} so far, {w.get('prev_ytd', 0):,} by this week last year."
+    else:
+        lead = f"{name} in the US, MMWR week {cur['week']}."
+    return lead + " Weekly CDC counts, news, symptoms and case definition."
+
+
+def index_body(entries: list) -> str:
+    rows = "".join(f'<li><a href="/disease/{esc(i)}/">{esc(n)}</a><span class="{c}">{esc(s)}</span></li>'
+                   for n, i, s, c in sorted(entries, key=lambda e: e[0].lower()))
+    return f'    <h1>Diseases</h1>\n    <ul class="dz-index">{rows}</ul>'
