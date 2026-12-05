@@ -303,13 +303,12 @@
       el("span", { class: "tile-where", text: where }));
   }
 
-  // Watchlist diseases. In focus (under the headline) gets: diseases running far above last year nationally,
-  // states running far above their own last year, and high-consequence diseases with any case this year.
-  // Everything else stays in Rare in the US further down.
+  // Watchlist diseases. The In focus cards get diseases running far above last year nationally and states
+  // running far above their own last year. Every other watchlist disease with a case this year goes in one
+  // table under the cards, high-consequence diseases first.
   function renderWatch() {
-    const box = $("watch-list"), zero = $("watch-zero"), cards = $("offchart-cards"), hcBox = $("hc-list");
-    clear(box);
-    clear(hcBox);
+    const body = $("wl-body"), zero = $("watch-zero"), cards = $("offchart-cards");
+    clear(body);
     for (const old of cards.querySelectorAll(".tile-off")) old.remove();
     const list = (summary && summary.watchlist) || [];
     const prevYear = summary ? summary.current.year - 1 : "";
@@ -340,8 +339,6 @@
 
     const off = list.filter((w) => w.ytd && w.off_chart);
     const surging = list.filter((w) => w.ytd && !w.off_chart && (w.state_surges || []).length);
-    const hc = list.filter((w) => w.ytd && w.high_consequence && !w.off_chart);
-    const shown = new Set([...off, ...surging, ...hc].map((w) => w.id));
     for (const w of off) cards.appendChild(tile(w, "big"));
     // surges and pinned diseases share one column beside the lead tile
     const side = el("div", { class: "tile-stack" });
@@ -350,16 +347,35 @@
     for (const old of cards.querySelectorAll(".tile-stack")) old.remove();
     if (side.children.length) cards.appendChild(side);
     cards.hidden = !(off.length || side.children.length);
-    for (const w of hc) hcBox.appendChild(tile(w, "small"));
-    $("hc").hidden = !hc.length;
-    $("offchart").hidden = !(off.length || side.children.length || hc.length);
 
-    const rare = list.filter((w) => w.ytd && !shown.has(w.id));
+    const leads = new Set([...off, ...surging].map((w) => w.id));
+    const rows = list.filter((w) => w.ytd && !leads.has(w.id))
+      .sort((a, b) => (b.high_consequence ? 1 : 0) - (a.high_consequence ? 1 : 0) || b.ytd - a.ytd);
+    for (const w of rows) body.appendChild(watchRow(w));
     const none = list.filter((w) => !w.ytd);
-    for (const w of rare) box.appendChild(tile(w, "small"));
-    if (!rare.length) box.appendChild(el("p", { class: "empty", text: "No other rare conditions reported this year." }));
     zero.textContent = none.length ? "No US cases this year: " + none.map((w) => w.name).join(", ") + "." : "";
-    if (summary) $("watch-dek").textContent = "Year to date, " + summary.current.year + " vs. " + prevYear;
+    $("wl-year").textContent = summary.current.year;
+    $("wl-prev").textContent = prevYear;
+    $("wl-wrap").hidden = !(rows.length || none.length);
+    $("offchart").hidden = !(off.length || side.children.length || rows.length || none.length);
+  }
+
+  // One watchlist table row. Mosquito-borne counts arrive weeks late, so they get no recent-weeks figures.
+  function watchRow(w) {
+    const weekly = !w.late_weekly;
+    const where = w.states.slice(0, 3).map((s) => s.name + " " + fmtNum(s.ytd)).join(" · ");
+    const more = w.n_states - Math.min(w.states.length, 3);
+    const up = w.prev_ytd ? w.ytd > w.prev_ytd : w.ytd > 0;
+    return el("tr", { class: w.high_consequence ? "wl-hc" : null },
+      el("th", { scope: "row", class: "wl-name" },
+        w.high_consequence ? el("span", { class: "wl-mark", title: "High priority" },
+          el("span", { class: "visually-hidden", text: "High priority: " })) : null,
+        w.name),
+      el("td", { class: "num wl-ytd" + (up ? " wl-up" : "") }, fmtNum(w.ytd)),
+      el("td", { class: "num wl-prev", "data-label": "last year" }, fmtNum(w.prev_ytd)),
+      el("td", { class: "num wl-4w" + (weekly ? "" : " wl-na"), "data-label": "last 4 wks" }, weekly ? fmtNum(w.last4) : "–"),
+      el("td", { class: "wl-spark" }, weekly ? weeklyBars(w.weekly, w.high_consequence ? cssVar("--hot", "#f2804f") : cssVar("--on-dark-2", "#c9c7be"), 22) : null),
+      el("td", { class: "wl-where" }, where + (more > 0 ? " · +" + more : "")));
   }
 
   // ---- news (data/news.json, ranked by the news pipeline) -------------------------
@@ -413,27 +429,8 @@
     renderNews(data, "outbreaks");
   }
 
-  // ---- papers, links, subscribe ------------------------------------------
-  function renderPapers(data) {
-    const box = $("papers-list");
-    clear(box);
-    const papers = ((data && data.papers) || []).slice(0, 6);
-    if (!papers.length) box.appendChild(empty("No papers selected yet."));
-    for (const p of papers) {
-      const when = p.published ? fmtMonth(p.published) : "";
-      box.appendChild(external(p.url, { class: "paper" },
-        el("span", { class: "paper-journal" }, p.preprint ? el("span", { class: "tag tag-pre", text: "Preprint" }) : null,
-          [p.journal, when].filter(Boolean).join(" · ")),
-        el("span", { class: "paper-title", text: p.title }),
-        p.why ? el("span", { class: "paper-why", text: p.why }) : null,
-        el("span", { class: "item-src", text: [p.authors, p.pathogen, p.place, p.study_type].filter(Boolean).join(" · ") })));
-    }
-    $("papers-all").hidden = !papers.length;
-  }
-  function fmtMonth(iso) {
-    const d = new Date(iso.slice(0, 7) + "-15T12:00:00Z");
-    return isNaN(d) ? "" : d.toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" });
-  }
+  // ---- subscribe ---------------------------------------------------------
+
 
   function renderSite(site) {
     if (!site) return;
@@ -451,13 +448,12 @@
 
   // ---- boot --------------------------------------------------------------------
   async function main() {
-    const [site, base, note, newsItems, papers] = await Promise.all(
-      ["site.json", "baseline.json", "note.json", "news.json", "papers.json"].map(load));
+    const [site, base, note, newsItems] = await Promise.all(
+      ["site.json", "baseline.json", "note.json", "news.json"].map(load));
     renderSite(site);
     renderNote(note);
     if (base) summary = base;   // news uses the area names to tell US from abroad
     setupNews(newsItems);
-    renderPapers(papers);
     if (base) {
       summary = base;
       setupBaseline();
