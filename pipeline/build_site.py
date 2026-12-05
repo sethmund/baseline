@@ -358,6 +358,10 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
         log.warning("missing data files (site will show empty states): %s", ", ".join(missing))
     write_json(out / "data" / "site.json", public_config(cfg))
 
+    # brand images with the real fonts; the committed copies are only a fallback for builds without Chrome
+    made = og_image.render_brand(out / "assets" / "img", cfg["title"], cfg["tagline"], cfg.get("base_url") or "https://endemicity.org")
+    if not made:
+        log.warning("no Chrome; keeping the committed brand images")
     og_rel = "assets/img/og-default.png"
     summary = None
     if (data_dir / "baseline.json").exists():

@@ -85,7 +85,6 @@ p { margin: 0; }
 .brand { color: var(--on-dark); display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
 .brand:hover { color: var(--on-dark); text-decoration: none; }
 .wordmark { font-family: var(--cond); font-weight: 700; font-size: 30px; letter-spacing: -0.01em; }
-.dot { color: var(--hot); }
 .tagline { font-style: italic; font-size: 16px; color: var(--on-dark-2); }
 .nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 22px; font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; }
 .nav a { color: var(--on-dark); padding: 13px 0; }

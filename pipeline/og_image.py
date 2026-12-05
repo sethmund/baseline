@@ -86,7 +86,6 @@ html, body {{ width: 1200px; height: 630px; overflow: hidden; background: {PAPER
 body {{ display: grid; grid-template-rows: 96px 1fr; font-family: Mono, monospace; }}
 header {{ background: {INK}; color: {PAPER}; display: flex; align-items: baseline; gap: 22px; padding: 22px 48px 0; }}
 .mark {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 54px; letter-spacing: -1px; }}
-.mark i {{ color: {HOT}; font-style: normal; }}
 .tag {{ font-family: Serif, Georgia, serif; font-style: italic; font-size: 28px; color: #d8d6ce; }}
 main {{ display: grid; grid-template-columns: 1fr 560px; gap: 36px; padding: 30px 48px 40px; }}
 .strip {{ font-size: 17px; letter-spacing: 1px; text-transform: uppercase; color: #3d3b36; padding-bottom: 14px;
@@ -106,7 +105,7 @@ h1 {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 72px; l
 .item:not(.big) .num {{ font-size: 44px; }}
 .item:not(.big) .vs {{ grid-column: 1 / -1; margin: 0; }}
 </style></head><body>
-<header><span class="mark">{e(title)}<i>.</i></span><span class="tag">{e(tagline)}</span></header>
+<header><span class="mark">{e(title)}</span><span class="tag">{e(tagline)}</span></header>
 <main>
   <section><div class="strip">MMWR week {cur['week']} · ending {e(ending)}</div>
   <h1>{head['above']} of {total} diseases are above baseline this week.</h1></section>
@@ -114,24 +113,97 @@ h1 {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 72px; l
 </main></body></html>"""
 
 
-def render(summary: dict, title: str, path: Path, tagline: str = "") -> Path:
+def screenshot(page_html: str, path: Path, width: int, height: int) -> Path | None:
+    """Draw an HTML page with headless Chrome. Returns None when there's no Chrome or the shot fails."""
     path.parent.mkdir(parents=True, exist_ok=True)
     chrome = find_chrome()
-    if chrome:
-        with tempfile.TemporaryDirectory() as tmp:
-            page = Path(tmp) / "card.html"
-            page.write_text(card_html(summary, title, tagline), encoding="utf-8")
-            try:
-                subprocess.run([chrome, "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars",
-                                "--force-device-scale-factor=1", "--window-size=1200,630", "--virtual-time-budget=3000",
-                                "--allow-file-access-from-files", f"--user-data-dir={tmp}/profile",
-                                f"--screenshot={path.resolve()}", page.as_uri()],
-                               check=True, capture_output=True, timeout=60)
-                if path.exists() and path.stat().st_size > 10_000:
-                    return path
-            except (subprocess.SubprocessError, OSError):
-                pass
+    if not chrome:
+        return None
+    with tempfile.TemporaryDirectory() as tmp:
+        page = Path(tmp) / "page.html"
+        page.write_text(page_html, encoding="utf-8")
+        try:
+            subprocess.run([chrome, "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars",
+                            "--force-device-scale-factor=1", f"--window-size={width},{height}", "--virtual-time-budget=3000",
+                            "--allow-file-access-from-files", f"--user-data-dir={tmp}/profile",
+                            f"--screenshot={path.resolve()}", page.as_uri()],
+                           check=True, capture_output=True, timeout=60)
+        except (subprocess.SubprocessError, OSError):
+            return None
+    return path if path.exists() and path.stat().st_size > 300 else None
+
+
+def render(summary: dict, title: str, path: Path, tagline: str = "") -> Path:
+    shot = screenshot(card_html(summary, title, tagline), path, 1200, 630)
+    if shot and shot.stat().st_size > 10_000:
+        return shot
     return render_matplotlib(summary, title, path)
+
+
+def baseline_motif(width: int, height: int) -> str:
+    """The site's chart in miniature: a baseline band, its median, and this year's line climbing out of it.
+    Drawn from fixed curves, not data, so the brand images don't change week to week."""
+    n = 52
+    xs = [i * width / (n - 1) for i in range(n)]
+    mid = [0.55 + 0.18 * math.sin(i / n * 2 * math.pi + 2.2) for i in range(n)]
+    lo = [m - 0.10 for m in mid]
+    hi = [m + 0.12 for m in mid]
+    cur = [mid[i] + (0.02 * math.sin(i * 1.7) if i < 34 else 0.03 + 0.38 * ((i - 34) / 17) ** 1.5) for i in range(n)]
+    y = lambda v: height * (1 - v / 1.3)
+    band = " ".join(f"{x:.1f},{y(v):.1f}" for x, v in zip(xs, hi)) + " " + \
+        " ".join(f"{x:.1f},{y(v):.1f}" for x, v in zip(reversed(xs), reversed(lo)))
+    line = lambda vs: " ".join(f"{x:.1f},{y(v):.1f}" for x, v in zip(xs, vs))
+    return (f'<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}" xmlns="http://www.w3.org/2000/svg">'
+            f'<polygon points="{band}" fill="#2a2a28"/>'
+            f'<polyline points="{line(mid)}" fill="none" stroke="#8c897f" stroke-width="2" stroke-dasharray="6 6"/>'
+            f'<polyline points="{line(cur)}" fill="none" stroke="{HOT}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>'
+            '</svg>')
+
+
+def brand_html(title: str, tagline: str, url: str, width: int, height: int) -> str:
+    """The plain brand card: wordmark, tagline, address, and the baseline motif. Used for the default link
+    preview and the shareable image."""
+    e = html.escape
+    font = lambda f: (FONTS / f).as_uri()
+    host = url.split("//", 1)[-1].rstrip("/")
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face {{ font-family: Mono; src: url("{font('FragmentMono-Regular.woff2')}"); }}
+@font-face {{ font-family: Cond; src: url("{font('FamiljenGrotesk-Bold.woff2')}"); font-weight: 700; }}
+@font-face {{ font-family: Serif; src: url("{font('LibreCaslonText-Italic.woff2')}"); font-style: italic; }}
+* {{ margin: 0; padding: 0; box-sizing: border-box; }}
+html, body {{ width: {width}px; height: {height}px; overflow: hidden; background: {INK}; color: {PAPER}; }}
+body {{ position: relative; padding: 84px 90px; }}
+.mark {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 128px; letter-spacing: -2px; line-height: 1; }}
+.tag {{ font-family: Serif, Georgia, serif; font-style: italic; font-size: 40px; color: #d8d6ce; margin-top: 18px; }}
+.url {{ position: absolute; right: 90px; top: 98px; font-family: Mono, monospace; font-size: 26px; color: {HOT}; }}
+.motif {{ position: absolute; right: 0; bottom: 0; }}
+</style></head><body>
+<div class="motif">{baseline_motif(width, int(height * 0.48))}</div>
+<div class="mark">{e(title)}</div>
+<div class="tag">{e(tagline)}</div>
+<div class="url">{e(host)}</div>
+</body></html>"""
+
+
+def render_brand(img_dir: Path, title: str, tagline: str, url: str) -> list[Path]:
+    """Redraw the static brand images with the site's fonts: the default link preview (1200x630), a shareable
+    image (1600x900) and the home-screen icon (from favicon.svg). Leaves the committed files alone without Chrome."""
+    made = []
+    for name, w, h in (("og-default.png", 1200, 630), ("share.png", 1600, 900)):
+        if screenshot(brand_html(title, tagline, url, w, h), img_dir / name, w, h):
+            made.append(img_dir / name)
+    svg = (img_dir / "favicon.svg").read_text(encoding="utf-8")
+    svg = svg.replace('rx="4"', 'rx="0"')   # iOS rounds the corners itself
+    # Chrome won't open a window as small as 180px, so draw at 3x and scale down (Pillow comes with matplotlib)
+    icon = ('<!doctype html><html><head><style>*{margin:0}html,body{width:540px;height:540px;overflow:hidden;background:#0e0e0e}'
+            'svg{width:540px;height:540px;display:block}</style></head><body>' + svg + '</body></html>')
+    big = img_dir / "apple-touch-icon@3x.png"
+    if screenshot(icon, big, 540, 540):
+        from PIL import Image
+        Image.open(big).convert("RGB").resize((180, 180), Image.LANCZOS).save(img_dir / "apple-touch-icon.png")
+        big.unlink()
+        made.append(img_dir / "apple-touch-icon.png")
+    return made
 
 
 def render_matplotlib(summary: dict, title: str, path: Path) -> Path:
