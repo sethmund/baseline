@@ -1,5 +1,29 @@
 [
   {
+    "id": "24e06f33fbda",
+    "title": "US reports 2nd congenital measles death as Indiana records 350 cases",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZXkzWVBrSTVlTkV3Q092OHhaeS1VbUQtSVRGVWZIaUIwRFdSeEJmMGJaZGdLSS02UUx6NTFVNVFZZVRndm5PNWZFMkhtVUlVMS1JRjhnQjFSVnlTODFzdDd3WS13Y2FFdXRFTnRfbnlIQ2RvUU1XZE9IajhPWURXTExYRktDZzY4eFVkNjB5cVhFcHRNNW9EOTVHLU01Y1NJLTV5SEJnaVVLNmVvaXBr?oc=5",
+    "domain": "aa.com.tr",
+    "outlet": "Anadolu Ajansı",
+    "tier": "local",
+    "published_at": "2026-12-05T11:01:22+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Indiana",
+    "score": 9.75,
+    "is_novel": false,
+    "related": 11,
+    "score_reasons": [
+      "mortality",
+      "us",
+      "death_update"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
+  },
+  {
     "id": "3bc879969deb",
     "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc1hOUDB6MTA3eXh4c2dYQmtaLVNhbGk0RS1fUVRILXVFS1JfdVZ2OFhNVWwtLVhyc3RnSDJselhWVURZQUFkSVprbDhDTW90aktDa0FUcWMxLV9PbnkySFRXWE1OT0YySG4ydjJOdzJBaVRHRlRKQVNOdlFwc2pQNThBWEU2V3VUdjhhNy1hVzFhSklrSnB2YmtyRFBsd0djdlNYZFlLc2ctQXJiSFlN?oc=5",
@@ -68,30 +92,6 @@
     "ref": "",
     "topic": "",
     "base_score": 8.5
-  },
-  {
-    "id": "5dd2a6ab4fba",
-    "title": "Indiana confirms first measles death as outbreak reaches 350 cases",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbHRUMk5zZXJFNjRUZmxxQUtFa0hoQWMwSldsVFFCZ3BNdXo4TTFCLS1FRDNldmQzTko1LVdRTFVxcHJIRGxXSFB4SjdTakppaFRrSkg0R3dMbnMzNVJqSXZGTW5yQzNmeExHTTFPQ2tsS1pVcGM5QVJVY09VeGI0dWNwZzRkSUpHR3d3U0pxQUc3QVpJRGc1b3dUMA?oc=5",
-    "domain": "wfyi.org",
-    "outlet": "WFYI",
-    "tier": "local",
-    "published_at": "2026-12-05T01:30:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Indiana",
-    "score": 8.5,
-    "is_novel": false,
-    "related": 8,
-    "score_reasons": [
-      "mortality",
-      "us",
-      "milestone"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
   },
   {
     "id": "cf01637aef39",
@@ -533,6 +533,28 @@
     "base_score": 5.5
   },
   {
+    "id": "70aac20031aa",
+    "title": "Japan's Kyushu region confirms first bird flu outbreak",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakRZZTJQMEVhdU9ERjNEZXNCdU01Z3RyenN2ZzNoanZJZmVReTdDaGdlcHk1MGh3VTExNHF5RVNOcWRRQ2lycnUzcVR5cEdFd3NHYlpld2t1VDMtVDYybUxjazEtUnRyT1dCU19JQk5MblRYMFlWLXltX2xtQ3MxVS1wQ3A0QkI5cllxSVctczM1STFkMjItQVRab2RvVF9sUnNMN1BreDBDenNzaXgyOUNHQjZOMGZpXzRr?oc=5",
+    "domain": "thestar.com.my",
+    "outlet": "The Star",
+    "tier": "local",
+    "published_at": "2026-12-05T10:30:00+00:00",
+    "pathogens": [
+      "H5N1"
+    ],
+    "location": "Japan",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
     "id": "767e11ee77df",
     "title": "Timely childhood vaccinations help protect children from preventable diseases",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTUlSdjZwaU9HUmd3RC1sNHlTOFgtQXZUUVRlV3JZOS1zc3BNVkFGV1NQM0lvOVFIb2Y2SWtraTYwNmZJZURobkxGazdPWXQ1M3VzaFVpczJiUHdSUldLUnpkc0I4VUtWd3ZyUjJhM0Iwdmdya0xfb0tTQzgxQWt5YmcxMnI0Y21BVlZ5bEVJN2tXR010UW8wUVdlWGhNTW81VEJuRnFYbmxYNHZkNjZRc2E1bGtaODVJTUk1aVR2a1dQbFk?oc=5",
@@ -737,6 +759,30 @@
     "base_score": 4.5
   },
   {
+    "id": "b63ec88f9170",
+    "title": "Illinois measles numbers remain below recent peak, while the U.S. loses elimination status",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNVVQeVNRQThVd0ZMZ3QzNFExUzJLTFlUS0NrbWx5QUNGMVl1bWVXd25EbndFOGlJQzE3bjh5Tkk5cHctT0xBQXM0WktmT2lYcmZHa19KMVJGWWM4UzZ5LXhrWW9yT0hDMC1tTVpUblFQM01NbTF6cklnU2U5cXhGVFRBNjlpTWJRT2ZNYzhVM1NTRExaSVhhaTJHdk1BdWRIanM4NHVPNTlpYS0tX3haUVR4R3N4OHFfNzBWeHNraHRHbl9XSGpIWEhlUG13UUdTcVZTakJkRUhWNmF0VnhKYnVhb3RlQnFIa0hFZDF4Wm9pRTRrZ3AyTzZKQkE?oc=5",
+    "domain": "hpherald.com",
+    "outlet": "Hyde Park Herald",
+    "tier": "local",
+    "published_at": "2026-12-03T17:05:20+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Illinois",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "a29ce2c6d320",
     "title": "Second child dies of measles in New York, bringing nationwide death toll to 16",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVnRXeUQyckdjQzRNeU84Z21yVWFGU2JpZ2x0RHotVjU3WTBld01XMHJoemR3a0k1TFA5ZzREY2J5R3NoOW1XQlVQV2NXNjJNVUhycTFHZmZrcXBiU2Z1NnU3d3htNFZWbUxNU2pucGJYbkRsX3FzQlFfRkE0Z0d6RkxOVXpvMF9EMDN5RG9RTHdMMFdBdTRaT3N2c19CMkNT?oc=5",
@@ -753,6 +799,29 @@
     "related": 0,
     "score_reasons": [
       "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
+  },
+  {
+    "id": "930d6b935a41",
+    "title": "How Many Measles Cases Are in the U.S.? A 35-Year High Costs the Nation Its Elimination Status",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaGdtejlVNzBVQ3VILW9pM2hjWWdOVWR4SlYwU1VGOHYxMVNzNEZieHhXUV9fZ1JEMS1LWEtYV0Z4RmFORF9yQUtEd1FIOUhqQTZ3Y2tTdVotZDBWRi1wUkNTYXFLOGJEZHFrY2VIeTJVWkIwZWNGUl9GQWxmdzhHLVlmQk1SQ181MHRsaXNCVS1wZw?oc=5",
+    "domain": "usnews.com",
+    "outlet": "U.S. News & World Report",
+    "tier": "local",
+    "published_at": "2026-12-04T19:21:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
     ],
     "ref": "",
     "topic": "",
@@ -781,29 +850,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
-  },
-  {
-    "id": "84c34b80cec3",
-    "title": "Franklin County urges pet vaccinations after puppy dies and rabies cases rise",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGpWT091SFA2bWx2MEF5VmVYQ3JoQm9aM3hOTGZKSURITXdFYThOTFlhVU9VeFVoYjdOMDMyY1QzTTJPMkstSFdlTmd6Z3RXTjlDbU5hd2NBMzkzWWFDY3hZOHViX3B1VXVNREdoM0ZJTjdrTklSWEhhREVhQlVsVEdjZzJCUmlKb2RxRFNn?oc=5",
-    "domain": "mynbc5.com",
-    "outlet": "WPTZ",
-    "tier": "local",
-    "published_at": "2026-12-04T22:55:00+00:00",
-    "pathogens": [
-      "Rabies"
-    ],
-    "location": "Franklin County",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.0
   },
   {
     "id": "423ebdd7c920",
@@ -851,28 +897,27 @@
     "base_score": 4.5
   },
   {
-    "id": "36d46a5c2f68",
-    "title": "Wisconsin reports first congenital measles death this year",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZFZ3MXI2MzRYc016YWM3OXA0bnVIZ0Vjd3pQems1bU4yZGtLeG9tcC1Rb3h6QkcwcUdyem5GOW1XcG5KMDUtUFZLaXg3UC15UjBQQmpJaVo5ZU5CbVAtcWVNbHpkZEZHZGJWS05aSWQzalFBWXRkTWtmTWFsdGFvNmVYWdIBiAFBVV95cUxPdFlIU0tBdmxXV0lteG1wa1Z5R2UwblN6LUJNelBHdFg2SHJ0Z3lBdFhPazF2N1A1VFk4a25uS0p2cjhOdkQyUnNWWkNCRVdqNVFTVVc3OHRDbGlxa1JpNDdzSGxHTC1oYVhHbkFXMnkyRUVlbVVfX1F1cUFOWmVHQ3pNNWM0d1lQ?oc=5",
-    "domain": "thehill.com",
-    "outlet": "The Hill",
-    "tier": "national",
-    "published_at": "2026-12-03T00:33:00+00:00",
+    "id": "84c34b80cec3",
+    "title": "Franklin County urges pet vaccinations after puppy dies and rabies cases rise",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGpWT091SFA2bWx2MEF5VmVYQ3JoQm9aM3hOTGZKSURITXdFYThOTFlhVU9VeFVoYjdOMDMyY1QzTTJPMkstSFdlTmd6Z3RXTjlDbU5hd2NBMzkzWWFDY3hZOHViX3B1VXVNREdoM0ZJTjdrTklSWEhhREVhQlVsVEdjZzJCUmlKb2RxRFNn?oc=5",
+    "domain": "mynbc5.com",
+    "outlet": "WPTZ",
+    "tier": "local",
+    "published_at": "2026-12-04T22:55:00+00:00",
     "pathogens": [
-      "Measles"
+      "Rabies"
     ],
-    "location": "Wisconsin",
-    "score": 12.0,
-    "is_novel": true,
-    "related": 85,
+    "location": "Franklin County",
+    "score": 5.0,
+    "is_novel": false,
+    "related": 0,
     "score_reasons": [
       "mortality",
-      "us",
-      "novel"
+      "us"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 9.0
+    "topic": "policy",
+    "base_score": 5.0
   },
   {
     "id": "fe3b2e8d7b87",
@@ -917,6 +962,30 @@
     "ref": "",
     "topic": "",
     "base_score": 4.5
+  },
+  {
+    "id": "36d46a5c2f68",
+    "title": "Wisconsin reports first congenital measles death this year",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZFZ3MXI2MzRYc016YWM3OXA0bnVIZ0Vjd3pQems1bU4yZGtLeG9tcC1Rb3h6QkcwcUdyem5GOW1XcG5KMDUtUFZLaXg3UC15UjBQQmpJaVo5ZU5CbVAtcWVNbHpkZEZHZGJWS05aSWQzalFBWXRkTWtmTWFsdGFvNmVYWdIBiAFBVV95cUxPdFlIU0tBdmxXV0lteG1wa1Z5R2UwblN6LUJNelBHdFg2SHJ0Z3lBdFhPazF2N1A1VFk4a25uS0p2cjhOdkQyUnNWWkNCRVdqNVFTVVc3OHRDbGlxa1JpNDdzSGxHTC1oYVhHbkFXMnkyRUVlbVVfX1F1cUFOWmVHQ3pNNWM0d1lQ?oc=5",
+    "domain": "thehill.com",
+    "outlet": "The Hill",
+    "tier": "national",
+    "published_at": "2026-12-03T00:33:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Wisconsin",
+    "score": 12.0,
+    "is_novel": true,
+    "related": 87,
+    "score_reasons": [
+      "mortality",
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 9.0
   },
   {
     "id": "74caf1c64375",
@@ -987,6 +1056,50 @@
     "base_score": 5.5
   },
   {
+    "id": "e52fce1e414d",
+    "title": "Second child dies in NY measles outbreak; Hochul extends disaster emergency",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdU5SLUUyMHZwWUFfbGlCWnZTQk9teFYwRHF5RTB2amJqU25rN1dXWERVQU1XTG95QW9uOThZRElFaEZjZ1BDcGMxb2ZuWjFaVk5aZGNRNnYtb0ZaN1A1QXMxQUZmUnNydW5SNGY0V0JYaC1YUWlFTEhDWFE0aEdMTG4wMjlzZjg5b25FdjNhMTVhM1IwWkd1eEFjVVBWQlpWSUZIa3B6YnYxUDVoQ1HSAbMBQVVfeXFMUFFBVUl0dG43M0oybnp2cDNGSzM5NTRkZExnR0dDUl80QXRSTDdock15cENYWjlDVGNTVEZ1RFplcUxfUmJ1VkJEeWlxdzlaZXRjTFF3bGxqcmhvWDRFNk1WN05JMEJ4UGZGZ2VjM2I0Z3NxRDd1cjFhRFlpbElyRnI0OWZaMzIweFJRLXM1ekRtcG1oc2gxcmYwR2ZUYjhLRldWSGNIR2dOTWo2LUNyeFpjNzA?oc=5",
+    "domain": "pix11.com",
+    "outlet": "PIX11",
+    "tier": "local",
+    "published_at": "2026-12-05T01:31:15+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
+    "id": "809a37ff0714",
+    "title": "WHO reports over 570 suspected meningitis cases in Gaza",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUTk5VmVkUEt5SGJGZEpwTFl1aWpyMU56ME9sdVNPU3RHSmR6LWdycHoxZURyVFZjeXlmQm1KOXRYd0RmZHA3bURmRFJsS1hhcXRWR2hibjdPVE1PejdhWHRqZXRoU0lRWnVTUmVZVlNVT2RTdnlVMnR3Rm5PajdMMUpZWTNhazRsbUlUUlJncWN2ZXhv?oc=5",
+    "domain": "abna24.com",
+    "outlet": "ABNA English",
+    "tier": "local",
+    "published_at": "2026-12-05T09:29:00+00:00",
+    "pathogens": [
+      "Meningitis"
+    ],
+    "location": "Gaza",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.0
+  },
+  {
     "id": "1508e84b0a98",
     "title": "What parents need to know as US loses measles elimination status",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaXFzTGVaQlFTZGRSa1V0WDdTbWRrWlo0RkY0WWg4cF9HRlFOMDJScmtPMlFHNTBVSVJHeE4yTFdXWWN4ZUF2TmlabUtxYTVJYVRIdTZpVUhRaG1SS2tuNUZXVUVFOGM3ZXNGbHBWb2cwZzdHUXppSlZ3dWplVUhVZkRYMDhTdlVMa3dxbDkyX1_SAZYBQVVfeXFMTjNJckRESmRsWEFCYXVMb3RqamxPeHkyVHhuSjVWVVVhVXB4SEVFN3BGNGllQjU1QWhOSWc4cWd1YTUyV0VFN2dZcExjNlloaXlhRXhfak16d1g5ck1LUzhjTlpOZy14a2w1Xy1pWlhSM3FxNHVRMnZUbGZYdHZReHV4VzNXRFlicW5RVl9GdjlCZFZhRWdn?oc=5",
@@ -1008,28 +1121,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
-  },
-  {
-    "id": "e52fce1e414d",
-    "title": "Second child dies in NY measles outbreak; Hochul extends disaster emergency",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdU5SLUUyMHZwWUFfbGlCWnZTQk9teFYwRHF5RTB2amJqU25rN1dXWERVQU1XTG95QW9uOThZRElFaEZjZ1BDcGMxb2ZuWjFaVk5aZGNRNnYtb0ZaN1A1QXMxQUZmUnNydW5SNGY0V0JYaC1YUWlFTEhDWFE0aEdMTG4wMjlzZjg5b25FdjNhMTVhM1IwWkd1eEFjVVBWQlpWSUZIa3B6YnYxUDVoQ1HSAbMBQVVfeXFMUFFBVUl0dG43M0oybnp2cDNGSzM5NTRkZExnR0dDUl80QXRSTDdock15cENYWjlDVGNTVEZ1RFplcUxfUmJ1VkJEeWlxdzlaZXRjTFF3bGxqcmhvWDRFNk1WN05JMEJ4UGZGZ2VjM2I0Z3NxRDd1cjFhRFlpbElyRnI0OWZaMzIweFJRLXM1ekRtcG1oc2gxcmYwR2ZUYjhLRldWSGNIR2dOTWo2LUNyeFpjNzA?oc=5",
-    "domain": "pix11.com",
-    "outlet": "PIX11",
-    "tier": "local",
-    "published_at": "2026-12-05T01:31:15+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
   },
   {
     "id": "f9180ad9384d",
@@ -1124,6 +1215,28 @@
     "base_score": 3.5
   },
   {
+    "id": "2f26426a22f2",
+    "title": "Africa CDC: Ebola outbreak tops 12,500 cases as response sees mixed progress",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iNGVDbG5pTnNSU1ZRaHNGQlpGTVpaNVdaVWM2MzV0am5qNzEzcXlhbEk2TV84MXhPMlZfeTl2TlZuMk5YRUdoQk1zejQ2eEE0N1h5YThKYjI?oc=5",
+    "domain": "chinadailyasia.com",
+    "outlet": "chinadailyhk",
+    "tier": "local",
+    "published_at": "2026-12-05T04:19:24+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Africa",
+    "score": 3.25,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.0
+  },
+  {
     "id": "50e73ae71ef2",
     "title": "U.S. loses measles elimination status as Hamilton County vaccination rates lag",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ1VfRHFXTmtpNXpJWU41WjBEOXZkbjNRTjdYenRyT1VwT0g5X1JyZElhbTlVQm85aHFmWDg3czFnNm1NVklwZlY2Q2t0THVMSmRLOVRUV0dDdk5VODdsODV2aU9oRjBnSVp1RXE1aHZ6cXJIMEFwdVJGdS0xa3luSDRrQnVUYlpRcENsZVZDOVJOb19pM2RiTFBzMnlucjlHZ1dVd1VIMGdoU2lDRkNRVWJJeUxDMlNnM0Z5c2pod2JzbHNhNU1j?oc=5",
@@ -1144,120 +1257,6 @@
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "00c59096983b",
-    "title": "Second unvaccinated child dies amid New York measles outbreak",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRjRsR3Y0TlNwZ1oxZXp1Mi1tdjI0N3FrQlJpcnktNTNENHNnOFVDLWkwUkpoYUpZQTRfUVk0azlFTi02S3J2VEYwLWZOOElQbVB1X095aGt4T3ZoeFZGdW1oX1M1VnZBNlQwX09JbGxGM0NJZi0yS3Z1eEQ1WVZmZ1g0Z3F1empfUlZF0gGQAUFVX3lxTE14dDJaZmVNUHRnMUpwUHR1T2JyZWItNFVFZm81RjRDSGhXUmtBdTZDd2hpRjAzeklLNUx5VDRDek0zWkZSenVpUG5yODVZUmdVd1lEcjJMenhaaTY2WE40NWM3bkNET0czd1RjYnhqSmR3TWxDSk01OTcwdTIySV8xRnFfQ2FlbXdFeXhwTGhoSA?oc=5",
-    "domain": "upi.com",
-    "outlet": "upi",
-    "tier": "local",
-    "published_at": "2026-12-05T00:09:48+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
-  },
-  {
-    "id": "52b45f796c01",
-    "title": "Measles outbreak in Orleans County grows to 15 cases",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWHotTFN1RnRuTWNodk5FT1dPLUZUM1c4OXlKZ09aSGFKYW1ZM001VkJuaEQybnhpX0NXaHpXcVdxS2w1SDd5MEVER3FfalBuSnh0REtPcDF1azVhTlpEMEx2NGRPQWw2ektTUGZtV0NCazQxYjY5ODdPb3ZWQWdJMFZfRVh6dw?oc=5",
-    "domain": "wcax.com",
-    "outlet": "WCAX",
-    "tier": "local",
-    "published_at": "2026-12-03T22:06:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Orleans County",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "df172b914c44",
-    "title": "Flu cases surge across the U.S., fueled by holiday gatherings and shopping",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUGp4N1Z3OTYxQi1wVHppWkV6NUxSd2xBeE00YThfbGx4VzNHSW5fQnNPejhWek1JTVNYVWItLTUtN0hHWW1EbHZ1aElpZXRGc1kzLXYxS0x0Mk40ZFZmeWc4WTRiYzducFA0TDV3LU8wMm1yTjF2NU5rbnhTT3ppUDJCTEVVRnJ0c3FIcjJMNkhWc2NBRzVzVm4xS19MYjBVU0xKQWNiMWplRm82?oc=5",
-    "domain": "pbs.org",
-    "outlet": "PBS",
-    "tier": "national",
-    "published_at": "2026-12-04T23:45:17+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
-  },
-  {
-    "id": "3d983aa80047",
-    "title": "Oregon Officials Warn of Rising Measles Outbreak Risk",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UU1VBV3FTTk9FcnRlbVBBNFg4ZTMxOVlOaWVrWGQ1cGJjb3RtNzdJWUdzakJXdktndmlNdklEdDVzWWNVZE5NaGdGenZVZXV2QnRFM3hLNXA4MHZEQlZwLWFZbjl2Zw?oc=5",
-    "domain": "limapagi.id",
-    "outlet": "Limapagi",
-    "tier": "local",
-    "published_at": "2026-12-04T00:05:02+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Oregon",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "d2b64d21fed0",
-    "title": "CDC data shows flu cases high or very high in 28 states; bird flu case reported in Oregon",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcjctSVA3UUI4ZlZBTnVHeXk5VG9CZlo5UE5yMHpkYkRRV3I3WEhQQmFlUnBJU1g3SkxzYUJ6Q1o0bHJzdXl0NDR1bzB2aTdBc3l6QURmQ1hxWDRCQU1VdXJyNUM3ZHc4RGlGUHRlRmM0RXpxS3BaZmh6bDVhU3VrZzhZVzhFVm01Zl9fTDVaNEUxUzZtdFY2VTZGbVhJV0ZmeUlSdzNEem5lTHFvQlJncG9KempCY0RySURTRUlXMWNRdk9qZHc?oc=5",
-    "domain": "aha.org",
-    "outlet": "American Hospital Association",
-    "tier": "local",
-    "published_at": "2026-12-04T21:14:09+00:00",
-    "pathogens": [
-      "H5N1",
-      "Influenza"
-    ],
-    "location": "Oregon",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
     "base_score": 4.5
   },
   {
