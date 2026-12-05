@@ -225,7 +225,7 @@
     const cur = summary.current;
     $("strip-week").textContent = "MMWR week " + cur.week + " · ending " + fmtDate(cur.week_ending);
     $("strip-updated").textContent = "Updated " + fmtDate(summary.generated);
-    $("legend-year").textContent = String(cur.year);
+    $("legend-year").textContent = cur.year + ", 3-week average";
     $("sample-banner").hidden = !summary.sample;
     const yrs = summary.baseline_years;
     $("legend-band").textContent = "Range, " + yrs[0] + "–" + yrs[yrs.length - 1];
