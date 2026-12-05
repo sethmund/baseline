@@ -81,10 +81,6 @@
   <section class="dark offchart" id="offchart" aria-labelledby="offchart-title" hidden>
     <h2 class="kicker hot" id="offchart-title">In focus</h2>
     <div class="cards" id="offchart-cards"></div>
-    <div class="hc" id="hc" hidden>
-      <h3 class="kicker">High priority</h3>
-      <div class="watch" id="hc-list"></div>
-    </div>
   </section>
 
   <section id="news" aria-labelledby="news-title">
@@ -124,27 +120,23 @@
     <div id="panels" aria-live="polite"></div>
   </section>
 
-  <section id="rare" class="dark" aria-labelledby="rare-title">
-    <div class="section-head">
-      <div>
-        <div class="kicker hot">Watchlist</div>
-        <h2 id="rare-title">Rare in the US</h2>
-        <p class="dek" id="watch-dek"></p>
-      </div>
+  <section class="dark watchlist" id="watchlist" aria-labelledby="wl-title" hidden>
+    <div class="wl-head">
+      <h2 class="kicker hot" id="wl-title">Watchlist</h2>
+      <span class="wl-key"><span class="wl-mark" aria-hidden="true"></span>High priority</span>
     </div>
-    <div class="watch" id="watch-list"></div>
+    <table class="wl" aria-labelledby="wl-title">
+      <thead><tr>
+        <th scope="col">Disease</th>
+        <th scope="col" class="num" id="wl-year">This year</th>
+        <th scope="col" class="num" id="wl-prev">Last year</th>
+        <th scope="col" class="num">Last 4 wks</th>
+        <th scope="col" class="wl-spark-h">Weekly</th>
+        <th scope="col">Where</th>
+      </tr></thead>
+      <tbody id="wl-body"></tbody>
+    </table>
     <p class="watch-zero" id="watch-zero"></p>
-  </section>
-
-  <section id="papers" aria-labelledby="papers-title">
-    <div class="section-head">
-      <div>
-        <div class="kicker">Selected papers</div>
-        <h2 id="papers-title">Worth reading</h2>
-      </div>
-      <a class="more" id="papers-all" href="reading.html" hidden>All papers →</a>
-    </div>
-    <div class="grid3" id="papers-list"></div>
   </section>
 
 </main>
