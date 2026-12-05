@@ -305,7 +305,7 @@
 
   // Watchlist diseases. The In focus cards get diseases running far above last year nationally and states
   // running far above their own last year. Every other watchlist disease with a case this year goes in one
-  // table under the cards, high-consequence diseases first.
+  // Watchlist table under the baseline panels, high-consequence diseases first.
   function renderWatch() {
     const body = $("wl-body"), zero = $("watch-zero"), cards = $("offchart-cards");
     clear(body);
@@ -356,8 +356,8 @@
     zero.textContent = none.length ? "No US cases this year: " + none.map((w) => w.name).join(", ") + "." : "";
     $("wl-year").textContent = summary.current.year;
     $("wl-prev").textContent = prevYear;
-    $("wl-wrap").hidden = !(rows.length || none.length);
-    $("offchart").hidden = !(off.length || side.children.length || rows.length || none.length);
+    $("watchlist").hidden = !(rows.length || none.length);
+    $("offchart").hidden = !(off.length || side.children.length);
   }
 
   // One watchlist table row. Mosquito-borne counts arrive weeks late, so they get no recent-weeks figures.

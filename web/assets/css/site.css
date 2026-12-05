@@ -304,7 +304,8 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .bar-axis { position: relative; height: 16px; margin-top: 2px; font-family: var(--mono); font-size: 11px; color: var(--on-dark-3); }
 .bar-axis span { position: absolute; top: 0; }
 /* in focus: watchlist table (high priority first) */
-.wl-wrap { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--dark-rule); }
+.watchlist { margin-top: 48px; }
+.watchlist > .wl-head .kicker { font-size: 13px; margin: 0; }
 .wl { width: 100%; border-collapse: collapse; margin-top: 10px; font-family: var(--mono); font-size: 13px; }
 .wl thead th { font-size: 11px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; text-align: left;
   color: var(--on-dark-3); padding: 0 14px 8px 0; border-bottom: 1px solid var(--on-dark-3); white-space: nowrap; }

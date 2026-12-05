@@ -81,24 +81,6 @@
   <section class="dark offchart" id="offchart" aria-labelledby="offchart-title" hidden>
     <h2 class="kicker hot" id="offchart-title">In focus</h2>
     <div class="cards" id="offchart-cards"></div>
-    <div class="wl-wrap" id="wl-wrap" hidden>
-      <div class="wl-head">
-        <h3 class="kicker" id="wl-title">Watchlist</h3>
-        <span class="wl-key"><span class="wl-mark" aria-hidden="true"></span>High priority</span>
-      </div>
-      <table class="wl" aria-labelledby="wl-title">
-        <thead><tr>
-          <th scope="col">Disease</th>
-          <th scope="col" class="num" id="wl-year">This year</th>
-          <th scope="col" class="num" id="wl-prev">Last year</th>
-          <th scope="col" class="num">Last 4 wks</th>
-          <th scope="col" class="wl-spark-h">Weekly</th>
-          <th scope="col">Where</th>
-        </tr></thead>
-        <tbody id="wl-body"></tbody>
-      </table>
-      <p class="watch-zero" id="watch-zero"></p>
-    </div>
   </section>
 
   <section id="news" aria-labelledby="news-title">
@@ -136,6 +118,25 @@
       <span id="area-help" class="visually-hidden">Changes every chart on the page to the selected state.</span>
     </div>
     <div id="panels" aria-live="polite"></div>
+  </section>
+
+  <section class="dark watchlist" id="watchlist" aria-labelledby="wl-title" hidden>
+    <div class="wl-head">
+      <h2 class="kicker hot" id="wl-title">Watchlist</h2>
+      <span class="wl-key"><span class="wl-mark" aria-hidden="true"></span>High priority</span>
+    </div>
+    <table class="wl" aria-labelledby="wl-title">
+      <thead><tr>
+        <th scope="col">Disease</th>
+        <th scope="col" class="num" id="wl-year">This year</th>
+        <th scope="col" class="num" id="wl-prev">Last year</th>
+        <th scope="col" class="num">Last 4 wks</th>
+        <th scope="col" class="wl-spark-h">Weekly</th>
+        <th scope="col">Where</th>
+      </tr></thead>
+      <tbody id="wl-body"></tbody>
+    </table>
+    <p class="watch-zero" id="watch-zero"></p>
   </section>
 
 </main>
