@@ -16,7 +16,7 @@ Requires Python 3.11 or newer.
 
 ```bash
 make setup     # install matplotlib, defusedxml, pyarrow, pytest
-make fonts     # download the fonts once (IBM Plex, Source Serif; SIL Open Font License)
+make fonts     # download the fonts once (Familjen Grotesk, Fragment Mono, Libre Caslon Text; SIL Open Font License)
 make sample    # build the site from synthetic data, to look at the layout
 make serve     # open http://127.0.0.1:8000
 ```

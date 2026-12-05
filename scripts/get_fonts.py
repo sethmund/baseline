@@ -15,12 +15,11 @@ UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, li
 
 # file name -> (family, css2 axis spec)
 FONTS = {
-    "IBMPlexMono-Regular.woff2": ("IBM Plex Mono", "wght@400"),
-    "IBMPlexMono-SemiBold.woff2": ("IBM Plex Mono", "wght@600"),
-    "IBMPlexSansCondensed-Bold.woff2": ("IBM Plex Sans Condensed", "wght@700"),
-    "SourceSerif4-Regular.woff2": ("Source Serif 4", "wght@400"),
-    "SourceSerif4-SemiBold.woff2": ("Source Serif 4", "wght@600"),
-    "SourceSerif4-Italic.woff2": ("Source Serif 4", "ital,wght@1,400"),
+    "FragmentMono-Regular.woff2": ("Fragment Mono", "wght@400"),
+    "FamiljenGrotesk-Bold.woff2": ("Familjen Grotesk", "wght@700"),
+    "LibreCaslonText-Regular.woff2": ("Libre Caslon Text", "wght@400"),
+    "LibreCaslonText-Bold.woff2": ("Libre Caslon Text", "wght@700"),
+    "LibreCaslonText-Italic.woff2": ("Libre Caslon Text", "ital,wght@1,400"),
 }
 
 

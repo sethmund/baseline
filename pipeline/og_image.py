@@ -78,21 +78,20 @@ def card_html(summary: dict, title: str, tagline: str) -> str:
         cards = '<div class="vs">Nothing in focus this week.</div>'
     font = lambda f: (FONTS / f).as_uri()
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
-@font-face {{ font-family: Mono; src: url("{font('IBMPlexMono-Regular.woff2')}"); font-weight: 400; }}
-@font-face {{ font-family: Mono; src: url("{font('IBMPlexMono-SemiBold.woff2')}"); font-weight: 600; }}
-@font-face {{ font-family: Cond; src: url("{font('IBMPlexSansCondensed-Bold.woff2')}"); font-weight: 700; }}
-@font-face {{ font-family: Serif; src: url("{font('SourceSerif4-Italic.woff2')}"); font-style: italic; }}
+@font-face {{ font-family: Mono; src: url("{font('FragmentMono-Regular.woff2')}"); font-weight: 400 700; }}
+@font-face {{ font-family: Cond; src: url("{font('FamiljenGrotesk-Bold.woff2')}"); font-weight: 700; }}
+@font-face {{ font-family: Serif; src: url("{font('LibreCaslonText-Italic.woff2')}"); font-style: italic; }}
 * {{ margin: 0; padding: 0; box-sizing: border-box; }}
 html, body {{ width: 1200px; height: 630px; overflow: hidden; background: {PAPER}; color: {INK}; }}
 body {{ display: grid; grid-template-rows: 96px 1fr; font-family: Mono, monospace; }}
 header {{ background: {INK}; color: {PAPER}; display: flex; align-items: baseline; gap: 22px; padding: 22px 48px 0; }}
-.mark {{ font-family: Cond, "Arial Narrow", sans-serif; font-weight: 700; font-size: 54px; letter-spacing: -1px; }}
+.mark {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 54px; letter-spacing: -1px; }}
 .mark i {{ color: {HOT}; font-style: normal; }}
 .tag {{ font-family: Serif, Georgia, serif; font-style: italic; font-size: 28px; color: #d8d6ce; }}
 main {{ display: grid; grid-template-columns: 1fr 560px; gap: 36px; padding: 30px 48px 40px; }}
 .strip {{ font-size: 17px; letter-spacing: 1px; text-transform: uppercase; color: #3d3b36; padding-bottom: 14px;
           border-bottom: 2px solid {INK}; }}
-h1 {{ font-family: Cond, "Arial Narrow", sans-serif; font-weight: 700; font-size: 84px; line-height: 0.98;
+h1 {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 72px; line-height: 0.98;
       letter-spacing: -1.5px; margin-top: 34px; }}
 .dark {{ background: {INK}; color: {PAPER}; padding: 26px 30px; display: flex; flex-direction: column; gap: 18px; }}
 .kicker {{ color: {HOT}; font-weight: 600; font-size: 18px; letter-spacing: 2px; }}
