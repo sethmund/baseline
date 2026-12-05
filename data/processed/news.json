@@ -11,7 +11,7 @@
     "location": "Maine",
     "score": 11.0,
     "is_novel": false,
-    "related": 15,
+    "related": 16,
     "score_reasons": [
       "policy",
       "policy_topic",
@@ -44,6 +44,54 @@
     "ref": "",
     "topic": "",
     "base_score": 7.0
+  },
+  {
+    "id": "2aa5deeb3192",
+    "title": "Thailand records 750,625 flu cases and 174 deaths by Dec 3",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNUpWYmpCYXpzSVFQZTVlU0F2WEluZVEwdGR5dWlQRjl5eFN5MFVRbHQwbHJIbnRtc0NPeE4wNHo2b0JJVWlnR3dEaWY2c1RtX2pra0N1amN5QkV0M1Y3bGZmd01ZbnR3ME8tM2FyNzBFRXdvMXB5cG1KTU5iVjdIa3N4ZW1UWE1fM01XZEJRUkIyT2kySENMdWZqeS1kZHFR?oc=5",
+    "domain": "straitstimes.com",
+    "outlet": "The Straits Times",
+    "tier": "local",
+    "published_at": "2026-12-05T03:50:00+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "Thailand",
+    "score": 8.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "novel",
+      "death_update"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.5
+  },
+  {
+    "id": "5dd2a6ab4fba",
+    "title": "Indiana confirms first measles death as outbreak reaches 350 cases",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbHRUMk5zZXJFNjRUZmxxQUtFa0hoQWMwSldsVFFCZ3BNdXo4TTFCLS1FRDNldmQzTko1LVdRTFVxcHJIRGxXSFB4SjdTakppaFRrSkg0R3dMbnMzNVJqSXZGTW5yQzNmeExHTTFPQ2tsS1pVcGM5QVJVY09VeGI0dWNwZzRkSUpHR3d3U0pxQUc3QVpJRGc1b3dUMA?oc=5",
+    "domain": "wfyi.org",
+    "outlet": "WFYI",
+    "tier": "local",
+    "published_at": "2026-12-05T01:30:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Indiana",
+    "score": 8.25,
+    "is_novel": false,
+    "related": 7,
+    "score_reasons": [
+      "mortality",
+      "us",
+      "milestone"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
   },
   {
     "id": "cf01637aef39",
@@ -80,9 +128,9 @@
       "Measles"
     ],
     "location": "Iowa",
-    "score": 8.5,
+    "score": 8.75,
     "is_novel": true,
-    "related": 4,
+    "related": 5,
     "score_reasons": [
       "policy",
       "us",
@@ -91,6 +139,29 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
+  },
+  {
+    "id": "193351cee99b",
+    "title": "New measles case confirmed in Mercer County",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa3JxTDg2RE9kTE8xRC1aQ3NkQ1h4YmNsMDVsbk1wTXNVUG1FaFIyaENoRWFtRHpJMU8wUnNub2xPR1huUkhqWVdteXBBOFdUZDRPLXEtRFN1cm9GOU94cV9fMlhJelNKeE84cUdEUnUzZXpKQm5qMEN0RTV6YTZiMG5OZTdfZzl5R1VtTVh0ZjlVYThqcXdWTGFXU213MENy0gG0AUFVX3lxTE9Ya2d1YmdzdzFvNURpUlRIek5CQXdENmJlLVpOd1Uxb2hEOU92T2JfbVRGYjRMNFRjSUZoWlIzczFLaW05djBySE5KTVVxV3hyTmYtSEc2VDZpOTJ1UV9aRjVkZnJxcTBTUmRraDdrTUtuakt0cVBPcXVwX2M0WXAyTHdMdEdXYk8zME1lclRrVUhwTkdYa0F3OGZlYjU0djlCMXhrOFpZQnJTV09FOTMteFF6Wg?oc=5",
+    "domain": "whio.com",
+    "outlet": "WHIO TV",
+    "tier": "local",
+    "published_at": "2026-12-05T03:19:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Mercer County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "133ce5baedbd",
@@ -165,6 +236,28 @@
     "base_score": 5.5
   },
   {
+    "id": "793cc7852bbe",
+    "title": "NYC health officials release 2026 Legionnaires' disease report",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQakFJTUtyTjZJWFpfWTZCR18yaXlZXzBJX2tTcWtLbTFyelJvVEVYLVRxQnltNVYwZllPLUUxQVhGcUZjZHROd2tmWnVWYmJJR2lhX1VjYkd6LWlCSkFXQTZJemYzLXE1Nk83dWNvUkFQTVoycHdqcHJMR2RNN0Y1dmtEeU53U01mejRSNEZzbTlWZU9zTUdldXk5VUI2em5waWc?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "published_at": "2026-12-05T01:44:00+00:00",
+    "pathogens": [
+      "Legionella"
+    ],
+    "location": "New York City",
+    "score": 5.25,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "ebcf068f870f",
     "title": "Iowa officials confirm first flu deaths of the season",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPczZ0eUFaTXFZQnVYQ0Y1TlZIRnRUX2FQWmJqYndGbGE5SkdLbU0wQ3g5U3NHYWFuWDhiWG5pa3Z4WGlxSEFPZ3pZN3JPcXpVQm9aRkpSWE9tRm5CdmNTaU1TcTRNQ1gycjJlVGhZUFZrNER0eTZUMmpPMWozQzBnREZ4SmdodmhqRV9TanI3dmU3OGdNS0FDa0dsdXphUTdteEtvZmU1aE1NMjJVQmJNYTZkYTZqX3FtNU9NTVJKbFhocy15TDJNdlpQMF9pT0loTXlFcUgwU3lwMVlNUW44?oc=5",
@@ -188,6 +281,29 @@
     "ref": "",
     "topic": "",
     "base_score": 10.0
+  },
+  {
+    "id": "5c43b1d9b732",
+    "title": "Lane County household monitored after bird flu outbreak in flock",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZnBrdFdTbk5vZERGRU1VaWNZMERMYjJGZnpmclc4OWNGVkNKbW12VGlXa0wyRHFnaGlkLVZLUnlxa0EwcmFZOEcwLTBQUE9pXzU5UU9weU9TaW5GdkdOUVdpMV9iYjNRV1BmOG9STFlldkgxSkV3Tjh3ZUJnT21qTDc0UGhVVERuVjV6WXYtM0JId1dsRWVsQlNiRE5DV215ZEUyMTVuQzQycFNfcWlzSzJLaFcyazU3VW1mclFmT3B0VFFjUU9EYVRFQUNxMjRPaXdxYTdzSzNid0tLakxr?oc=5",
+    "domain": "kezi.com",
+    "outlet": "KEZI",
+    "tier": "local",
+    "published_at": "2026-12-04T20:18:00+00:00",
+    "pathogens": [
+      "H5N1"
+    ],
+    "location": "Lane County",
+    "score": 5.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "79e635095255",
@@ -275,29 +391,6 @@
     "score_reasons": [
       "policy",
       "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "5c43b1d9b732",
-    "title": "Lane County household monitored after bird flu outbreak in flock",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZnBrdFdTbk5vZERGRU1VaWNZMERMYjJGZnpmclc4OWNGVkNKbW12VGlXa0wyRHFnaGlkLVZLUnlxa0EwcmFZOEcwLTBQUE9pXzU5UU9weU9TaW5GdkdOUVdpMV9iYjNRV1BmOG9STFlldkgxSkV3Tjh3ZUJnT21qTDc0UGhVVERuVjV6WXYtM0JId1dsRWVsQlNiRE5DV215ZEUyMTVuQzQycFNfcWlzSzJLaFcyazU3VW1mclFmT3B0VFFjUU9EYVRFQUNxMjRPaXdxYTdzSzNid0tLakxr?oc=5",
-    "domain": "kezi.com",
-    "outlet": "KEZI",
-    "tier": "local",
-    "published_at": "2026-12-04T20:18:00+00:00",
-    "pathogens": [
-      "H5N1"
-    ],
-    "location": "Lane County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
     ],
     "ref": "",
     "topic": "",
@@ -396,6 +489,27 @@
     "base_score": 5.5
   },
   {
+    "id": "acec7a6f357b",
+    "title": "US Supreme Court leaves Maine vaccine laws in place, denies religious exemption",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3pLNENzMUR2X2JGWnNrNHlYTlBwbWpyR3IyS19ldUl1b2xfMHBOR0tQZlJxTGNTQl9jblg3c3dGb2tYWVpBQ2hBaVlsdGhmWl9oQU0zUG9pcm1NV2JoblQ4b2R4VDFMX2QzZU5jSU91YlJRdTRMLVJjWm9MWE9scEZnMFQ?oc=5",
+    "domain": "beinsure.com",
+    "outlet": "Beinsure",
+    "tier": "local",
+    "published_at": "2026-12-04T14:26:15+00:00",
+    "pathogens": [],
+    "location": "Maine",
+    "score": 6.0,
+    "is_novel": false,
+    "related": 6,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
     "id": "dfa014c6a01f",
     "title": "Measles outbreak confirmed in Calhoun County",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOelVEdzZFamp2WGpKcV9uSW9xVGRlZ0hlaVRDWkMyVWZ3TVZRRXlHQW5lWVVEZnFhU1RJdE11WWtNZVdSWTNUd1F5VGQ2MzdJMnVLSk04YldnVU9sZjhWczZnME9KYm91RXJuOFp6a1FFSTBwVUJ6UFNndWpCNjlqbnJQLWx6blJ6akNfZ1NQVUJxZHNXbUNyQ0diTQ?oc=5",
@@ -440,27 +554,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
-  },
-  {
-    "id": "acec7a6f357b",
-    "title": "US Supreme Court leaves Maine vaccine laws in place, denies religious exemption",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3pLNENzMUR2X2JGWnNrNHlYTlBwbWpyR3IyS19ldUl1b2xfMHBOR0tQZlJxTGNTQl9jblg3c3dGb2tYWVpBQ2hBaVlsdGhmWl9oQU0zUG9pcm1NV2JoblQ4b2R4VDFMX2QzZU5jSU91YlJRdTRMLVJjWm9MWE9scEZnMFQ?oc=5",
-    "domain": "beinsure.com",
-    "outlet": "Beinsure",
-    "tier": "local",
-    "published_at": "2026-12-04T14:26:15+00:00",
-    "pathogens": [],
-    "location": "Maine",
-    "score": 5.75,
-    "is_novel": false,
-    "related": 5,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
   },
   {
     "id": "aaedeafb3f4a",
@@ -624,29 +717,6 @@
     "base_score": 4.5
   },
   {
-    "id": "84c34b80cec3",
-    "title": "Franklin County urges pet vaccinations after puppy dies and rabies cases rise",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGpWT091SFA2bWx2MEF5VmVYQ3JoQm9aM3hOTGZKSURITXdFYThOTFlhVU9VeFVoYjdOMDMyY1QzTTJPMkstSFdlTmd6Z3RXTjlDbU5hd2NBMzkzWWFDY3hZOHViX3B1VXVNREdoM0ZJTjdrTklSWEhhREVhQlVsVEdjZzJCUmlKb2RxRFNn?oc=5",
-    "domain": "mynbc5.com",
-    "outlet": "WPTZ",
-    "tier": "local",
-    "published_at": "2026-12-04T22:55:00+00:00",
-    "pathogens": [
-      "Rabies"
-    ],
-    "location": "Franklin County",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.0
-  },
-  {
     "id": "a29ce2c6d320",
     "title": "Second child dies of measles in New York, bringing nationwide death toll to 16",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVnRXeUQyckdjQzRNeU84Z21yVWFGU2JpZ2x0RHotVjU3WTBld01XMHJoemR3a0k1TFA5ZzREY2J5R3NoOW1XQlVQV2NXNjJNVUhycTFHZmZrcXBiU2Z1NnU3d3htNFZWbUxNU2pucGJYbkRsX3FzQlFfRkE0Z0d6RkxOVXpvMF9EMDN5RG9RTHdMMFdBdTRaT3N2c19CMkNT?oc=5",
@@ -693,28 +763,27 @@
     "base_score": 7.5
   },
   {
-    "id": "36d46a5c2f68",
-    "title": "Wisconsin reports first congenital measles death this year",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZFZ3MXI2MzRYc016YWM3OXA0bnVIZ0Vjd3pQems1bU4yZGtLeG9tcC1Rb3h6QkcwcUdyem5GOW1XcG5KMDUtUFZLaXg3UC15UjBQQmpJaVo5ZU5CbVAtcWVNbHpkZEZHZGJWS05aSWQzalFBWXRkTWtmTWFsdGFvNmVYWdIBiAFBVV95cUxPdFlIU0tBdmxXV0lteG1wa1Z5R2UwblN6LUJNelBHdFg2SHJ0Z3lBdFhPazF2N1A1VFk4a25uS0p2cjhOdkQyUnNWWkNCRVdqNVFTVVc3OHRDbGlxa1JpNDdzSGxHTC1oYVhHbkFXMnkyRUVlbVVfX1F1cUFOWmVHQ3pNNWM0d1lQ?oc=5",
-    "domain": "thehill.com",
-    "outlet": "The Hill",
-    "tier": "national",
-    "published_at": "2026-12-03T00:33:00+00:00",
+    "id": "84c34b80cec3",
+    "title": "Franklin County urges pet vaccinations after puppy dies and rabies cases rise",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGpWT091SFA2bWx2MEF5VmVYQ3JoQm9aM3hOTGZKSURITXdFYThOTFlhVU9VeFVoYjdOMDMyY1QzTTJPMkstSFdlTmd6Z3RXTjlDbU5hd2NBMzkzWWFDY3hZOHViX3B1VXVNREdoM0ZJTjdrTklSWEhhREVhQlVsVEdjZzJCUmlKb2RxRFNn?oc=5",
+    "domain": "mynbc5.com",
+    "outlet": "WPTZ",
+    "tier": "local",
+    "published_at": "2026-12-04T22:55:00+00:00",
     "pathogens": [
-      "Measles"
+      "Rabies"
     ],
-    "location": "Wisconsin",
-    "score": 12.0,
-    "is_novel": true,
-    "related": 83,
+    "location": "Franklin County",
+    "score": 5.0,
+    "is_novel": false,
+    "related": 0,
     "score_reasons": [
       "mortality",
-      "us",
-      "novel"
+      "us"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 9.0
+    "topic": "policy",
+    "base_score": 5.0
   },
   {
     "id": "423ebdd7c920",
@@ -762,6 +831,30 @@
     "base_score": 4.5
   },
   {
+    "id": "36d46a5c2f68",
+    "title": "Wisconsin reports first congenital measles death this year",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZFZ3MXI2MzRYc016YWM3OXA0bnVIZ0Vjd3pQems1bU4yZGtLeG9tcC1Rb3h6QkcwcUdyem5GOW1XcG5KMDUtUFZLaXg3UC15UjBQQmpJaVo5ZU5CbVAtcWVNbHpkZEZHZGJWS05aSWQzalFBWXRkTWtmTWFsdGFvNmVYWdIBiAFBVV95cUxPdFlIU0tBdmxXV0lteG1wa1Z5R2UwblN6LUJNelBHdFg2SHJ0Z3lBdFhPazF2N1A1VFk4a25uS0p2cjhOdkQyUnNWWkNCRVdqNVFTVVc3OHRDbGlxa1JpNDdzSGxHTC1oYVhHbkFXMnkyRUVlbVVfX1F1cUFOWmVHQ3pNNWM0d1lQ?oc=5",
+    "domain": "thehill.com",
+    "outlet": "The Hill",
+    "tier": "national",
+    "published_at": "2026-12-03T00:33:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Wisconsin",
+    "score": 12.0,
+    "is_novel": true,
+    "related": 85,
+    "score_reasons": [
+      "mortality",
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 9.0
+  },
+  {
     "id": "fe3b2e8d7b87",
     "title": "Trump’s CDC director blames lawsuit for faulty tool to look up vaccines in the US",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qNURpcXNFMmdOU010ZC1XV0pQLVVCMERvek5uN0drY2h5R0p2d2xKNTNqQ0VTWm5MRDlvR016V0Fmc09jaEV3TFd6dklkNHNFbmlQaTBvM3VrUXZzREEwQVU2c1dNekd3VnI4RjBCbFhGek0?oc=5",
@@ -806,28 +899,6 @@
     "base_score": 4.5
   },
   {
-    "id": "6de3af6f9b4e",
-    "title": "9 NYC buildings ID’d as sources of deadly Legionnaires’ outbreak, including the Guggenheim",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV0VHSDFJM05xZjAxaGIxUmdSWmlZSFNGTTN0REV6YjJwa0NXSmRYbjlLM0E0QVNoS1hDZEVtZ2hXTjY4emwzc0VtZjc0MnRBSTQ5VTBvdUlKTVpSRWF1bFlnLWEwcHJKR09tcXJyZXBiTmpHM3pnRUJsbi13MDNmOFVPWmdTQmM2NGoyTk5SUlhCZmIxbFgyMVkxcTN3QQ?oc=5",
-    "domain": "nypost.com",
-    "outlet": "New York Post",
-    "tier": "local",
-    "published_at": "2026-12-04T21:56:00+00:00",
-    "pathogens": [
-      "Legionella"
-    ],
-    "location": "New York City",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
     "id": "74caf1c64375",
     "title": "Supreme Court turns down Maine eighth grader’s vaccine exemption bid",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaTEyclBrSkVMVXJNMWdPc1h4UjZOTzRmX3hhWU11bTlaTVdBWUt3NXRkMnJvYzZ5LXZVOHQ1bzFQY0NMdXA0QjgtNVRJWUE5T290VlhoUEw3NXlRTnFBd0FNU0czdUZIcGxsU1lmTlhYcGZYbUpqS0h5SkVfc0U3aUl3MkVPT2dGbXdEYWdZUjc4R09uaGFwek5HRHFpTFR6dkE?oc=5",
@@ -849,27 +920,28 @@
     "base_score": 4.5
   },
   {
-    "id": "1508e84b0a98",
-    "title": "What parents need to know as US loses measles elimination status",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaXFzTGVaQlFTZGRSa1V0WDdTbWRrWlo0RkY0WWg4cF9HRlFOMDJScmtPMlFHNTBVSVJHeE4yTFdXWWN4ZUF2TmlabUtxYTVJYVRIdTZpVUhRaG1SS2tuNUZXVUVFOGM3ZXNGbHBWb2cwZzdHUXppSlZ3dWplVUhVZkRYMDhTdlVMa3dxbDkyX1_SAZYBQVVfeXFMTjNJckRESmRsWEFCYXVMb3RqamxPeHkyVHhuSjVWVVVhVXB4SEVFN3BGNGllQjU1QWhOSWc4cWd1YTUyV0VFN2dZcExjNlloaXlhRXhfak16d1g5ck1LUzhjTlpOZy14a2w1Xy1pWlhSM3FxNHVRMnZUbGZYdHZReHV4VzNXRFlicW5RVl9GdjlCZFZhRWdn?oc=5",
-    "domain": "abcnews.com",
-    "outlet": "ABC News - Breaking News, Latest News and Videos",
-    "tier": "national",
-    "published_at": "2026-12-04T13:35:43+00:00",
+    "id": "3cab2c1336c7",
+    "title": "Washington Reports First US Bird Flu Death",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80dHhaMXJoVHRNT2h6TEtxSElxc0tqMEYyVGhzMlBLeVZGV1BtSEhLZklxZmdLOFZiVU0tc1I2QnNqUzlCVWFzcVV1NThoV2hlbVVrYXozcW1CQzhOYk80TGJweVBuVHdESkp2OFNSc0ZiZEpRSWsyLQ?oc=5",
+    "domain": "cmmonline.com",
+    "outlet": "Cleaning & Maintenance Management",
+    "tier": "local",
+    "published_at": "2026-12-03T14:58:46+00:00",
     "pathogens": [
-      "Measles"
+      "H5N1"
     ],
-    "location": "",
-    "score": 5.5,
+    "location": "Washington",
+    "score": 7.25,
     "is_novel": false,
-    "related": 0,
+    "related": 1,
     "score_reasons": [
-      "policy",
-      "us"
+      "mortality",
+      "us",
+      "death_update"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 5.5
+    "base_score": 7.0
   },
   {
     "id": "c41b1e7f80a1",
@@ -895,51 +967,27 @@
     "base_score": 5.5
   },
   {
-    "id": "3cab2c1336c7",
-    "title": "Washington Reports First US Bird Flu Death",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80dHhaMXJoVHRNT2h6TEtxSElxc0tqMEYyVGhzMlBLeVZGV1BtSEhLZklxZmdLOFZiVU0tc1I2QnNqUzlCVWFzcVV1NThoV2hlbVVrYXozcW1CQzhOYk80TGJweVBuVHdESkp2OFNSc0ZiZEpRSWsyLQ?oc=5",
-    "domain": "cmmonline.com",
-    "outlet": "Cleaning & Maintenance Management",
-    "tier": "local",
-    "published_at": "2026-12-03T14:58:46+00:00",
-    "pathogens": [
-      "H5N1"
-    ],
-    "location": "Washington",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us",
-      "death_update"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.0
-  },
-  {
-    "id": "a7d21b6f7283",
-    "title": "Do Indiana's 330 measles cases surprise you? Doctors saw it coming",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQOG02dXllQjh2Uks3ZHN1Y0REc3Ixa0NyU2l5SkNIVGYxVVhURE45N0FqNkxsM2hNcXZRdEVwXzlVLVhYM1F5ZHplRW9ZS0d4eS1lNFk3SnhRMDRjb0FiaEkySzV4SzctV1J6WGdPUlRrdnZEZldraExCek1PNktoRWluVzZ2a2NIS1NaYWxLc3RhX1FlUTVtbDU1VWloUm1BZWpwbm1pclBsdHdyRFB0dnpVbUV0ejNFRElJS0xiV1lMT0N6Uk5JVzE3bWFCemV0SjNERFl1WDdrTDA4bHFJWVBYSWY0MVhEekJlSGVpeU4?oc=5",
-    "domain": "indystar.com",
-    "outlet": "IndyStar",
-    "tier": "local",
-    "published_at": "2026-12-04T15:58:00+00:00",
+    "id": "1508e84b0a98",
+    "title": "What parents need to know as US loses measles elimination status",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaXFzTGVaQlFTZGRSa1V0WDdTbWRrWlo0RkY0WWg4cF9HRlFOMDJScmtPMlFHNTBVSVJHeE4yTFdXWWN4ZUF2TmlabUtxYTVJYVRIdTZpVUhRaG1SS2tuNUZXVUVFOGM3ZXNGbHBWb2cwZzdHUXppSlZ3dWplVUhVZkRYMDhTdlVMa3dxbDkyX1_SAZYBQVVfeXFMTjNJckRESmRsWEFCYXVMb3RqamxPeHkyVHhuSjVWVVVhVXB4SEVFN3BGNGllQjU1QWhOSWc4cWd1YTUyV0VFN2dZcExjNlloaXlhRXhfak16d1g5ck1LUzhjTlpOZy14a2w1Xy1pWlhSM3FxNHVRMnZUbGZYdHZReHV4VzNXRFlicW5RVl9GdjlCZFZhRWdn?oc=5",
+    "domain": "abcnews.com",
+    "outlet": "ABC News - Breaking News, Latest News and Videos",
+    "tier": "national",
+    "published_at": "2026-12-04T13:35:43+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "Indiana",
-    "score": 4.25,
+    "location": "",
+    "score": 5.5,
     "is_novel": false,
-    "related": 1,
+    "related": 0,
     "score_reasons": [
-      "us",
-      "milestone"
+      "policy",
+      "us"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 4.0
+    "base_score": 5.5
   },
   {
     "id": "f9180ad9384d",
@@ -1012,28 +1060,26 @@
     "base_score": 4.0
   },
   {
-    "id": "d2b64d21fed0",
-    "title": "CDC data shows flu cases high or very high in 28 states; bird flu case reported in Oregon",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcjctSVA3UUI4ZlZBTnVHeXk5VG9CZlo5UE5yMHpkYkRRV3I3WEhQQmFlUnBJU1g3SkxzYUJ6Q1o0bHJzdXl0NDR1bzB2aTdBc3l6QURmQ1hxWDRCQU1VdXJyNUM3ZHc4RGlGUHRlRmM0RXpxS3BaZmh6bDVhU3VrZzhZVzhFVm01Zl9fTDVaNEUxUzZtdFY2VTZGbVhJV0ZmeUlSdzNEem5lTHFvQlJncG9KempCY0RySURTRUlXMWNRdk9qZHc?oc=5",
-    "domain": "aha.org",
-    "outlet": "American Hospital Association",
+    "id": "0b411287c92c",
+    "title": "State health officials report first Measles death from ongoing outbreak",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT01jeDY3UWN3RXFhNHBHaWpoNGZKMFBLaV9PMDBHTVl2dzFzNzBKbzVNSGpCeHZGNmdHVVRVZy1ROUo0VmM2SnNUQVVsczIwMXNXbXprVjJTRUFZRzdzN2xDZjhzc2Q4eDh5WkdiaVFzUUlQMEdtNWxQZzQxWS1BTEFDT285b3VwQkFXN2k5eUVhdFdFb2o5NENTZEJ5OWJUWmpUZ2VKUVBKUktZRUJiNw?oc=5",
+    "domain": "therepublic.com",
+    "outlet": "The Republic News",
     "tier": "local",
-    "published_at": "2026-12-04T21:14:09+00:00",
+    "published_at": "2026-12-05T00:29:08+00:00",
     "pathogens": [
-      "H5N1",
-      "Influenza"
+      "Measles"
     ],
-    "location": "Oregon",
-    "score": 4.5,
+    "location": "",
+    "score": 3.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "policy",
-      "us"
+      "mortality"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 4.5
+    "base_score": 3.5
   },
   {
     "id": "50e73ae71ef2",
@@ -1059,6 +1105,28 @@
     "base_score": 4.5
   },
   {
+    "id": "00c59096983b",
+    "title": "Second unvaccinated child dies amid New York measles outbreak",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRjRsR3Y0TlNwZ1oxZXp1Mi1tdjI0N3FrQlJpcnktNTNENHNnOFVDLWkwUkpoYUpZQTRfUVk0azlFTi02S3J2VEYwLWZOOElQbVB1X095aGt4T3ZoeFZGdW1oX1M1VnZBNlQwX09JbGxGM0NJZi0yS3Z1eEQ1WVZmZ1g0Z3F1empfUlZF0gGQAUFVX3lxTE14dDJaZmVNUHRnMUpwUHR1T2JyZWItNFVFZm81RjRDSGhXUmtBdTZDd2hpRjAzeklLNUx5VDRDek0zWkZSenVpUG5yODVZUmdVd1lEcjJMenhaaTY2WE40NWM3bkNET0czd1RjYnhqSmR3TWxDSk01OTcwdTIySV8xRnFfQ2FlbXdFeXhwTGhoSA?oc=5",
+    "domain": "upi.com",
+    "outlet": "upi",
+    "tier": "local",
+    "published_at": "2026-12-05T00:09:48+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
     "id": "52b45f796c01",
     "title": "Measles outbreak in Orleans County grows to 15 cases",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWHotTFN1RnRuTWNodk5FT1dPLUZUM1c4OXlKZ09aSGFKYW1ZM001VkJuaEQybnhpX0NXaHpXcVdxS2w1SDd5MEVER3FfalBuSnh0REtPcDF1azVhTlpEMEx2NGRPQWw2ektTUGZtV0NCazQxYjY5ODdPb3ZWQWdJMFZfRVh6dw?oc=5",
@@ -1080,6 +1148,28 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "df172b914c44",
+    "title": "Flu cases surge across the U.S., fueled by holiday gatherings and shopping",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUGp4N1Z3OTYxQi1wVHppWkV6NUxSd2xBeE00YThfbGx4VzNHSW5fQnNPejhWek1JTVNYVWItLTUtN0hHWW1EbHZ1aElpZXRGc1kzLXYxS0x0Mk40ZFZmeWc4WTRiYzducFA0TDV3LU8wMm1yTjF2NU5rbnhTT3ppUDJCTEVVRnJ0c3FIcjJMNkhWc2NBRzVzVm4xS19MYjBVU0xKQWNiMWplRm82?oc=5",
+    "domain": "pbs.org",
+    "outlet": "PBS",
+    "tier": "national",
+    "published_at": "2026-12-04T23:45:17+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
   },
   {
     "id": "3d983aa80047",
@@ -1105,6 +1195,30 @@
     "base_score": 5.5
   },
   {
+    "id": "d2b64d21fed0",
+    "title": "CDC data shows flu cases high or very high in 28 states; bird flu case reported in Oregon",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcjctSVA3UUI4ZlZBTnVHeXk5VG9CZlo5UE5yMHpkYkRRV3I3WEhQQmFlUnBJU1g3SkxzYUJ6Q1o0bHJzdXl0NDR1bzB2aTdBc3l6QURmQ1hxWDRCQU1VdXJyNUM3ZHc4RGlGUHRlRmM0RXpxS3BaZmh6bDVhU3VrZzhZVzhFVm01Zl9fTDVaNEUxUzZtdFY2VTZGbVhJV0ZmeUlSdzNEem5lTHFvQlJncG9KempCY0RySURTRUlXMWNRdk9qZHc?oc=5",
+    "domain": "aha.org",
+    "outlet": "American Hospital Association",
+    "tier": "local",
+    "published_at": "2026-12-04T21:14:09+00:00",
+    "pathogens": [
+      "H5N1",
+      "Influenza"
+    ],
+    "location": "Oregon",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
+  },
+  {
     "id": "876ecd974bad",
     "title": "Health department announces DeKalb County measles death; first of current outbreak",
     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUHdrNFdNd0NWdjhtSmpNZVpYQzZ5RF8zNFFTY2RtbU45S2NKU05WTERvVFd1dHhDVFVCeGk4SkFtdTZsaThjZUxQMFctM3BPckpzT0ZDLXBKVUszQS1fMmZsVDJzSkVFTmh5dG5NZHU1bTBoa2w2U0k1NXFIbTNmSVBaVFYxdnFaOV9pZTlRTy1ReDBZM2dIcll5dkctek53ZEVQVFBrbjhYcDZWeHRucHB3UVhqbGstTG5oOVl4QjBFOWNlS2R5Zjd2bmZDSHZYN0JSaEZhYXpkV2VwQWpwbURHdG0wSHRnOGRBLS1HRkRjZ3JScm9DVjlqQVJIZTk1aDg5Qw?oc=5",
@@ -1125,52 +1239,6 @@
     "ref": "",
     "topic": "",
     "base_score": 3.5
-  },
-  {
-    "id": "cce22dd3c9fa",
-    "title": "Marathon County measles cases on rise as outbreak continues to spread",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNm1YV3RRX3BscURTeE5aUnZMRFZZUEZoSmFULVFQUVdKd0pOWUN0aGs5REw4SXI5MndLTmt0Q0tCZmlFeDVUSVdxVHV0MFlNMXpzcG1iUmhQeUlvdjBVYjQ5V2FnTXNJUlhkRVRXZm8zckxNQ0RYcUtFX0kxa2I2cnpRamJTU05OT29kOXJoc05KMXBOOXJzOEhtc1Q1ak9IcTdUN2xrQnJ4aDQzZmpCamRlamVtZ3QtdThyVFYwZGZaZVI0THk5bEljdG1sTlNPQjRVLVdBdDM1RGVBdGJ3NlAxTVg1dw?oc=5",
-    "domain": "wjfw.com",
-    "outlet": "wjfw.com",
-    "tier": "local",
-    "published_at": "2026-12-03T23:12:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Marathon County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "7a25de50bc96",
-    "title": "Health officials confirm 2 measles cases in Crow Wing County",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMnY2OHZXajY5QjR3OTNJaFJmekpaNVZpWWNtVF9TdlRUQldEbFVsd3BGOC1IMmhMQThqcWNtVjNuYVpodVpRaUtqVzVrLWJYbGdFUjNLb3E1Z2pfb2w5TVNzaHFoRHRCX25vQk1FTXBYdUxkVU85ZFVhanJPMmRfdHJ4NTBHRWhuMlJXU01CZHJuazR0VGg3ckFLT1V5NmdGMTVqUmcxTQ?oc=5",
-    "domain": "brainerddispatch.com",
-    "outlet": "Brainerd Dispatch",
-    "tier": "local",
-    "published_at": "2026-12-03T20:50:34+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Crow Wing County",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
   },
   {
     "id": "87be83ae93b2",
@@ -1194,52 +1262,6 @@
     "base_score": 4.5
   },
   {
-    "id": "89ecd42a3d60",
-    "title": "CDC measles death count doubles to 12, but states report 15 deaths as holiday travel approaches",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcklQeTRZcW8wem9vN2FqSVRoUmNfajZlbDV0aElFeUNLTlpzc0NFUXZZNGZfOFhjMHZ5SkFYZmV4eTlFVUlyaEptOUJCTGhqSERUOXZiZldRNzhFMXIzb1hmazQxQzBFVEdZTVNtSlFUNnZ5WDUzT2NzbmVIUmxva29jSFhEUVhhQ0VWTUhWZ2I4dw?oc=5",
-    "domain": "medicaldaily.com",
-    "outlet": "Medical Daily",
-    "tier": "local",
-    "published_at": "2026-12-03T22:57:02+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "e0ba72aa4152",
-    "title": "CDC Measles Death Count Jumps From Six to 12 Since Late November, Still Three Short of State Tallies",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZXRBRjJ3dV83UUFudi05eTVEaVE5eTBjenRWX2lEZUNwbGc0cUJVN0hEUjBhUzI0OC02Z3JkSlNKcjJiZ3lBMWxJNFBNZjNiTGtRNDNIMXcyRWhSOFZ1dzl5bkhaR1NJd01nYnlGckdOTENmLVdyUGNvcEVqa1gxNFRGRTZHbm1rUXAyVE1sRmY0dmdqUTh4YWdVX05zckJOX2poWHRxaU1CUmttRlh5NUpINDRIdUdQbjFybjd5TGtlWFk?oc=5",
-    "domain": "inkl.com",
-    "outlet": "inkl",
-    "tier": "local",
-    "published_at": "2026-12-03T22:57:02+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "74c221e8dd2a",
     "title": "GeoVax raises $5.92M to fund Phase 3 mpox vaccine trial",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON1dhVktKREJaclBoM0g2NnFqTFRfa3ByektzWG93VmF6LUpMS04wZG5sdXpmVkdJa19xRXc2VXZVODJ6b1BRZXN3eC1mY1dETFBhREtjTjBqZGhuWk1VY2tuOTBzbk1jWk50cWxaNWpabHljczQ4MjgwWENFdnRnLWhyMnRDNmlRS09ZTmdVaXRyQQ?oc=5",
@@ -1260,28 +1282,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
-  },
-  {
-    "id": "18cf7855a996",
-    "title": "WHO Warns of Meningitis Outbreak in Gaza Amid Lack of Laboratory Equipment",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14VDZ4ZmdpeXRFMWFZUW9TanRZMUtUTU42MnhIWDhXaTRGa1FITzNKamhqZVZmMmctb2g2amRPZVk5a2MyMVNuRWxiQlJ3eGs?oc=5",
-    "domain": "saba.ye",
-    "outlet": "وكالة سبأ",
-    "tier": "local",
-    "published_at": "2026-12-04T18:43:25+00:00",
-    "pathogens": [
-      "Meningitis"
-    ],
-    "location": "Gaza",
-    "score": 3.75,
-    "is_novel": false,
-    "related": 3,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.0
   },
   {
     "id": "a010bb0383b5",
