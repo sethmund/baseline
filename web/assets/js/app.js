@@ -78,6 +78,7 @@
   // ---- state ------------------------------------------------------------------
   let summary = null;
   let areaCache = {};
+  let diseaseNews = {};   // id -> recent matching headlines, written by the build (data/disease_news.json)
 
   function areaFromUrl(areas) {
     const code = new URLSearchParams(window.location.search).get("area");
@@ -285,6 +286,54 @@
     return axis;
   }
 
+  // ---- In focus card parts ---------------------------------------------------
+  // The newest US headline matched to a disease, from the given state when there is one. Its link sits above the
+  // card's stretched link so it stays clickable. Cards here are about US numbers, so stories from abroad are skipped.
+  function latestNews(id, place) {
+    const items = (diseaseNews[id] || []).filter((x) => x.us);
+    const it = (place && items.find((x) => x.location === place)) || items[0];
+    if (!it) return null;
+    return el("div", { class: "tile-news" },
+      el("span", { class: "tile-news-k", text: "Latest" }),
+      external(it.url, { class: "tile-news-a", text: it.title }),
+      el("span", { class: "tile-news-src", text: [it.outlet, fmtDate(it.date)].filter(Boolean).join(" · ") }));
+  }
+
+  // Labeled bars: [{name, value, note, hot}], scaled to the largest value. SVG widths, since the page's CSP
+  // allows no inline styles.
+  function barRows(rows) {
+    const max = Math.max(1, ...rows.map((r) => r.value || 0));
+    return el("div", { class: "tile-rows" }, ...rows.map((r) => {
+      const bar = svg("svg", { viewBox: "0 0 100 8", preserveAspectRatio: "none", "aria-hidden": "true", focusable: "false" });
+      bar.appendChild(svg("rect", { x: 0, y: 0, width: Math.max(0.8, ((r.value || 0) / max) * 100).toFixed(1), height: 8,
+        fill: r.hot ? cssVar("--hot", "#f2804f") : cssVar("--on-dark-3", "#8c897f") }));
+      return el("div", { class: "tile-row" },
+        el("span", { class: "tile-row-n", text: r.name }),
+        el("span", { class: "tile-row-bar" }, bar),
+        el("span", { class: "tile-row-v", text: fmtNum(r.value) }),
+        el("span", { class: "tile-row-note" }, r.note || "", r.noteMore ? el("span", { class: "tile-row-more", text: r.noteMore }) : null));
+    }));
+  }
+
+  // A baseline panel in miniature for the dark In focus block.
+  function darkSeason(season, status) {
+    const all = [].concat(season.band_hi, season.this_year).filter((v) => v !== null);
+    const max = Math.max(1, ...all) * 1.08;
+    const n = season.band_hi.length;
+    const x = (i) => (i / Math.max(n - 1, 1)) * 260;
+    const y = (v) => 54 - (v / max) * 50;
+    const chart = svg("svg", { class: "tile-season", viewBox: "0 0 260 56", preserveAspectRatio: "none", "aria-hidden": "true", focusable: "false" });
+    chart.appendChild(svg("path", { d: band(season.band_lo, season.band_hi, x, y), fill: cssVar("--dark-band", "#34342f") }));
+    chart.appendChild(svg("path", { d: line(season.median, x, y), fill: "none", stroke: cssVar("--on-dark-3", "#8c897f"),
+      "stroke-width": 1.2, "stroke-dasharray": "3 3", "vector-effect": "non-scaling-stroke" }));
+    chart.appendChild(svg("path", { d: line(season.this_year, x, y), fill: "none",
+      stroke: status === "above" ? cssVar("--hot", "#f2804f") : cssVar("--on-dark", "#f1f0ea"),
+      "stroke-width": 2.2, "vector-effect": "non-scaling-stroke" }));
+    return chart;
+  }
+
+  const more = () => el("span", { class: "tile-more", text: "Details →" });
+
   // Baseline diseases kept in In focus whatever their status, with the states running above their own baseline.
   const PINNED = ["hepatitis_b_acute"];
   function pinnedTile(id) {
@@ -297,16 +346,20 @@
       .map((a) => ({ name: a.name, r: (summary.results[a.id] || {})[id] }))
       .filter((x) => x.r && x.r.status === "above" && x.r.current >= 5)
       .sort((a, b) => b.r.current - a.r.current);
-    const where = states.length
-      ? "Above baseline: " + states.map((x) => x.name + " " + fmtNum(x.r.current) + " (" + ratioText(x.r.ratio) + ")").join(" · ")
-      : "No single state stands out";
+    const season = areaCache.US && areaCache.US.season[id];
     return el("article", { class: "tile tile-off tile-surge",
         "aria-label": d.name + ": " + fmtNum(us.current) + " cases in the last 4 weeks, " + ratioText(us.ratio) + " baseline" },
       el("a", { class: "tile-name", href: diseaseHref(d.id), text: d.name }),
       el("span", { class: "tile-num", text: fmtNum(us.current) }),
       el("span", { class: "tile-ratio" + (above ? "" : " calm"), text: ratioText(us.ratio) + " baseline" }),
       el("span", { class: "tile-vs", text: "in the last 4 weeks · " + fmtNum(Math.round(us.mean)) + " usual for this time of year" }),
-      el("span", { class: "tile-where", text: where }));
+      season ? darkSeason(season, us.status) : null,
+      states.length
+        ? el("div", { class: "tile-sub" }, el("span", { class: "tile-news-k", text: "Above baseline" }),
+            barRows(states.slice(0, 4).map((x) => ({ name: x.name, value: x.r.current, note: ratioText(x.r.ratio), hot: true }))))
+        : el("span", { class: "tile-where", text: "No single state stands out" }),
+      latestNews(d.id),
+      more());
   }
 
   // Watchlist diseases. The In focus cards get diseases running far above last year nationally and states
@@ -333,15 +386,33 @@
         weekly ? el("span", { class: "tile-vs", text: fmtNum(w.last4) + " in the last 4 weeks" }) : null,
         weekly ? weeklyBars(w.weekly, big ? cssVar("--hot", "#f2804f") : cssVar("--on-dark-2", "#c9c7be"), big ? 64 : 36) : null,
         weekly && big ? weekAxis(w.weekly.length) : null,
-        where ? el("span", { class: "tile-where", text: where + (more > 0 ? " · +" + more + " more" : "") }) : null);
+        big ? leadStates(w) : where ? el("span", { class: "tile-where", text: where + (more > 0 ? " · +" + more + " more" : "") }) : null,
+        big ? latestNews(w.id) : null,
+        big ? el("span", { class: "tile-more", text: "Details →" }) : null);
+    };
+    // The lead card's states: this year's top states, with how far each is above its own last year.
+    const leadStates = (w) => {
+      const surge = Object.fromEntries((w.state_surges || []).map((s) => [s.id, s]));
+      const top = w.states.slice(0, 5);
+      const rest = w.n_states - top.length;
+      return el("div", { class: "tile-sub" },
+        el("span", { class: "tile-news-k", text: "Most cases this year · × last year" }),
+        barRows(top.map((s) => ({ name: s.name, value: s.ytd, hot: !!surge[s.id],
+          note: surge[s.id] ? fmtNum(Math.round(surge[s.id].ratio)) + "×" : "", noteMore: surge[s.id] ? " last year" : "" }))),
+        rest > 0 ? el("span", { class: "tile-where", text: "+" + rest + " more states" }) : null);
     };
     const surgeTile = (w, st) => el("article", { class: "tile tile-off tile-surge",
         "aria-label": w.name + " in " + st.name + ": " + fmtNum(st.ytd) + " cases this year, " + since(st.prev_ytd) },
       el("a", { class: "tile-name", href: diseaseHref(w.id), text: w.name + " · " + st.name }),
       el("span", { class: "tile-num", text: fmtNum(st.ytd) }),
       el("span", { class: "tile-ratio", text: st.ratio ? st.ratio + "× last year" : "none by this week last year" }),
-      el("span", { class: "tile-vs", text: since(st.prev_ytd) }),
-      el("span", { class: "tile-where", text: "US total " + fmtNum(w.ytd) + " · " + since(w.prev_ytd) }));
+      el("span", { class: "tile-vs", text: "cases this year, against the same week last year" }),
+      barRows([{ name: String(summary.current.year), value: st.ytd, hot: true },
+               { name: String(prevYear), value: st.prev_ytd }]),
+      el("span", { class: "tile-where", text: "US total " + fmtNum(w.ytd) + " · " + since(w.prev_ytd) }),
+      w.late_weekly ? el("span", { class: "tile-where", text: "Reported weeks late; recent weeks will fill in" }) : null,
+      latestNews(w.id, st.name),
+      more());
 
     const off = list.filter((w) => w.ytd && w.off_chart);
     const surging = list.filter((w) => w.ytd && !w.off_chart && (w.state_surges || []).length);
@@ -454,8 +525,10 @@
 
   // ---- boot --------------------------------------------------------------------
   async function main() {
-    const [site, base, note, newsItems] = await Promise.all(
-      ["site.json", "baseline.json", "note.json", "news.json"].map(load));
+    const [site, base, note, newsItems, dnews, usArea] = await Promise.all(
+      ["site.json", "baseline.json", "note.json", "news.json", "disease_news.json", "areas/US.json"].map(load));
+    diseaseNews = dnews || {};
+    if (usArea) areaCache.US = usArea;
     renderSite(site);
     renderNote(note);
     if (base) summary = base;   // news uses the area names to tell US from abroad
