@@ -12,7 +12,7 @@ import urllib.parse
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
-from . import og_image
+from . import disease_pages, og_image
 from .common import CONFIG, CONTENT, PROCESSED, SITE, WEB, is_safe_url, load_json, now_utc, write_json
 
 log = logging.getLogger(__name__)
@@ -133,7 +133,7 @@ def footer(cfg: dict) -> str:
     links, email = pub["links"], pub["email"]
     esc = html.escape
     ext = lambda url, text: f'<a href="{esc(url)}" rel="noopener noreferrer" target="_blank">{esc(text)}</a>'
-    nav = ['<a href="/about.html">About</a>', '<a href="/archive.html">Archive</a>', '<a href="/methods.html">Methods</a>', '<a href="/privacy.html">Privacy</a>']
+    nav = ['<a href="/about.html">About</a>', '<a href="/disease/">Diseases</a>', '<a href="/archive.html">Archive</a>', '<a href="/methods.html">Methods</a>', '<a href="/privacy.html">Privacy</a>']
     if email:
         nav.append(f'<a href="mailto:{esc(email)}">Email</a>')
     names = {"bluesky": "Bluesky", "github": "GitHub"}
@@ -180,7 +180,7 @@ def week_body(snap: dict, note: dict | None, prev: str | None, nxt: str | None, 
         label, cls = STATUS_LABEL.get(r.get("status"), ("Can't compare", ""))
         cur_n = r.get("current")
         mean = r.get("mean")
-        trs.append(f'<tr><td>{esc(names.get(did, did))}</td>'
+        trs.append(f'<tr><td><a href="/disease/{esc(did)}/">{esc(names.get(did, did))}</a></td>'
                    f'<td class="num">{"–" if cur_n is None else f"{cur_n:,}"}</td>'
                    f'<td class="num hide-phone">{"–" if mean is None else f"{mean:,.0f}"}</td>'
                    f'<td class="num">{fmt_ratio(r.get("ratio"))}</td>'
@@ -271,6 +271,66 @@ def build_weeks(data_dir: Path, out: Path, values: dict[str, str]) -> list[str]:
     return slugs
 
 
+def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict, base: str) -> list[str]:
+    """disease/<id>/ for every baseline and watchlist disease, each with its own link-preview image, plus
+    disease/index.html."""
+    if not (data_dir / "baseline.json").exists():
+        return []
+    summary = with_current_flags(load_json(data_dir / "baseline.json"))
+    areas = {}
+    for f in sorted((data_dir / "areas").glob("*.json")):
+        if re.match(r"^[A-Z]{2,3}\.json$", f.name):
+            a = load_json(f)
+            areas[a["area"]] = a
+    if "US" not in areas:
+        return []
+    news = load_json(data_dir / "news.json") if (data_dir / "news.json").exists() else []
+    template = (WEB / "disease.html").read_text(encoding="utf-8")
+    cur = summary["current"]
+    us = areas["US"]
+    pages, entries = [], []
+    items = [(d, None) for d in summary["diseases"] if d["id"] in us["results"] and d["id"] in us["season"]]
+    items += [(None, w) for w in summary.get("watchlist", [])]
+    for d, w in items:
+        did, name = (d or w)["id"], (d or w)["name"]
+        if not SAFE_CODE.match(did):
+            continue
+        ref = disease_pages.load_reference(did)
+        name = ref["meta"].get("name") or name
+        r = us["results"].get(did) if d else None
+        if d:
+            body = disease_pages.baseline_body(dict(d, name=name), summary, areas, ref, news)
+            label, cls = disease_pages.STATUS.get(r.get("status"), ("Can't compare", ""))
+            line = f"{label} · {r['ratio']:.1f}×" if r.get("ratio") else label
+            card = og_image.disease_card_html(cfg["title"], cfg["base_url"], name, line, r.get("status", ""),
+                                              season=us["season"][did])
+        else:
+            body = disease_pages.watch_body(dict(w, name=name), summary, ref, news)
+            label, cls = f"{w.get('ytd', 0):,} this year", ""
+            line = f"{w.get('ytd', 0):,} US cases in {cur['year']} · {w.get('prev_ytd', 0):,} by now last year"
+            card = og_image.disease_card_html(cfg["title"], cfg["base_url"], name, line, "", weekly=w.get("weekly") or [])
+        folder = out / "disease" / did
+        folder.mkdir(parents=True, exist_ok=True)
+        og_rel = "assets/img/og-default.png"
+        png = og_image.screenshot(card, out / "og" / f"{did}.png", 1200, 630)
+        if png:
+            digest = hashlib.sha256(png.read_bytes()).hexdigest()[:8]
+            og_rel = f"og/{did}-{cur['year']}-w{cur['week']:02d}-{digest}.png"
+            png.rename(out / og_rel)
+        rel = f"disease/{did}/"
+        page = dict(values, PAGE_TITLE=html.escape(name), PAGE_URL=rel,
+                    PAGE_DESC=html.escape(disease_pages.description(name, r, w, cur)),
+                    OG_IMAGE=html.escape(f"{base}/{og_rel}"), PAGE_BODY=body)
+        (folder / "index.html").write_text(render(template, page), encoding="utf-8")
+        pages.append(rel)
+        entries.append((name, did, label, cls))
+    page = dict(values, PAGE_TITLE="Diseases", PAGE_URL="disease/",
+                PAGE_DESC=html.escape(f"Every disease {cfg['title']} tracks, with this week's US numbers, news and reference notes."),
+                PAGE_BODY=disease_pages.index_body(entries))
+    (out / "disease" / "index.html").write_text(render(template, page), encoding="utf-8")
+    return ["disease/", *pages]
+
+
 def build_csv(data_dir: Path, out: Path) -> None:
     """data/csv/<area>.csv: each disease's weekly series (3-week averages) and this week's status, long format."""
     import csv
@@ -295,7 +355,7 @@ def build_csv(data_dir: Path, out: Path) -> None:
 def asset_version() -> str:
     """Short hash of the CSS and JS, added to their URLs so browsers never mix old and new files."""
     h = hashlib.sha256()
-    for f in ("assets/css/site.css", "assets/js/app.js", "assets/js/forecasts.js", "assets/js/papers.js"):
+    for f in ("assets/css/site.css", "assets/js/app.js", "assets/js/forecasts.js", "assets/js/papers.js", "assets/js/disease.js"):
         h.update((WEB / f).read_bytes())
     return h.hexdigest()[:10]
 
@@ -392,11 +452,12 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
         (out / page).write_text(render(text, values), encoding="utf-8")
 
     week_pages = build_weeks(data_dir, out, values)
+    disease_urls = build_diseases(data_dir, out, values, cfg, base)
     build_csv(data_dir, out)
 
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
     today = dt.date.today().isoformat()
-    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "advanced.html", "reading.html", "methods.html", "about.html", "archive.html", *week_pages))
+    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "advanced.html", "reading.html", "methods.html", "about.html", "archive.html", *disease_urls, *week_pages))
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                      f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n',
                                      encoding="utf-8")

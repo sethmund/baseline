@@ -121,7 +121,12 @@
     return d.trim();
   }
 
-  function panel(disease, result, season) {
+  // Each card links to its disease page; CSS stretches the name's link over the whole card.
+  function diseaseHref(id, code) {
+    return "/disease/" + encodeURIComponent(id) + "/" + (code && code !== "US" ? "?area=" + encodeURIComponent(code) : "");
+  }
+
+  function panel(disease, result, season, code) {
     const st = STATUS[result.status] || STATUS.incomplete;
     const all = [].concat(season.band_hi, season.this_year).filter((v) => v !== null);
     const max = Math.max(1, ...all) * 1.08;
@@ -137,7 +142,8 @@
     const label = disease.name + ": " + ratioText(result.ratio) + " of baseline. " + st.text + ".";
     return el("article", { class: "panel", "aria-label": label },
       el("div", { class: "panel-top" },
-        el("span", { class: "panel-name", text: disease.name, title: disease.name }),
+        el("a", { class: "panel-name", href: diseaseHref(disease.id, code), title: disease.name },
+          el("span", { class: "panel-name-t", text: disease.name })),
         el("span", { class: "panel-ratio " + st.cls, text: ratioText(result.ratio) })),
       chart,
       el("div", { class: "panel-foot" },
@@ -182,7 +188,7 @@
       const pct = Math.round(Math.abs(r.ratio / r.prev_ratio - 1) * 100);
       const change = m.crossed && ok(r.status) ? "Now " + st.text.toLowerCase() : (up ? "Up " : "Down ") + pct + "%";
       box.appendChild(el("li", { class: "mover" },
-        el("span", { class: "mover-name", text: names[m.id] || m.id }),
+        el("a", { class: "mover-name", href: diseaseHref(m.id, code), text: names[m.id] || m.id }),
         el("span", { class: "mover-ratio" }, r.prev_ratio.toFixed(2) + "× → ",
           el("span", { class: st.cls, text: r.ratio.toFixed(2) + "×" }), up ? " ▲" : " ▼"),
         el("span", { class: "mover-change", text: change })));
@@ -209,7 +215,7 @@
     for (const sec of sections) {
       if (!sec.items.length) continue;
       const grid = el("div", { class: "panels" });
-      sec.items.forEach((d) => grid.appendChild(panel(d, data.results[d.id], data.season[d.id])));
+      sec.items.forEach((d) => grid.appendChild(panel(d, data.results[d.id], data.season[d.id], code)));
       box.appendChild(el("div", { class: "panel-group" },
         el("h3", { class: "panel-group-title", text: sec.name + " · " + sec.items.length }), grid));
     }
@@ -296,7 +302,7 @@
       : "No single state stands out";
     return el("article", { class: "tile tile-off tile-surge",
         "aria-label": d.name + ": " + fmtNum(us.current) + " cases in the last 4 weeks, " + ratioText(us.ratio) + " baseline" },
-      el("span", { class: "tile-name", text: d.name }),
+      el("a", { class: "tile-name", href: diseaseHref(d.id), text: d.name }),
       el("span", { class: "tile-num", text: fmtNum(us.current) }),
       el("span", { class: "tile-ratio" + (above ? "" : " calm"), text: ratioText(us.ratio) + " baseline" }),
       el("span", { class: "tile-vs", text: "in the last 4 weeks · " + fmtNum(Math.round(us.mean)) + " usual for this time of year" }),
@@ -320,7 +326,7 @@
       const weekly = !w.late_weekly;   // mosquito-borne counts arrive weeks late, so recent weeks would mislead
       return el("article", { class: "tile" + (big ? " tile-lead tile-off" : ""),
         "aria-label": w.name + ": " + fmtNum(w.ytd) + " cases this year, " + since(w.prev_ytd) },
-        el("span", { class: "tile-name", text: w.name }),
+        el("a", { class: "tile-name", href: diseaseHref(w.id), text: w.name }),
         el("span", { class: "tile-num", text: fmtNum(w.ytd) }),
         big && w.ratio ? el("span", { class: "tile-ratio", text: w.ratio + "× last year" }) : null,
         el("span", { class: "tile-vs", text: since(w.prev_ytd) }),
@@ -331,7 +337,7 @@
     };
     const surgeTile = (w, st) => el("article", { class: "tile tile-off tile-surge",
         "aria-label": w.name + " in " + st.name + ": " + fmtNum(st.ytd) + " cases this year, " + since(st.prev_ytd) },
-      el("span", { class: "tile-name", text: w.name + " · " + st.name }),
+      el("a", { class: "tile-name", href: diseaseHref(w.id), text: w.name + " · " + st.name }),
       el("span", { class: "tile-num", text: fmtNum(st.ytd) }),
       el("span", { class: "tile-ratio", text: st.ratio ? st.ratio + "× last year" : "none by this week last year" }),
       el("span", { class: "tile-vs", text: since(st.prev_ytd) }),
@@ -370,7 +376,7 @@
       el("th", { scope: "row", class: "wl-name" },
         w.high_consequence ? el("span", { class: "wl-mark", title: "High priority" },
           el("span", { class: "visually-hidden", text: "High priority: " })) : null,
-        w.name),
+        el("a", { class: "wl-link", href: diseaseHref(w.id), text: w.name })),
       el("td", { class: "num wl-ytd" + (up ? " wl-up" : "") }, fmtNum(w.ytd)),
       el("td", { class: "num wl-prev", "data-label": "last year" }, fmtNum(w.prev_ytd)),
       el("td", { class: "num wl-4w" + (weekly ? "" : " wl-na"), "data-label": "last 4 wks" }, weekly ? fmtNum(w.last4) : "–"),

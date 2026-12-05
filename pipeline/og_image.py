@@ -270,3 +270,58 @@ def render_matplotlib(summary: dict, title: str, path: Path) -> Path:
     fig.savefig(path, facecolor=PAPER)
     plt.close(fig)
     return path
+
+
+def disease_card_html(title: str, url: str, name: str, line: str, status: str, season: dict | None = None,
+                      weekly: list | None = None) -> str:
+    """Link preview for a disease page, in the same dark style as the brand card: wordmark, the disease, where it
+    stands, and its real chart (baseline band and this year's line, or weekly bars for watchlist diseases)."""
+    e = html.escape
+    host = url.split("//", 1)[-1].rstrip("/")
+    color = {"above": HOT, "below": "#7ea2f0"}.get(status, PAPER)
+    w, h = 1056, 300
+    if season:
+        vals = [v for v in season["band_hi"] + season["this_year"] if v is not None]
+        top = max(vals or [1]) * 1.06 or 1
+        n = len(season["band_hi"])
+        x = lambda i: i * w / max(n - 1, 1)
+        y = lambda v: h - v / top * h
+        def path(vs):
+            out, pen = [], False
+            for i, v in enumerate(vs):
+                if v is None:
+                    pen = False
+                    continue
+                out.append(("L" if pen else "M") + f"{x(i):.1f},{y(v):.1f}")
+                pen = True
+            return " ".join(out)
+        idx = [i for i in range(n) if season["band_lo"][i] is not None and season["band_hi"][i] is not None]
+        band = ("M" + " L".join(f"{x(i):.1f},{y(season['band_hi'][i]):.1f}" for i in idx) + " L"
+                + " L".join(f"{x(i):.1f},{y(season['band_lo'][i]):.1f}" for i in reversed(idx)) + " Z") if idx else ""
+        chart = (f'<svg width="{w}" height="{h}"><path d="{band}" fill="#262624"/>'
+                 f'<path d="{path(season["median"])}" fill="none" stroke="#77756e" stroke-width="2" stroke-dasharray="7 7"/>'
+                 f'<path d="{path(season["this_year"])}" fill="none" stroke="{color}" stroke-width="5" stroke-linejoin="round" '
+                 f'stroke-linecap="round"/></svg>')
+    else:
+        vals = weekly or []
+        top = max([v for v in vals if v] or [1])
+        bw = w / max(len(vals), 1)
+        chart = (f'<svg width="{w}" height="{h}">' + "".join(
+            f'<rect x="{i * bw + 2:.1f}" y="{h - v / top * h:.1f}" width="{bw - 4:.1f}" height="{v / top * h:.1f}" fill="{HOT}"/>'
+            for i, v in enumerate(vals) if v) + f'<line x1="0" x2="{w}" y1="{h}" y2="{h}" stroke="#3a3a38" stroke-width="2"/></svg>')
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>
+{_fonts_css()}* {{ margin: 0; padding: 0; box-sizing: border-box; }}
+html, body {{ width: 1200px; height: 630px; overflow: hidden; background: {INK}; color: {PAPER}; }}
+body {{ padding: 44px 72px; position: relative; }}
+.top {{ display: flex; justify-content: space-between; align-items: baseline; font-family: Mono, monospace; font-size: 22px; }}
+.brand {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 34px; letter-spacing: -0.02em; }}
+.url {{ color: {HOT}; }}
+.name {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 84px; letter-spacing: -0.025em; line-height: 1; margin-top: 30px;
+         white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
+.line {{ font-family: Mono, monospace; font-size: 28px; color: {color}; margin-top: 12px; }}
+.chart {{ position: absolute; left: 72px; bottom: 40px; }}
+</style></head><body>
+<div class="top"><span class="brand">{e(title)}</span><span class="url">{e(host)}</span></div>
+<div class="name">{e(name)}</div><div class="line">{e(line)}</div>
+<div class="chart">{chart}</div>
+</body></html>"""
