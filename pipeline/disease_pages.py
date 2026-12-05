@@ -65,6 +65,32 @@ def load_reference(did: str) -> dict:
     return parse_reference(f.read_text(encoding="utf-8")) if f.exists() else {"meta": {"news": []}, "sections": []}
 
 
+def map_url(meta: dict) -> str:
+    """The `map:` setting, if it is an https link."""
+    u = meta.get("map", "")
+    return u if re.fullmatch(r"""https://[A-Za-z0-9.-]+(/[^\s"'<>]*)?""", u) else ""
+
+
+def map_origins() -> list:
+    """Origins of every `map:` link, for the pages' frame-src."""
+    out = set()
+    for f in sorted(REF_DIR.glob("*.md")):
+        u = map_url(parse_reference(f.read_text(encoding="utf-8"))["meta"])
+        if u:
+            out.add("/".join(u.split("/")[:3]))
+    return sorted(out)
+
+
+def map_html(ref: dict, name: str) -> str:
+    u = map_url(ref["meta"])
+    if not u:
+        return ""
+    return (f'<section class="dz-map"><h2>Map</h2>'
+            f'<iframe src="{esc(u)}" title="{esc(name)} map" loading="lazy" referrerpolicy="no-referrer" '
+            f'sandbox="allow-scripts allow-same-origin allow-popups"></iframe>'
+            f'<p class="dz-sources"><a href="{esc(u)}" rel="noopener noreferrer" target="_blank">Open full map</a></p></section>')
+
+
 def reference_html(ref: dict) -> str:
     out = []
     for s in ref["sections"]:
@@ -259,6 +285,7 @@ def baseline_body(d: dict, summary: dict, areas: dict, ref: dict, news: list) ->
       <div class="dz-stats">{stat("Last 4 weeks", fmt(r.get("current")), sid="dz-last4")}{stat("Usual for these weeks", fmt(r.get("mean")), sid="dz-mean")}{stat("Ratio", ratio, cls, sid="dz-ratio")}</div>
     </div>
     {where_html(did, areas)}
+    {map_html(ref, d["name"])}
     {news_html(news_for(ref["meta"], d["name"], news))}
     {reference_html(ref)}"""
 
@@ -278,6 +305,7 @@ def watch_body(w: dict, summary: dict, ref: dict, news: list) -> str:
       {lag}
     </div>
     {f'<section class="dz-where"><h2>By state</h2><p>{states}{f" · +{more} more" if more > 0 else ""}</p></section>' if states else ""}
+    {map_html(ref, w["name"])}
     {news_html(news_for(ref["meta"], w["name"], news))}
     {reference_html(ref)}"""
 

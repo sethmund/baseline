@@ -42,3 +42,15 @@ def test_season_chart_skips_missing_weeks_and_scales():
     assert 'class="dz-line up"' in svg
     assert svg.count("Z") == 1          # one band polygon for the unbroken run before the gap
     assert ">5<" in svg                 # nice axis maximum above the peak of 4
+
+
+def test_map_setting_embeds_https_only():
+    ref = dp.parse_reference("map: https://sethmund.github.io/measles-map/\n\n## What it is\nx\n")
+    out = dp.map_html(ref, "Measles")
+    assert 'src="https://sethmund.github.io/measles-map/"' in out and "Open full map" in out
+    assert dp.map_html(dp.parse_reference("map: javascript:alert(1)\n\n## A\nx\n"), "X") == ""
+    assert dp.map_html(dp.parse_reference("map: http://example.com/\n\n## A\nx\n"), "X") == ""
+
+
+def test_map_origins_cover_measles():
+    assert "https://sethmund.github.io" in dp.map_origins()
