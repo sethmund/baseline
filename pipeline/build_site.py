@@ -359,9 +359,7 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
     write_json(out / "data" / "site.json", public_config(cfg))
 
     # brand images with the real fonts; the committed copies are only a fallback for builds without Chrome
-    summary_now = load_json(data_dir / "baseline.json") if (data_dir / "baseline.json").exists() else None
-    us_area = load_json(data_dir / "areas" / "US.json") if (data_dir / "areas" / "US.json").exists() else None
-    made = og_image.render_brand(out / "assets" / "img", cfg["title"], cfg["tagline"], cfg["base_url"], summary_now, us_area)
+    made = og_image.render_brand(out / "assets" / "img", cfg["title"], cfg["tagline"], cfg["base_url"])
     if not made:
         log.warning("no Chrome; keeping the committed brand images")
     og_rel = "assets/img/og-default.png"

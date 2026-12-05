@@ -10,6 +10,7 @@ from __future__ import annotations
 import datetime as dt
 import html
 import math
+import random
 import shutil
 import subprocess
 import tempfile
@@ -147,82 +148,70 @@ def _fonts_css() -> str:
             f'@font-face {{ font-family: Serif; src: url("{font("LibreCaslonText-Italic.woff2")}"); font-style: italic; }}\n')
 
 
-def panel_svg(season: dict, status: str, width: int, height: int) -> str:
-    """One baseline panel as on the site: the baseline band, its median, and this year's line."""
-    lo, hi, med, cur = season["band_lo"], season["band_hi"], season["median"], season["this_year"]
-    vals = [v for v in hi + cur if v is not None]
-    top = max(vals) * 1.05 or 1
-    n = len(hi)
-    x = lambda i: i * width / (n - 1)
-    y = lambda v: height - 2 - (height - 4) * v / top
-    pts = lambda vs: " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in enumerate(vs) if v is not None)
-    band = pts(hi) + " " + " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in reversed(list(enumerate(lo))) if v is not None)
-    color = ABOVE if status == "above" else BELOW if status == "below" else INK
-    return (f'<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}">'
-            f'<polygon points="{band}" fill="{BAND}"/>'
-            f'<polyline points="{pts(med)}" fill="none" stroke="{GREY}" stroke-width="1.5" stroke-dasharray="4 4"/>'
-            f'<polyline points="{pts(cur)}" fill="none" stroke="{color}" stroke-width="{max(3, width // 240)}" stroke-linejoin="round"/></svg>')
+def swoosh_series() -> tuple[list, list, list, list]:
+    """A made-up season for the brand images, drawn like a site panel: a winter-peaking baseline band with
+    week-to-week jitter, its median, and this year's line climbing out of the band in late fall. Seeded, so the
+    images are the same every build."""
+    rnd = random.Random(47)
+    n, now = 52, 46
+    season = [0.62 + 0.22 * math.cos((i - 4) / n * 2 * math.pi) for i in range(n)]
+    noise = lambda a: [rnd.gauss(0, a) for _ in range(n)]
+    smooth = lambda v: [sum(v[max(0, i - 1):i + 2]) / len(v[max(0, i - 1):i + 2]) for i in range(n)]
+    med = smooth([s + e for s, e in zip(season, noise(0.025))])
+    width = smooth([0.10 + abs(e) for e in noise(0.05)])
+    lo = [m - w * 0.9 for m, w in zip(med, width)]
+    hi = [m + w * 1.1 for m, w in zip(med, width)]
+    cur = [med[i] + rnd.gauss(0, 0.035) + (0 if i < 36 else 0.62 * ((i - 36) / (now - 36)) ** 1.7) for i in range(now + 1)]
+    return lo, hi, med, cur
 
 
-def share_html(summary: dict, us_area: dict, title: str, url: str) -> str:
-    """The shareable image: the wordmark and one baseline panel, the disease furthest above its baseline this week."""
-    e = html.escape
-    names = {d["id"]: d["name"] for d in summary["diseases"]}
-    res, season = us_area["results"], us_area["season"]
-    above = [k for k in res if k in season and res[k].get("ratio") and res[k]["status"] == "above"]
-    pool = above or [k for k in res if k in season and res[k].get("ratio")]
-    k = max(pool, key=lambda d: abs(math.log(res[d]["ratio"])))
-    r = res[k]
-    host = url.split("//", 1)[-1].rstrip("/")
-    cls = "up" if r["status"] == "above" else "down" if r["status"] == "below" else ""
-    return f"""<!doctype html><html><head><meta charset="utf-8"><style>
-{_fonts_css()}* {{ margin: 0; padding: 0; box-sizing: border-box; }}
-html, body {{ width: 1600px; height: 900px; overflow: hidden; background: {PAPER}; color: {INK}; }}
-body {{ padding: 60px 72px; font-family: Mono, monospace; }}
-header {{ display: flex; justify-content: space-between; align-items: baseline; border-bottom: 4px solid {INK}; padding-bottom: 18px; }}
-.mark {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 120px; letter-spacing: -0.02em; line-height: 1; }}
-.host {{ font-size: 30px; }}
-.ph {{ display: flex; justify-content: space-between; align-items: baseline; margin: 44px 0 18px; }}
-.pn {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 46px; }}
-.pr {{ font-size: 38px; font-weight: 700; }}
-.up {{ color: {ABOVE}; }} .down {{ color: {BELOW}; }}
-</style></head><body>
-<header><span class="mark">{e(title)}</span><span class="host">{e(host)}</span></header>
-<div class="ph"><span class="pn">{e(names.get(k, k))}</span><span class="pr {cls}">{r["ratio"]:.1f}× baseline</span></div>
-{panel_svg(season[k], r["status"], 1456, 540)}
-</body></html>"""
+def swoosh_svg(w: int, h: int, k: float) -> str:
+    lo, hi, med, cur = swoosh_series()
+    n = len(lo)
+    top, bot = max(max(hi), max(cur)) * 1.04, min(lo) * 0.9
+    x = lambda i: i * w / (n - 1)
+    y = lambda v: h * (top - v) / (top - bot)
+    pts = lambda vs: " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in enumerate(vs))
+    band = pts(hi) + " " + " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in reversed(list(enumerate(lo))))
+    ticks = "".join(f'<text x="{x(round(m * 52 / 12)):.0f}" y="{h + 34 * k:.0f}" fill="#77756e" font-size="{20 * k:.0f}" '
+                    f'font-family="Mono, monospace">{lab}</text>' for m, lab in [(0, "Jan"), (3, "Apr"), (6, "Jul"), (9, "Oct")])
+    return (f'<svg width="{w}" height="{h + 44 * k:.0f}" overflow="visible">'
+            f'<polygon points="{band}" fill="#262624"/>'
+            f'<polyline points="{pts(med)}" fill="none" stroke="#77756e" stroke-width="{2 * k:.1f}" stroke-dasharray="{7 * k:.0f} {7 * k:.0f}"/>'
+            f'<line x1="0" x2="{w}" y1="{h}" y2="{h}" stroke="#3a3a38" stroke-width="{2 * k:.1f}"/>{ticks}'
+            f'<polyline points="{pts(cur)}" fill="none" stroke="{HOT}" stroke-width="{6 * k:.1f}" stroke-linejoin="round" stroke-linecap="round"/>'
+            f'<circle cx="{x(len(cur) - 1):.1f}" cy="{y(cur[-1]):.1f}" r="{10 * k:.1f}" fill="{HOT}"/></svg>')
 
 
 def brand_html(title: str, tagline: str, url: str, width: int, height: int) -> str:
-    """The plain fallback link card: wordmark, tagline and address, on the site's paper."""
+    """The brand card used for the shareable image and the default link preview: wordmark, tagline, address and
+    the swoosh panel. Sizes are set for 1600x900 and scaled."""
     e = html.escape
     host = url.split("//", 1)[-1].rstrip("/")
-    k = width / 1200
+    k = width / 1600
+    chart_h = int(height - k * (60 + 184 * 0.9 + 14 + 52 * 1.3 + 40 + 46 + 44))
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 {_fonts_css()}* {{ margin: 0; padding: 0; box-sizing: border-box; }}
-html, body {{ width: {width}px; height: {height}px; overflow: hidden; background: {PAPER}; color: {INK}; }}
-body {{ display: flex; flex-direction: column; justify-content: flex-end; padding: {k * 64:.0f}px {k * 72:.0f}px; }}
-.mark {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: {k * 150:.0f}px; letter-spacing: -0.02em; line-height: 0.95;
-        border-bottom: {k * 4:.0f}px solid {INK}; padding-bottom: {k * 18:.0f}px; }}
-.row {{ display: flex; justify-content: space-between; align-items: baseline; margin-top: {k * 18:.0f}px; }}
-.tag {{ font-family: Serif, Georgia, serif; font-style: italic; font-size: {k * 40:.0f}px; }}
-.url {{ font-family: Mono, monospace; font-size: {k * 26:.0f}px; }}
+html, body {{ width: {width}px; height: {height}px; overflow: hidden; background: {INK}; color: {PAPER}; }}
+body {{ padding: {60 * k:.0f}px {72 * k:.0f}px; position: relative; }}
+.mark {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: {184 * k:.0f}px; letter-spacing: -0.025em; line-height: 0.9; }}
+.tag {{ font-family: Serif, Georgia, serif; font-style: italic; font-size: {52 * k:.0f}px; color: #d8d6ce; margin-top: {14 * k:.0f}px; }}
+.url {{ position: absolute; right: {72 * k:.0f}px; top: {78 * k:.0f}px; font-family: Mono, monospace; font-size: {30 * k:.0f}px; color: {HOT}; }}
+.chart {{ position: absolute; left: {72 * k:.0f}px; right: {72 * k:.0f}px; bottom: {46 * k:.0f}px; }}
 </style></head><body>
-<div class="mark">{e(title)}</div>
-<div class="row"><span class="tag">{e(tagline)}</span><span class="url">{e(host)}</span></div>
+<div class="mark">{e(title)}</div><div class="tag">{e(tagline)}</div>
+<div class="url">{e(host)}</div>
+<div class="chart">{swoosh_svg(int(width - 144 * k), chart_h, k)}</div>
 </body></html>"""
 
 
-def render_brand(img_dir: Path, title: str, tagline: str, url: str, summary: dict | None = None,
-                 us_area: dict | None = None) -> list[Path]:
-    """Redraw the brand images with the site's fonts: the fallback link card (1200x630), the home-screen icon
-    (from favicon.svg) and, when there's data, a shareable 1600x900 image of this week's panels.
-    Leaves the committed files alone without Chrome."""
+def render_brand(img_dir: Path, title: str, tagline: str, url: str) -> list[Path]:
+    """Redraw the brand images with the site's fonts: the default link preview (1200x630), the shareable image
+    (1600x900) and the home-screen icon (from favicon.svg). Leaves the committed files alone without Chrome."""
     made = []
-    if screenshot(brand_html(title, tagline, url, 1200, 630), img_dir / "og-default.png", 1200, 630):
-        made.append(img_dir / "og-default.png")
-    if summary and us_area and screenshot(share_html(summary, us_area, title, url), img_dir / "share.png", 1600, 900):
-        made.append(img_dir / "share.png")
+    for name, w, h in (("og-default.png", 1200, 630), ("share.png", 1600, 900)):
+        if screenshot(brand_html(title, tagline, url, w, h), img_dir / name, w, h):
+            made.append(img_dir / name)
     svg = (img_dir / "favicon.svg").read_text(encoding="utf-8")
     svg = svg.replace('rx="4"', 'rx="0"')   # iOS rounds the corners itself
     # Chrome won't open a window as small as 180px, so draw at 3x and scale down (Pillow comes with matplotlib)
