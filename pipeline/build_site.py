@@ -57,6 +57,7 @@ def csp(cfg: dict, extra: dict, prod: bool) -> str:
         "img-src " + " ".join(["'self'", "data:", *extra.get("img", [])]),
         "font-src 'self'",
         "connect-src " + " ".join(["'self'", *extra.get("connect", [])]),
+        *(["frame-src " + " ".join(extra["frame"])] if extra.get("frame") else []),
         "manifest-src 'self'",
         "base-uri 'none'",
         "form-action " + " ".join(["'self'", *([form] if form else [])]),
@@ -444,6 +445,7 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
             log.warning("no Chrome and no matplotlib; using the default social card image")
 
     tag, extra = analytics(cfg, prod)
+    extra = dict(extra, frame=disease_pages.map_origins())
     note = load_json(data_dir / "note.json") if (data_dir / "note.json").exists() else {}
     values = {
         "NOTE_PREVIEW": html.escape(preview_text(note.get("paragraphs") or []) or cfg["tagline"]),
