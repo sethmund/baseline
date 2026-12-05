@@ -1,49 +1,26 @@
 [
   {
-    "id": "24e06f33fbda",
-    "title": "US reports 2nd congenital measles death as Indiana records 350 cases",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZXkzWVBrSTVlTkV3Q092OHhaeS1VbUQtSVRGVWZIaUIwRFdSeEJmMGJaZGdLSS02UUx6NTFVNVFZZVRndm5PNWZFMkhtVUlVMS1JRjhnQjFSVnlTODFzdDd3WS13Y2FFdXRFTnRfbnlIQ2RvUU1XZE9IajhPWURXTExYRktDZzY4eFVkNjB5cVhFcHRNNW9EOTVHLU01Y1NJLTV5SEJnaVVLNmVvaXBr?oc=5",
-    "domain": "aa.com.tr",
-    "outlet": "Anadolu Ajansı",
-    "tier": "local",
-    "published_at": "2026-12-05T11:01:22+00:00",
+    "id": "7fb76c129f5d",
+    "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFRKUFZlQktld2tCZHVHRHdLUnNRTVpXVGdPTXM1MS12ckxkcGRYVUZrOGNaZHhJRm9FQ0RHczNXRTlEYjg5Z3NHeTFQNnBwZFBOQ0FETGFoYkI3VzBkNS1sdE1lRGRZVndqZ3o5UHpfX2FBMGlDNl9SX0JweEtPMlVrcmNBNHF0U09vcw?oc=5",
+    "domain": "theguardian.com",
+    "outlet": "The Guardian",
+    "tier": "national",
+    "published_at": "2026-12-05T18:58:00+00:00",
     "pathogens": [
       "Measles"
     ],
     "location": "Indiana",
-    "score": 10.0,
+    "score": 9.0,
     "is_novel": false,
-    "related": 14,
+    "related": 19,
     "score_reasons": [
       "mortality",
-      "us",
-      "death_update"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.0
-  },
-  {
-    "id": "3bc879969deb",
-    "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc1hOUDB6MTA3eXh4c2dYQmtaLVNhbGk0RS1fUVRILXVFS1JfdVZ2OFhNVWwtLVhyc3RnSDJselhWVURZQUFkSVprbDhDTW90aktDa0FUcWMxLV9PbnkySFRXWE1OT0YySG4ydjJOdzJBaVRHRlRKQVNOdlFwc2pQNThBWEU2V3VUdjhhNy1hVzFhSklrSnB2YmtyRFBsd0djdlNYZFlLc2ctQXJiSFlN?oc=5",
-    "domain": "statnews.com",
-    "outlet": "STAT",
-    "tier": "trade",
-    "published_at": "2026-12-04T19:00:12+00:00",
-    "pathogens": [],
-    "location": "Maine",
-    "score": 11.0,
-    "is_novel": false,
-    "related": 16,
-    "score_reasons": [
-      "policy",
-      "policy_topic",
       "us"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 8.0
+    "topic": "",
+    "base_score": 6.0
   },
   {
     "id": "fb603b6cf15c",
@@ -57,9 +34,9 @@
       "Meningitis"
     ],
     "location": "Gaza",
-    "score": 8.0,
+    "score": 8.25,
     "is_novel": false,
-    "related": 2,
+    "related": 3,
     "score_reasons": [
       "mortality",
       "policy",
@@ -68,6 +45,28 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
+  },
+  {
+    "id": "3bc879969deb",
+    "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc1hOUDB6MTA3eXh4c2dYQmtaLVNhbGk0RS1fUVRILXVFS1JfdVZ2OFhNVWwtLVhyc3RnSDJselhWVURZQUFkSVprbDhDTW90aktDa0FUcWMxLV9PbnkySFRXWE1OT0YySG4ydjJOdzJBaVRHRlRKQVNOdlFwc2pQNThBWEU2V3VUdjhhNy1hVzFhSklrSnB2YmtyRFBsd0djdlNYZFlLc2ctQXJiSFlN?oc=5",
+    "domain": "statnews.com",
+    "outlet": "STAT",
+    "tier": "trade",
+    "published_at": "2026-12-04T19:00:12+00:00",
+    "pathogens": [],
+    "location": "Maine",
+    "score": 11.0,
+    "is_novel": false,
+    "related": 17,
+    "score_reasons": [
+      "policy",
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 8.0
   },
   {
     "id": "232092e4b840",
@@ -116,6 +115,29 @@
     "ref": "",
     "topic": "",
     "base_score": 8.5
+  },
+  {
+    "id": "466915196c2d",
+    "title": "Allen County reports first confirmed measles case",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ3podWxsU2xFZWFvVTJjaWxVQ1BJOXJLaFV0ODZaZ2ZnbV90LWJkSTZ2cDZTOGMzRjI1VlJhVmFiV3NzbExGLXpXLVpTYTlXWU45N0F0NE5sWTM4U29YYXlUcU5uNWNYaDA5aWZPOXVhZm9BbXRQTkN2a3VqaE52S2V3MTFvQ2tpZkdSLU90Mmx2bkZzSGR1ek5B0gGuAUFVX3lxTE5ucDFfMVVsUGU0a0FRS3pvQjg2cUZOdllvSklTdVJtWU5DN2pTd2tOVWxGelNQWFJOZEd3N3c5TjR0Yi00c2hXcWpTNUR1YTBCdnRRaEdWWVJabURqM0RMZmRSZ25YVXh0NGYxc0dRT2VjTHNGUW1wOXBwV1V3M2xYbnR6RkhvT1FWR3g0NktMY1hGaHV1WTZGNHlMNlNYeERmM3E3OV9wdTA3dElIQQ?oc=5",
+    "domain": "hometownstations.com",
+    "outlet": "WLIO",
+    "tier": "local",
+    "published_at": "2026-12-05T23:03:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Allen County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "cf01637aef39",
@@ -302,6 +324,28 @@
     "ref": "",
     "topic": "",
     "base_score": 6.0
+  },
+  {
+    "id": "4ddfa4683366",
+    "title": "CDC releases measles alert as cases climb",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWk9HUHJ0b3ljOXQ3cVhicGNwbkF5T3lDSWhIV3E1cXRvRmdDeWFsRElGR0Z2aFIxNUdCMXNaNGxCNDRmcFc4YVBOdmlYTl9zQnVfZ1QzLUp0bFR5bTRVYlZHazljVklVWmFocWhnVEpXQS1yUl9BM0VxcjZWMk5jVENqYnJFZW9yS2fSAY8BQVVfeXFMTTNYb0MtdndJc0dPR0J3RmFFbzA1a3hmdENQb1NEcmF6S3FHQlp4WjZkZmRSSTNTN2FMNWFSMm9kY1AyOVRFbDNIYnZTeG9jVks2UEpxRFctMkV3UVBBcGE2emtvMDZjdzFGaV9PSmpEOWVpMjNJeml4RTZ2OUtRMldiQ0pZbGVkVjYtbmI0WFk?oc=5",
+    "domain": "thehill.com",
+    "outlet": "The Hill",
+    "tier": "national",
+    "published_at": "2026-12-05T17:59:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 4.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
   },
   {
     "id": "d68ad1bd0a50",
@@ -491,27 +535,6 @@
     "base_score": 4.5
   },
   {
-    "id": "79e635095255",
-    "title": "Jayapal says USAID cuts leading to DEATHS; Ana Kasparian BLASTS Dems over Schumer | RISING",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVWNmS3MwaVMzRFE3WnFxTjRwVnkyTUN2OTg3d0EtalcyWWw3N2hiN0JZeEV3MU5heHBBQ0dRdjJqVzNLYUZ6aVJaWFJFNmFBMlhvcmpHZ0EwVWtpUU5OVWxpZEVpY09QLU1peXB5N3A5YmpCS2RNLVJ2ZFpLdW5mSWRJT1dYTzRMMi1IWkJpU0xYS0pnU0pMVG9JRi1xNkZVZlItMGRHNHg4d2dkSG1uUkNUSGRxSG9kNEdCYkxUb3I?oc=5",
-    "domain": "thehill.com",
-    "outlet": "The Hill",
-    "tier": "national",
-    "published_at": "2026-12-04T16:52:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.0
-  },
-  {
     "id": "acec7a6f357b",
     "title": "US Supreme Court leaves Maine vaccine laws in place, denies religious exemption",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3pLNENzMUR2X2JGWnNrNHlYTlBwbWpyR3IyS19ldUl1b2xfMHBOR0tQZlJxTGNTQl9jblg3c3dGb2tYWVpBQ2hBaVlsdGhmWl9oQU0zUG9pcm1NV2JoblQ4b2R4VDFMX2QzZU5jSU91YlJRdTRMLVJjWm9MWE9scEZnMFQ?oc=5",
@@ -693,6 +716,30 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "8a40fb720ea3",
+    "title": "U.S. reports second infant death linked to congenital measles",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW1majRVbllSbUtFMmRxdHItT3NJRDJpN2txQlQySHZTb1Q0WVhfV2h1eGdFUzg1Qkc5MWtEYkRaaXJuWEJBUXBfZG4xZ2ZHTUM2RHByWWg0WE5VN2x5cTdnamU0M3RnV1hwdnJaS0llSGVxSjNUZlFYUktVY0cyb0xvek00aldLdUU3dkxfTFZVMEk3d1hCatIBmAFBVV95cUxNRTA4Y3p2UEtMYUQ4VENvVzVTZ2tQSmRYR2EyZXNQRFVHVk5ZT3RuQTFYU2ludlN1dEtfQ2MxaklubjJFVjFsc0dNbThjd016NmpBcjE5WlZOSlVNckxkdVlHX2ttTHdtMjVaaGZ3NHRoQVktVHV1bmJQWXJ0OFZIVUZoeWQyN3Z0TmRYOGlHYVU5TkJ6ZDEtaw?oc=5",
+    "domain": "qazinform.com",
+    "outlet": "Qazinform",
+    "tier": "local",
+    "published_at": "2026-12-05T18:26:05+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "research_coverage",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
   },
   {
     "id": "dfa014c6a01f",
@@ -896,6 +943,28 @@
     "base_score": 5.5
   },
   {
+    "id": "7a17b7281dd8",
+    "title": "COVID cases rising but new variant does not elevate risk",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbkxSMnZnaE8teWxsdDFFdHhrY09QWmY1cEZJcms4SE9NSDRUMUVBWDRnZmNROHJnM2F1MldhWTRaT1VTYXV4c1I5SEw5aHhiX1ZSbkpzZlN0VzlYeGNPUFhKS1ZRelh6V3FpWXpXVXE4MjZkOWhMLTVuWEt4WEt2Z2p1NWFELV9ORTQyOWc0YmpyUjd5QjNXNlhzQWFoVkt6QW9pOFh3?oc=5",
+    "domain": "citynews.ca",
+    "outlet": "CityNews Winnipeg",
+    "tier": "local",
+    "published_at": "2026-12-05T20:39:57+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "new_variant"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.0
+  },
+  {
     "id": "ad322c481c26",
     "title": "New York reports second measles-linked death in over 30 years... as US cases top 6,000",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaDJnMEh5d1pZcVRMMjk4MWFGVjRYVUZaU2hHLU43RW5iclRGOGZ6MXU3UnB2a01RdnJMSGx3VHVRdEp6SEpzTl9pdHZiQ2RmVzV3cWl1NDFjeUREWXZFM25WNVI2NXZwd2dfTUNQMFI1REVrUWhqVkFYOURsLUQ4eVdjb2RWUk11eU5yMG0yQ0ZxT2JNWnZWNWZOR3Zsa2lLcFNURWp5UnJaZ2dBX29WWUMwaGVBOWt0ZnB4Vy1GZi1LOXdueXZvQV8wZWZERTJEenpMWkg4NDA?oc=5",
@@ -919,6 +988,28 @@
     "base_score": 5.0
   },
   {
+    "id": "6f0f6955c531",
+    "title": "CDC Warns of Holiday Measles Surge As RFK Jr. Pushes Back on Outbreak Criticism",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcGtxS004bklxeXk3V2pkUFlqVFdWY2RkdnVnM3dhamcteElOLVctelNkZ2F3YzlqYnQwaUE0OTlIR2N3U1oxRnpoa1piMHZzdWVua3ctY3pMbjRoNnVDT1FheF9YSXZEM1lZS1dyT0FRSEtQem14b3ZMbUJvc1ExTW41Rnhvb3BZTlRkRXprckVnT09tRGlna1lzZkZiY3FraUFTb1ZTWXRycUl5TXdZNUZLeGtWVjJiVDE1dXE4bTJfc2QxUmhnLTgwZWw4X05Z?oc=5",
+    "domain": "townhall.com",
+    "outlet": "Townhall",
+    "tier": "local",
+    "published_at": "2026-12-05T20:10:43+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
+  },
+  {
     "id": "0dfee775e696",
     "title": "Another New York Child Dies Amid Measles Outbreak",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYVppNFU3X3EyMnNNVHVwQjROT1VnMUlGMVBDakFvN0VWb0xqdUNrUjhlcDZLOEctei1aUDI5Rk9DQnN5SVhLVjBLYzBidDJWWnU1aUd4clAwUm5fcFVtQWNZYW5ILVBVZlBkQ0lxbENWcmdTTGk5NTdtdVRDb050TWxOaU1TbzJJeXFqSlVWcUJIRHFrQXVfbGNydGk?oc=5",
@@ -939,6 +1030,28 @@
     "ref": "",
     "topic": "",
     "base_score": 3.5
+  },
+  {
+    "id": "42c83ce78e2c",
+    "title": "CDC issues long-awaited measles alert as outbreaks widen",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmFDVF8yU3Uyakh0OTZzbTBBdVFmbjdDYjl2Y180YVNIWnJTTVFuVVdQbE1DVnFhWkpXQTZMT1gwQ2Jya2JqV3FBN0Z4bVdEYjFBZGQwbjVhanVUS0dIdDR2U1ZWeVJvdy1RS3NpNU1sRUJiSkNIT3duZmpKQmhlTnhOejBwLXBSVUljV3hQRHEyX2ZZdkVJWEhleXlvVmtOck5wdzhR?oc=5",
+    "domain": "washingtonpost.com",
+    "outlet": "The Washington Post",
+    "tier": "national",
+    "published_at": "2026-12-05T15:46:51+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 4.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
   },
   {
     "id": "6fe9879b2ad3",
@@ -1102,6 +1215,27 @@
     "base_score": 4.5
   },
   {
+    "id": "79e635095255",
+    "title": "Jayapal says USAID cuts leading to DEATHS; Ana Kasparian BLASTS Dems over Schumer | RISING",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVWNmS3MwaVMzRFE3WnFxTjRwVnkyTUN2OTg3d0EtalcyWWw3N2hiN0JZeEV3MU5heHBBQ0dRdjJqVzNLYUZ6aVJaWFJFNmFBMlhvcmpHZ0EwVWtpUU5OVWxpZEVpY09QLU1peXB5N3A5YmpCS2RNLVJ2ZFpLdW5mSWRJT1dYTzRMMi1IWkJpU0xYS0pnU0pMVG9JRi1xNkZVZlItMGRHNHg4d2dkSG1uUkNUSGRxSG9kNEdCYkxUb3I?oc=5",
+    "domain": "thehill.com",
+    "outlet": "The Hill",
+    "tier": "national",
+    "published_at": "2026-12-04T16:52:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 6.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.0
+  },
+  {
     "id": "4b68e10af024",
     "title": "Teesside dentist's meningitis death preventable - inquest jury",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80U3hBZU84Yl9LVVpfQmYwZ0Y4dzlOY1h1Mlo2TzhhNHllMFhkNmljRWJ3TlhuTVd2b2ZJZ0E5S0MyWFRzcDZ1UlhlbWFMNTdlSy1fRTJ0VmgwZm9EZXc?oc=5",
@@ -1124,28 +1258,6 @@
     "base_score": 4.5
   },
   {
-    "id": "fe3b2e8d7b87",
-    "title": "Trump’s CDC director blames lawsuit for faulty tool to look up vaccines in the US",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qNURpcXNFMmdOU010ZC1XV0pQLVVCMERvek5uN0drY2h5R0p2d2xKNTNqQ0VTWm5MRDlvR016V0Fmc09jaEV3TFd6dklkNHNFbmlQaTBvM3VrUXZzREEwQVU2c1dNekd3VnI4RjBCbFhGek0?oc=5",
-    "domain": "theguardian.com",
-    "outlet": "The Guardian",
-    "tier": "national",
-    "published_at": "2026-12-03T18:19:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 7.0
-  },
-  {
     "id": "d3192a147e96",
     "title": "Adult vaccines – Who needs them and why",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjR2THBEc0ZsUzdKa0lFcjJ0M3ZaMW5PZXNaUlItVk9vb1ZGUkZPeXNoNU9lcFNfNXJIbFRiN2FjOFdUR2lPbU1DUTNqSktORVI3dVhqN1dHTElyamt0czFKUGN5NDk4ZjMzRlR2NVJDYkJrRW5JY1RBT3AxNXFLVWxpakZtUTd0NUNRLTg3STZjNGwwaVFfWm5sUGdRYm850gGnAUFVX3lxTE5HVjVBaDIwVFhEcXd1LUhHNTNNVDNzMElnR2RhRHdEVEh5enFNZkZhRnVNdUxmTnZISnBYRDNpbjByUnhxSUVJQlFwNmhNcUo2c0oyWVdaaXN6Q09oRkhkUEl2bGRKNHBiLU9nck1hWWhKd19RMzJuX2VEbGlDNHpiQ2daYzIwa21MV3hBN2RVd3Fld1lUX0lkaVpEczdJSTh5OEV0ZXY0?oc=5",
@@ -1166,25 +1278,24 @@
     "base_score": 3.0
   },
   {
-    "id": "7eff2946917e",
-    "title": "A Second Child in New York Dies After Contracting Measles",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KZm94WEJJX2hhWGJtOWhnUjgwa0xHLUhCYzdSSFVmR0ZTM0lveE54N2RxakpGX013TEZ1ZjR1b21rb1dBUVF1aWQwUjN1SzJWanVaRk4zN3RzN3VWczk4d2NWT21IRk16OFpSU3c3NXA4VHM?oc=5",
-    "domain": "nytimes.com",
-    "outlet": "The New York Times",
-    "tier": "national",
-    "published_at": "2026-12-04T16:23:25+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
+    "id": "74caf1c64375",
+    "title": "Supreme Court turns down Maine eighth grader’s vaccine exemption bid",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaTEyclBrSkVMVXJNMWdPc1h4UjZOTzRmX3hhWU11bTlaTVdBWUt3NXRkMnJvYzZ5LXZVOHQ1bzFQY0NMdXA0QjgtNVRJWUE5T290VlhoUEw3NXlRTnFBd0FNU0czdUZIcGxsU1lmTlhYcGZYbUpqS0h5SkVfc0U3aUl3MkVPT2dGbXdEYWdZUjc4R09uaGFwek5HRHFpTFR6dkE?oc=5",
+    "domain": "washingtonexaminer.com",
+    "outlet": "Washington Examiner",
+    "tier": "local",
+    "published_at": "2026-12-04T15:46:24+00:00",
+    "pathogens": [],
+    "location": "Maine",
     "score": 4.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "mortality"
+      "policy",
+      "us"
     ],
     "ref": "",
-    "topic": "",
+    "topic": "policy",
     "base_score": 4.5
   },
   {
@@ -1209,120 +1320,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 5.0
-  },
-  {
-    "id": "180c9e579074",
-    "title": "Flu is surging across the US, fueled by shopping and holiday gatherings",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xeWdlR2c0Vm9mRENPQzZURC1uQWFVcm43QWdQYWJvVnZZNWxodjZPcUIzOVhVc0lEd21Db0JDNE5EVWtfMktfVHk0eHFQSXVUeXhiallSbS1jb0dsS3VwNkFPTWtkZEN4Mk54QTg3dGxSZnZKbXE2Z0ZRMG9KdlU?oc=5",
-    "domain": "apnews.com",
-    "outlet": "AP News",
-    "tier": "wire",
-    "published_at": "2026-12-04T22:00:00+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "",
-    "score": 4.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "74caf1c64375",
-    "title": "Supreme Court turns down Maine eighth grader’s vaccine exemption bid",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaTEyclBrSkVMVXJNMWdPc1h4UjZOTzRmX3hhWU11bTlaTVdBWUt3NXRkMnJvYzZ5LXZVOHQ1bzFQY0NMdXA0QjgtNVRJWUE5T290VlhoUEw3NXlRTnFBd0FNU0czdUZIcGxsU1lmTlhYcGZYbUpqS0h5SkVfc0U3aUl3MkVPT2dGbXdEYWdZUjc4R09uaGFwek5HRHFpTFR6dkE?oc=5",
-    "domain": "washingtonexaminer.com",
-    "outlet": "Washington Examiner",
-    "tier": "local",
-    "published_at": "2026-12-04T15:46:24+00:00",
-    "pathogens": [],
-    "location": "Maine",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "3cab2c1336c7",
-    "title": "Washington Reports First US Bird Flu Death",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80dHhaMXJoVHRNT2h6TEtxSElxc0tqMEYyVGhzMlBLeVZGV1BtSEhLZklxZmdLOFZiVU0tc1I2QnNqUzlCVWFzcVV1NThoV2hlbVVrYXozcW1CQzhOYk80TGJweVBuVHdESkp2OFNSc0ZiZEpRSWsyLQ?oc=5",
-    "domain": "cmmonline.com",
-    "outlet": "Cleaning & Maintenance Management",
-    "tier": "local",
-    "published_at": "2026-12-03T14:58:46+00:00",
-    "pathogens": [
-      "H5N1"
-    ],
-    "location": "Washington",
-    "score": 7.25,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "mortality",
-      "us",
-      "death_update"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.0
-  },
-  {
-    "id": "36d46a5c2f68",
-    "title": "Wisconsin reports first congenital measles death this year",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZFZ3MXI2MzRYc016YWM3OXA0bnVIZ0Vjd3pQems1bU4yZGtLeG9tcC1Rb3h6QkcwcUdyem5GOW1XcG5KMDUtUFZLaXg3UC15UjBQQmpJaVo5ZU5CbVAtcWVNbHpkZEZHZGJWS05aSWQzalFBWXRkTWtmTWFsdGFvNmVYWdIBiAFBVV95cUxPdFlIU0tBdmxXV0lteG1wa1Z5R2UwblN6LUJNelBHdFg2SHJ0Z3lBdFhPazF2N1A1VFk4a25uS0p2cjhOdkQyUnNWWkNCRVdqNVFTVVc3OHRDbGlxa1JpNDdzSGxHTC1oYVhHbkFXMnkyRUVlbVVfX1F1cUFOWmVHQ3pNNWM0d1lQ?oc=5",
-    "domain": "thehill.com",
-    "outlet": "The Hill",
-    "tier": "national",
-    "published_at": "2026-12-03T00:33:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Wisconsin",
-    "score": 12.0,
-    "is_novel": true,
-    "related": 88,
-    "score_reasons": [
-      "mortality",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 9.0
-  },
-  {
-    "id": "c41b1e7f80a1",
-    "title": "Macon County Health Department announces confirmed case of measles",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcWFlR0l6UkxPdnRGMVphRmFUOU0yTVdQZndjbzVWUEFuLUVrYWU1YkxtY3dTNWZlMm1qYWhkNFVSc2ZlQUdTZGNpM1hTR1d1WExhUE5RZ0FYQ2J3M1Z6UEgya3I4ZG5MQ0tTUnRQdTZkY2wzbGdWZzVvbHNXb1Mxdy0wSmdSRTNpdk5wMTJreGhqdVZHNHFuWk4waFFzZXFrNDNMSHRjY3VYMk9pV0VGOVpzOWpRbEFJbGs0VXc5UkJKVi1BZlZ4NGhaS29zU0hhdFVGYzQxejF0U3dtYU5jWXZFTG9LUWNNX01Cd056TQ?oc=5",
-    "domain": "komu.com",
-    "outlet": "KOMU 8",
-    "tier": "local",
-    "published_at": "2026-12-04T01:47:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Macon County",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
   },
   {
     "id": "e39564055df8",
