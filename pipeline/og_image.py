@@ -161,50 +161,35 @@ def panel_svg(season: dict, status: str, width: int, height: int) -> str:
     return (f'<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}">'
             f'<polygon points="{band}" fill="{BAND}"/>'
             f'<polyline points="{pts(med)}" fill="none" stroke="{GREY}" stroke-width="1.5" stroke-dasharray="4 4"/>'
-            f'<polyline points="{pts(cur)}" fill="none" stroke="{color}" stroke-width="3" stroke-linejoin="round"/></svg>')
+            f'<polyline points="{pts(cur)}" fill="none" stroke="{color}" stroke-width="{max(3, width // 240)}" stroke-linejoin="round"/></svg>')
 
 
 def share_html(summary: dict, us_area: dict, title: str, url: str) -> str:
-    """The shareable image: this week's biggest departures from baseline, nationally, drawn like the site."""
+    """The shareable image: the wordmark and one baseline panel, the disease furthest above its baseline this week."""
     e = html.escape
     names = {d["id"]: d["name"] for d in summary["diseases"]}
     res, season = us_area["results"], us_area["season"]
-    ranked = [k for k in res if k in season and res[k].get("ratio") and res[k]["status"] in ("above", "below")]
-    ranked.sort(key=lambda k: abs(math.log(res[k]["ratio"])), reverse=True)
-    above = [k for k in ranked if res[k]["status"] == "above"][:4]
-    below = [k for k in ranked if res[k]["status"] == "below"][:4]
-    picks = (above + below)[:8]
-    cells = ""
-    for k in picks:
-        r = res[k]
-        cls = "up" if r["status"] == "above" else "down"
-        cells += (f'<div class="p"><div class="ph"><span class="pn">{e(names.get(k, k))}</span>'
-                  f'<span class="pr {cls}">{r["ratio"]:.1f}×</span></div>{panel_svg(season[k], r["status"], 330, 200)}'
-                  f'<div class="ax"><span>Jan</span><span>Dec</span></div></div>')
-    cur, head = summary["current"], summary["headline"]
-    ending = dt.date.fromisoformat(cur["week_ending"]).strftime("%b %-d, %Y")
+    above = [k for k in res if k in season and res[k].get("ratio") and res[k]["status"] == "above"]
+    pool = above or [k for k in res if k in season and res[k].get("ratio")]
+    k = max(pool, key=lambda d: abs(math.log(res[d]["ratio"])))
+    r = res[k]
     host = url.split("//", 1)[-1].rstrip("/")
-    years = summary["baseline_years"]
+    cls = "up" if r["status"] == "above" else "down" if r["status"] == "below" else ""
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 {_fonts_css()}* {{ margin: 0; padding: 0; box-sizing: border-box; }}
 html, body {{ width: 1600px; height: 900px; overflow: hidden; background: {PAPER}; color: {INK}; }}
-body {{ padding: 44px 64px 40px; font-family: Mono, monospace; }}
-header {{ display: flex; justify-content: space-between; align-items: baseline; border-bottom: 3px solid {INK}; padding-bottom: 14px; }}
-.mark {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 76px; letter-spacing: -0.02em; line-height: 1; }}
-.host {{ font-size: 24px; }}
-.strip {{ display: flex; justify-content: space-between; font-size: 17px; text-transform: uppercase; letter-spacing: 0.04em; color: #3d3b36; padding: 14px 0 0; }}
-h1 {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 54px; line-height: 1.05; margin: 22px 0 26px; }}
-.grid {{ display: grid; grid-template-columns: repeat(4, 330px); justify-content: space-between; row-gap: 26px; }}
-.ph {{ display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid #b9b6ab; padding-top: 8px; margin-bottom: 6px; }}
-.pn {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 26px; }}
-.pr {{ font-size: 22px; font-weight: 700; }}
+body {{ padding: 60px 72px; font-family: Mono, monospace; }}
+header {{ display: flex; justify-content: space-between; align-items: baseline; border-bottom: 4px solid {INK}; padding-bottom: 18px; }}
+.mark {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 120px; letter-spacing: -0.02em; line-height: 1; }}
+.host {{ font-size: 30px; }}
+.ph {{ display: flex; justify-content: space-between; align-items: baseline; margin: 44px 0 18px; }}
+.pn {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 46px; }}
+.pr {{ font-size: 38px; font-weight: 700; }}
 .up {{ color: {ABOVE}; }} .down {{ color: {BELOW}; }}
-.ax {{ display: flex; justify-content: space-between; font-size: 14px; color: {GREY}; margin-top: 4px; }}
 </style></head><body>
 <header><span class="mark">{e(title)}</span><span class="host">{e(host)}</span></header>
-<div class="strip"><span>MMWR week {cur['week']} · ending {e(ending)}</span><span>CDC NNDSS · baseline {years[0]}–{years[-1]}</span></div>
-<h1>{head['above']} of {head['total'] - head.get('other', 0)} diseases are above baseline this week.</h1>
-<div class="grid">{cells}</div>
+<div class="ph"><span class="pn">{e(names.get(k, k))}</span><span class="pr {cls}">{r["ratio"]:.1f}× baseline</span></div>
+{panel_svg(season[k], r["status"], 1456, 540)}
 </body></html>"""
 
 
