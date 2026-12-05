@@ -140,60 +140,104 @@ def render(summary: dict, title: str, path: Path, tagline: str = "") -> Path:
     return render_matplotlib(summary, title, path)
 
 
-def baseline_motif(width: int, height: int) -> str:
-    """The site's chart in miniature: a baseline band, its median, and this year's line climbing out of it.
-    Drawn from fixed curves, not data, so the brand images don't change week to week."""
-    n = 52
-    xs = [i * width / (n - 1) for i in range(n)]
-    mid = [0.55 + 0.18 * math.sin(i / n * 2 * math.pi + 2.2) for i in range(n)]
-    lo = [m - 0.10 for m in mid]
-    hi = [m + 0.12 for m in mid]
-    cur = [mid[i] + (0.02 * math.sin(i * 1.7) if i < 34 else 0.03 + 0.52 * ((i - 34) / 17) ** 1.5) for i in range(n)]
-    top, bottom = max(max(hi), max(cur)), min(lo)
-    y = lambda v: 6 + (height - 12) * (top - v) / (top - bottom)   # fill the box, a few px of room for the line
-    band = " ".join(f"{x:.1f},{y(v):.1f}" for x, v in zip(xs, hi)) + " " + \
-        " ".join(f"{x:.1f},{y(v):.1f}" for x, v in zip(reversed(xs), reversed(lo)))
-    line = lambda vs: " ".join(f"{x:.1f},{y(v):.1f}" for x, v in zip(xs, vs))
-    return (f'<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}" xmlns="http://www.w3.org/2000/svg">'
-            f'<polygon points="{band}" fill="#2a2a28"/>'
-            f'<polyline points="{line(mid)}" fill="none" stroke="#8c897f" stroke-width="2" stroke-dasharray="6 6"/>'
-            f'<polyline points="{line(cur)}" fill="none" stroke="{HOT}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>'
-            '</svg>')
-
-
-def brand_html(title: str, tagline: str, url: str, width: int, height: int) -> str:
-    """The plain brand card: wordmark, tagline, address, and the baseline motif. Used for the default link
-    preview and the shareable image."""
-    e = html.escape
+def _fonts_css() -> str:
     font = lambda f: (FONTS / f).as_uri()
+    return (f'@font-face {{ font-family: Mono; src: url("{font("FragmentMono-Regular.woff2")}"); font-weight: 400 700; }}\n'
+            f'@font-face {{ font-family: Cond; src: url("{font("FamiljenGrotesk-Bold.woff2")}"); font-weight: 700; }}\n'
+            f'@font-face {{ font-family: Serif; src: url("{font("LibreCaslonText-Italic.woff2")}"); font-style: italic; }}\n')
+
+
+def panel_svg(season: dict, status: str, width: int, height: int) -> str:
+    """One baseline panel as on the site: the baseline band, its median, and this year's line."""
+    lo, hi, med, cur = season["band_lo"], season["band_hi"], season["median"], season["this_year"]
+    vals = [v for v in hi + cur if v is not None]
+    top = max(vals) * 1.05 or 1
+    n = len(hi)
+    x = lambda i: i * width / (n - 1)
+    y = lambda v: height - 2 - (height - 4) * v / top
+    pts = lambda vs: " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in enumerate(vs) if v is not None)
+    band = pts(hi) + " " + " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in reversed(list(enumerate(lo))) if v is not None)
+    color = ABOVE if status == "above" else BELOW if status == "below" else INK
+    return (f'<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}">'
+            f'<polygon points="{band}" fill="{BAND}"/>'
+            f'<polyline points="{pts(med)}" fill="none" stroke="{GREY}" stroke-width="1.5" stroke-dasharray="4 4"/>'
+            f'<polyline points="{pts(cur)}" fill="none" stroke="{color}" stroke-width="3" stroke-linejoin="round"/></svg>')
+
+
+def share_html(summary: dict, us_area: dict, title: str, url: str) -> str:
+    """The shareable image: this week's biggest departures from baseline, nationally, drawn like the site."""
+    e = html.escape
+    names = {d["id"]: d["name"] for d in summary["diseases"]}
+    res, season = us_area["results"], us_area["season"]
+    ranked = [k for k in res if k in season and res[k].get("ratio") and res[k]["status"] in ("above", "below")]
+    ranked.sort(key=lambda k: abs(math.log(res[k]["ratio"])), reverse=True)
+    above = [k for k in ranked if res[k]["status"] == "above"][:4]
+    below = [k for k in ranked if res[k]["status"] == "below"][:4]
+    picks = (above + below)[:8]
+    cells = ""
+    for k in picks:
+        r = res[k]
+        cls = "up" if r["status"] == "above" else "down"
+        cells += (f'<div class="p"><div class="ph"><span class="pn">{e(names.get(k, k))}</span>'
+                  f'<span class="pr {cls}">{r["ratio"]:.1f}×</span></div>{panel_svg(season[k], r["status"], 330, 200)}'
+                  f'<div class="ax"><span>Jan</span><span>Dec</span></div></div>')
+    cur, head = summary["current"], summary["headline"]
+    ending = dt.date.fromisoformat(cur["week_ending"]).strftime("%b %-d, %Y")
     host = url.split("//", 1)[-1].rstrip("/")
-    k = width / 1600   # sizes are set for 1600 wide and scaled
+    years = summary["baseline_years"]
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
-@font-face {{ font-family: Mono; src: url("{font('FragmentMono-Regular.woff2')}"); }}
-@font-face {{ font-family: Cond; src: url("{font('FamiljenGrotesk-Bold.woff2')}"); font-weight: 700; }}
-@font-face {{ font-family: Serif; src: url("{font('LibreCaslonText-Italic.woff2')}"); font-style: italic; }}
-* {{ margin: 0; padding: 0; box-sizing: border-box; }}
-html, body {{ width: {width}px; height: {height}px; overflow: hidden; background: {INK}; color: {PAPER}; }}
-body {{ position: relative; padding: {k * 64:.0f}px {k * 76:.0f}px; }}
-.mark {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: {k * 190:.0f}px; letter-spacing: -0.02em; line-height: 0.95; }}
-.tag {{ font-family: Serif, Georgia, serif; font-style: italic; font-size: {k * 58:.0f}px; color: #d8d6ce; margin-top: {k * 14:.0f}px; }}
-.url {{ position: absolute; right: {k * 76:.0f}px; top: {k * 76:.0f}px; font-family: Mono, monospace; font-size: {k * 36:.0f}px; color: {HOT}; }}
-.motif {{ position: absolute; left: 0; bottom: {k * 24:.0f}px; }}
+{_fonts_css()}* {{ margin: 0; padding: 0; box-sizing: border-box; }}
+html, body {{ width: 1600px; height: 900px; overflow: hidden; background: {PAPER}; color: {INK}; }}
+body {{ padding: 44px 64px 40px; font-family: Mono, monospace; }}
+header {{ display: flex; justify-content: space-between; align-items: baseline; border-bottom: 3px solid {INK}; padding-bottom: 14px; }}
+.mark {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 76px; letter-spacing: -0.02em; line-height: 1; }}
+.host {{ font-size: 24px; }}
+.strip {{ display: flex; justify-content: space-between; font-size: 17px; text-transform: uppercase; letter-spacing: 0.04em; color: #3d3b36; padding: 14px 0 0; }}
+h1 {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 54px; line-height: 1.05; margin: 22px 0 26px; }}
+.grid {{ display: grid; grid-template-columns: repeat(4, 330px); justify-content: space-between; row-gap: 26px; }}
+.ph {{ display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid #b9b6ab; padding-top: 8px; margin-bottom: 6px; }}
+.pn {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 26px; }}
+.pr {{ font-size: 22px; font-weight: 700; }}
+.up {{ color: {ABOVE}; }} .down {{ color: {BELOW}; }}
+.ax {{ display: flex; justify-content: space-between; font-size: 14px; color: {GREY}; margin-top: 4px; }}
 </style></head><body>
-<div class="motif">{baseline_motif(width, int(height * 0.66))}</div>
-<div class="mark">{e(title)}</div>
-<div class="tag">{e(tagline)}</div>
-<div class="url">{e(host)}</div>
+<header><span class="mark">{e(title)}</span><span class="host">{e(host)}</span></header>
+<div class="strip"><span>MMWR week {cur['week']} · ending {e(ending)}</span><span>CDC NNDSS · baseline {years[0]}–{years[-1]}</span></div>
+<h1>{head['above']} of {head['total'] - head.get('other', 0)} diseases are above baseline this week.</h1>
+<div class="grid">{cells}</div>
 </body></html>"""
 
 
-def render_brand(img_dir: Path, title: str, tagline: str, url: str) -> list[Path]:
-    """Redraw the static brand images with the site's fonts: the default link preview (1200x630), a shareable
-    image (1600x900) and the home-screen icon (from favicon.svg). Leaves the committed files alone without Chrome."""
+def brand_html(title: str, tagline: str, url: str, width: int, height: int) -> str:
+    """The plain fallback link card: wordmark, tagline and address, on the site's paper."""
+    e = html.escape
+    host = url.split("//", 1)[-1].rstrip("/")
+    k = width / 1200
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>
+{_fonts_css()}* {{ margin: 0; padding: 0; box-sizing: border-box; }}
+html, body {{ width: {width}px; height: {height}px; overflow: hidden; background: {PAPER}; color: {INK}; }}
+body {{ display: flex; flex-direction: column; justify-content: flex-end; padding: {k * 64:.0f}px {k * 72:.0f}px; }}
+.mark {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: {k * 150:.0f}px; letter-spacing: -0.02em; line-height: 0.95;
+        border-bottom: {k * 4:.0f}px solid {INK}; padding-bottom: {k * 18:.0f}px; }}
+.row {{ display: flex; justify-content: space-between; align-items: baseline; margin-top: {k * 18:.0f}px; }}
+.tag {{ font-family: Serif, Georgia, serif; font-style: italic; font-size: {k * 40:.0f}px; }}
+.url {{ font-family: Mono, monospace; font-size: {k * 26:.0f}px; }}
+</style></head><body>
+<div class="mark">{e(title)}</div>
+<div class="row"><span class="tag">{e(tagline)}</span><span class="url">{e(host)}</span></div>
+</body></html>"""
+
+
+def render_brand(img_dir: Path, title: str, tagline: str, url: str, summary: dict | None = None,
+                 us_area: dict | None = None) -> list[Path]:
+    """Redraw the brand images with the site's fonts: the fallback link card (1200x630), the home-screen icon
+    (from favicon.svg) and, when there's data, a shareable 1600x900 image of this week's panels.
+    Leaves the committed files alone without Chrome."""
     made = []
-    for name, w, h in (("og-default.png", 1200, 630), ("share.png", 1600, 900)):
-        if screenshot(brand_html(title, tagline, url, w, h), img_dir / name, w, h):
-            made.append(img_dir / name)
+    if screenshot(brand_html(title, tagline, url, 1200, 630), img_dir / "og-default.png", 1200, 630):
+        made.append(img_dir / "og-default.png")
+    if summary and us_area and screenshot(share_html(summary, us_area, title, url), img_dir / "share.png", 1600, 900):
+        made.append(img_dir / "share.png")
     svg = (img_dir / "favicon.svg").read_text(encoding="utf-8")
     svg = svg.replace('rx="4"', 'rx="0"')   # iOS rounds the corners itself
     # Chrome won't open a window as small as 180px, so draw at 3x and scale down (Pillow comes with matplotlib)
