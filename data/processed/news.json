@@ -81,9 +81,9 @@
       "Measles"
     ],
     "location": "Indiana",
-    "score": 8.25,
+    "score": 8.5,
     "is_novel": false,
-    "related": 7,
+    "related": 8,
     "score_reasons": [
       "mortality",
       "us",
@@ -531,6 +531,26 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "767e11ee77df",
+    "title": "Timely childhood vaccinations help protect children from preventable diseases",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTUlSdjZwaU9HUmd3RC1sNHlTOFgtQXZUUVRlV3JZOS1zc3BNVkFGV1NQM0lvOVFIb2Y2SWtraTYwNmZJZURobkxGazdPWXQ1M3VzaFVpczJiUHdSUldLUnpkc0I4VUtWd3ZyUjJhM0Iwdmdya0xfb0tTQzgxQWt5YmcxMnI0Y21BVlZ5bEVJN2tXR010UW8wUVdlWGhNTW81VEJuRnFYbmxYNHZkNjZRc2E1bGtaODVJTUk1aVR2a1dQbFk?oc=5",
+    "domain": "news-medical.net",
+    "outlet": "News-Medical",
+    "tier": "trade",
+    "published_at": "2026-12-05T04:13:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "c8a8c70901f9",
@@ -990,6 +1010,28 @@
     "base_score": 5.5
   },
   {
+    "id": "e52fce1e414d",
+    "title": "Second child dies in NY measles outbreak; Hochul extends disaster emergency",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdU5SLUUyMHZwWUFfbGlCWnZTQk9teFYwRHF5RTB2amJqU25rN1dXWERVQU1XTG95QW9uOThZRElFaEZjZ1BDcGMxb2ZuWjFaVk5aZGNRNnYtb0ZaN1A1QXMxQUZmUnNydW5SNGY0V0JYaC1YUWlFTEhDWFE0aEdMTG4wMjlzZjg5b25FdjNhMTVhM1IwWkd1eEFjVVBWQlpWSUZIa3B6YnYxUDVoQ1HSAbMBQVVfeXFMUFFBVUl0dG43M0oybnp2cDNGSzM5NTRkZExnR0dDUl80QXRSTDdock15cENYWjlDVGNTVEZ1RFplcUxfUmJ1VkJEeWlxdzlaZXRjTFF3bGxqcmhvWDRFNk1WN05JMEJ4UGZGZ2VjM2I0Z3NxRDd1cjFhRFlpbElyRnI0OWZaMzIweFJRLXM1ekRtcG1oc2gxcmYwR2ZUYjhLRldWSGNIR2dOTWo2LUNyeFpjNzA?oc=5",
+    "domain": "pix11.com",
+    "outlet": "PIX11",
+    "tier": "local",
+    "published_at": "2026-12-05T01:31:15+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
     "id": "f9180ad9384d",
     "title": "US faces yearslong effort to regain measles elimination status, CDC says",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTZjbE9RalhuWVdJb2k0TFJkSlA4Y01DQVVLLUxfVVBsSzBRV0g2dVU3cnJzbThwRG9YZHlxZVlndTlndVRiaVI5bDBLVkxHeHdYZmk3RGFTWVExLUtTMU9JbUpZeVFhVVZNRU9QdW9mNElNR3JyT3gwRXJtMXRrYkhFNWxTbkd0TXRqS0hmdGx0VWdITUF2N1NoQ0JQY1hZbkE?oc=5",
@@ -1219,28 +1261,6 @@
     "base_score": 4.5
   },
   {
-    "id": "876ecd974bad",
-    "title": "Health department announces DeKalb County measles death; first of current outbreak",
-    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUHdrNFdNd0NWdjhtSmpNZVpYQzZ5RF8zNFFTY2RtbU45S2NKU05WTERvVFd1dHhDVFVCeGk4SkFtdTZsaThjZUxQMFctM3BPckpzT0ZDLXBKVUszQS1fMmZsVDJzSkVFTmh5dG5NZHU1bTBoa2w2U0k1NXFIbTNmSVBaVFYxdnFaOV9pZTlRTy1ReDBZM2dIcll5dkctek53ZEVQVFBrbjhYcDZWeHRucHB3UVhqbGstTG5oOVl4QjBFOWNlS2R5Zjd2bmZDSHZYN0JSaEZhYXpkV2VwQWpwbURHdG0wSHRnOGRBLS1HRkRjZ3JScm9DVjlqQVJIZTk1aDg5Qw?oc=5",
-    "domain": "wthr.com",
-    "outlet": "WTHR",
-    "tier": "local",
-    "published_at": "2026-12-04T22:57:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
-  },
-  {
     "id": "87be83ae93b2",
     "title": "Which states don't allow religious exemptions for school vaccines? Five, including Maine",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb1RFOUgwZ1RtbGZvYUNVYXlRQmVad2VYQm0xV3VOM0tCdHNtbnRVcmZTY19ZU2tueWJUdWQyZlgtVHpURFg5VW9iQWRpNkVSU0xSYlFQSTNaRXd5bHZhVXpPR1NiRDJESjEtTTZKZ0Y5ejRfcUhQQTVPVjU3S3pmdnpxQS1QelhzVmtUZy1iQ1F4dTBnU0ZCLXZMZFRJeHE2OXMxbTNsRG1BSUpDalM0bVpuNDFkWTdlSUE?oc=5",
@@ -1348,25 +1368,5 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "6643b3073bec",
-    "title": "FBI interviews former USAID officials about documents newly posted on agency website",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU2V0MXVnZFI4R1JTNTRYM2VYYmJzVzBWdVo3cEphMGZrU2I4TmJ1ZlE5MXdLQ2trYm0wcS1US0tDd2MwWTBkN1Boc0QwUkNUTTluVGlYaFMyWldfcHVQZmY0T1JxZEktZTRPT01HX296Q29OOVRlclp2bEVLXzNOSUVMNWphU1k?oc=5",
-    "domain": "npr.org",
-    "outlet": "NPR",
-    "tier": "national",
-    "published_at": "2026-12-04T17:42:40+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
   }
 ]
