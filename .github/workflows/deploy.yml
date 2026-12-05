@@ -37,7 +37,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Fonts (skipped if already committed) and county shapes
         run: |
-          if [ ! -f web/assets/fonts/IBMPlexMono-Regular.woff2 ]; then python scripts/get_fonts.py || echo "fonts unavailable; using system fonts"; fi
+          if [ ! -f web/assets/fonts/FragmentMono-Regular.woff2 ]; then python scripts/get_fonts.py || echo "fonts unavailable; using system fonts"; fi
           python scripts/get_geo.py || echo "county shapes unavailable; maps stay at state level"
       - run: python -m pipeline site --prod
       - uses: actions/configure-pages@v6

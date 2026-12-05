@@ -10,6 +10,7 @@ from __future__ import annotations
 import datetime as dt
 import html
 import math
+import random
 import shutil
 import subprocess
 import tempfile
@@ -78,21 +79,19 @@ def card_html(summary: dict, title: str, tagline: str) -> str:
         cards = '<div class="vs">Nothing in focus this week.</div>'
     font = lambda f: (FONTS / f).as_uri()
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
-@font-face {{ font-family: Mono; src: url("{font('IBMPlexMono-Regular.woff2')}"); font-weight: 400; }}
-@font-face {{ font-family: Mono; src: url("{font('IBMPlexMono-SemiBold.woff2')}"); font-weight: 600; }}
-@font-face {{ font-family: Cond; src: url("{font('IBMPlexSansCondensed-Bold.woff2')}"); font-weight: 700; }}
-@font-face {{ font-family: Serif; src: url("{font('SourceSerif4-Italic.woff2')}"); font-style: italic; }}
+@font-face {{ font-family: Mono; src: url("{font('FragmentMono-Regular.woff2')}"); font-weight: 400 700; }}
+@font-face {{ font-family: Cond; src: url("{font('FamiljenGrotesk-Bold.woff2')}"); font-weight: 700; }}
+@font-face {{ font-family: Serif; src: url("{font('LibreCaslonText-Italic.woff2')}"); font-style: italic; }}
 * {{ margin: 0; padding: 0; box-sizing: border-box; }}
 html, body {{ width: 1200px; height: 630px; overflow: hidden; background: {PAPER}; color: {INK}; }}
 body {{ display: grid; grid-template-rows: 96px 1fr; font-family: Mono, monospace; }}
 header {{ background: {INK}; color: {PAPER}; display: flex; align-items: baseline; gap: 22px; padding: 22px 48px 0; }}
-.mark {{ font-family: Cond, "Arial Narrow", sans-serif; font-weight: 700; font-size: 54px; letter-spacing: -1px; }}
-.mark i {{ color: {HOT}; font-style: normal; }}
+.mark {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 54px; letter-spacing: -1px; }}
 .tag {{ font-family: Serif, Georgia, serif; font-style: italic; font-size: 28px; color: #d8d6ce; }}
 main {{ display: grid; grid-template-columns: 1fr 560px; gap: 36px; padding: 30px 48px 40px; }}
 .strip {{ font-size: 17px; letter-spacing: 1px; text-transform: uppercase; color: #3d3b36; padding-bottom: 14px;
           border-bottom: 2px solid {INK}; }}
-h1 {{ font-family: Cond, "Arial Narrow", sans-serif; font-weight: 700; font-size: 84px; line-height: 0.98;
+h1 {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 72px; line-height: 0.98;
       letter-spacing: -1.5px; margin-top: 34px; }}
 .dark {{ background: {INK}; color: {PAPER}; padding: 26px 30px; display: flex; flex-direction: column; gap: 18px; }}
 .kicker {{ color: {HOT}; font-weight: 600; font-size: 18px; letter-spacing: 2px; }}
@@ -107,7 +106,7 @@ h1 {{ font-family: Cond, "Arial Narrow", sans-serif; font-weight: 700; font-size
 .item:not(.big) .num {{ font-size: 44px; }}
 .item:not(.big) .vs {{ grid-column: 1 / -1; margin: 0; }}
 </style></head><body>
-<header><span class="mark">{e(title)}<i>.</i></span><span class="tag">{e(tagline)}</span></header>
+<header><span class="mark">{e(title)}</span><span class="tag">{e(tagline)}</span></header>
 <main>
   <section><div class="strip">MMWR week {cur['week']} · ending {e(ending)}</div>
   <h1>{head['above']} of {total} diseases are above baseline this week.</h1></section>
@@ -115,24 +114,116 @@ h1 {{ font-family: Cond, "Arial Narrow", sans-serif; font-weight: 700; font-size
 </main></body></html>"""
 
 
-def render(summary: dict, title: str, path: Path, tagline: str = "") -> Path:
+def screenshot(page_html: str, path: Path, width: int, height: int) -> Path | None:
+    """Draw an HTML page with headless Chrome. Returns None when there's no Chrome or the shot fails."""
     path.parent.mkdir(parents=True, exist_ok=True)
     chrome = find_chrome()
-    if chrome:
-        with tempfile.TemporaryDirectory() as tmp:
-            page = Path(tmp) / "card.html"
-            page.write_text(card_html(summary, title, tagline), encoding="utf-8")
-            try:
-                subprocess.run([chrome, "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars",
-                                "--force-device-scale-factor=1", "--window-size=1200,630", "--virtual-time-budget=3000",
-                                "--allow-file-access-from-files", f"--user-data-dir={tmp}/profile",
-                                f"--screenshot={path.resolve()}", page.as_uri()],
-                               check=True, capture_output=True, timeout=60)
-                if path.exists() and path.stat().st_size > 10_000:
-                    return path
-            except (subprocess.SubprocessError, OSError):
-                pass
+    if not chrome:
+        return None
+    with tempfile.TemporaryDirectory() as tmp:
+        page = Path(tmp) / "page.html"
+        page.write_text(page_html, encoding="utf-8")
+        try:
+            subprocess.run([chrome, "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars",
+                            "--force-device-scale-factor=1", f"--window-size={width},{height}", "--virtual-time-budget=3000",
+                            "--allow-file-access-from-files", f"--user-data-dir={tmp}/profile",
+                            f"--screenshot={path.resolve()}", page.as_uri()],
+                           check=True, capture_output=True, timeout=60)
+        except (subprocess.SubprocessError, OSError):
+            return None
+    return path if path.exists() and path.stat().st_size > 300 else None
+
+
+def render(summary: dict, title: str, path: Path, tagline: str = "") -> Path:
+    shot = screenshot(card_html(summary, title, tagline), path, 1200, 630)
+    if shot and shot.stat().st_size > 10_000:
+        return shot
     return render_matplotlib(summary, title, path)
+
+
+def _fonts_css() -> str:
+    font = lambda f: (FONTS / f).as_uri()
+    return (f'@font-face {{ font-family: Mono; src: url("{font("FragmentMono-Regular.woff2")}"); font-weight: 400 700; }}\n'
+            f'@font-face {{ font-family: Cond; src: url("{font("FamiljenGrotesk-Bold.woff2")}"); font-weight: 700; }}\n'
+            f'@font-face {{ font-family: Serif; src: url("{font("LibreCaslonText-Italic.woff2")}"); font-style: italic; }}\n')
+
+
+def swoosh_series() -> tuple[list, list, list, list]:
+    """A made-up season for the brand images, drawn like a site panel: a winter-peaking baseline band with
+    week-to-week jitter, its median, and this year's line climbing out of the band in late fall. Seeded, so the
+    images are the same every build."""
+    rnd = random.Random(47)
+    n, now = 52, 46
+    season = [0.62 + 0.22 * math.cos((i - 4) / n * 2 * math.pi) for i in range(n)]
+    noise = lambda a: [rnd.gauss(0, a) for _ in range(n)]
+    smooth = lambda v: [sum(v[max(0, i - 1):i + 2]) / len(v[max(0, i - 1):i + 2]) for i in range(n)]
+    med = smooth([s + e for s, e in zip(season, noise(0.025))])
+    width = smooth([0.10 + abs(e) for e in noise(0.05)])
+    lo = [m - w * 0.9 for m, w in zip(med, width)]
+    hi = [m + w * 1.1 for m, w in zip(med, width)]
+    cur = [med[i] + rnd.gauss(0, 0.035) + (0 if i < 36 else 0.62 * ((i - 36) / (now - 36)) ** 1.7) for i in range(now + 1)]
+    return lo, hi, med, cur
+
+
+def swoosh_svg(w: int, h: int, k: float) -> str:
+    lo, hi, med, cur = swoosh_series()
+    n = len(lo)
+    top, bot = max(max(hi), max(cur)) * 1.04, min(lo) * 0.9
+    x = lambda i: i * w / (n - 1)
+    y = lambda v: h * (top - v) / (top - bot)
+    pts = lambda vs: " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in enumerate(vs))
+    band = pts(hi) + " " + " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in reversed(list(enumerate(lo))))
+    ticks = "".join(f'<text x="{x(round(m * 52 / 12)):.0f}" y="{h + 34 * k:.0f}" fill="#77756e" font-size="{20 * k:.0f}" '
+                    f'font-family="Mono, monospace">{lab}</text>' for m, lab in [(0, "Jan"), (3, "Apr"), (6, "Jul"), (9, "Oct")])
+    return (f'<svg width="{w}" height="{h + 44 * k:.0f}" overflow="visible">'
+            f'<polygon points="{band}" fill="#262624"/>'
+            f'<polyline points="{pts(med)}" fill="none" stroke="#77756e" stroke-width="{2 * k:.1f}" stroke-dasharray="{7 * k:.0f} {7 * k:.0f}"/>'
+            f'<line x1="0" x2="{w}" y1="{h}" y2="{h}" stroke="#3a3a38" stroke-width="{2 * k:.1f}"/>{ticks}'
+            f'<polyline points="{pts(cur)}" fill="none" stroke="{HOT}" stroke-width="{6 * k:.1f}" stroke-linejoin="round" stroke-linecap="round"/>'
+            f'<circle cx="{x(len(cur) - 1):.1f}" cy="{y(cur[-1]):.1f}" r="{10 * k:.1f}" fill="{HOT}"/></svg>')
+
+
+def brand_html(title: str, tagline: str, url: str, width: int, height: int) -> str:
+    """The brand card used for the shareable image and the default link preview: wordmark, tagline, address and
+    the swoosh panel. Sizes are set for 1600x900 and scaled."""
+    e = html.escape
+    host = url.split("//", 1)[-1].rstrip("/")
+    k = width / 1600
+    chart_h = int(height - k * (60 + 184 * 0.9 + 14 + 52 * 1.3 + 40 + 46 + 44))
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>
+{_fonts_css()}* {{ margin: 0; padding: 0; box-sizing: border-box; }}
+html, body {{ width: {width}px; height: {height}px; overflow: hidden; background: {INK}; color: {PAPER}; }}
+body {{ padding: {60 * k:.0f}px {72 * k:.0f}px; position: relative; }}
+.mark {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: {184 * k:.0f}px; letter-spacing: -0.025em; line-height: 0.9; }}
+.tag {{ font-family: Serif, Georgia, serif; font-style: italic; font-size: {52 * k:.0f}px; color: #d8d6ce; margin-top: {14 * k:.0f}px; }}
+.url {{ position: absolute; right: {72 * k:.0f}px; top: {78 * k:.0f}px; font-family: Mono, monospace; font-size: {30 * k:.0f}px; color: {HOT}; }}
+.chart {{ position: absolute; left: {72 * k:.0f}px; right: {72 * k:.0f}px; bottom: {46 * k:.0f}px; }}
+</style></head><body>
+<div class="mark">{e(title)}</div><div class="tag">{e(tagline)}</div>
+<div class="url">{e(host)}</div>
+<div class="chart">{swoosh_svg(int(width - 144 * k), chart_h, k)}</div>
+</body></html>"""
+
+
+def render_brand(img_dir: Path, title: str, tagline: str, url: str) -> list[Path]:
+    """Redraw the brand images with the site's fonts: the default link preview (1200x630), the shareable image
+    (1600x900) and the home-screen icon (from favicon.svg). Leaves the committed files alone without Chrome."""
+    made = []
+    for name, w, h in (("og-default.png", 1200, 630), ("share.png", 1600, 900)):
+        if screenshot(brand_html(title, tagline, url, w, h), img_dir / name, w, h):
+            made.append(img_dir / name)
+    svg = (img_dir / "favicon.svg").read_text(encoding="utf-8")
+    svg = svg.replace('rx="4"', 'rx="0"')   # iOS rounds the corners itself
+    # Chrome won't open a window as small as 180px, so draw at 3x and scale down (Pillow comes with matplotlib)
+    icon = ('<!doctype html><html><head><style>*{margin:0}html,body{width:540px;height:540px;overflow:hidden;background:#0e0e0e}'
+            'svg{width:540px;height:540px;display:block}</style></head><body>' + svg + '</body></html>')
+    big = img_dir / "apple-touch-icon@3x.png"
+    if screenshot(icon, big, 540, 540):
+        from PIL import Image
+        Image.open(big).convert("RGB").resize((180, 180), Image.LANCZOS).save(img_dir / "apple-touch-icon.png")
+        big.unlink()
+        made.append(img_dir / "apple-touch-icon.png")
+    return made
 
 
 def render_matplotlib(summary: dict, title: str, path: Path) -> Path:
