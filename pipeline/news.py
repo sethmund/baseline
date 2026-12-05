@@ -26,6 +26,8 @@ from .feeds import parse_date, parse_feed, parse_who_don, strip_html
 
 log = logging.getLogger(__name__)
 STATE = DATA / "state" / "news_state.json"
+ARCHIVE = DATA / "state" / "news_archive.json"
+ARCHIVE_DAYS = 10   # enough for the Monday email to look back over the full previous week
 TRACKING = re.compile(r"^(utm_|fbclid$|gclid$|mc_|ocid$|cmpid$|smid$|ref$|ref_src$|src$|cid$|_ga$|guccounter$|taid$|ito$)")
 NUMBER = re.compile(r"(?<![\w.])(\d{1,3}(?:,\d{3})+|\d+)(?![\w.]|%)")
 COUNTY = re.compile(r"\b([A-Z][a-z]+(?: [A-Z][a-z]+)?) County\b")
@@ -606,6 +608,23 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     return ranked
 
 
+def update_archive(items: list[dict], now, path: Path = ARCHIVE) -> list[dict]:
+    """Keep every item that made the news list in the last ARCHIVE_DAYS, so a weekly recap can see stories that
+    have already rolled off news.json. An item seen again keeps its highest score."""
+    old = load_json(path) if path.exists() else []
+    by_id = {x["id"]: x for x in old if x.get("id")}
+    for it in items:
+        prev = by_id.get(it.get("id"))
+        if prev is None or (it.get("score") or 0) >= (prev.get("score") or 0):
+            by_id[it["id"]] = {k: it.get(k) for k in ("id", "title", "url", "outlet", "domain", "published_at", "pathogens",
+                                                      "location", "score", "score_reasons", "topic")}
+    cutoff = (now - dt.timedelta(days=ARCHIVE_DAYS)).isoformat()
+    kept = sorted((x for x in by_id.values() if (x.get("published_at") or "") >= cutoff),
+                  key=lambda x: x.get("published_at") or "", reverse=True)
+    write_json(path, kept, compact=True)
+    return kept
+
+
 def run(fetch=http_get, out_dir: Path = PROCESSED, state_path: Path = STATE) -> list[dict]:
     cfg = load_json(CONFIG / "news.json")
     ov_path = CONTENT / "news_overrides.json"
@@ -620,6 +639,7 @@ def run(fetch=http_get, out_dir: Path = PROCESSED, state_path: Path = STATE) -> 
     if changed:
         write_json(out_path, items)
         write_json(state_path, st, compact=True)
+        update_archive(items, now, state_path.parent / ARCHIVE.name)
     log.info("news: %d items from %d fetched (%d feed errors)%s", len(items), len(raw), len(errors),
              "" if changed else "; no change")
     return items

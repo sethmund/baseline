@@ -40,6 +40,12 @@ jobs:
           if [ ! -f web/assets/fonts/FragmentMono-Regular.woff2 ]; then python scripts/get_fonts.py || echo "fonts unavailable; using system fonts"; fi
           python scripts/get_geo.py || echo "county shapes unavailable; maps stay at state level"
       - run: python -m pipeline site --prod
+      # link-card images for the Bluesky job below, which runs only after the site is live
+      - uses: actions/upload-artifact@v4
+        with:
+          name: og-cards
+          path: site/og
+          retention-days: 2
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
@@ -57,3 +63,31 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  # Off until you set the repository variable BLUESKY_ENABLED to "true", with the secrets BLUESKY_HANDLE and
+  # BLUESKY_APP_PASSWORD (Bluesky > Settings > Privacy and security > App passwords). Runs after the site is live, so
+  # every link works when it's posted. A failure here never touches the deploy.
+  bluesky:
+    needs: deploy
+    if: vars.BLUESKY_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: og-cards
+          path: site/og
+      - name: Post what's due
+        env:
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+        run: python -m pipeline bluesky

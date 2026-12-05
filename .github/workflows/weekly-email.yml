@@ -1,0 +1,27 @@
+name: Weekly email draft
+
+# Monday early morning: builds last week's recap and saves it in Kit as a draft. Nothing is sent until you send it
+# from Kit. Needs the KIT_API_KEY secret (Kit > Settings > Developer > API keys, a v4 key).
+on:
+  schedule:
+    - cron: "17 10 * * 1"   # Monday 4:17 am Central in winter, 5:17 in summer
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Save the draft in Kit
+        env:
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+        run: python -m pipeline email
