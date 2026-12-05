@@ -148,8 +148,9 @@ def baseline_motif(width: int, height: int) -> str:
     mid = [0.55 + 0.18 * math.sin(i / n * 2 * math.pi + 2.2) for i in range(n)]
     lo = [m - 0.10 for m in mid]
     hi = [m + 0.12 for m in mid]
-    cur = [mid[i] + (0.02 * math.sin(i * 1.7) if i < 34 else 0.03 + 0.38 * ((i - 34) / 17) ** 1.5) for i in range(n)]
-    y = lambda v: height * (1 - v / 1.3)
+    cur = [mid[i] + (0.02 * math.sin(i * 1.7) if i < 34 else 0.03 + 0.52 * ((i - 34) / 17) ** 1.5) for i in range(n)]
+    top, bottom = max(max(hi), max(cur)), min(lo)
+    y = lambda v: 6 + (height - 12) * (top - v) / (top - bottom)   # fill the box, a few px of room for the line
     band = " ".join(f"{x:.1f},{y(v):.1f}" for x, v in zip(xs, hi)) + " " + \
         " ".join(f"{x:.1f},{y(v):.1f}" for x, v in zip(reversed(xs), reversed(lo)))
     line = lambda vs: " ".join(f"{x:.1f},{y(v):.1f}" for x, v in zip(xs, vs))
@@ -166,19 +167,20 @@ def brand_html(title: str, tagline: str, url: str, width: int, height: int) -> s
     e = html.escape
     font = lambda f: (FONTS / f).as_uri()
     host = url.split("//", 1)[-1].rstrip("/")
+    k = width / 1600   # sizes are set for 1600 wide and scaled
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face {{ font-family: Mono; src: url("{font('FragmentMono-Regular.woff2')}"); }}
 @font-face {{ font-family: Cond; src: url("{font('FamiljenGrotesk-Bold.woff2')}"); font-weight: 700; }}
 @font-face {{ font-family: Serif; src: url("{font('LibreCaslonText-Italic.woff2')}"); font-style: italic; }}
 * {{ margin: 0; padding: 0; box-sizing: border-box; }}
 html, body {{ width: {width}px; height: {height}px; overflow: hidden; background: {INK}; color: {PAPER}; }}
-body {{ position: relative; padding: 84px 90px; }}
-.mark {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 128px; letter-spacing: -2px; line-height: 1; }}
-.tag {{ font-family: Serif, Georgia, serif; font-style: italic; font-size: 40px; color: #d8d6ce; margin-top: 18px; }}
-.url {{ position: absolute; right: 90px; top: 98px; font-family: Mono, monospace; font-size: 26px; color: {HOT}; }}
-.motif {{ position: absolute; right: 0; bottom: 0; }}
+body {{ position: relative; padding: {k * 64:.0f}px {k * 76:.0f}px; }}
+.mark {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: {k * 190:.0f}px; letter-spacing: -0.02em; line-height: 0.95; }}
+.tag {{ font-family: Serif, Georgia, serif; font-style: italic; font-size: {k * 58:.0f}px; color: #d8d6ce; margin-top: {k * 14:.0f}px; }}
+.url {{ position: absolute; right: {k * 76:.0f}px; top: {k * 76:.0f}px; font-family: Mono, monospace; font-size: {k * 36:.0f}px; color: {HOT}; }}
+.motif {{ position: absolute; left: 0; bottom: {k * 24:.0f}px; }}
 </style></head><body>
-<div class="motif">{baseline_motif(width, int(height * 0.48))}</div>
+<div class="motif">{baseline_motif(width, int(height * 0.66))}</div>
 <div class="mark">{e(title)}</div>
 <div class="tag">{e(tagline)}</div>
 <div class="url">{e(host)}</div>
