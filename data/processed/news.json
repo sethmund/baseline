@@ -13,7 +13,7 @@
     "location": "Indiana",
     "score": 10.0,
     "is_novel": false,
-    "related": 13,
+    "related": 14,
     "score_reasons": [
       "mortality",
       "us",
@@ -176,9 +176,9 @@
       "Influenza"
     ],
     "location": "Iran",
-    "score": 5.5,
+    "score": 5.75,
     "is_novel": true,
-    "related": 0,
+    "related": 1,
     "score_reasons": [
       "us",
       "novel"
@@ -199,9 +199,9 @@
       "Measles"
     ],
     "location": "Missouri",
-    "score": 5.5,
+    "score": 5.75,
     "is_novel": true,
-    "related": 0,
+    "related": 1,
     "score_reasons": [
       "us",
       "novel"
@@ -209,6 +209,53 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "1aa4c9f98a5c",
+    "title": "Flu cases rising earlier than usual in Kentucky, CDC reports",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjNDlqRTJ3c2tXeU1NeUxrNTFkaGFFMUZiUm1pSzd6NTFFMDE4eVR5czNFaWRCWURaWkxkUURPbjd5WG14V195V3d2QW5MZUxrellia2VIRHRQX0pCb0JUai1KLWNOSlBnY0YtNVhHUWh1VUdqUmluRjN5VVhXemM?oc=5",
+    "domain": "aol.com",
+    "outlet": "AOL.com",
+    "tier": "local",
+    "published_at": "2026-12-04T21:40:29+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "Kentucky",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
+    "id": "02c4273bc61b",
+    "title": "Weekend Wrap-Up: CDC Put in Writing That a Chico Swimming Hole Passed Its Water Test While the Outbreak Strain Sat in the Sediment and Three Children Developed Kidney Failure. FDA Opened the Largest E. coli O145 Outbreak on the American Record",
+    "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQcGFKVlNGMmRrVUdXbTk4VTBQajN4eVA1bnJRb1c2elY1RnA4VDdpbjRhdUNtU0NvNTlKc3VKclNlQlUzTWFiSEJRMkN1amI3b2VMMWY5SFI4UTI2TGdmNGdHZ1hwNHVWblJqTVlDN01YYU9remJxT2cxUE10bWE2eVUweHJuanZ1WWZnaUlPX05MY09Qclg0cGpISm9JQnVwSXRHeXJmaHdYUjE2YURaYk01YjdVM2JPUjNKaFpLXzFPUXp6Q3BtUjVQYnVKYjRZV2ttaG9FOXhOWVQ2cC1FUldFODNrb2N1QTR1SjBwUnFkejFJdkgxMGRkckJ2V0ZRaTJuY2FjVHJEc1A0QjBnOGZaZ0F5X3FUWm9FeXFTRXZiM1I3VWZoR1pUbm5FVHhjblVXTUZhV3ZSRDA2U0szLU1aNnZZbFdRbVkxVXA4M2kybC1p?oc=5",
+    "domain": "marlerblog.com",
+    "outlet": "Marler Blog",
+    "tier": "local",
+    "published_at": "2026-12-05T16:24:49+00:00",
+    "pathogens": [
+      "E. coli"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "193351cee99b",
@@ -304,6 +351,28 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "70aac20031aa",
+    "title": "Japan's Kyushu region confirms first bird flu outbreak",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakRZZTJQMEVhdU9ERjNEZXNCdU01Z3RyenN2ZzNoanZJZmVReTdDaGdlcHk1MGh3VTExNHF5RVNOcWRRQ2lycnUzcVR5cEdFd3NHYlpld2t1VDMtVDYybUxjazEtUnRyT1dCU19JQk5MblRYMFlWLXltX2xtQ3MxVS1wQ3A0QkI5cllxSVctczM1STFkMjItQVRab2RvVF9sUnNMN1BreDBDenNzaXgyOUNHQjZOMGZpXzRr?oc=5",
+    "domain": "thestar.com.my",
+    "outlet": "The Star",
+    "tier": "local",
+    "published_at": "2026-12-05T10:30:00+00:00",
+    "pathogens": [
+      "H5N1"
+    ],
+    "location": "Japan",
+    "score": 4.5,
+    "is_novel": true,
+    "related": 2,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
   },
   {
     "id": "793cc7852bbe",
@@ -441,28 +510,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.0
-  },
-  {
-    "id": "70aac20031aa",
-    "title": "Japan's Kyushu region confirms first bird flu outbreak",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakRZZTJQMEVhdU9ERjNEZXNCdU01Z3RyenN2ZzNoanZJZmVReTdDaGdlcHk1MGh3VTExNHF5RVNOcWRRQ2lycnUzcVR5cEdFd3NHYlpld2t1VDMtVDYybUxjazEtUnRyT1dCU19JQk5MblRYMFlWLXltX2xtQ3MxVS1wQ3A0QkI5cllxSVctczM1STFkMjItQVRab2RvVF9sUnNMN1BreDBDenNzaXgyOUNHQjZOMGZpXzRr?oc=5",
-    "domain": "thestar.com.my",
-    "outlet": "The Star",
-    "tier": "local",
-    "published_at": "2026-12-05T10:30:00+00:00",
-    "pathogens": [
-      "H5N1"
-    ],
-    "location": "Japan",
-    "score": 4.25,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
   },
   {
     "id": "acec7a6f357b",
@@ -737,6 +784,48 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "d264b9525fca",
+    "title": "Second measles death reported in New York amid ongoing outbreak",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONVVRUFZ2ekpjS1hXTTQ4VUoxNm5ITGNWNHlUa2lpdTI0cS14N0djZS1yVndPOEQwanpsWFVQN3RjUEl4QkR3bmpuT1RkdTNlcnhibWpqS05URDdESVlmSmNNT3BnM3dhMmNCZllTNHBUYURyNklROFN0X05TdU9HblJIcHEwallSTWFyOTBfRDA4TXREWDJN?oc=5",
+    "domain": "lohud.com",
+    "outlet": "The Journal News | lohud.com",
+    "tier": "local",
+    "published_at": "2026-12-05T15:33:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
+    "id": "de19e74f1b19",
+    "title": "Moderna Bets on Personalized Cancer Vaccine, Phase 3 Data and AI Speed-Up Become Key Tests",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMjE2Y25yRmo3YW41UU5Cb2FCb2Rla3JqQjN6dkdqYndqU3Nwd2xkSFh4YkFUTmkxVi1UYnFkbDVPMS1UVDhOaFFrSHc2T2ZlZGhrT2dJRXNZX0puY29JZVd2Sy1OdExYWmFCeDRNdnIxaDdvUkVkN05LUVEzamp1QVNXMjFqdVVFOThEX0FGaEtlZDNsNjc1ZlF5MldLRkJMQWpoUlFEcjBLQS1TZ2V2SC1TeU5TbnFuX1NqNG1FYw?oc=5",
+    "domain": "nai500.com",
+    "outlet": "NAI500",
+    "tier": "local",
+    "published_at": "2026-12-05T14:56:06+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "clinical_amr"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
   },
   {
     "id": "e1b1a8b8e665",
@@ -1057,29 +1146,6 @@
     "base_score": 7.0
   },
   {
-    "id": "84c34b80cec3",
-    "title": "Franklin County urges pet vaccinations after puppy dies and rabies cases rise",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGpWT091SFA2bWx2MEF5VmVYQ3JoQm9aM3hOTGZKSURITXdFYThOTFlhVU9VeFVoYjdOMDMyY1QzTTJPMkstSFdlTmd6Z3RXTjlDbU5hd2NBMzkzWWFDY3hZOHViX3B1VXVNREdoM0ZJTjdrTklSWEhhREVhQlVsVEdjZzJCUmlKb2RxRFNn?oc=5",
-    "domain": "mynbc5.com",
-    "outlet": "WPTZ",
-    "tier": "local",
-    "published_at": "2026-12-04T22:55:00+00:00",
-    "pathogens": [
-      "Rabies"
-    ],
-    "location": "Franklin County",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.0
-  },
-  {
     "id": "d3192a147e96",
     "title": "Adult vaccines – Who needs them and why",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjR2THBEc0ZsUzdKa0lFcjJ0M3ZaMW5PZXNaUlItVk9vb1ZGUkZPeXNoNU9lcFNfNXJIbFRiN2FjOFdUR2lPbU1DUTNqSktORVI3dVhqN1dHTElyamt0czFKUGN5NDk4ZjMzRlR2NVJDYkJrRW5JY1RBT3AxNXFLVWxpakZtUTd0NUNRLTg3STZjNGwwaVFfWm5sUGdRYm850gGnAUFVX3lxTE5HVjVBaDIwVFhEcXd1LUhHNTNNVDNzMElnR2RhRHdEVEh5enFNZkZhRnVNdUxmTnZISnBYRDNpbjByUnhxSUVJQlFwNmhNcUo2c0oyWVdaaXN6Q09oRkhkUEl2bGRKNHBiLU9nck1hWWhKd19RMzJuX2VEbGlDNHpiQ2daYzIwa21MV3hBN2RVd3Fld1lUX0lkaVpEczdJSTh5OEV0ZXY0?oc=5",
@@ -1120,6 +1186,29 @@
     "ref": "",
     "topic": "",
     "base_score": 4.5
+  },
+  {
+    "id": "84c34b80cec3",
+    "title": "Franklin County urges pet vaccinations after puppy dies and rabies cases rise",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGpWT091SFA2bWx2MEF5VmVYQ3JoQm9aM3hOTGZKSURITXdFYThOTFlhVU9VeFVoYjdOMDMyY1QzTTJPMkstSFdlTmd6Z3RXTjlDbU5hd2NBMzkzWWFDY3hZOHViX3B1VXVNREdoM0ZJTjdrTklSWEhhREVhQlVsVEdjZzJCUmlKb2RxRFNn?oc=5",
+    "domain": "mynbc5.com",
+    "outlet": "WPTZ",
+    "tier": "local",
+    "published_at": "2026-12-04T22:55:00+00:00",
+    "pathogens": [
+      "Rabies"
+    ],
+    "location": "Franklin County",
+    "score": 5.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 5.0
   },
   {
     "id": "180c9e579074",
@@ -1202,7 +1291,7 @@
     "location": "Wisconsin",
     "score": 12.0,
     "is_novel": true,
-    "related": 87,
+    "related": 88,
     "score_reasons": [
       "mortality",
       "us",
@@ -1236,39 +1325,15 @@
     "base_score": 5.5
   },
   {
-    "id": "e52fce1e414d",
-    "title": "Second child dies in NY measles outbreak; Hochul extends disaster emergency",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdU5SLUUyMHZwWUFfbGlCWnZTQk9teFYwRHF5RTB2amJqU25rN1dXWERVQU1XTG95QW9uOThZRElFaEZjZ1BDcGMxb2ZuWjFaVk5aZGNRNnYtb0ZaN1A1QXMxQUZmUnNydW5SNGY0V0JYaC1YUWlFTEhDWFE0aEdMTG4wMjlzZjg5b25FdjNhMTVhM1IwWkd1eEFjVVBWQlpWSUZIa3B6YnYxUDVoQ1HSAbMBQVVfeXFMUFFBVUl0dG43M0oybnp2cDNGSzM5NTRkZExnR0dDUl80QXRSTDdock15cENYWjlDVGNTVEZ1RFplcUxfUmJ1VkJEeWlxdzlaZXRjTFF3bGxqcmhvWDRFNk1WN05JMEJ4UGZGZ2VjM2I0Z3NxRDd1cjFhRFlpbElyRnI0OWZaMzIweFJRLXM1ekRtcG1oc2gxcmYwR2ZUYjhLRldWSGNIR2dOTWo2LUNyeFpjNzA?oc=5",
-    "domain": "pix11.com",
-    "outlet": "PIX11",
+    "id": "e39564055df8",
+    "title": "Supreme Court Denies Religious Exemption Relief in Maine Vaccine Mandate Battle—Alito and Gorsuch Break Ranks",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVDNUYl8zUldzSTVNRWtzUmtabTFZeGZEZFJ2UXdyY2tWSmhiSGpIb3JySHNhUkFNUEZYWmJnNDZqdTFkS052dHV2SlVFTTNfYVJzSWRsZE1YT0ZzTHh6SVdoMGU0UU9QTk02OXVJbmxSX1pybHJ4MEU1UDB1ZXhwV1VHMzRCS0c3SlFLcExfUk9HWHZuZWhXMmc1VkZ1Wl9BNHhUZWNTTWZZRmpKRjB5MXBFOTEyYTQyMnJoN0ExdXE0a0N4cDY1X2tkOU1SVm5wR3J3RlJ0SWJOazRlUVhzVnozTQ?oc=5",
+    "domain": "trialsitenews.com",
+    "outlet": "TrialSite News",
     "tier": "local",
-    "published_at": "2026-12-05T01:31:15+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
-  },
-  {
-    "id": "f9180ad9384d",
-    "title": "US faces yearslong effort to regain measles elimination status, CDC says",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTZjbE9RalhuWVdJb2k0TFJkSlA4Y01DQVVLLUxfVVBsSzBRV0g2dVU3cnJzbThwRG9YZHlxZVlndTlndVRiaVI5bDBLVkxHeHdYZmk3RGFTWVExLUtTMU9JbUpZeVFhVVZNRU9QdW9mNElNR3JyT3gwRXJtMXRrYkhFNWxTbkd0TXRqS0hmdGx0VWdITUF2N1NoQ0JQY1hZbkE?oc=5",
-    "domain": "kjct8.com",
-    "outlet": "KJCT News 8",
-    "tier": "local",
-    "published_at": "2026-12-04T11:55:10+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
+    "published_at": "2026-12-04T12:42:23+00:00",
+    "pathogens": [],
+    "location": "Maine",
     "score": 4.5,
     "is_novel": false,
     "related": 0,
@@ -1277,7 +1342,7 @@
       "us"
     ],
     "ref": "",
-    "topic": "",
+    "topic": "policy",
     "base_score": 4.5
   },
   {
@@ -1292,70 +1357,6 @@
       "Measles"
     ],
     "location": "Hamilton County",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "87be83ae93b2",
-    "title": "Which states don't allow religious exemptions for school vaccines? Five, including Maine",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb1RFOUgwZ1RtbGZvYUNVYXlRQmVad2VYQm0xV3VOM0tCdHNtbnRVcmZTY19ZU2tueWJUdWQyZlgtVHpURFg5VW9iQWRpNkVSU0xSYlFQSTNaRXd5bHZhVXpPR1NiRDJESjEtTTZKZ0Y5ejRfcUhQQTVPVjU3S3pmdnpxQS1QelhzVmtUZy1iQ1F4dTBnU0ZCLXZMZFRJeHE2OXMxbTNsRG1BSUpDalM0bVpuNDFkWTdlSUE?oc=5",
-    "domain": "nacionale.com",
-    "outlet": "Nacionale",
-    "tier": "local",
-    "published_at": "2026-12-04T09:31:55+00:00",
-    "pathogens": [],
-    "location": "Maine",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "74c221e8dd2a",
-    "title": "GeoVax raises $5.92M to fund Phase 3 mpox vaccine trial",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON1dhVktKREJaclBoM0g2NnFqTFRfa3ByektzWG93VmF6LUpMS04wZG5sdXpmVkdJa19xRXc2VXZVODJ6b1BRZXN3eC1mY1dETFBhREtjTjBqZGhuWk1VY2tuOTBzbk1jWk50cWxaNWpabHljczQ4MjgwWENFdnRnLWhyMnRDNmlRS09ZTmdVaXRyQQ?oc=5",
-    "domain": "dealroom.co",
-    "outlet": "Dealroom",
-    "tier": "local",
-    "published_at": "2026-12-04T22:22:11+00:00",
-    "pathogens": [
-      "Mpox"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "clinical_amr"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
-    "id": "a010bb0383b5",
-    "title": "Supreme Court declines to block Maine’s school vaccination rules amid growing religious exemption battle",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX2MzaU5Cc1R3UDFsNXVyOEdCR1NqdDVsWklkd2xyTEdtdTEzYjdQTmVfaFdsQnM1SGMweEplQlB1emtJNlFsUXFTZUZQMFJJNE9GRDJqRlh5em9ubkZ4RFVONmgzTE5CY2VHbFE4MndYSXhBVDhJWE40NWI3VXh3RnBYM3YwWFUydk1BQWUxNUVYNjVhdVdiZ3VMTEEyalhTQndJNzAwaWhaem5iVS04Tk0yaGY2WFEtQWt0bDZwbnRjLWNGNGpJQ3V1MFdlWmJlN2c?oc=5",
-    "domain": "primetimer.com",
-    "outlet": "primetimer.com",
-    "tier": "local",
-    "published_at": "2026-12-04T08:04:00+00:00",
-    "pathogens": [],
-    "location": "Maine",
     "score": 4.5,
     "is_novel": false,
     "related": 0,
