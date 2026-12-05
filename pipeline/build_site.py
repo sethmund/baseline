@@ -288,7 +288,7 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
     template = (WEB / "disease.html").read_text(encoding="utf-8")
     cur = summary["current"]
     us = areas["US"]
-    pages, entries = [], []
+    pages, entries, latest = [], [], {}
     items = [(d, None) for d in summary["diseases"] if d["id"] in us["results"] and d["id"] in us["season"]]
     items += [(None, w) for w in summary.get("watchlist", [])]
     for d, w in items:
@@ -317,6 +317,11 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
             digest = hashlib.sha256(png.read_bytes()).hexdigest()[:8]
             og_rel = f"og/{did}-{cur['year']}-w{cur['week']:02d}-{digest}.png"
             png.rename(out / og_rel)
+        hits = [h for h in disease_pages.news_for(ref["meta"], name, news) if str(h.get("url", "")).startswith("https://")]
+        if hits:
+            latest[did] = [{"title": h.get("title", ""), "url": h["url"], "outlet": h.get("outlet") or h.get("domain", ""),
+                            "date": (h.get("published_at") or "")[:10], "location": h.get("location") or "",
+                            "us": "us" in (h.get("score_reasons") or [])} for h in hits[:6]]
         rel = f"disease/{did}/"
         page = dict(values, PAGE_TITLE=html.escape(name), PAGE_URL=rel,
                     PAGE_DESC=html.escape(disease_pages.description(name, r, w, cur)),
@@ -324,6 +329,8 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
         (folder / "index.html").write_text(render(template, page), encoding="utf-8")
         pages.append(rel)
         entries.append((name, did, label, cls))
+    # newest matched headlines per disease, for the In focus cards on the home page
+    (out / "data" / "disease_news.json").write_text(json.dumps(latest, separators=(",", ":")), encoding="utf-8")
     page = dict(values, PAGE_TITLE="Diseases", PAGE_URL="disease/",
                 PAGE_DESC=html.escape(f"Every disease {cfg['title']} tracks, with this week's US numbers, news and reference notes."),
                 PAGE_BODY=disease_pages.index_body(entries))
