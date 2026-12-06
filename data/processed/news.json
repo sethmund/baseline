@@ -1,5 +1,29 @@
 [
   {
+    "id": "982e066e29f3",
+    "title": "Mpox cases rise in Virginia as health officials identify new virus strain and warn of domestic transmission",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNENnbEY0b3JTcmtZYU1iVGpaanRhQVVwc1hVc2ptbTh5N3dBZXBORVpDUTN6Wmpaa0U3MXR4Xy1iajFYSm5sUDBuMFNOcjdyeTBON192eUZkUkM5dFJfVmoySG9SMF9XcnRfVlRULUxmUGluMVB5NS16LXFFWXJJZmg0cXpqSGJSLUtHQ3ZVYVNQRmt3U2tTZmtuWXBmb3p6ZHB6dzQ3NDJGOGJzeGtGRGJMQkx6TUZfaGRrTkFDTW11N3NjNFJ5QmRaMlQ4TGxLaHE4TkM1VQ?oc=5",
+    "domain": "legacynewspaper.com",
+    "outlet": "The Legacy Newspaper",
+    "tier": "local",
+    "published_at": "2026-12-06T06:00:33+00:00",
+    "pathogens": [
+      "Mpox"
+    ],
+    "location": "Virginia",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "new_variant",
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "7fb76c129f5d",
     "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFRKUFZlQktld2tCZHVHRHdLUnNRTVpXVGdPTXM1MS12ckxkcGRYVUZrOGNaZHhJRm9FQ0RHczNXRTlEYjg5Z3NHeTFQNnBwZFBOQ0FETGFoYkI3VzBkNS1sdE1lRGRZVndqZ3o5UHpfX2FBMGlDNl9SX0JweEtPMlVrcmNBNHF0U09vcw?oc=5",
@@ -80,9 +104,9 @@
       "Measles"
     ],
     "location": "Minnesota",
-    "score": 5.5,
+    "score": 5.75,
     "is_novel": false,
-    "related": 0,
+    "related": 1,
     "score_reasons": [
       "first_local",
       "us"
@@ -233,6 +257,29 @@
     "base_score": 8.5
   },
   {
+    "id": "35e23aac90d2",
+    "title": "CDC issues first measles health alert in more than a year as US cases hit 35-year high",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSEpObUtPZnR5Tm9YMkpEbUR6MVRXQldET1RtT3owSTdBelNzVXAzODVqLUkxOHhRUjhDN2xyb3JIOENZYW1QaDZtdVB0VElqcWJhOFdUTFI3QlUyT1c5TlhHTU9yX0U2eVFwbS02NU51RDV1N0t6QzBmQ3NlX3ZVRE42a0pVWjJpSl9PTkx5RXhvR0tWb0dvaWFvRy1jQmlrLWpPOE1mdl9haGltdGJqWUx6YmxlcGdpRWhIRXZuU0VkZHZvalF4ZGN6dnN4Q0ozNjhzMzd3?oc=5",
+    "domain": "wusa9.com",
+    "outlet": "WUSA9",
+    "tier": "local",
+    "published_at": "2026-12-06T04:37:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
+  },
+  {
     "id": "f125fd94b016",
     "title": "After US officially loses measles elimination status, RFK Jr. says will 'work to regain' it",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRWp3d1BDLW1tYkhyOVRxeDVkYXBKTkg4R0ZMaFdzR0VOTjRMNDZ1eTNwMnRCbHdRdGlsblNVSlp2SXRJTENlWUl1Y1dUOWFMV2ltVVFUWno2Qnc4ZlE5dVJUXzFQRGl6cWFVVTRyOWFYT2Jxb1hzYXZtcG5EU1F1QXh2TTEzMUxQZW1MRF9semh6U3YtbGhPZnRob0J4Z9IBowFBVV95cUxPaTZZX0FOWXJuOHp1V2NYQmxrWHRtNGJyYjlUTnlxT0xkbnhreW9EaUR2QTJmbnI4RkNaZTlVNUJEOGllenE3TUdFS0FSWXBPWHJoYjI3cFRTSlRRNHNnUTI5T3g0ZkYtal9aS2l1cFRlN2JKa01OUEdiZjB5NkpkLU9oTUswbGFuSUt3RnNMeGNPRWliZ0VFVV9JeHB5YWdmSzJJ?oc=5",
@@ -371,6 +418,29 @@
     "base_score": 4.5
   },
   {
+    "id": "a141eafac1f9",
+    "title": "CDC Warns of Holiday Measles Spread After US Loses Elimination Status",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQjZBa2tDbWVsYnBGc2R5Y3kydWhxMFBtSld2Nl9hN2xWWEg3Y1IwT0FVMnJFMHQ1eXhwWTdSSjUwU3pZdkl2VzNCSVprMFZHX3lfekVMQmRpXzhaU3J6RlMzLXNRcE54NTlfVmRJYXplNFY5S2hLN3poNnVjRXNvMVpGWQ?oc=5",
+    "domain": "newsmax.com",
+    "outlet": "Newsmax",
+    "tier": "local",
+    "published_at": "2026-12-05T19:44:38+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
+  },
+  {
     "id": "02c4273bc61b",
     "title": "Weekend Wrap-Up: CDC Put in Writing That a Chico Swimming Hole Passed Its Water Test While the Outbreak Strain Sat in the Sediment and Three Children Developed Kidney Failure. FDA Opened the Largest E. coli O145 Outbreak on the American Record",
     "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQcGFKVlNGMmRrVUdXbTk4VTBQajN4eVA1bnJRb1c2elY1RnA4VDdpbjRhdUNtU0NvNTlKc3VKclNlQlUzTWFiSEJRMkN1amI3b2VMMWY5SFI4UTI2TGdmNGdHZ1hwNHVWblJqTVlDN01YYU9remJxT2cxUE10bWE2eVUweHJuanZ1WWZnaUlPX05MY09Qclg0cGpISm9JQnVwSXRHeXJmaHdYUjE2YURaYk01YjdVM2JPUjNKaFpLXzFPUXp6Q3BtUjVQYnVKYjRZV2ttaG9FOXhOWVQ2cC1FUldFODNrb2N1QTR1SjBwUnFkejFJdkgxMGRkckJ2V0ZRaTJuY2FjVHJEc1A0QjBnOGZaZ0F5X3FUWm9FeXFTRXZiM1I3VWZoR1pUbm5FVHhjblVXTUZhV3ZSRDA2U0szLU1aNnZZbFdRbVkxVXA4M2kybC1p?oc=5",
@@ -460,6 +530,29 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
+  },
+  {
+    "id": "f159de7a832e",
+    "title": "US flu season surge: CDC reports high flu activity in 30 states, urges Americans to get vaccinated | Hindustan Times",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPYzRocklXQlZ4cFJSdUgwNmJpWG8zeFJuc0N5ZU4ybS1TVFE3eTZrY0xZRmN0QlNyc19COEFPajFyeXpwZ2FwTVRfYzRZSzFUQ2xNOWRDVHBTdUhnQkNuOFlNbEJCM1lueU5fY1Rtbjk4N21GMzBxN1RaSFNoanphbF9IYm9VUGFwMDZsQXQ2N2pNalFHcGpDSnN0SWpKVTFCamRqWXJ0WkgyRjhqVVh1cklNS2NVNmlqMld1Z2UtdERvXzBZU3RWY3BFQm1VQXd6S3lYV0VGM25Tc25kdmw3OWhpaFJ6SGtyQkRDMXdyTHFCOURWbmZZWGdWNNIBgAJBVV95cUxNT2dzSm1IbUNKV2syZ1MtLTVqQjVsYmRqZGluVUFZc3NReDYwWm1mZTFBSzV6eHp1M25tMkdrbWxVSkdJZ2VnYnFvTjdaMktHQVZaVTE4NWZISUVQM1JQVEpacGlMVDZYQUdiTmpORlMxQ05kNnV6eVp2ZDRsb2ZEOFNLUDg3c3FiNWd3R2h4azdoSHNGZVFiOUY0SXQyMlZEU0txTzB1b1JGZ0RBZnVDdjk3VXZ6d0dqcnBITHl6UjFSRjhBQjl2WjAtazFrdDRER0ExUGVxc2RlZVFJZVNuYnVGOWo5cndCRFhsaThXczRmeXZuNnAyd1hWMW5NR2JD?oc=5",
+    "domain": "hindustantimes.com",
+    "outlet": "Hindustan Times",
+    "tier": "local",
+    "published_at": "2026-12-05T08:29:55+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "",
+    "score": 4.75,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "d68ad1bd0a50",
@@ -622,29 +715,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
-  },
-  {
-    "id": "f159de7a832e",
-    "title": "US flu season surge: CDC reports high flu activity in 30 states, urges Americans to get vaccinated | Hindustan Times",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPYzRocklXQlZ4cFJSdUgwNmJpWG8zeFJuc0N5ZU4ybS1TVFE3eTZrY0xZRmN0QlNyc19COEFPajFyeXpwZ2FwTVRfYzRZSzFUQ2xNOWRDVHBTdUhnQkNuOFlNbEJCM1lueU5fY1Rtbjk4N21GMzBxN1RaSFNoanphbF9IYm9VUGFwMDZsQXQ2N2pNalFHcGpDSnN0SWpKVTFCamRqWXJ0WkgyRjhqVVh1cklNS2NVNmlqMld1Z2UtdERvXzBZU3RWY3BFQm1VQXd6S3lYV0VGM25Tc25kdmw3OWhpaFJ6SGtyQkRDMXdyTHFCOURWbmZZWGdWNNIBgAJBVV95cUxNT2dzSm1IbUNKV2syZ1MtLTVqQjVsYmRqZGluVUFZc3NReDYwWm1mZTFBSzV6eHp1M25tMkdrbWxVSkdJZ2VnYnFvTjdaMktHQVZaVTE4NWZISUVQM1JQVEpacGlMVDZYQUdiTmpORlMxQ05kNnV6eVp2ZDRsb2ZEOFNLUDg3c3FiNWd3R2h4azdoSHNGZVFiOUY0SXQyMlZEU0txTzB1b1JGZ0RBZnVDdjk3VXZ6d0dqcnBITHl6UjFSRjhBQjl2WjAtazFrdDRER0ExUGVxc2RlZVFJZVNuYnVGOWo5cndCRFhsaThXczRmeXZuNnAyd1hWMW5NR2JD?oc=5",
-    "domain": "hindustantimes.com",
-    "outlet": "Hindustan Times",
-    "tier": "local",
-    "published_at": "2026-12-05T08:29:55+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
   },
   {
     "id": "e6672a55d68c",
@@ -924,6 +994,26 @@
     "base_score": 5.5
   },
   {
+    "id": "94bd3136f918",
+    "title": "Connecticut vaccine coverage changes Jan. 1. What your insurance must cover",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX0RMb1lFa1pkRGR6MkVzT3Y3cl96QUJ6OFNqTUxTMk5KakYwYVFsQ1FHWHhYYjMzYVptSG1pYW5Gc0E1VUYxakl3NlVZUE9WS0hHWGpkN0dTeUkwSUM5OVp6QkZUN20waldJVEV4elRYVjRoSFhUbmZGRGtRRlpEMDlOb28wS3hXdWRzQVdMcmNlbVRVUjZfLVpQejBucnA4N0E?oc=5",
+    "domain": "stamfordadvocate.com",
+    "outlet": "Stamford Advocate",
+    "tier": "local",
+    "published_at": "2026-12-06T09:04:51+00:00",
+    "pathogens": [],
+    "location": "Connecticut",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 2.5
+  },
+  {
     "id": "d264b9525fca",
     "title": "Second measles death reported in New York amid ongoing outbreak",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONVVRUFZ2ekpjS1hXTTQ4VUoxNm5ITGNWNHlUa2lpdTI0cS14N0djZS1yVndPOEQwanpsWFVQN3RjUEl4QkR3bmpuT1RkdTNlcnhibWpqS05URDdESVlmSmNNT3BnM3dhMmNCZllTNHBUYURyNklROFN0X05TdU9HblJIcHEwallSTWFyOTBfRDA4TXREWDJN?oc=5",
@@ -1145,6 +1235,28 @@
     "base_score": 3.5
   },
   {
+    "id": "54edb5fe2844",
+    "title": "Cholera cases rise 60% in three weeks amid Somalia floods, WHO warns",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUlNOHJhVDVYWnhkX1Q0UFcyczluOU1DUm1iOFRYaktjY3B1UzBpOThzQ2o4elJVR0pXWUFaeFdqMXdXbklNdDQwNHFuam9NQTBoaUhxZWNya2ZWSXFuVmhWVkJReF9pNDdRZlpKSzQzbllmZTR3M1Bib0xia0p6MjZrb3ZiV0QwcGg0M3l5dkt5ZmFf?oc=5",
+    "domain": "gazettengr.com",
+    "outlet": "Peoples Gazette Nigeria",
+    "tier": "local",
+    "published_at": "2026-12-05T17:13:06+00:00",
+    "pathogens": [
+      "Cholera"
+    ],
+    "location": "Somalia",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.0
+  },
+  {
     "id": "6fe9879b2ad3",
     "title": "Major outbreak behind E. coli spike in Germany",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2U1ckpjc3dGYVNJbEM1dUsya3ZUbVdWLUczVUxLWDRVdW9PemY4ZFd3ZVhYeWhUODJpTFYzNXJyQng0cE9kLW4ycHBlYkw1SUZMWFFzWlZTaG9DUDN2ekR2QmJjbjVTdkk3WEJRTzlYSTFySVZqN1NScVEzdlNCaEhxUmtBWERMLVhrV1NB?oc=5",
@@ -1236,98 +1348,6 @@
     "base_score": 4.5
   },
   {
-    "id": "930d6b935a41",
-    "title": "How Many Measles Cases Are in the U.S.? A 35-Year High Costs the Nation Its Elimination Status",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaGdtejlVNzBVQ3VILW9pM2hjWWdOVWR4SlYwU1VGOHYxMVNzNEZieHhXUV9fZ1JEMS1LWEtYV0Z4RmFORF9yQUtEd1FIOUhqQTZ3Y2tTdVotZDBWRi1wUkNTYXFLOGJEZHFrY2VIeTJVWkIwZWNGUl9GQWxmdzhHLVlmQk1SQ181MHRsaXNCVS1wZw?oc=5",
-    "domain": "usnews.com",
-    "outlet": "U.S. News & World Report",
-    "tier": "local",
-    "published_at": "2026-12-04T19:21:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
-    "id": "42c83ce78e2c",
-    "title": "CDC issues long-awaited measles alert as outbreaks widen",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmFDVF8yU3Uyakh0OTZzbTBBdVFmbjdDYjl2Y180YVNIWnJTTVFuVVdQbE1DVnFhWkpXQTZMT1gwQ2Jya2JqV3FBN0Z4bVdEYjFBZGQwbjVhanVUS0dIdDR2U1ZWeVJvdy1RS3NpNU1sRUJiSkNIT3duZmpKQmhlTnhOejBwLXBSVUljV3hQRHEyX2ZZdkVJWEhleXlvVmtOck5wdzhR?oc=5",
-    "domain": "washingtonpost.com",
-    "outlet": "The Washington Post",
-    "tier": "national",
-    "published_at": "2026-12-05T15:46:51+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 4.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "01cf1183891d",
-    "title": "Aging Better: U.S. loses measles elimination status. What does that mean for Georgia families?| Podcast",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObktKb3lKaEFuV2hDa1Z1TWdCdFg2aHJMMVpQUGtKSXNRalA5dmt1OEdOUDd4TzVpcjFqVk9YUy10bGpvWUxLazl5N3B5c3l4Rlg5SjRvYzIwYnl1d0FrcFZBUnludUhhem01QVpQMkFqeUc0bjl2VUtfSV9maW1EcmpCZ3NwRElDNndpSFlIV0hmMGFlRTNkSTE4dEJfUnE3TndndU85U1Z5anloZ3Z0YllXOEQyeWZyanZVSjliV01GYWtEOVJtblhXNUp6cUNkcEtLNm5uNWtiTU5vVFgtZVllWTYyR3pm0gHoAUFVX3lxTE5uS0pveUpoQW5XaENrVnVNZ0J0WDZockwxWlBQa0pJc1FqUDl2a3U4R05QN3hPNWlyMWpWT1hTLXRsam9ZTEtrOXk3cHlzeXhGWDlKNG9jMjBieXV3QWtwVkFSeW51SGF6bTVBWlAyQWp5RzRuOXZVS19JX2ZpbURyakJnc3BESUM2d2lIWUhXSGYwYWVFM2RJMTh0Ql9ScTdOd2d1TzlTVnlqeWhndnRiWVc4RDJ5ZnJqdlVKOWJXTUZha0Q5Um1uWFc1SnpxQ2RwS0s2bm41a2JNTm9UWC1lWWVZNjJHemY?oc=5",
-    "domain": "atlantanewsfirst.com",
-    "outlet": "Atlanta News First",
-    "tier": "local",
-    "published_at": "2026-12-03T16:28:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Georgia",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
-    "id": "423ebdd7c920",
-    "title": "CDC Director Says It May Take Years for U.S. to Regain Measles Elimination Status: ‘Quite Unfortunate’",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMDhxdjJhWTVsWG1yVFBKRDg0V3g0a1E2VVJUU1ktYnNiOFRoWGJLdWJacWZDQ0x2M1JxcmhUN1cxcndGcHFJUDZ5YVJMbjJzNlJwVjFYLW5SNllDV3NEd3hwTlZRYnBvcWlZR3hja3RUOVRQMWlqVS11aEVxNGx1X01GVDZ3c1E5bUxmcGhtUW0xS2k3cVpaUG5B?oc=5",
-    "domain": "people.com",
-    "outlet": "People.com",
-    "tier": "local",
-    "published_at": "2026-12-04T18:44:05+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
     "id": "e0a6a60acadf",
     "title": "Wisconsin experts encourage vaccine and increased public funding amid measles outbreak",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUU1FV2dzMHUtNFo2ZWRyUDhmZkVOelFaWFNuVjR6bzNJNTI5WHNvaGJTbFlTMXVVZUtfR1VUYWdtZWR2akRSZkgwT3N2a1Z1VGlCUnNKUTNkNVpEYlRhdTNrYlU2VDZhdW1MNnJJNE5xVnZFd2NlVmM1LURwZG5tMmhFQ0ZZS1RYZEVCZTRUUktqSXVYdVhRMjhVOTdyazdXSXNtR0RMSWItaWM2RXpUNk5Vei1yUQ?oc=5",
@@ -1349,26 +1369,5 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "79e635095255",
-    "title": "Jayapal says USAID cuts leading to DEATHS; Ana Kasparian BLASTS Dems over Schumer | RISING",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVWNmS3MwaVMzRFE3WnFxTjRwVnkyTUN2OTg3d0EtalcyWWw3N2hiN0JZeEV3MU5heHBBQ0dRdjJqVzNLYUZ6aVJaWFJFNmFBMlhvcmpHZ0EwVWtpUU5OVWxpZEVpY09QLU1peXB5N3A5YmpCS2RNLVJ2ZFpLdW5mSWRJT1dYTzRMMi1IWkJpU0xYS0pnU0pMVG9JRi1xNkZVZlItMGRHNHg4d2dkSG1uUkNUSGRxSG9kNEdCYkxUb3I?oc=5",
-    "domain": "thehill.com",
-    "outlet": "The Hill",
-    "tier": "national",
-    "published_at": "2026-12-04T16:52:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.0
   }
 ]
