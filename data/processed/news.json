@@ -210,6 +210,29 @@
     "base_score": 8.0
   },
   {
+    "id": "cf01637aef39",
+    "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+    "domain": "who.int",
+    "outlet": "WHO",
+    "tier": "agency",
+    "published_at": "2026-12-04T20:00:00+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Congo",
+    "score": 10.5,
+    "is_novel": false,
+    "related": 8,
+    "score_reasons": [
+      "mortality",
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.5
+  },
+  {
     "id": "78e15e3a106c",
     "title": "Minnesota Measles Cases Reach 245 as Mille Lacs County Confirms Its First Case and Crow Wing Reports Two",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTVQyYnlFTlNtRl9wQXRUMDZFdkJST3otWFFYbEdWVUlYUm9Hc2JadHJ5VTRkYVEtUXNmQ0tqRXVrVFFOUUhkZUdXdmVZVm91UDFyM3dxYkZmMF9CUC1HTzNlZzkzcGdLMGhqUUxMN013ZUoweHV6VU1tb0tHWjBpd0MyQ2ppY2c?oc=5",
@@ -253,29 +276,6 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
-  },
-  {
-    "id": "cf01637aef39",
-    "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
-    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
-    "domain": "who.int",
-    "outlet": "WHO",
-    "tier": "agency",
-    "published_at": "2026-12-04T20:00:00+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 10.25,
-    "is_novel": false,
-    "related": 7,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 8.5
   },
   {
     "id": "da07aafb4e3a",
