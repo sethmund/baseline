@@ -85,7 +85,9 @@ def map_html(ref: dict, name: str) -> str:
     u = map_url(ref["meta"])
     if not u:
         return ""
-    return (f'<section class="dz-map"><h2>Map</h2>'
+    meta_hint = ref["meta"].get("map_hint", "")
+    hint = f'<p class="dz-hint">{esc(meta_hint)}</p>' if meta_hint else ""
+    return (f'<section class="dz-map"><h2>Map</h2>{hint}'
             f'<iframe src="{esc(u)}" title="{esc(name)} map" loading="lazy" referrerpolicy="no-referrer" '
             f'sandbox="allow-scripts allow-same-origin allow-popups"></iframe>'
             f'<p class="dz-sources"><a href="{esc(u)}" rel="noopener noreferrer" target="_blank">Open full map</a></p></section>')

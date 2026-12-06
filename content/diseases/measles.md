@@ -3,6 +3,7 @@ case_definition: https://ndc.services.cdc.gov/conditions/measles/
 news: Measles
 news_words: measles
 map: https://sethmund.github.io/measles-map/
+map_hint: Tap or click a state to zoom in.
 
 ## What it is
 A highly contagious viral disease. The US eliminated endemic measles in 2000, but large outbreaks in undervaccinated communities since 2025 have produced the most cases in decades.

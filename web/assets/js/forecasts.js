@@ -62,6 +62,49 @@
     }));
   }
 
+  // Press the button in a filter group whose data attribute matches, as a click would.
+  function press(group, attr, value) {
+    group.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset[attr] === value)));
+  }
+
+  // ---- shareable links ----------------------------------------------------------------
+  // Each section keeps the query for its current view: ?flu=TX#flu, ?rt=COVID-19&state=TX#rt,
+  // ?wastewater=RSV&state=TX#wastewater. Picking a state or a
+  // virus updates the address bar to that section's view, and each section's Share button shares its own.
+  const views = { flu: {}, rt: {}, wastewater: {} };
+  // Links use postal codes (TX). The flu file keys states by FIPS, so names are mapped through the Rt and
+  // wastewater files, which use postal codes.
+  const POSTAL = {};
+  function learnPostal() {
+    for (const e of (rt && rt.estimates) || []) POSTAL[e.name] = e.area;
+    for (const p of (ww && ww.pathogens) || []) for (const x of p.states) POSTAL[x.name] = x.area;
+  }
+  let ready = false;   // the first draw on page load doesn't touch the address bar
+  function viewUrl(section) {
+    const u = new URL(window.location.href);
+    u.search = "";
+    for (const [k, v] of Object.entries(views[section])) if (v) u.searchParams.set(k, v);
+    u.hash = section;
+    return u;
+  }
+  function setView(section, params) {
+    views[section] = params;
+    if (ready) history.replaceState(null, "", viewUrl(section));
+  }
+  async function share(btn) {
+    const url = viewUrl(btn.dataset.share).toString();
+    const title = document.querySelector("#" + btn.dataset.share + " h2").textContent + " · Endemicity";
+    try {
+      if (navigator.share) { await navigator.share({ title, url }); return; }
+      await navigator.clipboard.writeText(url);
+      btn.textContent = "Link copied";
+    } catch (e) {
+      if (e && e.name === "AbortError") return;
+      window.prompt("Copy this link:", url);
+    }
+    setTimeout(() => { btn.textContent = "Share"; }, 2000);
+  }
+
   // ---- forecasts ----------------------------------------------------------------
   let fc = null, fcKey = "hosp";
   const shown = {};   // hub id -> Set of model ids
@@ -288,7 +331,9 @@
     }
   }
   function selectFlu(code) {
+    if (!flu.states[code]) code = "US";
     fluSel = code;
+    setView("flu", { flu: code === "US" ? "" : POSTAL[flu.states[code].name] || flu.states[code].name, source: isEns() ? "" : "model" });
     const st = flu.states[code], s = src(st);
     $("flu-pick").value = code;
     const box = $("flu-kv");
@@ -455,6 +500,7 @@
   function rtMap() {
     $("rt-zoom").hidden = true;
     rtZoom = null;
+    setView("rt", { rt: rtDisease });
     const by = {};
     for (const e of rt.estimates) if (e.disease === rtDisease) by[e.name] = e;
     drawMap($("rt-map"), (n) => by[n] && TREND_COLOR[by[n].category.toLowerCase()],
@@ -469,6 +515,8 @@
     const shapes = await loadCounties();
     if (!shapes) return;
     rtZoom = name;
+    const est = rt.estimates.find((e) => e.name === name);
+    setView("rt", { rt: rtDisease, state: est ? est.area : name });
     $("rt-zoom").hidden = false;
     $("rt-zoom-title").textContent = name + " · " + rtDisease + " · by county (HSA)";
     drawCounties($("rt-map"), fips, (id) => codes[id] && TREND_COLOR[RT_LABEL[codes[id]].toLowerCase()],
@@ -548,6 +596,7 @@
     const p = wwPathogen(), name = WW_NAMES[p.id] || p.id;
     const s = area === "US" ? null : p.states.find((x) => x.area === area);
     if (area !== "US" && !s) { wwSel = "US"; return wwDetail("US"); }
+    setView("wastewater", { wastewater: name, state: area === "US" ? "" : area });
     const level = s ? s.level : p.national_level;
     const series = s ? s.series : p.national;
     const box = $("ww-detail");
@@ -591,6 +640,7 @@
       const r = await fetch("assets/geo/states.json");
       PATHS = r.ok ? await r.json() : null;
     } catch (e) { PATHS = null; }
+    learnPostal();
     const stamps = [fc, rt, ww].filter(Boolean).map((o) => o.generated).sort();
     $("strip-updated").textContent = stamps.length ? "Updated " + fmtDate(stamps[stamps.length - 1], { year: "numeric" }) : "";
     buttons($("fc-target"), (b) => { fcKey = b.dataset.target; renderForecasts(); });
@@ -598,6 +648,40 @@
     setupFlu();
     setupRt();
     setupWastewater();
+    await openFromUrl();
+    ready = true;
+    document.querySelectorAll("button.share").forEach((b) => b.addEventListener("click", () => share(b)));
+  }
+
+  // Open the view a shared link names. State codes are postal codes (TX); names work too.
+  async function openFromUrl() {
+    const q = new URLSearchParams(window.location.search);
+    const same = (a, b) => String(a || "").toLowerCase() === String(b || "").toLowerCase();
+    if (flu && flu.states && (q.get("flu") || q.get("source"))) {
+      if (q.get("source") === "model" && !$("flu-source").hidden) {
+        fluSrc = "model";
+        press($("flu-source"), "s", "model");
+        fluText();
+      }
+      const code = Object.keys(flu.states).find((k) => k !== "US" &&
+        (same(POSTAL[flu.states[k].name], q.get("flu")) || same(flu.states[k].name, q.get("flu"))));
+      selectFlu(code || "US");
+    }
+    if (rt && rt.estimates && rt.estimates.length && q.get("rt")) {
+      const d = rt.diseases.find((x) => same(x, q.get("rt")));
+      if (d) { rtDisease = d; press($("rt-disease"), "d", d); renderRt(d); rtMap(); }
+      const st = q.get("state") && rt.estimates.find((e) => e.area !== "US" && (same(e.area, q.get("state")) || same(e.name, q.get("state"))));
+      if (st) await rtZoomTo(st.name);
+    }
+    if (ww && ww.pathogens && ww.pathogens.length && q.get("wastewater")) {
+      const p = ww.pathogens.find((x) => same(x.id, q.get("wastewater")) || same(WW_NAMES[x.id], q.get("wastewater")));
+      if (p) { wwVirus = p.id; press($("ww-virus"), "v", p.id); }
+      const st = wwPathogen().states.find((x) => same(x.area, q.get("state")) || same(x.name, q.get("state")));
+      wwDetail(st ? st.area : "US");
+    }
+    // the sections above the target grew while loading, so scroll again once everything is drawn
+    const target = window.location.hash && document.getElementById(window.location.hash.slice(1));
+    if (target) target.scrollIntoView();
   }
   document.addEventListener("DOMContentLoaded", main);
 })();
