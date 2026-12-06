@@ -117,6 +117,11 @@ def test_full_compute_on_synthetic_rows():
     assert watch[0]["id"] == "measles" and watch[0]["ytd"] > 0
     assert "measles" not in summary["results"]["US"]
     assert {w["id"] for w in watch} >= {"ebola", "zika", "chikungunya", "dengue"}
+    # each area file carries its own watchlist numbers, for the state picker on watchlist disease pages
+    us_m = areas["US"]["watch"]["measles"]
+    assert us_m["ytd"] == watch[0]["ytd"] and us_m["weekly"] == watch[0]["weekly"]
+    states = [c for c in areas if c != "US" and "measles" in areas[c]["watch"]]
+    assert states and all(len(areas[c]["watch"]["measles"]["weekly"]) == mmwr_weeks_in_year(2026) for c in states)
 
 
 # --- feeds and news --------------------------------------------------------------

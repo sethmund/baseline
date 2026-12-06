@@ -1,6 +1,7 @@
 /* Endemicity · disease pages
  * The page arrives with the US chart drawn. Picking a state redraws the chart and the numbers from
- * data/areas/<state>.json, with the same geometry as the server-side drawing.
+ * data/areas/<state>.json, with the same geometry as the server-side drawing. Watchlist diseases
+ * (data-kind="watch") draw weekly bars from the file's "watch" block instead of the baseline band.
  */
 "use strict";
 
@@ -67,14 +68,55 @@
     for (const [m, lab] of MONTHS) svg.appendChild(node("text", { class: "dz-tick", x: x(Math.round((m * n) / 12)).toFixed(1), y: H + 40 }, lab));
     return svg;
   }
+  // Weekly counts as bars, for watchlist diseases (too rare for a baseline); same geometry as bars_svg.
+  function bars(weekly) {
+    const n = weekly.length, h = 200, bw = W / Math.max(n, 1);
+    const top = niceMax(Math.max(1, ...weekly.filter((v) => v)));
+    const y = (v) => 16 + h - (v / top) * h;
+    const svg = node("svg", { class: "dz-chart", viewBox: `0 0 ${LEFT + W + 8} ${h + 50}`, role: "img", "aria-label": "Weekly cases this year" });
+    for (const t of [0, top]) {
+      svg.appendChild(node("line", { class: "dz-grid", x1: LEFT, x2: LEFT + W, y1: y(t).toFixed(1), y2: y(t).toFixed(1) }));
+      svg.appendChild(node("text", { class: "dz-tick", x: LEFT - 8, y: (y(t) + 4).toFixed(1), "text-anchor": "end" },
+        t >= 1000 ? Math.round(t / 100) / 10 + "k" : String(Math.round(t * 100) / 100)));
+    }
+    weekly.forEach((v, i) => {
+      if (v) svg.appendChild(node("rect", { class: "dz-bar", x: (LEFT + i * bw + 1).toFixed(1), y: y(v).toFixed(1),
+        width: Math.max(bw - 2, 0.5).toFixed(1), height: (16 + h - y(v)).toFixed(1) }));
+    });
+    for (const [m, lab] of MONTHS) svg.appendChild(node("text", { class: "dz-tick", x: (LEFT + Math.round((m * n) / 12) * bw).toFixed(1), y: h + 40 }, lab));
+    return svg;
+  }
+
+  // A watchlist disease in one area. An area with nothing in the file has had no cases this year or last.
+  function showWatch(area, did, panel) {
+    const w = (area.watch || {})[did];
+    const weekly = w ? w.weekly : [];
+    const last4 = weekly.filter((v, i) => i < (area.current || [0, 0])[1]).slice(-4).filter((v) => v !== null);
+    document.getElementById("dz-chart").replaceChildren(w && weekly.some((v) => v) ? bars(weekly) : empty("No weekly cases reported here this year."));
+    document.getElementById("dz-ytd").textContent = fmt(w ? w.ytd : 0);
+    document.getElementById("dz-prev").textContent = fmt(w ? w.prev_ytd : 0);
+    document.getElementById("dz-last4").textContent = panel.dataset.late ? "–" : fmt(last4.length ? last4.reduce((a, b) => a + b, 0) : 0);
+  }
+  function empty(text) {
+    const p = document.createElement("p");
+    p.className = "empty";
+    p.textContent = text;
+    return p;
+  }
+
   const fmt = (n) => (n === null || n === undefined ? "–" : Math.round(n).toLocaleString("en-US"));
 
-  async function show(code, did) {
+  async function show(code, did, panel) {
     const box = document.getElementById("dz-chart");
     try {
       const r = await fetch("/data/areas/" + encodeURIComponent(code) + ".json", { cache: "no-cache" });
       if (!r.ok) throw new Error(r.status);
       const area = await r.json();
+      if (panel.dataset.kind === "watch") {
+        if (!area.watch) throw new Error("no data");
+        showWatch(area, did, panel);
+        return;
+      }
       const res = area.results[did], season = area.season[did];
       if (!res || !season) throw new Error("no data");
       box.replaceChildren(chart(season, res.status));
@@ -87,10 +129,11 @@
       ratio.textContent = res.ratio ? res.ratio.toFixed(1) + "×" : "–";
       ratio.className = "dz-stat-v " + cls;
     } catch (e) {
-      const p = document.createElement("p");
-      p.className = "empty";
-      p.textContent = "No data for this area.";
-      box.replaceChildren(p);
+      box.replaceChildren(empty("No data for this area."));
+      for (const id of ["dz-last4", "dz-mean", "dz-ratio", "dz-ytd", "dz-prev"]) {
+        const n = document.getElementById(id);
+        if (n) n.textContent = "–";
+      }
     }
   }
 
@@ -101,13 +144,13 @@
     const fromUrl = new URLSearchParams(window.location.search).get("area");
     if (fromUrl && [...pick.options].some((o) => o.value === fromUrl)) {
       pick.value = fromUrl;
-      if (fromUrl !== "US") show(fromUrl, did);
+      if (fromUrl !== "US") show(fromUrl, did, panel);
     }
     pick.addEventListener("change", () => {
       const url = new URL(window.location.href);
       if (pick.value === "US") url.searchParams.delete("area"); else url.searchParams.set("area", pick.value);
       history.replaceState(null, "", url);
-      show(pick.value, did);
+      show(pick.value, did, panel);
     });
   });
 })();
