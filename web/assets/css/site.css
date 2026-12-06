@@ -429,6 +429,8 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .ww-detail { margin-top: 28px; }
 .ww-level { display: inline-block; padding: 2px 8px; font-size: 16px; }
 .sw-line { width: 18px; height: 2px; }
+.map-hint { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px; margin-top: 12px; font-family: var(--mono); font-size: 13px; color: var(--muted); }
+.map-hint .share { font-size: 13px; }
 .zoom-bar { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; margin-top: 12px; font-family: var(--mono); font-size: 13px; }
 .us-map .cty { stroke: var(--paper); stroke-width: 0.5; }
 .rt-row.sel { background: var(--band2); }
@@ -488,6 +490,7 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .dz-stat { padding: 12px 12px 4px 0; }
 .dz-stat-k { display: block; font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
 .dz-stat-v { display: block; font-family: var(--mono); font-size: 28px; font-weight: 600; margin-top: 2px; }
+.dz-hint { margin: 0 0 8px !important; font-family: var(--mono); font-size: 13px; color: var(--muted); }
 .dz-map iframe { display: block; width: 100%; height: clamp(360px, 70vh, 560px); border: 1px solid var(--rule); }
 .dz-map .dz-sources { margin-top: 8px !important; border-top: 0; padding-top: 0; }
 @media (max-width: 640px) { .dz-map iframe { height: 460px; } }
