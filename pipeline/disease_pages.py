@@ -250,12 +250,12 @@ def where_html(did: str, areas: dict) -> str:
             continue
         r = a["results"].get(did) or {}
         if r.get("status") == "above":
-            up.append((r.get("ratio") or 0, a["name"]))
+            up.append((r.get("ratio") or 0, a["name"], code))
         elif r.get("status") == "below":
-            down.append((r.get("ratio") or 0, a["name"]))
+            down.append((r.get("ratio") or 0, a["name"], code))
     if not up and not down:
         return ""
-    row = lambda xs, cls: " · ".join(f'{esc(n)} <span class="{cls}">{r:.1f}×</span>' for r, n in xs)
+    row = lambda xs, cls: " · ".join(f'<a href="?area={esc(c)}">{esc(n)}</a> <span class="{cls}">{r:.1f}×</span>' for r, n, c in xs)
     parts = []
     if up:
         parts.append(f'<p><span class="dz-where-k">Above</span> {row(sorted(up, reverse=True), "st-above")}</p>')
@@ -292,16 +292,21 @@ def baseline_body(d: dict, summary: dict, areas: dict, ref: dict, news: list) ->
 
 def watch_body(w: dict, summary: dict, ref: dict, news: list) -> str:
     cur = summary["current"]
-    states = " · ".join(f'{esc(s["name"])} {s["ytd"]:,}' for s in w.get("states", []))
+    states = " · ".join(f'<a href="?area={esc(s["id"])}">{esc(s["name"])}</a> {s["ytd"]:,}' for s in w.get("states", []))
+    options = "".join(f'<option value="{esc(a["id"])}">{esc(a["name"])}</option>' for a in summary["areas"])
+    late = "1" if w.get("late_weekly") else ""
     more = w.get("n_states", 0) - len(w.get("states", []))
     lag = '<p class="dz-note">Counts for this disease reach CDC weeks late, so recent weeks will fill in.</p>' if w.get("late_weekly") else ""
     return f"""    <p class="dz-crumb"><a href="/">Baseline</a> / <a href="/disease/">Diseases</a></p>
     <h1>{esc(w["name"])}</h1>
     <p class="week-dek">MMWR week {cur["week"]}, {cur["year"]} · Watchlist{' · high priority' if w.get("high_consequence") else ''}</p>
-    <div class="dz-panel">
-      <div class="dz-panel-head"><span class="dz-legend">Weekly US cases, {cur["year"]}</span></div>
-      {bars_svg(w.get("weekly") or [])}
-      <div class="dz-stats">{stat(f"{cur['year']} so far", fmt(w.get("ytd")))}{stat(f"By this week of {cur['year'] - 1}", fmt(w.get("prev_ytd")))}{stat("Last 4 weeks", "–" if w.get("late_weekly") else fmt(w.get("last4")))}</div>
+    <div class="dz-panel" id="dz" data-disease="{esc(w["id"])}" data-kind="watch" data-late="{late}">
+      <div class="dz-panel-head">
+        <label class="dz-pick"><span class="visually-hidden">Area</span><select id="dz-area">{options}</select></label>
+        <span class="dz-legend">Weekly cases, {cur["year"]}</span>
+      </div>
+      <div id="dz-chart">{bars_svg(w.get("weekly") or [])}</div>
+      <div class="dz-stats">{stat(f"{cur['year']} so far", fmt(w.get("ytd")), sid="dz-ytd")}{stat(f"By this week of {cur['year'] - 1}", fmt(w.get("prev_ytd")), sid="dz-prev")}{stat("Last 4 weeks", "–" if w.get("late_weekly") else fmt(w.get("last4")), sid="dz-last4")}</div>
       {lag}
     </div>
     {f'<section class="dz-where"><h2>By state</h2><p>{states}{f" · +{more} more" if more > 0 else ""}</p></section>' if states else ""}

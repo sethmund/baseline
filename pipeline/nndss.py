@@ -108,12 +108,15 @@ def build_series(rows: list[dict], cfg: dict):
     return series
 
 
-def build_watchlist(rows: list[dict], cfg: dict, current: tuple[int, int]) -> list[dict]:
-    """Rare conditions: cases reported so far this year (CDC's cumulative count) vs the same point last year."""
+def build_watchlist(rows: list[dict], cfg: dict, current: tuple[int, int], by_area: dict | None = None) -> list[dict]:
+    """Rare conditions: cases reported so far this year (CDC's cumulative count) vs the same point last year.
+    When by_area is given, it is filled with each area's own numbers, {area: {disease: {ytd, prev_ytd, weekly}}},
+    for the state picker on the disease pages."""
     year, week = current
     lookup = {norm_label(lab): w["id"] for w in cfg.get("watchlist", []) for lab in labels_for(w, year)}
     n_weeks = bs.mmwr_weeks_in_year(year)
-    acc: dict = {w["id"]: {"weekly": [None] * week, "ytd": {}, "prev_ytd": {}} for w in cfg.get("watchlist", [])}
+    acc: dict = {w["id"]: {"weekly": [None] * week, "ytd": {}, "prev_ytd": {}, "area_weekly": defaultdict(lambda: [None] * week)}
+                 for w in cfg.get("watchlist", [])}
     for r in rows:
         if r.get("year") != str(year):
             continue
@@ -126,10 +129,11 @@ def build_watchlist(rows: list[dict], cfg: dict, current: tuple[int, int]) -> li
         except (KeyError, TypeError, ValueError):
             continue
         a = acc[wid]
-        if code == "US" and 1 <= wk <= week:
+        if 1 <= wk <= week:
             v = parse_count(r.get("m1"), r.get("m1_flag"))
             if v is not None:
-                a["weekly"][wk - 1] = (a["weekly"][wk - 1] or 0) + v
+                series = a["weekly"] if code == "US" else a["area_weekly"][code]
+                series[wk - 1] = (series[wk - 1] or 0) + v
         if wk == week:
             for field, flag, dest in (("m3", "m3_flag", "ytd"), ("m4", "m4_flag", "prev_ytd")):
                 v = parse_count(r.get(field), r.get(flag))
@@ -160,6 +164,17 @@ def build_watchlist(rows: list[dict], cfg: dict, current: tuple[int, int]) -> li
                     "high_consequence": bool(w.get("high_consequence")), "late_weekly": bool(w.get("late_weekly")),
                     "ratio": round(ytd / prev, 1) if ytd and prev else None})
     out.sort(key=lambda x: (not x["off_chart"], -(x["ytd"] or 0)))
+    if by_area is not None:
+        for w in cfg.get("watchlist", []):
+            a = acc[w["id"]]
+            a["area_weekly"]["US"] = a["weekly"]
+            for code in set(a["ytd"]) | set(a["prev_ytd"]) | set(a["area_weekly"]):
+                weekly = a["area_weekly"].get(code) or [None] * week
+                ytd, prev = a["ytd"].get(code, 0), a["prev_ytd"].get(code, 0)
+                if not (ytd or prev or any(weekly)):
+                    continue
+                by_area.setdefault(code, {})[w["id"]] = {"ytd": ytd, "prev_ytd": prev,
+                                                         "weekly": weekly + [None] * (n_weeks - week)}
     return out
 
 
@@ -216,6 +231,7 @@ def compute(series, cfg: dict, *, sample: bool = False, rows: list[dict] | None 
                     if c != "US" and did in res and res[did].get("current")), key=lambda x: x[1], default=None)
         if best and best[1] >= share * r["current"]:
             r["driver"] = {"id": best[0], "name": AREA_NAMES[best[0]], "current": best[1]}
+    watch_areas: dict = {}
     counts = defaultdict(int)
     for r in us.values():
         counts[r["status"]] += 1
@@ -237,8 +253,10 @@ def compute(series, cfg: dict, *, sample: bool = False, rows: list[dict] | None 
         "headline": {"total": len(us), "normal": counts["normal"], "above": counts["above"],
                      "below": counts["below"], "other": len(us) - counts["normal"] - counts["above"] - counts["below"]},
         "results": summary_results,
-        "watchlist": build_watchlist(rows or [], cfg, current),
+        "watchlist": build_watchlist(rows or [], cfg, current, by_area=watch_areas),
     }
+    for code, obj in area_files.items():
+        obj["watch"] = watch_areas.get(code, {})
     return summary, area_files
 
 
@@ -261,12 +279,12 @@ def write_week_snapshot(summary: dict, out_dir: Path) -> Path:
 
 
 def write_outputs(summary: dict, area_files: dict[str, dict], out_dir: Path = PROCESSED) -> None:
+    areas_dir = out_dir / "areas"
+    for code, obj in area_files.items():
+        write_if_changed(areas_dir / f"{code}.json", obj, compact=True)
     if not write_if_changed(out_dir / "baseline.json", summary, compact=True):
         log.info("no new NNDSS data; baseline unchanged")
         return
-    areas_dir = out_dir / "areas"
-    for code, obj in area_files.items():
-        write_json(areas_dir / f"{code}.json", obj, compact=True)
     write_week_snapshot(summary, out_dir)
     issues_path = out_dir / "issues.json"
     issues = json.loads(issues_path.read_text()) if issues_path.exists() else []
