@@ -14,6 +14,12 @@
 # Optional overrides: title, journal, published, authors, doi (when the link has no DOI in it).
 # The homepage shows the newest 6. reading.html shows all of them.
 
+https://doi.org/10.1017/S095026882610212X
+added: 2026-12-06
+place: Europe
+type: Review and simulation
+why: A review of 107 social contact surveys from 57 studies (2008 to 2025) finds sizes from 30 to over 10,000 participants, median 1,438, and few report a sample size calculation. Resampling POLYMOD and the UK Social Contact Survey, 63% of reproduction number estimates land within 10% of the reference at 1,000 participants, 76% at 2,000 and 84% at 3,000, with little gained past that. The authors suggest at least 1,000 participants for general-population surveys and about 2,000 for finer age bands or individual-level models.
+
 https://doi.org/10.1038/s44360-026-00217-8
 added: 2026-12-04
 title: Risk of Ebola Bundibugyo importation and readiness gaps across African countries
