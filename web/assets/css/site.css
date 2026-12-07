@@ -95,6 +95,19 @@ p { margin: 0; }
 /* strip + banners */
 .strip { display: flex; flex-wrap: wrap; gap: 6px 28px; border-bottom: 1px solid var(--ink); padding: 10px 0; font-family: var(--mono); font-size: 12px; color: var(--muted); text-transform: uppercase; }
 .strip-right { margin-left: auto; }
+/* Advanced: one page per disease, tabs under the strip; sections show only on the pages they name in data-for */
+.adv-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 4px; }
+.adv-tabs a { font-family: var(--mono); font-size: 13px; text-transform: uppercase; text-decoration: none; color: var(--ink);
+  border: 1px solid var(--ink); padding: 8px 14px; }
+.adv-tabs a[aria-current="page"] { background: var(--ink); color: var(--paper); }
+.adv-tabs a:hover:not([aria-current]) { background: var(--band2, #e6e4dc); }
+body[data-adv="covid"] section[data-for]:not([data-for~="covid"]),
+body[data-adv="flu"] section[data-for]:not([data-for~="flu"]),
+body[data-adv="rsv"] section[data-for]:not([data-for~="rsv"]),
+body[data-adv="measles"] section[data-for]:not([data-for~="measles"]),
+body[data-adv=""] main { display: none; }
+.adv-map h2 { margin-bottom: 8px; }
+body[data-adv] .fc-grid { grid-template-columns: minmax(0, 760px); }   /* one disease per page: one wide card */
 .sample-banner { margin-top: 12px; padding: 10px 14px; background: #fff3b0; border: 1px solid var(--ink); font-family: var(--mono); font-size: 13px; font-weight: 600; }
 .noscript { margin-top: 16px; }
 

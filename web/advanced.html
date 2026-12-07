@@ -8,18 +8,18 @@
 <meta name="theme-color" content="#08090b" media="(prefers-color-scheme: dark)">
 <meta http-equiv="Content-Security-Policy" content="{{CSP}}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Advanced · {{TITLE}}</title>
-<meta name="description" content="Flu, COVID-19 and RSV forecasts, Rt by state, wastewater levels, and trackers.">
-<link rel="canonical" href="{{BASE_URL}}/advanced.html">
+<title>{{ADV_NAME}} · Advanced · {{TITLE}}</title>
+<meta name="description" content="{{ADV_DESC}}">
+<link rel="canonical" href="{{BASE_URL}}/{{ADV_URL}}">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<meta property="og:title" content="Advanced · {{TITLE}}">
+<meta property="og:title" content="{{ADV_NAME}} · Advanced · {{TITLE}}">
 <meta property="og:image" content="{{OG_IMAGE}}">
 <link rel="stylesheet" href="assets/css/site.css?v={{ASSET_V}}">
 <script src="assets/js/forecasts.js?v={{ASSET_V}}" defer></script>
 {{ANALYTICS}}
 </head>
-<body>
+<body data-adv="{{ADV_ID}}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar">
   <div class="wrap topbar-inner">
@@ -30,7 +30,7 @@
     <nav aria-label="Main" class="nav">
       <a href="./#news">News</a>
       <a href="./#baseline">Baseline</a>
-      <a href="advanced.html" aria-current="page">Advanced</a>
+      <a href="/advanced/" aria-current="page">Advanced</a>
       <a href="/disease/">Index</a>
       <a class="nav-cta" href="https://ko-fi.com/sethedmunds" rel="noopener noreferrer" target="_blank">Support</a>
     </nav>
@@ -40,15 +40,16 @@
 <main id="main" class="wrap">
   <div class="strip">
     <span>Advanced</span>
-    <span>Flu · COVID-19 · RSV</span>
+    <span>{{ADV_NAME}}</span>
     <span class="strip-right" id="strip-updated"></span>
   </div>
+  {{ADV_TABS}}
   <noscript><p class="noscript">The charts on this page need JavaScript. The data files are in <a href="data/forecasts.json">data/</a>.</p></noscript>
 
-  <section id="forecasts" class="section-first" aria-labelledby="fc-title">
+  <section id="forecasts" class="section-first" data-for="covid flu rsv" aria-labelledby="fc-title">
     <div class="section-head">
       <div>
-        <h2 id="fc-title">Forecasts for the next three weeks</h2>
+        <h2 id="fc-title">Forecast for the next three weeks</h2>
       </div>
       <div class="filters" role="group" aria-label="Forecast target" id="fc-target">
         <button type="button" data-target="hosp" aria-pressed="true">Hospital admissions</button>
@@ -69,7 +70,7 @@
     <div class="fc-grid" id="fc-grid"></div>
   </section>
 
-  <section id="flu" aria-labelledby="flu-title">
+  <section id="flu" data-for="flu" aria-labelledby="flu-title">
     <div class="section-head">
       <div>
         <h2 id="flu-title">Flu admissions forecast by state</h2>
@@ -101,7 +102,7 @@
     <p class="fine" id="flu-meta"></p>
   </section>
 
-  <section id="rt" aria-labelledby="rt-title">
+  <section id="rt" data-for="covid flu rsv" aria-labelledby="rt-title">
     <div class="section-head">
       <div>
         <h2 id="rt-title">Effective transmission number (Rt estimate)</h2>
@@ -119,7 +120,7 @@
     <div id="rt-rows" class="rt-rows scroll-list" tabindex="0" aria-label="Rt by state, scrollable"></div>
   </section>
 
-  <section id="wastewater" aria-labelledby="ww-title">
+  <section id="wastewater" data-for="covid flu rsv" aria-labelledby="ww-title">
     <div class="section-head">
       <div>
         <h2 id="ww-title">Wastewater viral activity</h2>
@@ -133,7 +134,7 @@
     <div class="ww-detail" id="ww-detail"></div>
   </section>
 
-  <section id="h5" aria-labelledby="h5-title" hidden>
+  <section id="h5" data-for="flu" aria-labelledby="h5-title" hidden>
     <div class="section-head">
       <div>
         <h2 id="h5-title">Avian influenza A(H5) in wastewater</h2>
@@ -146,8 +147,21 @@
     <ul class="legend map-legend" id="h5-legend" aria-label="Map legend"></ul>
     <div class="ww-detail" id="h5-detail"></div>
   </section>
-{{TRACKERS}}
-<p class="fine">Sources: state flu forecast is my own model; CDC FluSight, COVID-19 and RSV Forecast Hubs; CDC CFA epidemic trends; CDC NWSS wastewater viral activity levels and A(H5) detections. <a href="methods.html#forecasts">Methods</a></p>
+{{MEASLES_MAP}}
+  <section id="vaccines" aria-labelledby="vx-title">
+    <div class="section-head">
+      <div>
+        <h2 id="vx-title">Vaccination coverage</h2>
+      </div>
+    </div>
+    <p class="dek-ink" id="vx-lede"></p>
+    <p class="fine" id="vx-meta"></p>
+    <div class="map-hint" id="vx-hint"><span>Tap or click a state for its coverage.</span><button type="button" class="linkish share" data-share="vaccines">Share</button></div>
+    <div class="map-wrap" id="vx-mapwrap"><svg class="us-map" id="vx-map" viewBox="20 0 920 520" role="img" aria-label="Map of vaccination coverage by state"></svg></div>
+    <ul class="legend map-legend" id="vx-legend" aria-label="Map legend"></ul>
+    <div class="ww-detail" id="vx-detail"></div>
+  </section>
+<p class="fine">{{ADV_SOURCES}} <a href="/methods.html#forecasts">Methods</a></p>
 </main>
 
 {{FOOTER}}

@@ -17,7 +17,7 @@ from .common import CONFIG, CONTENT, PROCESSED, SITE, WEB, is_safe_url, load_jso
 
 log = logging.getLogger(__name__)
 DATA_FILES = ["baseline.json", "news.json", "note.json", "flu.json",
-              "forecasts.json", "rt.json", "wastewater.json", "h5.json"]
+              "forecasts.json", "rt.json", "wastewater.json", "h5.json", "vaccines.json"]
 TOKEN = re.compile(r"\{\{([A-Z_]+)\}\}")
 SAFE_CODE = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
 
@@ -91,7 +91,8 @@ KOFI_ICON = ('<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"
 
 
 def trackers_html(cfg: dict) -> str:
-    """The Trackers section on the Advanced page: projects that live on their own sites."""
+    """A Trackers section for projects that live on their own sites. Not on Advanced now: its only tracker, the
+    measles map, is embedded on the measles page."""
     items = [t for t in public_config(cfg)["trackers"] if t["url"]]
     if not items:
         return ""
@@ -204,6 +205,58 @@ def note_for(cur: dict, notes: list[dict], issues: list[dict]) -> dict | None:
     end = later[0] if later else "9999-12-31"
     hits = [n for n in notes if n.get("date") and not n.get("week") and start <= n["date"] < end]
     return hits[-1] if hits else None
+
+
+# Advanced, one page per disease: /advanced/<id>/, with tabs across the top. advanced.html stays as a stub whose
+# script sends old links (advanced.html?flu=TX#flu) to the page that now holds that view.
+ADVANCED = [
+    ("covid", "COVID-19", "COVID-19 forecast, Rt by state, wastewater levels and adult vaccination coverage.",
+     "Sources: CDC COVID-19 Forecast Hub; CDC CFA epidemic trends; CDC NWSS wastewater viral activity levels; "
+     "CDC National Immunization Survey."),
+    ("flu", "Influenza", "Flu forecasts nationally and by state, Rt, wastewater levels, H5 detections and adult vaccination coverage.",
+     "Sources: CDC FluSight; state flu forecast is my own model; CDC CFA epidemic trends; CDC NWSS wastewater viral "
+     "activity levels and A(H5) detections; CDC National Immunization Survey."),
+    ("rsv", "RSV", "RSV forecast, Rt by state and wastewater levels.",
+     "Sources: CDC RSV Forecast Hub; CDC CFA epidemic trends; CDC NWSS wastewater viral activity levels."),
+    ("measles", "Measles", "Measles cases on an interactive map, and kindergarten MMR coverage and exemptions by state.",
+     "Sources: the measles map's sources are listed under it; CDC SchoolVaxView kindergarten vaccination coverage."),
+]
+RELATIVE = re.compile(r'(href|src)="(?!https?:|/|#|mailto:|data:|\{)([^"]+)"')
+
+
+def build_advanced(out: Path, values: dict, data_dir: Path) -> list[str]:
+    template = (WEB / "advanced.html").read_text(encoding="utf-8")
+    ref = disease_pages.load_reference("measles")
+    measles_map = disease_pages.map_html(ref, "Measles").replace(
+        '<section class="dz-map"><h2>Map</h2>',
+        '<section id="measles" data-for="measles" class="section-first dz-map adv-map"><div class="section-head"><div>'
+        '<h2 id="measles-title">Measles cases</h2></div></div>', 1)
+    measles_map = measles_map.replace(" weekly NNDSS numbers above.", " weekly NNDSS numbers.")
+    measles_map = measles_map.replace("</section>", '<p class="dz-sources"><a href="/disease/measles/">Weekly US cases by state</a></p></section>', 1) if measles_map else ""
+    def tabs(cur):
+        current = ' aria-current="page"'
+        links = "".join(f'<a href="/advanced/{i}/"{current if i == cur else ""}>{html.escape(n)}</a>'
+                        for i, n, _, _ in ADVANCED)
+        return f'<nav class="adv-tabs" aria-label="Disease">{links}</nav>'
+    urls = []
+    for i, name, desc, sources in ADVANCED:
+        page = dict(values, ADV_ID=i, ADV_NAME=html.escape(name), ADV_DESC=html.escape(desc), ADV_URL=f"advanced/{i}/",
+                    ADV_TABS=tabs(i), ADV_SOURCES=html.escape(sources), MEASLES_MAP=measles_map if i == "measles" else "")
+        text = RELATIVE.sub(lambda m: f'{m.group(1)}="/{m.group(2).removeprefix("./")}"', render(template, page))
+        folder = out / "advanced" / i
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / "index.html").write_text(text, encoding="utf-8")
+        urls.append(f"advanced/{i}/")
+    # the stub: same page, no disease, so its script redirects (keeping ?query#hash) to the right one
+    stub = dict(values, ADV_ID="", ADV_NAME="Advanced", ADV_DESC="Forecasts, Rt, wastewater and vaccination coverage.",
+                ADV_URL="advanced/covid/", ADV_TABS=tabs(""), ADV_SOURCES="", MEASLES_MAP="")
+    (out / "advanced.html").write_text(render(template, stub), encoding="utf-8")
+    first = ADVANCED[0][0]
+    (out / "advanced" / "index.html").write_text(
+        f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=/advanced/{first}/">'
+        f'<link rel="canonical" href="{values["BASE_URL"]}/advanced/{first}/"><title>Advanced</title></head>'
+        f'<body><p><a href="/advanced/{first}/">Advanced</a></p></body></html>\n', encoding="utf-8")
+    return urls
 
 
 def build_weeks(data_dir: Path, out: Path, values: dict[str, str]) -> list[str]:
@@ -465,7 +518,8 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
         "ANALYTICS": tag, "YEAR": str(now_utc().year), "ASSET_V": asset_version(),
         "FOOTER": footer(cfg), "TRACKERS": trackers_html(cfg),
     }
-    for page in ("index.html", "advanced.html", "forecasts.html", "respiratory.html", "reading.html", "papers.html", "methods.html", "about.html", "privacy.html", "404.html"):
+    adv = build_advanced(out, values, data_dir)
+    for page in ("index.html", "forecasts.html", "respiratory.html", "reading.html", "papers.html", "methods.html", "about.html", "privacy.html", "404.html"):
         text = (WEB / page).read_text(encoding="utf-8")
         (out / page).write_text(render(text, values), encoding="utf-8")
 
@@ -475,7 +529,7 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
 
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
     today = dt.date.today().isoformat()
-    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "advanced.html", "methods.html", "about.html", "archive.html", *disease_urls, *week_pages))
+    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", *adv, "methods.html", "about.html", "archive.html", *disease_urls, *week_pages))
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                      f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n',
                                      encoding="utf-8")

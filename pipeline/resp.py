@@ -438,6 +438,113 @@ def validate_h5(obj: dict) -> None:
     check(obj["national"]["sites_recent"] > 0, "no H5 testing in the past six weeks")
 
 
+# --- vaccination coverage -------------------------------------------------------------
+# Adults 18+ with this season's flu or COVID-19 vaccine, from CDC's National Immunization Survey (NIS-FRVM),
+# weekly by state; each row compares this season with one earlier season, and the one before this is kept.
+# Kindergarten MMR coverage and exemptions by state from SchoolVaxView, by school year.
+
+VAX_SURVEYS = {
+    "flu": {"dataset": "rdng-ki53", "est": "curr_estimate", "past": "past_estimate", "level": "geographic_level",
+            "week": "current_season_week_ending"},
+    "covid": {"dataset": "eanj-9nie", "est": "curr_est", "past": "past_est", "level": "geography_level",
+              "week": "current_season_week_ending_date"},
+}
+KINDERGARTEN = "ijqb-a7ye"
+
+
+def num(v) -> float | None:
+    try:
+        return float(str(v).strip().rstrip("%").lstrip("<>≥≤ "))
+    except (TypeError, ValueError):
+        return None
+
+
+def previous_season(season: str) -> str:
+    """"2026-2027" -> "2025-2026"."""
+    a, b = (int(x) for x in season.split("-"))
+    return f"{a - 1}-{b - 1}"
+
+
+def survey_coverage(rows: list[dict], f: dict) -> dict:
+    """NIS rows -> this season's latest estimate by state and nationally, with last season at the same week."""
+    rows = [r for r in rows if r.get("curr_season") and r.get("past_season") == previous_season(r["curr_season"])]
+    if not rows:
+        return {}
+    week = max(r[f["week"]][:10] for r in rows if r.get(f["week"]))
+    out = {"season": rows[0]["curr_season"], "past_season": rows[0]["past_season"], "week": week,
+           "group": "Adults 18 and older", "national": None, "states": [], "series": []}
+    by_week: dict = {}
+    for r in rows:
+        level = str(r.get(f["level"], "")).lower()
+        est, past, ci = num(r.get(f["est"])), num(r.get(f["past"])), num(r.get("curr_ci_halfwidth"))
+        if est is None:
+            continue
+        if level.startswith("national"):
+            by_week[r[f["week"]][:10]] = [est, past]
+        if r.get(f["week"], "")[:10] != week:
+            continue
+        entry = {"est": est, "ci": ci, "past": past}
+        if level.startswith("national"):
+            out["national"] = entry
+        elif level.startswith("state"):
+            code = AREA_BY_KEY.get(normalize_area(r.get("geography_name", "")))
+            if code and code in STATE_NAMES and code != "US":
+                out["states"].append(dict(area=code, name=STATE_NAMES[code], **entry))
+    out["series"] = [[w, *v] for w, v in sorted(by_week.items())]
+    out["states"].sort(key=lambda x: x["name"])
+    return out
+
+
+def kindergarten_coverage(rows: list[dict]) -> dict:
+    """SchoolVaxView rows -> MMR coverage and any-exemption share by state for the two latest school years."""
+    years = sorted({r.get("year_season") for r in rows if r.get("year_season")})[-2:]
+    if not years:
+        return {}
+    cur = years[-1]
+    vals: dict = defaultdict(dict)   # (area, year) -> {mmr, exempt}
+    for r in rows:
+        y, vaccine, dose = r.get("year_season"), r.get("vaccine"), (r.get("dose") or "")
+        if y not in years:
+            continue
+        name = r.get("geography", "")
+        code = "US" if name in ("United States", "U.S. Median") and r.get("geography_type") == "National" else \
+            AREA_BY_KEY.get(normalize_area(name))
+        if not code or (code != "US" and code not in STATE_NAMES) or name == "U.S. Median":
+            continue
+        v = num(r.get("coverage_estimate"))
+        if vaccine == "MMR" and (not dose or dose.startswith("2 Doses")):
+            vals[(code, y)]["mmr"] = v
+        elif vaccine == "Exemption" and dose == "Any Exemption":
+            vals[(code, y)]["exempt"] = v
+    def entry(code):
+        now, before = vals.get((code, cur), {}), vals.get((code, years[0]), {}) if len(years) > 1 else {}
+        return {"mmr": now.get("mmr"), "exempt": now.get("exempt"), "mmr_prev": before.get("mmr"),
+                "exempt_prev": before.get("exempt")}
+    states = [dict(area=c, name=STATE_NAMES[c], **entry(c)) for c in sorted({c for c, y in vals if c != "US" and y == cur},
+                                                                         key=lambda c: STATE_NAMES[c])]
+    return {"year": cur, "prev_year": years[0] if len(years) > 1 else None, "group": "Kindergartners",
+            "national": entry("US"), "states": states}
+
+
+def vaccines() -> dict:
+    out = {"generated": now_utc().isoformat()}
+    for key, f in VAX_SURVEYS.items():
+        rows = soql(f["dataset"], {"$limit": "50000"})
+        out[key] = dict(survey_coverage(rows, f), source=f["dataset"])
+    kg = soql(KINDERGARTEN, {"$where": "vaccine in ('MMR', 'Exemption')", "$limit": "50000"})
+    out["measles"] = dict(kindergarten_coverage(kg), source=KINDERGARTEN)
+    return out
+
+
+def validate_vaccines(obj: dict) -> None:
+    for key in ("flu", "covid"):
+        v = obj.get(key) or {}
+        check(v.get("national") and 0 < v["national"]["est"] < 100, f"{key}: no national estimate")
+        check(len(v.get("states", [])) >= 40, f"{key}: too few states")
+    m = obj.get("measles") or {}
+    check(len([s for s in m.get("states", []) if s.get("mmr")]) >= 40, "kindergarten MMR: too few states")
+
+
 # --- runner -------------------------------------------------------------------------
 
 def build_one(name: str, fn, validate, out_dir: Path) -> bool:
@@ -476,4 +583,5 @@ def run(out_dir: Path = PROCESSED) -> dict:
         ("rt", rt, validate_rt),
         ("wastewater", wastewater, validate_wastewater),
         ("h5", h5, validate_h5),
+        ("vaccines", vaccines, validate_vaccines),
     )}

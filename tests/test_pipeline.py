@@ -627,3 +627,33 @@ def test_h5_counts_sites_by_week_and_state():
     assert ca["sites_recent"] == 2 and ca["detected_recent"] == 1 and ca["last_detection"] == "2026-11-24"
     tx = next(s for s in out["states"] if s["area"] == "TX")
     assert tx["detected_recent"] == 0 and tx["last_detection"] is None   # the October detection is outside the window
+
+
+def test_vaccine_survey_keeps_latest_week_against_last_season():
+    f = resp.VAX_SURVEYS["flu"]
+    row = lambda geo, level, week, past, est, pest: {"geography_name": geo, "geographic_level": level, "curr_season": "2026-2027",
+        "past_season": past, "current_season_week_ending": week + "T00:00:00.000", "curr_estimate": est, "past_estimate": pest,
+        "curr_ci_halfwidth": "3.1"}
+    rows = [row("Texas", "State", "2026-10-31", "2025-2026", "33.0", "28.8"),
+            row("Texas", "State", "2026-10-31", "2024-2025", "33.0", "27.6"),   # an older comparison: ignored
+            row("Texas", "State", "2026-10-24", "2025-2026", "31.1", "26.1"),
+            row("National", "National", "2026-10-24", "2025-2026", "29.0", "27.0"),
+            row("National", "National", "2026-10-31", "2025-2026", "31.0", "28.0")]
+    out = resp.survey_coverage(rows, f)
+    assert out["week"] == "2026-10-31" and out["national"] == {"est": 31.0, "ci": 3.1, "past": 28.0}
+    assert out["states"] == [{"area": "TX", "name": "Texas", "est": 33.0, "ci": 3.1, "past": 28.8}]
+    assert out["series"] == [["2026-10-24", 29.0, 27.0], ["2026-10-31", 31.0, 28.0]]
+
+
+def test_kindergarten_mmr_and_exemptions():
+    row = lambda geo, gt, y, vac, dose, v: {"geography": geo, "geography_type": gt, "year_season": y, "vaccine": vac,
+                                            "dose": dose, "coverage_estimate": v}
+    rows = [row("Idaho", "States", "2025-26", "MMR", None, "78.5"), row("Idaho", "States", "2024-25", "MMR", None, "79.9"),
+            row("Idaho", "States", "2025-26", "Exemption", "Any Exemption", "15.2"),
+            row("Idaho", "States", "2025-26", "Exemption", "Medical Exemption", "0.3"),
+            row("United States", "National", "2025-26", "MMR", None, "92.5"),
+            row("U.S. Median", "National", "2025-26", "MMR", None, "93.0")]
+    out = resp.kindergarten_coverage(rows)
+    assert out["year"] == "2025-26" and out["prev_year"] == "2024-25"
+    assert out["national"]["mmr"] == 92.5
+    assert out["states"] == [{"area": "ID", "name": "Idaho", "mmr": 78.5, "exempt": 15.2, "mmr_prev": 79.9, "exempt_prev": None}]
