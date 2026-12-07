@@ -216,6 +216,8 @@ def stub_html(values: dict, target: str, title: str, desc: str, og: str, page_ur
 <html lang="en" data-to="{e(target)}">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="/assets/css/stub.css">
 <meta http-equiv="Content-Security-Policy" content="{values['CSP']}">
 <title>{e(title)} · {values['TITLE']}</title>
 <meta name="description" content="{e(desc)}">

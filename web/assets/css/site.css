@@ -485,7 +485,7 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .dz-stat-k { display: block; font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
 .dz-stat-v { display: block; font-family: var(--mono); font-size: 28px; font-weight: 600; margin-top: 2px; }
 .dz-hint { margin: 0 0 8px !important; font-family: var(--mono); font-size: 13px; color: var(--muted); }
-.dz-map iframe { display: block; width: 100%; height: clamp(360px, 70vh, 560px); border: 1px solid var(--rule); }
+.dz-map iframe { display: block; width: 100%; height: clamp(360px, 70vh, 560px); border: 1px solid var(--rule); background: var(--paper); }   /* not white while the map loads */
 .dz-map .dz-sources { margin-top: 8px !important; border-top: 0; padding-top: 0; }
 @media (max-width: 640px) { .dz-map iframe { height: 460px; } }
 .dz-note { font-size: 14px; color: var(--muted); font-style: italic; }

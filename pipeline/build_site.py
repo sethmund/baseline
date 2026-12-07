@@ -281,7 +281,8 @@ def build_advanced(out: Path, values: dict, data_dir: Path) -> list[str]:
     (out / "advanced.html").write_text(render(template, stub), encoding="utf-8")
     first = ADVANCED[0][0]
     (out / "advanced" / "index.html").write_text(
-        f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=/advanced/{first}/">'
+        f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="light dark">'
+        f'<link rel="stylesheet" href="/assets/css/stub.css"><meta http-equiv="refresh" content="0; url=/advanced/{first}/">'
         f'<link rel="canonical" href="{values["BASE_URL"]}/advanced/{first}/"><title>Advanced</title></head>'
         f'<body><p><a href="/advanced/{first}/">Advanced</a></p></body></html>\n', encoding="utf-8")
     return urls
