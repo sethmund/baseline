@@ -328,7 +328,19 @@ def description(name: str, r: dict | None, w: dict | None, cur: dict) -> str:
     return lead + " Weekly CDC counts, news, symptoms and case definition."
 
 
+RESPIRATORY = [("COVID-19", "COVID-19"), ("Influenza", "Influenza"), ("RSV", "RSV")]
+
+
 def index_body(entries: list) -> str:
-    rows = "".join(f'<li><a href="/disease/{esc(i)}/">{esc(n)}</a><span class="{c}">{esc(s)}</span></li>'
-                   for n, i, s, c in sorted(entries, key=lambda e: e[0].lower()))
-    return f'    <h1>Diseases</h1>\n    <ul class="dz-index">{rows}</ul>'
+    """Every disease with a page, in three groups: weekly baseline diseases with this week's status, rare and
+    seasonal diseases with this year's count, and the respiratory viruses, which live on the Advanced page."""
+    def rows(kind):
+        return "".join(f'<li><a href="/disease/{esc(i)}/">{esc(n)}</a><span class="{c}">{esc(s)}</span></li>'
+                       for n, i, s, c, k in sorted(entries, key=lambda e: e[0].lower()) if k == kind)
+    resp = "".join(f'<li><a href="/advanced.html?wastewater={esc(v)}#wastewater">{esc(n)}</a>'
+                   f'<span>Forecasts, Rt, wastewater</span></li>' for n, v in RESPIRATORY)
+    n = len(entries) + len(RESPIRATORY)
+    return (f'    <h1>Diseases</h1>\n    <p class="dz-lede">{n} diseases, from CDC data.</p>\n'
+            f'    <h2 class="dz-group">Weekly baseline</h2>\n    <ul class="dz-index">{rows("baseline")}</ul>\n'
+            f'    <h2 class="dz-group">Rare and seasonal</h2>\n    <ul class="dz-index">{rows("watch")}</ul>\n'
+            f'    <h2 class="dz-group">Respiratory</h2>\n    <ul class="dz-index">{resp}</ul>')

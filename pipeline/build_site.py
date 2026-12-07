@@ -16,7 +16,7 @@ from . import disease_pages, og_image
 from .common import CONFIG, CONTENT, PROCESSED, SITE, WEB, is_safe_url, load_json, now_utc, write_json
 
 log = logging.getLogger(__name__)
-DATA_FILES = ["baseline.json", "news.json", "papers.json", "note.json", "flu.json",
+DATA_FILES = ["baseline.json", "news.json", "note.json", "flu.json",
               "forecasts.json", "rt.json", "wastewater.json"]
 TOKEN = re.compile(r"\{\{([A-Z_]+)\}\}")
 SAFE_CODE = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
@@ -88,29 +88,6 @@ KOFI_ICON = ('<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"
              '<path d="M3 8h14v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8zm14 1h1.5a2.5 2.5 0 0 1 0 5H17" fill="none" '
              'stroke="currentColor" stroke-width="2"/><path d="M10 11.2c-1-1.1-2.6-.4-2.6.9 0 1.2 1.5 2.2 2.6 3 '
              '1.1-.8 2.6-1.8 2.6-3 0-1.3-1.6-2-2.6-.9z" fill="currentColor"/></svg>')
-
-
-def parse_books(text: str) -> list[tuple[str, str]]:
-    """content/books.md: 'Title — Author' per line; # lines ignored. Sorted by title, ignoring a leading article."""
-    out = []
-    for line in text.splitlines():
-        line = line.strip()
-        if not line or line.startswith("#") or " — " not in line:
-            continue
-        title, author = (s.strip() for s in line.split(" — ", 1))
-        out.append((title, author))
-    return sorted(out, key=lambda ta: re.sub(r"^(?:the|a|an)\s+", "", ta[0].lower()))
-
-
-def books_html(path: Path | None = None) -> str:
-    path = path or CONTENT / "books.md"
-    books = parse_books(path.read_text(encoding="utf-8")) if path.exists() else []
-    if not books:
-        return ""
-    esc = html.escape
-    items = "".join(f'<li title="{esc(t)}"><span class="book-title">{esc(t.split(":", 1)[0])}</span>'
-                    f'<span class="book-author">{esc(a)}</span></li>' for t, a in books)
-    return f'<ul class="books scroll-list" tabindex="0" aria-label="Recommended books, scrollable">{items}</ul>'
 
 
 def trackers_html(cfg: dict) -> str:
@@ -329,7 +306,7 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
                     OG_IMAGE=html.escape(f"{base}/{og_rel}"), PAGE_BODY=body)
         (folder / "index.html").write_text(render(template, page), encoding="utf-8")
         pages.append(rel)
-        entries.append((name, did, label, cls))
+        entries.append((name, did, label, cls, "baseline" if d else "watch"))
     # newest matched headlines per disease, for the In focus cards on the home page
     (out / "data" / "disease_news.json").write_text(json.dumps(latest, separators=(",", ":")), encoding="utf-8")
     page = dict(values, PAGE_TITLE="Diseases", PAGE_URL="disease/",
@@ -363,7 +340,7 @@ def build_csv(data_dir: Path, out: Path) -> None:
 def asset_version() -> str:
     """Short hash of the CSS and JS, added to their URLs so browsers never mix old and new files."""
     h = hashlib.sha256()
-    for f in ("assets/css/site.css", "assets/js/app.js", "assets/js/forecasts.js", "assets/js/papers.js", "assets/js/disease.js"):
+    for f in ("assets/css/site.css", "assets/js/app.js", "assets/js/forecasts.js", "assets/js/disease.js"):
         h.update((WEB / f).read_bytes())
     return h.hexdigest()[:10]
 
@@ -454,7 +431,7 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
         "AUTHOR": html.escape(cfg["author"]), "BASE_URL": html.escape(base),
         "OG_IMAGE": html.escape(f"{base}/{og_rel}"), "CSP": html.escape(csp(cfg, extra, prod)),
         "ANALYTICS": tag, "YEAR": str(now_utc().year), "ASSET_V": asset_version(),
-        "FOOTER": footer(cfg), "TRACKERS": trackers_html(cfg), "BOOKS": books_html(),
+        "FOOTER": footer(cfg), "TRACKERS": trackers_html(cfg),
     }
     for page in ("index.html", "advanced.html", "forecasts.html", "respiratory.html", "reading.html", "papers.html", "methods.html", "about.html", "privacy.html", "404.html"):
         text = (WEB / page).read_text(encoding="utf-8")
@@ -466,7 +443,7 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
 
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
     today = dt.date.today().isoformat()
-    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "advanced.html", "reading.html", "methods.html", "about.html", "archive.html", *disease_urls, *week_pages))
+    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "advanced.html", "methods.html", "about.html", "archive.html", *disease_urls, *week_pages))
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                      f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n',
                                      encoding="utf-8")
