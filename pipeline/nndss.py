@@ -159,8 +159,11 @@ def build_watchlist(rows: list[dict], cfg: dict, current: tuple[int, int], by_ar
                     "ytd": a["ytd"].get("US"), "prev_ytd": a["prev_ytd"].get("US"),
                     "last4": sum(last4) if last4 else None, "weekly": weekly,
                     "states": [{"id": c, "name": AREA_NAMES[c], "ytd": n} for c, n in states[:8]],
-                    "n_states": len(states), "off_chart": off,
-                    "state_surges": sorted(surges, key=lambda x: -x["ytd"]),
+                    # table_only: listed in the Watchlist table, never as an In focus card (a baseline disease
+                    # with its own page, such as acute hepatitis B)
+                    "n_states": len(states), "off_chart": off and not w.get("table_only"),
+                    "state_surges": [] if w.get("table_only") else sorted(surges, key=lambda x: -x["ytd"]),
+                    "table_only": bool(w.get("table_only")),
                     "high_consequence": bool(w.get("high_consequence")), "late_weekly": bool(w.get("late_weekly")),
                     "focus_months": w.get("focus_months"),
                     "ratio": round(ytd / prev, 1) if ytd and prev else None})

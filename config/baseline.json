@@ -542,6 +542,20 @@
         "default": "Rabies, Human"
       },
       "high_consequence": true
+    },
+    {
+      "id": "hepatitis_b_acute",
+      "name": "Hepatitis B, acute",
+      "group": "sti",
+      "labels": {
+        "default": "Hepatitis B, acute, Confirmed",
+        "2022": "Hepatitis, B, acute",
+        "2023": [
+          "Hepatitis, B, acute",
+          "Hepatitis B, acute"
+        ]
+      },
+      "table_only": true
     }
   ]
 }
