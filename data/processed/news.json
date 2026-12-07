@@ -1,5 +1,29 @@
 [
   {
+    "id": "fa301d13e2bf",
+    "title": "U.S. measles cases approach 7,000 in 2026 as Indiana reaches 350 cases and reports first death",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmlKbkI2MklQMUNhaWtjbms0NWpiUWs2elMxOW10NVVNWFVaeDNLNFRzazNQTmZKYklVandBV3JNSklYMUtId0lFOHhTSVNXSVNTVU9UT1VkX21XNWU2NmJOZ09VcnNMZ3RUajR4LW13X290QnhHZXQwMS0zR2VxYWE3X3BZdjFEQlRzVDRwQzAySFByOFc5N05GZ1ZJZVduRTZpUjl2amUtMmljQTB0ZXVoeUV4WTF1eHRrXzZJbXc1dVU?oc=5",
+    "domain": "wbiw.com",
+    "outlet": "WBIW",
+    "tier": "local",
+    "published_at": "2026-12-07T14:46:44+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Indiana",
+    "score": 9.5,
+    "is_novel": false,
+    "related": 31,
+    "score_reasons": [
+      "mortality",
+      "us",
+      "milestone"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
+  },
+  {
     "id": "87b10561526c",
     "title": "Nearly 15,000 dengue cases, 4 deaths raise alarm in Vietnam’s Central Highlands province",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT1NFVldlWXBtbVVRaUhOaVJmd29kYktIR3pIZ0FqbzM5Qnk2bzhVVkdRYkdZMDRPNGZpOV84d3k1akxZU3o2cjhJdXBHLTlMTTVuQVpCVWpvZ2Eyb2YtcXdMT1A0X3dtMkV1bGpaTDdlMWUyZm4tUVhmbVVmOExyeDZuYURoenpTM2hxN1dpNXB0RFYydzd3UjBwWVVKZlZFbVk1YXRZOU00X2NQemxxajNZNmNuUDlYQmRsVngtbHAyTkJhbWZ3YlBLSzM?oc=5",
@@ -35,9 +59,9 @@
       "Ebola"
     ],
     "location": "Nigeria",
-    "score": 6.5,
+    "score": 6.75,
     "is_novel": true,
-    "related": 10,
+    "related": 11,
     "score_reasons": [
       "novel"
     ],
@@ -459,29 +483,6 @@
     "base_score": 8.0
   },
   {
-    "id": "7fb76c129f5d",
-    "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFRKUFZlQktld2tCZHVHRHdLUnNRTVpXVGdPTXM1MS12ckxkcGRYVUZrOGNaZHhJRm9FQ0RHczNXRTlEYjg5Z3NHeTFQNnBwZFBOQ0FETGFoYkI3VzBkNS1sdE1lRGRZVndqZ3o5UHpfX2FBMGlDNl9SX0JweEtPMlVrcmNBNHF0U09vcw?oc=5",
-    "domain": "theguardian.com",
-    "outlet": "The Guardian",
-    "tier": "national",
-    "published_at": "2026-12-05T18:58:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Indiana",
-    "score": 9.0,
-    "is_novel": false,
-    "related": 27,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.0
-  },
-  {
     "id": "80a1cdb7ee0a",
     "title": "Hepatitis A cases in Poland rise to 2,131 — RMF24",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWTZ6dDVMdWpRZVVZUHBmN3dUaUpIOXNwYUhlSjRya1U3aEl6N2JXU0NoY1BMV0lmdDgzVzNjakhZZTFxeXRyU1Q5NkY5R3cwRkVtMDFlQmhyak1uRUVsZmxfdE9aNU9TdFN4VnZmd0t2WDltcWZMeFIwRkh1WjhTMl9jVFR0UlNTSjduaA?oc=5",
@@ -547,6 +548,28 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
+  },
+  {
+    "id": "7cf191a0b80f",
+    "title": "NSW resident isolating as possible first Ebola case in Australia",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNTFjbFozSzR1MVRkMExYMlhhSWdlSi01VE5CaVBXUXZBTEx2MkVGREFJMUV0Y0RDb2hFZGR3aGlwME81VzFpb0Z3MWtnUWdLQTVZT1pIa19qdGNfckg1X3pqaEx0QzhhYlliYXpJT3lXZFljeF94M0NHTE9EYjZLN1hUMWZwRTl4ajkyT3hjMmZ0OGxnU1E5VlIwWC1OTGFsX3lkeGNPU05mYThwN09wUndleVg?oc=5",
+    "domain": "theguardian.com",
+    "outlet": "The Guardian",
+    "tier": "national",
+    "published_at": "2026-12-06T20:59:00+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Australia",
+    "score": 5.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
   },
   {
     "id": "5a8f7fc95c2c",
@@ -821,28 +844,6 @@
     "base_score": 3.5
   },
   {
-    "id": "7cf191a0b80f",
-    "title": "NSW resident isolating as possible first Ebola case in Australia",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNTFjbFozSzR1MVRkMExYMlhhSWdlSi01VE5CaVBXUXZBTEx2MkVGREFJMUV0Y0RDb2hFZGR3aGlwME81VzFpb0Z3MWtnUWdLQTVZT1pIa19qdGNfckg1X3pqaEx0QzhhYlliYXpJT3lXZFljeF94M0NHTE9EYjZLN1hUMWZwRTl4ajkyT3hjMmZ0OGxnU1E5VlIwWC1OTGFsX3lkeGNPU05mYThwN09wUndleVg?oc=5",
-    "domain": "theguardian.com",
-    "outlet": "The Guardian",
-    "tier": "national",
-    "published_at": "2026-12-06T20:59:00+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Australia",
-    "score": 5.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
     "id": "232092e4b840",
     "title": "Measles outbreak in Pennsylvania continues as cases approach 7,000 nationwide",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVXkxTno2bDBwNnFWeTM1RTV5RzNDZDVxZlMzUEJtZS1ZVE1RQXo3QTdNYlV3cUg4WkFBNWxmQ1MtSUdha2VaYmp2SkhTMkNEZ2Q0YW4zd2lpYzZlcDZDUVk1R21WdDR0XzhpNnFJSjZJVDY1RjNwQWJhWGdwVkl4VW5MdXFUTEo4UmQ3ekY3UUtBYmJZamlzdTFmR0FrT0V4M19VU3o4enROc2dram5yMHo2Nkxzdw?oc=5",
@@ -1090,6 +1091,28 @@
     "base_score": 7.5
   },
   {
+    "id": "6c63d4057208",
+    "title": "Measles: Death toll reaches 1,425 as 3 more children die",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONnoyaFZ4c09SWE1jQkpheFdmekU4UkE3UVUxODRaRnZUMXZHMXBJUWZnZ1dxX1NzN1JlTm05eEJCOHB6aWF3ZGtKcDFpOGp0V3Y4MmE0aEJIVkt1c0oyRGM3ai1ObURXdDJhOU1TbE1uQV9jS2FkcUpKU0ZZMEoyQzBNYUpkNWluUVBFbHdDS2pRNDlkU1dURlczZTBFZ0JWc09fdnNlQkY?oc=5",
+    "domain": "tbsnews.net",
+    "outlet": "The Business Standard",
+    "tier": "local",
+    "published_at": "2026-12-07T10:42:54+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
     "id": "95b579d2a889",
     "title": "WHO reports historic low in measles deaths",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX3lQdXJnNzJSYU95TFZPT1kxekZCRkJtTDh5d3IxYngxM0s0RUpBZmdwUk9lUHFlSnBqUUs5c2thYkZFVktJbHF6alZFV0V2cExYVTR3RXY4YVlFSmxTRTA3WjlnMzh4VmZWQXVvNGNWdTZ3SlZXWlNENThsV0FqU2RGaw?oc=5",
@@ -1131,29 +1154,6 @@
     "ref": "",
     "topic": "",
     "base_score": 2.5
-  },
-  {
-    "id": "35e23aac90d2",
-    "title": "CDC issues first measles health alert in more than a year as US cases hit 35-year high",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSEpObUtPZnR5Tm9YMkpEbUR6MVRXQldET1RtT3owSTdBelNzVXAzODVqLUkxOHhRUjhDN2xyb3JIOENZYW1QaDZtdVB0VElqcWJhOFdUTFI3QlUyT1c5TlhHTU9yX0U2eVFwbS02NU51RDV1N0t6QzBmQ3NlX3ZVRE42a0pVWjJpSl9PTkx5RXhvR0tWb0dvaWFvRy1jQmlrLWpPOE1mdl9haGltdGJqWUx6YmxlcGdpRWhIRXZuU0VkZHZvalF4ZGN6dnN4Q0ozNjhzMzd3?oc=5",
-    "domain": "wusa9.com",
-    "outlet": "WUSA9",
-    "tier": "local",
-    "published_at": "2026-12-06T04:37:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
   },
   {
     "id": "7806a6cc4aca",
