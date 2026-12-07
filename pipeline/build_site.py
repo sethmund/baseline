@@ -17,7 +17,7 @@ from .common import CONFIG, CONTENT, PROCESSED, SITE, WEB, is_safe_url, load_jso
 
 log = logging.getLogger(__name__)
 DATA_FILES = ["baseline.json", "news.json", "papers.json", "note.json", "flu.json",
-              "forecasts.json", "forecasts_states.json", "rt.json", "wastewater.json"]
+              "forecasts.json", "rt.json", "wastewater.json"]
 TOKEN = re.compile(r"\{\{([A-Z_]+)\}\}")
 SAFE_CODE = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
 
@@ -419,6 +419,9 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
             shutil.copy2(src, out / "data" / name)
         else:
             missing.append(name)
+    for name in ("forecasts_states.json",):   # loaded only when a state is picked; fine if absent
+        if (data_dir / name).exists():
+            shutil.copy2(data_dir / name, out / "data" / name)
     for f in sorted((data_dir / "areas").glob("*.json")):
         if re.match(r"^[A-Z]{2,3}\.json$", f.name):
             shutil.copy2(f, out / "data" / "areas" / f.name)
