@@ -24,6 +24,28 @@
     "base_score": 8.5
   },
   {
+    "id": "9c411ffa68e3",
+    "title": "Nigeria Declares Ebola Outbreak Over After 42 Days Without New Infections",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOUtQTXlscTlJcURqYmNlOG15WjdzYzlSSll1eS1NVlNqTlVNbEtNdTZxNkFONFhsUWFMX1FhYUJyNV9jY3JrQ01hMUlaOTYySHFpQmdUQTlYUF9NWHlwMEdjYVp3ZEZXMWhTYVlfOUxpZklieXA4bnRfOGItYVdFcFRRVkxXZ256R2hrVURzNUxFRkg0N0ozSlNmaw?oc=5",
+    "domain": "arise.tv",
+    "outlet": "Arise News",
+    "tier": "local",
+    "published_at": "2026-12-07T13:10:38+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Nigeria",
+    "score": 6.5,
+    "is_novel": true,
+    "related": 10,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
     "id": "f25fb17c511a",
     "title": "Flu deaths surging in Sacramento County, with 19 reported so far this season",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0UUtUUkI3SERVSHBEelBZQjNzUGpfZ1hMV0k5VDVXUDdub1p4NWIzVURNcnFlbEJCY1h6ZDhLN3I3N3k3ZkdzWmpoWlRWOWJhYzNpcERSU3k3alZBMnk4d0RnNVNIUdIBZkFVX3lxTE9hXzk1M29mSnhLa1RRR1lwQzVkQTg1RVFEYlZxRnlENmJFMUcxdGkzeVV1aHNZVEhvc1ZRS1l2SnMwa1RPMGduQ3NFOHZnNnk0RmZ3TENPZmJwUU1oVjJQcnFBQnpndw?oc=5",
@@ -48,6 +70,30 @@
     "base_score": 8.0
   },
   {
+    "id": "5be07d294bcd",
+    "title": "Influenza cases surge in Montana, COVID-19 activity very high in some communities",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONEFxOEpNUjdDblBlRGFVV2pzZFNZRFlWWGFRX1NmZnBCNGxwR0xZc0RQRGJ3WkotUGRoQ2liak8wT0lsRXdKd2p6TkNMdlVrVFdXaEpROWh1ZGVhMC00d0tMdVhkdm51a2dSMUxXcFlnRmdoNXhmY1NpR2tXcVN2WWJfQU00aDJQbVNpaHZ1bjlHeDRLb1FocGlNVHgzNmxvT1lpN2NBb0hVX2VWaS13N1lGaUI?oc=5",
+    "domain": "nbcmontana.com",
+    "outlet": "NBC Montana",
+    "tier": "local",
+    "published_at": "2026-12-07T13:47:34+00:00",
+    "pathogens": [
+      "Influenza",
+      "COVID-19"
+    ],
+    "location": "Montana",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "61afe67e8061",
     "title": "Early flu season brings rising cases to Connecticut",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTEVjTGdTSU1oU21oNFQ4U2QtQzhtcGd0UWpwdmVxR0t4Wk1DR1dVVjFpWXNDSjVFLUdYMDhYLXcwSHI0eFd3akNleVZXYTZ2bmJkX3NmcFVNdFNzZEczODhXMlJXQ3JKTU9hYjJwb2Q4WGEzRFhhMDZLTk9xdHEtX2xjdktQZC1ZclVMZ2pvazE?oc=5",
@@ -69,6 +115,29 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "23ae258ae4cd",
+    "title": "Coroner says there may be another measles death in Lancaster County -- here are the details",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQnJVX2c3Z2RHRmUzYU9udDR0OXFmT0Yxam5KdDN0RGp6SGJocmR1cGkzcDFZMmh1N0U0b292T1ltNnREV01ydXpuOUV4X0dHR3JlVV9DX2pSekZidFFyVFlONm81Qk8wU01HaW9ieXpTNXpSb3JxRTVtM3ppX2ZjblM1RHlXSDBHVll6Zm9DQ0NYTndSRDVnREFwSGN1MVNSWFNWVmhXVDBCY3VsNmttQjJvQWFpX095QzFadG5Wa19GMlRJcXYwcDBuQ3Fncmo3MC1NSXE1UFJyNFJMWGxITXhoUUx6R1poVmVwNE43QUJ0ZlBGZ0ZIaQ?oc=5",
+    "domain": "lancasteronline.com",
+    "outlet": "LancasterOnline",
+    "tier": "local",
+    "published_at": "2026-12-07T15:18:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Lancaster County",
+    "score": 5.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
   },
   {
     "id": "0d1e8eac59ad",
@@ -139,6 +208,115 @@
     "base_score": 5.5
   },
   {
+    "id": "71d644cc5a29",
+    "title": "Wisconsin measles cases pass a thousand, with four deaths",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRE5TQVM3S1JoenFob3FSdGdWbkZNTTNLZjVVWEkxV1JPd2t1dFh0emhMZWthOTBvS19JOFJhTndzNkZWejE0OUdHQkhuNXo5Y1NnZ3RNRjlQM0VYdU1hTmVoZ2dWVHoybEdMLVRLdUgwMjl2YzZkeGxZY2hTY2ZkaENaeEctS3FnbGNjQjZTMHpNTUNVQnQ1OHBn?oc=5",
+    "domain": "civicmedia.us",
+    "outlet": "Civic Media",
+    "tier": "local",
+    "published_at": "2026-12-07T03:04:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Wisconsin",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 2,
+    "score_reasons": [
+      "mortality",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
+    "id": "71db6bcac1a9",
+    "title": "Minnesota Medical Group Targets Vaccine Exemption",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNHJ3Uk9HVWRGRFlDaFBiejViVWJpX0lCMmxwWjU5c3N2M21vcXhkSXdJSFFBaThaTWlqMkZtQVVPd0dST2V6anhxcG04OGNQTlR4b1ZYek8teWVhN0dNaHVia0t2YWNFTUg3eVN2Tk16V2EyOUdlWnJnclBhdzl3SjdvZkhlWWVvSU5kLW1LR3ZOUEFtaGpB?oc=5",
+    "domain": "wisevoter.com",
+    "outlet": "Wisevoter",
+    "tier": "local",
+    "published_at": "2026-12-07T13:27:00+00:00",
+    "pathogens": [],
+    "location": "Minnesota",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
+    "id": "a4a39067cbe7",
+    "title": "Minnesota Medical Association wants to eliminate key exemption from school vaccine mandates",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT09KeUJnc3RSVFdTTi1ETmpLNW5xdFhBY2Fsc3phTHdtYVRXbmlWcURrWlBjT3dxZ1Z3c242dTY2U3N2Q1ROLWVnMGFNWXBwRFd0eFBod2Fxb1RsdHVnbU9mUnBWeTBfejAwUXduSEN1QlVvNmZrM3U4OGVTYkpqZnRYQXBCRTlJRHEzS2UtN2tIbGZEWGNJM1BfeVZSRnppbl9KT0tINVg0S3dhcENsdEVDY18?oc=5",
+    "domain": "alphanews.org",
+    "outlet": "Alpha News MN",
+    "tier": "local",
+    "published_at": "2026-12-07T13:00:25+00:00",
+    "pathogens": [],
+    "location": "Minnesota",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
+    "id": "5dc6b28e6210",
+    "title": "What counts as a measles death? An update today should align federal and state totals",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oa3pCTHhIT3gxa21ZLVNPcmFWQW4zUXpaenlfVklMVDJpRVVyOVNMMW5lMUdoNGV2elc5XzZudmtPTmtKaE9kVWVxVWdGc3lEaUtfVTVTLWlrdG1SYy1IdWJtRWRFVkN4SmJ2VEFudw?oc=5",
+    "domain": "cnn.com",
+    "outlet": "CNN",
+    "tier": "national",
+    "published_at": "2026-12-07T13:00:15+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
+  },
+  {
+    "id": "e75b2a21b621",
+    "title": "Egypt, UK coordinate investigation into 71 E. coli cases among British tourists - Health - Egypt",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZlI3VmJKTGpmcjRGZ0J4Y0tZWUlIY2dOdTMyYTBNS0pRYWdDZF9rTmxBMktYR013TlpmblFrbGFMaU04MzEycXhGQW9TVXdVVzVfM0lUQWpjYWE4Wkx0QXR1bDN3eG9VU3hiTFI4dGdyTGR6X3gzMC0yaTBTSHA4LURmUEpGOVU0MTAwdnR0YVNLWTJuNGlxZkRsS3VxNkVqdXZUWEU0UnQ2c3hNSG9Icjln?oc=5",
+    "domain": "ahram.org.eg",
+    "outlet": "Ahram Online",
+    "tier": "local",
+    "published_at": "2026-12-07T15:33:45+00:00",
+    "pathogens": [
+      "E. coli"
+    ],
+    "location": "Egypt",
+    "score": 4.25,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
     "id": "d9dc8d10fdad",
     "title": "California Reports 52 Cases of Measles in Last Six Months amid National Outbreak",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaUhIcWNvbEhiaHE5dlVqanJhYS1SWElsYUVCQnpibWxfUmpWMjBoUHYtcFB3bmxSelkySG9Id3AwVjZkakMwTWs4SUduTHBXZ016ZFlFWktSUzlPRUJubXlCdmF3UElVRWFDQU5mdTQ5SEdrLUg2SzlHSG9hRENjZEpycUp4Q29wRXV5dUUxckdvQzRxRnpGMUpqRnhFam5qWXFQVmVtaGxPNXhEemdmR2YxX0M?oc=5",
@@ -160,6 +338,29 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "f1021f072936",
+    "title": "Texas Logs 37 Screwworm Cases in One Week, Its Most Since the Outbreak Began",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOTNUdXBHV0d3MTRhaEwwT1gxcHNRQjIzcXNNU244bWVkT0JDel9kcF8yZ0hZVTRwdFZTbUMzcHdzblpaWm5wU2N6R3A1NW8ybXRBdElRYWZWUG1EdDlDOHkyQ0hXRjZUUWY5blUxQnZQU21VOFJLQ2w2N2ZxaGk5VGxpdw?oc=5",
+    "domain": "thetexasdispatch.com",
+    "outlet": "The Texas Dispatch",
+    "tier": "local",
+    "published_at": "2026-12-07T13:21:45+00:00",
+    "pathogens": [
+      "Screwworm"
+    ],
+    "location": "Texas",
+    "score": 4.25,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "us",
+      "milestone"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
   },
   {
     "id": "15660285572c",
@@ -211,29 +412,6 @@
     "base_score": 7.5
   },
   {
-    "id": "71d644cc5a29",
-    "title": "Wisconsin measles cases pass a thousand, with four deaths",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRE5TQVM3S1JoenFob3FSdGdWbkZNTTNLZjVVWEkxV1JPd2t1dFh0emhMZWthOTBvS19JOFJhTndzNkZWejE0OUdHQkhuNXo5Y1NnZ3RNRjlQM0VYdU1hTmVoZ2dWVHoybEdMLVRLdUgwMjl2YzZkeGxZY2hTY2ZkaENaeEctS3FnbGNjQjZTMHpNTUNVQnQ1OHBn?oc=5",
-    "domain": "civicmedia.us",
-    "outlet": "Civic Media",
-    "tier": "local",
-    "published_at": "2026-12-07T03:04:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Wisconsin",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
     "id": "a1a776a22832",
     "title": "Ebola Outbreak in DR Congo Claims More Than 6,200 Lives as China, US Step Up Response",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT3pWWmZtT2M4WEN3bE1iOE5fWE9DUlNXbnhxM0dQMTQ4VVlibVJTcHoyaVh2aXV6X0c0Q2drWTdRRWxYYnBYTjRSMXZMWGx2YUpnRXp4NEliYWQ0ZVRjR0RHcEIzam84eGpaR3g5TlBZeG81TGJoMGFkSm5raV9tUEVsb1l5SjgxQmhWVTdwampucC12VWszYzE1X1k2LWhOQURmWFo1LUFVU1dHaDMwck8zQXJuR2tuOHc?oc=5",
@@ -281,28 +459,6 @@
     "base_score": 8.0
   },
   {
-    "id": "a63d10841fbf",
-    "title": "Nigeria declares end of Ebola outbreak",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVVdHTjZpVEhZNDhDNUNyeXVXR1RNQnJ3aHNEdTFIWWhBWWR3eWdlTVlqVGo3UDQyUDBmRDZEeGlQMzhWNnVXMVhWLVFmLUN0RFRLUEJBRHlWV2dST25aZFlUeUxCc05JaHVjeHUxeVVDZHNITU00bThsN1RqLTJNbl83NWw1UkppTThKOEJoLWNRdDdGSC1oQUljOTFrenZSamc?oc=5",
-    "domain": "premiumtimesng.com",
-    "outlet": "Premium Times Nigeria",
-    "tier": "local",
-    "published_at": "2026-12-07T10:29:53+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Nigeria",
-    "score": 4.25,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
     "id": "7fb76c129f5d",
     "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFRKUFZlQktld2tCZHVHRHdLUnNRTVpXVGdPTXM1MS12ckxkcGRYVUZrOGNaZHhJRm9FQ0RHczNXRTlEYjg5Z3NHeTFQNnBwZFBOQ0FETGFoYkI3VzBkNS1sdE1lRGRZVndqZ3o5UHpfX2FBMGlDNl9SX0JweEtPMlVrcmNBNHF0U09vcw?oc=5",
@@ -316,7 +472,7 @@
     "location": "Indiana",
     "score": 9.0,
     "is_novel": false,
-    "related": 24,
+    "related": 27,
     "score_reasons": [
       "mortality",
       "us"
@@ -340,28 +496,6 @@
     "score": 4.25,
     "is_novel": true,
     "related": 1,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "06b95a77441b",
-    "title": "Egypt defends hotel standards as UK links dozens of E. coli cases to holidays",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSm54czEtZW53bDJOT3BmcUdqVVBUaVppUlFacGxJZ3dLQ3N2MkpZaUhxUVdaTGMxa0xtc2dUcld3MHN6N1gwQmx4bGs5a3pUaTBaamk3ekJIeVFzYlpYVGFhOEJhQjg1d1RVak1TMUd1ZzhqcXNHQWxiRE5YdV9xbjdlSHNrSGRQOFdaVWZ3LXo3a3JrZEZNdzExMzBya280TTdHalZGdEowaEluY3FHYmpBdGM0ZlE2VGZ0ekhjWDRmYldobDBOMjB3?oc=5",
-    "domain": "thenationalnews.com",
-    "outlet": "The National",
-    "tier": "local",
-    "published_at": "2026-12-07T09:31:53+00:00",
-    "pathogens": [
-      "E. coli"
-    ],
-    "location": "Egypt",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
     "score_reasons": [
       "novel"
     ],
@@ -415,6 +549,28 @@
     "base_score": 4.0
   },
   {
+    "id": "5a8f7fc95c2c",
+    "title": "New York reports second measles-linked child death in current outbreak",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnFNYTZwRjc2T2J4NGpiajJJd1Iyb1AzZlJkLVQ0X3Q1dG9mMWFOdENOU1ZEN3hMbm5EVmNEemhjS1o4Rm53SG10REd5QnB6Y1E2dFdWc29WRTZISGU2b2Z2S3J6ZmNNbkpmUS1KVHFNV29VNTZiVm9uQ0h5MS1NRk9PUDd3cFJuWmdubW1qR1lVUmNLamJBemxpaDlBa1B0UlBwZ0pWLTZYWjZyelRUMVJ1c2RDeDhlb0dJ?oc=5",
+    "domain": "straitstimes.com",
+    "outlet": "The Straits Times",
+    "tier": "local",
+    "published_at": "2026-12-07T14:05:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
     "id": "4ecacfa9cebf",
     "title": "Syria's polio outbreak revives fears of cross-border epidemics in northern Lebanon",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZXlKME82VlhYdm95SHdBWUctZEhaNllVYzhrbnhJaDRzenpxLXg3WWpOeHhFLWpQemY0WWVIaDA2MmpETkQtNnlhT2I2MGdCaGIwbUZiM3VJTkx1VUpsTTNrS3Y0TlZpUEgwTXRpR2hUczBKQXhsNUtuVHNYNHE0ZExEYmFSb0s1MDh0ejdWcm9qQVI1NExZbWJZanZOSDl0TFRMUUx0TXJIaG01STdQYXhQb2dxeFpB?oc=5",
@@ -435,6 +591,28 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
+  },
+  {
+    "id": "27f4b388c31b",
+    "title": "Dengue: Death toll reaches 538 as one more dies",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS0VUb2J1VTNFVFJWUHdMRWFrRGFoUUl1djNsMks4OVhjcWFmWG9UVkNRTUk0MVk1VHlRZ1E0LVFOeUJXcWlHY1FwYV9ZR1RWVTRncXF1SWhRQXl3bGdHcGdpd0lUTjM5MjhEQVlBb0duUlFBV3J4aWlWZGowemxSSWFteXNZNVVKTHJRbjY3Y0tBRlVhSERxXw?oc=5",
+    "domain": "tbsnews.net",
+    "outlet": "The Business Standard",
+    "tier": "local",
+    "published_at": "2026-12-07T11:22:52+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
   },
   {
     "id": "0af5c29c322f",
@@ -460,6 +638,52 @@
     "base_score": 5.0
   },
   {
+    "id": "cf01637aef39",
+    "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+    "domain": "who.int",
+    "outlet": "WHO",
+    "tier": "agency",
+    "published_at": "2026-12-04T20:00:00+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Congo",
+    "score": 11.25,
+    "is_novel": false,
+    "related": 11,
+    "score_reasons": [
+      "mortality",
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.5
+  },
+  {
+    "id": "854a79f1d6b5",
+    "title": "New COVID Variant Monitored in Greece as Flu Cases Rise Ahead of Christmas",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNblY2ZlJNU3AwV3FOSEFzU2tQTzZZWkhWVE1tNVBXWGZOQjA1cHlMMkpPS0owVjlCQVNfNFIyeHdONlNORjhGWEJwVnhRNTRjZUhiZUpsWXJKc1RUUzRJUTZIUUEtQ2wyb1BHZElUbw?oc=5",
+    "domain": "greekreporter.com",
+    "outlet": "GreekReporter.com",
+    "tier": "local",
+    "published_at": "2026-12-07T15:43:47+00:00",
+    "pathogens": [
+      "COVID-19",
+      "Influenza"
+    ],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "new_variant"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.0
+  },
+  {
     "id": "fb603b6cf15c",
     "title": "WHO: Over 570 Suspected Meningitis Cases, 3 Deaths Recorded in Gaza",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU2pjaU9KWHAtOUhVc0dJU0s4dmF4SS02cjZMOHB6cU95MUItb2RoYS1KOEl0b3c5ckpscHRWUDJkZldfNjFzaVpobkVTbU5VVkktUkdlY2xSZ2VhQkd4bUdpUGpuaVk5Z1FpWVpTZ3BzM21WRDY2VEpaeTB4bWJQTnQ2VzZfNzNENFVfWXF0bzFKbUI2cHYyM3pfajBNS0FTRnplOThKQzR3MG41?oc=5",
@@ -482,29 +706,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
-  },
-  {
-    "id": "cf01637aef39",
-    "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
-    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
-    "domain": "who.int",
-    "outlet": "WHO",
-    "tier": "agency",
-    "published_at": "2026-12-04T20:00:00+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 11.0,
-    "is_novel": false,
-    "related": 10,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 8.5
   },
   {
     "id": "3bc879969deb",
@@ -574,28 +775,6 @@
     "base_score": 4.0
   },
   {
-    "id": "7cf191a0b80f",
-    "title": "NSW resident isolating as possible first Ebola case in Australia",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNTFjbFozSzR1MVRkMExYMlhhSWdlSi01VE5CaVBXUXZBTEx2MkVGREFJMUV0Y0RDb2hFZGR3aGlwME81VzFpb0Z3MWtnUWdLQTVZT1pIa19qdGNfckg1X3pqaEx0QzhhYlliYXpJT3lXZFljeF94M0NHTE9EYjZLN1hUMWZwRTl4ajkyT3hjMmZ0OGxnU1E5VlIwWC1OTGFsX3lkeGNPU05mYThwN09wUndleVg?oc=5",
-    "domain": "theguardian.com",
-    "outlet": "The Guardian",
-    "tier": "national",
-    "published_at": "2026-12-06T20:59:00+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Australia",
-    "score": 5.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
     "id": "da07aafb4e3a",
     "title": "New COVID variant circulating and higher than normal flu activity: CDC",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUkxkd24tUjBjWDFjNVpkekVrSzJnWnFPSFRhRTA1MGZoTnF6ZGhPVEpuc0F5M1FRdDQ1aXRvcEoyQ0h2MHNEd3M5eEMyYk9xRUZ1VmtKZ0NJRkdycEZ0MzFxTmtWWnpOTFd4YUFHM2VTSzZYRUd1amVpU292eWE5QUtILUdLS2JjLW54VWdoWFZaelhDUDRpTg?oc=5",
@@ -642,6 +821,28 @@
     "base_score": 3.5
   },
   {
+    "id": "7cf191a0b80f",
+    "title": "NSW resident isolating as possible first Ebola case in Australia",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNTFjbFozSzR1MVRkMExYMlhhSWdlSi01VE5CaVBXUXZBTEx2MkVGREFJMUV0Y0RDb2hFZGR3aGlwME81VzFpb0Z3MWtnUWdLQTVZT1pIa19qdGNfckg1X3pqaEx0QzhhYlliYXpJT3lXZFljeF94M0NHTE9EYjZLN1hUMWZwRTl4ajkyT3hjMmZ0OGxnU1E5VlIwWC1OTGFsX3lkeGNPU05mYThwN09wUndleVg?oc=5",
+    "domain": "theguardian.com",
+    "outlet": "The Guardian",
+    "tier": "national",
+    "published_at": "2026-12-06T20:59:00+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Australia",
+    "score": 5.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "232092e4b840",
     "title": "Measles outbreak in Pennsylvania continues as cases approach 7,000 nationwide",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVXkxTno2bDBwNnFWeTM1RTV5RzNDZDVxZlMzUEJtZS1ZVE1RQXo3QTdNYlV3cUg4WkFBNWxmQ1MtSUdha2VaYmp2SkhTMkNEZ2Q0YW4zd2lpYzZlcDZDUVk1R21WdDR0XzhpNnFJSjZJVDY1RjNwQWJhWGdwVkl4VW5MdXFUTEo4UmQ3ekY3UUtBYmJZamlzdTFmR0FrT0V4M19VU3o4enROc2dram5yMHo2Nkxzdw?oc=5",
@@ -686,30 +887,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.0
-  },
-  {
-    "id": "2aa5deeb3192",
-    "title": "Thailand records 750,625 flu cases and 174 deaths by Dec 3",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNUpWYmpCYXpzSVFQZTVlU0F2WEluZVEwdGR5dWlQRjl5eFN5MFVRbHQwbHJIbnRtc0NPeE4wNHo2b0JJVWlnR3dEaWY2c1RtX2pra0N1amN5QkV0M1Y3bGZmd01ZbnR3ME8tM2FyNzBFRXdvMXB5cG1KTU5iVjdIa3N4ZW1UWE1fM01XZEJRUkIyT2kySENMdWZqeS1kZHFR?oc=5",
-    "domain": "straitstimes.com",
-    "outlet": "The Straits Times",
-    "tier": "local",
-    "published_at": "2026-12-05T03:50:00+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "Thailand",
-    "score": 8.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "novel",
-      "death_update"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 8.5
   },
   {
     "id": "9f0f971330e8",
@@ -802,6 +979,28 @@
     "base_score": 4.0
   },
   {
+    "id": "5895af1edaea",
+    "title": "Number of confirmed measles cases in Kentucky reaches 269",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR3NyOXprQUp0ZDk2ZGdGNG02SlRCX01DT21sQVJLejZwZUV2SjF2SjdlSHNZZHpmS3YtcGJLNlJwOFMtb01oOUpva1U5c0dTSTE1NXhQYXhHMHRKNTRiUHBLRi1NNEEza05FeWNtQTFURVF4NzZQc1g1eWNlZWtxNW01dDY4MEQ3U2w1bw?oc=5",
+    "domain": "wkyt.com",
+    "outlet": "WKYT",
+    "tier": "local",
+    "published_at": "2026-12-07T15:44:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Kentucky",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.5
+  },
+  {
     "id": "3046899e301a",
     "title": "Bangladesh issues port alerts after first mpox case confirmed",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGWEJyOXhSclphSXlPdDMwSTJtTWhCeWdBYkN3V09wOWJDeGZIVENoZ3MwSUNmaFByWjNkTWRibmNZcFUwZW5xU2dOYlNESlpkaEhyZVNreGY?oc=5",
@@ -822,6 +1021,29 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
+  },
+  {
+    "id": "61fea27fa921",
+    "title": "Measles Cases Triple as America Loses Elimination Status—CDC Acknowledges COVID-Era Policy Overreach",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ1A4QUJzakpaOEh1b1BnZlgyZkRSVVRQcXAwcmExa2V6NGhmdWxzYXh2eFJ0SUsxUEZUZkM2X1FjekQxbHdqaHlTSXp4ak1tMURDX2tzX2JEZFgycWxJOUdNa1c5WUJPUHF1eDBEd0V4Y1FTQzkyc2lhbEtvTW5wdzUxSU1rWE9pcHhjdl80MjFCYWdST2FqM1RXbW9RQTBRcjVHTHBkSXB4cjhSRWw3MjlwMlByMFJnZVVFX3RodzdVSXJEOUJJZzc0bklEUURjR05Gc0ItQQ?oc=5",
+    "domain": "trialsitenews.com",
+    "outlet": "TrialSite News",
+    "tier": "local",
+    "published_at": "2026-12-07T05:29:16+00:00",
+    "pathogens": [
+      "Measles",
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
   },
   {
     "id": "1a1e97590305",
@@ -891,6 +1113,26 @@
     "base_score": 5.5
   },
   {
+    "id": "74dde29ef7eb",
+    "title": "Nigerian government declares the country Ebola-free after 42 days with no new infections",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQlo0OWdmVGZzQThDTTRmT3V5eDVRcDVBRDRYbE55Vy1obkpOVk9mcDg4UzRuSVNISzFZakdPd2dMNEpUMHlZU2Qwc3FweVBfc1NVOEs4bmNIZ3lTQ25FX3BLN2lYX2RWZWU5aFpXakZRU3dhTWt1SzRtRXN6SXdJTkJJcEZCZkpWeWJrbWQ1NkpKWGppTkE?oc=5",
+    "domain": "apnews.com",
+    "outlet": "AP News",
+    "tier": "wire",
+    "published_at": "2026-12-07T12:03:00+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.5
+  },
+  {
     "id": "35e23aac90d2",
     "title": "CDC issues first measles health alert in more than a year as US cases hit 35-year high",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSEpObUtPZnR5Tm9YMkpEbUR6MVRXQldET1RtT3owSTdBelNzVXAzODVqLUkxOHhRUjhDN2xyb3JIOENZYW1QaDZtdVB0VElqcWJhOFdUTFI3QlUyT1c5TlhHTU9yX0U2eVFwbS02NU51RDV1N0t6QzBmQ3NlX3ZVRE42a0pVWjJpSl9PTkx5RXhvR0tWb0dvaWFvRy1jQmlrLWpPOE1mdl9haGltdGJqWUx6YmxlcGdpRWhIRXZuU0VkZHZvalF4ZGN6dnN4Q0ozNjhzMzd3?oc=5",
@@ -914,17 +1156,15 @@
     "base_score": 4.5
   },
   {
-    "id": "df257b630ad0",
-    "title": "Mexico and US agree permanent livestock panel as Chihuahua records 59 screwworm cases",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ2JhWHUzc282QWtOUW02RDN1ajBsZHQxajBfaHl5X1h1WG1pS05ybW9GY2gtTzFaVjBFYm12WFFZOU0wUGVEMlhEZEhsOXJveldhZm84bDVwM2xqZXlvUVpkWGUzRTVRZHdBUVFVaXBIVEZ6aGtkYUVHSXpCQTcycUVfN0tSN09sMk1xSmFYM1R3dmI1Z084QmpmdzV6NGRjYkR6eGJlUFRydG5TTHdXbERHS2ZQRHk2S3hiaUtMMUFENUxnWHc?oc=5",
-    "domain": "dairynews.today",
-    "outlet": "Dairy News Today",
+    "id": "7806a6cc4aca",
+    "title": "Despite warnings, Florida is one hearing away from ending these four school vaccine requirements",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT0ktY3lzTXIwRmtLd2ctbGFGV1Q2V0drQjhza1M4MkhUV2JFTG5CMEZBbG9KTU1sZFBTenk1WnpKRVYyZ2ltcWI3X2lLekR0eGVCTkl4YzhKTldMVTRKWEpLeUxMazc5SVBXQVc5a0FQVDdGSWJwb3llOFdZc180VG9UTFZqRlFXUEREdG05aElYTDFZSk4tRy05Q2ZFYTBMNkwxZVFB?oc=5",
+    "domain": "wlrn.org",
+    "outlet": "WLRN",
     "tier": "local",
-    "published_at": "2026-12-07T10:38:03+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "Mexico",
+    "published_at": "2026-12-07T11:07:00+00:00",
+    "pathogens": [],
+    "location": "Florida",
     "score": 2.5,
     "is_novel": false,
     "related": 0,
@@ -932,7 +1172,7 @@
       "us"
     ],
     "ref": "",
-    "topic": "",
+    "topic": "policy",
     "base_score": 2.5
   },
   {
@@ -982,29 +1222,6 @@
     "base_score": 3.5
   },
   {
-    "id": "bddc0d89b4df",
-    "title": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQblhISlZMVjRWWGI0WXRpVmU3ZHVGZ2VoYWROQnkyaGVLbGdYQXNISzhyRUVvcTZmYUhjeGxkSmV2WlIyOVNPdXg5T0w5U2ZoeHNraWMxMXZ3TlBxMHB3SWo5SC0xbmpEUDVfeDAxUVdCV1kxSDJ0dEgxQXR2TGlZN2w1ZktyZXdVM3lham45OTBDV2RCUFRidnNSWGNDU1dfa053dHdvZjFLa3lLZnFodHM3SXA3TVXSAbwBQVVfeXFMTjZXS0VWVnlkWjF1aEJvRDdwN2FVcHc0MnI5VlJJb1U4a1lVeHR2TW8waTRudWVsZ0YwNTRlbWZ4X0QxMkF4b1Y4cjRsYnVfUlRCYnRnS193djNhVXdyblQ5aUh5UlNCSHRkb0ZtUjVzenVRdkp2YTlrT1k4cnEtZWczTkFIYUJVQVY3alUwdGRjU0RDMkdKUWcxd3BRT3I5V3hVREVyQzJlQjlhTDdqdjg1OHhHNDZrWi1GbGo?oc=5",
-    "domain": "aljazeera.com",
-    "outlet": "Al Jazeera",
-    "tier": "local",
-    "published_at": "2026-12-05T13:07:14+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "Iran",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "8cd5dcc79343",
     "title": "Griffin: Flu Shot After a Heart Attack Cuts 12-Month Death Risk 47% as U.S. Vaccine Uptake Stalls",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDNm5US25ual9lWVFIWVU1bk00XzFjbGNxMjFOVDh5V1BxcVJyWTRDeFZILWk0S0s0YXhTSTQtdFBOWE8zcUhFNmNNTU9RLUVnME5DN0RXRkVrekU?oc=5",
@@ -1028,28 +1245,6 @@
     "base_score": 5.0
   },
   {
-    "id": "f891fe8c3878",
-    "title": "CDC admits there is a measles epidemic – blames Biden",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQXExUV9UVlgzUTJNbGN2VXVLa3VGUFUyWnhTS2NpdVhHSUV5NjVJMGZaRFRzUHVmWnBTdkFHVHlESUptNHBFc2hEY0tkbVV1aG84WmtlT3duTjJyT19waWQ5RERqLXpaYXFyV1g5MFJtWHpxX3F5UlZDZGJJVTdld2JRYmVJSVFWMmlmbncxSGNPZU1Xd2hHa1lycDY2dExBZ2lDYXdKY0tUMEZTZFFiTWpIeVR2Zw?oc=5",
-    "domain": "dailykos.com",
-    "outlet": "Daily Kos",
-    "tier": "local",
-    "published_at": "2026-12-06T21:42:54+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.0
-  },
-  {
     "id": "08839da8ffab",
     "title": "Trump administration releases hundreds of unredacted USAID documents",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSkxIYmtRZl9IRThoLW1xU0hsTWI2YW5kaEp2RHliMENhdXlKX3B1TGZFa01JdVEtRWdoWlA5T2laMF8yR0pNUEp5ajBrQm05YWtUZWVTcGxUdFl1WUh1RlYwY0lHN3VjWUgzSW9lY0xuajVkMk5ZMVRxMUFzaFZiMzRsZ3N6eERYVXJJcXJkT1p1emstVkhPeVhYOTNjSE9LanFNLUVMUUZhS1hxLUtKWVU1QQ?oc=5",
@@ -1068,53 +1263,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
-  },
-  {
-    "id": "37a06c0ef34c",
-    "title": "Missouri, U.S. measles cases reach highest levels in years",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVRVN3VmMTBCR1pZN0NndFdfenZfRmlwNW9tWTZXaWtOSzBPYnZZaS1hMXRwNmhuR1ZhQlBma1BTaEVrdjFJUmZqanpUeVBIdlAyWjlWT0VGdG1VZkduTkc0Rlk2WHRfUzlTYzJUbmhOY3YzX2Z0QUNfT1U3cmRfUlRzZGphZlpYam9xVGx2ZnE0TV9zMzlKVXJQWQ?oc=5",
-    "domain": "abc17news.com",
-    "outlet": "ABC17NEWS",
-    "tier": "local",
-    "published_at": "2026-12-05T11:31:32+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Missouri",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "1aa4c9f98a5c",
-    "title": "Flu cases rising earlier than usual in Kentucky, CDC reports",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjNDlqRTJ3c2tXeU1NeUxrNTFkaGFFMUZiUm1pSzd6NTFFMDE4eVR5czNFaWRCWURaWkxkUURPbjd5WG14V195V3d2QW5MZUxrellia2VIRHRQX0pCb0JUai1KLWNOSlBnY0YtNVhHUWh1VUdqUmluRjN5VVhXemM?oc=5",
-    "domain": "aol.com",
-    "outlet": "AOL.com",
-    "tier": "local",
-    "published_at": "2026-12-04T21:40:29+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "Kentucky",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
   },
   {
     "id": "88e91e61a0e4",
@@ -1187,155 +1335,6 @@
     "outlet": "Health and Me",
     "tier": "local",
     "published_at": "2026-12-06T19:00:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
-  },
-  {
-    "id": "f071b0f7f9ff",
-    "title": "Measles is surging nationwide. Are your vaccinations up to date to protect your family? Read More at https://radiofreehubcity.com/2026/12/06/with-measles-no-longer-eliminated-in-u-s-cdc-urges-increased-vaccination-and-vigilance/",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcXJ5YVFjM1dOWWk4ZzRyTVRjX3dPUm5Bd1dveWt2b2JwU2l5Mi1MOFQ0ZXhtak43YUlsS3lFVzVzUWctUGxZNWJsX1RmaFg4b3JQbUFXenBPSXFPUW9CdmZXcllZVGxXdVZvVjZDVkJIYmpUUTROY2NYV1VpVURnUndMMWdFaUkzMGd4UldNMk9CSnlveTRuTmlfZldiaEZtTTN6SUQxN3pVaUlTamJtdEd0YmFSYlFYalluN2dxZWpITnlINk9JeTRJSEhrWkFHRDJJdGM2cVFobFUzRVk2NA?oc=5",
-    "domain": "facebook.com",
-    "outlet": "Facebook",
-    "tier": "local",
-    "published_at": "2026-12-06T18:23:02+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
-  },
-  {
-    "id": "bb653424ae03",
-    "title": "Six governors: ‘The federal government has abdicated its responsibility’ on measles",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZEp1akxfMjMteHR6TTR6cDJ2dXc0SWpfMWtHXzloWWVQaWVRSEdZbElkanRqbmk4MWl0VEdOd0NTTmRsQ1l6YWRpRkZCNGhfdko5REoySWhTU3Rpb2JVbUZkNHMtN1JVY0dKSjZNaVV6Vm9LRVJtWVNCMnhCVmZTSnFJRkdUdGYtRS1uelp3ejVDNEtpb3E4Q3FDSjhPN0hBbjJubW9NY2gxeVBwY3RlN2hManhaelVBeHNTUWZmNk5pU0Y0aXpOaEcyRQ?oc=5",
-    "domain": "statnews.com",
-    "outlet": "STAT",
-    "tier": "trade",
-    "published_at": "2026-12-07T09:34:58+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.0
-  },
-  {
-    "id": "1c1fa5e5def4",
-    "title": "8 more deaths from measles, its complications",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBYTWp2TDRTdVhWVTVUaEVOa0R0OWY5YzBhcGpZTmh2NmE0OXptaHRnZ3ZkXzJ3YWFHa3FJWEFxRklScjNXbFN2NnNB?oc=5",
-    "domain": "observerbd.com",
-    "outlet": "Daily Observer",
-    "tier": "local",
-    "published_at": "2026-12-06T09:59:21+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
-  },
-  {
-    "id": "72ca78016047",
-    "title": "New World Screwworm Cases Continue in First Days of December in South Texas",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiaEduZFRpbnVPNjRXeDlFMEJZTXBGVmRGMnBwOU5qWG9xSWdxZ3h5S3l3RHRCeENoWFZITUd1RDFBUGFtRklMX3ctUmc5c0lOM01lVnJ5SnQ1aXVCN0ZF?oc=5",
-    "domain": "oklahomafarmreport.com",
-    "outlet": "Oklahoma Farm Report",
-    "tier": "local",
-    "published_at": "2026-12-07T02:30:56+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "Texas",
-    "score": 2.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 2.5
-  },
-  {
-    "id": "446ba8717b0d",
-    "title": "mRNA cancer vaccine phase 3 trial results",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3QTgyb0pjVl9BcmF6VVh2V01RY2FjQUNsWlJYUDJDU1NqazFaWE1Za3JCY0VNb2FLd2xqQnAwZ0o4UVJGXzRGeFpmMUhlMS1oNHdzSTM2YkYxbkQ2bEcyei1TSDNWdFVzQ2I5UmpYWlVfbE9DaVRkZTJmUVRkZw?oc=5",
-    "domain": "startupfortune.com",
-    "outlet": "Startup Fortune",
-    "tier": "local",
-    "published_at": "2026-12-06T08:05:12+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "clinical_amr"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
-    "id": "02c4273bc61b",
-    "title": "Weekend Wrap-Up: CDC Put in Writing That a Chico Swimming Hole Passed Its Water Test While the Outbreak Strain Sat in the Sediment and Three Children Developed Kidney Failure. FDA Opened the Largest E. coli O145 Outbreak on the American Record",
-    "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQcGFKVlNGMmRrVUdXbTk4VTBQajN4eVA1bnJRb1c2elY1RnA4VDdpbjRhdUNtU0NvNTlKc3VKclNlQlUzTWFiSEJRMkN1amI3b2VMMWY5SFI4UTI2TGdmNGdHZ1hwNHVWblJqTVlDN01YYU9remJxT2cxUE10bWE2eVUweHJuanZ1WWZnaUlPX05MY09Qclg0cGpISm9JQnVwSXRHeXJmaHdYUjE2YURaYk01YjdVM2JPUjNKaFpLXzFPUXp6Q3BtUjVQYnVKYjRZV2ttaG9FOXhOWVQ2cC1FUldFODNrb2N1QTR1SjBwUnFkejFJdkgxMGRkckJ2V0ZRaTJuY2FjVHJEc1A0QjBnOGZaZ0F5X3FUWm9FeXFTRXZiM1I3VWZoR1pUbm5FVHhjblVXTUZhV3ZSRDA2U0szLU1aNnZZbFdRbVkxVXA4M2kybC1p?oc=5",
-    "domain": "marlerblog.com",
-    "outlet": "Marler Blog",
-    "tier": "local",
-    "published_at": "2026-12-05T16:24:49+00:00",
-    "pathogens": [
-      "E. coli"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "a230c782f27a",
-    "title": "Non-Medical Childhood Vaccine Exemptions Increase Fivefold after the Pandemic",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX0t3R1hsMHR1Q3RkUDJNb3lmNDlCZWI3emJvNW91SWpnU2xKcnN3T3JfMGEzTTVmazJQTHVuTkdTTjB5TnVUcElTay1YSU1fck5wTjZOSDdVRWxoQVBmbkd1YXdTLXoxaTF6VzUzMHl4LXdVcHRPNkJfNEFMMmRuWnBvYkJYOGhoSmN0MmJKbi1RcDBzdVBnaVk5SjExUmlKd2FSUFB4U1F0R0pGM09mQUFtREExb2c?oc=5",
-    "domain": "publichealthpolicyjournal.com",
-    "outlet": "Science, Public Health Policy and the Law",
-    "tier": "local",
-    "published_at": "2026-12-06T13:16:27+00:00",
     "pathogens": [],
     "location": "",
     "score": 3.0,
