@@ -42,8 +42,12 @@ def off_chart_items(summary: dict) -> list[dict]:
         if w.get("off_chart"):
             items.append({"name": w["name"], "ytd": w["ytd"], "ratio": w.get("ratio"), "prev": w.get("prev_ytd"),
                           "weekly": [] if w.get("late_weekly") else w.get("weekly", [])})
+    month = dt.date.today().month
+    def in_season(w):   # as on the homepage: seasonal diseases get state cards only in their months
+        a, b = w.get("focus_months") or (1, 12)
+        return a <= month <= b if a <= b else (month >= a or month <= b)
     for w in summary.get("watchlist", []):
-        if w.get("ytd") and not w.get("off_chart"):
+        if w.get("ytd") and not w.get("off_chart") and in_season(w):
             for s in w.get("state_surges", []):
                 items.append({"name": f"{w['name']} · {s['name']}", "ytd": s["ytd"], "ratio": s.get("ratio"),
                               "prev": s.get("prev_ytd"), "weekly": []})
