@@ -12,7 +12,7 @@ import urllib.parse
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
-from . import disease_pages, og_image
+from . import disease_pages, og_image, share_cards
 from .common import CONFIG, CONTENT, PROCESSED, SITE, WEB, is_safe_url, load_json, now_utc, write_json
 
 log = logging.getLogger(__name__)
@@ -221,6 +221,9 @@ ADVANCED = [
     ("measles", "Measles", "Measles cases on an interactive map, and kindergarten MMR coverage and exemptions by state.",
      "Sources: the measles map's sources are listed under it; CDC SchoolVaxView kindergarten vaccination coverage."),
 ]
+ADV_SECTIONS = {"covid": ["forecasts", "rt", "wastewater", "vaccines"],
+                "flu": ["forecasts", "flu", "rt", "wastewater", "h5", "vaccines"],
+                "rsv": ["forecasts", "rt", "wastewater", "vaccines"], "measles": ["measles", "vaccines"]}
 RELATIVE = re.compile(r'(href|src)="(?!https?:|/|#|mailto:|data:|\{)([^"]+)"')
 
 
@@ -232,16 +235,41 @@ def build_advanced(out: Path, values: dict, data_dir: Path) -> list[str]:
         '<section id="measles" data-for="measles" class="section-first dz-map adv-map"><div class="section-head"><div>'
         '<h2 id="measles-title">Measles cases</h2></div></div>', 1)
     measles_map = measles_map.replace(" weekly NNDSS numbers above.", " weekly NNDSS numbers.")
+    measles_map = re.sub(r'<p class="dz-hint">(.*?)</p>', r'<div class="map-hint"><span>\1</span><button type="button" '
+                         r'class="linkish share" data-share="measles">Share</button></div>', measles_map, count=1)
     measles_map = measles_map.replace("</section>", '<p class="dz-sources"><a href="/disease/measles/">Weekly US cases by state</a></p></section>', 1) if measles_map else ""
     def tabs(cur):
         current = ' aria-current="page"'
         links = "".join(f'<a href="/advanced/{i}/"{current if i == cur else ""}>{html.escape(n)}</a>'
                         for i, n, _, _ in ADVANCED)
         return f'<nav class="adv-tabs" aria-label="Disease">{links}</nav>'
+    # link previews: one card per section, a short share page for each, and the page's own preview
+    cards = share_cards.cards(data_dir, share_cards.state_paths())
+    base = values["BASE_URL"]
+    page_og, shots = {}, {}
+    for (did, section), card in sorted(cards.items()):
+        dname = next(n for i, n, _, _ in ADVANCED if i == did)
+        og = share_cards.render(card, dname, section, html.unescape(values["TITLE"]), base, out, f"adv-{did}-{section}")
+        if og:
+            shots[(did, section)] = og
+            if section in ("forecasts", "measles") or did not in page_og:
+                page_og[did] = og
+    # every section's share page exists, so a Share link never 404s; without a card it uses the page's preview
+    default_og = html.unescape(values["OG_IMAGE"]).removeprefix(base + "/")
+    for i, name, desc, _ in ADVANCED:
+        for section in ADV_SECTIONS[i]:
+            card = cards.get((i, section), {})
+            og = shots.get((i, section)) or page_og.get(i) or default_og
+            title = card.get("title") or f"{name} {share_cards.SECTION_NAMES[section].lower()}"
+            rel = f"advanced/{i}/{section}/"
+            (out / rel).mkdir(parents=True, exist_ok=True)
+            (out / rel / "index.html").write_text(share_cards.stub_html(
+                values, f"/advanced/{i}/#{section}", title, card.get("desc") or desc, og, rel), encoding="utf-8")
     urls = []
     for i, name, desc, sources in ADVANCED:
         page = dict(values, ADV_ID=i, ADV_NAME=html.escape(name), ADV_DESC=html.escape(desc), ADV_URL=f"advanced/{i}/",
-                    ADV_TABS=tabs(i), ADV_SOURCES=html.escape(sources), MEASLES_MAP=measles_map if i == "measles" else "")
+                    ADV_TABS=tabs(i), ADV_SOURCES=html.escape(sources), MEASLES_MAP=measles_map if i == "measles" else "",
+                    **({"OG_IMAGE": html.escape(f"{base}/{page_og[i]}")} if i in page_og else {}))
         text = RELATIVE.sub(lambda m: f'{m.group(1)}="/{m.group(2).removeprefix("./")}"', render(template, page))
         folder = out / "advanced" / i
         folder.mkdir(parents=True, exist_ok=True)
