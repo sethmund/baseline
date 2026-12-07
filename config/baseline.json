@@ -359,7 +359,7 @@
           "Dengue virus infections, Severe dengue"
         ]
       },
-      "late_weekly": true
+      "late_weekly": true, "focus_months": [6, 11]
     },
     {
       "id": "chikungunya",
@@ -368,7 +368,7 @@
       "labels": {
         "default": "Arboviral diseases, Chikungunya virus disease"
       },
-      "late_weekly": true
+      "late_weekly": true, "focus_months": [6, 11]
     },
     {
       "id": "zika",
@@ -377,7 +377,7 @@
       "labels": {
         "default": "Zika virus disease, non-congenital"
       },
-      "late_weekly": true
+      "late_weekly": true, "focus_months": [6, 11]
     },
     {
       "id": "oropouche",
@@ -386,7 +386,7 @@
       "labels": {
         "default": "Oropouche, non-congenital"
       },
-      "late_weekly": true
+      "late_weekly": true, "focus_months": [6, 11]
     },
     {
       "id": "novel_flu",
@@ -412,7 +412,7 @@
       "labels": {
         "default": "Arboviral diseases, Eastern equine encephalitis virus disease"
       },
-      "late_weekly": true
+      "late_weekly": true, "focus_months": [6, 11]
     },
     {
       "id": "powassan",
@@ -421,7 +421,7 @@
       "labels": {
         "default": "Arboviral diseases, Powassan virus disease"
       },
-      "late_weekly": true
+      "late_weekly": true, "focus_months": [4, 11]
     },
     {
       "id": "botulism",

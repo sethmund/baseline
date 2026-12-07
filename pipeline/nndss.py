@@ -162,6 +162,7 @@ def build_watchlist(rows: list[dict], cfg: dict, current: tuple[int, int], by_ar
                     "n_states": len(states), "off_chart": off,
                     "state_surges": sorted(surges, key=lambda x: -x["ytd"]),
                     "high_consequence": bool(w.get("high_consequence")), "late_weekly": bool(w.get("late_weekly")),
+                    "focus_months": w.get("focus_months"),
                     "ratio": round(ytd / prev, 1) if ytd and prev else None})
     out.sort(key=lambda x: (not x["off_chart"], -(x["ytd"] or 0)))
     if by_area is not None:
