@@ -17,7 +17,7 @@ from .common import CONFIG, CONTENT, PROCESSED, SITE, WEB, is_safe_url, load_jso
 
 log = logging.getLogger(__name__)
 DATA_FILES = ["baseline.json", "news.json", "note.json", "flu.json",
-              "forecasts.json", "rt.json", "wastewater.json"]
+              "forecasts.json", "rt.json", "wastewater.json", "h5.json"]
 TOKEN = re.compile(r"\{\{([A-Z_]+)\}\}")
 SAFE_CODE = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
 
@@ -283,7 +283,8 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
             card = og_image.disease_card_html(cfg["title"], cfg["base_url"], name, line, r.get("status", ""),
                                               season=us["season"][did])
         else:
-            body = disease_pages.watch_body(dict(w, name=name), summary, ref, news)
+            extra = disease_pages.h5_html(load_json(data_dir / "h5.json")) if did == "novel_flu" and (data_dir / "h5.json").exists() else ""
+            body = disease_pages.watch_body(dict(w, name=name), summary, ref, news, extra)
             label, cls = f"{w.get('ytd', 0):,} this year", ""
             line = f"{w.get('ytd', 0):,} US cases in {cur['year']} · {w.get('prev_ytd', 0):,} by now last year"
             card = og_image.disease_card_html(cfg["title"], cfg["base_url"], name, line, "", weekly=w.get("weekly") or [])
