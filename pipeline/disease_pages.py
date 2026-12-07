@@ -9,7 +9,8 @@ import math
 import re
 from pathlib import Path
 
-from .common import CONTENT, load_json
+from .common import AREA_NAMES, CONTENT, load_json
+from .resp import FIPS_POSTAL
 
 REF_DIR = CONTENT / "diseases"
 esc = html.escape
@@ -288,7 +289,7 @@ def baseline_body(d: dict, summary: dict, areas: dict, ref: dict, news: list) ->
     yrs = summary["baseline_years"]
     ratio = f'{r["ratio"]:.1f}×' if r.get("ratio") else "–"
     options = "".join(f'<option value="{esc(a["id"])}">{esc(a["name"])}</option>' for a in summary["areas"])
-    return f"""    <p class="dz-crumb"><a href="/">Baseline</a> / <a href="/disease/">Diseases</a></p>
+    return f"""    <p class="dz-crumb"><a href="/">Baseline</a> / <a href="/disease/">Index</a></p>
     <h1>{esc(d["name"])}</h1>
     <p class="week-dek">MMWR week {cur["week"]}, {cur["year"]} · <span class="{cls}" id="dz-status">{esc(label)}</span></p>
     <div class="dz-panel" id="dz" data-disease="{esc(did)}">
@@ -312,7 +313,7 @@ def watch_body(w: dict, summary: dict, ref: dict, news: list) -> str:
     late = "1" if w.get("late_weekly") else ""
     more = w.get("n_states", 0) - len(w.get("states", []))
     lag = '<p class="dz-note">Counts for this disease reach CDC weeks late, so recent weeks will fill in.</p>' if w.get("late_weekly") else ""
-    return f"""    <p class="dz-crumb"><a href="/">Baseline</a> / <a href="/disease/">Diseases</a></p>
+    return f"""    <p class="dz-crumb"><a href="/">Baseline</a> / <a href="/disease/">Index</a></p>
     <h1>{esc(w["name"])}</h1>
     <p class="week-dek">MMWR week {cur["week"]}, {cur["year"]} · Watchlist{' · high priority' if w.get("high_consequence") else ''}</p>
     <div class="dz-panel" id="dz" data-disease="{esc(w["id"])}" data-kind="watch" data-late="{late}">
@@ -330,6 +331,75 @@ def watch_body(w: dict, summary: dict, ref: dict, news: list) -> str:
     {reference_html(ref)}"""
 
 
+# ---- respiratory viruses --------------------------------------------------------
+# COVID-19, flu and RSV aren't weekly NNDSS conditions; their pages use NHSN hospital admissions and the forecast
+# hub ensembles (data/forecasts.json, and data/forecasts_states.json for states), NWSS wastewater and CDC's Rt.
+
+RESP_PAGES = [
+    {"id": "covid", "name": "COVID-19", "hub": "covid", "ww": "SARS-CoV-2", "rt": "COVID-19"},
+    {"id": "flu", "name": "Influenza", "hub": "flu", "ww": "Influenza A virus", "rt": "Influenza"},
+    {"id": "rsv", "name": "RSV", "hub": "rsv", "ww": "RSV", "rt": "RSV"},
+]
+
+
+def resp_summary(v: dict, fc: dict, ww: dict, rt: dict) -> dict | None:
+    """The US numbers for one virus: latest weekly admissions, 3-week change, the last forecast week, wastewater
+    level and Rt. None when the hub has no admissions data."""
+    hub = next((h for h in (fc or {}).get("hubs", []) if h["id"] == v["hub"]), None)
+    t = hub and hub["targets"].get("hosp")
+    obs = (t or {}).get("observed") or []
+    if len(obs) < 4:
+        return None
+    last_date, last = obs[-1]
+    before = obs[-4][1]
+    ens = [f for f in t.get("ensemble", []) if f.get("q50") is not None]
+    p = next((x for x in (ww or {}).get("pathogens", []) if x["id"] == v["ww"]), None)
+    us_rt = next((e for e in (rt or {}).get("estimates", []) if e["disease"] == v["rt"] and e["area"] == "US"), None)
+    return {"last": last, "last_date": last_date, "weekly": [o[1] for o in obs],
+            "change": round(100 * (last - before) / before) if before else None,
+            "forecast": ens[-1] if ens else None, "level": p and p.get("national_level"),
+            "rt": us_rt and us_rt["median"]}
+
+
+def fmt_day(iso: str) -> str:
+    try:
+        d = dt.date.fromisoformat(iso[:10])
+    except ValueError:
+        return iso
+    return f"{d:%b} {d.day}"
+
+
+def resp_label(info: dict) -> str:
+    c = info["change"]
+    return "–" if c is None else ("Up " if c > 0 else "Down ") + f"{abs(c)}% in 3 weeks"
+
+
+def resp_body(v: dict, info: dict, ref: dict, news: list) -> str:
+    states = sorted(FIPS_POSTAL.values(), key=lambda c: AREA_NAMES.get(c, c))
+    options = '<option value="US">United States</option>' + "".join(
+        f'<option value="{esc(c)}">{esc(AREA_NAMES.get(c, c))}</option>' for c in states)
+    f = info["forecast"] or {}
+    fc_v = f"{round(f['q50']):,}" if f else "–"
+    fc_k = f"Forecast, week ending {fmt_day(f['date'])}" if f else "Forecast"
+    rt = f"{info['rt']:.2f}" if info["rt"] is not None else "–"
+    adv = {"flu": "advanced.html#flu"}.get(v["id"], "advanced.html#forecasts")
+    return f"""    <p class="dz-crumb"><a href="/">Home</a> / <a href="/disease/">Index</a></p>
+    <h1>{esc(v["name"])}</h1>
+    <p class="week-dek">Week ending {fmt_day(info["last_date"])} · Respiratory</p>
+    <div class="dz-panel" id="dz" data-disease="{esc(v["id"])}" data-kind="resp" data-hub="{esc(v["hub"])}"
+         data-ww="{esc(v["ww"])}" data-rt="{esc(v["rt"])}">
+      <div class="dz-panel-head">
+        <label class="dz-pick"><span class="visually-hidden">Area</span><select id="dz-area">{options}</select></label>
+        <span class="dz-legend">Weekly hospital admissions and the 3-week forecast</span>
+      </div>
+      <div id="dz-chart"><noscript><p class="empty">The chart needs JavaScript.</p></noscript></div>
+      <div class="dz-stats">{stat("Latest week", f"{round(info['last']):,}", sid="dz-last")}{stat("3-week change", resp_label(info).replace(" in 3 weeks", ""), sid="dz-chg")}{stat(fc_k, fc_v, sid="dz-fc")}{stat("Wastewater", esc(info["level"] or "–"), sid="dz-ww")}{stat("Rt", rt, sid="dz-rt")}</div>
+      <p class="dz-note">Admissions from NHSN; forecast from the CDC hub ensemble, with its 50% and 95% ranges. More on <a href="/{adv}">Advanced</a>.</p>
+    </div>
+    {news_html(news_for(ref["meta"], v["name"], news))}
+    {reference_html(ref)}"""
+
+
 def description(name: str, r: dict | None, w: dict | None, cur: dict) -> str:
     if r and r.get("ratio") and r.get("status") in ("above", "below", "normal"):
         word = {"above": "above", "below": "below", "normal": "at"}[r["status"]]
@@ -341,19 +411,14 @@ def description(name: str, r: dict | None, w: dict | None, cur: dict) -> str:
     return lead + " Weekly CDC counts, news, symptoms and case definition."
 
 
-RESPIRATORY = [("COVID-19", "COVID-19"), ("Influenza", "Influenza"), ("RSV", "RSV")]
-
-
 def index_body(entries: list) -> str:
     """Every disease with a page, in three groups: weekly baseline diseases with this week's status, rare and
-    seasonal diseases with this year's count, and the respiratory viruses, which live on the Advanced page."""
+    seasonal diseases with this year's count, and the respiratory viruses with their 3-week change."""
     def rows(kind):
         return "".join(f'<li><a href="/disease/{esc(i)}/">{esc(n)}</a><span class="{c}">{esc(s)}</span></li>'
                        for n, i, s, c, k in sorted(entries, key=lambda e: e[0].lower()) if k == kind)
-    resp = "".join(f'<li><a href="/advanced.html?wastewater={esc(v)}#wastewater">{esc(n)}</a>'
-                   f'<span>Forecasts, Rt, wastewater</span></li>' for n, v in RESPIRATORY)
-    n = len(entries) + len(RESPIRATORY)
-    return (f'    <h1>Diseases</h1>\n    <p class="dz-lede">{n} diseases, from CDC data.</p>\n'
+    n = len(entries)
+    return (f'    <h1>Disease index</h1>\n    <p class="dz-lede">{n} diseases, from CDC data.</p>\n'
             f'    <h2 class="dz-group">Weekly baseline</h2>\n    <ul class="dz-index">{rows("baseline")}</ul>\n'
             f'    <h2 class="dz-group">Rare and seasonal</h2>\n    <ul class="dz-index">{rows("watch")}</ul>\n'
-            f'    <h2 class="dz-group">Respiratory</h2>\n    <ul class="dz-index">{resp}</ul>')
+            f'    <h2 class="dz-group">Respiratory</h2>\n    <ul class="dz-index">{rows("resp")}</ul>')

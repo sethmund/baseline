@@ -353,9 +353,9 @@
   let resp = {};
   const shortDate = (iso) => fmtDate(iso).replace(/, \d{4}$/, "");
   const RESP = [
-    { hub: "covid", name: "COVID-19", ww: "SARS-CoV-2", rt: "COVID-19", href: "advanced.html#forecasts" },
-    { hub: "flu", name: "Influenza", ww: "Influenza A virus", rt: "Influenza", href: "advanced.html#flu" },
-    { hub: "rsv", name: "RSV", ww: "RSV", rt: "RSV", href: "advanced.html#forecasts" },
+    { hub: "covid", name: "COVID-19", ww: "SARS-CoV-2", rt: "COVID-19", href: "/disease/covid/" },
+    { hub: "flu", name: "Influenza", ww: "Influenza A virus", rt: "Influenza", href: "/disease/flu/" },
+    { hub: "rsv", name: "RSV", ww: "RSV", rt: "RSV", href: "/disease/rsv/" },
   ];
   function respTile(v) {
     const hub = ((resp.fc && resp.fc.hubs) || []).find((h) => h.id === v.hub);
@@ -398,7 +398,7 @@
 
   // Watchlist diseases. The In focus cards get diseases running far above last year nationally and states
   // running far above their own last year. The Watchlist table under the baseline panels holds the other
-  // high-consequence and seasonal diseases, high-consequence first; the rest are on the Diseases page.
+  // high-consequence and seasonal diseases, high-consequence first; the rest are on the disease index.
   function renderWatch() {
     const body = $("wl-body"), zero = $("watch-zero"), cards = $("offchart-cards");
     clear(body);
@@ -461,7 +461,7 @@
     respRow.hidden = !respRow.children.length;
     cards.hidden = !(off.length || side.children.length);
 
-    // the table keeps high-priority and seasonal diseases; every other one is on the Diseases page
+    // the table keeps high-priority and seasonal diseases; every other one is on the disease index
     const leads = new Set([...off, ...surging].map((w) => w.id));
     const kept = list.filter((w) => w.high_consequence || w.focus_months);
     const rows = kept.filter((w) => w.ytd && !leads.has(w.id))
