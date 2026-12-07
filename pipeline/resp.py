@@ -36,6 +36,14 @@ HUBS = [
      "observed": {"hosp": ("parquet", "target-data/time-series.parquet", None, None),
                   "ed": ("parquet", "target-data/time-series.parquet", None, None)}},
 ]
+# hub location codes (state FIPS) -> postal codes, for the state forecasts
+FIPS_POSTAL = {"01": "AL", "02": "AK", "04": "AZ", "05": "AR", "06": "CA", "08": "CO", "09": "CT", "10": "DE", "11": "DC",
+               "12": "FL", "13": "GA", "15": "HI", "16": "ID", "17": "IL", "18": "IN", "19": "IA", "20": "KS", "21": "KY",
+               "22": "LA", "23": "ME", "24": "MD", "25": "MA", "26": "MI", "27": "MN", "28": "MS", "29": "MO", "30": "MT",
+               "31": "NE", "32": "NV", "33": "NH", "34": "NJ", "35": "NM", "36": "NY", "37": "NC", "38": "ND", "39": "OH",
+               "40": "OK", "41": "OR", "42": "PA", "44": "RI", "45": "SC", "46": "SD", "47": "TN", "48": "TX", "49": "UT",
+               "50": "VT", "51": "VA", "53": "WA", "54": "WV", "55": "WI", "56": "WY", "72": "PR"}
+STATE_OBSERVED_WEEKS = 16   # what the cards draw
 QUANTILES = {"0.025": "q025", "0.25": "q25", "0.5": "q50", "0.75": "q75", "0.975": "q975"}
 OBSERVED_WEEKS = 26
 SKIP_MODELS = ("baseline", "base_seasonal", "_cat", "lop_norm", "trained_", "ens_q", "HJudge", "equal_cat", "dist_cat")
@@ -73,6 +81,11 @@ def as_date(v) -> str:
 
 def observed_series(hub: dict, key: str, cache: dict) -> list[list]:
     """National weekly observations for one target, oldest first."""
+    return observed_by_location(hub, key, cache).get("US", [])
+
+
+def observed_by_location(hub: dict, key: str, cache: dict) -> dict:
+    """{location: weekly observations for one target, oldest first}; locations are "US" and state FIPS."""
     kind, path, date_col, value_col = hub["observed"][key]
     if path not in cache:
         cache[path] = read_table(kind, http_get(raw_url(hub["repo"], path), timeout=180))
@@ -83,39 +96,49 @@ def observed_series(hub: dict, key: str, cache: dict) -> list[list]:
     if date_col is None:  # hubverse time-series: pick columns by name
         date_col = next(c for c in ("target_end_date", "date") if c in cols)
         value_col = next(c for c in ("observation", "value") if c in cols)
-    out = {}
+    out: dict = defaultdict(dict)
     as_of_col = "as_of" if "as_of" in cols else None
     latest_as_of = max((as_date(r[as_of_col]) for r in rows), default=None) if as_of_col else None
     for r in rows:
-        if str(r.get("location")) != "US":
+        loc = str(r.get("location"))
+        if loc != "US" and loc not in FIPS_POSTAL:
             continue
         if "target" in cols and r.get("target") != hub["targets"][key]:
             continue
         if as_of_col and as_date(r[as_of_col]) != latest_as_of:
             continue
         try:
-            out[as_date(r[date_col])] = float(r[value_col])
+            out[loc][as_date(r[date_col])] = float(r[value_col])
         except (TypeError, ValueError):
             continue
-    series = sorted(out.items())[-OBSERVED_WEEKS:]
-    return [[d, v] for d, v in series]
+    return {loc: [[d, v] for d, v in sorted(vals.items())[-OBSERVED_WEEKS:]] for loc, vals in out.items()}
 
 
-def quantile_rows(rows: list[dict], target: str) -> dict:
-    """{target_end_date: {quantile: value}} for the US."""
-    out: dict = defaultdict(dict)
+def quantile_rows(rows: list[dict], target: str, location: str = "US") -> dict:
+    """{target_end_date: {quantile: value}} for one location."""
+    return quantiles_by_location(rows, target).get(location, {})
+
+
+def quantiles_by_location(rows: list[dict], target: str) -> dict:
+    """{location: {target_end_date: {quantile: value}}}."""
+    out: dict = defaultdict(lambda: defaultdict(dict))
     for r in rows:
-        if str(r.get("location")) != "US" or r.get("target") != target or r.get("output_type") != "quantile":
+        if r.get("target") != target or r.get("output_type") != "quantile":
             continue
         try:
             h = int(float(r["horizon"]))
             if h < 0:
                 continue
             q = f"{float(r['output_type_id']):g}"
-            out[as_date(r["target_end_date"])][q] = float(r["value"])
+            out[str(r.get("location"))][as_date(r["target_end_date"])][q] = float(r["value"])
         except (KeyError, TypeError, ValueError):
             continue
     return out
+
+
+def fan_of(ens: dict) -> list[dict]:
+    """{date: {quantile: value}} -> [{date, q025, q25, q50, q75, q975}], oldest first."""
+    return [{"date": d, **{QUANTILES[q]: qs[q] for q in QUANTILES if q in qs}} for d, qs in sorted(ens.items())]
 
 
 def forecasts() -> dict:
@@ -145,21 +168,25 @@ def forecasts() -> dict:
         cache: dict = {}
         targets = {}
         for key, target in hub["targets"].items():
-            ens = quantile_rows(ens_rows, target)
+            by_loc = quantiles_by_location(ens_rows, target)
+            ens = by_loc.get("US")
             if not ens:
                 continue
             try:
-                observed = observed_series(hub, key, cache)
+                obs_by_loc = observed_by_location(hub, key, cache)
             except Exception as exc:
                 log.warning("%s %s observed data failed: %s", hub["id"], key, exc)
-                observed = []
-            fan = [{"date": d, **{QUANTILES[q]: qs[q] for q in QUANTILES if q in qs}} for d, qs in sorted(ens.items())]
+                obs_by_loc = {}
+            observed = obs_by_loc.get("US", [])
+            fan = fan_of(ens)
+            states = {FIPS_POSTAL[loc]: {"observed": obs_by_loc.get(loc, [])[-STATE_OBSERVED_WEEKS:], "ensemble": fan_of(e)}
+                      for loc, e in sorted(by_loc.items()) if loc in FIPS_POSTAL}
             models = []
             for mid, rows in sorted(model_rows.items()):
                 med = [[d, qs["0.5"]] for d, qs in sorted(quantile_rows(rows, target).items()) if "0.5" in qs]
                 if med:
                     models.append({"id": mid, "median": med})
-            targets[key] = {"target": target, "observed": observed, "ensemble": fan, "models": models}
+            targets[key] = {"target": target, "observed": observed, "ensemble": fan, "models": models, "states": states}
         out["hubs"].append({"id": hub["id"], "name": hub["name"], "repo": hub["repo"], "ensemble": hub["ensemble"],
                             "reference_date": ref, "targets": targets})
         log.info("%s: ensemble %s, %d other models", hub["id"], ref, len(model_rows))
@@ -348,9 +375,26 @@ def build_one(name: str, fn, validate, out_dir: Path) -> bool:
     return True
 
 
+def forecasts_and_states(out_dir: Path) -> dict:
+    """forecasts.json keeps the national forecasts. Each state's ensemble and recent observations go to
+    forecasts_states.json, which the page loads only when a state is picked:
+    {"reference": {hub: date}, "hubs": {hub: {target: {state: {observed, ensemble}}}}}."""
+    obj = forecasts()
+    validate_forecasts(obj)
+    states = {"generated": obj["generated"], "reference": {}, "hubs": {}}
+    for hub in obj["hubs"]:
+        states["reference"][hub["id"]] = hub["reference_date"]
+        states["hubs"][hub["id"]] = {k: t.pop("states", {}) for k, t in hub["targets"].items()}
+    if sum(len(t) for h in states["hubs"].values() for t in h.values()) >= 50:
+        write_if_changed(out_dir / "forecasts_states.json", states, compact=True)
+    else:
+        log.warning("too few state forecasts; keeping the previous forecasts_states.json")
+    return obj
+
+
 def run(out_dir: Path = PROCESSED) -> dict:
     return {name: build_one(name, fn, val, out_dir) for name, fn, val in (
-        ("forecasts", forecasts, validate_forecasts),
+        ("forecasts", lambda: forecasts_and_states(out_dir), validate_forecasts),
         ("rt", rt, validate_rt),
         ("wastewater", wastewater, validate_wastewater),
     )}

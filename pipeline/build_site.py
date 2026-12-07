@@ -419,6 +419,9 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
             shutil.copy2(src, out / "data" / name)
         else:
             missing.append(name)
+    for name in ("forecasts_states.json",):   # loaded only when a state is picked; fine if absent
+        if (data_dir / name).exists():
+            shutil.copy2(data_dir / name, out / "data" / name)
     for f in sorted((data_dir / "areas").glob("*.json")):
         if re.match(r"^[A-Z]{2,3}\.json$", f.name):
             shutil.copy2(f, out / "data" / "areas" / f.name)
