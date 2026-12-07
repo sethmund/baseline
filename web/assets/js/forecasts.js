@@ -68,10 +68,10 @@
   }
 
   // ---- shareable links ----------------------------------------------------------------
-  // Each section keeps the query for its current view: ?flu=TX#flu, ?rt=COVID-19&state=TX#rt,
+  // Each section keeps the query for its current view: ?fc=TX#forecasts, ?flu=TX#flu, ?rt=COVID-19&state=TX#rt,
   // ?wastewater=RSV&state=TX#wastewater. Picking a state or a
   // virus updates the address bar to that section's view, and each section's Share button shares its own.
-  const views = { flu: {}, rt: {}, wastewater: {} };
+  const views = { forecasts: {}, flu: {}, rt: {}, wastewater: {} };
   // Links use postal codes (TX). The flu file keys states by FIPS, so names are mapped through the Rt and
   // wastewater files, which use postal codes.
   const POSTAL = {};
@@ -106,7 +106,7 @@
   }
 
   // ---- forecasts ----------------------------------------------------------------
-  let fc = null, fcKey = "hosp";
+  let fc = null, fcKey = "hosp", fcArea = "US", fcStates = null;
   const shown = {};   // hub id -> Set of model ids
 
   function fanChart(hub, t, key) {
@@ -172,9 +172,21 @@
     const grid = $("fc-grid");
     clear(grid);
     if (!fc) { grid.appendChild(el("p", { class: "empty", text: "No forecast data yet." })); return; }
+    const stateName = fcArea === "US" ? "" : (Object.keys(POSTAL).find((n) => POSTAL[n] === fcArea) || fcArea);
     for (const hub of fc.hubs) {
-      const t = hub.targets[fcKey];
+      let t = hub.targets[fcKey];
       if (!t) continue;
+      if (fcArea !== "US") {
+        // a state: the hub ensemble and that state's reported weeks; individual models are national only
+        const st = fcStates && fcStates.hubs[hub.id] && fcStates.hubs[hub.id][fcKey] && fcStates.hubs[hub.id][fcKey][fcArea];
+        if (!st || !st.ensemble.length) {
+          grid.appendChild(el("article", { class: "fc-card" },
+            el("div", { class: "fc-top" }, el("h3", { text: hub.name + " · " + stateName })),
+            el("p", { class: "empty", text: "No state forecast this week." })));
+          continue;
+        }
+        t = { observed: st.observed, ensemble: st.ensemble, models: [] };
+      }
       if (!shown[hub.id]) shown[hub.id] = new Set();
       const next = t.ensemble.find((f) => f.q50 !== undefined && (!t.observed.length || f.date > t.observed[t.observed.length - 1][0])) || t.ensemble[0];
       const card = el("article", { class: "fc-card" });
@@ -192,7 +204,7 @@
       all.addEventListener("click", () => { t.models.forEach((m) => shown[hub.id].add(m.id)); list.querySelectorAll("input").forEach((i) => { i.checked = true; }); redraw(); });
       none.addEventListener("click", () => { shown[hub.id].clear(); list.querySelectorAll("input").forEach((i) => { i.checked = false; }); redraw(); });
       card.appendChild(el("div", { class: "fc-top" },
-        el("h3", { text: hub.name }),
+        el("h3", { text: hub.name + (stateName ? " · " + stateName : "") }),
         el("span", { class: "fc-ref", text: "Forecast of " + fmtDate(hub.reference_date, { year: "numeric" }) })));
       if (next) {
         card.appendChild(el("p", { class: "fc-next" },
@@ -200,12 +212,27 @@
           " week ending " + fmtDate(next.date) + " (95%: " + fmtVal(next.q025, fcKey) + "–" + fmtVal(next.q975, fcKey) + ")"));
       }
       card.appendChild(chartBox);
-      card.appendChild(el("details", { class: "fc-details" },
+      if (t.models.length) card.appendChild(el("details", { class: "fc-details" },
         el("summary", { text: t.models.length + " individual models" }),
         el("div", { class: "fc-models-actions" }, "Show: ", all, " · ", none),
         list));
       grid.appendChild(card);
     }
+  }
+
+  async function selectFc(code) {
+    if (code !== "US" && !fcStates) fcStates = await load("forecasts_states.json");
+    fcArea = code;
+    $("fc-pick").value = code;
+    setView("forecasts", { fc: code === "US" ? "" : code });
+    const modelKey = document.querySelector(".fc-legend .sw-model");
+    if (modelKey) modelKey.parentNode.hidden = code !== "US";   // individual models are national only
+    renderForecasts();
+  }
+  function setupFcPick() {
+    const pick = $("fc-pick");
+    Object.keys(POSTAL).filter((n) => POSTAL[n] !== "US").sort().forEach((n) => pick.appendChild(el("option", { value: POSTAL[n], text: n })));
+    pick.addEventListener("change", () => selectFc(pick.value));
   }
 
   // ---- shared state map ----------------------------------------------------------------
@@ -645,6 +672,7 @@
     $("strip-updated").textContent = stamps.length ? "Updated " + fmtDate(stamps[stamps.length - 1], { year: "numeric" }) : "";
     buttons($("fc-target"), (b) => { fcKey = b.dataset.target; renderForecasts(); });
     renderForecasts();
+    setupFcPick();
     setupFlu();
     setupRt();
     setupWastewater();
@@ -657,6 +685,10 @@
   async function openFromUrl() {
     const q = new URLSearchParams(window.location.search);
     const same = (a, b) => String(a || "").toLowerCase() === String(b || "").toLowerCase();
+    if (fc && q.get("fc")) {
+      const n = Object.keys(POSTAL).find((k) => same(POSTAL[k], q.get("fc")) || same(k, q.get("fc")));
+      if (n) await selectFc(POSTAL[n]);
+    }
     if (flu && flu.states && (q.get("flu") || q.get("source"))) {
       if (q.get("source") === "model" && !$("flu-source").hidden) {
         fluSrc = "model";

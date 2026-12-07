@@ -17,7 +17,7 @@ from .common import CONFIG, CONTENT, PROCESSED, SITE, WEB, is_safe_url, load_jso
 
 log = logging.getLogger(__name__)
 DATA_FILES = ["baseline.json", "news.json", "papers.json", "note.json", "flu.json",
-              "forecasts.json", "rt.json", "wastewater.json"]
+              "forecasts.json", "forecasts_states.json", "rt.json", "wastewater.json"]
 TOKEN = re.compile(r"\{\{([A-Z_]+)\}\}")
 SAFE_CODE = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
 

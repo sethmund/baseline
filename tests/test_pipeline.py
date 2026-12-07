@@ -456,6 +456,8 @@ def test_quantile_rows_keep_us_forecast_horizons_only():
          "target_end_date": "2026-11-28", "value": "0.3"},
     ]
     assert resp.quantile_rows(rows, "t") == {"2026-11-28": {"0.5": 10.0}}
+    assert resp.quantile_rows(rows, "t", "01") == {"2026-11-28": {"0.5": 99.0}}
+    assert resp.fan_of(resp.quantile_rows(rows, "t", "01")) == [{"date": "2026-11-28", "q50": 99.0}]
 
 
 def test_validators_reject_bad_output():
