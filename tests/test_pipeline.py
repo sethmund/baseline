@@ -610,3 +610,20 @@ def test_map_source_links_escape_text():
     from pipeline import disease_pages
     out = disease_pages.links('US from [JHU](https://github.com/x/y) & <b>')
     assert out == 'US from <a href="https://github.com/x/y" rel="noopener noreferrer" target="_blank">JHU</a> &amp; &lt;b&gt;'
+
+
+def test_h5_counts_sites_by_week_and_state():
+    weeks = ["2026-11-21", "2026-11-28"]
+    rows = [
+        {"site": "a", "state_territory": "CA", "sample_collect_date": "2026-11-24T00:00:00.000", "pcr_target_detect": "yes"},
+        {"site": "a", "state_territory": "CA", "sample_collect_date": "2026-11-26T00:00:00.000", "pcr_target_detect": "no"},
+        {"site": "b", "state_territory": "CA", "sample_collect_date": "2026-11-20T00:00:00.000", "pcr_target_detect": "no"},
+        {"site": "c", "state_territory": "TX", "sample_collect_date": "2026-11-28T00:00:00.000", "pcr_target_detect": "no"},
+        {"site": "d", "state_territory": "TX", "sample_collect_date": "2026-10-01T00:00:00.000", "pcr_target_detect": "yes"},
+    ]
+    out = resp.summarize_h5(rows, weeks)
+    assert out["national"]["tested"] == [1, 2] and out["national"]["detected"] == [0, 1]
+    ca = next(s for s in out["states"] if s["area"] == "CA")
+    assert ca["sites_recent"] == 2 and ca["detected_recent"] == 1 and ca["last_detection"] == "2026-11-24"
+    tx = next(s for s in out["states"] if s["area"] == "TX")
+    assert tx["detected_recent"] == 0 and tx["last_detection"] is None   # the October detection is outside the window

@@ -71,13 +71,14 @@
   // Each section keeps the query for its current view: ?fc=TX#forecasts, ?flu=TX#flu, ?rt=COVID-19&state=TX#rt,
   // ?wastewater=RSV&state=TX#wastewater. Picking a state or a
   // virus updates the address bar to that section's view, and each section's Share button shares its own.
-  const views = { forecasts: {}, flu: {}, rt: {}, wastewater: {} };
+  const views = { forecasts: {}, flu: {}, rt: {}, wastewater: {}, h5: {} };
   // Links use postal codes (TX). The flu file keys states by FIPS, so names are mapped through the Rt and
   // wastewater files, which use postal codes.
   const POSTAL = {};
   function learnPostal() {
     for (const e of (rt && rt.estimates) || []) POSTAL[e.name] = e.area;
     for (const p of (ww && ww.pathogens) || []) for (const x of p.states) POSTAL[x.name] = x.area;
+    for (const x of (h5 && h5.states) || []) POSTAL[x.name] = x.area;
   }
   let ready = false;   // the first draw on page load doesn't touch the address bar
   function viewUrl(section) {
@@ -575,6 +576,7 @@
   }
 
   // ---- wastewater -------------------------------------------------------------------
+  let h5 = null, h5Sel = "US";
   let ww = null, wwVirus = null, wwSel = "US";
   const LV_COLORS = [cssVar("--band2", "#e6e4dc"), "#f7dcc9", "#f2b48e", "#e2551f", "#9e2f08"];
 
@@ -661,8 +663,84 @@
     wwDetail("US");
   }
 
+  // ---- avian influenza A(H5) in wastewater ----------------------------------------------
+  // Sites tested and sites with an H5 detection, by week; the map shows the past six weeks.
+  const H5_TESTED = matchMedia("(prefers-color-scheme: dark)").matches ? "#4a4943" : "#dddad0";
+  const h5State = (area) => (area === "US" ? h5.national : h5.states.find((x) => x.area === area));
+
+  function h5Chart(e, label) {
+    const W = 420, H = 160, L = 30, R = 8, T = 8, B = 22, n = h5.weeks.length;
+    const max = Math.max(1, ...e.tested);
+    const bw = (W - L - R) / n;
+    const y = (v) => T + (1 - v / max) * (H - T - B);
+    const g = svg("svg", { viewBox: `0 0 ${W} ${H}`, class: "ww-svg", role: "img", "aria-label": label });
+    for (const v of [0, max]) {
+      g.appendChild(svg("line", { x1: L, x2: W - R, y1: y(v), y2: y(v), stroke: RULE, "stroke-width": 1 }));
+      const t = svg("text", { x: L - 6, y: y(v) + 3, "text-anchor": "end", class: "ax" }); t.textContent = String(v); g.appendChild(t);
+    }
+    e.tested.forEach((v, i) => {
+      if (!v) return;
+      const x = L + i * bw + 1, w = Math.max(bw - 2, 1);
+      g.appendChild(svg("rect", { x, y: y(v), width: w, height: y(0) - y(v), fill: H5_TESTED }));
+      if (e.detected[i]) g.appendChild(svg("rect", { x, y: y(e.detected[i]), width: w, height: y(0) - y(e.detected[i]), fill: HOT }));
+    });
+    const a = svg("text", { x: L, y: H - 6, class: "ax" }); a.textContent = fmtDate(h5.weeks[0]);
+    const z = svg("text", { x: W - R, y: H - 6, class: "ax", "text-anchor": "end" }); z.textContent = fmtDate(h5.weeks[n - 1]);
+    g.append(a, z);
+    return g;
+  }
+
+  function h5Map() {
+    const by = {};
+    for (const s of h5.states) by[s.name] = s;
+    drawMap($("h5-map"), (n) => by[n] && (by[n].detected_recent ? HOT : H5_TESTED),
+      (n) => by[n] ? n + ": H5 at " + by[n].detected_recent + " of " + by[n].sites_recent + " sites, past six weeks" : n + ": no H5 testing reported",
+      (n) => { if (by[n]) h5Detail(by[n].area); });
+    for (const path of $("h5-map").querySelectorAll(".st")) path.classList.toggle("sel", !!(by[path.dataset.n] && by[path.dataset.n].area === h5Sel));
+    legend($("h5-legend"), [["H5 detected", HOT], ["Tested, not detected", H5_TESTED], ["No testing reported", NO_DATA]]);
+  }
+
+  function h5Detail(area) {
+    const e = h5State(area);
+    if (!e) return h5Detail("US");
+    h5Sel = area;
+    setView("h5", { h5: area === "US" ? "" : area });
+    const name = area === "US" ? "United States" : e.name;
+    const box = $("h5-detail");
+    clear(box);
+    const pick = el("select", { id: "h5-pick" });
+    pick.appendChild(el("option", { value: "US", text: "United States" }));
+    h5.states.slice().sort((a, b) => a.name.localeCompare(b.name)).forEach((x) => pick.appendChild(el("option", { value: x.area, text: x.name })));
+    pick.value = area;
+    pick.addEventListener("change", () => h5Detail(pick.value));
+    box.appendChild(el("div", { class: "detail-head" }, el("h3", { text: name + ": A(H5) in wastewater" }), el("label", { class: "picker" }, "State ", pick)));
+    const kv = el("div", { class: "flu-kv" });
+    [[String(e.detected_recent), "sites with H5, past six weeks"], [String(e.sites_recent), "sites tested"],
+     [e.last_detection ? fmtDate(e.last_detection) : "–", "last detection"]]
+      .forEach(([b, t]) => kv.appendChild(el("div", {}, el("b", { text: b }), el("span", { text: t }))));
+    box.appendChild(kv);
+    box.appendChild(el("div", { class: "flu-chart" }, h5Chart(e, name + " H5 wastewater detections by week")));
+    const key = el("ul", { class: "legend" });
+    [["H5 detected", HOT], ["Tested", H5_TESTED]].forEach(([l, c]) => { const sw = el("span", { class: "sw sw-box" }); sw.style.background = c; key.appendChild(el("li", {}, sw, l)); });
+    box.appendChild(el("p", { class: "fine", text: "Sites per week. Source: CDC NWSS." }));
+    box.appendChild(key);
+    h5Map();
+  }
+
+  function setupH5() {
+    if (!h5 || !h5.national) return;
+    $("h5").hidden = false;
+    const n = h5.national, withH5 = h5.states.filter((x) => x.detected_recent).length;
+    $("h5-lede").textContent = n.detected_recent
+      ? "H5 found at " + n.detected_recent + " of " + n.sites_recent + " sites tested over the past six weeks, in " + withH5 + (withH5 === 1 ? " state." : " states.")
+      : "No H5 found at any of the " + n.sites_recent + " sites tested over the past six weeks.";
+    $("h5-meta").textContent = "CDC NWSS, week ending " + fmtDate(h5.latest_week, { year: "numeric" }) +
+      ". Wastewater can't tell people from animals: H5 can come from birds, or from milk from infected cows.";
+    h5Detail("US");
+  }
+
   async function main() {
-    [fc, rt, ww, flu] = await Promise.all(["forecasts.json", "rt.json", "wastewater.json", "flu.json"].map(load));
+    [fc, rt, ww, flu, h5] = await Promise.all(["forecasts.json", "rt.json", "wastewater.json", "flu.json", "h5.json"].map(load));
     try {
       const r = await fetch("assets/geo/states.json");
       PATHS = r.ok ? await r.json() : null;
@@ -676,6 +754,7 @@
     setupFlu();
     setupRt();
     setupWastewater();
+    setupH5();
     await openFromUrl();
     ready = true;
     document.querySelectorAll("button.share").forEach((b) => b.addEventListener("click", () => share(b)));
@@ -710,6 +789,10 @@
       if (p) { wwVirus = p.id; press($("ww-virus"), "v", p.id); }
       const st = wwPathogen().states.find((x) => same(x.area, q.get("state")) || same(x.name, q.get("state")));
       wwDetail(st ? st.area : "US");
+    }
+    if (h5 && h5.national && q.get("h5")) {
+      const st = h5.states.find((x) => same(x.area, q.get("h5")) || same(x.name, q.get("h5")));
+      if (st) h5Detail(st.area);
     }
     // the sections above the target grew while loading, so scroll again once everything is drawn
     const target = window.location.hash && document.getElementById(window.location.hash.slice(1));
