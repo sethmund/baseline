@@ -86,13 +86,6 @@ Run `make data` to pull real CDC NNDSS data, then `make site` to rebuild.
 def sample_content(folder):
     folder.mkdir(parents=True, exist_ok=True)
     (folder / "note.md").write_text(NOTE.format(date=dt.date.today().isoformat()), encoding="utf-8")
-    blocks = [f"https://example.org/paper-{i}\ntitle: Sample paper title {i + 1}\njournal: {j}\n"
-              f"added: {(dt.date.today() - dt.timedelta(days=3 * i)).isoformat()}\nwhy: Sample: why it matters.\n"
-              f"pathogen: Pathogen\nplace: Country\ntype: Study type\n"
-              for i, j in enumerate(("Emerging Infectious Diseases", "Lancet Infectious Diseases",
-                                     "Clinical Infectious Diseases", "Eurosurveillance",
-                                     "Journal of Infectious Diseases", "MMWR", "medRxiv"))]
-    (folder / "papers.md").write_text("\n".join(blocks), encoding="utf-8")
 
 
 def sample_news(out_dir):

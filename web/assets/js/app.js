@@ -416,8 +416,8 @@
   }
 
   // Watchlist diseases. The In focus cards get diseases running far above last year nationally and states
-  // running far above their own last year. Every other watchlist disease with a case this year goes in one
-  // Watchlist table under the baseline panels, high-consequence diseases first.
+  // running far above their own last year. The Watchlist table under the baseline panels holds the other
+  // high-consequence and seasonal diseases, high-consequence first; the rest are on the Diseases page.
   function renderWatch() {
     const body = $("wl-body"), zero = $("watch-zero"), cards = $("offchart-cards");
     clear(body);
@@ -480,11 +480,13 @@
     if (side.children.length) cards.appendChild(side);
     cards.hidden = !(off.length || side.children.length);
 
+    // the table keeps high-priority and seasonal diseases; every other one is on the Diseases page
     const leads = new Set([...off, ...surging].map((w) => w.id));
-    const rows = list.filter((w) => w.ytd && !leads.has(w.id))
+    const kept = list.filter((w) => w.high_consequence || w.focus_months);
+    const rows = kept.filter((w) => w.ytd && !leads.has(w.id))
       .sort((a, b) => (b.high_consequence ? 1 : 0) - (a.high_consequence ? 1 : 0) || b.ytd - a.ytd);
     for (const w of rows) body.appendChild(watchRow(w));
-    const none = list.filter((w) => !w.ytd);
+    const none = kept.filter((w) => !w.ytd);
     zero.textContent = none.length ? "No US cases this year: " + none.map((w) => w.name).join(", ") + "." : "";
     $("wl-year").textContent = summary.current.year;
     $("wl-prev").textContent = prevYear;
