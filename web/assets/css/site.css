@@ -465,9 +465,6 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .dz-line.up { stroke: var(--above-fill); }
 .dz-line.down { stroke: var(--below); }
 .dz-bar { fill: var(--above-fill); }
-.dz-fc95 { fill: var(--above-fill); opacity: 0.16; }
-.dz-fc50 { fill: var(--above-fill); opacity: 0.34; }
-.dz-fc-med { fill: none; stroke: var(--above-fill); stroke-width: 3; stroke-dasharray: 8 6; }
 .dz-grid { stroke: var(--rule); stroke-width: 1; }
 .dz-tick { font-family: var(--mono); font-size: 12px; fill: var(--muted); }
 .dz-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--rule); margin-top: 10px; }

@@ -350,19 +350,19 @@ def watch_body(w: dict, summary: dict, ref: dict, news: list, extra: str = "") -
 
 
 # ---- respiratory viruses --------------------------------------------------------
-# COVID-19, flu and RSV aren't weekly NNDSS conditions; their pages use NHSN hospital admissions and the forecast
-# hub ensembles (data/forecasts.json, and data/forecasts_states.json for states), NWSS wastewater and CDC's Rt.
+# COVID-19, flu and RSV aren't weekly NNDSS conditions; their pages show NHSN weekly hospital admissions, the
+# observed series kept with the forecast hub data (data/forecasts.json, and data/forecasts_states.json for
+# states). Forecasts, Rt and wastewater stay on Advanced.
 
 RESP_PAGES = [
-    {"id": "covid", "name": "COVID-19", "hub": "covid", "ww": "SARS-CoV-2", "rt": "COVID-19"},
-    {"id": "flu", "name": "Influenza", "hub": "flu", "ww": "Influenza A virus", "rt": "Influenza"},
-    {"id": "rsv", "name": "RSV", "hub": "rsv", "ww": "RSV", "rt": "RSV"},
+    {"id": "covid", "name": "COVID-19", "hub": "covid"},
+    {"id": "flu", "name": "Influenza", "hub": "flu"},
+    {"id": "rsv", "name": "RSV", "hub": "rsv"},
 ]
 
 
-def resp_summary(v: dict, fc: dict, ww: dict, rt: dict) -> dict | None:
-    """The US numbers for one virus: latest weekly admissions, 3-week change, the last forecast week, wastewater
-    level and Rt. None when the hub has no admissions data."""
+def resp_summary(v: dict, fc: dict) -> dict | None:
+    """The US admissions for one virus: weekly series, latest week and 3-week change. None without data."""
     hub = next((h for h in (fc or {}).get("hubs", []) if h["id"] == v["hub"]), None)
     t = hub and hub["targets"].get("hosp")
     obs = (t or {}).get("observed") or []
@@ -370,13 +370,8 @@ def resp_summary(v: dict, fc: dict, ww: dict, rt: dict) -> dict | None:
         return None
     last_date, last = obs[-1]
     before = obs[-4][1]
-    ens = [f for f in t.get("ensemble", []) if f.get("q50") is not None]
-    p = next((x for x in (ww or {}).get("pathogens", []) if x["id"] == v["ww"]), None)
-    us_rt = next((e for e in (rt or {}).get("estimates", []) if e["disease"] == v["rt"] and e["area"] == "US"), None)
-    return {"last": last, "last_date": last_date, "weekly": [o[1] for o in obs],
-            "change": round(100 * (last - before) / before) if before else None,
-            "forecast": ens[-1] if ens else None, "level": p and p.get("national_level"),
-            "rt": us_rt and us_rt["median"]}
+    return {"last": last, "last_date": last_date, "weekly": [o[1] for o in obs], "dates": [o[0] for o in obs],
+            "change": round(100 * (last - before) / before) if before else None}
 
 
 def fmt_day(iso: str) -> str:
@@ -396,23 +391,20 @@ def resp_body(v: dict, info: dict, ref: dict, news: list) -> str:
     states = sorted(FIPS_POSTAL.values(), key=lambda c: STATE_NAMES.get(c, c))
     options = '<option value="US">United States</option>' + "".join(
         f'<option value="{esc(c)}">{esc(STATE_NAMES.get(c, c))}</option>' for c in states)
-    f = info["forecast"] or {}
-    fc_v = f"{round(f['q50']):,}" if f else "–"
-    fc_k = f"Forecast, week ending {fmt_day(f['date'])}" if f else "Forecast"
-    rt = f"{info['rt']:.2f}" if info["rt"] is not None else "–"
-    adv = {"flu": "advanced.html#flu"}.get(v["id"], "advanced.html#forecasts")
+    peak_i = max(range(len(info["weekly"])), key=lambda i: info["weekly"][i])
+    peak = f"{round(info['weekly'][peak_i]):,}"
+    peak_k = f"Highest week, {fmt_day(info['dates'][peak_i])}"
     return f"""    <p class="dz-crumb"><a href="/">Home</a> / <a href="/disease/">Index</a></p>
     <h1>{esc(v["name"])}</h1>
     <p class="week-dek">Week ending {fmt_day(info["last_date"])} · Respiratory</p>
-    <div class="dz-panel" id="dz" data-disease="{esc(v["id"])}" data-kind="resp" data-hub="{esc(v["hub"])}"
-         data-ww="{esc(v["ww"])}" data-rt="{esc(v["rt"])}">
+    <div class="dz-panel" id="dz" data-disease="{esc(v["id"])}" data-kind="resp" data-hub="{esc(v["hub"])}">
       <div class="dz-panel-head">
         <label class="dz-pick"><span class="visually-hidden">Area</span><select id="dz-area">{options}</select></label>
-        <span class="dz-legend">Weekly hospital admissions and the 3-week forecast</span>
+        <span class="dz-legend">Weekly hospital admissions, last 26 weeks</span>
       </div>
       <div id="dz-chart"><noscript><p class="empty">The chart needs JavaScript.</p></noscript></div>
-      <div class="dz-stats">{stat("Latest week", f"{round(info['last']):,}", sid="dz-last")}{stat("3-week change", resp_label(info).replace(" in 3 weeks", ""), sid="dz-chg")}{stat(fc_k, fc_v, sid="dz-fc")}{stat("Wastewater", esc(info["level"] or "–"), sid="dz-ww")}{stat("Rt", rt, sid="dz-rt")}</div>
-      <p class="dz-note">Admissions from NHSN; forecast from the CDC hub ensemble, with its 50% and 95% ranges. More on <a href="/{adv}">Advanced</a>.</p>
+      <div class="dz-stats">{stat("Latest week", f"{round(info['last']):,}", sid="dz-last")}{stat("3-week change", resp_label(info).replace(" in 3 weeks", ""), sid="dz-chg")}{stat(peak_k, peak, sid="dz-peak")}</div>
+      <p class="dz-note">New admissions with lab-confirmed {esc(v["name"] if v["id"] != "flu" else "influenza")}, reported weekly by hospitals to CDC's NHSN. Forecasts, Rt and wastewater are on <a href="/advanced.html">Advanced</a>.</p>
     </div>
     {news_html(news_for(ref["meta"], v["name"], news))}
     {reference_html(ref)}"""

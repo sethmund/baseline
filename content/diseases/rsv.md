@@ -18,9 +18,7 @@ Through respiratory droplets and direct contact, including touching contaminated
 Usually 4 to 6 days; ranges from 2 to 8 days.
 
 ## What's counted
-- Hospital admissions: new patients admitted with lab-confirmed RSV, reported weekly by hospitals to CDC's National Healthcare Safety Network (NHSN)
-- Forecasts: the CDC RSV Forecast Hub ensemble, which combines many teams' forecasts
-- Wastewater: RSV levels from CDC's National Wastewater Surveillance System (NWSS)
+New hospital admissions with lab-confirmed RSV, reported weekly by hospitals to CDC's National Healthcare Safety Network (NHSN).
 
 ## Prevention
 For infants, a maternal RSV vaccine during pregnancy or an RSV antibody shot for the baby. RSV vaccines for older adults. Staying home when sick and washing hands.

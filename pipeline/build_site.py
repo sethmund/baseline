@@ -309,9 +309,9 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
         pages.append(rel)
         entries.append((name, did, label, cls, "baseline" if d else "watch"))
     # COVID-19, flu and RSV, from the respiratory data
-    resp_data = [load_json(data_dir / f) if (data_dir / f).exists() else {} for f in ("forecasts.json", "wastewater.json", "rt.json")]
+    hubs = load_json(data_dir / "forecasts.json") if (data_dir / "forecasts.json").exists() else {}
     for v in disease_pages.RESP_PAGES:
-        info = disease_pages.resp_summary(v, *resp_data)
+        info = disease_pages.resp_summary(v, hubs)
         if not info:
             continue
         did = v["id"]
@@ -330,7 +330,7 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
             og_rel = f"og/{did}-{info['last_date']}-{digest}.png"
             png.rename(out / og_rel)
         rel = f"disease/{did}/"
-        desc = f"{v['name']} in the US: {line}. Forecast, wastewater, Rt, symptoms and how it spreads."
+        desc = f"{v['name']} in the US: {line}. Weekly hospital admissions by state, symptoms and how it spreads."
         page = dict(values, PAGE_TITLE=html.escape(v["name"]), PAGE_URL=rel, PAGE_DESC=html.escape(desc),
                     OG_IMAGE=html.escape(f"{base}/{og_rel}"), PAGE_BODY=body)
         (folder / "index.html").write_text(render(template, page), encoding="utf-8")

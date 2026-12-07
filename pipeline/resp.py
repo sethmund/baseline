@@ -45,7 +45,7 @@ FIPS_POSTAL = {"01": "AL", "02": "AK", "04": "AZ", "05": "AR", "06": "CA", "08":
                "31": "NE", "32": "NV", "33": "NH", "34": "NJ", "35": "NM", "36": "NY", "37": "NC", "38": "ND", "39": "OH",
                "40": "OK", "41": "OR", "42": "PA", "44": "RI", "45": "SC", "46": "SD", "47": "TN", "48": "TX", "49": "UT",
                "50": "VT", "51": "VA", "53": "WA", "54": "WV", "55": "WI", "56": "WY", "72": "PR"}
-STATE_OBSERVED_WEEKS = 16   # what the cards draw
+STATE_OBSERVED_WEEKS = 26   # the disease pages draw 26 weeks; the forecast cards the last 16
 QUANTILES = {"0.025": "q025", "0.25": "q25", "0.5": "q50", "0.75": "q75", "0.975": "q975"}
 OBSERVED_WEEKS = 26
 SKIP_MODELS = ("baseline", "base_seasonal", "_cat", "lop_norm", "trained_", "ens_q", "HJudge", "equal_cat", "dist_cat")

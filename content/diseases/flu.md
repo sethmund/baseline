@@ -19,9 +19,7 @@ Through respiratory droplets when people cough, sneeze or talk, and less often b
 About 2 days, ranging from 1 to 4 days.
 
 ## What's counted
-- Hospital admissions: new patients admitted with lab-confirmed influenza, reported weekly by hospitals to CDC's National Healthcare Safety Network (NHSN)
-- Forecasts: the CDC FluSight ensemble, which combines many teams' forecasts
-- Wastewater: influenza A levels from CDC's National Wastewater Surveillance System (NWSS); influenza B isn't included
+New hospital admissions with lab-confirmed influenza, reported weekly by hospitals to CDC's National Healthcare Safety Network (NHSN).
 
 ## Prevention
 A yearly flu vaccine, staying home when sick and washing hands. Antivirals such as oseltamivir work best started within 2 days of symptoms.
