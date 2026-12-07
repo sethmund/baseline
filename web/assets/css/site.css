@@ -364,7 +364,7 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .offchart { margin-top: 48px; }
 .offchart > .kicker { font-size: 13px; margin: 0; }
 .offchart .cards { margin-top: 16px; }
-.offchart .resp-cards { margin-top: 32px; }
+.offchart .resp-cards { margin-top: 32px; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); }   /* a lone card keeps one column's width */
 
 /* long lists scroll inside their section */
 .scroll-list { max-height: min(70vh, 720px); overflow-y: auto; overscroll-behavior: contain; padding-right: 12px;
