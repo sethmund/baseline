@@ -350,7 +350,8 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
     us = areas["US"]
     pages, entries, latest = [], [], {}
     items = [(d, None) for d in summary["diseases"] if d["id"] in us["results"] and d["id"] in us["season"]]
-    items += [(None, w) for w in summary.get("watchlist", [])]
+    baseline_ids = {d["id"] for d, _ in items}
+    items += [(None, w) for w in summary.get("watchlist", []) if w["id"] not in baseline_ids]   # one page per disease
     for d, w in items:
         did, name = (d or w)["id"], (d or w)["name"]
         if not SAFE_CODE.match(did):

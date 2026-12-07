@@ -321,7 +321,7 @@
   const more = () => el("span", { class: "tile-more", text: "Details →" });
 
   // Baseline diseases kept in In focus whatever their status, with the states running above their own baseline.
-  const PINNED = ["hepatitis_b_acute"];
+  const PINNED = [];   // baseline diseases to show as In focus cards (hepatitis B now sits in the Watchlist table)
   function pinnedTile(id) {
     const us = (summary.results.US || {})[id];
     const d = summary.diseases.find((x) => x.id === id);
@@ -463,7 +463,7 @@
 
     // the table keeps high-priority and seasonal diseases; every other one is on the disease index
     const leads = new Set([...off, ...surging].map((w) => w.id));
-    const kept = list.filter((w) => w.high_consequence || w.focus_months);
+    const kept = list.filter((w) => w.high_consequence || w.focus_months || w.table_only);
     const rows = kept.filter((w) => w.ytd && !leads.has(w.id))
       .sort((a, b) => (b.high_consequence ? 1 : 0) - (a.high_consequence ? 1 : 0) || b.ytd - a.ytd);
     for (const w of rows) body.appendChild(watchRow(w));
