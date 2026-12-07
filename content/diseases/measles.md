@@ -4,6 +4,7 @@ news: Measles
 news_words: measles
 map: https://sethmund.github.io/measles-map/
 map_hint: Tap or click a state to zoom in.
+map_source: US from [Johns Hopkins University CSSE](https://github.com/CSSEGISandData/measles_data), Canada from [PHAC](https://health-infobase.canada.ca/measles-rubella/), Mexico from [Secretaría de Salud](https://www.gob.mx/salud/documentos/datos-abiertos-bases-historicas-de-enfermedades-febriles-exantematicas). US counts differ from CDC's weekly NNDSS numbers above.
 
 ## What it is
 A highly contagious viral disease. The US eliminated endemic measles in 2000, but large outbreaks in undervaccinated communities since 2025 have produced the most cases in decades.
