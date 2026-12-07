@@ -675,3 +675,9 @@ def test_link_preview_is_the_first_sentence_of_the_note():
     assert out == "Measles deaths are up to 16."
     assert build_site.preview_text(["x" * 50 + " " + "y" * 400 + "."], limit=100).endswith("…")
     assert build_site.preview_text([]) == ""
+
+
+def test_map_source_links_escape_text():
+    from pipeline import disease_pages
+    out = disease_pages.links('US from [JHU](https://github.com/x/y) & <b>')
+    assert out == 'US from <a href="https://github.com/x/y" rel="noopener noreferrer" target="_blank">JHU</a> &amp; &lt;b&gt;'
