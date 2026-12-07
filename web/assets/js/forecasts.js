@@ -860,21 +860,25 @@
       window.location.replace("/advanced/" + legacyTarget() + "/" + window.location.search + window.location.hash);
       return;
     }
-    [fc, rt, ww, flu, h5, vx] = await Promise.all(["forecasts.json", "rt.json", "wastewater.json", "flu.json", "h5.json", "vaccines.json"].map(load));
-    try {
-      const r = await fetch("/assets/geo/states.json");
-      PATHS = r.ok ? await r.json() : null;
-    } catch (e) { PATHS = null; }
+    // only the files this page draws, all at once, with the map shapes alongside (they rarely change, so the
+    // browser's normal cache applies to them)
+    const resp = !!ADV_KEYS;
+    const want = (cond, name) => (cond ? load(name) : Promise.resolve(null));
+    const shapes = fetch("/assets/geo/states.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    [fc, rt, ww, flu, h5, vx, PATHS] = await Promise.all([
+      want(resp, "forecasts.json"), want(resp, "rt.json"), want(resp, "wastewater.json"),
+      want(ADV === "flu", "flu.json"), want(ADV === "flu", "h5.json"), want(ADV !== "rsv", "vaccines.json"), shapes]);
     learnPostal();
-    const stamps = [fc, rt, ww].filter(Boolean).map((o) => o.generated).sort();
+    const stamps = [fc, rt, ww, vx].filter(Boolean).map((o) => o.generated).sort();
     $("strip-updated").textContent = stamps.length ? "Updated " + fmtDate(stamps[stamps.length - 1], { year: "numeric" }) : "";
-    buttons($("fc-target"), (b) => { fcKey = b.dataset.target; renderForecasts(); });
-    renderForecasts();
-    setupFcPick();
-    setupFlu();
-    setupRt();
-    setupWastewater();
-    if (ADV === "flu") setupH5();
+    if (resp) {
+      buttons($("fc-target"), (b) => { fcKey = b.dataset.target; renderForecasts(); });
+      renderForecasts();
+      setupFcPick();
+      setupRt();
+      setupWastewater();
+    }
+    if (ADV === "flu") { setupFlu(); setupH5(); }
     setupVaccines();
     await openFromUrl();
     ready = true;
