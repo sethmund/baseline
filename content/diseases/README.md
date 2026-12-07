@@ -12,6 +12,7 @@ The top lines, up to the first blank line, are settings:
 - `news_words:` extra words matched at the start of a word in headlines, comma-separated
 - `map:` an https link to a map page, embedded on the disease page with a link to open it full size
 - `map_hint:` one line shown above the map, such as how to use it
+- `map_source:` where the map's data comes from, shown under it; `[label](https://...)` makes a link
 
 After that, each `## Heading` is a section. Plain lines are paragraphs, `- ` lines are bullets, and `*text*`
 is italic.

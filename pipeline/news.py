@@ -466,7 +466,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if canon in st["urls"] or ov.get("hide"):
             continue
         domain = r.get("domain") or registered_domain(canon)
-        if registered_domain(domain) in paper_domains:   # journal articles and preprints go to Selected papers by hand
+        if registered_domain(domain) in paper_domains:   # journal articles and preprints aren't news
             continue
         if registered_domain(domain) in feed_only and r["feed"] not in direct_ids:   # topic pages found by search
             continue

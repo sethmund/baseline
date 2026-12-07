@@ -60,6 +60,17 @@ def inline(text: str) -> str:
     return re.sub(r"\*([^*]+)\*", r"<em>\1</em>", esc(text))
 
 
+def links(text: str) -> str:
+    """Escaped text with [label](https://...) turned into links that open in a new tab."""
+    out, last = [], 0
+    for m in re.finditer(r"\[([^\]]+)\]\((https://[^\s()<>\"']+)\)", text):
+        out.append(esc(text[last:m.start()]))
+        out.append(f'<a href="{esc(m.group(2))}" rel="noopener noreferrer" target="_blank">{esc(m.group(1))}</a>')
+        last = m.end()
+    out.append(esc(text[last:]))
+    return "".join(out)
+
+
 def load_reference(did: str) -> dict:
     f = REF_DIR / f"{did}.md"
     return parse_reference(f.read_text(encoding="utf-8")) if f.exists() else {"meta": {"news": []}, "sections": []}
@@ -87,10 +98,12 @@ def map_html(ref: dict, name: str) -> str:
         return ""
     meta_hint = ref["meta"].get("map_hint", "")
     hint = f'<p class="dz-hint">{esc(meta_hint)}</p>' if meta_hint else ""
+    source = ref["meta"].get("map_source", "")
+    source = f'<p class="dz-sources">Data: {links(source)}</p>' if source else ""
     return (f'<section class="dz-map"><h2>Map</h2>{hint}'
             f'<iframe src="{esc(u)}" title="{esc(name)} map" loading="lazy" referrerpolicy="no-referrer" '
             f'sandbox="allow-scripts allow-same-origin allow-popups"></iframe>'
-            f'<p class="dz-sources"><a href="{esc(u)}" rel="noopener noreferrer" target="_blank">Open full map</a></p></section>')
+            f'{source}<p class="dz-sources"><a href="{esc(u)}" rel="noopener noreferrer" target="_blank">Open full map</a></p></section>')
 
 
 def reference_html(ref: dict) -> str:
@@ -328,7 +341,19 @@ def description(name: str, r: dict | None, w: dict | None, cur: dict) -> str:
     return lead + " Weekly CDC counts, news, symptoms and case definition."
 
 
+RESPIRATORY = [("COVID-19", "COVID-19"), ("Influenza", "Influenza"), ("RSV", "RSV")]
+
+
 def index_body(entries: list) -> str:
-    rows = "".join(f'<li><a href="/disease/{esc(i)}/">{esc(n)}</a><span class="{c}">{esc(s)}</span></li>'
-                   for n, i, s, c in sorted(entries, key=lambda e: e[0].lower()))
-    return f'    <h1>Diseases</h1>\n    <ul class="dz-index">{rows}</ul>'
+    """Every disease with a page, in three groups: weekly baseline diseases with this week's status, rare and
+    seasonal diseases with this year's count, and the respiratory viruses, which live on the Advanced page."""
+    def rows(kind):
+        return "".join(f'<li><a href="/disease/{esc(i)}/">{esc(n)}</a><span class="{c}">{esc(s)}</span></li>'
+                       for n, i, s, c, k in sorted(entries, key=lambda e: e[0].lower()) if k == kind)
+    resp = "".join(f'<li><a href="/advanced.html?wastewater={esc(v)}#wastewater">{esc(n)}</a>'
+                   f'<span>Forecasts, Rt, wastewater</span></li>' for n, v in RESPIRATORY)
+    n = len(entries) + len(RESPIRATORY)
+    return (f'    <h1>Diseases</h1>\n    <p class="dz-lede">{n} diseases, from CDC data.</p>\n'
+            f'    <h2 class="dz-group">Weekly baseline</h2>\n    <ul class="dz-index">{rows("baseline")}</ul>\n'
+            f'    <h2 class="dz-group">Rare and seasonal</h2>\n    <ul class="dz-index">{rows("watch")}</ul>\n'
+            f'    <h2 class="dz-group">Respiratory</h2>\n    <ul class="dz-index">{resp}</ul>')

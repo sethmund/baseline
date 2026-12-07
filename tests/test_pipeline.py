@@ -257,66 +257,6 @@ def test_note_parsing():
     assert n["issue"] == 4 and n["paragraphs"] == ["First para.", "Second para."]
 
 
-PAPERS_MD = """# comment line
-https://doi.org/10.3201/EID3201.250001
-added: 2026-11-20
-why: First line of why
-that wraps.
-pathogen: Measles
-
-url: https://www.medrxiv.org/content/10.1101/2026.11.20.26312345v2.full
-added: 2026-11-28
-
-https://example.org/no-doi
-title: Hand-entered title
-journal: MMWR
-added: not a date
-
-http://insecure.example.org/paper
-title: Should be dropped
-"""
-
-CROSSREF = {
-    "10.3201/eid3201.250001": {"message": {"type": "journal-article", "title": ["Measles in <i>Somewhere</i>"],
-                               "container-title": ["Emerging Infectious Diseases"],
-                               "published-online": {"date-parts": [[2026, 11, 3]]},
-                               "author": [{"family": "Smith"}, {"family": "Jones"}]}},
-    "10.1101/2026.11.20.26312345": {"message": {"type": "posted-content", "title": ["A preprint"],
-                                    "institution": [{"name": "medRxiv"}], "posted": {"date-parts": [[2026, 11, 21]]},
-                                    "author": [{"family": "Lee"}]}},
-}
-
-
-def test_papers_md_with_doi_lookup_and_cache():
-    calls = []
-
-    def fetch(url):
-        calls.append(url)
-        doi = url.split("/works/", 1)[1]
-        return json.dumps(CROSSREF[doi]).encode()
-
-    entries = content.parse_papers_md(PAPERS_MD)
-    assert len(entries) == 4 and entries[0]["why"] == "First line of why that wraps."
-    cache = {}
-    papers = content.build_papers(entries, cache, fetch)
-    assert [p["title"] for p in papers] == ["A preprint", "Measles in Somewhere", "Hand-entered title"]
-    pre, eid, hand = papers
-    assert pre["preprint"] and pre["journal"] == "medRxiv" and pre["authors"] == "Lee"
-    assert eid["journal"] == "Emerging Infectious Diseases" and eid["published"] == "2026-11-03"
-    assert eid["authors"] == "Smith et al." and eid["pathogen"] == "Measles"
-    assert hand["journal"] == "MMWR" and hand["added"] == "" and hand["doi"] == ""
-    assert len(calls) == 2
-    content.build_papers(entries, cache, fetch)          # cached: no new lookups
-    assert len(calls) == 2
-
-
-def test_papers_lookup_failure_skips_untitled():
-    def fetch(url):
-        raise OSError("offline")
-    papers = content.build_papers(content.parse_papers_md("https://doi.org/10.1000/xyz\n"), {}, fetch)
-    assert papers == []
-
-
 def test_rank_spreads_outlets():
     items = [{"domain": d, "score": sc, "published_at": "2026-11-30"} for d, sc in
              [("cidrap.umn.edu", 8), ("cidrap.umn.edu", 7.9), ("cidrap.umn.edu", 7.8), ("wlky.com", 7.5)]]
@@ -422,7 +362,7 @@ def test_sample_site_build_is_locked_down(tmp_path, monkeypatch):
     csp = re.search(r'http-equiv="Content-Security-Policy" content="([^"]+)"', index).group(1)
     assert "default-src &#x27;none&#x27;" in csp and "unsafe-inline" not in csp
     # no inline scripts or inline styles anywhere in the templates
-    for page in ("index.html", "advanced.html", "reading.html", "methods.html", "404.html"):
+    for page in ("index.html", "advanced.html", "methods.html", "404.html"):
         html = (out / page).read_text()
         assert not re.search(r"<script(?![^>]*\bsrc=)[^>]*>", html), page
         assert "style=" not in html, page
@@ -556,17 +496,6 @@ def test_county_from_foreign_outlet_dropped(tmp_path):
     assert [i["domain"] for i in out] == ["wsaw.com"]
 
 
-def test_books_parse_and_sort(tmp_path):
-    from pipeline import build_site
-    f = tmp_path / "books.md"
-    f.write_text("# comment\nThe Ghost Map: A Subtitle — Steven Johnson\nAnd the Band Played On — Randy Shilts\nno dash here\n",
-                 encoding="utf-8")
-    assert build_site.parse_books(f.read_text()) == [("And the Band Played On", "Randy Shilts"),
-                                                      ("The Ghost Map: A Subtitle", "Steven Johnson")]
-    out = build_site.books_html(f)
-    assert out.count("<li") == 2 and '<span class="book-title">The Ghost Map</span>' in out
-
-
 def test_fresh_story_outranks_old_bigger_one():
     U = dt.timezone.utc
     now = dt.datetime(2026, 12, 3, 12, tzinfo=U)
@@ -675,3 +604,9 @@ def test_link_preview_is_the_first_sentence_of_the_note():
     assert out == "Measles deaths are up to 16."
     assert build_site.preview_text(["x" * 50 + " " + "y" * 400 + "."], limit=100).endswith("…")
     assert build_site.preview_text([]) == ""
+
+
+def test_map_source_links_escape_text():
+    from pipeline import disease_pages
+    out = disease_pages.links('US from [JHU](https://github.com/x/y) & <b>')
+    assert out == 'US from <a href="https://github.com/x/y" rel="noopener noreferrer" target="_blank">JHU</a> &amp; &lt;b&gt;'
