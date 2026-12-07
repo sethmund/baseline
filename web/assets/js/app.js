@@ -449,15 +449,15 @@
     const off = list.filter((w) => w.ytd && w.off_chart);
     const surging = list.filter((w) => w.ytd && !w.off_chart && (w.state_surges || []).length && inSeason(w));
     for (const w of off) cards.appendChild(tile(w, "big"));
-    // surges and pinned diseases share one column beside the lead tile
+    // state surges sit in a column beside the lead tile; the respiratory cards follow, then pinned diseases last
     const side = el("div", { class: "tile-stack" });
     for (const w of surging) for (const st of w.state_surges) side.appendChild(surgeTile(w, st));
-    for (const id of PINNED) { const t = pinnedTile(id); if (t) side.appendChild(t); }
     for (const old of cards.querySelectorAll(".tile-stack")) old.remove();
     if (side.children.length) cards.appendChild(side);
     const respRow = $("resp-cards");
     clear(respRow);
     for (const v of RESP) { const t = respTile(v); if (t) respRow.appendChild(t); }
+    for (const id of PINNED) { const t = pinnedTile(id); if (t) respRow.appendChild(t); }
     respRow.hidden = !respRow.children.length;
     cards.hidden = !(off.length || side.children.length);
 

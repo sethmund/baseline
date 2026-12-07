@@ -118,7 +118,7 @@
   }
   const shortDay = (iso) => new Date(iso + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
 
-  // weekly admissions as a line over the last 26 weeks
+  // weekly admissions as bars over the last 26 weeks
   function respChart(observed) {
     observed = observed.slice(-26);
     const peak = Math.max(1, ...observed.map((o) => o[1]));
@@ -126,7 +126,8 @@
     const h = 200, top = [1, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10].map((k) => k * mag).find((v) => v >= peak);
     const LEFT = 84, W = 636;   // wider left margin: the tick labels are large on a phone
     const n = observed.length;
-    const x = (i) => LEFT + (i / Math.max(n - 1, 1)) * W;
+    const bw = W / Math.max(n, 1);
+    const x = (i) => LEFT + i * bw;
     const y = (v) => 16 + h - (v / top) * h;
     const svg = node("svg", { class: "dz-chart", viewBox: `0 0 ${LEFT + W + 8} ${h + 50}`, role: "img",
       "aria-label": "Weekly hospital admissions, last 26 weeks" });
@@ -135,9 +136,12 @@
       svg.appendChild(node("text", { class: "dz-tick", x: LEFT - 8, y: (y(t) + 4).toFixed(1), "text-anchor": "end" },
         t >= 1000 ? Math.round(t / 10) / 100 + "k" : String(Math.round(t * 100) / 100)));
     }
-    if (n) svg.appendChild(node("path", { class: "dz-line up", d: observed.map((o, i) => (i ? "L" : "M") + x(i).toFixed(1) + "," + y(o[1]).toFixed(1)).join(" ") }));
-    [[0, "start"], [n - 1, "end"]].forEach(([i, anchor]) => {
-      if (n) svg.appendChild(node("text", { class: "dz-tick", x: x(i).toFixed(1), y: h + 40, "text-anchor": anchor }, shortDay(observed[i][0])));
+    observed.forEach((o, i) => {
+      if (o[1]) svg.appendChild(node("rect", { class: "dz-bar", x: (x(i) + 1).toFixed(1), y: y(o[1]).toFixed(1),
+        width: Math.max(bw - 2, 0.5).toFixed(1), height: (16 + h - y(o[1])).toFixed(1) }));
+    });
+    [[0, "start", x(0)], [n - 1, "end", x(n - 1) + bw]].forEach(([i, anchor, tx]) => {
+      if (n) svg.appendChild(node("text", { class: "dz-tick", x: tx.toFixed(1), y: h + 40, "text-anchor": anchor }, shortDay(observed[i][0])));
     });
     return svg;
   }
