@@ -19,9 +19,7 @@ Through respiratory droplets and smaller airborne particles, mostly at close ran
 Usually 2 to 5 days; up to 14 days.
 
 ## What's counted
-- Hospital admissions: new patients admitted with lab-confirmed COVID-19, reported weekly by hospitals to CDC's National Healthcare Safety Network (NHSN)
-- Forecasts: the CDC COVID-19 Forecast Hub ensemble, which combines many teams' forecasts
-- Wastewater: SARS-CoV-2 levels from CDC's National Wastewater Surveillance System (NWSS)
+New hospital admissions with lab-confirmed COVID-19, reported weekly by hospitals to CDC's National Healthcare Safety Network (NHSN).
 
 ## Prevention
 Updated COVID-19 vaccines, staying home when sick, better ventilation and masks in crowded indoor spaces. Antiviral treatment started early lowers the risk of severe disease for people at high risk.
