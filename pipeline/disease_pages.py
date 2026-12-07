@@ -9,8 +9,8 @@ import math
 import re
 from pathlib import Path
 
-from .common import AREA_NAMES, CONTENT, load_json
-from .resp import FIPS_POSTAL
+from .common import CONTENT, load_json
+from .resp import FIPS_POSTAL, STATE_NAMES
 
 REF_DIR = CONTENT / "diseases"
 esc = html.escape
@@ -306,7 +306,24 @@ def baseline_body(d: dict, summary: dict, areas: dict, ref: dict, news: list) ->
     {reference_html(ref)}"""
 
 
-def watch_body(w: dict, summary: dict, ref: dict, news: list) -> str:
+def h5_html(h5: dict) -> str:
+    """Novel flu A page: H5 in wastewater over the past six weeks, from data/h5.json."""
+    n = (h5 or {}).get("national")
+    if not n or not n.get("sites_recent"):
+        return ""
+    found = [s for s in h5.get("states", []) if s.get("detected_recent")]
+    where = " · ".join(f'<a href="/advanced.html?h5={esc(s["area"])}#h5">{esc(s["name"])}</a> {s["detected_recent"]}'
+                       for s in sorted(found, key=lambda s: -s["detected_recent"]))
+    lead = (f'H5 was found at {n["detected_recent"]} of {n["sites_recent"]} sites tested in the past six weeks.'
+            if n["detected_recent"] else f'No H5 was found at any of the {n["sites_recent"]} sites tested in the past six weeks.')
+    return (f'<section class="dz-where"><h2>A(H5) in wastewater</h2><p>{lead} '
+            f'<a href="/advanced.html#h5">Weekly results by state</a>.</p>'
+            f'{f"<p>Sites with H5: {where}</p>" if where else ""}'
+            '<p class="dz-note">CDC NWSS. Wastewater can\'t tell people from animals: H5 can come from birds, or from milk '
+            'from infected cows.</p></section>')
+
+
+def watch_body(w: dict, summary: dict, ref: dict, news: list, extra: str = "") -> str:
     cur = summary["current"]
     states = " · ".join(f'<a href="?area={esc(s["id"])}">{esc(s["name"])}</a> {s["ytd"]:,}' for s in w.get("states", []))
     options = "".join(f'<option value="{esc(a["id"])}">{esc(a["name"])}</option>' for a in summary["areas"])
@@ -325,6 +342,7 @@ def watch_body(w: dict, summary: dict, ref: dict, news: list) -> str:
       <div class="dz-stats">{stat(f"{cur['year']} so far", fmt(w.get("ytd")), sid="dz-ytd")}{stat(f"By this week of {cur['year'] - 1}", fmt(w.get("prev_ytd")), sid="dz-prev")}{stat("Last 4 weeks", "–" if w.get("late_weekly") else fmt(w.get("last4")), sid="dz-last4")}</div>
       {lag}
     </div>
+    {extra}
     {f'<section class="dz-where"><h2>By state</h2><p>{states}{f" · +{more} more" if more > 0 else ""}</p></section>' if states else ""}
     {map_html(ref, w["name"])}
     {news_html(news_for(ref["meta"], w["name"], news))}
@@ -375,9 +393,9 @@ def resp_label(info: dict) -> str:
 
 
 def resp_body(v: dict, info: dict, ref: dict, news: list) -> str:
-    states = sorted(FIPS_POSTAL.values(), key=lambda c: AREA_NAMES.get(c, c))
+    states = sorted(FIPS_POSTAL.values(), key=lambda c: STATE_NAMES.get(c, c))
     options = '<option value="US">United States</option>' + "".join(
-        f'<option value="{esc(c)}">{esc(AREA_NAMES.get(c, c))}</option>' for c in states)
+        f'<option value="{esc(c)}">{esc(STATE_NAMES.get(c, c))}</option>' for c in states)
     f = info["forecast"] or {}
     fc_v = f"{round(f['q50']):,}" if f else "–"
     fc_k = f"Forecast, week ending {fmt_day(f['date'])}" if f else "Forecast"

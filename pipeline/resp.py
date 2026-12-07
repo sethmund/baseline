@@ -21,6 +21,8 @@ from pathlib import Path
 from .common import AREA_BY_KEY, AREA_NAMES, AREAS, PROCESSED, http_get, normalize_area, now_utc, write_if_changed
 
 log = logging.getLogger(__name__)
+# state names as the maps know them: NNDSS splits New York into NYC and the rest, but these sources report the state
+STATE_NAMES = dict(AREA_NAMES, NY="New York")
 
 HUBS = [
     {"id": "flu", "name": "Influenza", "repo": "cdcepi/FluSight-forecast-hub", "ensemble": "FluSight-ensemble",
@@ -245,7 +247,7 @@ def rt() -> dict:
         if target > as_date(latest):
             continue
         if key not in best or target > best[key]["date"]:
-            best[key] = {"disease": disease, "area": code, "name": AREA_NAMES.get(code, code), "date": target,
+            best[key] = {"disease": disease, "area": code, "name": STATE_NAMES.get(code, code), "date": target,
                          "median": round(med, 3), "lower": round(lo, 3), "upper": round(hi, 3),
                          "p_growing": round(float(r.get("p_growing") or 0), 3), "category": r.get("category", "")}
     diseases = sorted({d for d, _ in best})
@@ -331,7 +333,8 @@ def wastewater() -> dict:
             v = vals.get((p, "US", w))
             national.append(round(statistics.median(v), 2) if v else None)
         states = []
-        for code, _, name in AREAS[1:]:
+        for code, _, _ in AREAS[1:]:
+            name = STATE_NAMES[code]
             series = [vals.get((p, code, w)) for w in weeks]
             last = series[-1]
             if not last:
@@ -358,6 +361,81 @@ def validate_wastewater(obj: dict) -> None:
         check(bool(p["states"]), f"{p['id']}: no states")
         for s in p["states"]:
             check(0 <= s["wval"] < 1e4, "implausible WVAL")
+
+
+# --- avian influenza A(H5) in wastewater --------------------------------------------
+# CDC NWSS "Wastewater Data for Avian Influenza A (H5)": one row per sample, with whether H5 was detected.
+# Counted here by week (ending Saturday, from the collection date): how many sites were tested and how many had
+# a detection, nationally and by state.
+
+H5_DATASET = "mtpu-urpp"
+H5_WEEKS = 26
+H5_RECENT = 6   # the "past six weeks" window CDC's own H5 page uses
+
+
+def week_ending(day: str) -> str:
+    d = dt.date.fromisoformat(day[:10])
+    return (d + dt.timedelta(days=(5 - d.weekday()) % 7)).isoformat()
+
+
+def summarize_h5(rows: list[dict], weeks: list[str]) -> dict:
+    """Rows of {site, state_territory, sample_collect_date, pcr_target_detect} -> tested and detected site counts
+    by week, nationally and per state, plus each state's last detection."""
+    idx = {w: i for i, w in enumerate(weeks)}
+    tested: dict = defaultdict(lambda: [set() for _ in weeks])
+    found: dict = defaultdict(lambda: [set() for _ in weeks])
+    last: dict = {}
+    for r in rows:
+        day = r.get("sample_collect_date")
+        if not day:
+            continue
+        i = idx.get(week_ending(day))
+        code = AREA_BY_KEY.get(normalize_area(r.get("state_territory", ""))) or (r.get("state_territory") or "").upper()
+        if i is None or code not in AREA_NAMES:
+            continue
+        site = r.get("site")
+        hit = str(r.get("pcr_target_detect", "")).lower() == "yes"
+        for key in ("US", code):
+            tested[key][i].add(site)
+            if hit:
+                found[key][i].add(site)
+                last[key] = max(last.get(key, ""), day[:10])
+    recent = range(max(0, len(weeks) - H5_RECENT), len(weeks))
+
+    def entry(key):
+        sites_tested = set().union(*(tested[key][i] for i in recent))
+        sites_found = set().union(*(found[key][i] for i in recent))
+        return {"tested": [len(x) for x in tested[key]], "detected": [len(x) for x in found[key]],
+                "sites_recent": len(sites_tested), "detected_recent": len(sites_found), "last_detection": last.get(key)}
+
+    states = [dict(area=code, name=STATE_NAMES[code], **entry(code)) for code, _, _ in AREAS[1:]
+              if code in tested and any(tested[code][i] for i in recent)]
+    return {"weeks": weeks, "national": entry("US"), "states": states}
+
+
+def h5() -> dict:
+    latest = soql(H5_DATASET, {"$select": "max(sample_collect_date) as d"})[0]["d"][:10]
+    end = week_ending(latest)
+    weeks = [(dt.date.fromisoformat(end) - dt.timedelta(weeks=k)).isoformat() for k in range(H5_WEEKS - 1, -1, -1)]
+    start = (dt.date.fromisoformat(weeks[0]) - dt.timedelta(days=6)).isoformat()
+    rows, offset = [], 0
+    while True:
+        page = soql(H5_DATASET, {"$select": "site,state_territory,sample_collect_date,pcr_target_detect",
+                                 "$where": f"sample_collect_date >= '{start}'", "$limit": "50000",
+                                 "$offset": str(offset), "$order": "sample_collect_date,site"})
+        rows.extend(page)
+        if len(page) < 50000:
+            break
+        offset += 50000
+    return {"generated": now_utc().isoformat(), "source": H5_DATASET, "latest_week": end, **summarize_h5(rows, weeks)}
+
+
+def validate_h5(obj: dict) -> None:
+    check(obj["weeks"] == sorted(obj["weeks"]) and len(obj["weeks"]) == H5_WEEKS, "bad weeks")
+    for e in [obj["national"], *obj["states"]]:
+        check(len(e["tested"]) == len(e["detected"]) == H5_WEEKS, "series length mismatch")
+        check(all(d <= t for d, t in zip(e["detected"], e["tested"])), "more detections than sites")
+    check(obj["national"]["sites_recent"] > 0, "no H5 testing in the past six weeks")
 
 
 # --- runner -------------------------------------------------------------------------
@@ -397,4 +475,5 @@ def run(out_dir: Path = PROCESSED) -> dict:
         ("forecasts", lambda: forecasts_and_states(out_dir), validate_forecasts),
         ("rt", rt, validate_rt),
         ("wastewater", wastewater, validate_wastewater),
+        ("h5", h5, validate_h5),
     )}
