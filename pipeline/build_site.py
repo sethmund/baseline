@@ -111,7 +111,7 @@ def footer(cfg: dict) -> str:
     links, email = pub["links"], pub["email"]
     esc = html.escape
     ext = lambda url, text: f'<a href="{esc(url)}" rel="noopener noreferrer" target="_blank">{esc(text)}</a>'
-    nav = ['<a href="/about.html">About</a>', '<a href="/disease/">Diseases</a>', '<a href="/archive.html">Archive</a>', '<a href="/methods.html">Methods</a>', '<a href="/privacy.html">Privacy</a>']
+    nav = ['<a href="/about.html">About</a>', '<a href="/disease/">Index</a>', '<a href="/archive.html">Archive</a>', '<a href="/methods.html">Methods</a>', '<a href="/privacy.html">Privacy</a>']
     if email:
         nav.append(f'<a href="mailto:{esc(email)}">Email</a>')
     names = {"bluesky": "Bluesky", "github": "GitHub"}
@@ -307,9 +307,37 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
         (folder / "index.html").write_text(render(template, page), encoding="utf-8")
         pages.append(rel)
         entries.append((name, did, label, cls, "baseline" if d else "watch"))
+    # COVID-19, flu and RSV, from the respiratory data
+    resp_data = [load_json(data_dir / f) if (data_dir / f).exists() else {} for f in ("forecasts.json", "wastewater.json", "rt.json")]
+    for v in disease_pages.RESP_PAGES:
+        info = disease_pages.resp_summary(v, *resp_data)
+        if not info:
+            continue
+        did = v["id"]
+        ref = disease_pages.load_reference(did)
+        body = disease_pages.resp_body(v, info, ref, news)
+        line = f"{round(info['last']):,} hospital admissions, week ending {disease_pages.fmt_day(info['last_date'])}"
+        if info["change"] is not None:
+            line += f" · {disease_pages.resp_label(info).lower()}"
+        card = og_image.disease_card_html(cfg["title"], cfg["base_url"], v["name"], line, "", weekly=info["weekly"])
+        folder = out / "disease" / did
+        folder.mkdir(parents=True, exist_ok=True)
+        og_rel = "assets/img/og-default.png"
+        png = og_image.screenshot(card, out / "og" / f"{did}.png", 1200, 630)
+        if png:
+            digest = hashlib.sha256(png.read_bytes()).hexdigest()[:8]
+            og_rel = f"og/{did}-{info['last_date']}-{digest}.png"
+            png.rename(out / og_rel)
+        rel = f"disease/{did}/"
+        desc = f"{v['name']} in the US: {line}. Forecast, wastewater, Rt, symptoms and how it spreads."
+        page = dict(values, PAGE_TITLE=html.escape(v["name"]), PAGE_URL=rel, PAGE_DESC=html.escape(desc),
+                    OG_IMAGE=html.escape(f"{base}/{og_rel}"), PAGE_BODY=body)
+        (folder / "index.html").write_text(render(template, page), encoding="utf-8")
+        pages.append(rel)
+        entries.append((v["name"], did, disease_pages.resp_label(info), "st-above" if (info["change"] or 0) > 10 else "", "resp"))
     # newest matched headlines per disease, for the In focus cards on the home page
     (out / "data" / "disease_news.json").write_text(json.dumps(latest, separators=(",", ":")), encoding="utf-8")
-    page = dict(values, PAGE_TITLE="Diseases", PAGE_URL="disease/",
+    page = dict(values, PAGE_TITLE="Disease index", PAGE_URL="disease/",
                 PAGE_DESC=html.escape(f"Every disease {cfg['title']} tracks, with this week's US numbers, news and reference notes."),
                 PAGE_BODY=disease_pages.index_body(entries))
     (out / "disease" / "index.html").write_text(render(template, page), encoding="utf-8")

@@ -78,7 +78,6 @@
   // ---- state ------------------------------------------------------------------
   let summary = null;
   let areaCache = {};
-  let diseaseNews = {};   // id -> recent matching headlines, written by the build (data/disease_news.json)
 
   function areaFromUrl(areas) {
     const code = new URLSearchParams(window.location.search).get("area");
@@ -286,19 +285,6 @@
     return axis;
   }
 
-  // ---- In focus card parts ---------------------------------------------------
-  // The newest US headline matched to a disease, from the given state when there is one. Its link sits above the
-  // card's stretched link so it stays clickable. Cards here are about US numbers, so stories from abroad are skipped.
-  function latestNews(id, place) {
-    const items = (diseaseNews[id] || []).filter((x) => x.us);
-    const it = (place && items.find((x) => x.location === place)) || items[0];
-    if (!it) return null;
-    return el("div", { class: "tile-news" },
-      el("span", { class: "tile-news-k", text: "Latest" }),
-      external(it.url, { class: "tile-news-a", text: it.title }),
-      el("span", { class: "tile-news-src", text: [it.outlet, fmtDate(it.date)].filter(Boolean).join(" · ") }));
-  }
-
   // Labeled bars: [{name, value, note, hot, href}], scaled to the largest value. SVG widths, since the page's CSP
   // allows no inline styles.
   function barRows(rows) {
@@ -358,51 +344,46 @@
         ? el("div", { class: "tile-sub" }, el("span", { class: "tile-news-k", text: "Above baseline" }),
             barRows(states.slice(0, 4).map((x) => ({ name: x.name, value: x.r.current, note: ratioText(x.r.ratio), hot: true, href: diseaseHref(id, x.id) }))))
         : el("span", { class: "tile-where", text: "No single state stands out" }),
-      latestNews(d.id),
       more());
   }
 
-  // COVID-19, from the respiratory data rather than NNDSS: NHSN hospital admissions, the national wastewater
-  // level, CDC's Rt and the states with the highest wastewater levels. Shown while COVID is active: wastewater
-  // at Moderate or above, or admissions up more than 10% over 3 weeks.
-  let resp = {}, covidNews = null;
+  // Respiratory viruses, from the forecast hubs, wastewater and Rt rather than NNDSS. One compact card each,
+  // shown while that virus is active: national wastewater at Moderate or above, or hospital admissions up
+  // more than 10% over 3 weeks.
+  let resp = {};
   const shortDate = (iso) => fmtDate(iso).replace(/, \d{4}$/, "");
-  function covidTile() {
-    const hub = ((resp.fc && resp.fc.hubs) || []).find((h) => h.id === "covid");
+  const RESP = [
+    { hub: "covid", name: "COVID-19", ww: "SARS-CoV-2", rt: "COVID-19", href: "/disease/covid/" },
+    { hub: "flu", name: "Influenza", ww: "Influenza A virus", rt: "Influenza", href: "/disease/flu/" },
+    { hub: "rsv", name: "RSV", ww: "RSV", rt: "RSV", href: "/disease/rsv/" },
+  ];
+  function respTile(v) {
+    const hub = ((resp.fc && resp.fc.hubs) || []).find((h) => h.id === v.hub);
     const obs = hub && hub.targets.hosp && hub.targets.hosp.observed;
     if (!obs || obs.length < 4) return null;
     const [lastDate, last] = obs[obs.length - 1], before = obs[obs.length - 4][1];
     const chg = before ? Math.round(100 * (last - before) / before) : null;
-    const wwP = ((resp.ww && resp.ww.pathogens) || []).find((p) => p.id === "SARS-CoV-2");
+    const wwP = ((resp.ww && resp.ww.pathogens) || []).find((p) => p.id === v.ww);
     const level = wwP && wwP.national_level;
-    const active = ["Moderate", "High", "Very High"].includes(level) || (chg !== null && chg > 10);
-    if (!active) return null;
-    const est = ((resp.rt && resp.rt.estimates) || []).filter((e) => e.disease === "COVID-19");
+    if (!(["Moderate", "High", "Very High"].includes(level) || (chg !== null && chg > 10))) return null;
+    const est = ((resp.rt && resp.rt.estimates) || []).filter((e) => e.disease === v.rt);
     const usRt = est.find((e) => e.area === "US");
     const states = est.filter((e) => e.area !== "US");
     const growing = states.filter((e) => /growing/i.test(e.category)).length;
     const fc = hub.targets.hosp.ensemble || [];
     const end = fc.length ? fc[fc.length - 1] : null;
-    const top = wwP ? wwP.states.slice().sort((a, b) => b.wval - a.wval).slice(0, 4) : [];
     const facts = [level ? "Wastewater " + level.toLowerCase() : null,
       usRt ? "Rt " + usRt.median.toFixed(2) : null,
       states.length ? "growing in " + growing + " of " + states.length + " states" : null].filter(Boolean).join(" · ");
     return el("article", { class: "tile tile-off tile-surge",
-        "aria-label": "COVID-19: " + fmtNum(last) + " hospital admissions in the week ending " + fmtDate(lastDate) },
-      el("a", { class: "tile-name", href: "advanced.html#forecasts", text: "COVID-19" }),
+        "aria-label": v.name + ": " + fmtNum(last) + " hospital admissions in the week ending " + fmtDate(lastDate) },
+      el("a", { class: "tile-name", href: v.href, text: v.name }),
       el("span", { class: "tile-num", text: fmtNum(last) }),
       chg !== null ? el("span", { class: "tile-ratio" + (chg > 0 ? "" : " calm"), text: (chg >= 0 ? "up " : "down ") + Math.abs(chg) + "% in 3 weeks" }) : null,
       el("span", { class: "tile-vs", text: "hospital admissions, week ending " + shortDate(lastDate) +
         (end && end.q50 ? " · forecast " + fmtNum(Math.round(end.q50)) + " by " + shortDate(end.date) : "") }),
       weeklyBars(obs.slice(-26).map((o) => o[1]), cssVar("--hot", "#f2804f"), 36),
       facts ? el("span", { class: "tile-where", text: facts }) : null,
-      top.length ? el("div", { class: "tile-sub" }, el("span", { class: "tile-news-k", text: "Highest wastewater levels" }),
-        barRows(top.map((x) => ({ name: x.name, value: Math.round(x.wval * 10) / 10, note: x.level, hot: /high/i.test(x.level),
-          href: "advanced.html?wastewater=COVID-19&state=" + encodeURIComponent(x.area) + "#wastewater" })))) : null,
-      covidNews ? el("div", { class: "tile-news" },
-        el("span", { class: "tile-news-k", text: "Latest" }),
-        external(covidNews.url, { class: "tile-news-a", text: covidNews.title }),
-        el("span", { class: "tile-news-src", text: [covidNews.outlet || covidNews.domain, fmtDate(covidNews.published_at)].filter(Boolean).join(" · ") })) : null,
       more());
   }
 
@@ -417,7 +398,7 @@
 
   // Watchlist diseases. The In focus cards get diseases running far above last year nationally and states
   // running far above their own last year. The Watchlist table under the baseline panels holds the other
-  // high-consequence and seasonal diseases, high-consequence first; the rest are on the Diseases page.
+  // high-consequence and seasonal diseases, high-consequence first; the rest are on the disease index.
   function renderWatch() {
     const body = $("wl-body"), zero = $("watch-zero"), cards = $("offchart-cards");
     clear(body);
@@ -440,7 +421,6 @@
         weekly ? weeklyBars(w.weekly, big ? cssVar("--hot", "#f2804f") : cssVar("--on-dark-2", "#c9c7be"), big ? 64 : 36) : null,
         weekly && big ? weekAxis(w.weekly.length) : null,
         big ? leadStates(w) : where ? el("span", { class: "tile-where", text: where + (more > 0 ? " · +" + more + " more" : "") }) : null,
-        big ? latestNews(w.id) : null,
         big ? el("span", { class: "tile-more", text: "Details →" }) : null);
     };
     // The lead card's states: this year's top states, with how far each is above its own last year.
@@ -464,7 +444,6 @@
                { name: String(prevYear), value: st.prev_ytd }]),
       el("span", { class: "tile-where", text: "US total " + fmtNum(w.ytd) + " · " + since(w.prev_ytd) }),
       w.late_weekly ? el("span", { class: "tile-where", text: "Reported weeks late; recent weeks will fill in" }) : null,
-      latestNews(w.id, st.name),
       more());
 
     const off = list.filter((w) => w.ytd && w.off_chart);
@@ -472,15 +451,17 @@
     for (const w of off) cards.appendChild(tile(w, "big"));
     // surges and pinned diseases share one column beside the lead tile
     const side = el("div", { class: "tile-stack" });
-    const covid = covidTile();
-    if (covid) side.appendChild(covid);
     for (const w of surging) for (const st of w.state_surges) side.appendChild(surgeTile(w, st));
     for (const id of PINNED) { const t = pinnedTile(id); if (t) side.appendChild(t); }
     for (const old of cards.querySelectorAll(".tile-stack")) old.remove();
     if (side.children.length) cards.appendChild(side);
+    const respRow = $("resp-cards");
+    clear(respRow);
+    for (const v of RESP) { const t = respTile(v); if (t) respRow.appendChild(t); }
+    respRow.hidden = !respRow.children.length;
     cards.hidden = !(off.length || side.children.length);
 
-    // the table keeps high-priority and seasonal diseases; every other one is on the Diseases page
+    // the table keeps high-priority and seasonal diseases; every other one is on the disease index
     const leads = new Set([...off, ...surging].map((w) => w.id));
     const kept = list.filter((w) => w.high_consequence || w.focus_months);
     const rows = kept.filter((w) => w.ytd && !leads.has(w.id))
@@ -491,7 +472,7 @@
     $("wl-year").textContent = summary.current.year;
     $("wl-prev").textContent = prevYear;
     $("watchlist").hidden = !(rows.length || none.length);
-    $("offchart").hidden = !(off.length || side.children.length);
+    $("offchart").hidden = !(off.length || side.children.length || respRow.children.length);
   }
 
   // One watchlist table row. Mosquito-borne counts arrive weeks late, so they get no recent-weeks figures.
@@ -582,13 +563,10 @@
 
   // ---- boot --------------------------------------------------------------------
   async function main() {
-    const [site, base, note, newsItems, dnews, usArea, fc, rt, ww] = await Promise.all(
-      ["site.json", "baseline.json", "note.json", "news.json", "disease_news.json", "areas/US.json",
+    const [site, base, note, newsItems, usArea, fc, rt, ww] = await Promise.all(
+      ["site.json", "baseline.json", "note.json", "news.json", "areas/US.json",
        "forecasts.json", "rt.json", "wastewater.json"].map(load));
     resp = { fc, rt, ww };
-    const covidItems = (newsItems || []).filter((x) => (x.pathogens || []).includes("COVID-19") && /^https:\/\//.test(x.url || ""));
-    covidNews = covidItems.find((x) => (x.score_reasons || []).includes("us")) || covidItems[0] || null;
-    diseaseNews = dnews || {};
     if (usArea) areaCache.US = usArea;
     renderSite(site);
     renderNote(note);

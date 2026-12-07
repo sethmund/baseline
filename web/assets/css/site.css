@@ -364,6 +364,7 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .offchart { margin-top: 48px; }
 .offchart > .kicker { font-size: 13px; margin: 0; }
 .offchart .cards { margin-top: 16px; }
+.offchart .resp-cards { margin-top: 32px; }
 
 /* long lists scroll inside their section */
 .scroll-list { max-height: min(70vh, 720px); overflow-y: auto; overscroll-behavior: contain; padding-right: 12px;
@@ -464,6 +465,9 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .dz-line.up { stroke: var(--above-fill); }
 .dz-line.down { stroke: var(--below); }
 .dz-bar { fill: var(--above-fill); }
+.dz-fc95 { fill: var(--above-fill); opacity: 0.16; }
+.dz-fc50 { fill: var(--above-fill); opacity: 0.34; }
+.dz-fc-med { fill: none; stroke: var(--above-fill); stroke-width: 3; stroke-dasharray: 8 6; }
 .dz-grid { stroke: var(--rule); stroke-width: 1; }
 .dz-tick { font-family: var(--mono); font-size: 12px; fill: var(--muted); }
 .dz-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--rule); margin-top: 10px; }
@@ -519,10 +523,6 @@ a.tile-row-n:hover { text-decoration: underline; }
 .tile-row-v { text-align: right; color: var(--on-dark); }
 .tile-row-note { color: var(--hot); white-space: nowrap; }
 .tile-season { width: 100%; height: 56px !important; display: block; margin-top: 8px; }
-.tile-news { display: flex; flex-direction: column; gap: 3px; margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--dark-rule); }
 .tile-news-k { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--on-dark-3); }
-.tile-news-a { position: relative; z-index: 1; color: var(--on-dark); font-family: var(--cond); font-weight: 700; font-size: 16px; line-height: 1.25; text-decoration: none; }
-.tile-news-a:hover { text-decoration: underline; }
-.tile-news-src { font-family: var(--mono); font-size: 11px; color: var(--on-dark-3); }
 .tile-more { font-family: var(--mono); font-size: 12px; color: var(--hot); margin-top: 8px; }
 @media (max-width: 640px) { .tile-row-more { display: none; } .tile-rows { grid-template-columns: minmax(0, 8em) minmax(40px, 1fr) auto auto; } }
