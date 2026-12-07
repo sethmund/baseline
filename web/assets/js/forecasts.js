@@ -1,4 +1,5 @@
-/* Endemicity · Forecasts page: forecast hub ensembles, state flu forecast, Rt, wastewater. Text from data is inserted as text only. */
+/* Endemicity · Advanced pages, one per disease (body data-adv): forecast hub ensembles, state flu forecast, Rt,
+   wastewater, H5, vaccination coverage. Text from data is inserted as text only. */
 "use strict";
 
 (function () {
@@ -11,6 +12,13 @@
   const NO_DATA = matchMedia("(prefers-color-scheme: dark)").matches ? "#2c2f36" : "#fbfaf7";
   const WW_NAMES = { "SARS-CoV-2": "COVID-19", "Influenza A virus": "Influenza A", "RSV": "RSV" };
   const LEVELS = ["Very Low", "Low", "Moderate", "High", "Very High"];
+  // which disease this page is for; the hub, Rt and wastewater names for it
+  const ADV = document.body.dataset.adv || "";
+  const ADV_KEYS = {
+    covid: { hub: "covid", rt: "COVID-19", ww: "SARS-CoV-2" },
+    flu: { hub: "flu", rt: "Influenza", ww: "Influenza A virus" },
+    rsv: { hub: "rsv", rt: "RSV", ww: "RSV" },
+  }[ADV] || null;
 
   function el(tag, attrs, ...kids) {
     const n = document.createElement(tag);
@@ -35,7 +43,7 @@
   const $ = (id) => document.getElementById(id);
   async function load(name) {
     try {
-      const r = await fetch("data/" + name, { cache: "no-cache" });
+      const r = await fetch("/data/" + name, { cache: "no-cache" });
       return r.ok ? await r.json() : null;
     } catch (e) { return null; }
   }
@@ -71,7 +79,7 @@
   // Each section keeps the query for its current view: ?fc=TX#forecasts, ?flu=TX#flu, ?rt=COVID-19&state=TX#rt,
   // ?wastewater=RSV&state=TX#wastewater. Picking a state or a
   // virus updates the address bar to that section's view, and each section's Share button shares its own.
-  const views = { forecasts: {}, flu: {}, rt: {}, wastewater: {}, h5: {} };
+  const views = { forecasts: {}, flu: {}, rt: {}, wastewater: {}, h5: {}, vaccines: {} };
   // Links use postal codes (TX). The flu file keys states by FIPS, so names are mapped through the Rt and
   // wastewater files, which use postal codes.
   const POSTAL = {};
@@ -174,7 +182,7 @@
     clear(grid);
     if (!fc) { grid.appendChild(el("p", { class: "empty", text: "No forecast data yet." })); return; }
     const stateName = fcArea === "US" ? "" : (Object.keys(POSTAL).find((n) => POSTAL[n] === fcArea) || fcArea);
-    for (const hub of fc.hubs) {
+    for (const hub of fc.hubs.filter((h) => !ADV_KEYS || h.id === ADV_KEYS.hub)) {
       let t = hub.targets[fcKey];
       if (!t) continue;
       if (fcArea !== "US") {
@@ -455,7 +463,7 @@
   async function loadCounties() {
     if (COUNTIES !== undefined) return COUNTIES;
     try {
-      const r = await fetch("assets/geo/counties-10m.json");
+      const r = await fetch("/assets/geo/counties-10m.json");
       COUNTIES = r.ok ? decodeTopo(await r.json()) : null;
     } catch (e) { COUNTIES = null; }
     return COUNTIES;
@@ -565,6 +573,10 @@
     $("rt-meta").textContent = "CDC CFA, " + fmtDate(rt.origin_date, { year: "numeric" }) + ". 95% intervals.";
     rt.diseases.forEach((d, i) => group.appendChild(el("button", { type: "button", "aria-pressed": String(i === 0), "data-d": d, text: d })));
     rtDisease = rt.diseases[0];
+    if (ADV_KEYS) {   // one disease per page: no switcher
+      rtDisease = rt.diseases.find((d) => d === ADV_KEYS.rt) || rtDisease;
+      group.hidden = true;
+    }
     buttons(group, (b) => {
       rtDisease = b.dataset.d;
       renderRt(rtDisease);
@@ -659,6 +671,10 @@
     $("ww-meta").textContent = "CDC NWSS, week ending " + fmtDate(ww.latest_week, { year: "numeric" }) + ".";
     wwVirus = ww.pathogens[0].id;
     ww.pathogens.forEach((p, i) => group.appendChild(el("button", { type: "button", "aria-pressed": String(i === 0), "data-v": p.id, text: WW_NAMES[p.id] || p.id })));
+    if (ADV_KEYS) {
+      wwVirus = (ww.pathogens.find((p) => p.id === ADV_KEYS.ww) || ww.pathogens[0]).id;
+      group.hidden = true;
+    }
     buttons(group, (b) => { wwVirus = b.dataset.v; wwDetail(wwSel); });
     wwDetail("US");
   }
@@ -739,10 +755,105 @@
     h5Detail("US");
   }
 
+  // ---- vaccination coverage ------------------------------------------------------------
+  // Adults' flu and COVID-19 vaccination this season (NIS), and kindergarten MMR (SchoolVaxView). Lower coverage
+  // gets the hotter color.
+  let vx = null, vxSel = "US";
+  const VX_COLORS = ["#9e2f08", "#e2551f", "#f2b48e", "#f7dcc9"];
+  const pct = (v) => (v === null || v === undefined ? "–" : (Math.round(v * 10) / 10) + "%");
+  const VX_NAMES = { covid: "COVID-19", flu: "flu" };
+
+  function vxData() { return vx && ADV && vx[ADV]; }
+  function vxValue(e) { return ADV === "measles" ? e.mmr : e.est; }
+  function vxCuts(d) {
+    if (ADV === "measles") return [90, 92.5, 95];
+    const v = d.states.map(vxValue).filter((x) => x !== null).sort((a, b) => a - b);
+    const q = (f) => Math.round(v[Math.floor(f * (v.length - 1))]);
+    return [q(0.25), q(0.5), q(0.75)];
+  }
+  function vxColor(v, cuts) {
+    if (v === null || v === undefined) return null;
+    return VX_COLORS[cuts.filter((c) => v >= c).length];
+  }
+
+  function vxDetail(area) {
+    const d = vxData();
+    const e = area === "US" ? d.national : d.states.find((x) => x.area === area);
+    if (!e) return vxDetail("US");
+    vxSel = area;
+    setView("vaccines", { vx: area === "US" ? "" : area });
+    const name = area === "US" ? "United States" : e.name;
+    const box = $("vx-detail");
+    clear(box);
+    const pick = el("select", { id: "vx-pick" });
+    pick.appendChild(el("option", { value: "US", text: "United States" }));
+    d.states.forEach((x) => pick.appendChild(el("option", { value: x.area, text: x.name })));
+    pick.value = area;
+    pick.addEventListener("change", () => vxDetail(pick.value));
+    box.appendChild(el("div", { class: "detail-head" }, el("h3", { text: name }), el("label", { class: "picker" }, "State ", pick)));
+    const kv = el("div", { class: "flu-kv" });
+    const rows = ADV === "measles"
+      ? [[pct(e.mmr), "kindergartners with 2 doses of MMR, " + d.year], [pct(e.mmr_prev), "in " + (d.prev_year || "the year before")],
+         [pct(e.exempt), "with any exemption, " + d.year], [pct(e.exempt_prev), "in " + (d.prev_year || "the year before")]]
+      : [[pct(e.est), "adults vaccinated this season" + (e.ci ? " (±" + (Math.round(e.ci * 10) / 10) + ")" : "")],
+         [pct(e.past), "at the same point last season"]];
+    rows.forEach(([b, t]) => kv.appendChild(el("div", {}, el("b", { text: b }), el("span", { text: t }))));
+    box.appendChild(kv);
+    vxMap();
+  }
+
+  function vxMap() {
+    const d = vxData(), cuts = vxCuts(d), by = {};
+    for (const x of d.states) by[x.name] = x;
+    drawMap($("vx-map"), (n) => by[n] && vxColor(vxValue(by[n]), cuts),
+      (n) => n + ": " + (by[n] ? pct(vxValue(by[n])) : "no estimate"), (n) => { if (by[n]) vxDetail(by[n].area); });
+    for (const path of $("vx-map").querySelectorAll(".st")) path.classList.toggle("sel", !!(by[path.dataset.n] && by[path.dataset.n].area === vxSel));
+    legend($("vx-legend"), [["Under " + cuts[0] + "%", VX_COLORS[0]], [cuts[0] + "–" + cuts[1] + "%", VX_COLORS[1]],
+      [cuts[1] + "–" + cuts[2] + "%", VX_COLORS[2]], [cuts[2] + "% or more", VX_COLORS[3]], ["No estimate", NO_DATA]]);
+  }
+
+  function setupVaccines() {
+    const d = vxData();
+    const noMap = () => ["vx-hint", "vx-mapwrap", "vx-legend"].forEach((id) => { $(id).hidden = true; });
+    if (ADV === "rsv") {
+      $("vx-lede").textContent = "CDC hasn't published state estimates of RSV vaccination for this season yet.";
+      return noMap();
+    }
+    if (!d || !d.national) {
+      $("vx-lede").textContent = "No vaccination data yet.";
+      return noMap();
+    }
+    const n = d.national;
+    if (ADV === "measles") {
+      $("vx-lede").textContent = pct(n.mmr) + " of US kindergartners had both MMR doses in the " + d.year + " school year, and " +
+        pct(n.exempt) + " had an exemption. Measles needs about 95% immunity to stop spreading.";
+      $("vx-meta").textContent = "CDC SchoolVaxView, reported by states each school year.";
+    } else {
+      $("vx-lede").textContent = pct(n.est) + " of US adults had this season's " + VX_NAMES[ADV] + " vaccine by " +
+        fmtDate(d.week) + ", against " + pct(n.past) + " at the same point last season.";
+      $("vx-meta").textContent = "CDC National Immunization Survey, adults 18 and older, self-reported, " + d.season.replace("-", "–") +
+        " season. State estimates have wide margins.";
+    }
+    vxDetail("US");
+  }
+
+  // advanced.html is now a stub: send old links to the disease page that holds the view they name
+  function legacyTarget() {
+    const q = new URLSearchParams(window.location.search), h = window.location.hash;
+    const pick = (v) => ({ "covid-19": "covid", "sars-cov-2": "covid", influenza: "flu", "influenza a": "flu",
+      "influenza a virus": "flu", rsv: "rsv" })[String(v || "").toLowerCase()];
+    if (q.get("flu") || q.get("h5") || h === "#flu" || h === "#h5") return "flu";
+    return pick(q.get("rt")) || pick(q.get("wastewater")) || "covid";
+  }
+
   async function main() {
-    [fc, rt, ww, flu, h5] = await Promise.all(["forecasts.json", "rt.json", "wastewater.json", "flu.json", "h5.json"].map(load));
+    if (!ADV) {
+      window.location.replace("/advanced/" + legacyTarget() + "/" + window.location.search + window.location.hash);
+      return;
+    }
+    [fc, rt, ww, flu, h5, vx] = await Promise.all(["forecasts.json", "rt.json", "wastewater.json", "flu.json", "h5.json", "vaccines.json"].map(load));
     try {
-      const r = await fetch("assets/geo/states.json");
+      const r = await fetch("/assets/geo/states.json");
       PATHS = r.ok ? await r.json() : null;
     } catch (e) { PATHS = null; }
     learnPostal();
@@ -754,7 +865,8 @@
     setupFlu();
     setupRt();
     setupWastewater();
-    setupH5();
+    if (ADV === "flu") setupH5();
+    setupVaccines();
     await openFromUrl();
     ready = true;
     document.querySelectorAll("button.share").forEach((b) => b.addEventListener("click", () => share(b)));
@@ -790,7 +902,12 @@
       const st = wwPathogen().states.find((x) => same(x.area, q.get("state")) || same(x.name, q.get("state")));
       wwDetail(st ? st.area : "US");
     }
-    if (h5 && h5.national && q.get("h5")) {
+    const vd = vxData();
+    if (vd && vd.national && q.get("vx")) {
+      const st = vd.states.find((x) => same(x.area, q.get("vx")) || same(x.name, q.get("vx")));
+      if (st) vxDetail(st.area);
+    }
+    if (ADV === "flu" && h5 && h5.national && q.get("h5")) {
       const st = h5.states.find((x) => same(x.area, q.get("h5")) || same(x.name, q.get("h5")));
       if (st) h5Detail(st.area);
     }

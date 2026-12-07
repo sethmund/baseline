@@ -312,12 +312,12 @@ def h5_html(h5: dict) -> str:
     if not n or not n.get("sites_recent"):
         return ""
     found = [s for s in h5.get("states", []) if s.get("detected_recent")]
-    where = " · ".join(f'<a href="/advanced.html?h5={esc(s["area"])}#h5">{esc(s["name"])}</a> {s["detected_recent"]}'
+    where = " · ".join(f'<a href="/advanced/flu/?h5={esc(s["area"])}#h5">{esc(s["name"])}</a> {s["detected_recent"]}'
                        for s in sorted(found, key=lambda s: -s["detected_recent"]))
     lead = (f'H5 was found at {n["detected_recent"]} of {n["sites_recent"]} sites tested in the past six weeks.'
             if n["detected_recent"] else f'No H5 was found at any of the {n["sites_recent"]} sites tested in the past six weeks.')
     return (f'<section class="dz-where"><h2>A(H5) in wastewater</h2><p>{lead} '
-            f'<a href="/advanced.html#h5">Weekly results by state</a>.</p>'
+            f'<a href="/advanced/flu/#h5">Weekly results by state</a>.</p>'
             f'{f"<p>Sites with H5: {where}</p>" if where else ""}'
             '<p class="dz-note">CDC NWSS. Wastewater can\'t tell people from animals: H5 can come from birds, or from milk '
             'from infected cows.</p></section>')
@@ -404,7 +404,7 @@ def resp_body(v: dict, info: dict, ref: dict, news: list) -> str:
       </div>
       <div id="dz-chart"><noscript><p class="empty">The chart needs JavaScript.</p></noscript></div>
       <div class="dz-stats">{stat("Latest week", f"{round(info['last']):,}", sid="dz-last")}{stat("3-week change", resp_label(info).replace(" in 3 weeks", ""), sid="dz-chg")}{stat(peak_k, peak, sid="dz-peak")}</div>
-      <p class="dz-note">New admissions with lab-confirmed {esc(v["name"] if v["id"] != "flu" else "influenza")}, reported weekly by hospitals to CDC's NHSN. Forecasts, Rt and wastewater are on <a href="/advanced.html">Advanced</a>.</p>
+      <p class="dz-note">New admissions with lab-confirmed {esc(v["name"] if v["id"] != "flu" else "influenza")}, reported weekly by hospitals to CDC's NHSN. Forecasts, Rt, wastewater and vaccination coverage are on <a href="/advanced/{esc(v["id"])}/">Advanced</a>.</p>
     </div>
     {news_html(news_for(ref["meta"], v["name"], news))}
     {reference_html(ref)}"""
