@@ -31,7 +31,7 @@ VX_COLORS = ["#6e1428", "#b42a45", "#eba9b8", "#f6dde3"]   # lower coverage, hot
 KEYS = {"covid": ("covid", "COVID-19", "SARS-CoV-2"), "flu": ("flu", "Influenza", "Influenza A virus"),
         "rsv": ("rsv", "RSV", "RSV")}
 SECTION_NAMES = {"forecasts": "Forecast", "flu": "State forecast", "rt": "Rt", "wastewater": "Wastewater",
-                 "h5": "A(H5) in wastewater", "vaccines": "Vaccination"}
+                 "h5": "A(H5) in wastewater", "wildbirds": "Wild birds", "vaccines": "Vaccination"}
 
 
 def day(iso: str) -> str:
@@ -64,7 +64,7 @@ def bars_svg(vals: list, w: int, h: int, forecast: list | None = None) -> str:
 
 
 def card_html(title: str, url: str, kicker: str, big: str, line: str, visual: str, legend: list | None = None,
-              wide: bool = False) -> str:
+              wide: bool = False, count: bool = False) -> str:
     """1200x630, dark like the disease cards: wordmark, the disease and section, the headline number and line on
     the left, the map (or chart) on the right; wide=True puts a chart across the bottom instead."""
     host = url.split("//", 1)[-1].rstrip("/")
@@ -83,7 +83,7 @@ body {{ padding: 44px 60px; position: relative; }}
 .txt {{ position: absolute; left: 60px; top: 130px; width: 400px; }}
 .txt.wide {{ width: 1080px; }}
 .kicker {{ font-family: Mono, monospace; font-size: 22px; text-transform: uppercase; color: {GREY}; }}
-.big {{ font-family: Mono, monospace; font-weight: 700; font-size: 92px; color: {COUNT}; line-height: 1.05; margin-top: 14px;
+.big {{ font-family: Mono, monospace; font-weight: 700; font-size: 92px; color: {COUNT if count else PAPER}; line-height: 1.05; margin-top: 14px;
         white-space: nowrap; }}
 .line {{ font-family: Mono, monospace; font-size: 25px; line-height: 1.35; margin-top: 14px; }}
 .keys {{ display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 22px; font-family: Mono, monospace; font-size: 18px; color: {GREY}; }}
@@ -94,6 +94,29 @@ body {{ padding: 44px 60px; position: relative; }}
 <div class="top"><span class="brand">{e(title)}</span><span class="url">{e(host)}</span></div>
 {body}
 </body></html>"""
+
+
+def wild_birds_card(wb: dict) -> dict | None:
+    """APHIS H5N1 detections in wild birds: the 30-day count and a year of weekly bars, in the count color."""
+    if not wb or not wb.get("weekly"):
+        return None
+    line = (f"H5N1 detections in wild birds in the {wb['recent_days']} days to {day(wb['latest'])}, "
+            f"in {wb['recent_states']} states · USDA APHIS")
+    return {"title": "H5N1 in wild birds", "desc": f"{wb['recent']:,} {line}.", "big": f"{wb['recent']:,}",
+            "line": line, "visual": bars_svg(wb["weekly"], 1080, 190), "wide": True, "count": True}
+
+
+def mmr_card(m: dict, paths: dict) -> dict | None:
+    """Kindergarten MMR coverage by state (CDC SchoolVaxView), for the measles page's coverage section."""
+    if not (m or {}).get("national") or not m.get("states"):
+        return None
+    cuts = [90, 92.5, 95]
+    fills = {x["name"]: VX_COLORS[sum(1 for c in cuts if x["mmr"] >= c)] for x in m["states"] if x.get("mmr") is not None}
+    line = f"of kindergartners had both MMR doses, {m['year']} school year · {pct(m['national']['exempt'])} exempt"
+    return {"title": "Kindergarten MMR coverage", "desc": f"{pct(m['national']['mmr'])} {line}.",
+            "big": pct(m["national"]["mmr"]), "line": line, "visual": map_svg(paths, fills, 690, 390),
+            "legend": [("under 90%", VX_COLORS[0]), ("90–92.5%", VX_COLORS[1]), ("92.5–95%", VX_COLORS[2]),
+                       ("95%+", VX_COLORS[3])]}
 
 
 def quartiles(vals: list) -> list:
@@ -124,7 +147,8 @@ def cards(data_dir: Path, paths: dict) -> dict:
             line = (f"hospital admissions forecast for the week ending {day(end['date'])} · {round(last):,} reported "
                     f"the week ending {day(last_d)}") if end else f"hospital admissions, week ending {day(last_d)}"
             out[(did, "forecasts")] = {"title": f"{name} forecast", "desc": f"{name}: {big} {line}.",
-                                       "big": big, "line": line, "visual": bars_svg(obs, 1080, 190, ens), "wide": True}
+                                       "big": big, "line": line, "visual": bars_svg(obs, 1080, 190, ens), "wide": True,
+                                       "count": True}
 
         est = [x for x in rt.get("estimates", []) if x["disease"] == name]
         us = next((x for x in est if x["area"] == "US"), None)
@@ -166,6 +190,9 @@ def cards(data_dir: Path, paths: dict) -> dict:
         out[("flu", "h5")] = {"title": "A(H5) in wastewater", "desc": f"H5 at {n['detected_recent']} of {n['sites_recent']} {line}.",
                               "big": f"{n['detected_recent']} of {n['sites_recent']}", "line": line,
                               "visual": map_svg(paths, fills, W, H), "legend": [("H5 detected", SIGNAL), ("tested, not detected", "#3a4744")]}
+    card = wild_birds_card(read("wild_birds.json"))
+    if card:
+        out[("flu", "wildbirds")] = card
     if ("flu", "forecasts") in out:
         out[("flu", "flu")] = dict(out[("flu", "forecasts")], title="Flu forecast by state")
 
@@ -175,7 +202,8 @@ def cards(data_dir: Path, paths: dict) -> dict:
 def render(card: dict, disease: str, section: str, title: str, url: str, out: Path, stem: str) -> str | None:
     """Screenshot one card; returns its path under the site, named by content so previews refresh."""
     kicker = f"{disease} · {SECTION_NAMES.get(section, '')}"
-    page = card_html(title, url, kicker, card["big"], card["line"], card["visual"], card.get("legend"), card.get("wide", False))
+    page = card_html(title, url, kicker, card["big"], card["line"], card["visual"], card.get("legend"), card.get("wide", False),
+                     card.get("count", False))
     png = og_image.screenshot(page, out / "og" / f"{stem}.png", 1200, 630)
     if not png:
         return None

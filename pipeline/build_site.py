@@ -220,7 +220,7 @@ ADVANCED = [
      "Sources: CDC RSV Forecast Hub; CDC CFA epidemic trends; CDC NWSS wastewater viral activity levels."),
 ]
 ADV_SECTIONS = {"covid": ["forecasts", "rt", "wastewater", "vaccines"],
-                "flu": ["forecasts", "flu", "rt", "wastewater", "h5", "vaccines"],
+                "flu": ["forecasts", "flu", "rt", "wastewater", "h5", "wildbirds", "vaccines"],
                 "rsv": ["forecasts", "rt", "wastewater", "vaccines"]}
 # Measles left Advanced: its map and MMR coverage are on the measles page. Old links go there.
 ADV_RETIRED = {"measles": ("/disease/measles/", {"measles": "", "vaccines": "#mmr"})}
@@ -333,6 +333,19 @@ def build_weeks(data_dir: Path, out: Path, values: dict[str, str]) -> list[str]:
     return slugs
 
 
+def mmr_share(m: dict, out: Path, values: dict, fallback_og: str) -> None:
+    """disease/measles/mmr/: the short page the coverage section's Share button hands out, with its own preview."""
+    card = share_cards.mmr_card(m, share_cards.state_paths())
+    if not card:
+        return
+    og = share_cards.render(card, "Measles", "vaccines", html.unescape(values["TITLE"]), values["BASE_URL"], out,
+                            "measles-mmr") or fallback_og
+    rel = "disease/measles/mmr/"
+    (out / rel).mkdir(parents=True, exist_ok=True)
+    (out / rel / "index.html").write_text(share_cards.stub_html(values, "/disease/measles/#mmr", card["title"],
+                                                                 card["desc"], og, rel), encoding="utf-8")
+
+
 def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict, base: str) -> list[str]:
     """disease/<id>/ for every baseline and watchlist disease, each with its own link-preview image, plus
     disease/index.html."""
@@ -397,6 +410,8 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
                     PAGE_DESC=html.escape(disease_pages.description(name, r, w, cur)),
                     OG_IMAGE=html.escape(f"{base}/{og_rel}"), PAGE_BODY=body)
         (folder / "index.html").write_text(render(template, page), encoding="utf-8")
+        if did == "measles" and (data_dir / "vaccines.json").exists():
+            mmr_share(load_json(data_dir / "vaccines.json").get("measles"), out, values, og_rel)
         pages.append(rel)
         entries.append((name, did, label, cls, "baseline" if d else "watch"))
     # COVID-19, flu and RSV, from the respiratory data

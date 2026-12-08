@@ -81,7 +81,7 @@
   // Each section keeps the query for its current view: ?fc=TX#forecasts, ?flu=TX#flu, ?rt=COVID-19&state=TX#rt,
   // ?wastewater=RSV&state=TX#wastewater. Picking a state or a
   // virus updates the address bar to that section's view, and each section's Share button shares its own.
-  const views = { forecasts: {}, flu: {}, rt: {}, wastewater: {}, h5: {}, vaccines: {} };
+  const views = { forecasts: {}, flu: {}, rt: {}, wastewater: {}, h5: {}, wildbirds: {}, vaccines: {} };
   // Links use postal codes (TX). The flu file keys states by FIPS, so names are mapped through the Rt and
   // wastewater files, which use postal codes.
   const POSTAL = {};
@@ -112,8 +112,9 @@
     if (ready) history.replaceState(null, "", viewUrl(section));
   }
   async function share(btn) {
-    const url = shareUrl(btn.dataset.share).toString();
-    const title = document.querySelector("#" + btn.dataset.share + " h2").textContent + " · Endemicity";
+    const url = btn.dataset.shareUrl ? new URL(btn.dataset.shareUrl, window.location.origin).toString()
+      : shareUrl(btn.dataset.share).toString();
+    const title = btn.dataset.shareTitle || document.querySelector("#" + btn.dataset.share + " h2").textContent + " · Endemicity";
     try {
       if (navigator.share) { await navigator.share({ title, url }); return; }
       await navigator.clipboard.writeText(url);
