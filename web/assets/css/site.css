@@ -7,58 +7,70 @@
 @font-face { font-family: "Libre Caslon Text"; font-weight: 600 700; font-display: swap; src: url("../fonts/LibreCaslonText-Bold.woff2") format("woff2"); }
 @font-face { font-family: "Libre Caslon Text"; font-style: italic; font-weight: 400; font-display: swap; src: url("../fonts/LibreCaslonText-Italic.woff2") format("woff2"); }
 
+/* Lichen. Each chart color has one job: yellow is a count, rose is above baseline, steel blue is below,
+   gray is within range. Teal is the brand: buttons, links, focus rings, never a chart. Rose and steel read
+   apart for every common kind of color blindness, and ▲/▼ always go with them. The -dk colors are for the
+   dark header and In focus block, which stay dark in both modes. */
 :root {
-  --ink: #0e0e0e;
-  --paper: #f1f0ea;
-  --rule: #cfcdc4;
-  --band: #dddad0;
-  --muted: #555;
-  --soft: #333;
-  --hot: #f2804f;
-  --above: #c2410c;
-  --above-fill: #e2551f;
-  --below: #1e4fb8;
-  --grey: #8c897f;
-  --median: #6e6b62;
-  --band2: #e6e4dc;      /* neutral fill: lowest map level, selected row */
-  --top: #0e0e0e;        /* header bar */
-  --focus-bg: #0e0e0e;   /* In focus block */
-  --on-dark: #f1f0ea;    /* text on the header and In focus */
-  --on-dark-2: #c9c7be;
-  --on-dark-3: #b5b3aa;
-  --dark-rule: #3a3a38;
-  --on-hot: #0e0e0e;     /* text on orange */
+  --ink: #12201c;
+  --paper: #ecf1ef;
+  --rule: #d0dad6;
+  --band: #dde6e2;
+  --muted: #566661;
+  --soft: #2e3b37;
+  --hot: #135a52;        /* brand teal */
+  --on-hot: #ffffff;
+  --hot-dk: #7fd3c4;     /* brand teal on dark surfaces */
+  --on-hot-dk: #0b1312;
+  --count: #8a6d0b;      /* counts: epi curves and case bars */
+  --count-dk: #f2c744;
+  --above: #b42a45;
+  --above-fill: #b42a45;
+  --above-dk: #f2788a;
+  --below: #3a6a96;
+  --below-dk: #86aed6;
+  --grey: #7e868c;
+  --within: #9aa0a6;     /* bars inside the expected range */
+  --median: #7e8c87;
+  --band2: #e4ebe8;      /* neutral fill: lowest map level, selected row */
+  --top: #0b1312;        /* header bar */
+  --focus-bg: #0b1312;   /* In focus block */
+  --on-dark: #e4eeeb;    /* text on the header and In focus */
+  --on-dark-2: #c3d2cd;
+  --on-dark-3: #94a6a0;
+  --dark-rule: #26342f;
+  --dark-band: #1c2a28;
   --mono: "Fragment Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --cond: "Familjen Grotesk", "Helvetica Neue", Arial, sans-serif;
   --serif: "Libre Caslon Text", Georgia, "Times New Roman", serif;
   color-scheme: light;
 }
 
-/* Dark mode follows the phone or computer setting. Orange stays "above", blue stays "below":
-   that pair reads apart for the common kinds of color blindness. In focus becomes slate blue
-   so it still stands apart from the page. */
+/* Dark mode follows the phone or computer setting. In focus and the Watchlist sit on a panel a shade
+   lighter than the page so they still stand apart. */
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
-    --ink: #e8e6df;
-    --paper: #121316;
-    --rule: #34363c;
-    --band: #2a2c32;
-    --band2: #23252a;
-    --muted: #a6a39b;
-    --soft: #c9c7be;
-    --hot: #f2804f;
-    --above: #ff8f5e;
-    --above-fill: #e8602b;
-    --below: #7ea6f2;
-    --grey: #8c897f;
-    --median: #9c998f;
-    --top: #08090b;
-    --focus-bg: #1b2534;
-    --on-dark: #eceae3;
-    --on-dark-2: #c3c8d1;
-    --on-dark-3: #a9b0bc;
-    --dark-rule: #36435a;
+    --ink: #e4eeeb;
+    --paper: #0b1312;
+    --rule: #26342f;
+    --band: #1c2a28;
+    --band2: #16221f;
+    --muted: #94a6a0;
+    --soft: #c3d2cd;
+    --hot: #7fd3c4;
+    --on-hot: #0b1312;
+    --count: #f2c744;
+    --above: #f2788a;
+    --above-fill: #f2788a;
+    --below: #86aed6;
+    --grey: #6b777c;
+    --within: #4c565b;
+    --median: #687b75;
+    --top: #070c0b;
+    --focus-bg: #16221f;
+    --dark-rule: #2a3a35;
+    --dark-band: #22312d;
   }
   .sample-banner { color: #0e0e0e; }
 }
@@ -68,8 +80,10 @@ html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--serif); font-size: 17px; line-height: 1.5; }
 a { color: var(--ink); text-decoration: none; }
-a:hover { color: var(--above); text-decoration: underline; }
+a:hover { color: var(--hot); text-decoration: underline; }
 a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid var(--hot); outline-offset: 2px; }
+.dark a:hover, .topbar a:hover { color: var(--hot-dk); }
+.dark :focus-visible, .topbar :focus-visible { outline-color: var(--hot-dk); }
 h1, h2, h3 { font-family: var(--cond); font-weight: 700; letter-spacing: -0.015em; margin: 0; }
 p { margin: 0; }
 .wrap { max-width: 1280px; margin: 0 auto; padding: 0 40px; }
@@ -88,9 +102,9 @@ p { margin: 0; }
 .tagline { font-style: italic; font-size: 16px; color: var(--on-dark-2); }
 .nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 22px; font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; }
 .nav a { color: var(--on-dark); padding: 13px 0; }
-.nav a:hover { color: var(--hot); }
-.nav .nav-cta { background: var(--hot); color: var(--on-hot); padding: 13px 14px; }
-.nav .nav-cta:hover { color: var(--on-hot); }
+.nav a:hover { color: var(--hot-dk); }
+.nav .nav-cta { background: var(--hot-dk); color: var(--on-hot-dk); padding: 13px 14px; }
+.nav .nav-cta:hover { color: var(--on-hot-dk); }
 
 /* strip + banners */
 .strip { display: flex; flex-wrap: wrap; gap: 6px 28px; border-bottom: 1px solid var(--ink); padding: 10px 0; font-family: var(--mono); font-size: 12px; color: var(--muted); text-transform: uppercase; }
@@ -115,7 +129,7 @@ body[data-adv] .fc-grid { grid-template-columns: minmax(0, 760px); }   /* one di
 section { margin-top: 64px; }
 .section-first { margin-top: 40px; }
 .kicker { font-family: var(--mono); font-size: 13px; letter-spacing: 0.08em; font-weight: 600; text-transform: uppercase; }
-.kicker.hot { color: var(--hot); }
+.kicker.hot { color: var(--hot-dk); }
 .section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; border-top: 3px solid var(--ink); padding-top: 16px; }
 .section-head h2 { font-size: 40px; line-height: 1; margin-top: 6px; }
 .dek { margin-top: 12px; max-width: 720px; }
@@ -191,10 +205,10 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .watch { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0 24px; margin-top: 12px; }
 .tile { display: flex; flex-direction: column; gap: 4px; padding: 12px 0 14px; border-top: 1px solid var(--dark-rule); }
 .tile-lead { grid-column: span 2; }
-.tile-ratio { font-family: var(--mono); font-size: 15px; font-weight: 600; color: var(--hot); }
+.tile-ratio { font-family: var(--mono); font-size: 15px; font-weight: 600; color: var(--above-dk); }
 .tile-name { font-family: var(--cond); font-size: 20px; font-weight: 700; }
 .tile-num { font-family: var(--mono); font-size: 30px; font-weight: 600; line-height: 1.1; }
-.tile-lead .tile-num { font-size: 44px; color: var(--hot); }
+.tile-lead .tile-num { font-size: 44px; color: var(--count-dk); }
 .tile-vs, .tile-where { font-family: var(--mono); font-size: 12px; color: var(--on-dark-3); }
 .tile svg { width: 100%; height: 36px; display: block; margin-top: 4px; }
 .tile-lead svg { height: 64px; }
@@ -212,7 +226,7 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .item-meta { display: flex; flex-wrap: wrap; gap: 8px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.05em; color: var(--muted); text-transform: uppercase; }
 .tag { padding: 2px 6px; font-weight: 600; }
 .tag-official { background: var(--ink); color: var(--paper); }
-.tag-news { background: #f7b79a; color: #0e0e0e; }
+.tag-news { background: #cfe3de; color: #12201c; }
 .tag-new { background: var(--hot); color: var(--on-hot); }
 .tag-global { background: transparent; color: var(--ink); border: 1px solid var(--muted); }
 .item-title { font-size: 20px; line-height: 1.3; font-weight: 600; }
@@ -246,9 +260,9 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 /* respiratory page */
 .fc-legend { margin: 14px 0 0; font-family: var(--mono); font-size: 12px; color: var(--soft); text-transform: uppercase; }
 .sw-obs { border-top: 2px solid var(--ink); }
-.sw-med { border-top: 2px dashed var(--above-fill); }
-.sw-50 { height: 12px; background: rgba(226, 85, 31, 0.32); }
-.sw-95 { height: 12px; background: rgba(226, 85, 31, 0.14); }
+.sw-med { border-top: 2px dashed var(--count); }
+.sw-50 { height: 12px; background: color-mix(in srgb, var(--count) 32%, transparent); }
+.sw-95 { height: 12px; background: color-mix(in srgb, var(--count) 14%, transparent); }
 .sw-model { border-top: 1px solid var(--grey); }
 .fc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 0 32px; margin-top: 12px; }
 .fc-card { border-top: 2px solid var(--ink); padding: 12px 0 18px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
@@ -284,10 +298,10 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .ww-level { font-family: var(--mono); font-size: 11px; font-weight: 600; padding: 2px 6px; text-transform: uppercase; }
 .table-wrap { overflow-x: auto; margin-top: 18px; }
 .lv0 { background: var(--band2); }
-.lv1 { background: #f7dcc9; }
-.lv2 { background: #f2b48e; }
-.lv3 { background: #e2551f; color: #fff; }
-.lv4 { background: #9e2f08; color: #fff; }
+.lv1 { background: #f6dde3; }
+.lv2 { background: #eba9b8; }
+.lv3 { background: #b42a45; color: #fff; }
+.lv4 { background: #6e1428; color: #fff; }
 .lv-none { color: var(--muted); }
 @media (max-width: 640px) {
   .rt-head, .rt-row { grid-template-columns: 110px 1fr 44px; gap: 0 10px; }
@@ -295,7 +309,7 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 }
 
 /* in focus: state surges and high-consequence */
-.tile-surge .tile-num { font-size: 36px; color: var(--hot); }
+.tile-surge .tile-num { font-size: 36px; color: var(--count-dk); }
 .tile-stack { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
 .tile-ratio.calm { color: var(--on-dark-2); }
 .bar-axis { position: relative; height: 16px; margin-top: 2px; font-family: var(--mono); font-size: 11px; color: var(--on-dark-3); }
@@ -309,7 +323,7 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .wl td, .wl tbody th { padding: 9px 14px 9px 0; border-bottom: 1px solid var(--dark-rule); vertical-align: middle; text-align: left; font-weight: 400; }
 .wl .num { text-align: right; white-space: nowrap; }
 .wl-name { font-family: var(--cond); font-size: 18px; font-weight: 700 !important; line-height: 1.15; }
-.wl-mark { display: inline-block; width: 8px; height: 8px; margin: 0 8px 2px 0; background: var(--hot); vertical-align: middle; }
+.wl-mark { display: inline-block; width: 8px; height: 8px; margin: 0 8px 2px 0; background: var(--count-dk); vertical-align: middle; }
 .wl-ytd { font-size: 18px; font-weight: 600; color: var(--on-dark); }
 .wl-prev, .wl-4w { color: var(--on-dark-2); }
 .wl-spark { width: 150px; }
@@ -477,7 +491,7 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .dz-line { fill: none; stroke: var(--ink); stroke-width: 3; stroke-linejoin: round; }
 .dz-line.up { stroke: var(--above-fill); }
 .dz-line.down { stroke: var(--below); }
-.dz-bar { fill: var(--above-fill); }
+.dz-bar { fill: var(--count); }
 .dz-grid { stroke: var(--rule); stroke-width: 1; }
 .dz-tick { font-family: var(--mono); font-size: 12px; fill: var(--muted); }
 .dz-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--rule); margin-top: 10px; }
@@ -518,7 +532,7 @@ a.panel-name:hover, a.tile-name:hover, a.wl-link:hover, a.mover-name:hover { tex
 a.panel-name::after, a.tile-name::after, a.mover-name::after { content: ""; position: absolute; inset: 0; }
 a.panel-name { overflow: visible; }   /* the ellipsis moves to the inner span so it doesn't clip the overlay */
 .panel-name-t { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-a.panel-name:focus-visible, a.tile-name:focus-visible, a.wl-link:focus-visible, a.mover-name:focus-visible { outline: 2px solid var(--hot); outline-offset: 2px; }
+a.panel-name:focus-visible, a.tile-name:focus-visible, a.wl-link:focus-visible, a.mover-name:focus-visible { outline: 2px solid var(--hot-dk); outline-offset: 2px; }
 .dz-index span { white-space: nowrap; }
 
 /* In focus: richer cards */
@@ -531,8 +545,8 @@ a.tile-row-n { position: relative; z-index: 1; color: inherit; text-decoration: 
 a.tile-row-n:hover { text-decoration: underline; }
 .tile-row-bar svg { width: 100%; height: 8px; display: block; margin: 0; }
 .tile-row-v { text-align: right; color: var(--on-dark); }
-.tile-row-note { color: var(--hot); white-space: nowrap; }
+.tile-row-note { color: var(--above-dk); white-space: nowrap; }
 .tile-season { width: 100%; height: 56px !important; display: block; margin-top: 8px; }
 .tile-news-k { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--on-dark-3); }
-.tile-more { font-family: var(--mono); font-size: 12px; color: var(--hot); margin-top: 8px; }
+.tile-more { font-family: var(--mono); font-size: 12px; color: var(--hot-dk); margin-top: 8px; }
 @media (max-width: 640px) { .tile-row-more { display: none; } .tile-rows { grid-template-columns: minmax(0, 8em) minmax(40px, 1fr) auto auto; } }

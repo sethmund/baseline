@@ -6,10 +6,12 @@
   const SVG = "http://www.w3.org/2000/svg";
   // Colors come from the stylesheet so charts follow light/dark mode.
   const cssVar = (name, fallback) => (getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback);
-  const INK = cssVar("--ink", "#0e0e0e"), HOT = cssVar("--above-fill", "#e2551f"), BLUE = cssVar("--below", "#1e4fb8"),
-    GREY = cssVar("--grey", "#8c897f"), RULE = cssVar("--rule", "#cfcdc4");
+  const INK = cssVar("--ink", "#12201c"), HOT = cssVar("--above-fill", "#b42a45"), BLUE = cssVar("--below", "#3a6a96"),
+    GREY = cssVar("--grey", "#7e868c"), RULE = cssVar("--rule", "#d0dad6"), COUNT = cssVar("--count", "#8a6d0b");
+  // Forecasts are counts, so they take the count color; its bands are the same color, see-through.
+  const tint = (hex, a) => "rgba(" + [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)).join(",") + "," + a + ")";
   // lighter than every scale's lowest color in light mode, darker than all of them in dark mode
-  const NO_DATA = matchMedia("(prefers-color-scheme: dark)").matches ? "#2c2f36" : "#fbfaf7";
+  const NO_DATA = matchMedia("(prefers-color-scheme: dark)").matches ? "#1e2a27" : "#f6f9f8";
   const WW_NAMES = { "SARS-CoV-2": "COVID-19", "Influenza A virus": "Influenza A", "RSV": "RSV" };
   const LEVELS = ["Very Low", "Low", "Moderate", "High", "Very High"];
   // which disease this page is for; the hub, Rt and wastewater names for it
@@ -157,8 +159,8 @@
       const dn = pts.slice().reverse().map((f) => `${x(f.date).toFixed(1)},${y(f[lo]).toFixed(1)}`);
       g.appendChild(svg("polygon", { points: up.concat(dn).join(" "), fill }));
     };
-    band("q025", "q975", "rgba(226,85,31,0.14)");
-    band("q25", "q75", "rgba(226,85,31,0.32)");
+    band("q025", "q975", tint(COUNT, 0.14));
+    band("q25", "q75", tint(COUNT, 0.32));
     for (const m of models) {
       const d = m.median.map((p, i) => (i ? "L" : "M") + x(p[0]).toFixed(1) + "," + y(p[1]).toFixed(1)).join(" ");
       g.appendChild(svg("path", { d, fill: "none", stroke: GREY, "stroke-width": 1, opacity: 0.8 }));
@@ -173,8 +175,8 @@
       const start = obs.length ? [[obs[obs.length - 1][0], obs[obs.length - 1][1]]] : [];
       const pts = start.concat(med.map((f) => [f.date, f.q50]));
       g.appendChild(svg("path", { d: pts.map((p, i) => (i ? "L" : "M") + x(p[0]).toFixed(1) + "," + y(p[1]).toFixed(1)).join(" "),
-        fill: "none", stroke: HOT, "stroke-width": 2, "stroke-dasharray": "4 3" }));
-      med.forEach((f) => g.appendChild(svg("circle", { cx: x(f.date), cy: y(f.q50), r: 2.6, fill: HOT })));
+        fill: "none", stroke: COUNT, "stroke-width": 2, "stroke-dasharray": "4 3" }));
+      med.forEach((f) => g.appendChild(svg("circle", { cx: x(f.date), cy: y(f.q50), r: 2.6, fill: COUNT })));
     }
     // x labels: first, the last reported week, last
     const ticks = [dates[0], obs.length ? obs[obs.length - 1][0] : null, dates[dates.length - 1]].filter(Boolean);
@@ -281,19 +283,20 @@
       box.appendChild(el("li", {}, sw, label));
     }
   }
-  const TREND = [["Declining", "#1e4fb8"], ["Likely declining", "#8fa9dc"], ["Not changing", "#dddad0"],
-    ["Likely growing", "#f2a07b"], ["Growing", "#e2551f"]];
+  // Maps: steel for falling, rose for rising, gray-green for no change; graded levels run pale to deep rose.
+  const TREND = [["Declining", "#3a6a96"], ["Likely declining", "#a9c2da"], ["Not changing", "#dde6e2"],
+    ["Likely growing", "#eba9b8"], ["Growing", "#b42a45"]];
   const TREND_COLOR = Object.fromEntries(TREND.map(([k, c]) => [k.toLowerCase(), c]));   // CFA capitalizes these differently
 
   // ---- state flu forecast ------------------------------------------------------------
   // Two sources: the CDC FluSight ensemble (default) and my model (optional).
   let flu = null, fluMeasure = "rate", fluWeek = 1, fluSel = "US", fluSrc = "ens";
-  const RATE = [[0.5, "#f7e3d6"], [1, "#f4c4a6"], [2, "#ee9a70"], [3, "#e2551f"], [5, "#b23a10"], [Infinity, "#6e2208"]];
+  const RATE = [[0.5, "#f6dde3"], [1, "#eba9b8"], [2, "#d9677f"], [3, "#b42a45"], [5, "#8a1f37"], [Infinity, "#551224"]];
   const RATE_L = ["under 0.5", "0.5–1", "1–2", "2–3", "3–5", "5 or more"];
-  const CHG = [[-30, "#1e4fb8"], [-10, "#8fa9dc"], [10, "#dddad0"], [30, "#f2a07b"], [Infinity, "#e2551f"]];
+  const CHG = [[-30, "#3a6a96"], [-10, "#a9c2da"], [10, "#dde6e2"], [30, "#eba9b8"], [Infinity, "#b42a45"]];
   const CHG_L = ["down 30% or more", "down 10–30%", "within 10%", "up 10–30%", "up 30% or more"];
-  const ENS_TREND = [["Large decrease", "#1e4fb8"], ["Decrease", "#8fa9dc"], ["Stable", "#dddad0"],
-    ["Increase", "#f2a07b"], ["Large increase", "#e2551f"]];
+  const ENS_TREND = [["Large decrease", "#3a6a96"], ["Decrease", "#a9c2da"], ["Stable", "#dde6e2"],
+    ["Increase", "#eba9b8"], ["Large increase", "#b42a45"]];
   const ENS_COLOR = Object.fromEntries(ENS_TREND.map(([k, c]) => [k.toLowerCase(), c]));
   const binColor = (v, scale) => scale.find(([t]) => v < t)[1];
   const fmtN = (v, d) => v === null || v === undefined ? "–" :
@@ -493,7 +496,7 @@
     const pt = (p) => (ox + (lon(p) - x0) * k * s).toFixed(1) + "," + (oy + (y1 - p[1]) * s).toFixed(1);
     for (const c of shapes) {
       const d = c.polys.map((poly) => poly.map((r) => "M" + r.map(pt).join("L") + "Z").join("")).join("");
-      const path = svg("path", { d, class: "st cty", fill: fillFor(c.id) || cssVar("--band2", "#e6e4dc") });
+      const path = svg("path", { d, class: "st cty", fill: fillFor(c.id) || cssVar("--band2", "#e4ebe8") });
       const t = svg("title", {});
       t.textContent = titleFor(c);
       path.appendChild(t);
@@ -566,7 +569,7 @@
     $("rt-zoom-title").textContent = name + " · " + rtDisease + " · by county (HSA)";
     drawCounties($("rt-map"), fips, (id) => codes[id] && TREND_COLOR[RT_LABEL[codes[id]].toLowerCase()],
       (c) => c.name + " County: " + (codes[c.id] ? RT_LABEL[codes[c.id]].toLowerCase() : "not estimated"));
-    legend($("rt-legend"), TREND.concat([["Not estimated", "#e6e4dc"]]));
+    legend($("rt-legend"), TREND.concat([["Not estimated", "#e4ebe8"]]));
     const row = $("rt-rows").querySelector('[data-n="' + CSS.escape(name) + '"]');
     if (row) {
       $("rt-rows").querySelectorAll(".rt-row.sel").forEach((r) => r.classList.remove("sel"));
@@ -599,7 +602,7 @@
   // ---- wastewater -------------------------------------------------------------------
   let h5 = null, h5Sel = "US";
   let ww = null, wwVirus = null, wwSel = "US";
-  const LV_COLORS = [cssVar("--band2", "#e6e4dc"), "#f7dcc9", "#f2b48e", "#e2551f", "#9e2f08"];
+  const LV_COLORS = [cssVar("--band2", "#e4ebe8"), "#f6dde3", "#eba9b8", "#b42a45", "#6e1428"];
 
   function wwChart(series, weeks, cuts, label) {
     const W = 420, H = 200, L = 34, R = 8, T = 8, B = 22;
@@ -690,7 +693,7 @@
 
   // ---- avian influenza A(H5) in wastewater ----------------------------------------------
   // Sites tested and sites with an H5 detection, by week; the map shows the past six weeks.
-  const H5_TESTED = matchMedia("(prefers-color-scheme: dark)").matches ? "#4a4943" : "#dddad0";
+  const H5_TESTED = matchMedia("(prefers-color-scheme: dark)").matches ? "#3a4744" : "#dde6e2";
   const h5State = (area) => (area === "US" ? h5.national : h5.states.find((x) => x.area === area));
 
   function h5Chart(e, label) {
@@ -768,7 +771,7 @@
   // Adults' flu and COVID-19 vaccination this season (NIS), and kindergarten MMR (SchoolVaxView). Lower coverage
   // gets the hotter color.
   let vx = null, vxSel = "US";
-  const VX_COLORS = ["#9e2f08", "#e2551f", "#f2b48e", "#f7dcc9"];
+  const VX_COLORS = ["#6e1428", "#b42a45", "#eba9b8", "#f6dde3"];
   const pct = (v) => (v === null || v === undefined ? "–" : (Math.round(v * 10) / 10) + "%");
   const VX_NAMES = { covid: "COVID-19", flu: "flu" };
 

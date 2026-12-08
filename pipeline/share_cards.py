@@ -19,13 +19,15 @@ from . import og_image
 from .common import load_json
 
 e = html.escape
-INK, PAPER, HOT, GREY = og_image.INK, og_image.PAPER, og_image.HOT, "#8C897F"
-NO_DATA = "#2c2f36"
+INK, PAPER, GREY = og_image.INK, og_image.PAPER, og_image.MUTED
+COUNT, SIGNAL, MUTED = og_image.COUNT, og_image.ABOVE_DK, og_image.MUTED   # yellow counts, rose for a detection
+NO_DATA = "#1e2a27"
 LEVELS = ["Very Low", "Low", "Moderate", "High", "Very High"]
-LV_COLORS = ["#e6e4dc", "#f7dcc9", "#f2b48e", "#e2551f", "#9e2f08"]
-TREND = {"declining": "#1e4fb8", "likely declining": "#8fa9dc", "not changing": "#dddad0",
-         "likely growing": "#f2a07b", "growing": "#e2551f"}
-VX_COLORS = ["#9e2f08", "#e2551f", "#f2b48e", "#f7dcc9"]   # lower coverage, hotter
+# Maps never use the count yellow: graded levels run pale to deep rose, trends run steel to rose (as on the site).
+LV_COLORS = ["#e4ebe8", "#f6dde3", "#eba9b8", "#b42a45", "#6e1428"]
+TREND = {"declining": "#3a6a96", "likely declining": "#a9c2da", "not changing": "#dde6e2",
+         "likely growing": "#eba9b8", "growing": "#b42a45"}
+VX_COLORS = ["#6e1428", "#b42a45", "#eba9b8", "#f6dde3"]   # lower coverage, hotter
 KEYS = {"covid": ("covid", "COVID-19", "SARS-CoV-2"), "flu": ("flu", "Influenza", "Influenza A virus"),
         "rsv": ("rsv", "RSV", "RSV")}
 SECTION_NAMES = {"forecasts": "Forecast", "flu": "State forecast", "rt": "Rt", "wastewater": "Wastewater",
@@ -56,9 +58,9 @@ def bars_svg(vals: list, w: int, h: int, forecast: list | None = None) -> str:
     bw = w / max(n, 1)
     rect = lambda i, v, c: (f'<rect x="{i * bw + 2:.1f}" y="{h - v / top * h:.1f}" width="{max(bw - 4, 1):.1f}" '
                             f'height="{v / top * h:.1f}" fill="{c}"/>')
-    out = "".join(rect(i, v, HOT) for i, v in enumerate(vals) if v)
-    out += "".join(rect(len(vals) + i, v, "#7a4630") for i, v in enumerate(forecast) if v)
-    return f'<svg width="{w}" height="{h}">{out}<line x1="0" x2="{w}" y1="{h}" y2="{h}" stroke="#3a3a38" stroke-width="2"/></svg>'
+    out = "".join(rect(i, v, COUNT) for i, v in enumerate(vals) if v)
+    out += "".join(rect(len(vals) + i, v, "#7a6a2c") for i, v in enumerate(forecast) if v)
+    return f'<svg width="{w}" height="{h}">{out}<line x1="0" x2="{w}" y1="{h}" y2="{h}" stroke="{og_image.RULE_DK}" stroke-width="2"/></svg>'
 
 
 def card_html(title: str, url: str, kicker: str, big: str, line: str, visual: str, legend: list | None = None,
@@ -77,11 +79,11 @@ html, body {{ width: 1200px; height: 630px; overflow: hidden; background: {INK};
 body {{ padding: 44px 60px; position: relative; }}
 .top {{ display: flex; justify-content: space-between; align-items: baseline; font-family: Mono, monospace; font-size: 22px; }}
 .brand {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 34px; letter-spacing: -0.02em; }}
-.url {{ color: {HOT}; }}
+.url {{ color: {MUTED}; }}
 .txt {{ position: absolute; left: 60px; top: 130px; width: 400px; }}
 .txt.wide {{ width: 1080px; }}
 .kicker {{ font-family: Mono, monospace; font-size: 22px; text-transform: uppercase; color: {GREY}; }}
-.big {{ font-family: Mono, monospace; font-weight: 700; font-size: 92px; color: {HOT}; line-height: 1.05; margin-top: 14px;
+.big {{ font-family: Mono, monospace; font-weight: 700; font-size: 92px; color: {COUNT}; line-height: 1.05; margin-top: 14px;
         white-space: nowrap; }}
 .line {{ font-family: Mono, monospace; font-size: 25px; line-height: 1.35; margin-top: 14px; }}
 .keys {{ display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 22px; font-family: Mono, monospace; font-size: 18px; color: {GREY}; }}
@@ -159,11 +161,11 @@ def cards(data_dir: Path, paths: dict) -> dict:
     if h5.get("national", {}).get("sites_recent"):
         n = h5["national"]
         found = [x for x in h5["states"] if x["detected_recent"]]
-        fills = {x["name"]: (HOT if x["detected_recent"] else "#4a4943") for x in h5["states"]}
+        fills = {x["name"]: (SIGNAL if x["detected_recent"] else "#3a4744") for x in h5["states"]}
         line = f"sites with H5 in the past six weeks, in {len(found)} states · week ending {day(h5['latest_week'])}"
         out[("flu", "h5")] = {"title": "A(H5) in wastewater", "desc": f"H5 at {n['detected_recent']} of {n['sites_recent']} {line}.",
                               "big": f"{n['detected_recent']} of {n['sites_recent']}", "line": line,
-                              "visual": map_svg(paths, fills, W, H), "legend": [("H5 detected", HOT), ("tested, not detected", "#4a4943")]}
+                              "visual": map_svg(paths, fills, W, H), "legend": [("H5 detected", SIGNAL), ("tested, not detected", "#3a4744")]}
     if ("flu", "forecasts") in out:
         out[("flu", "flu")] = dict(out[("flu", "forecasts")], title="Flu forecast by state")
 
@@ -185,7 +187,7 @@ def cards(data_dir: Path, paths: dict) -> dict:
             n = ((a.get("watch") or {}).get("measles") or {}).get("ytd")
             if n and a.get("area") not in ("US", "NYC"):
                 ytd[a.get("name", "").replace(" (excluding NYC)", "")] = n
-        steps = [(1, "#f7dcc9"), (10, "#f2b48e"), (100, "#e2551f"), (500, "#9e2f08")]
+        steps = [(1, "#f6dde3"), (10, "#eba9b8"), (100, "#b42a45"), (500, "#6e1428")]
         fills = {k: next(c for lo, c in reversed(steps) if n >= lo) for k, n in ytd.items()}
         cur = base["current"]
         line = f"US measles cases in {cur['year']} through week {cur['week']} · {w['ytd'] / max(w['prev_ytd'], 1):.1f}× last year"

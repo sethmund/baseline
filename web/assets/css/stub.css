@@ -1,7 +1,7 @@
 /* Endemicity · redirect and share pages: the site's background from the first paint, so a hop through one of
    them doesn't flash white. */
-html { color-scheme: light dark; background: #f1f0ea; color: #0e0e0e; }
-@media (prefers-color-scheme: dark) { html { background: #121316; color: #e9e8e2; } }
+html { color-scheme: light dark; background: #ecf1ef; color: #12201c; }
+@media (prefers-color-scheme: dark) { html { background: #0b1312; color: #e4eeeb; } }
 body { margin: 0; font: 16px/1.5 Georgia, serif; }
 p { margin: 24px; }
 a { color: inherit; }
