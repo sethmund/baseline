@@ -1,7 +1,7 @@
 matplotlib>=3.8,<4
 defusedxml>=0.7.1,<1
 pyarrow>=15
-numpy>=1.26
+numpy>=2.5.5
 pandas>=2.1
 scipy>=1.11
 playwright>=1.45,<2   # the APHIS wild bird table (pipeline/aphis.py); uses the runner's Chrome
