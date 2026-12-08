@@ -401,7 +401,7 @@
 
   // Watchlist diseases. The In focus cards get diseases running far above last year nationally and states
   // running far above their own last year. The Watchlist table under the baseline panels holds the other
-  // high-consequence and seasonal diseases, high-consequence first; the rest are on the disease index.
+  // high-consequence diseases (and hepatitis B, marked table_only), high-consequence first; the rest are on the disease index.
   function renderWatch() {
     const body = $("wl-body"), zero = $("watch-zero"), cards = $("offchart-cards");
     clear(body);
@@ -464,9 +464,9 @@
     respRow.hidden = !respRow.children.length;
     cards.hidden = !(off.length || side.children.length);
 
-    // the table keeps high-priority and seasonal diseases; every other one is on the disease index
+    // the table keeps high-priority diseases (and any marked table_only); every other one is on the disease index
     const leads = new Set([...off, ...surging].map((w) => w.id));
-    const kept = list.filter((w) => w.high_consequence || w.focus_months || w.table_only);
+    const kept = list.filter((w) => w.high_consequence || w.table_only);
     const rows = kept.filter((w) => w.ytd && !leads.has(w.id))
       .sort((a, b) => (b.high_consequence ? 1 : 0) - (a.high_consequence ? 1 : 0) || b.ytd - a.ytd);
     for (const w of rows) body.appendChild(watchRow(w));
