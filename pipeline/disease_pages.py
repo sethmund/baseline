@@ -315,24 +315,6 @@ def baseline_body(d: dict, summary: dict, areas: dict, ref: dict, news: list) ->
     {reference_html(ref)}"""
 
 
-def h5_html(h5: dict) -> str:
-    """Novel flu A page: H5 in wastewater over the past six weeks, from data/h5.json."""
-    n = (h5 or {}).get("national")
-    if not n or not n.get("sites_recent"):
-        return ""
-    found = [s for s in h5.get("states", []) if s.get("detected_recent")]
-    where = " · ".join(f'<a href="/advanced/flu/?h5={esc(s["area"])}#h5">{esc(s["name"])}</a> {s["detected_recent"]}'
-                       for s in sorted(found, key=lambda s: -s["detected_recent"]))
-    lead = (f'H5 was found at {n["detected_recent"]} of {n["sites_recent"]} sites tested in the past six weeks.'
-            if n["detected_recent"] else f'No H5 was found at any of the {n["sites_recent"]} sites tested in the past six weeks.')
-    return (f'<section class="dz-where"><div class="share-head"><h2>A(H5) in wastewater</h2>'
-            f'{share_btn("/advanced/flu/h5/", "A(H5) in wastewater · Endemicity")}</div><p>{lead} '
-            f'<a href="/advanced/flu/#h5">Weekly results by state</a>.</p>'
-            f'{f"<p>Sites with H5: {where}</p>" if where else ""}'
-            '<p class="dz-note">CDC NWSS. Wastewater can\'t tell people from animals: H5 can come from birds, or from milk '
-            'from infected cows.</p></section>')
-
-
 def wild_birds_html(wb: dict, tag: str = "h3") -> str:
     """USDA APHIS H5N1 detections in wild birds (data/wild_birds.json): the last 30 days by state and a year of
     weeks. Plain counts, in the count color: sampling follows hunting season, so there's no baseline to hold
