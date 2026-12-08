@@ -504,6 +504,8 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .dz-note { font-size: 14px; color: var(--muted); font-style: italic; }
 /* measles: kindergarten MMR coverage; novel flu and Advanced H5: wild birds */
 .dz-vx { margin-top: 40px; }
+.share-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px; }
+.share-head .share, .dz-panel-head .share { font-family: var(--mono); font-size: 13px; }
 .dz-vx .dz-stats { margin-bottom: 4px; }
 .us-map .st.nd, .nd-key { fill: var(--band2); }
 .dz-where-p { font-family: var(--mono); font-size: 14px; line-height: 1.7; }

@@ -258,6 +258,14 @@ def stat(label: str, value: str, cls: str = "", sid: str = "") -> str:
             f'<span class="dz-stat-v {cls}"{ident}>{value}</span></div>')
 
 
+def share_btn(url: str = "", title: str = "") -> str:
+    """A Share button. With a url it shares that chart's own short page, which carries the chart's preview; without
+    one it shares the page as it stands (with the picked state)."""
+    u = f' data-share-url="{esc(url)}"' if url else ""
+    t = f' data-share-title="{esc(title)}"' if title else ""
+    return f'<button type="button" class="linkish share"{u}{t}>Share</button>'
+
+
 def where_html(did: str, areas: dict) -> str:
     """States running above or below their own baseline this week."""
     up, down = [], []
@@ -296,6 +304,7 @@ def baseline_body(d: dict, summary: dict, areas: dict, ref: dict, news: list) ->
       <div class="dz-panel-head">
         <label class="dz-pick"><span class="visually-hidden">Area</span><select id="dz-area">{options}</select></label>
         <span class="dz-legend"><span class="lg-line"></span>{cur["year"]}, 3-week average <span class="lg-band"></span>{yrs[0]}–{yrs[-1]} range <span class="lg-med"></span>median</span>
+        {share_btn()}
       </div>
       <div id="dz-chart">{season_svg(season, r.get("status"))}</div>
       <div class="dz-stats">{stat("Last 4 weeks", fmt(r.get("current")), sid="dz-last4")}{stat("Usual for these weeks", fmt(r.get("mean")), sid="dz-mean")}{stat("Ratio", ratio, cls, sid="dz-ratio")}</div>
@@ -316,7 +325,8 @@ def h5_html(h5: dict) -> str:
                        for s in sorted(found, key=lambda s: -s["detected_recent"]))
     lead = (f'H5 was found at {n["detected_recent"]} of {n["sites_recent"]} sites tested in the past six weeks.'
             if n["detected_recent"] else f'No H5 was found at any of the {n["sites_recent"]} sites tested in the past six weeks.')
-    return (f'<section class="dz-where"><h2>A(H5) in wastewater</h2><p>{lead} '
+    return (f'<section class="dz-where"><div class="share-head"><h2>A(H5) in wastewater</h2>'
+            f'{share_btn("/advanced/flu/h5/", "A(H5) in wastewater · Endemicity")}</div><p>{lead} '
             f'<a href="/advanced/flu/#h5">Weekly results by state</a>.</p>'
             f'{f"<p>Sites with H5: {where}</p>" if where else ""}'
             '<p class="dz-note">CDC NWSS. Wastewater can\'t tell people from animals: H5 can come from birds, or from milk '
@@ -330,16 +340,22 @@ def wild_birds_html(wb: dict, tag: str = "h3") -> str:
     if not wb or not wb.get("weekly"):
         return ""
     day = lambda iso: f"{dt.date.fromisoformat(iso):%b} {dt.date.fromisoformat(iso).day}"
-    month = lambda iso: f"{dt.date.fromisoformat(iso):%b %Y}"
-    weekly, top = wb["weekly"], max(wb["weekly"]) or 1
-    W, H, n = 520, 80, len(wb["weekly"])
-    bw = W / n
-    bars = "".join(f'<rect class="dz-bar" x="{i * bw:.1f}" y="{H - v / top * H:.1f}" width="{max(bw - 1.5, 1):.1f}" '
-                   f'height="{v / top * H:.1f}"/>' for i, v in enumerate(weekly) if v)
-    chart = (f'<svg class="dz-chart" viewBox="0 -4 {W} {H + 22}" role="img" aria-label="Wild bird detections by week, '
-             f'past year">{bars}<line class="dz-grid" x1="0" x2="{W}" y1="{H}" y2="{H}"/>'
-             f'<text class="dz-tick" x="0" y="{H + 16}">{month(wb["weeks"][0])}</text>'
-             f'<text class="dz-tick" x="{W}" y="{H + 16}" text-anchor="end">{month(wb["weeks"][-1])}</text></svg>')
+    # drawn like the respiratory pages' admissions chart (respChart in disease.js), so the axis text matches
+    weekly, n = wb["weekly"], len(wb["weekly"])
+    top = nice_max(max([v for v in weekly if v] or [1]))
+    left, w, h = 84, 636, 200
+    bw = w / n
+    y = lambda v: 16 + h - v / top * h
+    bars = "".join(f'<rect class="dz-bar" x="{left + i * bw + 1:.1f}" y="{y(v):.1f}" width="{max(bw - 2, 1):.1f}" '
+                   f'height="{16 + h - y(v):.1f}"/>' for i, v in enumerate(weekly) if v)
+    grid = "".join(f'<line class="dz-grid" x1="{left}" x2="{left + w}" y1="{y(t):.1f}" y2="{y(t):.1f}"/>'
+                   f'<text class="dz-tick" x="{left - 8}" y="{y(t) + 4:.1f}" text-anchor="end">{tick(t)}</text>'
+                   for t in (0, top / 2, top))
+    first = dt.date.fromisoformat(wb["weeks"][0])
+    dates = (f'<text class="dz-tick" x="{left}" y="{h + 40}">{day(wb["weeks"][0])}, {first.year}</text>'
+             f'<text class="dz-tick" x="{left + w}" y="{h + 40}" text-anchor="end">{day(wb["weeks"][-1])}</text>')
+    chart = (f'<svg class="dz-chart" viewBox="0 0 {left + w + 8} {h + 50}" role="img" '
+             f'aria-label="Wild bird detections by week, past year">{grid}{bars}{dates}</svg>')
     rows = wb.get("states", [])[:8]
     most = max([r["n"] for r in rows] or [1])
     table = "".join(
@@ -348,7 +364,8 @@ def wild_birds_html(wb: dict, tag: str = "h3") -> str:
         f'<span class="wb-n">{r["n"]:,}</span>' for r in rows)
     more = wb.get("recent_states", 0) - len(rows)
     more_html = f'<p class="dz-lede">+{more} more states</p>' if more > 0 else ""
-    return (f'<div class="wb"><{tag}>Wild birds</{tag}>'
+    return (f'<div class="wb" id="wildbirds"><div class="share-head"><{tag}>Wild birds</{tag}>'
+            f'{share_btn("/advanced/flu/wildbirds/", "H5N1 in wild birds · Endemicity")}</div>'
             f'<p class="wb-lede"><b>{wb["recent"]:,}</b> detections in the {wb["recent_days"]} days to {day(wb["latest"])}, '
             f'in {wb["recent_states"]} states</p>{chart}'
             f'<div class="wb-rows">{table}</div>{more_html}'
@@ -381,7 +398,8 @@ def mmr_html(m: dict, paths: dict) -> str:
     lows = " · ".join(f'{esc(x["name"].replace(" (excluding NYC)", ""))} {pct(x["mmr"])}' for x in low)
     stats = (stat(f"MMR, {m['year']}", pct(n.get("mmr"))) + stat(f"MMR, {m.get('prev_year', 'year before')}", pct(n.get("mmr_prev")))
              + stat(f"Exempt, {m['year']}", pct(n.get("exempt"))))
-    return (f'<section class="dz-vx" id="mmr"><h2>Vaccine coverage</h2>'
+    return (f'<section class="dz-vx" id="mmr"><div class="share-head"><h2>Vaccine coverage</h2>'
+            f'{share_btn("/disease/measles/mmr/", "Kindergarten MMR coverage · Endemicity")}</div>'
             f'<p class="dz-lede">Kindergartners with both MMR doses, {esc(m["year"])} school year</p>'
             f'<div class="dz-stats">{stats}</div>'
             f'<div class="map-wrap"><svg class="us-map mmr-map" viewBox="20 0 920 520" role="img" '
@@ -405,6 +423,7 @@ def watch_body(w: dict, summary: dict, ref: dict, news: list, extra: str = "") -
       <div class="dz-panel-head">
         <label class="dz-pick"><span class="visually-hidden">Area</span><select id="dz-area">{options}</select></label>
         <span class="dz-legend">Weekly cases, {cur["year"]}</span>
+        {share_btn()}
       </div>
       <div id="dz-chart">{bars_svg(w.get("weekly") or [])}</div>
       <div class="dz-stats">{stat(f"{cur['year']} so far", fmt(w.get("ytd")), sid="dz-ytd")}{stat(f"By this week of {cur['year'] - 1}", fmt(w.get("prev_ytd")), sid="dz-prev")}{stat("Last 4 weeks", "–" if w.get("late_weekly") else fmt(w.get("last4")), sid="dz-last4")}</div>
@@ -469,6 +488,7 @@ def resp_body(v: dict, info: dict, ref: dict, news: list) -> str:
       <div class="dz-panel-head">
         <label class="dz-pick"><span class="visually-hidden">Area</span><select id="dz-area">{options}</select></label>
         <span class="dz-legend">Weekly hospital admissions, last 26 weeks</span>
+        {share_btn()}
       </div>
       <div id="dz-chart"><noscript><p class="empty">The chart needs JavaScript.</p></noscript></div>
       <div class="dz-stats">{stat("Latest week", f"{round(info['last']):,}", sid="dz-last")}{stat("3-week change", resp_label(info).replace(" in 3 weeks", ""), sid="dz-chg")}{stat(peak_k, peak, sid="dz-peak")}</div>

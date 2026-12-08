@@ -202,7 +202,24 @@
     }
   }
 
+  // Share buttons: data-share-url names the chart's own short page (it carries that chart's preview); without
+  // one, the button shares this page as it stands, picked state included.
+  async function share(btn) {
+    const url = new URL(btn.dataset.shareUrl || window.location.href, window.location.origin).toString();
+    const title = btn.dataset.shareTitle || document.title;
+    try {
+      if (navigator.share) { await navigator.share({ title, url }); return; }
+      await navigator.clipboard.writeText(url);
+      btn.textContent = "Link copied";
+    } catch (e) {
+      if (e && e.name === "AbortError") return;
+      window.prompt("Copy this link:", url);
+    }
+    setTimeout(() => { btn.textContent = "Share"; }, 2000);
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll("button.share").forEach((b) => b.addEventListener("click", () => share(b)));
     const panel = document.getElementById("dz"), pick = document.getElementById("dz-area");
     if (!panel || !pick) return;
     const did = panel.dataset.disease;
