@@ -215,29 +215,22 @@ ADVANCED = [
      "CDC National Immunization Survey."),
     ("flu", "Influenza", "Flu forecasts nationally and by state, Rt, wastewater levels, H5 detections and adult vaccination coverage.",
      "Sources: CDC FluSight; state flu forecast is my own model; CDC CFA epidemic trends; CDC NWSS wastewater viral "
-     "activity levels and A(H5) detections; CDC National Immunization Survey."),
+     "activity levels and A(H5) detections; USDA APHIS H5N1 detections in wild birds; CDC National Immunization Survey."),
     ("rsv", "RSV", "RSV forecast, Rt by state and wastewater levels.",
      "Sources: CDC RSV Forecast Hub; CDC CFA epidemic trends; CDC NWSS wastewater viral activity levels."),
-    ("measles", "Measles", "Measles cases on an interactive map, and kindergarten MMR coverage and exemptions by state.",
-     "Sources: the measles map's sources are listed under it; CDC SchoolVaxView kindergarten vaccination coverage."),
 ]
 ADV_SECTIONS = {"covid": ["forecasts", "rt", "wastewater", "vaccines"],
                 "flu": ["forecasts", "flu", "rt", "wastewater", "h5", "vaccines"],
-                "rsv": ["forecasts", "rt", "wastewater", "vaccines"], "measles": ["measles", "vaccines"]}
+                "rsv": ["forecasts", "rt", "wastewater", "vaccines"]}
+# Measles left Advanced: its map and MMR coverage are on the measles page. Old links go there.
+ADV_RETIRED = {"measles": ("/disease/measles/", {"measles": "", "vaccines": "#mmr"})}
 RELATIVE = re.compile(r'(href|src)="(?!https?:|/|#|mailto:|data:|\{)([^"]+)"')
 
 
 def build_advanced(out: Path, values: dict, data_dir: Path) -> list[str]:
     template = (WEB / "advanced.html").read_text(encoding="utf-8")
-    ref = disease_pages.load_reference("measles")
-    measles_map = disease_pages.map_html(ref, "Measles").replace(
-        '<section class="dz-map"><h2>Map</h2>',
-        '<section id="measles" data-for="measles" class="section-first dz-map adv-map"><div class="section-head"><div>'
-        '<h2 id="measles-title">Measles cases</h2></div></div>', 1)
-    measles_map = measles_map.replace(" weekly NNDSS numbers above.", " weekly NNDSS numbers.")
-    measles_map = re.sub(r'<p class="dz-hint">(.*?)</p>', r'<div class="map-hint"><span>\1</span><button type="button" '
-                         r'class="linkish share" data-share="measles">Share</button></div>', measles_map, count=1)
-    measles_map = measles_map.replace("</section>", '<p class="dz-sources"><a href="/disease/measles/">Weekly US cases by state</a></p></section>', 1) if measles_map else ""
+    wb = load_json(data_dir / "wild_birds.json") if (data_dir / "wild_birds.json").exists() else {}
+    wild_birds = disease_pages.wild_birds_html(wb)
     def tabs(cur):
         current = ' aria-current="page"'
         links = "".join(f'<a href="/advanced/{i}/"{current if i == cur else ""}>{html.escape(n)}</a>'
@@ -252,7 +245,7 @@ def build_advanced(out: Path, values: dict, data_dir: Path) -> list[str]:
         og = share_cards.render(card, dname, section, html.unescape(values["TITLE"]), base, out, f"adv-{did}-{section}")
         if og:
             shots[(did, section)] = og
-            if section in ("forecasts", "measles") or did not in page_og:
+            if section == "forecasts" or did not in page_og:
                 page_og[did] = og
     # every section's share page exists, so a Share link never 404s; without a card it uses the page's preview
     default_og = html.unescape(values["OG_IMAGE"]).removeprefix(base + "/")
@@ -268,7 +261,7 @@ def build_advanced(out: Path, values: dict, data_dir: Path) -> list[str]:
     urls = []
     for i, name, desc, sources in ADVANCED:
         page = dict(values, ADV_ID=i, ADV_NAME=html.escape(name), ADV_DESC=html.escape(desc), ADV_URL=f"advanced/{i}/",
-                    ADV_TABS=tabs(i), ADV_SOURCES=html.escape(sources), MEASLES_MAP=measles_map if i == "measles" else "",
+                    ADV_TABS=tabs(i), ADV_SOURCES=html.escape(sources), WILD_BIRDS=wild_birds if i == "flu" else "",
                     **({"OG_IMAGE": html.escape(f"{base}/{page_og[i]}")} if i in page_og else {}))
         text = RELATIVE.sub(lambda m: f'{m.group(1)}="/{m.group(2).removeprefix("./")}"', render(template, page))
         folder = out / "advanced" / i
@@ -277,8 +270,17 @@ def build_advanced(out: Path, values: dict, data_dir: Path) -> list[str]:
         urls.append(f"advanced/{i}/")
     # the stub: same page, no disease, so its script redirects (keeping ?query#hash) to the right one
     stub = dict(values, ADV_ID="", ADV_NAME="Advanced", ADV_DESC="Forecasts, Rt, wastewater and vaccination coverage.",
-                ADV_URL="advanced/covid/", ADV_TABS=tabs(""), ADV_SOURCES="", MEASLES_MAP="")
+                ADV_URL="advanced/covid/", ADV_TABS=tabs(""), ADV_SOURCES="", WILD_BIRDS="")
     (out / "advanced.html").write_text(render(template, stub), encoding="utf-8")
+    for i, (target, sections) in ADV_RETIRED.items():
+        for rel, hash_ in [("", "")] + [(f"{s}/", h) for s, h in sections.items()]:
+            folder = out / "advanced" / i / rel
+            folder.mkdir(parents=True, exist_ok=True)
+            (folder / "index.html").write_text(
+                f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="light dark">'
+                f'<link rel="stylesheet" href="/assets/css/stub.css"><meta http-equiv="refresh" content="0; url={target}{hash_}">'
+                f'<link rel="canonical" href="{values["BASE_URL"]}{target}"><meta name="robots" content="noindex">'
+                f'<title>Moved</title></head><body><p><a href="{target}{hash_}">Moved</a></p></body></html>\n', encoding="utf-8")
     first = ADVANCED[0][0]
     (out / "advanced" / "index.html").write_text(
         f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="light dark">'
@@ -366,7 +368,13 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
             card = og_image.disease_card_html(cfg["title"], cfg["base_url"], name, line, r.get("status", ""),
                                               season=us["season"][did])
         else:
-            extra = disease_pages.h5_html(load_json(data_dir / "h5.json")) if did == "novel_flu" and (data_dir / "h5.json").exists() else ""
+            extra = ""
+            if did == "novel_flu":
+                extra = (disease_pages.h5_html(load_json(data_dir / "h5.json")) if (data_dir / "h5.json").exists() else "")
+                if (data_dir / "wild_birds.json").exists():
+                    extra += disease_pages.wild_birds_html(load_json(data_dir / "wild_birds.json"), tag="h2")
+            elif did == "measles" and (data_dir / "vaccines.json").exists():
+                extra = disease_pages.mmr_html(load_json(data_dir / "vaccines.json").get("measles"), share_cards.state_paths())
             body = disease_pages.watch_body(dict(w, name=name), summary, ref, news, extra)
             label, cls = f"{w.get('ytd', 0):,} this year", ""
             line = f"{w.get('ytd', 0):,} US cases in {cur['year']} · {w.get('prev_ytd', 0):,} by now last year"
