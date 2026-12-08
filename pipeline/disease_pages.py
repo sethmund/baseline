@@ -323,6 +323,74 @@ def h5_html(h5: dict) -> str:
             'from infected cows.</p></section>')
 
 
+def wild_birds_html(wb: dict, tag: str = "h3") -> str:
+    """USDA APHIS H5N1 detections in wild birds (data/wild_birds.json): the last 30 days by state and a year of
+    weeks. Plain counts, in the count color: sampling follows hunting season, so there's no baseline to hold
+    them to."""
+    if not wb or not wb.get("weekly"):
+        return ""
+    day = lambda iso: f"{dt.date.fromisoformat(iso):%b} {dt.date.fromisoformat(iso).day}"
+    month = lambda iso: f"{dt.date.fromisoformat(iso):%b %Y}"
+    weekly, top = wb["weekly"], max(wb["weekly"]) or 1
+    W, H, n = 520, 80, len(wb["weekly"])
+    bw = W / n
+    bars = "".join(f'<rect class="dz-bar" x="{i * bw:.1f}" y="{H - v / top * H:.1f}" width="{max(bw - 1.5, 1):.1f}" '
+                   f'height="{v / top * H:.1f}"/>' for i, v in enumerate(weekly) if v)
+    chart = (f'<svg class="dz-chart" viewBox="0 -4 {W} {H + 22}" role="img" aria-label="Wild bird detections by week, '
+             f'past year">{bars}<line class="dz-grid" x1="0" x2="{W}" y1="{H}" y2="{H}"/>'
+             f'<text class="dz-tick" x="0" y="{H + 16}">{month(wb["weeks"][0])}</text>'
+             f'<text class="dz-tick" x="{W}" y="{H + 16}" text-anchor="end">{month(wb["weeks"][-1])}</text></svg>')
+    rows = wb.get("states", [])[:8]
+    most = max([r["n"] for r in rows] or [1])
+    table = "".join(
+        f'<span class="wb-name">{esc(r["name"])}</span><svg class="wb-bar" viewBox="0 0 100 8" preserveAspectRatio="none" '
+        f'aria-hidden="true"><rect class="dz-bar" width="{max(r["n"] / most * 100, 1):.1f}" height="8"/></svg>'
+        f'<span class="wb-n">{r["n"]:,}</span>' for r in rows)
+    more = wb.get("recent_states", 0) - len(rows)
+    more_html = f'<p class="dz-lede">+{more} more states</p>' if more > 0 else ""
+    return (f'<div class="wb"><{tag}>Wild birds</{tag}>'
+            f'<p class="wb-lede"><b>{wb["recent"]:,}</b> detections in the {wb["recent_days"]} days to {day(wb["latest"])}, '
+            f'in {wb["recent_states"]} states</p>{chart}'
+            f'<div class="wb-rows">{table}</div>{more_html}'
+            '<p class="dz-note">USDA APHIS, by date of lab confirmation. Hunter-harvested birds are nearly a third of '
+            'detections, so counts rise with hunting season.</p></div>')
+
+
+MMR_CUTS = [90, 92.5, 95]
+MMR_COLORS = ["#6e1428", "#b42a45", "#eba9b8", "#f6dde3"]   # lower coverage, deeper rose (as on the maps)
+
+
+def mmr_html(m: dict, paths: dict) -> str:
+    """Kindergarten MMR coverage and exemptions (data/vaccines.json "measles", CDC SchoolVaxView): the US figures,
+    a state map, and the states furthest below 95%."""
+    n = (m or {}).get("national")
+    states = [x for x in (m or {}).get("states", []) if x.get("mmr") is not None]
+    if not n or not states:
+        return ""
+    pct = lambda v: "–" if v is None else f"{round(v, 1):g}%"
+    color = lambda v: MMR_COLORS[sum(1 for c in MMR_CUTS if v >= c)]
+    by = {x["name"]: x for x in states}
+    shapes = "".join(
+        f'<path d="{d}" fill="{color(by[name]["mmr"]) if name in by else "none"}" class="st{"" if name in by else " nd"}">'
+        f'<title>{esc(name)}: {pct(by[name]["mmr"]) if name in by else "no data"}</title></path>'
+        for name, d in paths.items())
+    legend = "".join(f'<li><svg width="14" height="14" aria-hidden="true"><rect width="14" height="14" fill="{c}"/></svg>{esc(t)}</li>'
+                     for t, c in zip(["Under 90%", "90–92.5%", "92.5–95%", "95% or more"], MMR_COLORS))
+    legend += '<li><svg width="14" height="14" aria-hidden="true"><rect class="nd-key" width="14" height="14"/></svg>No data</li>'
+    low = sorted(states, key=lambda x: x["mmr"])[:8]
+    lows = " · ".join(f'{esc(x["name"].replace(" (excluding NYC)", ""))} {pct(x["mmr"])}' for x in low)
+    stats = (stat(f"MMR, {m['year']}", pct(n.get("mmr"))) + stat(f"MMR, {m.get('prev_year', 'year before')}", pct(n.get("mmr_prev")))
+             + stat(f"Exempt, {m['year']}", pct(n.get("exempt"))))
+    return (f'<section class="dz-vx" id="mmr"><h2>Vaccine coverage</h2>'
+            f'<p class="dz-lede">Kindergartners with both MMR doses, {esc(m["year"])} school year</p>'
+            f'<div class="dz-stats">{stats}</div>'
+            f'<div class="map-wrap"><svg class="us-map mmr-map" viewBox="20 0 920 520" role="img" '
+            f'aria-label="Map of kindergarten MMR coverage by state">{shapes}</svg></div>'
+            f'<ul class="legend map-legend">{legend}</ul>'
+            f'<p class="dz-where-p"><span class="dz-where-k">Lowest</span> {lows}</p>'
+            '<p class="dz-note">CDC SchoolVaxView, reported by states each school year.</p></section>')
+
+
 def watch_body(w: dict, summary: dict, ref: dict, news: list, extra: str = "") -> str:
     cur = summary["current"]
     states = " · ".join(f'<a href="?area={esc(s["id"])}">{esc(s["name"])}</a> {s["ytd"]:,}' for s in w.get("states", []))

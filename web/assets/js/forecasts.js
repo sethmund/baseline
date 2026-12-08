@@ -81,7 +81,7 @@
   // Each section keeps the query for its current view: ?fc=TX#forecasts, ?flu=TX#flu, ?rt=COVID-19&state=TX#rt,
   // ?wastewater=RSV&state=TX#wastewater. Picking a state or a
   // virus updates the address bar to that section's view, and each section's Share button shares its own.
-  const views = { forecasts: {}, flu: {}, rt: {}, wastewater: {}, h5: {}, vaccines: {}, measles: {} };
+  const views = { forecasts: {}, flu: {}, rt: {}, wastewater: {}, h5: {}, vaccines: {} };
   // Links use postal codes (TX). The flu file keys states by FIPS, so names are mapped through the Rt and
   // wastewater files, which use postal codes.
   const POSTAL = {};
@@ -776,9 +776,8 @@
   const VX_NAMES = { covid: "COVID-19", flu: "flu" };
 
   function vxData() { return vx && ADV && vx[ADV]; }
-  function vxValue(e) { return ADV === "measles" ? e.mmr : e.est; }
+  function vxValue(e) { return e.est; }
   function vxCuts(d) {
-    if (ADV === "measles") return [90, 92.5, 95];
     const v = d.states.map(vxValue).filter((x) => x !== null).sort((a, b) => a - b);
     const q = (f) => Math.round(v[Math.floor(f * (v.length - 1))]);
     return [q(0.25), q(0.5), q(0.75)];
@@ -804,11 +803,8 @@
     pick.addEventListener("change", () => vxDetail(pick.value));
     box.appendChild(el("div", { class: "detail-head" }, el("h3", { text: name }), el("label", { class: "picker" }, "State ", pick)));
     const kv = el("div", { class: "flu-kv" });
-    const rows = ADV === "measles"
-      ? [[pct(e.mmr), "kindergartners with 2 doses of MMR, " + d.year], [pct(e.mmr_prev), "in " + (d.prev_year || "the year before")],
-         [pct(e.exempt), "with any exemption, " + d.year], [pct(e.exempt_prev), "in " + (d.prev_year || "the year before")]]
-      : [[pct(e.est), "adults vaccinated this season" + (e.ci ? " (±" + (Math.round(e.ci * 10) / 10) + ")" : "")],
-         [pct(e.past), "at the same point last season"]];
+    const rows = [[pct(e.est), "adults vaccinated this season" + (e.ci ? " (±" + (Math.round(e.ci * 10) / 10) + ")" : "")],
+      [pct(e.past), "at the same point last season"]];
     rows.forEach(([b, t]) => kv.appendChild(el("div", {}, el("b", { text: b }), el("span", { text: t }))));
     box.appendChild(kv);
     vxMap();
@@ -836,16 +832,10 @@
       return noMap();
     }
     const n = d.national;
-    if (ADV === "measles") {
-      $("vx-lede").textContent = pct(n.mmr) + " of US kindergartners had both MMR doses in the " + d.year + " school year, and " +
-        pct(n.exempt) + " had an exemption. Measles needs about 95% immunity to stop spreading.";
-      $("vx-meta").textContent = "CDC SchoolVaxView, reported by states each school year.";
-    } else {
-      $("vx-lede").textContent = pct(n.est) + " of US adults had this season's " + VX_NAMES[ADV] + " vaccine by " +
-        fmtDate(d.week) + ", against " + pct(n.past) + " at the same point last season.";
-      $("vx-meta").textContent = "CDC National Immunization Survey, adults 18 and older, self-reported, " + d.season.replace("-", "–") +
-        " season. State estimates have wide margins.";
-    }
+    $("vx-lede").textContent = pct(n.est) + " of US adults had this season's " + VX_NAMES[ADV] + " vaccine by " +
+      fmtDate(d.week) + ", against " + pct(n.past) + " at the same point last season.";
+    $("vx-meta").textContent = "CDC National Immunization Survey, adults 18 and older, self-reported, " + d.season.replace("-", "–") +
+      " season. State estimates have wide margins.";
     vxDetail("US");
   }
 

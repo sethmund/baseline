@@ -8,7 +8,7 @@ on:
       job:
         description: What to update
         type: choice
-        options: [all, baseline, resp, flu, content]
+        options: [all, baseline, resp, flu, aphis, content]
         default: all
   push:
     branches: [main]
@@ -68,6 +68,15 @@ jobs:
           github.event.schedule == '13 14 * * *' ||
           (github.event_name == 'workflow_dispatch' && (inputs.job == 'all' || inputs.job == 'flu'))
         run: python -m pipeline flu
+
+      # APHIS has no data file for these, so this opens its page in headless Chrome and clicks CSV. If that
+      # fails the previous wild_birds.json stays, and the rest of the update goes on.
+      - name: Wild birds (USDA APHIS H5N1)
+        if: >-
+          github.event.schedule == '13 14 * * *' ||
+          (github.event_name == 'workflow_dispatch' && (inputs.job == 'all' || inputs.job == 'aphis'))
+        continue-on-error: true
+        run: python -m pipeline aphis
 
       - name: Content (weekly note)
         run: python -m pipeline content
