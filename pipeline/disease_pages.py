@@ -330,16 +330,22 @@ def wild_birds_html(wb: dict, tag: str = "h3") -> str:
     if not wb or not wb.get("weekly"):
         return ""
     day = lambda iso: f"{dt.date.fromisoformat(iso):%b} {dt.date.fromisoformat(iso).day}"
-    month = lambda iso: f"{dt.date.fromisoformat(iso):%b %Y}"
-    weekly, top = wb["weekly"], max(wb["weekly"]) or 1
-    W, H, n = 520, 80, len(wb["weekly"])
-    bw = W / n
-    bars = "".join(f'<rect class="dz-bar" x="{i * bw:.1f}" y="{H - v / top * H:.1f}" width="{max(bw - 1.5, 1):.1f}" '
-                   f'height="{v / top * H:.1f}"/>' for i, v in enumerate(weekly) if v)
-    chart = (f'<svg class="dz-chart" viewBox="0 -4 {W} {H + 22}" role="img" aria-label="Wild bird detections by week, '
-             f'past year">{bars}<line class="dz-grid" x1="0" x2="{W}" y1="{H}" y2="{H}"/>'
-             f'<text class="dz-tick" x="0" y="{H + 16}">{month(wb["weeks"][0])}</text>'
-             f'<text class="dz-tick" x="{W}" y="{H + 16}" text-anchor="end">{month(wb["weeks"][-1])}</text></svg>')
+    # drawn like the respiratory pages' admissions chart (respChart in disease.js), so the axis text matches
+    weekly, n = wb["weekly"], len(wb["weekly"])
+    top = nice_max(max([v for v in weekly if v] or [1]))
+    left, w, h = 84, 636, 200
+    bw = w / n
+    y = lambda v: 16 + h - v / top * h
+    bars = "".join(f'<rect class="dz-bar" x="{left + i * bw + 1:.1f}" y="{y(v):.1f}" width="{max(bw - 2, 1):.1f}" '
+                   f'height="{16 + h - y(v):.1f}"/>' for i, v in enumerate(weekly) if v)
+    grid = "".join(f'<line class="dz-grid" x1="{left}" x2="{left + w}" y1="{y(t):.1f}" y2="{y(t):.1f}"/>'
+                   f'<text class="dz-tick" x="{left - 8}" y="{y(t) + 4:.1f}" text-anchor="end">{tick(t)}</text>'
+                   for t in (0, top / 2, top))
+    first = dt.date.fromisoformat(wb["weeks"][0])
+    dates = (f'<text class="dz-tick" x="{left}" y="{h + 40}">{day(wb["weeks"][0])}, {first.year}</text>'
+             f'<text class="dz-tick" x="{left + w}" y="{h + 40}" text-anchor="end">{day(wb["weeks"][-1])}</text>')
+    chart = (f'<svg class="dz-chart" viewBox="0 0 {left + w + 8} {h + 50}" role="img" '
+             f'aria-label="Wild bird detections by week, past year">{grid}{bars}{dates}</svg>')
     rows = wb.get("states", [])[:8]
     most = max([r["n"] for r in rows] or [1])
     table = "".join(
