@@ -364,7 +364,7 @@ def wild_birds_html(wb: dict, tag: str = "h3") -> str:
         f'<span class="wb-n">{r["n"]:,}</span>' for r in rows)
     more = wb.get("recent_states", 0) - len(rows)
     more_html = f'<p class="dz-lede">+{more} more states</p>' if more > 0 else ""
-    return (f'<div class="wb" id="wildbirds"><div class="share-head"><{tag}>Wild birds</{tag}>'
+    return (f'<div class="wb" id="wildbirds"><div class="share-head"><{tag}><a class="hlink" href="#wildbirds">Wild birds</a></{tag}>'
             f'{share_btn("/advanced/flu/wildbirds/", "H5N1 in wild birds · Endemicity")}</div>'
             f'<p class="wb-lede"><b>{wb["recent"]:,}</b> detections in the {wb["recent_days"]} days to {day(wb["latest"])}, '
             f'in {wb["recent_states"]} states</p>{chart}'
