@@ -223,12 +223,16 @@ ADV_SECTIONS = {"covid": ["forecasts", "rt", "wastewater", "vaccines"],
                 "flu": ["forecasts", "flu", "rt", "wastewater", "h5", "wildbirds", "vaccines"],
                 "rsv": ["forecasts", "rt", "wastewater", "vaccines"]}
 # the jump list under the tabs: one link per section this disease's page shows, in page order
-ADV_LABELS = {"forecasts": "Forecast", "flu": "By state", "rt": "Rt", "wastewater": "Wastewater", "h5": "A(H5)",
-              "wildbirds": "Wild birds", "vaccines": "Vaccination"}
+ADV_LABELS = {"forecasts": "Forecast", "flu": "By state", "rt": "Rt", "wastewater": "Wastewater", "h5": "H5 wastewater",
+              "wildbirds": "H5 wild birds", "vaccines": "Vaccination"}
+# each page's wastewater section names its own virus (the virus picker is hidden there)
+ADV_WW = {"covid": ("SARS-CoV-2 in wastewater", "Wastewater"), "flu": ("Influenza A in wastewater", "Flu A wastewater"),
+          "rsv": ("RSV in wastewater", "Wastewater")}
 
 
 def adv_toc(i: str) -> str:
-    links = "".join(f'<a href="#{s}" data-sec="{s}">{ADV_LABELS[s]}</a>' for s in ADV_SECTIONS[i])
+    label = lambda s: ADV_WW[i][1] if s == "wastewater" and i in ADV_WW else ADV_LABELS[s]
+    links = "".join(f'<a href="#{s}" data-sec="{s}">{label(s)}</a>' for s in ADV_SECTIONS[i])
     return f'<nav class="adv-toc" aria-label="On this page">{links}</nav>'
 
 
@@ -274,6 +278,8 @@ def build_advanced(out: Path, values: dict, data_dir: Path) -> list[str]:
                     ADV_TABS=tabs(i), ADV_TOC=adv_toc(i), ADV_SOURCES=html.escape(sources), WILD_BIRDS=wild_birds if i == "flu" else "",
                     **({"OG_IMAGE": html.escape(f"{base}/{page_og[i]}")} if i in page_og else {}))
         text = RELATIVE.sub(lambda m: f'{m.group(1)}="/{m.group(2).removeprefix("./")}"', render(template, page))
+        if i in ADV_WW:
+            text = text.replace('href="#wastewater">Wastewater viral activity</a>', f'href="#wastewater">{ADV_WW[i][0]}</a>', 1)
         folder = out / "advanced" / i
         folder.mkdir(parents=True, exist_ok=True)
         (folder / "index.html").write_text(text, encoding="utf-8")
@@ -392,11 +398,7 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
                                               season=us["season"][did])
         else:
             extra = ""
-            if did == "novel_flu":
-                extra = (disease_pages.h5_html(load_json(data_dir / "h5.json")) if (data_dir / "h5.json").exists() else "")
-                if (data_dir / "wild_birds.json").exists():
-                    extra += disease_pages.wild_birds_html(load_json(data_dir / "wild_birds.json"), tag="h2")
-            elif did == "measles" and (data_dir / "vaccines.json").exists():
+            if did == "measles" and (data_dir / "vaccines.json").exists():
                 extra = disease_pages.mmr_html(load_json(data_dir / "vaccines.json").get("measles"), share_cards.state_paths())
             body = disease_pages.watch_body(dict(w, name=name), summary, ref, news, extra)
             label, cls = f"{w.get('ytd', 0):,} this year", ""
