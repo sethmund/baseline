@@ -16,9 +16,13 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-INK, PAPER, BAND, GREY = "#0E0E0E", "#F1F0EA", "#DDDAD0", "#8C897F"
-ABOVE, BELOW = "#E2551F", "#1E4FB8"
-HOT = "#F2804F"
+# Lichen, as in site.css. INK is the dark ground of the cards and PAPER the light text on it. Each chart color has
+# one job: COUNT (yellow) for counts, rose for above baseline, steel for below, the text color for within range.
+INK, PAPER, BAND, GREY = "#0B1312", "#E4EEEB", "#DDE6E2", "#7E868C"
+ABOVE, BELOW = "#B42A45", "#3A6A96"                      # on light paper (the matplotlib fallback)
+ABOVE_DK, BELOW_DK, COUNT = "#F2788A", "#86AED6", "#F2C744"   # on the dark cards
+BRAND_DK, MUTED, SOFT = "#7FD3C4", "#94A6A0", "#C3D2CD"
+RULE_DK, BAND_DK, MED_DK = "#26342F", "#1C2A28", "#687B75"
 FONTS = Path(__file__).resolve().parent.parent / "web" / "assets" / "fonts"
 CHROME_NAMES = ("google-chrome", "google-chrome-stable", "chromium", "chromium-browser", "chrome")
 CHROME_PATHS = (r"C:\Program Files\Google\Chrome\Application\chrome.exe",
@@ -61,7 +65,7 @@ def bars_svg(weekly: list, width: int = 470, height: int = 70) -> str:
     top, n = max(vals), len(vals)
     step = width / n
     rects = "".join(f'<rect x="{i * step:.1f}" y="{height - v / top * height:.1f}" width="{max(step - 1.5, 1):.1f}" '
-                    f'height="{v / top * height:.1f}" fill="{HOT}"/>' for i, v in enumerate(vals) if v)
+                    f'height="{v / top * height:.1f}" fill="{COUNT}"/>' for i, v in enumerate(vals) if v)
     return f'<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}">{rects}</svg>'
 
 
@@ -91,20 +95,20 @@ html, body {{ width: 1200px; height: 630px; overflow: hidden; background: {PAPER
 body {{ display: grid; grid-template-rows: 96px 1fr; font-family: Mono, monospace; }}
 header {{ background: {INK}; color: {PAPER}; display: flex; align-items: baseline; gap: 22px; padding: 22px 48px 0; }}
 .mark {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 54px; letter-spacing: -1px; }}
-.tag {{ font-family: Serif, Georgia, serif; font-style: italic; font-size: 28px; color: #d8d6ce; }}
+.tag {{ font-family: Serif, Georgia, serif; font-style: italic; font-size: 28px; color: {SOFT}; }}
 main {{ display: grid; grid-template-columns: 1fr 560px; gap: 36px; padding: 30px 48px 40px; }}
-.strip {{ font-size: 17px; letter-spacing: 1px; text-transform: uppercase; color: #3d3b36; padding-bottom: 14px;
+.strip {{ font-size: 17px; letter-spacing: 1px; text-transform: uppercase; color: #3a4743; padding-bottom: 14px;
           border-bottom: 2px solid {INK}; }}
 h1 {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 72px; line-height: 0.98;
       letter-spacing: -1.5px; margin-top: 34px; }}
 .dark {{ background: {INK}; color: {PAPER}; padding: 26px 30px; display: flex; flex-direction: column; gap: 18px; }}
-.kicker {{ color: {HOT}; font-weight: 600; font-size: 18px; letter-spacing: 2px; }}
-.item {{ border-top: 1px solid #3a3a38; padding-top: 14px; }}
+.kicker {{ color: {BRAND_DK}; font-weight: 600; font-size: 18px; letter-spacing: 2px; }}
+.item {{ border-top: 1px solid {RULE_DK}; padding-top: 14px; }}
 .name {{ font-family: Cond, sans-serif; font-weight: 700; font-size: 30px; }}
-.num {{ font-weight: 600; font-size: 46px; color: {HOT}; line-height: 1.05; }}
+.num {{ font-weight: 600; font-size: 46px; color: {COUNT}; line-height: 1.05; }}
 .big .num {{ font-size: 72px; }}
-.ratio {{ font-weight: 600; font-size: 22px; color: {HOT}; }}
-.vs {{ font-size: 17px; color: #c9c7be; margin: 4px 0 8px; }}
+.ratio {{ font-weight: 600; font-size: 22px; color: {ABOVE_DK}; }}
+.vs {{ font-size: 17px; color: {SOFT}; margin: 4px 0 8px; }}
 .item:not(.big) {{ display: grid; grid-template-columns: auto 1fr; column-gap: 18px; align-items: baseline; }}
 .item:not(.big) .name {{ grid-column: 1 / -1; font-size: 26px; }}
 .item:not(.big) .num {{ font-size: 44px; }}
@@ -154,8 +158,8 @@ def _fonts_css() -> str:
 
 def swoosh_series() -> tuple[list, list, list, list]:
     """A made-up season for the brand images, drawn like a site panel: a winter-peaking baseline band with
-    week-to-week jitter, its median, and this year's line climbing out of the band in late fall. Seeded, so the
-    images are the same every build."""
+    week-to-week jitter, its median, and this year's line dipping under the band in summer, then climbing out
+    of it in late fall. Seeded, so the images are the same every build."""
     rnd = random.Random(47)
     n, now = 52, 46
     season = [0.62 + 0.22 * math.cos((i - 4) / n * 2 * math.pi) for i in range(n)]
@@ -165,26 +169,37 @@ def swoosh_series() -> tuple[list, list, list, list]:
     width = smooth([0.10 + abs(e) for e in noise(0.05)])
     lo = [m - w * 0.9 for m, w in zip(med, width)]
     hi = [m + w * 1.1 for m, w in zip(med, width)]
-    cur = [med[i] + rnd.gauss(0, 0.035) + (0 if i < 36 else 0.62 * ((i - 36) / (now - 36)) ** 1.7) for i in range(now + 1)]
+    dip = lambda i: -0.3 * math.sin(math.pi * (i - 18) / 12) if 18 <= i <= 30 else 0
+    cur = [med[i] + rnd.gauss(0, 0.035) + dip(i) + (0 if i < 36 else 0.62 * ((i - 36) / (now - 36)) ** 1.7)
+           for i in range(now + 1)]
     return lo, hi, med, cur
 
 
 def swoosh_svg(w: int, h: int, k: float) -> str:
     lo, hi, med, cur = swoosh_series()
     n = len(lo)
-    top, bot = max(max(hi), max(cur)) * 1.04, min(lo) * 0.9
+    top, bot = max(max(hi), max(cur)) * 1.04, min(min(lo), min(cur)) * 0.9
     x = lambda i: i * w / (n - 1)
     y = lambda v: h * (top - v) / (top - bot)
-    pts = lambda vs: " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in enumerate(vs))
+    pts = lambda vs, i0=0: " ".join(f"{x(i0 + i):.1f},{y(v):.1f}" for i, v in enumerate(vs))
     band = pts(hi) + " " + " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in reversed(list(enumerate(lo))))
-    ticks = "".join(f'<text x="{x(round(m * 52 / 12)):.0f}" y="{h + 34 * k:.0f}" fill="#77756e" font-size="{20 * k:.0f}" '
+    ticks = "".join(f'<text x="{x(round(m * 52 / 12)):.0f}" y="{h + 34 * k:.0f}" fill="{MED_DK}" font-size="{20 * k:.0f}" '
                     f'font-family="Mono, monospace">{lab}</text>' for m, lab in [(0, "Jan"), (3, "Apr"), (6, "Jul"), (9, "Oct")])
+    # this year's line takes its status color, a stretch at a time: steel under the band, rose over it
+    state = lambda i: "above" if cur[i] > hi[i] else "below" if cur[i] < lo[i] else "within"
+    color = {"above": ABOVE_DK, "below": BELOW_DK, "within": PAPER}
+    runs, start = [], 0
+    for i in range(1, len(cur) + 1):
+        if i == len(cur) or state(i) != state(start):
+            runs.append((state(start), max(start - 1, 0), i))
+            start = i
+    line = "".join(f'<polyline points="{pts(cur[a:b], a)}" fill="none" stroke="{color[st]}" stroke-width="{6 * k:.1f}" '
+                   f'stroke-linejoin="round" stroke-linecap="round"/>' for st, a, b in runs)
     return (f'<svg width="{w}" height="{h + 44 * k:.0f}" overflow="visible">'
-            f'<polygon points="{band}" fill="#262624"/>'
-            f'<polyline points="{pts(med)}" fill="none" stroke="#77756e" stroke-width="{2 * k:.1f}" stroke-dasharray="{7 * k:.0f} {7 * k:.0f}"/>'
-            f'<line x1="0" x2="{w}" y1="{h}" y2="{h}" stroke="#3a3a38" stroke-width="{2 * k:.1f}"/>{ticks}'
-            f'<polyline points="{pts(cur)}" fill="none" stroke="{HOT}" stroke-width="{6 * k:.1f}" stroke-linejoin="round" stroke-linecap="round"/>'
-            f'<circle cx="{x(len(cur) - 1):.1f}" cy="{y(cur[-1]):.1f}" r="{10 * k:.1f}" fill="{HOT}"/></svg>')
+            f'<polygon points="{band}" fill="{BAND_DK}"/>'
+            f'<polyline points="{pts(med)}" fill="none" stroke="{MED_DK}" stroke-width="{2 * k:.1f}" stroke-dasharray="{7 * k:.0f} {7 * k:.0f}"/>'
+            f'<line x1="0" x2="{w}" y1="{h}" y2="{h}" stroke="{RULE_DK}" stroke-width="{2 * k:.1f}"/>{ticks}{line}'
+            f'<circle cx="{x(len(cur) - 1):.1f}" cy="{y(cur[-1]):.1f}" r="{10 * k:.1f}" fill="{color[state(len(cur) - 1)]}"/></svg>')
 
 
 def brand_html(title: str, tagline: str, url: str, width: int, height: int) -> str:
@@ -199,8 +214,8 @@ def brand_html(title: str, tagline: str, url: str, width: int, height: int) -> s
 html, body {{ width: {width}px; height: {height}px; overflow: hidden; background: {INK}; color: {PAPER}; }}
 body {{ padding: {60 * k:.0f}px {72 * k:.0f}px; position: relative; }}
 .mark {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: {184 * k:.0f}px; letter-spacing: -0.025em; line-height: 0.9; }}
-.tag {{ font-family: Serif, Georgia, serif; font-style: italic; font-size: {52 * k:.0f}px; color: #d8d6ce; margin-top: {14 * k:.0f}px; }}
-.url {{ position: absolute; right: {72 * k:.0f}px; top: {78 * k:.0f}px; font-family: Mono, monospace; font-size: {30 * k:.0f}px; color: {HOT}; }}
+.tag {{ font-family: Serif, Georgia, serif; font-style: italic; font-size: {52 * k:.0f}px; color: {SOFT}; margin-top: {14 * k:.0f}px; }}
+.url {{ position: absolute; right: {72 * k:.0f}px; top: {78 * k:.0f}px; font-family: Mono, monospace; font-size: {30 * k:.0f}px; color: {MUTED}; }}
 .chart {{ position: absolute; left: {72 * k:.0f}px; right: {72 * k:.0f}px; bottom: {46 * k:.0f}px; }}
 </style></head><body>
 <div class="mark">{e(title)}</div><div class="tag">{e(tagline)}</div>
@@ -211,15 +226,16 @@ body {{ padding: {60 * k:.0f}px {72 * k:.0f}px; position: relative; }}
 
 def render_brand(img_dir: Path, title: str, tagline: str, url: str) -> list[Path]:
     """Redraw the brand images with the site's fonts: the default link preview (1200x630), the shareable image
-    (1600x900) and the home-screen icon (from favicon.svg). Leaves the committed files alone without Chrome."""
+    (1600x900) and the home-screen icon (from icon.svg, the larger dip-and-spike mark; favicon.svg is the
+    simpler one for browser tabs). Leaves the committed files alone without Chrome."""
     made = []
     for name, w, h in (("og-default.png", 1200, 630), ("share.png", 1600, 900)):
         if screenshot(brand_html(title, tagline, url, w, h), img_dir / name, w, h):
             made.append(img_dir / name)
-    svg = (img_dir / "favicon.svg").read_text(encoding="utf-8")
-    svg = svg.replace('rx="4"', 'rx="0"')   # iOS rounds the corners itself
+    svg = (img_dir / "icon.svg").read_text(encoding="utf-8")
+    svg = svg.replace('rx="7"', 'rx="0"', 1)   # iOS rounds the corners itself
     # Chrome won't open a window as small as 180px, so draw at 3x and scale down (Pillow comes with matplotlib)
-    icon = ('<!doctype html><html><head><style>*{margin:0}html,body{width:540px;height:540px;overflow:hidden;background:#0e0e0e}'
+    icon = ('<!doctype html><html><head><style>*{margin:0}html,body{width:540px;height:540px;overflow:hidden;background:#f2c744}'
             'svg{width:540px;height:540px;display:block}</style></head><body>' + svg + '</body></html>')
     big = img_dir / "apple-touch-icon@3x.png"
     if screenshot(icon, big, 540, 540):
@@ -250,7 +266,7 @@ def render_matplotlib(summary: dict, title: str, path: Path) -> Path:
     fig.text(0.05, 0.75, f"{head['above']} of {head['total'] - head.get('other', 0)} diseases above baseline",
              fontsize=30, color=INK, weight="bold")
     fig.text(0.05, 0.69, f"Last 4 weeks vs. the same weeks in {', '.join(map(str, summary['baseline_years']))} · {label}",
-             fontsize=13, color="#444444")
+             fontsize=13, color="#566661")
 
     ax = fig.add_axes([0.32, 0.08, 0.6, 0.55], facecolor=PAPER)
     for i, (name, r) in enumerate(rows):
@@ -282,7 +298,7 @@ def disease_card_html(title: str, url: str, name: str, line: str, status: str, s
     stands, and its real chart (baseline band and this year's line, or weekly bars for watchlist diseases)."""
     e = html.escape
     host = url.split("//", 1)[-1].rstrip("/")
-    color = {"above": HOT, "below": "#7ea2f0"}.get(status, PAPER)
+    color = {"above": ABOVE_DK, "below": BELOW_DK}.get(status, PAPER)
     w, h = 1056, 300
     if season:
         vals = [v for v in season["band_hi"] + season["this_year"] if v is not None]
@@ -302,8 +318,8 @@ def disease_card_html(title: str, url: str, name: str, line: str, status: str, s
         idx = [i for i in range(n) if season["band_lo"][i] is not None and season["band_hi"][i] is not None]
         band = ("M" + " L".join(f"{x(i):.1f},{y(season['band_hi'][i]):.1f}" for i in idx) + " L"
                 + " L".join(f"{x(i):.1f},{y(season['band_lo'][i]):.1f}" for i in reversed(idx)) + " Z") if idx else ""
-        chart = (f'<svg width="{w}" height="{h}"><path d="{band}" fill="#262624"/>'
-                 f'<path d="{path(season["median"])}" fill="none" stroke="#77756e" stroke-width="2" stroke-dasharray="7 7"/>'
+        chart = (f'<svg width="{w}" height="{h}"><path d="{band}" fill="{BAND_DK}"/>'
+                 f'<path d="{path(season["median"])}" fill="none" stroke="{MED_DK}" stroke-width="2" stroke-dasharray="7 7"/>'
                  f'<path d="{path(season["this_year"])}" fill="none" stroke="{color}" stroke-width="5" stroke-linejoin="round" '
                  f'stroke-linecap="round"/></svg>')
     else:
@@ -311,15 +327,15 @@ def disease_card_html(title: str, url: str, name: str, line: str, status: str, s
         top = max([v for v in vals if v] or [1])
         bw = w / max(len(vals), 1)
         chart = (f'<svg width="{w}" height="{h}">' + "".join(
-            f'<rect x="{i * bw + 2:.1f}" y="{h - v / top * h:.1f}" width="{bw - 4:.1f}" height="{v / top * h:.1f}" fill="{HOT}"/>'
-            for i, v in enumerate(vals) if v) + f'<line x1="0" x2="{w}" y1="{h}" y2="{h}" stroke="#3a3a38" stroke-width="2"/></svg>')
+            f'<rect x="{i * bw + 2:.1f}" y="{h - v / top * h:.1f}" width="{bw - 4:.1f}" height="{v / top * h:.1f}" fill="{COUNT}"/>'
+            for i, v in enumerate(vals) if v) + f'<line x1="0" x2="{w}" y1="{h}" y2="{h}" stroke="{RULE_DK}" stroke-width="2"/></svg>')
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 {_fonts_css()}* {{ margin: 0; padding: 0; box-sizing: border-box; }}
 html, body {{ width: 1200px; height: 630px; overflow: hidden; background: {INK}; color: {PAPER}; }}
 body {{ padding: 44px 72px; position: relative; }}
 .top {{ display: flex; justify-content: space-between; align-items: baseline; font-family: Mono, monospace; font-size: 22px; }}
 .brand {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 34px; letter-spacing: -0.02em; }}
-.url {{ color: {HOT}; }}
+.url {{ color: {MUTED}; }}
 .name {{ font-family: Cond, Arial, sans-serif; font-weight: 700; font-size: 84px; letter-spacing: -0.025em; line-height: 1; margin-top: 30px;
          white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
 .line {{ font-family: Mono, monospace; font-size: 28px; color: {color}; margin-top: 12px; }}

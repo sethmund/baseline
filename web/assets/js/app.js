@@ -16,8 +16,11 @@
   };
   // Colors come from the stylesheet so charts follow light/dark mode.
   const cssVar = (name, fallback) => (getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback);
-  const INK = cssVar("--ink", "#0e0e0e"), BAND = cssVar("--band", "#dddad0"), MED = cssVar("--median", "#6e6b62"),
-    ABOVE = cssVar("--above-fill", "#e2551f"), BELOW = cssVar("--below", "#1e4fb8");
+  const INK = cssVar("--ink", "#12201c"), BAND = cssVar("--band", "#dde6e2"), MED = cssVar("--median", "#7e8c87"),
+    ABOVE = cssVar("--above-fill", "#b42a45"), BELOW = cssVar("--below", "#3a6a96");
+  // On the dark header and In focus block, which stay dark in both modes: yellow is a count, rose is above, steel is below.
+  const COUNT_DK = cssVar("--count-dk", "#f2c744"), ABOVE_DK = cssVar("--above-dk", "#f2788a"),
+    BELOW_DK = cssVar("--below-dk", "#86aed6");
 
   // ---- helpers --------------------------------------------------------------
   function el(tag, attrs, ...kids) {
@@ -258,7 +261,7 @@
     const max = Math.max(1, ...vals);
     const n = values.length, w = 260 / n;
     const chart = svg("svg", { viewBox: "0 0 260 " + height, preserveAspectRatio: "none", "aria-hidden": "true", focusable: "false" });
-    chart.appendChild(svg("rect", { x: 0, y: height - 1, width: 260, height: 1, fill: cssVar("--dark-rule", "#3a3a38") }));
+    chart.appendChild(svg("rect", { x: 0, y: height - 1, width: 260, height: 1, fill: cssVar("--dark-rule", "#26342f") }));
     vals.forEach((v, i) => {
       if (i > last || v <= 0) return;
       const h = Math.max(1.5, (v / max) * (height - 2));
@@ -292,7 +295,7 @@
     return el("div", { class: "tile-rows" }, ...rows.map((r) => {
       const bar = svg("svg", { viewBox: "0 0 100 8", preserveAspectRatio: "none", "aria-hidden": "true", focusable: "false" });
       bar.appendChild(svg("rect", { x: 0, y: 0, width: Math.max(0.8, ((r.value || 0) / max) * 100).toFixed(1), height: 8,
-        fill: r.hot ? cssVar("--hot", "#f2804f") : cssVar("--on-dark-3", "#8c897f") }));
+        fill: r.hot ? COUNT_DK : cssVar("--on-dark-3", "#94a6a0") }));
       return el("div", { class: "tile-row" },
         r.href ? el("a", { class: "tile-row-n", href: r.href, text: r.name }) : el("span", { class: "tile-row-n", text: r.name }),
         el("span", { class: "tile-row-bar" }, bar),
@@ -309,11 +312,11 @@
     const x = (i) => (i / Math.max(n - 1, 1)) * 260;
     const y = (v) => 54 - (v / max) * 50;
     const chart = svg("svg", { class: "tile-season", viewBox: "0 0 260 56", preserveAspectRatio: "none", "aria-hidden": "true", focusable: "false" });
-    chart.appendChild(svg("path", { d: band(season.band_lo, season.band_hi, x, y), fill: cssVar("--dark-band", "#34342f") }));
-    chart.appendChild(svg("path", { d: line(season.median, x, y), fill: "none", stroke: cssVar("--on-dark-3", "#8c897f"),
+    chart.appendChild(svg("path", { d: band(season.band_lo, season.band_hi, x, y), fill: cssVar("--dark-band", "#1c2a28") }));
+    chart.appendChild(svg("path", { d: line(season.median, x, y), fill: "none", stroke: cssVar("--on-dark-3", "#94a6a0"),
       "stroke-width": 1.2, "stroke-dasharray": "3 3", "vector-effect": "non-scaling-stroke" }));
     chart.appendChild(svg("path", { d: line(season.this_year, x, y), fill: "none",
-      stroke: status === "above" ? cssVar("--hot", "#f2804f") : cssVar("--on-dark", "#f1f0ea"),
+      stroke: status === "above" ? ABOVE_DK : status === "below" ? BELOW_DK : cssVar("--on-dark", "#e4eeeb"),
       "stroke-width": 2.2, "vector-effect": "non-scaling-stroke" }));
     return chart;
   }
@@ -382,7 +385,7 @@
       chg !== null ? el("span", { class: "tile-ratio" + (chg > 0 ? "" : " calm"), text: (chg >= 0 ? "up " : "down ") + Math.abs(chg) + "% in 3 weeks" }) : null,
       el("span", { class: "tile-vs", text: "hospital admissions, week ending " + shortDate(lastDate) +
         (end && end.q50 ? " · forecast " + fmtNum(Math.round(end.q50)) + " by " + shortDate(end.date) : "") }),
-      weeklyBars(obs.slice(-26).map((o) => o[1]), cssVar("--hot", "#f2804f"), 36),
+      weeklyBars(obs.slice(-26).map((o) => o[1]), COUNT_DK, 36),
       facts ? el("span", { class: "tile-where", text: facts }) : null,
       more());
   }
@@ -418,7 +421,7 @@
         big && w.ratio ? el("span", { class: "tile-ratio", text: w.ratio + "× last year" }) : null,
         el("span", { class: "tile-vs", text: since(w.prev_ytd) }),
         weekly ? el("span", { class: "tile-vs", text: fmtNum(w.last4) + " in the last 4 weeks" }) : null,
-        weekly ? weeklyBars(w.weekly, big ? cssVar("--hot", "#f2804f") : cssVar("--on-dark-2", "#c9c7be"), big ? 64 : 36) : null,
+        weekly ? weeklyBars(w.weekly, big ? COUNT_DK : cssVar("--on-dark-2", "#c3d2cd"), big ? 64 : 36) : null,
         weekly && big ? weekAxis(w.weekly.length) : null,
         big ? leadStates(w) : where ? el("span", { class: "tile-where", text: where + (more > 0 ? " · +" + more + " more" : "") }) : null,
         big ? el("span", { class: "tile-more", text: "Details →" }) : null);
@@ -489,7 +492,7 @@
       el("td", { class: "num wl-ytd" + (up ? " wl-up" : "") }, fmtNum(w.ytd)),
       el("td", { class: "num wl-prev", "data-label": "last year" }, fmtNum(w.prev_ytd)),
       el("td", { class: "num wl-4w" + (weekly ? "" : " wl-na"), "data-label": "last 4 wks" }, weekly ? fmtNum(w.last4) : "–"),
-      el("td", { class: "wl-spark" }, weekly ? weeklyBars(w.weekly, w.high_consequence ? cssVar("--hot", "#f2804f") : cssVar("--on-dark-2", "#c9c7be"), 22) : null),
+      el("td", { class: "wl-spark" }, weekly ? weeklyBars(w.weekly, w.high_consequence ? COUNT_DK : cssVar("--on-dark-2", "#c3d2cd"), 22) : null),
       el("td", { class: "wl-where" }, where + (more > 0 ? " · +" + more : "")));
   }
 
