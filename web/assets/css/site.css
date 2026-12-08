@@ -118,7 +118,6 @@ p { margin: 0; }
 body[data-adv="covid"] section[data-for]:not([data-for~="covid"]),
 body[data-adv="flu"] section[data-for]:not([data-for~="flu"]),
 body[data-adv="rsv"] section[data-for]:not([data-for~="rsv"]),
-body[data-adv="measles"] section[data-for]:not([data-for~="measles"]),
 body[data-adv=""] main { display: none; }
 .adv-map h2 { margin-bottom: 8px; }
 body[data-adv] .fc-grid { grid-template-columns: minmax(0, 760px); }   /* one disease per page: one wide card */
@@ -503,6 +502,20 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .dz-map .dz-sources { margin-top: 8px !important; border-top: 0; padding-top: 0; }
 @media (max-width: 640px) { .dz-map iframe { height: 460px; } }
 .dz-note { font-size: 14px; color: var(--muted); font-style: italic; }
+/* measles: kindergarten MMR coverage; novel flu and Advanced H5: wild birds */
+.dz-vx { margin-top: 40px; }
+.dz-vx .dz-stats { margin-bottom: 4px; }
+.us-map .st.nd, .nd-key { fill: var(--band2); }
+.dz-where-p { font-family: var(--mono); font-size: 14px; line-height: 1.7; }
+.h5-sub { font-size: 24px; margin-top: 18px; }
+.wb { margin-top: 32px; border-top: 1px solid var(--rule); padding-top: 14px; }
+.wb h2, .wb h3 { font-size: 24px; }
+.wb-lede { font-family: var(--mono); font-size: 14px; margin-top: 6px; }
+.wb-lede b { font-size: 22px; font-weight: 600; color: var(--count); }
+.wb-rows { display: grid; grid-template-columns: minmax(90px, 140px) minmax(0, 1fr) 44px; gap: 6px 12px; align-items: center;
+  font-family: var(--mono); font-size: 13px; margin-top: 12px; max-width: 560px; }
+.wb-bar { width: 100%; height: 9px; display: block; }
+.wb-n { text-align: right; }
 .dz-where p { font-family: var(--mono); font-size: 14px; line-height: 1.7; }
 .dz-where-k { display: inline-block; min-width: 64px; text-transform: uppercase; font-size: 12px; color: var(--muted); }
 .dz-news-list { list-style: none; padding: 0; }

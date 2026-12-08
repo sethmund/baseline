@@ -1,5 +1,5 @@
 """Link previews for the Advanced pages: one card per section (forecast, Rt, wastewater, H5, vaccination,
-measles map), drawn from the same data files the page uses, so a shared link shows that section's map or chart
+), drawn from the same data files the page uses, so a shared link shows that section's map or chart
 and its headline number.
 
 Link-preview crawlers never see a #section, and GitHub Pages serves the same file whatever the ?query, so each
@@ -31,7 +31,7 @@ VX_COLORS = ["#6e1428", "#b42a45", "#eba9b8", "#f6dde3"]   # lower coverage, hot
 KEYS = {"covid": ("covid", "COVID-19", "SARS-CoV-2"), "flu": ("flu", "Influenza", "Influenza A virus"),
         "rsv": ("rsv", "RSV", "RSV")}
 SECTION_NAMES = {"forecasts": "Forecast", "flu": "State forecast", "rt": "Rt", "wastewater": "Wastewater",
-                 "h5": "A(H5) in wastewater", "vaccines": "Vaccination", "measles": "Cases"}
+                 "h5": "A(H5) in wastewater", "vaccines": "Vaccination"}
 
 
 def day(iso: str) -> str:
@@ -169,32 +169,6 @@ def cards(data_dir: Path, paths: dict) -> dict:
     if ("flu", "forecasts") in out:
         out[("flu", "flu")] = dict(out[("flu", "forecasts")], title="Flu forecast by state")
 
-    m = vx.get("measles") or {}
-    if m.get("national") and m.get("states"):
-        cuts = [90, 92.5, 95]
-        fills = {x["name"]: VX_COLORS[sum(1 for c in cuts if x["mmr"] >= c)] for x in m["states"] if x.get("mmr") is not None}
-        line = f"of kindergartners had both MMR doses, {m['year']} school year · {pct(m['national']['exempt'])} exempt"
-        out[("measles", "vaccines")] = {"title": "Kindergarten MMR coverage", "desc": f"{pct(m['national']['mmr'])} {line}.",
-                                        "big": pct(m["national"]["mmr"]), "line": line, "visual": map_svg(paths, fills, W, H),
-                                        "legend": [("under 90%", VX_COLORS[0]), ("90–92.5%", VX_COLORS[1]),
-                                                   ("92.5–95%", VX_COLORS[2]), ("95%+", VX_COLORS[3])]}
-    base = read("baseline.json")
-    w = next((x for x in base.get("watchlist", []) if x["id"] == "measles"), None)
-    if w and w.get("ytd"):
-        ytd = {}
-        for f in sorted((data_dir / "areas").glob("*.json")):
-            a = load_json(f)
-            n = ((a.get("watch") or {}).get("measles") or {}).get("ytd")
-            if n and a.get("area") not in ("US", "NYC"):
-                ytd[a.get("name", "").replace(" (excluding NYC)", "")] = n
-        steps = [(1, "#f6dde3"), (10, "#eba9b8"), (100, "#b42a45"), (500, "#6e1428")]
-        fills = {k: next(c for lo, c in reversed(steps) if n >= lo) for k, n in ytd.items()}
-        cur = base["current"]
-        line = f"US measles cases in {cur['year']} through week {cur['week']} · {w['ytd'] / max(w['prev_ytd'], 1):.1f}× last year"
-        out[("measles", "measles")] = {"title": "Measles cases", "desc": f"{w['ytd']:,} {line}.", "big": f"{w['ytd']:,}",
-                                       "line": line, "visual": map_svg(paths, fills, W, H),
-                                       "legend": [("1–9", steps[0][1]), ("10–99", steps[1][1]), ("100–499", steps[2][1]),
-                                                  ("500+", steps[3][1])]}
     return out
 
 
