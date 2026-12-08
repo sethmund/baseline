@@ -874,9 +874,35 @@
     }
     if (ADV === "flu") { setupFlu(); setupH5(); }
     setupVaccines();
+    // the jump list keeps only sections that have something to show
+    document.querySelectorAll(".adv-toc a").forEach((a) => {
+      const sec = document.getElementById(a.dataset.sec);
+      a.hidden = !sec || sec.hidden || !!sec.closest("[hidden]");
+    });
+    markToc();
     await openFromUrl();
     ready = true;
     document.querySelectorAll("button.share").forEach((b) => b.addEventListener("click", () => share(b)));
+  }
+
+  // The jump list marks the section you're reading: the last one whose top has scrolled past the list.
+  function markToc() {
+    const links = [...document.querySelectorAll(".adv-toc a")].filter((a) => !a.hidden);
+    if (!links.length) return;
+    const update = () => {
+      let cur = links[0];
+      for (const a of links) {
+        const sec = document.getElementById(a.dataset.sec);
+        if (sec && sec.getBoundingClientRect().top <= 80) cur = a;
+      }
+      if (cur.hasAttribute("aria-current")) return;
+      links.forEach((a) => { if (a === cur) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
+      const toc = cur.parentElement;   // keep the marked link in view when the list is wider than the screen
+      if (cur.offsetLeft < toc.scrollLeft || cur.offsetLeft + cur.offsetWidth > toc.scrollLeft + toc.clientWidth)
+        toc.scrollLeft = cur.offsetLeft - 16;
+    };
+    window.addEventListener("scroll", update, { passive: true });
+    update();
   }
 
   // Open the view a shared link names. State codes are postal codes (TX); names work too.

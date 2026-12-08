@@ -222,6 +222,16 @@ ADVANCED = [
 ADV_SECTIONS = {"covid": ["forecasts", "rt", "wastewater", "vaccines"],
                 "flu": ["forecasts", "flu", "rt", "wastewater", "h5", "wildbirds", "vaccines"],
                 "rsv": ["forecasts", "rt", "wastewater", "vaccines"]}
+# the jump list under the tabs: one link per section this disease's page shows, in page order
+ADV_LABELS = {"forecasts": "Forecast", "flu": "By state", "rt": "Rt", "wastewater": "Wastewater", "h5": "A(H5)",
+              "wildbirds": "Wild birds", "vaccines": "Vaccination"}
+
+
+def adv_toc(i: str) -> str:
+    links = "".join(f'<a href="#{s}" data-sec="{s}">{ADV_LABELS[s]}</a>' for s in ADV_SECTIONS[i])
+    return f'<nav class="adv-toc" aria-label="On this page">{links}</nav>'
+
+
 # Measles left Advanced: its map and MMR coverage are on the measles page. Old links go there.
 ADV_RETIRED = {"measles": ("/disease/measles/", {"measles": "", "vaccines": "#mmr"})}
 RELATIVE = re.compile(r'(href|src)="(?!https?:|/|#|mailto:|data:|\{)([^"]+)"')
@@ -261,7 +271,7 @@ def build_advanced(out: Path, values: dict, data_dir: Path) -> list[str]:
     urls = []
     for i, name, desc, sources in ADVANCED:
         page = dict(values, ADV_ID=i, ADV_NAME=html.escape(name), ADV_DESC=html.escape(desc), ADV_URL=f"advanced/{i}/",
-                    ADV_TABS=tabs(i), ADV_SOURCES=html.escape(sources), WILD_BIRDS=wild_birds if i == "flu" else "",
+                    ADV_TABS=tabs(i), ADV_TOC=adv_toc(i), ADV_SOURCES=html.escape(sources), WILD_BIRDS=wild_birds if i == "flu" else "",
                     **({"OG_IMAGE": html.escape(f"{base}/{page_og[i]}")} if i in page_og else {}))
         text = RELATIVE.sub(lambda m: f'{m.group(1)}="/{m.group(2).removeprefix("./")}"', render(template, page))
         folder = out / "advanced" / i
@@ -270,7 +280,7 @@ def build_advanced(out: Path, values: dict, data_dir: Path) -> list[str]:
         urls.append(f"advanced/{i}/")
     # the stub: same page, no disease, so its script redirects (keeping ?query#hash) to the right one
     stub = dict(values, ADV_ID="", ADV_NAME="Advanced", ADV_DESC="Forecasts, Rt, wastewater and vaccination coverage.",
-                ADV_URL="advanced/covid/", ADV_TABS=tabs(""), ADV_SOURCES="", WILD_BIRDS="")
+                ADV_URL="advanced/covid/", ADV_TABS=tabs(""), ADV_TOC="", ADV_SOURCES="", WILD_BIRDS="")
     (out / "advanced.html").write_text(render(template, stub), encoding="utf-8")
     for i, (target, sections) in ADV_RETIRED.items():
         for rel, hash_ in [("", "")] + [(f"{s}/", h) for s, h in sections.items()]:

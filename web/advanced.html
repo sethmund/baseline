@@ -44,12 +44,13 @@
     <span class="strip-right" id="strip-updated"></span>
   </div>
   {{ADV_TABS}}
+  {{ADV_TOC}}
   <noscript><p class="noscript">The charts on this page need JavaScript. The data files are in <a href="data/forecasts.json">data/</a>.</p></noscript>
 
   <section id="forecasts" class="section-first" data-for="covid flu rsv" aria-labelledby="fc-title">
     <div class="section-head">
       <div>
-        <h2 id="fc-title">Forecast for the next three weeks</h2>
+        <h2 id="fc-title"><a class="hlink" href="#forecasts">Forecast for the next three weeks</a></h2>
       </div>
       <div class="filters" role="group" aria-label="Forecast target" id="fc-target">
         <button type="button" data-target="hosp" aria-pressed="true">Hospital admissions</button>
@@ -73,7 +74,7 @@
   <section id="flu" data-for="flu" aria-labelledby="flu-title">
     <div class="section-head">
       <div>
-        <h2 id="flu-title">Flu admissions forecast by state</h2>
+        <h2 id="flu-title"><a class="hlink" href="#flu">Flu admissions forecast by state</a></h2>
       </div>
       <div class="filters" role="group" aria-label="Forecast source" id="flu-source">
         <button type="button" data-s="ens" aria-pressed="true">FluSight ensemble</button>
@@ -105,7 +106,7 @@
   <section id="rt" data-for="covid flu rsv" aria-labelledby="rt-title">
     <div class="section-head">
       <div>
-        <h2 id="rt-title">Effective transmission number (Rt estimate)</h2>
+        <h2 id="rt-title"><a class="hlink" href="#rt">Effective transmission number (Rt estimate)</a></h2>
       </div>
       <div class="filters" role="group" aria-label="Disease" id="rt-disease"></div>
     </div>
@@ -123,7 +124,7 @@
   <section id="wastewater" data-for="covid flu rsv" aria-labelledby="ww-title">
     <div class="section-head">
       <div>
-        <h2 id="ww-title">Wastewater viral activity</h2>
+        <h2 id="ww-title"><a class="hlink" href="#wastewater">Wastewater viral activity</a></h2>
       </div>
       <div class="filters" role="group" aria-label="Virus" id="ww-virus"></div>
     </div>
@@ -137,7 +138,7 @@
   <section id="h5" data-for="flu" aria-labelledby="h5-title" hidden>
     <div class="section-head">
       <div>
-        <h2 id="h5-title">Avian influenza A(H5)</h2>
+        <h2 id="h5-title"><a class="hlink" href="#h5">Avian influenza A(H5)</a></h2>
       </div>
     </div>
     <h3 class="h5-sub">Wastewater</h3>
@@ -152,7 +153,7 @@
   <section id="vaccines" aria-labelledby="vx-title">
     <div class="section-head">
       <div>
-        <h2 id="vx-title">Vaccination coverage</h2>
+        <h2 id="vx-title"><a class="hlink" href="#vaccines">Vaccination coverage</a></h2>
       </div>
     </div>
     <p class="dek-ink" id="vx-lede"></p>
