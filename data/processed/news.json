@@ -163,6 +163,29 @@
     "base_score": 4.5
   },
   {
+    "id": "024c21504c3d",
+    "title": "The brutal killing of a Chinese chef in NYC brings back COVID-era fears for Asian Americans",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOWc3dFpnMHpZckszTWNHOTlIaC1PRlRxRWhNOEtWRnhncHBfcmZKaXlReU5yLUdFenlDYWtDMTVlWDV2Zjc4TWNWbXlodEZ0Z1ZvMGlQM3VqM0FvU3VyOXV6TnY2ZjhwWURDZ1VXY2UzWk95SWd4QXg0MmZieXJheXRmeFZ1WFFFZzVGMEI0UTl0YjBPaTFfMWNZZlhEMGpNTTVGVA?oc=5",
+    "domain": "apnews.com",
+    "outlet": "AP News",
+    "tier": "wire",
+    "published_at": "2026-12-09T00:11:00+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "New York City",
+    "score": 7.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
+  },
+  {
     "id": "74f2c173840a",
     "title": "Epidemiologists release measles death criteria, urge CDC to use state counts",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOVFsMDc4ZzVadjVmeXI1SmMtWGJLZWlXS2JmNUZXNnpCazJHbmREaldTUWo2MGdfQnFscEVodDFXZ3Nha29UOGlLa29hc2hXMV9fUzlnX3doLVNqUVNoT2x5R1d4TmZsemhSckl3SXpWQVNWMW1qTEVTUllGejIya1dRenc3U1nSAYwBQVVfeXFMT0tPQm4zSDRSeG85OHZtV0ZuT2RITExxbHpNa1Ztc3BfTHE5OWVrOTM4aUtOc3RTNUxHbVlpQXZuMDZHNkVPZFN3OXQxTXZCM1ozamJXV0FaelI1VU50bG9OYU9BUko3Q0ZoQ0ZkRXlkVFhxZFMydDllb0pub3RFc2lpbks1WUFHOVk4Uk8?oc=5",
@@ -597,29 +620,6 @@
     "base_score": 5.0
   },
   {
-    "id": "80a620e20866",
-    "title": "Flu Cases Rise Across South Florida as Hospitals Report a Patient Surge",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qczFyU2xRaTNzWFVydVpIdTVqYXNkaHB4WnlXQjBvY1M4a3hFZmNuRUxqNHNjT2QyRFVmOFRqS3UzZk9DanU3Y3lHcmVUQTdEUzRUdmlDLTFuMFNobE1hUkJXdE11M3R5RTZxVjByTDc1SUloWnZ3MExjSmJvZw?oc=5",
-    "domain": "wisevoter.com",
-    "outlet": "Wisevoter",
-    "tier": "local",
-    "published_at": "2026-12-09T00:34:00+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "Florida",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "8e2f8c9c936e",
     "title": "Anixa Biosciences Announces Positive Data from Completed Breast Cancer Vaccine Phase 1 Trial at 2026 San Antonio Breast Cancer Symposium",
     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUFFxUHpnZ3NVM1RUbFd4b0JYMXRqa1VGS0drS1MzSWM5MlFzNnI5UnFXXy11ZGdqMGJsVS0tc3lxSlNmT25zTVFWbTlTZ1VSTkhNOVBDSWpQVENTMnc4NGkyTXE3aUR1c1E3Nk9LZTJqc1VCUGNsS2xvX05tNFluVlhabGx5dFBIb2JOVnZieUFSSHpvd0ZpMnRWT0Q2X0Y4d3hpQnBEeGpLd0JSa2RUSWpMU1ptdnNMcm1Wc0pWMzdKU2c4bE92eC1pVmdORDZHNnZUck4zNldId3pvQncxQnVKWE5iVmh6QzdCZlVfbGIzOUlKaElwcjc1akFlS0QtcEJmYWM2cw?oc=5",
@@ -662,6 +662,29 @@
     "ref": "",
     "topic": "",
     "base_score": 7.0
+  },
+  {
+    "id": "80a620e20866",
+    "title": "Flu Cases Rise Across South Florida as Hospitals Report a Patient Surge",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qczFyU2xRaTNzWFVydVpIdTVqYXNkaHB4WnlXQjBvY1M4a3hFZmNuRUxqNHNjT2QyRFVmOFRqS3UzZk9DanU3Y3lHcmVUQTdEUzRUdmlDLTFuMFNobE1hUkJXdE11M3R5RTZxVjByTDc1SUloWnZ3MExjSmJvZw?oc=5",
+    "domain": "wisevoter.com",
+    "outlet": "Wisevoter",
+    "tier": "local",
+    "published_at": "2026-12-09T00:34:00+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "Florida",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "93b03d34d308",
@@ -780,29 +803,6 @@
     "base_score": 7.0
   },
   {
-    "id": "fdc25b883c27",
-    "title": "What counts as a measles death? US group says state officials should make the call",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX0xjYkt3QTRHNWtfVk8wQU9uWE8xVUNIaHI4YUQwNk02YlF6SUxZZW1YOVliT2ZWdE5mZk9pMlVKSkE5d3IzYTBPN1k0bVpKQzRSUGJSQ1BpanMyQ2VZREhQeTczZkhLV3MxQklDR2FSTFIzMTQ1LXhraTVna2lLR2c0eXZydkFBSWt0WkcwdEEyRThLZWFWaW1iMjRRaGFxNW15QUpodHl0RXppVUpVdGVMTzAzZV94aS1MN0diMzlvMjZ3SnB0SA?oc=5",
-    "domain": "theguardian.com",
-    "outlet": "The Guardian",
-    "tier": "national",
-    "published_at": "2026-12-08T15:15:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.0
-  },
-  {
     "id": "4a3f56b66b98",
     "title": "US measles death count climbs as cases surge",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTTZtLUpxWnh0eDFTT0VsUlZxTXljYmVNb2hWNzVMc183dF9aMDNQVDZzcDVOSkxaZzVLeDVRaDVLUk5XWDhaU216MXpsQ01seXVmMmEwWkQtaHU3dnI1clZmZjNHd042ZDlJMnQ2TElEZHpXVmZPY29vNWlyWERDVDQ4ZE1mYnUtVWxHTkhDLWt6RHhOQUliODI0bGVuTjB1ZFNkY21wdXNRLXhBWFNYZmZzR3E?oc=5",
@@ -824,6 +824,29 @@
     "ref": "",
     "topic": "",
     "base_score": 5.0
+  },
+  {
+    "id": "fdc25b883c27",
+    "title": "What counts as a measles death? US group says state officials should make the call",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX0xjYkt3QTRHNWtfVk8wQU9uWE8xVUNIaHI4YUQwNk02YlF6SUxZZW1YOVliT2ZWdE5mZk9pMlVKSkE5d3IzYTBPN1k0bVpKQzRSUGJSQ1BpanMyQ2VZREhQeTczZkhLV3MxQklDR2FSTFIzMTQ1LXhraTVna2lLR2c0eXZydkFBSWt0WkcwdEEyRThLZWFWaW1iMjRRaGFxNW15QUpodHl0RXppVUpVdGVMTzAzZV94aS1MN0diMzlvMjZ3SnB0SA?oc=5",
+    "domain": "theguardian.com",
+    "outlet": "The Guardian",
+    "tier": "national",
+    "published_at": "2026-12-08T15:15:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 6.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
   },
   {
     "id": "eb974bf378e0",
@@ -870,29 +893,6 @@
     "base_score": 6.0
   },
   {
-    "id": "b05ac7e7a66e",
-    "title": "Kennedy Jr. says US ‘committed to regaining measles elimination status’",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVg2S01oZlI3UEI0X3BwbG9zYjRteGxGLTdqSURxOW1RdENNRmlsVE5LUUNtVnBtYVVIX3ZCQlhPTUdrNWV2SXd6WDBKRFhkY2E3dkRnbFhQZEFKOXJIV0drcVhGTGxnd0d2MEZUMnZzSlMwcHVWWG82c2Q0Rll0cmdGdU5UbHlQN3hUcdIBkgFBVV95cUxOQ21LeDFuOG9XcW52NDZYcVBOY3VMaXo3Y1NsM1VfalZWM2lYblBLcURkWTExdGZyTTFrdlBNMkVKUm0wb2pLZXZaUURDdEsyUndUb3RpM01lQVdqdXpoV0pmLWMzc01pX0RXN2Z1b0VOQUdyOHEzY2lSS3pYaGtwLVA0TF9mRDQyS3NKck5QdFNFdw?oc=5",
-    "domain": "thehill.com",
-    "outlet": "The Hill",
-    "tier": "national",
-    "published_at": "2026-12-08T17:40:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "f0c93a6e6ff4",
     "title": "Church Loses Bid for Connecticut Religious Vaccine Exemptions",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ0dlWkJia1BHX3NmZnNtNmNTdmV2OU8yM3FWNzRleS1GTzRONFFSRHlaNGp3RFlWZTl0UnNtV3dTbFBPTUpKTzBDbEd0Z3JkbFBiU3ZoQkpDVTQ4MzJlTjgyd1RjZERVWXpRcXB0bWo3WHJ5dWdmcmJYakxkTWM0ZFo1ZlBqRXNpYlNDUHdJNDRqdU1NdjFueTB2N0xWQjJiMlhSOTBjNVlVZ2dfSE1LNnp5UXRoZmc?oc=5",
@@ -936,6 +936,73 @@
     "base_score": 4.5
   },
   {
+    "id": "afed0796f258",
+    "title": "Over 60% of Ebola deaths in DR Congo occur outside centers — Health Policy Watch",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeFRKUmxfNlNMX1FsaVRVWmViUXZaLW1hSWZyYkJwUjNZQ3lMTFdJUXI3Z0FvdkcwZlQxOGYyTDYyWFRRWkVzWXYyeTlEZXJtN01MVGFvdkhleS1TNjBhaS1sSGNQb2hiSGVIdjZxNURXZzNFUVVjYVhLMDJXYkJBaXRkY3hQZUVOU3E0QnFmdWc0WTNHUUxSU3d4MDI2Rng5ZVZRTzIxdGFLNmVZYXNnOVVFU0E4N0gzSjVN?oc=5",
+    "domain": "ua.news",
+    "outlet": "UA.NEWS",
+    "tier": "local",
+    "published_at": "2026-12-09T07:06:12+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Congo",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
+    "id": "945344e94c91",
+    "title": "Public health officials standardize definition of measles death",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdHJLbFY5bGRIT24wcnpWLU5JUlpaMXIxWnBnSEJvTHBhT1lwRHVrOXNlbTdYVDN0QnhmQjVxRTRZSmxqaEFhc3JwdU9jcVFPWnZtYUgxNzRqTWRkeGJUZ2N4UEEwU3hSLVVpN0w1M3YzZmNjYTRNcEcyVk54TVhGb1JjbGRDR25ZZlJGd2ZzbDA1VENXcFlJX090YlpoTUdmdUhfWk5Lb0hIWjR2T1pycTF0RVBkLUplVjIyLVdpei11RDhfOWdobmVybUY3UXVhR2VoRnFGN0R6cXNTMlEycy1KbXpTUHFPYi16bVlBeEg?oc=5",
+    "domain": "thedailynewsonline.com",
+    "outlet": "TheDailyNewsOnline.com",
+    "tier": "local",
+    "published_at": "2026-12-09T07:00:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
+    "id": "b05ac7e7a66e",
+    "title": "Kennedy Jr. says US ‘committed to regaining measles elimination status’",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVg2S01oZlI3UEI0X3BwbG9zYjRteGxGLTdqSURxOW1RdENNRmlsVE5LUUNtVnBtYVVIX3ZCQlhPTUdrNWV2SXd6WDBKRFhkY2E3dkRnbFhQZEFKOXJIV0drcVhGTGxnd0d2MEZUMnZzSlMwcHVWWG82c2Q0Rll0cmdGdU5UbHlQN3hUcdIBkgFBVV95cUxOQ21LeDFuOG9XcW52NDZYcVBOY3VMaXo3Y1NsM1VfalZWM2lYblBLcURkWTExdGZyTTFrdlBNMkVKUm0wb2pLZXZaUURDdEsyUndUb3RpM01lQVdqdXpoV0pmLWMzc01pX0RXN2Z1b0VOQUdyOHEzY2lSS3pYaGtwLVA0TF9mRDQyS3NKck5QdFNFdw?oc=5",
+    "domain": "thehill.com",
+    "outlet": "The Hill",
+    "tier": "national",
+    "published_at": "2026-12-08T17:40:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "87b10561526c",
     "title": "Nearly 15,000 dengue cases, 4 deaths raise alarm in Vietnam’s Central Highlands province",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT1NFVldlWXBtbVVRaUhOaVJmd29kYktIR3pIZ0FqbzM5Qnk2bzhVVkdRYkdZMDRPNGZpOV84d3k1akxZU3o2cjhJdXBHLTlMTTVuQVpCVWpvZ2Eyb2YtcXdMT1A0X3dtMkV1bGpaTDdlMWUyZm4tUVhmbVVmOExyeDZuYURoenpTM2hxN1dpNXB0RFYydzd3UjBwWVVKZlZFbVk1YXRZOU00X2NQemxxajNZNmNuUDlYQmRsVngtbHAyTkJhbWZ3YlBLSzM?oc=5",
@@ -958,6 +1025,26 @@
     "ref": "",
     "topic": "",
     "base_score": 8.5
+  },
+  {
+    "id": "2479f477646a",
+    "title": "Bharat Biotech to take experimental TB vaccine MTBVAC into key Phase 3 efficacy trial in India",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZnhlV0x2TksxbHJ3NWpFVVo2UUVpYmRUY3NxZmlkTUlVYXg4dUs3Y3FFOG5MRV9pWVpFNzNOS0NqU0Q0VzAzbWFXRU4wMHA2WTdxY1VTa3lFbVBYRHNPRGJoYTFFMEdaVWpnNTExVkw3T1B4RGNMR1pXa2p4SUxlRWlMdzRSVWl0OUVWZ3pSUngtLUJ4eXotaWp3MW1YbDVobDIwMFp1eVNZbXdId2tIdjl3WGpLSVJpZzVZdDNxa0ZfNUdJUENwMWln0gHPAUFVX3lxTE5fTXI0RTdNVFpCVEJrQzFObjlzRGN2ejFFV3g4UkplZ29uMHU2TmluUTcwVFhtTzhCYlNHbDdRVmFqREpsVm45cWUtcXJwVFFyckh6ZVBqM3Z4Xzc3MTIwcDdlNFlQOUtlV3pNSzUyeXp5STBYeVdiZ0pVNVNVV0xjcnZQMGNScmdLWTJiVkhBeXIxQldia2liVEpMY19FNWZyV3J3NHpUQU4zaG9zbjZyN3RFV3RteU9XbHBfNEgtRFVfR2ZqeXNlU2w2YkN3cw?oc=5",
+    "domain": "theprint.in",
+    "outlet": "ThePrint",
+    "tier": "local",
+    "published_at": "2026-12-09T04:33:39+00:00",
+    "pathogens": [],
+    "location": "India",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "clinical_amr"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
   },
   {
     "id": "13985a9a6ac2",
@@ -1185,51 +1272,26 @@
     "base_score": 6.5
   },
   {
-    "id": "57401f237c53",
-    "title": "CDC Tracks Salmonella Outbreak Linked To Raw Oysters Across 16 US States: 37 Sick, 9 Hospitalised",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZ0pZaTdQZF9EeW5MRGpiSkYyMW1sTDFpU1FwdlhFMVV3RS0zQi1FTTBpaVNqZERlVG1ocDBQQkpiVzMwVWVhV0ZlSW1iQmpXOWhMeGR6RjBQMThQQmNFYl93V0lSR3ZXZXRLUERsRXE3Z0hpM2hTRFlwTUpiVDQxdl9PS1czenVHNXBTazZOTkVPUkNpYWw4dUFHRXFENHVZMWI3OEhCSkdkU1I3MXRKVmJsWXZxNnhkS2JVcEg3dkRsOEVxVE5SX0lZc01PYk9BOTNkazFQOHBGYm80RTlXUElNcmx6dDUw?oc=5",
-    "domain": "healthandme.com",
-    "outlet": "Health and Me",
+    "id": "ab95bf00c9f9",
+    "title": "SCPH Urges Community to Get Vaccinated as Flu-Related Deaths Increase",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcWhsTFpHMFhRR044M1prYmRVWnNKMkhMYzByT0FoMDQ3X1dnbkluUUZrSjI5dzl1UFFSN0FVWlI4SzI5RmpON1FkemNzSGNOTGQtbHFfcjBmWTY0M2Q0ZlowQXN4dHJraWt4ZlhkRWY0eVEwWWlLTWRKSnYzLXhZQkstQi1RZUpVd0NIR1h4MTk1VUxJTGx2U0pzRnJXSEl2UTlyaHh1aHZvdDlVR184eUNBQzc4V0pTelRv?oc=5",
+    "domain": "carmichaeltimes.com",
+    "outlet": "Carmichael Times",
     "tier": "local",
-    "published_at": "2026-12-09T04:00:00+00:00",
+    "published_at": "2026-12-08T19:11:29+00:00",
     "pathogens": [
-      "Salmonella"
+      "Influenza"
     ],
     "location": "",
-    "score": 3.0,
+    "score": 3.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "policy",
-      "research_coverage",
-      "us"
+      "mortality"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 3.0
-  },
-  {
-    "id": "3e2b9853b5c0",
-    "title": "Suspiros Cakes Recalled for Listeria: 29 Flavors, Six Lot Codes, Sold From Refrigerated Cases at Suspiros Stores in Arizona and California November 20 to December 2",
-    "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQemlRaWRkVzZ1bVZjMVY2OGtVa0JCaFJrWjlFOWtXNDNGeTgwdGJFcUlHbGJQT2ZRc2ZoZmxVR2Z3VkxEMWUxR19abEhJaHNEbURpOWJyQWp5WGk4MlY5d0cyRHJTM3JLSFR0cjZoa0dsc1lFb01DamNlSEdIUmtwcUFHc1pzVnZCemZvYzRzOHhxeU92RmtMU1lNS1Nzcng2VEMzdVppZHhMakFmUlcxUzl1dGtXYW1tOVY1N3ZDQmd2Z05EZHlLLWpVcl9PbHNRVnNxX3ZBR18wVTF4QWNlazdLNks4Z0N0QllTel90NWRnNGNZVGVqY21tdU42T3ZhMHdrNFpqR0ZKVnN0UVM5ZDFjb0Z6V19Ca3ZEUDhlTWJEUHl0QVFlTUJBdjBHcmoycTFieFpHQTV1T2tjb0g5MlJuTHpEdw?oc=5",
-    "domain": "foodpoisonjournal.com",
-    "outlet": "Food Poison Journal",
-    "tier": "local",
-    "published_at": "2026-12-07T20:26:15+00:00",
-    "pathogens": [
-      "Listeria"
-    ],
-    "location": "California",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
+    "topic": "policy",
+    "base_score": 3.5
   },
   {
     "id": "e30aa518d581",
@@ -1292,65 +1354,5 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
-  },
-  {
-    "id": "9b581a58c804",
-    "title": "Bharat Biotech to begin Phase III TB vaccine trials in India in early 2027",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTWVSQXJmcElpYzAyQ0RrT3cxOW9XRFJDdXE1RFpWaEh0aExhbnQ1ckw1dEVYeDFSaHU4ODdENVh2NUVhelZhaVlPRExKRzh3Smkzc1hoV0t6XzFoNFJ3Rm0xd0JsRUpsWm9VODJ4RzFtRGI2OXZGbTBuMnB6Y2hjU2ZyQ3BBLVp5dmZOY1RMTExBZjBZS2h5Q3JxQlJQX0hFLWlULTlLQWtZcXYxNTRqS1VoYjZ3WmFiSW15Rm02dG1RQUd4anpSOFV0LTAwTFRyams3VGN4X0ZuUXfSAeABQVVfeXFMT1NZWnN4QlVmUE1Temg5eWFxNUFDVWhpWk1EYk5uRTlVZUFBY0MwUXJWdHpUY3RUa3RZanZrVS1ZT0w2RmtlZ0ExaHFuVm85c0NVczkzWEJjMHNzM3hJcWZFNDJsTGdQUDlKaEZCQVFqVlVqc01rMHdkblBGdm9FSWpaWDh0MzNQRUs2NnI0SGtURDFUNEJtU01kRnF0QmNIYXczUFlDNE5fUU9WMTdPT0k1aVhjX2JjTHVSZ3BUVXpENERmOFZGVDZMTXk3TDBYWnBSUzI4QjRvdWRFVUVUVUE?oc=5",
-    "domain": "business-standard.com",
-    "outlet": "Business Standard",
-    "tier": "local",
-    "published_at": "2026-12-08T15:32:39+00:00",
-    "pathogens": [],
-    "location": "India",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "clinical_amr"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
-    "id": "4e5e92090e46",
-    "title": "Stricter rules for religious exemptions for vaccines proposed by state lawmakers",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZ2otLS15YzNyV2NzRkNBak5OVWJoWEgwREdaTVFQamVXQnhsSEFoQndPb3ItQzRTSzBMQUJVcFVuQlFmcUU3WmQtRXRHWldSZ0M5TFoyQmlPeUkwUmN4ZkZQZEV4SkVTWENNVHJJRWRGdkdfeGg5OU1VOTd5Szc0LU93MzZKdXVUWXNwdkZFTGprTXFTNW1Nc2xGOGp0Z1FSRGw3YVlkeDU3VDNIVS1kQ0pOOEd5a1dwUFRoUzdVN0pvbkUwSndnOEh4XzNTc3dWaVBfMFpfT09QX0RWNFlPN2tUN2xRMThNNFl2NWxnWDlJbWs?oc=5",
-    "domain": "fox43.com",
-    "outlet": "FOX43",
-    "tier": "local",
-    "published_at": "2026-12-08T09:31:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.75,
-    "is_novel": false,
-    "related": 3,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
-  },
-  {
-    "id": "6412b7b3e79f",
-    "title": "Areas miss out on a £300,000 NHS vaccination funding pilot",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYnhCZDhWWVFmRUEzTjlpUE1xVWQ0MEp0VHVfSTNqOENWbWVmbGhUUnY4VldFZFhGUmpLSHdXaUNGY2h3NXYyR2gwdmdUamhLb1BsaExlOHRTMFAzT2pwa0ZNbEIwVjJSbWp5TU8wdU1jYUtkeEVUdC1maHBwZzYyNUhQWjBQNDg3bjlVXw?oc=5",
-    "domain": "yellowad.co.uk",
-    "outlet": "Yellow Advertiser",
-    "tier": "local",
-    "published_at": "2026-12-08T19:26:12+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
   }
 ]
