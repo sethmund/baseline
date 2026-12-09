@@ -84,6 +84,53 @@ def test_figure1_sparse():
     assert bs.figure1(vals, keys, pos, (2026, 20), [2023, 2024, 2025])["status"] == "sparse"
 
 
+def test_figure1_reporting_gap_zeros_leave_the_history():
+    # Nebraska chlamydia: weekly counts in one baseline year, "-" (read as 0) in the others
+    vals = flat_series(140)
+    for y in (2023, 2024):
+        for w in range(1, mmwr_weeks_in_year(y) + 1):
+            vals[(y, w)] = 0
+    keys, pos = bs.week_index(2022, (2026, 20))
+    r = bs.figure1(vals, keys, pos, (2026, 20), [2023, 2024, 2025])
+    assert r["gap_windows"] == 6
+    assert r["status"] == "no_history"   # one reporting year is not a baseline
+    vals.update({(2024, w): 140 for w in range(1, 53)})
+    r = bs.figure1(vals, keys, pos, (2026, 20), [2023, 2024, 2025])
+    assert r["status"] == "normal" and r["ratio"] == 1.0 and r["lo"] == 1.0 and r["n_hist"] == 6
+
+
+def test_figure1_zero_current_window_with_busy_history_is_incomplete():
+    vals = flat_series(140)
+    for w in range(17, 21):
+        vals[(2026, w)] = 0
+    keys, pos = bs.week_index(2022, (2026, 20))
+    assert bs.figure1(vals, keys, pos, (2026, 20), [2023, 2024, 2025])["status"] == "incomplete"
+
+
+def test_figure1_quiet_zeros_stay_in_the_history():
+    # a seasonal disease that is truly near zero at this time of year keeps its zeros
+    vals = flat_series(1)
+    for y in (2023, 2024, 2025):
+        for w in range(13, 28):
+            vals[(y, w)] = 0 if y == 2024 else 2
+    for w in range(17, 21):
+        vals[(2026, w)] = 3
+    keys, pos = bs.week_index(2022, (2026, 20))
+    r = bs.figure1(vals, keys, pos, (2026, 20), [2023, 2024, 2025])
+    assert "gap_windows" not in r and r["n_hist"] == 9
+
+
+def test_season_band_skips_reporting_gaps():
+    vals = flat_series(140)
+    for w in range(1, mmwr_weeks_in_year(2023) + 1):
+        vals[(2023, w)] = 0
+    keys, pos = bs.week_index(2022, (2026, 20))
+    s = bs.season(vals, keys, pos, (2026, 20), [2023, 2024, 2025])
+    assert min(v for v in s["band_lo"] if v is not None) == 140
+    quiet = bs.season(flat_series(0), keys, pos, (2026, 20), [2023, 2024, 2025])
+    assert set(quiet["band_lo"]) == {0}
+
+
 def test_parse_count_flags():
     assert nndss.parse_count("12", None) == 12
     assert nndss.parse_count("3.0", None) == 3
