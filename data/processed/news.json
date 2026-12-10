@@ -60,7 +60,7 @@
     "location": "India",
     "score": 8.5,
     "is_novel": true,
-    "related": 30,
+    "related": 31,
     "score_reasons": [
       "milestone",
       "novel"
@@ -68,6 +68,28 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "340253b67d55",
+    "title": "NIH, Novo Nordisk announce study examining if weight loss drug ingredient can treat Long COVID",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2Frd2dMVTdEV0tFbmNwcjA3SEV5TzB1M3BJbVIxLW1sOVUyY1RFakoyeE9ORnpQUDlTZkxTc0ZKdjU1VzNNSG5jU19fdmZncVh5NFVtUFdub0tHUlZUcFpIN0VGQmhCeFhMaTNUZHlzNUZreDZfemxaTmFyeUk5VHJna0R2ZXByLWhMbm5OMTY0X192RngyM1J5cXR1MUhB0gGmAUFVX3lxTFB4Zm9nb0YtbkdHcnhQRGRZeU55Zk02N3lEdHNPdnRjWEZ2R3JnSTVZdnNNMFY4OVlHaEREMkVCcER5ajBWMmUxcjJvdVd5NjRleTRhZ0s4TzJ1UTgxQ1VSQ3ZITnVMS1VlYk9aaWtWeW5NX0ltWndJWnZ6bVQ0NWhySTlnNWw4UkVmbWl0ZzFBdUU1RDZKd043LXdqc1dVcUo2ZW5yMVE?oc=5",
+    "domain": "abcnews.com",
+    "outlet": "ABC News - Breaking News, Latest News and Videos",
+    "tier": "national",
+    "published_at": "2026-12-10T20:52:11+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 6.0,
+    "is_novel": false,
+    "related": 10,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
   },
   {
     "id": "ea3a40fc8024",
@@ -90,6 +112,52 @@
     "ref": "",
     "topic": "policy",
     "base_score": 8.0
+  },
+  {
+    "id": "4ad08729897a",
+    "title": "One case of measles confirmed in Washburn County",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSkI1VmJuNDl3d1NLVDZINDlld0dTc1NtLTdoNVl1dkZNdTN1UXpqVlNVWDJZbEg3MUs0c3dvcTRBQ0VsSDlrSXhLOEtQYWJ6SWdOM1djUHBZY0VUSmg0NzFPblBaNzhBS0VfUjBfbGcyZE1Zd1JZajJtZG9DT0hnUlhDaDFqYkJIQXZOWWhFWHl5Ry1lSHBYYjlsczNMZGx6WEYwR01HYnphN01NNkVWUV9TYVA0TTRrd3M3SGFuU0xsQWFrVVlVVzFIUk9LZ09T?oc=5",
+    "domain": "fox21online.com",
+    "outlet": "fox21online.com",
+    "tier": "local",
+    "published_at": "2026-12-10T20:54:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Washburn County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "c8d18a1d62d6",
+    "title": "Minnesota measles cases surge past 300, with disease now identified in St. Paul schools",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSFVsRnJXWklCZnJzbVVBSVFzNHFKcklUQy1LWFRWMWE5c0UwcjVNenBDNVJpdVdsdnBBdGxpUktTT3JfWUdSenB6ekFsWVFPcWxyc3REMnpFeGN0elc1WHRSdTNwZlFmZGlJeVcxbGxaS2FZWVVwdGV4cjdkUTVaSEp5VUlHdGs2VkV4ekZ0Y2N1dTh5OTMwZmZKLVo3WktvSXpNT3hpbnBKZGJGaXNzWG9VMXZsVEFCdlkyYjJNODNrTDgzU1E?oc=5",
+    "domain": "bringmethenews.com",
+    "outlet": "Bring Me The News",
+    "tier": "local",
+    "published_at": "2026-12-10T18:04:07+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Minnesota",
+    "score": 5.25,
+    "is_novel": false,
+    "related": 5,
+    "score_reasons": [
+      "us",
+      "milestone"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
   },
   {
     "id": "7bcdcc7635cd",
@@ -138,27 +206,27 @@
     "base_score": 7.5
   },
   {
-    "id": "c8d18a1d62d6",
-    "title": "Minnesota measles cases surge past 300, with disease now identified in St. Paul schools",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSFVsRnJXWklCZnJzbVVBSVFzNHFKcklUQy1LWFRWMWE5c0UwcjVNenBDNVJpdVdsdnBBdGxpUktTT3JfWUdSenB6ekFsWVFPcWxyc3REMnpFeGN0elc1WHRSdTNwZlFmZGlJeVcxbGxaS2FZWVVwdGV4cjdkUTVaSEp5VUlHdGs2VkV4ekZ0Y2N1dTh5OTMwZmZKLVo3WktvSXpNT3hpbnBKZGJGaXNzWG9VMXZsVEFCdlkyYjJNODNrTDgzU1E?oc=5",
-    "domain": "bringmethenews.com",
-    "outlet": "Bring Me The News",
+    "id": "f52c66b0cbd2",
+    "title": "U.S. measles cases rise 700% in 2025, then 200% in 2026, CDC data shows",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcTZEU0lONjZGUUpBRDlmV3Z3S1VWMDhqYktVekR3ZU5WazFDc2FjVDEwZFJTOFU3TEJYTnhOXzROeDAtLTI4Y2o1M2d0VXd0Vkx4elVXX1NzdHhmb1FvbU9lS1RYX3FBbDhObjZ5TjYtRFhFeWlSb1IwLWJGMU0yT1VBbFFYRHo0OURJQWhuU3hXWVVqc0hZ0gGrAUFVX3lxTFBpZzdMWVBUTXhiZmlTaWFTcjlOSXB3YlExOHlxUnZsazRhT3hBMmFCOUdJSDJ5M1ZBY3Ezakp0VThOeVROSW9Ob1NycVF2UlRjMkNxcmxtaVpxUUFJNjRtSElvZEhYeFJ2cU5UcnZzS1JRaHNKbDB4MEZDeFZkQWtDUF93YUlhb3VxOG02OVo4UU1MWTQ3LUZKQ3hyV3ZSOTJ2YWFkVkZRRWcxcw?oc=5",
+    "domain": "kttc.com",
+    "outlet": "KTTC | Rochester, MN",
     "tier": "local",
-    "published_at": "2026-12-10T18:04:07+00:00",
+    "published_at": "2026-12-10T23:01:00+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "Minnesota",
-    "score": 5.0,
+    "location": "",
+    "score": 4.5,
     "is_novel": false,
-    "related": 4,
+    "related": 0,
     "score_reasons": [
-      "us",
-      "milestone"
+      "policy",
+      "us"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 4.0
+    "base_score": 4.5
   },
   {
     "id": "a84351a28845",
@@ -345,26 +413,73 @@
     "base_score": 6.5
   },
   {
-    "id": "022835118c4c",
-    "title": "Novo Nordisk and US NIH to study semaglutide for long COVID",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONWdSYlI1ejRTVWZXamZnSXBWY1dqT1JwcDhyN0FrTlNDZzR0Z0pKUDN1VkJPZkZsc09tNG9Vemt5Mm9DVjJVWFR3eFhLaHEyczh4VEFNVjAxako0enpDRjA0ZEt1NEVBSTlFbGlWOEVTR3FENWlpM05NV0o5a1FEZld4UXNmZWp5RWsxalV1WW9EVUxaR1V6d0FPa2NHcm01bmthNkIwcFhtTXFrdlF2VjU1TmFTOHhYaGlKRVBRbmVzMUVWa2d6VA?oc=5",
-    "domain": "tradingview.com",
-    "outlet": "TradingView",
+    "id": "d1ba82d8b361",
+    "title": "Dengue cases surpass 700 in Florida: See latest county-by-county numbers",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN1BGQTNzVUlIYk5VWVpNcXR6WnFBUWNfUTJZSlFFSWVIYkdyU25lUjBDeE80TEsyblpvWllzazY5UVE0Q2xfVklxbnRNcFAzc0o1b3A2VUt4WEV1RDgtYnZPSjZpZW1EYXd3XzRiMzFqRlVwTk9NWDNKXzJVRERNVlFvXzdQU2J1WmJHT3RfdzhHcjRvT3J2a2VoTlZ4clZOM2NCYjNBZ3hoaEVya2hwdnVPXzF6Z1VjYWpRemVvVTBHSzM4OGJta0xtRHBuWDFGT0VyTnJuT2RycnZS?oc=5",
+    "domain": "wtsp.com",
+    "outlet": "wtsp.com",
     "tier": "local",
-    "published_at": "2026-12-10T14:00:00+00:00",
+    "published_at": "2026-12-10T19:37:00+00:00",
     "pathogens": [
-      "COVID-19"
+      "Dengue"
     ],
-    "location": "",
-    "score": 4.75,
+    "location": "Florida",
+    "score": 4.25,
     "is_novel": false,
-    "related": 9,
+    "related": 1,
     "score_reasons": [
-      "us"
+      "us",
+      "milestone"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 2.5
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
+    "id": "6a6a3b42f31c",
+    "title": "WHO: 683 Cases of meningitis, 3 deaths in Gaza in less than two months",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFSlNSaHVCQTIxa21vd1dJYS1FNVo3NUtrMlc1NnU2UGo0c3JJYnZyRzMwYkJKLUdFaElWaFF0V0R3d3QxXzVwVWF1M2lEeW8?oc=5",
+    "domain": "saba.ye",
+    "outlet": "وكالة سبأ",
+    "tier": "local",
+    "published_at": "2026-12-09T15:34:20+00:00",
+    "pathogens": [
+      "Meningitis"
+    ],
+    "location": "Gaza",
+    "score": 7.25,
+    "is_novel": false,
+    "related": 7,
+    "score_reasons": [
+      "mortality",
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "1e4c4a35c9f7",
+    "title": "Confirmed measles cases in Kentucky reach 301",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2VHSk9XMVd4MlJMa0NwTHNzYnItcUtpZmxKTjR3N3E0dTZnVVZVM1FIWVJIeUk2Rktoejd3ZnR5RXFiYnd5X1ppOEtnQ1FEOHlZaGdaSy0xWHZJVTNZQ0NvbmZlNHpzMGpkSnI2Q3lWQnlMS25jNnp6aTJMcjJQaTlORmlRZEFn?oc=5",
+    "domain": "wkyt.com",
+    "outlet": "WKYT",
+    "tier": "local",
+    "published_at": "2026-12-10T15:58:26+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Kentucky",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 2,
+    "score_reasons": [
+      "us",
+      "milestone"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
   },
   {
     "id": "124455061319",
@@ -415,27 +530,49 @@
     "base_score": 5.5
   },
   {
-    "id": "6a6a3b42f31c",
-    "title": "WHO: 683 Cases of meningitis, 3 deaths in Gaza in less than two months",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFSlNSaHVCQTIxa21vd1dJYS1FNVo3NUtrMlc1NnU2UGo0c3JJYnZyRzMwYkJKLUdFaElWaFF0V0R3d3QxXzVwVWF1M2lEeW8?oc=5",
-    "domain": "saba.ye",
-    "outlet": "وكالة سبأ",
+    "id": "2c7a48ce13e5",
+    "title": "Hamilton County Health Department: No measles cases reported",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTWUwLUU2emdld280QlZGLXlWVUtyeGZxSE1YcDQxNURzMWVSaTZRZXpQQVBmaHM5TFpfRzRLQ3NBRmxfSEhOWHpVZG0zV1BnYjJGUXk5WDA4RUZMUUhDdDI0T3Y0cFdJbEZuTHpaUWFxbnRJMFpDeEZtbG90MFgxWkdEbDV3UnpGVWRLS0V3Z1o4S2FGZzZ6aUVIU2xmV2tab2ZDeW1oQWJDYm0zdDN5WEEyVkd1OGJCTWRDeWxIcVJ2VjQ?oc=5",
+    "domain": "youarecurrent.com",
+    "outlet": "Current Publishing",
     "tier": "local",
-    "published_at": "2026-12-09T15:34:20+00:00",
+    "published_at": "2026-12-10T00:42:48+00:00",
     "pathogens": [
-      "Meningitis"
+      "Measles"
     ],
-    "location": "Gaza",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 6,
+    "location": "Hamilton County",
+    "score": 5.75,
+    "is_novel": true,
+    "related": 1,
     "score_reasons": [
-      "mortality",
-      "policy"
+      "us",
+      "novel"
     ],
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "c3106e088b99",
+    "title": "Could GLP-1s treat long Covid? The NIH is launching a clinical trial to find out",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd1VRNVJOQXNfSy1lWTRFVDJJSk5iNWxpYWlQUTNnelVBOTRqT2c2a2IzSWxzYlpoUl9JV0lDR2FVR3Y3eFh0YzlSdE0yNGh1dDVtTEN6Um9jMldJZVZuTVNtaWlXVUEzcjBGb1d0ZDRVWXRDX2J2UXcwZ1ljT2VzOHFROFcxeWE1bjZkWTdCS3FzZHRya0x4eWh5OXZnLW1ZYUZhNXZCYw?oc=5",
+    "domain": "nbcnews.com",
+    "outlet": "NBC News",
+    "tier": "national",
+    "published_at": "2026-12-10T16:02:31+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 4.25,
+    "is_novel": false,
+    "related": 3,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
   },
   {
     "id": "18a49815d2c9",
@@ -461,52 +598,6 @@
     "base_score": 7.0
   },
   {
-    "id": "d1ba82d8b361",
-    "title": "Dengue cases surpass 700 in Florida: See latest county-by-county numbers",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN1BGQTNzVUlIYk5VWVpNcXR6WnFBUWNfUTJZSlFFSWVIYkdyU25lUjBDeE80TEsyblpvWllzazY5UVE0Q2xfVklxbnRNcFAzc0o1b3A2VUt4WEV1RDgtYnZPSjZpZW1EYXd3XzRiMzFqRlVwTk9NWDNKXzJVRERNVlFvXzdQU2J1WmJHT3RfdzhHcjRvT3J2a2VoTlZ4clZOM2NCYjNBZ3hoaEVya2hwdnVPXzF6Z1VjYWpRemVvVTBHSzM4OGJta0xtRHBuWDFGT0VyTnJuT2RycnZS?oc=5",
-    "domain": "wtsp.com",
-    "outlet": "wtsp.com",
-    "tier": "local",
-    "published_at": "2026-12-10T19:37:00+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "Florida",
-    "score": 4.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "milestone"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "2c7a48ce13e5",
-    "title": "Hamilton County Health Department: No measles cases reported",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTWUwLUU2emdld280QlZGLXlWVUtyeGZxSE1YcDQxNURzMWVSaTZRZXpQQVBmaHM5TFpfRzRLQ3NBRmxfSEhOWHpVZG0zV1BnYjJGUXk5WDA4RUZMUUhDdDI0T3Y0cFdJbEZuTHpaUWFxbnRJMFpDeEZtbG90MFgxWkdEbDV3UnpGVWRLS0V3Z1o4S2FGZzZ6aUVIU2xmV2tab2ZDeW1oQWJDYm0zdDN5WEEyVkd1OGJCTWRDeWxIcVJ2VjQ?oc=5",
-    "domain": "youarecurrent.com",
-    "outlet": "Current Publishing",
-    "tier": "local",
-    "published_at": "2026-12-10T00:42:48+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Hamilton County",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "36b73bf666ff",
     "title": "US Education Department Investigates New York Schools Over Alleged Denial of Medical Vaccine Exemptions",
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUUdPdElPZXBMbGZuM3J0S2p3ZXk0b3R4eG43c3R4d3hOUnZta1ZkRHpZZWoxZ1NodVNEcjUzNmFtNEQ3UlRGRWFqd3lleG04dXhhQUFScThSSWREUXJxUWYxUHUyc094VHBDRXVCdGFCalhkRUdlV2hLek83Ti11NWxSR0R6d3A2ZnNJZEhkQm13b1hLVXJWMk9mcVdKczdscHMtQXkyOVJ5bXRycjd1SEhyNmhUd0g2TnljTTBST3FJVmZ4aWdVNXRQMVlJMXc5TldSSnRnbnZacW55OExmUWxfc0I?oc=5",
@@ -526,29 +617,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "1e4c4a35c9f7",
-    "title": "Confirmed measles cases in Kentucky reach 301",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2VHSk9XMVd4MlJMa0NwTHNzYnItcUtpZmxKTjR3N3E0dTZnVVZVM1FIWVJIeUk2Rktoejd3ZnR5RXFiYnd5X1ppOEtnQ1FEOHlZaGdaSy0xWHZJVTNZQ0NvbmZlNHpzMGpkSnI2Q3lWQnlMS25jNnp6aTJMcjJQaTlORmlRZEFn?oc=5",
-    "domain": "wkyt.com",
-    "outlet": "WKYT",
-    "tier": "local",
-    "published_at": "2026-12-10T15:58:26+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Kentucky",
-    "score": 4.25,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "milestone"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
   },
   {
     "id": "5c17b698d837",
@@ -826,30 +894,6 @@
     "base_score": 7.5
   },
   {
-    "id": "138a8a134fc6",
-    "title": "Montana Flu Hospitalizations Climb to 96, With Three Flu-Related Deaths",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON3FGZnNleUp1VVhlZmlqajhDbnJLSmFtbHNaNVhyeGdTQkg5SlVMUmZiOVJDS3dDcTNFZ0hyV25GYk1peWVza3p1Yy1nMnZKYlRYOWxxYlN1UE1IOHYzY0JNU18tcDJRYllZYWFBTVBqSjRWVnFyakdYT3d1eDloOFZCUnc?oc=5",
-    "domain": "wisevoter.com",
-    "outlet": "Wisevoter",
-    "tier": "local",
-    "published_at": "2026-12-09T19:59:00+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "Montana",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us",
-      "milestone"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
-  },
-  {
     "id": "3ac82e1f1c7e",
     "title": "New COVID variant, surging flu cases fuel 'tripledemic' concerns in Louisiana",
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOU9KdW0yaHFOY0hMR0FVU1hVTEVtcHlsSHh0ZV8wWDNIWUlXT0pqN05ac3BJU3YyekFqQ1doWGtzVkFZaTlfc3J2SXhaczFCMy1Xal9TZXlUZnBxTnJfR01TWHVMMFN6Sk1icTlGTk1DX1JyT2RnUXNIc0xBdHlWbi1zclFtUEVWbVFSMVZvNVd0M1RlQVZqVDZnbDRWZE9HdW53aHNBZ295aF94NFN2RE0zdUNoTnVNQkVSclY1NnBwR0xLNnlxNE5zbEJLbEtKbVdSWTBfUXV5ZVVFUnJRSGc3R2Z1U0FLYzBveElB?oc=5",
@@ -895,6 +939,30 @@
     "ref": "",
     "topic": "",
     "base_score": 3.5
+  },
+  {
+    "id": "138a8a134fc6",
+    "title": "Montana Flu Hospitalizations Climb to 96, With Three Flu-Related Deaths",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON3FGZnNleUp1VVhlZmlqajhDbnJLSmFtbHNaNVhyeGdTQkg5SlVMUmZiOVJDS3dDcTNFZ0hyV25GYk1peWVza3p1Yy1nMnZKYlRYOWxxYlN1UE1IOHYzY0JNU18tcDJRYllZYWFBTVBqSjRWVnFyakdYT3d1eDloOFZCUnc?oc=5",
+    "domain": "wisevoter.com",
+    "outlet": "Wisevoter",
+    "tier": "local",
+    "published_at": "2026-12-09T19:59:00+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "Montana",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "us",
+      "milestone"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
   },
   {
     "id": "ba88983c824f",
@@ -966,28 +1034,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "c3106e088b99",
-    "title": "Could GLP-1s treat long Covid? The NIH is launching a clinical trial to find out",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd1VRNVJOQXNfSy1lWTRFVDJJSk5iNWxpYWlQUTNnelVBOTRqT2c2a2IzSWxzYlpoUl9JV0lDR2FVR3Y3eFh0YzlSdE0yNGh1dDVtTEN6Um9jMldJZVZuTVNtaWlXVUEzcjBGb1d0ZDRVWXRDX2J2UXcwZ1ljT2VzOHFROFcxeWE1bjZkWTdCS3FzZHRya0x4eWh5OXZnLW1ZYUZhNXZCYw?oc=5",
-    "domain": "nbcnews.com",
-    "outlet": "NBC News",
-    "tier": "national",
-    "published_at": "2026-12-10T16:02:31+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
   },
   {
     "id": "194e97914816",
@@ -1077,6 +1123,26 @@
     "ref": "",
     "topic": "policy",
     "base_score": 5.5
+  },
+  {
+    "id": "f85ab10e0890",
+    "title": "Concerned parents react to federal investigation targeting Long Island school districts over vaccine exemption policies",
+    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQY3NGTVQybExxTl9WeE9yY3Atc0stRTcxN1duNVN5WmpGckdZOU5XTE5SZlJaekotVm1aQUZHWmduMUlUdGxyYzMtQTJNQ2o2THJFbklfcmJub3lCLUdHRnllX1o5bVFtbUlZUllrMG1NSEQ0MnFNV0pFUW5SVDdrSEVCMUlHc3l2WS1fUGJzMF9NdEJEdUxQeDVmQ2RqU0g5bEZrTU1jclNiZ0Vlb0NmelJXX2FBQzU4OWdWZVF3RTNfQ3VtN0xoUkxfU1dnTy1rdnNEdElDNDZLUmxHSnRvMDFCQ3hFRGMxeTdjbE9YYV9VcXpHR010WGNlOEdzNGJMam1XZTFOajhydlBmakF1Rw?oc=5",
+    "domain": "news12.com",
+    "outlet": "News12 | Long Island",
+    "tier": "local",
+    "published_at": "2026-12-10T22:08:13+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
   },
   {
     "id": "86697125b4ab",
@@ -1170,6 +1236,28 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "987bc11cdbe2",
+    "title": "New COVID-19 Variant PJ.2.1 Spreads as Winter Cases Climb",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNME42X2VLdnI1ZGYzQW1DcEVNbHl6NnBfdUQ2dm04MFVkTDFxQVB5RkxtQzlmRFMyZ3huTWR2SGd0RlRNUklNOEhJTmpDVjVZQy1BTmpuOER6Z25BZ1c2dlZtaU9IMFpMM0U1R0hzTGxwb19US0lFQUZ3YjRpLU8waTd0bGRJbG5J?oc=5",
+    "domain": "ajmc.com",
+    "outlet": "AJMC",
+    "tier": "local",
+    "published_at": "2026-12-10T19:55:25+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "new_variant"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.0
   },
   {
     "id": "e12beb5ec71a",
@@ -1271,92 +1359,6 @@
     "tier": "local",
     "published_at": "2026-12-10T17:40:01+00:00",
     "pathogens": [],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
-  },
-  {
-    "id": "28b81ed37677",
-    "title": "Canada’s Toronto declares mpox outbreak after 113 cases reported",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU1Z1Z3hpUGh3M0FuVUxibEJUT1ZWMkdDeTBwc2l5ZGFGNU9McGV2TmJxX1dpcTNPcXpUZnFibnpNd1hiYzk5aTNMVk9PcUpzRi12WnFNZUNYdlktb1ZWc1d1Z3B2N05RMlcwUENWZGwtN1dUZjA2d2hjUTU5ZGozMExBeHM1TnpLaVBra1FRdm5DVzZ4WDZKUUxHaDQzZ9IBngFBVV95cUxONm5waWppcGEtV0ludzBmamJ6UHpmV3Q5Y0JBRDVUcGZCU1l1RGRCYTBLWHlvTjFYVjgxaW52ajE5bmNaRUZvVmpLQ1NmQ1dKTWpGa09kVFZ3TDlweHhCYUVEdFFMbnI5VG1RMmpVR2dEQjFBLWZSam1oU2N3UjFsSm03NmEyVUVVWlFTNElBWlE1ZjZFaFVkQmh6bEd1QQ?oc=5",
-    "domain": "qazinform.com",
-    "outlet": "Qazinform",
-    "tier": "local",
-    "published_at": "2026-12-08T21:37:26+00:00",
-    "pathogens": [
-      "Mpox"
-    ],
-    "location": "Canada",
-    "score": 7.0,
-    "is_novel": true,
-    "related": 13,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "2f175e731109",
-    "title": "After RFK Jr. revamp, childhood vaccine injury panel plots meeting by year-end",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUTQ5SEV5ZHFuMEpRaDRWWnVzQmlxVmJQZzktT0ZFQ1I5ZnBudVRIRHVna29ZWExLbzlGSU9KTWZqdjNYNFFxTElpMEJ0TmM2bmcyVWFtSVFVRk9qTS1qWHdMMkRrVE41ZFRQMnZCNE9tLVFKU2xmYXN0Q3FCNHdFWG5ubzdCSkc5RXNEenZ0eEowU0RGVXZOaTBGd3VJeVVLck9ob1I0OVpjUl81SnU2UXVnTFY?oc=5",
-    "domain": "fiercepharma.com",
-    "outlet": "Fierce Pharma",
-    "tier": "trade",
-    "published_at": "2026-12-09T20:29:26+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "26796df77d4d",
-    "title": "FDA Posted Its Closing Report on the Alfalfa Sprout Outbreak. Its Own June Samples Found the Outbreak E. coli at a Sprout Grower Before CDC Had a Cluster, the Public Heard 44 Days Later, and Every Company Name Is Blacked Out.",
-    "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxObHV2OTRLWHZZMVVyX19oRk92ZC03NVMxeXJwUXo4MWpURjN6UUMya1ktQzVSc0FqLXpmSGVOay1nZXl3UTlVY3RTSjFDNmdOZzUzNU1abkF5aUtSbW1aYzJlMF9LUHRsZk9Wd0cxeXBITmw2RGpWVmdhQ0RpbW95Vl9pWE1SR0lRd0tlQTRTaVl1VzVSdnFkWG0zbGdaZVVtcWhnaEhjUnF1Y21DMWpDbkhYZmxOZGZnTE9GQ0RvS1I4LW5JSlhYTl9BTWZRZ05kM0VtaXo3T0g2SXZPOVlCbkEzMDlWYlVyUzlaUjZiWFRYOVZmZ3luQ1J3bmc2bS1wYXVCaWVvcklEekJhY0xvTFpOWnEyTXRKeG1LME9henNuWGNISDQtSG05U090b0FBQTJZQjFSNVF1RmVSaW5TODYyd2N6Rk1SVVQzaUpEY3BpczYwdWgwZmVKRGFNc3hWa2I5clhwcw?oc=5",
-    "domain": "foodpoisonjournal.com",
-    "outlet": "Food Poison Journal",
-    "tier": "local",
-    "published_at": "2026-12-10T16:32:37+00:00",
-    "pathogens": [
-      "E. coli"
-    ],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
-  },
-  {
-    "id": "164bd83d9ae3",
-    "title": "FDA’s E. coli O145:H28 Outbreak Grew From 35 to 44 Sick in a Week, and Inspectors Are Now at a Facility. Still No Food, No States, No Hospital Count and No CDC Notice, While CDC’s Own E. coli Tally Went Down.",
-    "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQNUlKczRlR1YyTU9sM0Jhd0twWUx2MlhuQlh0eUQtbnlvYS1wdmJaX01CN21JQlJjeEtyZmVRU1NwMXlzTVpGOXlQZ084VWtYLXdZSnY0ZVNtNVZsejBRbXVXTkNna2U1UUxRMFlXMnd6aTR3cU5yQlVKVThGLXFiOFNEd1Nhc3J5YWlsWldwcjg1Ty16RUZFSGJIRUN5YjktT1RFMkRWWERhazlLODRCLURsa1dnNTVubFdNVThncU9NRzc3eWlGNUhjd2doa2ZlQl9IdWU5eXJEeThBdzQybUpEbzdKZENzN3pvN0FxZU91eVRHQ0hEWnpZWWJybjN2b3VxajJSZWw4TkFQWlZuYUdkVGhjYkZPdW1maDRxNW15c1pkU0xyRmQ4UkNkZi02?oc=5",
-    "domain": "marlerblog.com",
-    "outlet": "Marler Blog",
-    "tier": "local",
-    "published_at": "2026-12-10T16:17:19+00:00",
-    "pathogens": [
-      "E. coli"
-    ],
     "location": "",
     "score": 3.0,
     "is_novel": false,
