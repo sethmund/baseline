@@ -314,6 +314,22 @@ def track_outbreak(pairs: dict, key: str, item: dict, deaths: int, death_update:
         p["deaths_ref"] = {k: item[k] for k in ("title", "url", "outlet", "published_at")}
 
 
+URL_IN_TITLE = re.compile(r"\s*(?:(?:full story|read more|more|link|details|via)\s*:?\s*)?(?:https?://|www\.)\S+", re.I)
+
+
+def clean_title(title: str) -> str:
+    """Drop links pasted into a headline (and a 'Full story:' lead-in), which also widen the page on phones."""
+    out = URL_IN_TITLE.sub("", title or "").strip()
+    return re.sub(r"\s*[:\-–—|]+$", "", out).strip()
+
+
+def blocked_source(domain: str, outlet: str, blocked: set[str], names: set[str] = frozenset()) -> bool:
+    """Social media posts: by domain, or by outlet name (Google News gives 'Instagram', not the domain)."""
+    if registered_domain(domain or "") in blocked or (domain or "").lower() in blocked:
+        return True
+    return (outlet or "").strip().lower() in names
+
+
 def title_key_of(title: str) -> str:
     return re.sub(r"\W+", " ", title.lower()).strip()
 
@@ -420,8 +436,14 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     window = now - dt.timedelta(days=cfg["window_days"])
     kept = {i["id"]: i for i in st["items"]
             if i["published_at"] >= window.isoformat() and registered_domain(i["domain"]) not in paper_domains}
+    blocked = {d.lower() for d in cfg.get("blocked_sources", [])}
+    blocked_names = {n.lower() for n in cfg.get("blocked_outlet_names", [])}
     for k in list(kept):   # re-check carried-over items against the current rules
         i = kept[k]
+        if blocked_source(i["domain"], i["outlet"], blocked, blocked_names):
+            del kept[k]
+            continue
+        i["title"] = clean_title(i["title"])
         loc = find_location(i["title"], countries)   # place rules may have changed since it was stored
         if loc != i["location"]:
             i["location"] = loc
@@ -457,7 +479,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     # oldest first, so the first report of a story claims it; a bigger number or a more authoritative source can replace it
     raw = sorted((r for r in raw if r.get("published")), key=lambda r: r["published"])
     for r in raw:
-        if r["published"] < window or not r.get("title") or not is_safe_url(r.get("link", "")):
+        r = {**r, "title": clean_title(r.get("title", ""))}
+        if r["published"] < window or not r["title"] or not is_safe_url(r.get("link", "")):
             continue
         if r["published"] > now + dt.timedelta(hours=6):
             r["published"] = now
@@ -466,6 +489,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if canon in st["urls"] or ov.get("hide"):
             continue
         domain = r.get("domain") or registered_domain(canon)
+        if blocked_source(domain, r.get("outlet", ""), blocked, blocked_names):   # social media posts aren't news sources
+            continue
         if registered_domain(domain) in paper_domains:   # journal articles and preprints aren't news
             continue
         if registered_domain(domain) in feed_only and r["feed"] not in direct_ids:   # topic pages found by search
