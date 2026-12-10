@@ -13,7 +13,7 @@
     "location": "India",
     "score": 11.0,
     "is_novel": true,
-    "related": 16,
+    "related": 18,
     "score_reasons": [
       "mortality",
       "milestone",
@@ -48,6 +48,30 @@
     "base_score": 8.5
   },
   {
+    "id": "ac694c062102",
+    "title": "Flu, COVID cases surge in New Jersey after Thanksgiving",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUM0VHE0SXdTT0ZXUHpuTlJ6VHpxcldaVnlGSkJBLVV3TWhsR2YtOC16dmthYmdBZHh6WGh1VnVDek9hbElyOXo0Slpzb0p6SEcyYkdncU13anZvNWZ0a2FpQURhaHZvc0tkczN6dGIwVG5iUHhVbVVBRDZtdEpUeGpRV1lqMnZzTUc0eTBvSGhyMDQ3akJZeDBZbE90NjQ?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "published_at": "2026-12-09T21:58:00+00:00",
+    "pathogens": [
+      "COVID-19",
+      "Influenza"
+    ],
+    "location": "New Jersey",
+    "score": 6.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
+  },
+  {
     "id": "124455061319",
     "title": "Flu and COVID-19 Cases Rise in Nashville as New Variant Spreads Across Tennessee",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUDRKcWRMVW10clc1SlZYS0tCVDl6QVBBNGRPWTBvLWVnLVl0djVFdzkwR19aam5JRk4zQzdGLUJ4eU5UZ0NZQl8wa0tQWGx6elNlYm1rdWhPQS1RRGdBcngtcHRCQU5OT0s4RlQxekdjcWJCblB6Uk1pUTlCMXgwSHV4WHA4MERhQkVxUFRXMml0STc3V2NDMG5hVnd2V0g1?oc=5",
@@ -71,6 +95,52 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
+  },
+  {
+    "id": "ec333f7fa679",
+    "title": "DHD#10 reports measles outbreak in Mecosta County",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOam1mXzJuMTJNZVViMVRKRmx1a0hnRUdBSHV2dm11VFhJbUE2a3ZwSENoVi1laDY4MHozMUpYRUo2emg5SUlRQzRiTXNCdF9uYjc2dl9WWjdRczBlQS1yN2VzN045UThmWldGYnhWUWlrZXJlazdtNTlIUWYyTG0wX203WmVVNENVVGhF?oc=5",
+    "domain": "upnorthlive.com",
+    "outlet": "WPBN",
+    "tier": "local",
+    "published_at": "2026-12-09T19:16:52+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Mecosta County",
+    "score": 6.5,
+    "is_novel": true,
+    "related": 4,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "c9e10f23348a",
+    "title": "Measles outbreak confirmed in Weston County",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONmlfRWgyOG5VWmpCaDRPcHFJS0dia2RNZmM3VnVJcTZYX05Fa3lzNEl4TXZQN0FCbTFpeUNyOFg2R0NSRE5mdTBQcXNJb3h6Y2N4cTdKbkJTa1Zrb0V0a0pDck5Pa3dmaDc2c3pFZmxMUHpZTFNscG94eHkxeXNOTE80LU5FVmhER1hLUzhrVVVBTFpSSkc5R2wtZUhyZ2VaR1dLVDhES01fWE5mMDVhT3hXUkxETzVEY1Q2bzNHc0taZHFzLXQxelZrX0hJaFE?oc=5",
+    "domain": "wyomingnews.com",
+    "outlet": "WyomingNews.com",
+    "tier": "local",
+    "published_at": "2026-12-09T23:54:37+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Weston County",
+    "score": 5.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "5c17b698d837",
@@ -97,20 +167,21 @@
     "base_score": 7.0
   },
   {
-    "id": "3983d3b0b472",
-    "title": "Health officials report measles outbreak in Mecosta County",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMUZ2eXBETTBoTFRQZ2Q2UGJobW02NDJ2Ulk1WTdmRE0wT093bGhwVTFWd2xGQXFMR2hfY0ZOQW40dS1OTFp1VmxvOU5mM09oNXdZWDNXd0Q5dnEzM3RPTUxiN3l0NXRzZmVyNnpyM3pPZ29ORTNKMDF5Rkx6OGdDd3Q3WGcxczlQeEktVHhEaXJfbm43N1V5MDZtM05fVEpHTXlWaWpuSnVpa3lQUjd3SHpRck9vT21MSnJWbjFXNXhYUDVOTGxnSnVSUm5tSi1DNldTWg?oc=5",
-    "domain": "wzzm13.com",
-    "outlet": "WZZM13.com",
+    "id": "b609a06fccba",
+    "title": "Influenza, COVID-19 cases rise in El Paso County and statewide",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWk5fUl9MZ0xHb1lhWGlQVUFremJmRnU1OGUyQmo5UkEySFZha2t0U2hfSVU1cGN5YUotM1F3bEgxeUtReURHLVFfckR6RWhvYmR4UGtlOUszWGZRNERTQXZSRXVhSmltcEd5STlOSEJUYi1IXzVpQWxTTFJaVlJZZVpNc3RhUFRFTVBTeTRsRjEzTmFzaWVWTg?oc=5",
+    "domain": "gazette.com",
+    "outlet": "Colorado Springs Gazette",
     "tier": "local",
-    "published_at": "2026-12-09T18:32:00+00:00",
+    "published_at": "2026-12-10T00:15:20+00:00",
     "pathogens": [
-      "Measles"
+      "Influenza",
+      "COVID-19"
     ],
-    "location": "Mecosta County",
-    "score": 6.25,
+    "location": "El Paso County",
+    "score": 5.5,
     "is_novel": true,
-    "related": 3,
+    "related": 0,
     "score_reasons": [
       "us",
       "novel"
@@ -166,6 +237,52 @@
     "base_score": 5.5
   },
   {
+    "id": "8891664ed4e8",
+    "title": "COVID cases are on the rise in Virginia",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUlhpTVEySzFqVlJUOVNYMW8tM2JXSFdHM3pTekVFUlV1LW9EUC1tN2tNcUF0eDREenRENmpCR0FYdFE0SDVsX3BLYWFla3diWnZrTlpfdTJBdldnLW5NdmpDYTVHWDBpbWozRGpnM21pd1pSZmZNQ3pwcjRVVWRxVnlB?oc=5",
+    "domain": "wavy.com",
+    "outlet": "WAVY.com",
+    "tier": "local",
+    "published_at": "2026-12-09T21:45:34+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Virginia",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "4bc564cf2de3",
+    "title": "Oklahoma Department of Wildlife announce more cases of bird flu in Eastern Oklahoma",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS0x3U3E5OWhtdG1NR2xSOUNFOE9xTTUzSVBGMVltMDBXQjBCY0NfY0RoX1VULWpjeGIxa1BOZXlUZmtxZFVjNDNPV3lBTG9WTWpzMVJkZFJzQlM3RjFPRHRfblNpZ1FScWVsWmtHRlB5eTBRQ1IxUFI1QVhFNTBEOFRyTWU3ek9faTZienVhM2pNR2l5aUNHY3FWRUNxRnhNUDB2ZXhIQUYxQdIBrwFBVV95cUxOZS04WmtpdjRjdGpWN2hqdXNVY0RQeENVNU5udlI5dk0yS25nd0tGRkRaY2VPMXc5bDZvZDgyNW1rTnB6bHNCS0xhbXk0NXJndGVzV1FqNnV0Q2V1UDE4TDJlTjNtTVpfbVBCSnVUX3BKOTkySGIySW1MNE5QWmpfNGU5UEstb0lkZmlRTEZFbTlsSFczdDFuOWQ3cVNvTWQxRy0tRGJoTU5xTEdjSXkw?oc=5",
+    "domain": "kfor.com",
+    "outlet": "KFOR",
+    "tier": "local",
+    "published_at": "2026-12-09T21:37:09+00:00",
+    "pathogens": [
+      "H5N1"
+    ],
+    "location": "Oklahoma",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "138a8a134fc6",
     "title": "Montana Flu Hospitalizations Climb to 96, With Three Flu-Related Deaths",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON3FGZnNleUp1VVhlZmlqajhDbnJLSmFtbHNaNVhyeGdTQkg5SlVMUmZiOVJDS3dDcTNFZ0hyV25GYk1peWVza3p1Yy1nMnZKYlRYOWxxYlN1UE1IOHYzY0JNU18tcDJRYllZYWFBTVBqSjRWVnFyakdYT3d1eDloOFZCUnc?oc=5",
@@ -188,29 +305,6 @@
     "ref": "",
     "topic": "",
     "base_score": 6.5
-  },
-  {
-    "id": "8891664ed4e8",
-    "title": "COVID cases are on the rise in Virginia",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUlhpTVEySzFqVlJUOVNYMW8tM2JXSFdHM3pTekVFUlV1LW9EUC1tN2tNcUF0eDREenRENmpCR0FYdFE0SDVsX3BLYWFla3diWnZrTlpfdTJBdldnLW5NdmpDYTVHWDBpbWozRGpnM21pd1pSZmZNQ3pwcjRVVWRxVnlB?oc=5",
-    "domain": "wavy.com",
-    "outlet": "WAVY.com",
-    "tier": "local",
-    "published_at": "2026-12-09T21:45:34+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Virginia",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
   },
   {
     "id": "7142ceb98bc7",
@@ -256,6 +350,29 @@
     "ref": "",
     "topic": "",
     "base_score": 6.0
+  },
+  {
+    "id": "9c5cababc8cd",
+    "title": "Minnesota, other states undertake new measles tally as feds question death toll",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGdsdkE5eEFZRmN6T1dxc0llOG02NlVXaE9MS1FDR0JfbFFlcTl0aDVPOWNqMkY1UURaa3VkS1hqR2F4dmgxOVpkNXBHSno0a2FjUGlzVUxWbFg5U01KUG9QNlVkQ1hUcHVwcHhaMWxacXNwT0lYcTZ1Mk5xczA5M1pqdVc1MUtfRXBZdW81MUpJZXQ1WndyR2NmcTA3S0c5S05CcERZaHBKV3lLcFExYnNiVQ?oc=5",
+    "domain": "startribune.com",
+    "outlet": "Star Tribune",
+    "tier": "local",
+    "published_at": "2026-12-09T19:53:23+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Minnesota",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 2,
+    "score_reasons": [
+      "mortality",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
   },
   {
     "id": "aa9d601a9af1",
@@ -422,53 +539,6 @@
     "base_score": 7.5
   },
   {
-    "id": "9c5cababc8cd",
-    "title": "Minnesota, other states undertake new measles tally as feds question death toll",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGdsdkE5eEFZRmN6T1dxc0llOG02NlVXaE9MS1FDR0JfbFFlcTl0aDVPOWNqMkY1UURaa3VkS1hqR2F4dmgxOVpkNXBHSno0a2FjUGlzVUxWbFg5U01KUG9QNlVkQ1hUcHVwcHhaMWxacXNwT0lYcTZ1Mk5xczA5M1pqdVc1MUtfRXBZdW81MUpJZXQ1WndyR2NmcTA3S0c5S05CcERZaHBKV3lLcFExYnNiVQ?oc=5",
-    "domain": "startribune.com",
-    "outlet": "Star Tribune",
-    "tier": "local",
-    "published_at": "2026-12-09T19:53:23+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Minnesota",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
-    "id": "7d8d945c20a2",
-    "title": "Allegheny County seeing uptick in rabies cases, here's what pet owners need to know",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb3lCUHEzMXBuWjh4Mm9oeVVoTk9PSmtMTndVZHJMejg2U0NFMlE1a3padHNOa0Z2SVd2em9BYUN3ZHdUMkhOWUh0TFI4OUZLdHFGQmdjX2dGZy1GbUpZWHFlTGxKM2JJSEtwcTZ5QkdCbFhrVnIwcG9tcUFCZW84eGVwTkxFSUZEOHJwQUNQXzhsSTlZOTZxM2pWaThDazQzOWxmalRMZ0xPWXFSa3VtYVFWYmtVRVpLT0piLVBIZWM?oc=5",
-    "domain": "cbsnews.com",
-    "outlet": "CBS News",
-    "tier": "national",
-    "published_at": "2026-12-09T22:11:00+00:00",
-    "pathogens": [
-      "Rabies"
-    ],
-    "location": "Allegheny County",
-    "score": 4.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "explainer",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
     "id": "96e2ef9d9d94",
     "title": "WHO: Improvements in water, sanitation, and hygiene saved nearly 4 million lives from 2000 to 2023",
     "url": "https://www.cidrap.umn.edu/public-health/who-improvements-water-sanitation-and-hygiene-saved-nearly-4-million-lives-2000-2023",
@@ -526,7 +596,7 @@
     "location": "Congo",
     "score": 7.5,
     "is_novel": false,
-    "related": 15,
+    "related": 16,
     "score_reasons": [
       "policy",
       "milestone"
@@ -739,6 +809,30 @@
     "base_score": 6.5
   },
   {
+    "id": "7d8d945c20a2",
+    "title": "Allegheny County seeing uptick in rabies cases, here's what pet owners need to know",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb3lCUHEzMXBuWjh4Mm9oeVVoTk9PSmtMTndVZHJMejg2U0NFMlE1a3padHNOa0Z2SVd2em9BYUN3ZHdUMkhOWUh0TFI4OUZLdHFGQmdjX2dGZy1GbUpZWHFlTGxKM2JJSEtwcTZ5QkdCbFhrVnIwcG9tcUFCZW84eGVwTkxFSUZEOHJwQUNQXzhsSTlZOTZxM2pWaThDazQzOWxmalRMZ0xPWXFSa3VtYVFWYmtVRVpLT0piLVBIZWM?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "published_at": "2026-12-09T22:11:00+00:00",
+    "pathogens": [
+      "Rabies"
+    ],
+    "location": "Allegheny County",
+    "score": 4.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "explainer",
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
+  },
+  {
     "id": "c8f766273dbc",
     "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HTHZ4Zl9zNzBDYllPNm9yWk1sYVAtcTBGcEtSWEhrcm9tZlduSDM4TXRPcXliZEtHMm8zbEc4aFJOV2ExdzFOQ2htZk9ybkdKVzg3RUR0aEZPT0swcGJMR2Y4Qm5PMXJMR3RpWk5WQzlSUQ?oc=5",
@@ -850,29 +944,6 @@
     "base_score": 5.5
   },
   {
-    "id": "e94b3a7bb1d8",
-    "title": "Prominent public health association tells CDC to count all measles-related deaths reported by states",
-    "url": "https://www.cidrap.umn.edu/measles/prominent-public-health-association-tells-cdc-count-all-measles-related-deaths-reported",
-    "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
-    "tier": "trade",
-    "published_at": "2026-12-08T18:13:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 7.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
     "id": "17e7f2032340",
     "title": "US and Mexico launch joint screwworm eradication program as US animal cases reach 226",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHkxMVp2eUQ5b3hQQ0M0UGs0bEJKcjhnS1MtVTAyRGdqU1R6RjhYT0VmSS1MRTNCNkwyRWRqVkhfQkNIbDFJU3V3MUpBS25hM1V4YmJJUGdLQU5LYVdjb1k2Qmd4ejJSRFNHdHdqOVU5cGphVExmR2k5V3Vwc3ZfX0Vyak1zTEl1S0RwMFIzOGpHOFYxTGV1cVlpemhfUV9NX3pZTkdWejdib0E1Mi14bzB0aw?oc=5",
@@ -917,6 +988,51 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "1d09dbb83536",
+    "title": "Telangana strengthens Nipah measures as five deaths confirmed",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb2lpc19PdnZ5UkxKVGQ1YzFiMkFpSUxXakVCRUdxVmNLSjlyZUNtWC1EelRwTlZFSGR5SE05bGVXaHcwYnFTeWo3ZXlaNmRubjRXZ3BhNk1JVjhqTktCdjR2ekR3UnlLbjYwaUZXLU8waHIyUEV6ZGlTb3dtRm5qeG1udWx6dkJwRlJkTWd5Q19tZTB2TUFxY2hB?oc=5",
+    "domain": "thenewsmill.com",
+    "outlet": "The News Mill",
+    "tier": "local",
+    "published_at": "2026-12-09T23:32:40+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
+    "id": "e94b3a7bb1d8",
+    "title": "Prominent public health association tells CDC to count all measles-related deaths reported by states",
+    "url": "https://www.cidrap.umn.edu/measles/prominent-public-health-association-tells-cdc-count-all-measles-related-deaths-reported",
+    "domain": "cidrap.umn.edu",
+    "outlet": "cidrap.umn.edu",
+    "tier": "trade",
+    "published_at": "2026-12-08T18:13:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 7.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
   },
   {
     "id": "67bdcf208d46",
@@ -1005,27 +1121,6 @@
     "base_score": 7.5
   },
   {
-    "id": "0bf7ae3a7d9b",
-    "title": "US childhood vaccine panel to hold first 2026 meeting virtually in December",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdnhEREhrQ002UjRwWE1UTjItejdzd1hSa3JCdUswTjRVdy1MYXdQdE9zeVBobTE0REtENUh1Yjc2c2VKUkk0N1psTS05X25yM1YzSmlHTHNpbjhKakZfYTRKRk10OEIwSkJxLXZGWjU3aURQSVVFT1JpNDJYSVlxTFBHMS0xOUdnb2dMN1BlOUF4VkVGRGhvV2V5UVRsdW5td3ZyVGM5aXhRRllrY1pMMkQ2Q2ZWQUZWTEtBY2x5aTFYLVE?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-12-09T16:52:20+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.5
-  },
-  {
     "id": "322942764b4b",
     "title": "Sacramento County Urges Flu Vaccinations As Deaths Rise",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2syS1c5MzU0RGg1czRhRFA5SnVicWxfSG9UZFRTY3h4WGE3MWlKcWZlWjZUVkJyVHpqY2ZMRWpDN0dOclZCRmF3R08tQkR3dGpIRHR3TmR4STJhTzMzckNXWjdDSnktQlAwZ2V2UW5iVDBxaF9heXhCWDVyR2JjOXdhc1Nwc3poYnh5REhqRzY3cmZZQ1Nz0gGsAUFVX3lxTE1VTFF6aExUX1V6SzFHU2ZqRzBCdWE1Rk1IeUZBTDNJWVRBTVM2RUhCLURpcXhIclh5bWlTbG02bGpDd2ZoY3duWDRuYV9UQnNXSm85SGJZOTg3cDl4aG9LeDNpd1JPZUVnQmpLRXI1MkwzZUJhaTBEdDhQYVlBTnNMcnByaWJjaWE1amkxeU43QktJUHUyT3JxbVE5R1pnSjhUNkxqbTgwNWd5WTA?oc=5",
@@ -1093,6 +1188,27 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.0
+  },
+  {
+    "id": "0bf7ae3a7d9b",
+    "title": "US childhood vaccine panel to hold first 2026 meeting virtually in December",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdnhEREhrQ002UjRwWE1UTjItejdzd1hSa3JCdUswTjRVdy1MYXdQdE9zeVBobTE0REtENUh1Yjc2c2VKUkk0N1psTS05X25yM1YzSmlHTHNpbjhKakZfYTRKRk10OEIwSkJxLXZGWjU3aURQSVVFT1JpNDJYSVlxTFBHMS0xOUdnb2dMN1BlOUF4VkVGRGhvV2V5UVRsdW5td3ZyVGM5aXhRRllrY1pMMkQ2Q2ZWQUZWTEtBY2x5aTFYLVE?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-09T16:52:20+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 5.5
   },
   {
     "id": "1d5e6071454a",
@@ -1223,7 +1339,7 @@
     "location": "Wisconsin",
     "score": 5.5,
     "is_novel": false,
-    "related": 22,
+    "related": 28,
     "score_reasons": [
       "us"
     ],
@@ -1253,115 +1369,5 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
-  },
-  {
-    "id": "a6c1bcfac1a4",
-    "title": "The Phase IIB Stage of the Clinical Trial Evaluating NV-387 Oral Gummies As a Treatment of Ebola Bundibugyo Has Started, Says NanoViricides",
-    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOTlY0ZUVNUjNSSjZoTE90aUpXRWlVQVZiVTBXVFJKMlptVTJQV3ZoYzc0b2VPaE5SVU5nLTZ3LVplak10c2Y4cXgxUC13VWh0VW1iNlFRRV9tLUJKWk9NU3RmMnZGNTJ6R3RGV1BGUFpaQ2M0UTRsVXg2WHltcWMyUFJCVGs0R3dWd2tmd3NOX01pTm1oSjF3ckx6MWNUcEpTTFBHSFFCYzFuSkdNU3dJTHNNSnY0M2p3ZlFwejhPcnVSeFFrNno1QzFET0l4Y0JhX0pZSlFRaERuWnp3ODVWMHdPakd4YzlVdXNSNEFfd1VZWDJXcVdUNU0ycnAwdEJ4b250XzFOQzZZcXNSUjBnNEF6a3J0TWpLR2c?oc=5",
-    "domain": "usatoday.com",
-    "outlet": "USA Today",
-    "tier": "national",
-    "published_at": "2026-12-09T18:09:11+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
-    "id": "5b3a7e27993a",
-    "title": "Video | Tiger Hunt Day 5 | Nipah Death Toll Rises In Telangana | SC Relief In Thiruparankundram Row",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTEdqR1EyWjBaZjIzMDdVVHI1dEVaaEl1UjYya29WWExHc29HWTVkZ05ialYyRVhLTzF2YUJFMDdWd1VYNEdReVl3WVhrd0lEd0hlT0lTREpxNmZYMHlfZkx1NnRoWG1ab2hURmxCRElCeWhZd0ZOekFFX1JpQ1RrQWZiV3VkbXFwSVRHY0lpU1RhOGQzRFdQODJ5aGxWS3BGTUxrTnRqdXQ5ZUZ0WVEzRDVLVElkRU9hWVQ5ZGkzRQ?oc=5",
-    "domain": "ndtv.com",
-    "outlet": "NDTV",
-    "tier": "local",
-    "published_at": "2026-12-09T18:06:52+00:00",
-    "pathogens": [
-      "Nipah"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
-  },
-  {
-    "id": "4d932373ea0b",
-    "title": "Meningitis vaccine 'could save your life'",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xU1dIbUQyM1NDaEpmMXhDbGlCR0g1WVlmLTdwX0x1TEFzdmhjSVFacGZ1dmU1Wm5vYWVwN1Z6OUluTG1taDJXVlRIdmFxUXdia016YVk1bkpVaTg?oc=5",
-    "domain": "bbc.co.uk",
-    "outlet": "BBC",
-    "tier": "national",
-    "published_at": "2026-12-09T17:47:43+00:00",
-    "pathogens": [
-      "Meningitis"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
-    "id": "7249f766682a",
-    "title": "Telangana reports 6 confirmed Nipah cases, including five deaths; NJORT says situation under control",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRGNkX0RUQWE3VC1BVVdCX25BZEduX2d3b2hqbkwySTFuc1hPcXpWQUZoUUg2UmFQYmNKQklOMGR4Sm56NHh0YTczbUpSUU9hMTZ2UUM1VTBDd0tpZEoxY3dwNXJoNk9FNXRrUnFEd3dHQ0trVlVRa2xDWk0weUdVR0I3NXVydkhtLUMwaTVVZnNHWllCN3ZBQ0R5Q0Y5SmNFTE1DTEZaVzVLMkpVZHEydWlyMThMQjN4SGN0YTdacHExUWE0Y19sbHhCNEdsamln?oc=5",
-    "domain": "thesouthfirst.com",
-    "outlet": "The South First",
-    "tier": "local",
-    "published_at": "2026-12-09T17:44:40+00:00",
-    "pathogens": [
-      "Nipah"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
-  },
-  {
-    "id": "e5bd4f45463e",
-    "title": "Epidemiologists Create New Definition for Tracking Measles Deaths as Cases Surge",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQTVaZkpfaXpCeU1OTkVFcXJydlVvU0lTQXR1TjMzTE52dXJreG9aSmJYWkNYUDZ1WkVSR0ZQYnlyV3E4dXFmTEl5VjVRcUJ6VkpsUWRYUTBGQ1E4VWVPZVdjT2ctSGNBVWZjWGdaa092aU5TWWxsaFkwRjZCRkgzVDJTbTdUYmpSanFJbmxvVkU1akF3N1lCQUJRYmxqRVVKdURCXzFicm8zTEh3MDdpQw?oc=5",
-    "domain": "truthout.org",
-    "outlet": "Truthout",
-    "tier": "local",
-    "published_at": "2026-12-09T16:46:06+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
   }
 ]
