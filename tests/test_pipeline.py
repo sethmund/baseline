@@ -704,3 +704,17 @@ def test_kindergarten_mmr_and_exemptions():
     assert out["year"] == "2025-26" and out["prev_year"] == "2024-25"
     assert out["national"]["mmr"] == 92.5
     assert out["states"] == [{"area": "ID", "name": "Idaho", "mmr": 78.5, "exempt": 15.2, "mmr_prev": 79.9, "exempt_prev": None}]
+
+
+def test_links_stripped_from_titles_and_social_media_dropped(tmp_path):
+    t = ("Raccoon tests positive for rabies in Henrico County. It's the 12th case of 2026. "
+         "Full story: https://www.henricocitizen.com/raccoon-tests-positive")
+    assert news.clean_title(t) == "Raccoon tests positive for rabies in Henrico County. It's the 12th case of 2026."
+    U = dt.timezone.utc
+    mk = lambda d, o, n: {"title": "Wisconsin reports 3rd measles death", "link": f"https://news.example/{n}",
+                          "domain": d, "outlet": o, "published": dt.datetime(2026, 11, 24, n, tzinfo=U),
+                          "text": "", "feed": "t2_0_0", "tier_hint": 2}
+    cfg = load_json(CONFIG / "news.json")
+    assert len(news.process([mk("nbcnews.com", "NBC News", 1)], cfg, news.load_state(tmp_path / "a.json"), NOW)) == 1
+    raw = [mk("instagram.com", "Instagram", 1), mk("", "Instagram", 2)]
+    assert news.process(raw, cfg, news.load_state(tmp_path / "b.json"), NOW) == []
