@@ -55,6 +55,8 @@ Commit and push. Once deployment is on, GitHub rebuilds the site by itself.
 
 Each newly published CDC week is archived as first published in `data/raw/nndss/`, in case CDC revises or withdraws the dataset.
 
+Every forecast the site shows (our flu model and the FluSight, COVID and RSV hub ensembles) is saved to `data/raw/forecasts/<source>/<reference date>.json`, so forecasts can be scored against what was later reported. A refit for the same reference date is kept as another run in that file.
+
 ## Configuration
 
 - `config/baseline.json`: the diseases (by their exact NNDSS label), groups, the Rare in the US watchlist, baseline years and thresholds. To swap a disease, change its `labels.default`; the exact label strings are in the dataset's `label` column.

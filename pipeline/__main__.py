@@ -4,6 +4,7 @@
   news       fetch, dedupe and rank infectious disease news (the News section)
   resp       forecast hub ensembles, CFA Rt, NWSS wastewater (Forecasts page)
   flu        state flu forecast model (Forecasts page; about 2 minutes)
+             resp and flu also save each new forecast to data/raw/forecasts/
   aphis      USDA APHIS H5N1 detections in wild birds (H5 section; --csv FILE to use a downloaded table)
   content    rebuild the weekly note from content/
   site       build site/ for local preview      (--prod for the real domain)
@@ -18,7 +19,7 @@ import sys
 
 from pathlib import Path
 
-from . import aphis, build_site, content, flu, news, nndss, resp, sample
+from . import aphis, build_site, content, flu, forecast_archive, news, nndss, resp, sample
 from .common import PROCESSED, SAMPLE
 
 
@@ -50,6 +51,8 @@ def main(argv: list[str] | None = None) -> int:
         resp.run()
     if args.command in ("flu", "all"):
         flu.run()
+    if args.command in ("resp", "flu", "all"):
+        forecast_archive.run()   # keep every forecast shown, for scoring later
     if args.command in ("aphis", "all"):
         aphis.run(csv_path=args.csv)
     if args.command in ("content", "all"):
