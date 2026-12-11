@@ -229,6 +229,8 @@
     $("strip-week").textContent = "MMWR week " + cur.week + " · ending " + fmtDate(cur.week_ending);
     $("strip-updated").textContent = "Updated " + fmtDate(summary.generated);
     $("legend-year").textContent = cur.year + ", 3-week average";
+    // text is set only for sample builds, so crawlers and AI summaries reading the HTML never see it
+    if (summary.sample) $("sample-banner").textContent = "Sample data. Every number on this page is synthetic.";
     $("sample-banner").hidden = !summary.sample;
     const yrs = summary.baseline_years;
     $("legend-band").textContent = "Range, " + yrs[0] + "–" + yrs[yrs.length - 1];
