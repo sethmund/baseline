@@ -25,6 +25,27 @@
     "base_score": 10.5
   },
   {
+    "id": "b2b90580235a",
+    "title": "Personalized Cancer Vaccine Cuts Melanoma Recurrence or Death Risk by 42 Per Cent in Phase 3 Trial",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRHlHZG5uTnlEYlFPR2V3bjF5ODM5cGFQb29VSTdWbUF2MklZM3M1N0ZYbFdwVFJ5M0VXTkNzZUdtRjhJX3NGT2hwazFLd1ROZWozUzVUQm5LeXFlZU9RaVBRb2FQLXFNNk4tZTJVSjZ2WEU1ajF3SzRuUlpZV0pRV2dEczF1N3NkQ3ZyMHZfMWx4cjA?oc=5",
+    "domain": "wisevoter.com",
+    "outlet": "Wisevoter",
+    "tier": "local",
+    "published_at": "2026-12-11T11:24:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 6.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "clinical_amr"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.0
+  },
+  {
     "id": "182ad1fbd514",
     "title": "US CDC reports 13 measles-related deaths in 2026 as nationwide outbreak surges",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcXlYaEtZR0FmdTdVcWFaYWhqang3YTdIT2MzVlljOWhsenpHTWVBcmN0RVBlVjVOekhYM0JCdk5zTW95LXJoRWpzZFNGRkVQVW15dGVPaUtWSVYyQmJtNWl5NnJrMmlwaWRZU2ZELWxHeVVxTjc5cXI0TVNRSVlRSm5hSGFCejRGUjRDVkVpV2NwcXRxcjltZExqUlBUeVYzRTBKR1FzTUVFZ2VrSEp1bklGaDh2OFRXbTg1UWlQbTM2R2xmYk1CeFNVaw?oc=5",
@@ -49,6 +70,29 @@
     "base_score": 7.0
   },
   {
+    "id": "062e010935ac",
+    "title": "CDC director: US eliminated measles once. We can do it again | Exclusive",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVUR3YV9Pc3o4UlFLem0xRjYyTFhHdU9HcFlaYjZjX19iSTJlaHl3Qm1Pa2JhVFVteUdLUzkzZlpwTGlSN185VTZORXFta3VmY2RQdU5aMWFiVG1yMFZBd1p1bENPMHFCT0RXSi1JRHE0c2gxZXI2bWdhSmRQTVhiUVlPa2ZGUU1keXNIenZzeU1CTHhWZUFSQU9QQWM?oc=5",
+    "domain": "usatoday.com",
+    "outlet": "USA Today",
+    "tier": "national",
+    "published_at": "2026-12-11T11:04:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "23e7415afe6e",
     "title": "WHO calls for truce in DR Congo, says lack of security is biggest challenge to controlling Ebola",
     "url": "https://www.cidrap.umn.edu/ebola/who-calls-truce-dr-congo-says-lack-security-biggest-challenge-controlling-ebola",
@@ -62,7 +106,7 @@
     "location": "Congo",
     "score": 8.0,
     "is_novel": false,
-    "related": 22,
+    "related": 23,
     "score_reasons": [
       "policy"
     ],
@@ -409,6 +453,29 @@
     "base_score": 4.0
   },
   {
+    "id": "1c37b591d522",
+    "title": "6 additional measles cases reported in Weston County outbreak",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZVpiaGV1QXJNTEZFei04WWpkV3VMNDFaNl9zNWk3VlgxelcxV25LcUpoXzZORy1ROVFHbjdON2FTVEkwakpvWGFEQnpMaUh5dGhDUFhQRlFrV1d5ZEh6aDF0ZkktZGQwZl9SSGQ5Y2JkZzdLXzdaeDZ3d0ZRbnRIeUJDYzNpTU5RVm44?oc=5",
+    "domain": "buckrail.com",
+    "outlet": "Buckrail - Jackson Hole, news",
+    "tier": "local",
+    "published_at": "2026-12-10T00:04:52+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Weston County",
+    "score": 7.0,
+    "is_novel": true,
+    "related": 6,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "f52c66b0cbd2",
     "title": "U.S. measles cases rise 700% in 2025, then 200% in 2026, CDC data shows",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcTZEU0lONjZGUUpBRDlmV3Z3S1VWMDhqYktVekR3ZU5WazFDc2FjVDEwZFJTOFU3TEJYTnhOXzROeDAtLTI4Y2o1M2d0VXd0Vkx4elVXX1NzdHhmb1FvbU9lS1RYX3FBbDhObjZ5TjYtRFhFeWlSb1IwLWJGMU0yT1VBbFFYRHo0OURJQWhuU3hXWVVqc0hZ0gGrAUFVX3lxTFBpZzdMWVBUTXhiZmlTaWFTcjlOSXB3YlExOHlxUnZsazRhT3hBMmFCOUdJSDJ5M1ZBY3Ezakp0VThOeVROSW9Ob1NycVF2UlRjMkNxcmxtaVpxUUFJNjRtSElvZEhYeFJ2cU5UcnZzS1JRaHNKbDB4MEZDeFZkQWtDUF93YUlhb3VxOG02OVo4UU1MWTQ3LUZKQ3hyV3ZSOTJ2YWFkVkZRRWcxcw?oc=5",
@@ -497,29 +564,6 @@
     "base_score": 3.5
   },
   {
-    "id": "1c37b591d522",
-    "title": "6 additional measles cases reported in Weston County outbreak",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZVpiaGV1QXJNTEZFei04WWpkV3VMNDFaNl9zNWk3VlgxelcxV25LcUpoXzZORy1ROVFHbjdON2FTVEkwakpvWGFEQnpMaUh5dGhDUFhQRlFrV1d5ZEh6aDF0ZkktZGQwZl9SSGQ5Y2JkZzdLXzdaeDZ3d0ZRbnRIeUJDYzNpTU5RVm44?oc=5",
-    "domain": "buckrail.com",
-    "outlet": "Buckrail - Jackson Hole, news",
-    "tier": "local",
-    "published_at": "2026-12-10T00:04:52+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Weston County",
-    "score": 6.75,
-    "is_novel": true,
-    "related": 5,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "fe4727fe7848",
     "title": "Mum's MenB vaccine plea after daughter's death",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uczVYS01zMmgzT1JqX2dRbjBOUGM0ZlV1aDVfbkM0d0cweHBKd0NvNldGdUF5eG9zSWtfT3pGcmJvZ1k3M3UtUjhPTEdKdl9GdHd0S1pKRFlPQm8?oc=5",
@@ -586,6 +630,28 @@
     "base_score": 5.5
   },
   {
+    "id": "6872754ed372",
+    "title": "Virginia's measles cases hit a 46-year high",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONTQ1ZGhXWlFoOVZDM2ppSzBIVnpvOXpNVDVhN01LUFpma3hGNFM3X2xoNXozZUVXU3VtRERtV1U3NDI0M1NUT2VNOEZKaTBvWGtnSk5ybkdYd3RVRnlMXzVXNnA4d0NxZ3liZlBLdUZSYjJkdlNvQk5tUVpVX21nZklQN0lUWmZldWs3MS16UWFJcVV2VlE?oc=5",
+    "domain": "axios.com",
+    "outlet": "Axios",
+    "tier": "national",
+    "published_at": "2026-12-10T19:36:15+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Virginia",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 4,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
     "id": "1e4c4a35c9f7",
     "title": "Confirmed measles cases in Kentucky reach 301",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2VHSk9XMVd4MlJMa0NwTHNzYnItcUtpZmxKTjR3N3E0dTZnVVZVM1FIWVJIeUk2Rktoejd3ZnR5RXFiYnd5X1ppOEtnQ1FEOHlZaGdaSy0xWHZJVTNZQ0NvbmZlNHpzMGpkSnI2Q3lWQnlMS25jNnp6aTJMcjJQaTlORmlRZEFn?oc=5",
@@ -630,6 +696,28 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "51b0f01bbeb6",
+    "title": "CDC director vows fixes, deflects blame over nation's measles crisis",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObWpNZDhXRmpxN09kb2N5VGM2TElvdjJ4RGUwRFNxYXlESHhMY1gtZmtYX1p1YXVPQ2tQem9wZmdZX1JMU3R4T3VRYUpKSzlkRU1QdTJoMWhvanE1a1EtRTBoTHRJbEdjaktWak5UMG9rOTR6WlNlbkhxd0VLbUJSZ3FSNGx1NWk3N0tUSzVHR2lHOFc5cm5oZGNvX1FWTmZkbGlxcEhBZGM1cWpsMjNJWEJ1THp1QQ?oc=5",
+    "domain": "usatoday.com",
+    "outlet": "USA Today",
+    "tier": "national",
+    "published_at": "2026-12-11T11:15:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 4.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
   },
   {
     "id": "ebc6ee98982e",
@@ -701,28 +789,6 @@
     "base_score": 3.5
   },
   {
-    "id": "6872754ed372",
-    "title": "Virginia's measles cases hit a 46-year high",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONTQ1ZGhXWlFoOVZDM2ppSzBIVnpvOXpNVDVhN01LUFpma3hGNFM3X2xoNXozZUVXU3VtRERtV1U3NDI0M1NUT2VNOEZKaTBvWGtnSk5ybkdYd3RVRnlMXzVXNnA4d0NxZ3liZlBLdUZSYjJkdlNvQk5tUVpVX21nZklQN0lUWmZldWs3MS16UWFJcVV2VlE?oc=5",
-    "domain": "axios.com",
-    "outlet": "Axios",
-    "tier": "national",
-    "published_at": "2026-12-10T19:36:15+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Virginia",
-    "score": 4.25,
-    "is_novel": false,
-    "related": 3,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
-  },
-  {
     "id": "6a6a3b42f31c",
     "title": "WHO: 683 Cases of meningitis, 3 deaths in Gaza in less than two months",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFSlNSaHVCQTIxa21vd1dJYS1FNVo3NUtrMlc1NnU2UGo0c3JJYnZyRzMwYkJKLUdFaElWaFF0V0R3d3QxXzVwVWF1M2lEeW8?oc=5",
@@ -763,31 +829,6 @@
     "score_reasons": [
       "mortality",
       "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
-    "id": "124455061319",
-    "title": "Flu and COVID-19 Cases Rise in Nashville as New Variant Spreads Across Tennessee",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUDRKcWRMVW10clc1SlZYS0tCVDl6QVBBNGRPWTBvLWVnLVl0djVFdzkwR19aam5JRk4zQzdGLUJ4eU5UZ0NZQl8wa0tQWGx6elNlYm1rdWhPQS1RRGdBcngtcHRCQU5OT0s4RlQxekdjcWJCblB6Uk1pUTlCMXgwSHV4WHA4MERhQkVxUFRXMml0STc3V2NDMG5hVnd2V0g1?oc=5",
-    "domain": "wisevoter.com",
-    "outlet": "Wisevoter",
-    "tier": "local",
-    "published_at": "2026-12-09T11:19:00+00:00",
-    "pathogens": [
-      "COVID-19",
-      "Influenza"
-    ],
-    "location": "Tennessee",
-    "score": 7.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "new_variant",
-      "us",
-      "novel"
     ],
     "ref": "",
     "topic": "",
@@ -904,6 +945,26 @@
     "ref": "",
     "topic": "",
     "base_score": 3.5
+  },
+  {
+    "id": "6a3838186792",
+    "title": "WV Senate Health chair will push bill allowing religious exemptions for school vaccine requirements",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdEhySnRrMVMxYlhoNUdTemd2ZHIxX3M2SnFZME1qX0N6ZWFDQkdGdXpNdGN5TGk4WUl4R1JkTzhCTDY3ejZvbTdQMDJpeGVKcmMydFlxZVdrYWVxdFkwMy03UnNrTGd1QkpIVldaMjJFdU5qOS03ZjBSMWtkamhqekZ1bjlDVV9JeHp2TjBoWDE?oc=5",
+    "domain": "yahoo.com",
+    "outlet": "Yahoo",
+    "tier": "local",
+    "published_at": "2026-12-11T11:00:49+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
   },
   {
     "id": "638a7464b626",
@@ -1282,72 +1343,5 @@
     "ref": "",
     "topic": "",
     "base_score": 6.0
-  },
-  {
-    "id": "aa9d601a9af1",
-    "title": "NY Education Department, 5 districts face federal probe over denying vaccine exemptions",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMlFaTklLSFg1NjN3RjdRMncwcXA3djBVajA3REZ6YzBqSUNWLXVYdVBHU3hyUmRsd1FyMFYxa3NWZnJoTFV5Q2x3VkNldXRYdzRnX3p0SzdZNUFRNkVIMTMwTFZKUjZWZ29VUDdmUTVCdVY0V3FRTUF4S1QxZFpvSTBvbUx0RnRHNU44N0VPZlVrUHN2T3d3ZVNkLTVOdGxhQ0haTGZSUmZQYl9NQkViOEUzeEJJR3lEWXhNaQ?oc=5",
-    "domain": "politico.com",
-    "outlet": "Politico",
-    "tier": "national",
-    "published_at": "2026-12-09T19:27:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.5
-  },
-  {
-    "id": "ad609f2ff79b",
-    "title": "The measles outbreak is getting a new plan — just not from the CDC",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ3NJR2xGbkN1MHppVGJqcUNHci1kY0xjSjFRcmpiQUhTQnpvNjg4U25aMUdGSjY4Yzg1bVZLdmoxOE51Z01xV1JsYnNSb3dOVGVfWHpxQ25nR2dKZXRSTjVsbTd4ZVpaaDVFczItdGllSWt0SXlKVVFOOTVoeVFIbjhSdndmVGVZRk01OEJFNnVLVDVZalE?oc=5",
-    "domain": "oleantimesherald.com",
-    "outlet": "Olean Times Herald",
-    "tier": "local",
-    "published_at": "2026-12-11T02:09:48+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.0
-  },
-  {
-    "id": "9cf2254ef1f3",
-    "title": "California Health Officials Report 88 Flu-Related Deaths, Early Illness Surge in Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaHpIbjNrT2VLcEIwNG5KMzB5dkUtM0E3SzNOUlNJSGl0TEVjTUtLcGJ4aVRYaXJyMERPUmZkaWo5YThld25LanYwTnNiZEt1UGlsOGdHcmg5d3V5VmxzUjNjeW1MelNYX040RXBneWVLNzNYckY3OE90MFlXdWVmbFk1QWRSbHY4YlpOYWlOalcxWFdONHg2T1A0d0tjY1dud3dDMGFkaEF4WkVoMlhQWHpZVGludGQ1VkZHYVRxVjg?oc=5",
-    "domain": "kqed.org",
-    "outlet": "KQED",
-    "tier": "local",
-    "published_at": "2026-12-08T22:28:34+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "California",
-    "score": 8.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 8.0
   }
 ]
