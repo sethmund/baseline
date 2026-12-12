@@ -718,3 +718,20 @@ def test_links_stripped_from_titles_and_social_media_dropped(tmp_path):
     assert len(news.process([mk("nbcnews.com", "NBC News", 1)], cfg, news.load_state(tmp_path / "a.json"), NOW)) == 1
     raw = [mk("instagram.com", "Instagram", 1), mk("", "Instagram", 2)]
     assert news.process(raw, cfg, news.load_state(tmp_path / "b.json"), NOW) == []
+
+
+def test_same_event_under_different_headlines_kept_once(tmp_path):
+    U = dt.timezone.utc
+    heads = [("CDC updates measles death count to 17 to match state reports", "reuters.com"),
+             ("CDC raises measles death toll to 17, resolving contentious debate over data", "washingtonpost.com"),
+             ("CDC measles death tally now matches what's been reported by states", "apnews.com"),
+             ("C.D.C. Updates Measles Death Tally to 17, Ending Feud With States", "nytimes.com"),
+             ("CDC Recognizes All 17 Measles Deaths Reported by States", "cwibc.co.id"),
+             ("South Carolina senator proposes mandatory measles vaccines for students", "live5news.com"),
+             ("Measles encephalitis case in South Carolina as anti-vaccine sentiment grows", "the-independent.com")]
+    raw = [{"title": t, "link": f"https://www.{d}/{n}", "domain": d, "outlet": d, "text": "", "feed": "t2_0_0",
+            "tier_hint": 2, "published": dt.datetime(2026, 11, 28, n, tzinfo=U)} for n, (t, d) in enumerate(heads)]
+    out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW)
+    cdc = [i for i in out if "17" in i["title"] or "tally" in i["title"].lower()]
+    assert len(cdc) == 1 and cdc[0]["related"] >= 3
+    assert sum("South Carolina" in i["title"] for i in out) == 2   # same place and disease, different stories

@@ -372,6 +372,39 @@ def same_story(a: str, b: str) -> bool:
     return shared / len(wa | wb) >= 0.5 or (min(len(wa), len(wb)) >= 5 and shared / min(len(wa), len(wb)) >= 0.7)
 
 
+# words outlets swap when rewriting the same headline ("death toll" / "death tally", "raises" / "revises")
+SYN = {"toll": "count", "tally": "count", "total": "count", "totals": "count", "number": "count",
+       "raises": "update", "revises": "update", "changes": "update", "updates": "update", "updated": "update",
+       "adjusts": "update", "acknowledges": "update", "recognizes": "update",
+       "reports": "report", "reported": "report", "reporting": "report",
+       "deaths": "death", "died": "death", "dies": "death", "fatalities": "death", "fatal": "death"}
+
+
+def story_words(title: str) -> set[str]:
+    t = title.lower().replace("c.d.c.", "cdc").replace("u.s.", "us")
+    out = set()
+    for w in re.findall(r"[a-z0-9]+", t):
+        w = SYN.get(w, w)
+        if w in STOP or (len(w) < 3 and not w.isdigit()):
+            continue
+        out.add(SYN.get(w, w[:-1][:6] if w.endswith("s") and len(w) > 3 else w[:6]))
+    return out
+
+
+def story_twin(a: dict, b: dict) -> bool:
+    """Same news event under different headlines (twenty outlets on one CDC update): same lead pathogen,
+    no conflicting place, and at least half of the shorter headline's other content words in common
+    (3 words, or 4 when a local report meets a national one). Pathogen and place words don't count."""
+    pa, pb = (a.get("pathogens") or [""])[0], (b.get("pathogens") or [""])[0]
+    la, lb = a.get("location") or "", b.get("location") or ""
+    if pa != pb or (la and lb and la != lb):
+        return False
+    given = story_words(f"{pa} {la} {lb}")      # already matched above; don't count them again
+    wa, wb = story_words(a["title"]) - given, story_words(b["title"]) - given
+    shared = len(wa & wb)
+    return shared >= (3 if la == lb else 4) and shared / max(1, min(len(wa), len(wb))) >= 0.5
+
+
 CC_OK = {"us", "tv", "fm", "io"}   # two-letter endings US outlets use
 
 
@@ -474,6 +507,24 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             del kept[i["id"]]
         else:
             best.append(i)
+    # carried-over stories that are the same event: keep the best source, count the rest as coverage
+    order = sorted(kept.values(), key=lambda i: (-cfg["tier_rank"].get(i["tier"], 1), -i.get("base_score", i["score"])))
+    members: dict[str, list[dict]] = {}   # every headline folded into each kept story this run
+    span = dt.timedelta(hours=cfg["cluster_hours"])
+    for i in order:
+        when = dt.datetime.fromisoformat(i["published_at"])
+        twins = [k for k in members if abs(dt.datetime.fromisoformat(kept[k]["published_at"]) - when) <= span
+                 and any(story_twin(x, i) for x in members[k])]
+        if not twins:
+            members[i["id"]] = [dict(i)]
+            continue
+        head, rest = twins[0], twins[1:]       # the first group holds the best source (sorted above)
+        for k in rest:                          # this headline links two groups: they were one story
+            kept[head]["related"] += kept.pop(k)["related"] + 1
+            members[head] += members.pop(k)
+        kept[head]["related"] += i["related"] + 1
+        members[head].append(dict(i))
+        del kept[i["id"]]
     seen_titles = {title_key_of(i["title"]) for i in kept.values()}
 
     # oldest first, so the first report of a story claims it; a bigger number or a more authoritative source can replace it
@@ -609,6 +660,30 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
                     continue
                 kept.pop(twin["id"])
                 item["related"] = twin["related"] + 1
+        # the same event under a different headline, within the cluster window: keep the better source
+        twins = [k for k, v in kept.items() if v["published_at"] >= cluster_cut
+                 and any(story_twin(x, item) for x in members.get(k, [v]))]
+        twin_id = None
+        if twins:   # several groups matched: they are one story, under the best of their sources
+            twins.sort(key=lambda k: -cfg["tier_rank"].get(kept[k]["tier"], 1))
+            twin_id = twins[0]
+            for k in twins[1:]:
+                kept[twin_id]["related"] += kept.pop(k)["related"] + 1
+                members.setdefault(twin_id, [kept[twin_id]]).extend(members.pop(k, []))
+        if twin_id:
+            twin = kept[twin_id]
+            if cfg["tier_rank"][tier] <= cfg["tier_rank"].get(twin["tier"], 1):
+                twin["related"] += 1
+                members.setdefault(twin_id, [twin]).append(dict(item))
+                continue
+            kept.pop(twin_id)
+            item["related"] = twin["related"] + 1
+            members[item["id"]] = members.pop(twin_id, [twin]) + [dict(item)]
+            if twin.get("is_novel") and not item["is_novel"]:
+                item["is_novel"] = True
+                item["score"] = round(item["score"] + 3.0, 2)
+                item["base_score"] = item["score"]
+                item["score_reasons"].append("novel")
         if pair_key:
             st["pairs"][pair_key].update({"item_id": item["id"], "tier": tier,
                                           "max_number": max(number, prev.get("max_number", 0) if prev else 0)})

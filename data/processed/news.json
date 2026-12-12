@@ -11,9 +11,9 @@
       "Measles"
     ],
     "location": "Pennsylvania",
-    "score": 11.0,
+    "score": 14.0,
     "is_novel": false,
-    "related": 0,
+    "related": 20,
     "score_reasons": [
       "mortality",
       "policy",
@@ -48,30 +48,6 @@
     "base_score": 5.5
   },
   {
-    "id": "661815ef87be",
-    "title": "After months of conflict, CDC changes US measles death total",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYNXhSdWxlcm1KWFdYMjdadGtpOGt5QWlFcnVIVkpLTXliVHplY2RiQ3NXc1VkekFjRnVlQ3gtY0IxQzJEWmFtYS1ncFlBMVI4QlRlenlVYl9oOFVXWC1WemZJX3FBM0U2TDVaeEJ3?oc=5",
-    "domain": "cnn.com",
-    "outlet": "CNN",
-    "tier": "national",
-    "published_at": "2026-12-11T18:49:41+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 8.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 8.0
-  },
-  {
     "id": "05e2689fe01a",
     "title": "NIH to study Ozempic as long Covid treatment",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2xweUg3UEpQN3hUdFJCaG52S3NpcnViNDU0MDNNOVhQM0tDel93bFpWbjFDZHV1SUdHZWdVelRFZ3hNQ0lycjczZDZCTmZwblh1YUE4c1VBWFd6bnVLb2xGWk9mX0hRMzNEelM2dXJwdl9ob05Ga2ZCSlFkM1YwbXNpa1QzbDNqU1Y5WG5aWGdzdlRTSHdXOWZtelc?oc=5",
@@ -85,7 +61,7 @@
     "location": "",
     "score": 7.5,
     "is_novel": false,
-    "related": 22,
+    "related": 23,
     "score_reasons": [
       "policy_topic"
     ],
@@ -94,51 +70,27 @@
     "base_score": 4.5
   },
   {
-    "id": "6b7376b01517",
-    "title": "U.S. CDC measles death tally now matches what’s been reported by states",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeFNtbGZCemFsTnRiOXdKelVMcUk1SGh4cVlaQ1RGNEJFaV9DXzBmcmNzMXJWTzU1cVRKV0wwNndfSWhOYklJWndBM001VzZhODE3ZW5RZnVFMVBZb2x3X3FMdTFFc1VoSmhZNkZ5dFBIYUYzdHpqLW9xNW5sSUp3REl0SnlOR1NDTzNzeTNkTFNsSFNsLTBlUEFad1g4MC1yUDZRVjI1NjFIQW8?oc=5",
-    "domain": "ctvnews.ca",
-    "outlet": "CTV News",
+    "id": "2bf5471b3f1c",
+    "title": "US Measles Cases Top 7,800 in 45 States as Deaths Hit 17, Highest in More Than 30 Years After Elimination Loss",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaDBEZFliczc2WFd5RnNGTF9raEtTRjZ1WXloVTBpRTVkbkNYWG5iazZkcUpkaWxnc25TOG9SamRqeEctVENJZ0paNzZVZzF6Q21kalNIT3VBdzJmdFg1bjdQMTZ1cXB1ZkM2bjdGZEFrSDlUc2dlUTViWFF5OC03OVlIY0w?oc=5",
+    "domain": "ibtimes.com.au",
+    "outlet": "International Business Times Australia",
     "tier": "local",
-    "published_at": "2026-12-11T19:04:53+00:00",
+    "published_at": "2026-12-12T11:01:49+00:00",
     "pathogens": [
       "Measles"
     ],
     "location": "",
-    "score": 7.0,
+    "score": 5.25,
     "is_novel": false,
-    "related": 0,
+    "related": 1,
     "score_reasons": [
       "mortality",
-      "policy",
       "us"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 7.0
-  },
-  {
-    "id": "d730e98d1db9",
-    "title": "CDC raises measles death toll to 17, resolving contentious debate over data",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaTdDMUFzUEtCN2ltd1dEeXdELURkcjRHLS1YTVFMbXJETkZ2RUtmS1Y0QnpVYUlhWTFpc3FldFhUUUEtVkUyNk5mdk1ObW5NTzBRR2NSVjlnZWZBMm1ZLS1rTk5xQnp4blhnRmQxR3dCamtPbE1fVTN1NnN5b0lvYVNMUUdBN21mRkdKLUZKOXlZczB5NWI3WlpyWDRkUlg3eEFsUlc2T1Awb2p5WEtvTk1feU1VSWpMUHd0TlF3?oc=5",
-    "domain": "washingtonpost.com",
-    "outlet": "The Washington Post",
-    "tier": "national",
-    "published_at": "2026-12-11T22:45:11+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
+    "base_score": 5.0
   },
   {
     "id": "e6a32acb9674",
@@ -162,168 +114,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 7.5
-  },
-  {
-    "id": "b90c58daef15",
-    "title": "CDC measles death tally now matches what’s been reported by states",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOWVmcWtLYUZqdFg0RnBVdlJFVWw2dkt1eWdlczhtOEhia1owRkx2a0Zob2V3bnBrVVpYMWkydHNhbHpHcnVCX0JDVmZWdWFRWlc5YW1qa1REQ0tTVGlVSldyazROTnZUMDY5d1FScVZub2pkLURsNUYxZTl5ejhOcTR2X0I4bV9nRjVuQ1d1T3Fmajg?oc=5",
-    "domain": "apnews.com",
-    "outlet": "AP News",
-    "tier": "wire",
-    "published_at": "2026-12-11T18:38:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.0
-  },
-  {
-    "id": "28523b6a78fe",
-    "title": "CDC updates measles death count to 17 to match state reports",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcUM4Rmt6dGJiQ0xUR21uSE9XQ1dRd0ttTzBtLTFuT0xBZjRCckFTUmVFVS1PZUp0UlNTdS1LTDNNVzJpTHZKV25EbklnYV9GbjZfN1d3M1BaWVFiUVdKV2F4c3ZsNnFoUGlTbEJnZG0xa253TFlXOTY1WjduclA2cHV6RFpwWkIzZERyMTVyX1NCQTI4T1JiZDZ6d1VYSWFNWVV5bjRDc0dCMXloZ1hlekhwdEl1UU9ST2wxb0swc3hhM0xs?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-12-11T18:19:28+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.0
-  },
-  {
-    "id": "dd5bd11d3f2e",
-    "title": "CDC updates measles death count to 17, matches state reporting",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNemxBSS1VT0wzRG44VGtZUEwxM2Fzemk2UC1FRWc4QlhnZmR2enhZNENiempBSjRlblVjU1NUUzVzU0hPekJVNXlCMDZqc0R2NU5qNGZ1d1VPeGRfdU9uSmlacmdNUHpOUkc0MDliSDhWRmx5YXZ6ZWE0a2xSd3JyajV2Y0bSAYoBQVVfeXFMTm9hQU5WRTgtY2UwTlFIbFVMTnN4TmxKUkdMM1BCQUxUSklvd3pEN3N4QXNZRmk1TTdHTk9uVmg0QVVDNE5wUVVtYllaT0o2aVJsS1JCYUVTbUxRelJ4Y2h4RzVaam5XZmM5eDNZa093OUNsakdwWW9USG0xU0ppdC1rV0tJVUU0RXZR?oc=5",
-    "domain": "thehill.com",
-    "outlet": "The Hill",
-    "tier": "national",
-    "published_at": "2026-12-11T21:58:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
-  },
-  {
-    "id": "e53816adb928",
-    "title": "CDC updates measles death tally after months of tension with states",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQWpjRFlES29ycU5lUHI0b0xFMjdBMWJBNU9Ka3pvWlNGOXlUTmVwVTBnZUdtOUVIUTBDT29Zc0sxNHZoRkJIbk1mNV9KV3pYa3hfbThBQzQzWmNiWldCOWpyU1V4Sm9VdVIzcG1WOFJwdHBHR1NzcWJiTERBM0I4ZmtUTDJkTWFhRm83X1NkVVVESDdORTRJLTRfdWtJUnpEMDJBSUV1bldPYzdJU3NvbQ?oc=5",
-    "domain": "independent.co.uk",
-    "outlet": "The Independent",
-    "tier": "national",
-    "published_at": "2026-12-11T21:33:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
-  },
-  {
-    "id": "52b19c2e784a",
-    "title": "CDC Finally Reports All US Measles Deaths This Year After Lag",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdzhDU0R1MTZFYnFyTUZMTnJDSUxRNXlnZnM0eEIxTDc4cHZyYU51UGFMSDBtZjQyaVJZaHBzQ19nd2xGcG43enFmbVdEUDREZkV1QWFtTFphMWhQUVdsZ3NZVXN0VXNJaVdGbVdYdllBU00zT1BaemxQMEZmaU1FS3JfZVFOMFZyNHFlWlQzTnRKNVR6T1NwRTkydDhsNkt6SFctSnFFbEZaWWxlbHZzVDFn?oc=5",
-    "domain": "bloomberg.com",
-    "outlet": "Bloomberg",
-    "tier": "local",
-    "published_at": "2026-12-11T17:35:42+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.0
-  },
-  {
-    "id": "2bf5471b3f1c",
-    "title": "US Measles Cases Top 7,800 in 45 States as Deaths Hit 17, Highest in More Than 30 Years After Elimination Loss",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaDBEZFliczc2WFd5RnNGTF9raEtTRjZ1WXloVTBpRTVkbkNYWG5iazZkcUpkaWxnc25TOG9SamRqeEctVENJZ0paNzZVZzF6Q21kalNIT3VBdzJmdFg1bjdQMTZ1cXB1ZkM2bjdGZEFrSDlUc2dlUTViWFF5OC03OVlIY0w?oc=5",
-    "domain": "ibtimes.com.au",
-    "outlet": "International Business Times Australia",
-    "tier": "local",
-    "published_at": "2026-12-12T11:01:49+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
-    "id": "63bf8fe322bd",
-    "title": "U.S. Measles Cases Reach 7,828 as Deaths Rise to 17",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR0xpZ2p6Q0JTTEhncGFyM1c0NWFZeVZabnZzelQ0bjNhSlZ5NzFDeXF1aWlUcmZ1TnNCZHozNG5iS0MtMmdvMk9kal9UU054RXQ5dEpvWE1Jd0JQVFRrcGZ4Q1RTTmJubXlrRGo2Q1BnLW5icDM0WVlxamdueVhWZW9iOEZqRU9VcGx5R05Hb0JHMlQtdGJWVEROR0RkSnpYNk0ya1NTQnBLQXV1WDBUd1hoanlHdw?oc=5",
-    "domain": "emjreviews.com",
-    "outlet": "EMJ",
-    "tier": "local",
-    "published_at": "2026-12-12T10:05:40+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   },
   {
     "id": "b915414fa36e",
@@ -371,29 +161,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.0
-  },
-  {
-    "id": "bd4684bf10b6",
-    "title": "CDC acknowledges all 17 measles deaths reported by states after disputing the toll",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlNUZm9jNzZBU2FhRTJldUdDOU9mTWZSUGw0MVltUnotWUhrakRrblNrU0ZKMEU5Y1NGbENfdnZJY1BxU1B0S014eWhwY3FNLWRTdU1yZkhkT21FdEdrUC1GX3d2Z1hiUlRUU3V6SEduRTN6OENRS2VlbVphNHU5dklNRHRCUVdyc2x6bkdXSS1JNzRHMWg4bWVCaVFzQXdib3dZVloyS1M0d3VZdFdGaVY2RHNmWmVMM2lz?oc=5",
-    "domain": "nbcnews.com",
-    "outlet": "NBC News",
-    "tier": "national",
-    "published_at": "2026-12-11T19:30:09+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
   },
   {
     "id": "e483a403c04f",
@@ -488,27 +255,26 @@
     "base_score": 5.5
   },
   {
-    "id": "c7e7298ec142",
-    "title": "CDC revises official measles death toll upward, months after controversy touched off in Pa.",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUUdCc1hyMVdLZ0p2QmRLVk5EZU5xaHJaU1ZyLVpfY21LajhUV3BqdzZkcU5iVG5SZjdrQjQ3V0FaS0Z0Y21pbnNydDBhS01TRWdZSEU1eVpPa3gwS1hRRHNjelU2aGp4VVNNQjdPLU5LakczRVhGY3RIZnVTR2p2S2RfZWJUX3lobHdrVUVHMGJCTXhhMXZWb0JZeTJjNHZZOWV1cmpnd3N5blJNWHlOYmh2ZlJ2ek9LWUlzWEtYTFRFT0ZIeXlEWFBRNjc0STg?oc=5",
-    "domain": "pennlive.com",
-    "outlet": "PennLive.com",
-    "tier": "local",
-    "published_at": "2026-12-12T01:21:00+00:00",
+    "id": "cd944c70608c",
+    "title": "Florida’s dengue outbreak is waning, but experts worry the disease could be taking root",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSG1SeHJZbWtpQWFsVWNmTXFNM1M5UndXWlpadGtPTEVHd1VUYlZwTl9ibTdVRHBhV0RWYzNIRV9jTWd1eUxMNVZvSW1lWWZQUTFjek1tSDJ1RC1BOVNkVmd6cEhxV1pBQndCaEh1RmlfYS1DRlltME1MQTk0QW1zODRKSkowVjdYWnRBZXN1bnl0ZUs2SW5hejNJZw?oc=5",
+    "domain": "apnews.com",
+    "outlet": "AP News",
+    "tier": "wire",
+    "published_at": "2026-12-11T17:55:00+00:00",
     "pathogens": [
-      "Measles"
+      "Dengue"
     ],
-    "location": "",
-    "score": 5.5,
+    "location": "Florida",
+    "score": 6.25,
     "is_novel": false,
-    "related": 0,
+    "related": 9,
     "score_reasons": [
-      "mortality",
-      "policy"
+      "us"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 5.5
+    "base_score": 4.0
   },
   {
     "id": "ed73eb5eb199",
@@ -557,98 +323,6 @@
     "base_score": 4.0
   },
   {
-    "id": "b22577293b9d",
-    "title": "CDC Adopts Measles Death Definition, Counts 17",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc21ud3Nxbm1WX0ZxaG5FNXhGUXhGS0JZNTlGVmVtS3NHTHVYalZrM0txLUh0YzRQNUxCb3g5T0hKLW5XRW9KWXlZRGdFa25ueE10OGg3dy0xdXFoSGxZWEhVNWxIcFVMUFlxbUVnT2JXZUVpUWs2UFJKdHQwMWlYZDdPZnJiZ0pkc0E?oc=5",
-    "domain": "casrai.org",
-    "outlet": "CASRAI",
-    "tier": "local",
-    "published_at": "2026-12-11T21:49:47+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "d24170478442",
-    "title": "CDC Ends Controversial Measles Death Policy, Count Now Shows 17",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wZUtfU0t3SGxkUVlNWkpwVGdRZnVwTkw4c3M1Wm9RWkZvT016dTRpWnJwdFV3Znlnbm1TbjlkUTFQRnhYR0lsRGd4Nk5VOEVJY0p0TWFYRkE2Y2ZCbUdrT00tWGV2YkRlWVo3ajljdndVczdmakE?oc=5",
-    "domain": "medpagetoday.com",
-    "outlet": "MedPage Today",
-    "tier": "local",
-    "published_at": "2026-12-11T21:45:54+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.5
-  },
-  {
-    "id": "74d7da6ec8b2",
-    "title": "CDC: Measles death toll reaches 17 nationwide",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZE1WVUVvaVpmWUhRLXNrb3hVYkFWY3lrQUNOQnpTYjlYdndJZkJ4WVJ6bFYxaHlIQkF4aW95dFkyTndXSDh4ZHgtMDhkU3RVSHdINkRUTzNVUHFXajJrMUFaVGZMa2dtNHhDOWdTVC16VlhhUnFEX2FBaVpScFRTaEhXbkM5ck5DQmE4RUF3RjEyd9IBlwFBVV95cUxPQVM5dl9sSlBLVGZaN0MtYTJ3VENlTEpnbEROcm1uZFVUN1NsR0EzTVJHS3pMcTM1SUdlY2FNOG1wMVZQd242WkV3S09VamVsbFdvcTYtVWFvb0IzVmxwdFk4aVk4Qmc0S0VoaS1VSkc0NWhhcG1NV0RUMm84RGFrXzFVSG1VZUtCREc1Y1NDSXl3eER3QWxn?oc=5",
-    "domain": "upi.com",
-    "outlet": "upi",
-    "tier": "local",
-    "published_at": "2026-12-11T21:05:55+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "dacf685456a8",
-    "title": "CDC Recognizes All 17 Measles Deaths Reported by States",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByX1JEajdrZ19RTmd3Z1VvcTl6czdJcHY3RWRfRlI0czJwcnRRSGthbllMVnItM3hyYWtzTnRpbFY4Tk5wdkxweTJ1S1Q1a2lYaTYtejVlZEVQTHIxOGw4YUFB?oc=5",
-    "domain": "cwibc.co.id",
-    "outlet": "cwibc.co.id",
-    "tier": "local",
-    "published_at": "2026-12-11T20:35:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "d1820f718b47",
     "title": "Measles cases surpass 7,000 in the US with infections confirmed in 45 states: CDC",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUk5wZ3g3YkdZNW0zZzVBSU1vMXBBWGFmYWxrd0hXSWxzVzg0TkdQbEVWb2otbXBpc25iTExxeVhBSEpVamtPRXc3MHRtNXBCZ1pMMVNGZk42bGZjY0ROcDFGbDJjaVRPelN4WFl4dUM4SXZzMlFGWkxGTWpPSWxSd0YyVmZQcUVLX3plOTQ3WFlCa1NHcDVIdmhLdzZvbzZq0gGmAUFVX3lxTE5YcFZMeDZ1TkdveVZnTk4tdTJIU0JlY1p1SlRHdERZZTZQLXlPUzkwUExMZkp5N0V4M2JNY0pJU1AwbHM3MHEtdVIyUU9ubDR0UDJXYmY1aEdxRGcwWjlFNVRYWGRmblhkT0VoUk9mZWJSNWxpdEo1Q05GaExzcnJVWFkyY0duSlBBN2pCTDdaemN6bGZ1bUhvNzNkYTRCQU1HaDRIQ0E?oc=5",
@@ -692,29 +366,6 @@
     ],
     "ref": "",
     "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "1ba4e474876f",
-    "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObzlGVkNzMzZpVmpNMmNLWUFnQm10R1hBaEVJbGYxbGszdTk5Yld2UnVZbHVpcGtjMDhIREhGYi1nWWZlTWxLek9TZHJOQnpiVkN4VlNZN085UEp3c3JWbEF5QUVVa3pVemdSNmhIRkdZVkFhTHpmdE40VllJNExqQVh3cGIzSlVXY2IwTmVlNXN4X0Q0d01fUDZtS1JQcWJEUnVvUVY1TGZJQ3hiR21nQ3Rwbjc?oc=5",
-    "domain": "arstechnica.com",
-    "outlet": "Ars Technica",
-    "tier": "local",
-    "published_at": "2026-12-11T19:49:32+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
     "base_score": 5.5
   },
   {
@@ -763,29 +414,6 @@
     "base_score": 5.5
   },
   {
-    "id": "72ec034e86ec",
-    "title": "CDC updates measles death count to match state reports",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY29BeDM2ZVMxZDE5Z2tUaVFDT09hNnBUYVJpMWFDY0dweTNOdmxkMlBUS3dRNGVhZ3NyZ1BiVkpBLUVOMFBGSnVkR01YbGZhN3hZZnItMzM1bHVRLW92eEJLYjlyS3hLOUtsNUF3MFF3UzNkZ3Q4U21iZ0ZZcUUwcWtMamVkSlp0b2tUOUFwLWpOaUxDYmU4MGY5UEpOTGRKTzgxZl9ra0Y4eG9BdVBKOExrUnRQMno3X1MwaFJBQmRsUQ?oc=5",
-    "domain": "tradingview.com",
-    "outlet": "TradingView",
-    "tier": "local",
-    "published_at": "2026-12-11T17:31:37+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "a94bbf51941f",
     "title": "Experimental vaccine targets a key mechanism of breast cancer drug resistance",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmtmaVdYaHU2SFVWaHZLaWNEd0ZXajVNNGc5czBham1PX0RDREtZckxBNHFxSkJ0cU9XUzliRU5FeHI0LWxZUE1INmxuV1QwSGNCclh6djA4T0gyQmt3OHZaR21WR3hoUnVYZlBqYXN2aHJIeWpaYnBBbjlGOXh0NlAwZWF1X2p5T21INUkyX3FfMkpVYnVCNHlpdy00T1A5NkpqVUNaR0NpRW1lRHo1dkVvVkhsMndoR0U1azY0LUVmS2c?oc=5",
@@ -804,30 +432,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "182ad1fbd514",
-    "title": "US CDC reports 13 measles-related deaths in 2026 as nationwide outbreak surges",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcXlYaEtZR0FmdTdVcWFaYWhqang3YTdIT2MzVlljOWhsenpHTWVBcmN0RVBlVjVOekhYM0JCdk5zTW95LXJoRWpzZFNGRkVQVW15dGVPaUtWSVYyQmJtNWl5NnJrMmlwaWRZU2ZELWxHeVVxTjc5cXI0TVNRSVlRSm5hSGFCejRGUjRDVkVpV2NwcXRxcjltZExqUlBUeVYzRTBKR1FzTUVFZ2VrSEp1bklGaDh2OFRXbTg1UWlQbTM2R2xmYk1CeFNVaw?oc=5",
-    "domain": "marketscreener.com",
-    "outlet": "marketscreener.com",
-    "tier": "local",
-    "published_at": "2026-12-11T02:56:14+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.0
   },
   {
     "id": "f1590e8307be",
@@ -902,28 +506,6 @@
     "base_score": 5.5
   },
   {
-    "id": "cd944c70608c",
-    "title": "Florida’s dengue outbreak is waning, but experts worry the disease could be taking root",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSG1SeHJZbWtpQWFsVWNmTXFNM1M5UndXWlpadGtPTEVHd1VUYlZwTl9ibTdVRHBhV0RWYzNIRV9jTWd1eUxMNVZvSW1lWWZQUTFjek1tSDJ1RC1BOVNkVmd6cEhxV1pBQndCaEh1RmlfYS1DRlltME1MQTk0QW1zODRKSkowVjdYWnRBZXN1bnl0ZUs2SW5hejNJZw?oc=5",
-    "domain": "apnews.com",
-    "outlet": "AP News",
-    "tier": "wire",
-    "published_at": "2026-12-11T17:55:00+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "Florida",
-    "score": 6.25,
-    "is_novel": false,
-    "related": 9,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
     "id": "04932956b917",
     "title": "Trouble in paradise: Power outages plague US Virgin Islands",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTDJzai1hUFQ0dEtGTm5EOXZFMWZFOG85a2l2RkVRTk9tc29YLUlPQWluLTJaLXRBaEdqS1MyNUVXYlpWZjRXczAwUDdrYUN1dDlOek9aalRQWUNXNm9TdTFnV3ZtY1B5WFdIZTdMajZwaElqMlFLY25pSFA4Q3hzbS1zckZEMTIxc25RbmVlMFBQY2dCNUVUd2xrNzNKQVlnLVRNQWV0Rkl0QQ?oc=5",
@@ -944,29 +526,6 @@
     "ref": "",
     "topic": "",
     "base_score": 3.5
-  },
-  {
-    "id": "5a89c05146a9",
-    "title": "CDC Raises Measles Death Count to 17, Matching State Totals",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YeWx3dGZZaFBuT21rdHVVS2g4ZXpKMmJ4Zy0yVzJRQThGc01VSExyYjh6N3lSUjV1eU5BdGM1Rno3SGlfVXEwd2xHZmdfRDdBMjdPYlRVVm1GQ2J4b2NNOV9jaU9id1pJU3pleHYzaVY4VjNyY3Q4?oc=5",
-    "domain": "wisevoter.com",
-    "outlet": "Wisevoter",
-    "tier": "local",
-    "published_at": "2026-12-11T22:45:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
   },
   {
     "id": "4707e696750a",
@@ -991,26 +550,47 @@
     "base_score": 4.0
   },
   {
-    "id": "75d776e53498",
-    "title": "C.D.C. Updates Measles Death Tally to 17, Ending Feud With States",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54YV9ROWpWLXhId2VaVW01dUpSRV8tMnR4cTdIdUhzemh5Xy1ZMGcwUFVPUHZUSUxBS2s4UnIzR19qaFVjTVRab0FvaXFUN3dSVzBGSHNiSTFNTkhWd2RoZkNyXzM4bmpMbE5VaHVuaVF0bUk?oc=5",
-    "domain": "nytimes.com",
-    "outlet": "The New York Times",
+    "id": "3df6b142d08d",
+    "title": "2028 elections take shape, and a potential breakthrough in treating long Covid: The news quiz",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYW1WejBHVmVBTU1RRjhvQ280MzhWMnlEXzZ3YlNBc3NlMm9GM0Jpc1g3MFlYSDZtWS02Vjg2WlpScVdKbkMwQ2pFSmRQcmNXdWZVdGVGRU5BZmpraFItdHJyeV81WnZnLUpPRW9mTUUxQVplTW9qSXg0NTVNc244SjBYdURDa0JGRlhiWg?oc=5",
+    "domain": "nbcnews.com",
+    "outlet": "NBC News",
     "tier": "national",
-    "published_at": "2026-12-11T18:05:31+00:00",
+    "published_at": "2026-12-12T10:15:00+00:00",
     "pathogens": [
-      "Measles"
+      "COVID-19"
     ],
     "location": "",
-    "score": 4.5,
+    "score": 3.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "mortality"
+      "policy_topic"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 4.5
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
+    "id": "9d95bb535374",
+    "title": "AAP Recommends ‘Zero’ MMR Dose for Infants Traveling to US Epidemic Areas",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUg5QV91alNTbmg3Ukwxb255MUs3WnJER2tSRzkzemtYNlNUZEdDdTZ3YlVKNFRDOUtGVWNtQzNCVk9UWFRyYlB1TEU5eUYzNlVhd2VLeHlkQ0ZhNWFqbnJXWm05V3g0SnRicERXX3VwWUlXRnZxd2FGNkNWVXIydFVTY0hGa2RrZVJDZnUzOFpBZ1IxVzljZ0NEOHAzMXNxN2dZU3dEUDdYWjk5?oc=5",
+    "domain": "medscape.com",
+    "outlet": "Medscape",
+    "tier": "trade",
+    "published_at": "2026-12-11T02:44:15+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 6.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.0
   },
   {
     "id": "774ce3b4f8e3",
@@ -1036,27 +616,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 10.5
-  },
-  {
-    "id": "9d95bb535374",
-    "title": "AAP Recommends ‘Zero’ MMR Dose for Infants Traveling to US Epidemic Areas",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUg5QV91alNTbmg3Ukwxb255MUs3WnJER2tSRzkzemtYNlNUZEdDdTZ3YlVKNFRDOUtGVWNtQzNCVk9UWFRyYlB1TEU5eUYzNlVhd2VLeHlkQ0ZhNWFqbnJXWm05V3g0SnRicERXX3VwWUlXRnZxd2FGNkNWVXIydFVTY0hGa2RrZVJDZnUzOFpBZ1IxVzljZ0NEOHAzMXNxN2dZU3dEUDdYWjk5?oc=5",
-    "domain": "medscape.com",
-    "outlet": "Medscape",
-    "tier": "trade",
-    "published_at": "2026-12-11T02:44:15+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.0
   },
   {
     "id": "58bdc8b67205",
@@ -1101,28 +660,6 @@
     "ref": "",
     "topic": "",
     "base_score": 3.5
-  },
-  {
-    "id": "97f35360de81",
-    "title": "Novo, NIH team up to test Ozempic in long COVID",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpa0tYaERvWGRkTnZoUHVteW1PWFhJSkNGa1JPQ09PLWN4dVlRT2VGbUdHZWZWNkg0QlFLRndxcS00ekdUZGgzajFuV0Z6dF9rczFVelpWVDlFV3NsSVFQUUNFQkFrdmJSZ09PeVlQMUNMcThEaHpoamxuckVPUQ?oc=5",
-    "domain": "fiercepharma.com",
-    "outlet": "Fierce Pharma",
-    "tier": "trade",
-    "published_at": "2026-12-11T16:06:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
   },
   {
     "id": "4b50de28dd1a",
@@ -1193,29 +730,6 @@
     "base_score": 2.5
   },
   {
-    "id": "7c90ee43d051",
-    "title": "US Measles Outbreak Reports 13 Deaths in 2026 as Cases Rise",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44ZGZCdzNHN3lrakZEZXNubVZaZFdFWmVZeXlkU0hvRmFEc0VvX3pxSG9HX1pSMDhGRENSNzMyc0o2Q2UtdXppc0ZOYWwwanA2TEhudkhiaDIyWkRYcmNtdUtUOWgtSWM1bFgyWjFDdzRfZWJLRmwtRw?oc=5",
-    "domain": "vohnetwork.com",
-    "outlet": "Voice of Healthcare",
-    "tier": "local",
-    "published_at": "2026-12-11T08:06:09+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
     "id": "99707448634f",
     "title": "WV Senate Health Chair Will Push Bill Allowing Religious Exemptions For School Vaccine Requirements",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc0wtMzdLSy1GWHd0UkVXenJMbTUtREg1VVpNSUxhT29pdlJEZ0g2SHN1MUJMdE9YS25wbGdrRVdES2NJbVJjbEFwOEhHLUFHQkhjdUxpcHJUMmZEMXlkUnUyVEtsQWpsTWxLMUQ3UjJ0VUk5ZVRsekN1OVVzRzcwRWx6QnI?oc=5",
@@ -1276,28 +790,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 2.5
-  },
-  {
-    "id": "3df6b142d08d",
-    "title": "2028 elections take shape, and a potential breakthrough in treating long Covid: The news quiz",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYW1WejBHVmVBTU1RRjhvQ280MzhWMnlEXzZ3YlNBc3NlMm9GM0Jpc1g3MFlYSDZtWS02Vjg2WlpScVdKbkMwQ2pFSmRQcmNXdWZVdGVGRU5BZmpraFItdHJyeV81WnZnLUpPRW9mTUUxQVplTW9qSXg0NTVNc244SjBYdURDa0JGRlhiWg?oc=5",
-    "domain": "nbcnews.com",
-    "outlet": "NBC News",
-    "tier": "national",
-    "published_at": "2026-12-12T10:15:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
   },
   {
     "id": "85bad91ec1ed",
