@@ -62,7 +62,7 @@
     "location": "Congo",
     "score": 8.5,
     "is_novel": false,
-    "related": 45,
+    "related": 46,
     "score_reasons": [
       "mortality",
       "death_update"
@@ -70,6 +70,52 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "05e2689fe01a",
+    "title": "NIH to study Ozempic as long Covid treatment",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2xweUg3UEpQN3hUdFJCaG52S3NpcnViNDU0MDNNOVhQM0tDel93bFpWbjFDZHV1SUdHZWdVelRFZ3hNQ0lycjczZDZCTmZwblh1YUE4c1VBWFd6bnVLb2xGWk9mX0hRMzNEelM2dXJwdl9ob05Ga2ZCSlFkM1YwbXNpa1QzbDNqU1Y5WG5aWGdzdlRTSHdXOWZtelc?oc=5",
+    "domain": "statnews.com",
+    "outlet": "STAT",
+    "tier": "trade",
+    "published_at": "2026-12-11T18:39:10+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 7.5,
+    "is_novel": false,
+    "related": 19,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
+    "id": "6b7376b01517",
+    "title": "U.S. CDC measles death tally now matches what’s been reported by states",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeFNtbGZCemFsTnRiOXdKelVMcUk1SGh4cVlaQ1RGNEJFaV9DXzBmcmNzMXJWTzU1cVRKV0wwNndfSWhOYklJWndBM001VzZhODE3ZW5RZnVFMVBZb2x3X3FMdTFFc1VoSmhZNkZ5dFBIYUYzdHpqLW9xNW5sSUp3REl0SnlOR1NDTzNzeTNkTFNsSFNsLTBlUEFad1g4MC1yUDZRVjI1NjFIQW8?oc=5",
+    "domain": "ctvnews.ca",
+    "outlet": "CTV News",
+    "tier": "local",
+    "published_at": "2026-12-11T19:04:53+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 7.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
   },
   {
     "id": "d730e98d1db9",
@@ -210,6 +256,30 @@
     "base_score": 6.5
   },
   {
+    "id": "52b19c2e784a",
+    "title": "CDC Finally Reports All US Measles Deaths This Year After Lag",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdzhDU0R1MTZFYnFyTUZMTnJDSUxRNXlnZnM0eEIxTDc4cHZyYU51UGFMSDBtZjQyaVJZaHBzQ19nd2xGcG43enFmbVdEUDREZkV1QWFtTFphMWhQUVdsZ3NZVXN0VXNJaVdGbVdYdllBU00zT1BaemxQMEZmaU1FS3JfZVFOMFZyNHFlWlQzTnRKNVR6T1NwRTkydDhsNkt6SFctSnFFbEZaWWxlbHZzVDFn?oc=5",
+    "domain": "bloomberg.com",
+    "outlet": "Bloomberg",
+    "tier": "local",
+    "published_at": "2026-12-11T17:35:42+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 7.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
+  },
+  {
     "id": "adef432cad53",
     "title": "US cuts to HIV funds could lead to 200,000 AIDS deaths, more cervical cancer in Kenya, analysis finds",
     "url": "https://www.cidrap.umn.edu/hivaids/us-cuts-hiv-funds-could-lead-200000-aids-deaths-more-cervical-cancer-kenya-analysis-finds",
@@ -280,20 +350,112 @@
     "base_score": 6.5
   },
   {
-    "id": "b915414fa36e",
-    "title": "Measles outbreak in Branch County brings total to 31 in region",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQam9HbUd4dnYyaVNDR1dEZnJ4N0NHczlRdXNDTW9ETktoRzkxVXRzN3JxeF93M2t1TF83UUJ3UG42TUs5SFZUdWZROHhNdk1pSjgxWUI5UWRCZTctMEk1ckdtUllwdVhtQlQyTGphYm9fQjRQaVBzMVYtQVdUVl9EQldiNUd1MXg0X2hFOFVkSm1scDZpOW1UVU5HUnc3bXoxaVVIMDNIdjU0MlFPaUg5V1ZHb3h1b0R5NVZHc3YxOXlJS2ZsR0RxLTFyd1RnR3JiQ1d3bGtUai04dlFG?oc=5",
-    "domain": "wzzm13.com",
-    "outlet": "WZZM13.com",
+    "id": "e483a403c04f",
+    "title": "Yakima County bird flu outbreak slows as most herds leave quarantine",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNR1pGLTh2VHNIb2V5TUI0SmljbW5QZXA3VVhITEVIbU5wblJZb1FGLU1NS1lRS1c3RWlsQ0ROeVlyYlNMZ1F2bUQ1N1h2ZlpBSERTb2VQZnh4SFpVNVZqNWZXM2pKLTJSbFdXSU1uZGlTVHFkaHJUUFRMMVlhTmtWZjRlcjVFSlhOSnNVdEoxSlBWbEtWdmI2V0VZaWZWMW9aam15ZVBXRVJjUThUTk02RC1XUXFfOEdLVTdseVNnQ1pIQjhXMXRwaXIwOU94N3c5SjRzNE13RXFEVDdEUnJwdWhSdndoek12?oc=5",
+    "domain": "nbcrightnow.com",
+    "outlet": "Nonstop Local News",
     "tier": "local",
-    "published_at": "2026-12-11T17:58:00+00:00",
+    "published_at": "2026-12-12T03:41:55+00:00",
+    "pathogens": [
+      "H5N1"
+    ],
+    "location": "Yakima County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "2427d8d25bdf",
+    "title": "Clark County Monitoring Measles Cases As Virus Spreads Across NEMO",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSi1mM3VfMkJYTWxqMXlSbl9xUUNKVDBkcGJVT2h2MTBhRDdiRFI2VnR0VmpiLUYydndkNXJHUjcyNHhGdjM4ZXhVZHVPdS1xWDZYRlBXYUE4V1hiT1FHWjF4UXZidnJSNVRuRk1wTF9ZUVFuVVAySFBoWGtsUFR3eWhJMC1FbjJjTUNqeGs1UzZacF9mMHoxaWhHb0s5aDlqWnRPa2FB?oc=5",
+    "domain": "nemonews.net",
+    "outlet": "NEMOnews Media Group",
+    "tier": "local",
+    "published_at": "2026-12-12T03:35:31+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "Branch County",
-    "score": 6.0,
+    "location": "Clark County",
+    "score": 5.5,
     "is_novel": true,
-    "related": 2,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "9c4d71295f2b",
+    "title": "Measles case confirmed in Van Buren County",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZkw2UEN4eWpXU0J6cUZ3ZVFnelBRRnJWNHJxRzV5ejlVYU5lNTBBbUxzX2plWGRVMTJBTUJPOC1WWDdqY05Sa3JDSE9TMW9XQjREWEZTWXFmM0E0UGRhb2RpM3lzRHZuYU9CeFVyR1JhNTVCWm83S0J2eUpwd1JtZXFla2c0dkh5U01NZ1Jtb0ZjY1J4UlZKa2lnNnpob291Q0lFZ3YtVk5Qb1B5bnZZZ29QVHRXVlR6WnFqSmFLU19JR0U?oc=5",
+    "domain": "wzzm13.com",
+    "outlet": "WZZM13.com",
+    "tier": "local",
+    "published_at": "2026-12-12T01:54:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Van Buren County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "c7e7298ec142",
+    "title": "CDC revises official measles death toll upward, months after controversy touched off in Pa.",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUUdCc1hyMVdLZ0p2QmRLVk5EZU5xaHJaU1ZyLVpfY21LajhUV3BqdzZkcU5iVG5SZjdrQjQ3V0FaS0Z0Y21pbnNydDBhS01TRWdZSEU1eVpPa3gwS1hRRHNjelU2aGp4VVNNQjdPLU5LakczRVhGY3RIZnVTR2p2S2RfZWJUX3lobHdrVUVHMGJCTXhhMXZWb0JZeTJjNHZZOWV1cmpnd3N5blJNWHlOYmh2ZlJ2ek9LWUlzWEtYTFRFT0ZIeXlEWFBRNjc0STg?oc=5",
+    "domain": "pennlive.com",
+    "outlet": "PennLive.com",
+    "tier": "local",
+    "published_at": "2026-12-12T01:21:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "ed73eb5eb199",
+    "title": "As measles cases tick up, state officials warn of exposure in Montgomery County",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcnRpZ3I0dlg4X3YzT0tHeE1SZXB5bmVZZkFvQXRfSTdGWGlzQkRZTDVJS2I1VDZUOV92ZWl4WkVDanVKTW9KSWtoemp1ZkpzenZybkdRa19haVBVUEpjM1l6LW5OQUY3YTVnTVVBQ1dOYjFzcTVhdWFIcWNrdWc0QXVBaXBwTVlkOElhUEFxLTNseXF1N05oeWtrQUNwUGgwNHpSdg?oc=5",
+    "domain": "thebanner.com",
+    "outlet": "The Baltimore Banner",
+    "tier": "local",
+    "published_at": "2026-12-12T00:31:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Montgomery County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
     "score_reasons": [
       "us",
       "novel"
@@ -418,6 +580,29 @@
     "base_score": 5.5
   },
   {
+    "id": "41e7a9225b04",
+    "title": "Florida reports new West Nile virus cases in Pinellas and Clay counties",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeTYwdmxMb3JZZzN4VE5JMzhBNkFxWmszbkl6bzlmRm1UbUdFc0YwMXNKMlUteE9mVDg3Q3VxR3NSUlVXaW5HUEx1Q3dVdzJRR2U4b3F5LUFWSllCU1g4Rm15WUY2TjlvbmdxbmVNeGRORU8xTVRvenRPdmEzQ2R1T3VR?oc=5",
+    "domain": "substack.com",
+    "outlet": "Outbreak News Today",
+    "tier": "local",
+    "published_at": "2026-12-11T20:14:16+00:00",
+    "pathogens": [
+      "West Nile virus"
+    ],
+    "location": "Florida",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "812a64c81d34",
     "title": "Measles cases reported in Lewis County",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEdHdwQnlRSkR3M2kxTVNzRnRYaG45b0M0WUF6RzNpYUVZOWNsdFRVV0J0TGdzOTRYVlJhTFhrVzgyWGVMdm9YRkNKb1o4dHNfbU50bDNwMllRbVc4RGM1bTZHeVJoZXBhOV9CT3dYamFSaE0tbWlN0gGLAUFVX3lxTE9leU1ESzRBeDZaNE11ZkxwWHhZbkVWdmFKa0F5cmo0MDJUeEQ5Q191QjB1QWxnQVFZU0VyZHVNS3pzY3laeXFnSmtsSDIxMlVrTldRR3RjWndPS0RrVG1kWHh5c1FxMTdHUjVDT0lIOEo2Q0lIVzlOTTd5ZW1rSWlSZVlTekJENEk3dmc?oc=5",
@@ -464,6 +649,26 @@
     "base_score": 5.5
   },
   {
+    "id": "a94bbf51941f",
+    "title": "Experimental vaccine targets a key mechanism of breast cancer drug resistance",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmtmaVdYaHU2SFVWaHZLaWNEd0ZXajVNNGc5czBham1PX0RDREtZckxBNHFxSkJ0cU9XUzliRU5FeHI0LWxZUE1INmxuV1QwSGNCclh6djA4T0gyQmt3OHZaR21WR3hoUnVYZlBqYXN2aHJIeWpaYnBBbjlGOXh0NlAwZWF1X2p5T21INUkyX3FfMkpVYnVCNHlpdy00T1A5NkpqVUNaR0NpRW1lRHo1dkVvVkhsMndoR0U1azY0LUVmS2c?oc=5",
+    "domain": "news-medical.net",
+    "outlet": "News-Medical",
+    "tier": "trade",
+    "published_at": "2026-12-12T02:43:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
     "id": "cd944c70608c",
     "title": "Florida’s dengue outbreak is waning, but experts worry the disease could be taking root",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSG1SeHJZbWtpQWFsVWNmTXFNM1M5UndXWlpadGtPTEVHd1VUYlZwTl9ibTdVRHBhV0RWYzNIRV9jTWd1eUxMNVZvSW1lWWZQUTFjek1tSDJ1RC1BOVNkVmd6cEhxV1pBQndCaEh1RmlfYS1DRlltME1MQTk0QW1zODRKSkowVjdYWnRBZXN1bnl0ZUs2SW5hejNJZw?oc=5",
@@ -508,54 +713,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.0
-  },
-  {
-    "id": "5a89c05146a9",
-    "title": "CDC Raises Measles Death Count to 17, Matching State Totals",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YeWx3dGZZaFBuT21rdHVVS2g4ZXpKMmJ4Zy0yVzJRQThGc01VSExyYjh6N3lSUjV1eU5BdGM1Rno3SGlfVXEwd2xHZmdfRDdBMjdPYlRVVm1GQ2J4b2NNOV9jaU9id1pJU3pleHYzaVY4VjNyY3Q4?oc=5",
-    "domain": "wisevoter.com",
-    "outlet": "Wisevoter",
-    "tier": "local",
-    "published_at": "2026-12-11T22:45:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "774ce3b4f8e3",
-    "title": "Early measles vaccine for babies and a study on ‘vaccine burden’ and autism: The State of US Vaccine Policy",
-    "url": "https://www.cidrap.umn.edu/state-us-vaccine-policy/early-measles-vaccine-babies-and-study-vaccine-burden-and-autism-state-us",
-    "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
-    "tier": "trade",
-    "published_at": "2026-12-10T19:40:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 10.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 10.5
   },
   {
     "id": "f1590e8307be",
@@ -605,6 +762,29 @@
     "base_score": 5.5
   },
   {
+    "id": "5a89c05146a9",
+    "title": "CDC Raises Measles Death Count to 17, Matching State Totals",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YeWx3dGZZaFBuT21rdHVVS2g4ZXpKMmJ4Zy0yVzJRQThGc01VSExyYjh6N3lSUjV1eU5BdGM1Rno3SGlfVXEwd2xHZmdfRDdBMjdPYlRVVm1GQ2J4b2NNOV9jaU9id1pJU3pleHYzaVY4VjNyY3Q4?oc=5",
+    "domain": "wisevoter.com",
+    "outlet": "Wisevoter",
+    "tier": "local",
+    "published_at": "2026-12-11T22:45:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "7c69f771dcda",
     "title": "Douglas County Flu Cases Started December at Nine Times the Usual Level as RSV and Norovirus Also Spread",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlBlYnpEUFRWbndyeG9Mek9CS2hpRVU4RnlSMXl5M2lLVmo0ZU1DREpoV3h2WnFTTTJ4SG5oY05GUm93dnVTLS11bldKdl9HeTFVU2ZHWlJpQ2VTcHcyWXpqMTZzdzZnZGczeVlmYXNSRHVhbDlsQVRobXBJS2VSYw?oc=5",
@@ -630,6 +810,76 @@
     "base_score": 5.5
   },
   {
+    "id": "b915414fa36e",
+    "title": "Measles outbreak in Branch County brings total to 31 in region",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQam9HbUd4dnYyaVNDR1dEZnJ4N0NHczlRdXNDTW9ETktoRzkxVXRzN3JxeF93M2t1TF83UUJ3UG42TUs5SFZUdWZROHhNdk1pSjgxWUI5UWRCZTctMEk1ckdtUllwdVhtQlQyTGphYm9fQjRQaVBzMVYtQVdUVl9EQldiNUd1MXg0X2hFOFVkSm1scDZpOW1UVU5HUnc3bXoxaVVIMDNIdjU0MlFPaUg5V1ZHb3h1b0R5NVZHc3YxOXlJS2ZsR0RxLTFyd1RnR3JiQ1d3bGtUai04dlFG?oc=5",
+    "domain": "wzzm13.com",
+    "outlet": "WZZM13.com",
+    "tier": "local",
+    "published_at": "2026-12-11T17:58:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Branch County",
+    "score": 6.0,
+    "is_novel": true,
+    "related": 2,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "774ce3b4f8e3",
+    "title": "Early measles vaccine for babies and a study on ‘vaccine burden’ and autism: The State of US Vaccine Policy",
+    "url": "https://www.cidrap.umn.edu/state-us-vaccine-policy/early-measles-vaccine-babies-and-study-vaccine-burden-and-autism-state-us",
+    "domain": "cidrap.umn.edu",
+    "outlet": "cidrap.umn.edu",
+    "tier": "trade",
+    "published_at": "2026-12-10T19:40:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 10.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 10.5
+  },
+  {
+    "id": "93159b0153d0",
+    "title": "Nearly All Wisconsin Measles Cases Are Among the Unvaccinated",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMlkxTFNHbmExaDhicWdiRE5XWDJnT3k1emY2QjV6bG90YThjUUJ1WGc2czBKLXlUYTB6UGRoTjFwYklCOWs3MzJLVnBwc3hrdXp5MWU3cGRCQkFPdlRzUWw5ZlAyaUJVa0hBcWRzY3N0Ul90MjVHc2Y3Nng4OUZzWUYtMzB2Yzc3amZOUjdrcDc1VVcwQWRVRHdKQ0lvUU1qTnc?oc=5",
+    "domain": "urbanmilwaukee.com",
+    "outlet": "Urban Milwaukee",
+    "tier": "local",
+    "published_at": "2026-12-11T19:20:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Wisconsin",
+    "score": 4.75,
+    "is_novel": false,
+    "related": 9,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.5
+  },
+  {
     "id": "062e010935ac",
     "title": "CDC director: US eliminated measles once. We can do it again | Exclusive",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVUR3YV9Pc3o4UlFLem0xRjYyTFhHdU9HcFlaYjZjX19iSTJlaHl3Qm1Pa2JhVFVteUdLUzkzZlpwTGlSN185VTZORXFta3VmY2RQdU5aMWFiVG1yMFZBd1p1bENPMHFCT0RXSi1JRHE0c2gxZXI2bWdhSmRQTVhiUVlPa2ZGUU1keXNIenZzeU1CTHhWZUFSQU9QQWM?oc=5",
@@ -651,6 +901,28 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "4707e696750a",
+    "title": "Colombia’s Yellow Fever Outbreak Exposes Gaps in Regional Preparedness",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQckNNb1ZmeEtUNWdFYTRwN0lyMFRIUzYzNXl2TGFfaFRFbHR0Ml82M0hkcGc3UlI5c3V4enJteE55VW1uYW9oNGE0R3RNWXRYMkNJWG9aVDNFcFNScDNpeDlQRUZQbW5Yc0pYcGFPanN1TUdzMmJqdURPYWZmWUhNTXRVUXg1SFFMSGRJbGQ5aUV5U0kyS3pnWW9n?oc=5",
+    "domain": "bioengineer.org",
+    "outlet": "Bioengineer.org",
+    "tier": "local",
+    "published_at": "2026-12-12T03:28:42+00:00",
+    "pathogens": [
+      "Yellow fever"
+    ],
+    "location": "Colombia",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
   },
   {
     "id": "75d776e53498",
@@ -766,27 +1038,6 @@
     "base_score": 5.0
   },
   {
-    "id": "35c3234c8846",
-    "title": "Gavi Board Approves $500 Million in New Vaccine and Crisis-Resilience Funding for 2026-2030",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVjRmb0NhckxIa0M2b3Ntd3NucDM3OW16NHc5QkFwNGF1TkM3bjdLelJBV1ZXVkpOWDhWb0Z0SnFHWmtUb0ItcmlaVkRGYm5FWVJCWDBUckdIUEJEVm0zcXJjbkM2TERNZWxQZ0daNmdDQTJnNlNUSGx1RlVoSE5MZnFrdmxOc1B2Z2stalBzRQ?oc=5",
-    "domain": "wisevoter.com",
-    "outlet": "Wisevoter",
-    "tier": "local",
-    "published_at": "2026-12-11T18:04:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "clinical_amr",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.5
-  },
-  {
     "id": "91b739d9c8cc",
     "title": "CDC Adds Australia to Polio Travel Alert as Global Cases Persist",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLalNzZGxLVXItQmY4eDZoWmhabkVNVE03NWQtTENqaHNqdnFURVRWNjMyY1c0X3VUVC0ySUQzd2dienE3bm00UVdrQ1hlZmtEUDYyOWVwenJkb3MweGRpTWZkckF6T0hHVlJJ?oc=5",
@@ -899,6 +1150,27 @@
     "base_score": 5.5
   },
   {
+    "id": "35c3234c8846",
+    "title": "Gavi Board Approves $500 Million in New Vaccine and Crisis-Resilience Funding for 2026-2030",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVjRmb0NhckxIa0M2b3Ntd3NucDM3OW16NHc5QkFwNGF1TkM3bjdLelJBV1ZXVkpOWDhWb0Z0SnFHWmtUb0ItcmlaVkRGYm5FWVJCWDBUckdIUEJEVm0zcXJjbkM2TERNZWxQZ0daNmdDQTJnNlNUSGx1RlVoSE5MZnFrdmxOc1B2Z2stalBzRQ?oc=5",
+    "domain": "wisevoter.com",
+    "outlet": "Wisevoter",
+    "tier": "local",
+    "published_at": "2026-12-11T18:04:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "clinical_amr",
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 5.5
+  },
+  {
     "id": "171a532a83f5",
     "title": "U.S. measles cases approach 8,000 in worst year since 1991",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKU1lBUXI5RkF4amNyRlVXZlNZRHVpOTJCVUhNb1JTX2tBWTE5cmVrRWhqMFFoY1RPSTBTWjd6cFBwbGcyd0dGeldfeEIwOWstRUtlMTEzdVhWTEU0am94QlF0WVY0RTZwMjJhVmhKUUc?oc=5",
@@ -989,135 +1261,24 @@
     "base_score": 5.5
   },
   {
-    "id": "b346874b9603",
-    "title": "SC flu data show first pediatric flu-related death of the season, a child younger than 5",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUlhXLTJodmM5a2tmMFdKUy16emFJcXVfdFBzNVJPeUxGUlNtYl9GNVE2N1R6TlY0b2ZMMUJMNE95U2d4anktZnNYT0lkYi1oS0YyU0dkMGdRMDMyMldiMEowUHhBcjZ6Q1V2czRtcWw0ZDRPSE5ka1FobW04TzlPNDluZ1JaU1E4Ml9NUDY0cnBYaUZmc2FOV3lvWmZwX2JuaVhZLTN5bHdaR1ZTNm53eDN4WERGYVJDV0VSdEJLR2RfVEZUWVNhSXhpUUVYWmxBUThPMTkwdVJTOTJpRl84dWlFRmw?oc=5",
-    "domain": "wltx.com",
-    "outlet": "WLTX",
+    "id": "623138b5d145",
+    "title": "Feds Probe Five Long Island Districts Over Denied Vaccine Exemptions For Disabled Kids",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc3VoeDdpUkZ2MWluTWhjb3A4VXZ2U2xEUVFiQVpBSUZMZlJ5TlBKTnBSdmMwRmhrcFJNSjhMV25CT2w2NDctQ0tCVlQ4b2VXOWRJVkV3cWtHU1Z6aFBEUE5KWUxBYWZJUXFsemVkSm5RWi1MVGVBVkZ2R1JYVFhObXNRMTZTS1BDSlA3eGROUldIeXlUQ2tubDJxeFJnUnhFTHVHRXpiUl84eVhHSlBBel80WkRfMWM?oc=5",
+    "domain": "hoodline.com",
+    "outlet": "Hoodline",
     "tier": "local",
-    "published_at": "2026-12-11T18:05:00+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
-  },
-  {
-    "id": "340253b67d55",
-    "title": "NIH, Novo Nordisk announce study examining if weight loss drug ingredient can treat Long COVID",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2Frd2dMVTdEV0tFbmNwcjA3SEV5TzB1M3BJbVIxLW1sOVUyY1RFakoyeE9ORnpQUDlTZkxTc0ZKdjU1VzNNSG5jU19fdmZncVh5NFVtUFdub0tHUlZUcFpIN0VGQmhCeFhMaTNUZHlzNUZreDZfemxaTmFyeUk5VHJna0R2ZXByLWhMbm5OMTY0X192RngyM1J5cXR1MUhB0gGmAUFVX3lxTFB4Zm9nb0YtbkdHcnhQRGRZeU55Zk02N3lEdHNPdnRjWEZ2R3JnSTVZdnNNMFY4OVlHaEREMkVCcER5ajBWMmUxcjJvdVd5NjRleTRhZ0s4TzJ1UTgxQ1VSQ3ZITnVMS1VlYk9aaWtWeW5NX0ltWndJWnZ6bVQ0NWhySTlnNWw4UkVmbWl0ZzFBdUU1RDZKd043LXdqc1dVcUo2ZW5yMVE?oc=5",
-    "domain": "abcnews.com",
-    "outlet": "ABC News - Breaking News, Latest News and Videos",
-    "tier": "national",
-    "published_at": "2026-12-10T20:52:11+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 18,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
-    "id": "362e8a8acfb3",
-    "title": "NIH fellowship supports research into how respiratory viruses disrupt cell connections",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOalFpS2R1eFp1T1VrT1VpN0VJR0pDVjJoaFlPUUNqaTZZa3dfaWNkd1prVGFRUkY0U3JETDh1S3pqVWtaYUE4ci1UZUZIek14dVhMWVlSZUpEaDdkVHNxNGFlNmhkUHhRSzlETk5wTmV5N1JYdHBnUE9YOTRneDJvTDJSNHJKQzZ4OF9VNGhFcHItenpocjRtOXJyUTVhVHRzWURYa3IyRXZnLXg0YmF0UGkxWEZMZ1p4T0JYRDA2SF8zUnMtRlVNVnkyQXBLVEU?oc=5",
-    "domain": "news-medical.net",
-    "outlet": "News-Medical",
-    "tier": "trade",
-    "published_at": "2026-12-11T02:59:00+00:00",
+    "published_at": "2026-12-11T23:55:05+00:00",
     "pathogens": [],
     "location": "",
-    "score": 4.5,
+    "score": 3.0,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "policy_topic"
+      "policy"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "93159b0153d0",
-    "title": "Nearly All Wisconsin Measles Cases Are Among the Unvaccinated",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMlkxTFNHbmExaDhicWdiRE5XWDJnT3k1emY2QjV6bG90YThjUUJ1WGc2czBKLXlUYTB6UGRoTjFwYklCOWs3MzJLVnBwc3hrdXp5MWU3cGRCQkFPdlRzUWw5ZlAyaUJVa0hBcWRzY3N0Ul90MjVHc2Y3Nng4OUZzWUYtMzB2Yzc3amZOUjdrcDc1VVcwQWRVRHdKQ0lvUU1qTnc?oc=5",
-    "domain": "urbanmilwaukee.com",
-    "outlet": "Urban Milwaukee",
-    "tier": "local",
-    "published_at": "2026-12-11T19:20:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Wisconsin",
-    "score": 3.25,
-    "is_novel": false,
-    "related": 3,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 2.5
-  },
-  {
-    "id": "68acf73380b0",
-    "title": "Gay marriage, COVID, death row: Newsom’s long history of big bets",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1VVMjJOMHF2TDZOak85MDI3ZlkzQzljaEtWQ2FNUEZBU3hJSHZVMkFxd0llc3VpNUdwMmFCZnBKclY2RU9IREtuTk1sMU1NamU3cHhfUWZTOTdsSGRSMjdZdDlpb0hkYlJEeHVtNlRpWFlRVlVOUXJTNWtNVTJOSHdxQnl6ZnpkSWtxcU1WYVFUTDJKVVhERkd0S2pWT1g2VndvSlpsVS1KYnR1MHJRQ3k1V1ZUTXZ6M1E?oc=5",
-    "domain": "latimes.com",
-    "outlet": "Los Angeles Times",
-    "tier": "local",
-    "published_at": "2026-12-11T14:30:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
-  },
-  {
-    "id": "7bcdcc7635cd",
-    "title": "Rabies confirmed in skunk in Grant County: What to do if your pet is exposed",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUmJGTU9EZGdMdXVPejB4UXVUSFNBWXUzRktpdEh2OVMtdUMzeGo4UG5nN1Ffd0ROM1diVXNSaTZBcGRQZXVMUXprSEtRcWdxUTBtQXI2OWt6VlVyVWZxZmxHZHA5QVJMa2VUOFRJa0Ntd0RUc282RGdTSjg3Z3I1X3pFejd2NUs1WmV3WEZnMGhxVVljbXgzSV9pX1hLb3ZO0gG0AUFVX3lxTE5vbVpEZUhWRTYtR0pNX21CUzBpSDhnQXRyZHBrUW9DUk1YdDFYeTBfb2l6ZHl6WUl3OTZfdFA2MXNESDkzbkhDblZscjZZWFkyb2hTWDN0Y1BDUzEweHVSSS1YY3BLSkM2ODJMUmdtTlA4QnZjNXhpaTM4MS1xMFQzSC1QXzA2QXVwcDdHTGNIbmdzS1A3dXVQS1l4Tjh0X0d2TWJINHROeXZRQ1FaXzZnczFlQw?oc=5",
-    "domain": "wdtv.com",
-    "outlet": "WDTV 5",
-    "tier": "local",
-    "published_at": "2026-12-10T15:00:00+00:00",
-    "pathogens": [
-      "Rabies"
-    ],
-    "location": "Grant County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
+    "base_score": 3.0
   },
   {
     "id": "7d58d57982d2",
@@ -1138,119 +1299,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.0
-  },
-  {
-    "id": "1c37b591d522",
-    "title": "6 additional measles cases reported in Weston County outbreak",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZVpiaGV1QXJNTEZFei04WWpkV3VMNDFaNl9zNWk3VlgxelcxV25LcUpoXzZORy1ROVFHbjdON2FTVEkwakpvWGFEQnpMaUh5dGhDUFhQRlFrV1d5ZEh6aDF0ZkktZGQwZl9SSGQ5Y2JkZzdLXzdaeDZ3d0ZRbnRIeUJDYzNpTU5RVm44?oc=5",
-    "domain": "buckrail.com",
-    "outlet": "Buckrail - Jackson Hole, news",
-    "tier": "local",
-    "published_at": "2026-12-10T00:04:52+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Weston County",
-    "score": 7.0,
-    "is_novel": true,
-    "related": 6,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "f52c66b0cbd2",
-    "title": "U.S. measles cases rise 700% in 2025, then 200% in 2026, CDC data shows",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcTZEU0lONjZGUUpBRDlmV3Z3S1VWMDhqYktVekR3ZU5WazFDc2FjVDEwZFJTOFU3TEJYTnhOXzROeDAtLTI4Y2o1M2d0VXd0Vkx4elVXX1NzdHhmb1FvbU9lS1RYX3FBbDhObjZ5TjYtRFhFeWlSb1IwLWJGMU0yT1VBbFFYRHo0OURJQWhuU3hXWVVqc0hZ0gGrAUFVX3lxTFBpZzdMWVBUTXhiZmlTaWFTcjlOSXB3YlExOHlxUnZsazRhT3hBMmFCOUdJSDJ5M1ZBY3Ezakp0VThOeVROSW9Ob1NycVF2UlRjMkNxcmxtaVpxUUFJNjRtSElvZEhYeFJ2cU5UcnZzS1JRaHNKbDB4MEZDeFZkQWtDUF93YUlhb3VxOG02OVo4UU1MWTQ3LUZKQ3hyV3ZSOTJ2YWFkVkZRRWcxcw?oc=5",
-    "domain": "kttc.com",
-    "outlet": "KTTC | Rochester, MN",
-    "tier": "local",
-    "published_at": "2026-12-10T23:01:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
-    "id": "a84351a28845",
-    "title": "Nebraska monitoring for measles cases as neighboring Iowa reports increases",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeWNJdC1xUjlZem9UQmtHY0tuUGVER1NVeHpjbzlUVEg3blp0MlJvVVhMMm9wQTNKdkRnTDZKeVo3NFVvNEg0Y3R6RlVYMTRYOHlRcWVkNThqSkxjWUMxd2tUbkd0d1lqWEhDODJ2UDJIWVBra3RJeEI0akNJLU1NOV96dzYxSnoxdVRRRUV0X210VVo0T1REeHZiby1henFaYjR1Y0FQVzNzbjYyeUVnelB4TlBUeGFCS2REYUNfSTJBWTBMM3JTdlB3?oc=5",
-    "domain": "nebraskapublicmedia.org",
-    "outlet": "Nebraska Public Media",
-    "tier": "local",
-    "published_at": "2026-12-10T12:22:12+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Nebraska",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "35e7dacdf703",
-    "title": "Dhaka logs one more dengue death as this year's toll reaches 546",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqdFR2TVN3anRuclhkSWZ6UlRKSWlyak55dTZtaWUyUWFPWFZzaVM3X0lrWlo0UWxhdWtfWXh2SGZFNFpzMHpwMUlvU0RfV2s?oc=5",
-    "domain": "bdnews24.com",
-    "outlet": "bdnews24.com",
-    "tier": "local",
-    "published_at": "2026-12-11T11:40:00+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
-  },
-  {
-    "id": "f843a914bdbd",
-    "title": "3 in 4 US adults agree that flu shots protect against severe influenza",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRnN0akZxYkJvUGtHMjhpeC1KSnN0TndpazJtcVJSQnNJeV82YUpwcnlBOW1NZTRzVHhFRUdqY3VzNUVWeDhHSHlNSDJLYWJIYzJiN2c3OVhvSF9UeE9CcEJRckZJWUo3UW45Mk1OWC1fR21oT09Lb2R2aEd4YU5GNUVzaEYyRGZrc2Q0ZTNZVUYwcFUtSnl6QldDdnltUHZPb0ZoTkJmQWhGbzNt?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-10T21:48:51+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
   },
   {
     "id": "cdc0c454fbc7",
@@ -1294,68 +1342,25 @@
     "base_score": 6.0
   },
   {
-    "id": "72629af6c052",
-    "title": "Iowa measles cases up, even as state removes non-residents from report",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSmlIcGdVTW1KVlM2TE9MMHh1T2VjeGFIdlJmQjN4NngxZ2w0Y2JhSHBXX3NxbkY5NDNtbDNDckhubnFMcjkwUk00YjBpMzRld3BKMm54aG9qMFlya1pGbGdRby1XVnlMRjZ3SkpiOGV3YWY4NkxjbDE4NlZyeWRVRnQtUzByZmtSblk2cE82WC1DLXh0ZHZoT1pjaE9hQmtOVTJTbDc4WG9LZzhlN29CMjV5b1ZvUmdGaE9QdGN5SmVkdnQwUEVCbDZKNWE?oc=5",
-    "domain": "desmoinesregister.com",
-    "outlet": "The Des Moines Register",
+    "id": "5440f1f9e7d9",
+    "title": "Oklahoma doctors explain new measles shot guidance as cases rise across the country",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM25ST2FjaWMyZDVQclc0SFROZ3hHZWQ2Z05nRklYXy1JcHk0WVZheHl4a3VJQkpFanJSYkRoZFFxWUl3d2xDUTNYQmtfOC1YQ0JPbWd0ekZtZHN4dDNEMnUyUXRQOWwzR283RzQ2dHhKWjdBRDM3SGkxMlRtaDlQalRaYTJQNVNXdTFaLWNpNklWM0RfMkNYdWxWeEZSUGlu?oc=5",
+    "domain": "koco.com",
+    "outlet": "KOCO",
     "tier": "local",
-    "published_at": "2026-12-11T17:42:00+00:00",
+    "published_at": "2026-12-12T02:35:00+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "Iowa",
-    "score": 3.0,
+    "location": "Oklahoma",
+    "score": 2.5,
     "is_novel": false,
-    "related": 2,
+    "related": 0,
     "score_reasons": [
       "us"
     ],
     "ref": "",
-    "topic": "",
+    "topic": "policy",
     "base_score": 2.5
-  },
-  {
-    "id": "db88e293b1c0",
-    "title": "Gavi commits another $50 million to Congo Ebola fight as vaccine funding rebounds",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGF0bmx0c2lJWlQ4NmtVOEtrMnlzSGhFYWlFbEE2c2tJZllzelo3ZlROeGZ4RFVFZ3owdl9iQ3A4YXFNa1hMbTFiZVJNdkhwN3VwT21HUDZQRUZKZXNUcUN3Um1peWZhMTVSbUlaWExfZWVlV0lRbXdjVC1pVnJnQy1FdTJZMmFIRVJ6WGlHVWMweEJSenBWMmx4T3pobjVSaGRVV3VFMHBSY0x5RjBlaDJnbmNsTHFh?oc=5",
-    "domain": "nairametrics.com",
-    "outlet": "Nairametrics",
-    "tier": "local",
-    "published_at": "2026-12-11T16:36:41+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
-  },
-  {
-    "id": "b2b90580235a",
-    "title": "Personalized Cancer Vaccine Cuts Melanoma Recurrence or Death Risk by 42 Per Cent in Phase 3 Trial",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRHlHZG5uTnlEYlFPR2V3bjF5ODM5cGFQb29VSTdWbUF2MklZM3M1N0ZYbFdwVFJ5M0VXTkNzZUdtRjhJX3NGT2hwazFLd1ROZWozUzVUQm5LeXFlZU9RaVBRb2FQLXFNNk4tZTJVSjZ2WEU1ajF3SzRuUlpZV0pRV2dEczF1N3NkQ3ZyMHZfMWx4cjA?oc=5",
-    "domain": "wisevoter.com",
-    "outlet": "Wisevoter",
-    "tier": "local",
-    "published_at": "2026-12-11T11:24:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "clinical_amr"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.0
   }
 ]
