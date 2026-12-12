@@ -1,5 +1,7 @@
 # Endemicity · endemicity.org
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=us-disease-above-usual,us-respiratory-growth)
+
 Weekly US infectious disease surveillance, comparing each disease to its own recent history. The weekly report is called Baseline.
 
 The site is static: a Python pipeline turns CDC data and your hand-written content into JSON files, and a plain HTML/CSS/JS page renders them. There is no server, database or framework to maintain.
