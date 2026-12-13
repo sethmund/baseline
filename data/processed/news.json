@@ -1,5 +1,29 @@
 [
   {
+    "id": "813deb12f6e7",
+    "title": "Ohio reports first measles-associated death in decades",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVdaaDBMNEJrdC01ZVQ1UHIwZ29DdjJPMXFsVGRId05ldlRneEg5Q1NMNVJxeG5UTXlhdVR6bTFCbVZicDZlWk1RMjdZUXE4eXN5RDJwV0ZWbG53cHFydllDVHpLLVdUZVBIZDJaa1EyM2VxMk84SnVueTZUNWtwQ3Y1LWo1czZwRnR0VURyLXBkTWxhZmc?oc=5",
+    "domain": "cleveland19.com",
+    "outlet": "Cleveland 19 News",
+    "tier": "local",
+    "published_at": "2026-12-13T21:00:57+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Ohio",
+    "score": 10.0,
+    "is_novel": false,
+    "related": 12,
+    "score_reasons": [
+      "mortality",
+      "us",
+      "death_update"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
+  },
+  {
     "id": "3d9125644697",
     "title": "California Logs 393 Flu Deaths as CDC Still Rates Season Severity ‘Low’",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY19nSlp4RkdDTUl5SWZ1WDNsQl93UFdCYjBTdm5ZT29CMjN6MWczZC1CNTBwQVNXTE16ZThsUGpfUEllUm9kR1Ewb3RNVTROR053UUFGT0V0Rm9uUWVDR3lwaGdCUWlhVVFOZUh6ZE5MTHhyOFU3TDFQRmEwb2tSRVpBTjgxenI5VWFDOENzSWV2N1l3bEMtaDNkYjJWdkZicDFvaFlaenVmblROTnV0b0ZBems?oc=5",
@@ -24,30 +48,6 @@
     "ref": "",
     "topic": "",
     "base_score": 10.5
-  },
-  {
-    "id": "813deb12f6e7",
-    "title": "Ohio reports first measles-associated death in decades",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVdaaDBMNEJrdC01ZVQ1UHIwZ29DdjJPMXFsVGRId05ldlRneEg5Q1NMNVJxeG5UTXlhdVR6bTFCbVZicDZlWk1RMjdZUXE4eXN5RDJwV0ZWbG53cHFydllDVHpLLVdUZVBIZDJaa1EyM2VxMk84SnVueTZUNWtwQ3Y1LWo1czZwRnR0VURyLXBkTWxhZmc?oc=5",
-    "domain": "cleveland19.com",
-    "outlet": "Cleveland 19 News",
-    "tier": "local",
-    "published_at": "2026-12-13T21:00:57+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Ohio",
-    "score": 7.5,
-    "is_novel": false,
-    "related": 2,
-    "score_reasons": [
-      "mortality",
-      "us",
-      "death_update"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.0
   },
   {
     "id": "7206f4e49ccf",
@@ -94,6 +94,31 @@
     "ref": "",
     "topic": "",
     "base_score": 6.0
+  },
+  {
+    "id": "efa27725530a",
+    "title": "WHO: Nigeria, others miss 2025 malaria targets as global deaths hit 634,000",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0hnSlREd3piZWJ0YXpJeUpqcm1aQXc4TDlXdEJyWmJXYklFOGY3Y2o1ZmRpVlRRV2x0N2o3ZXdnVlZhZkJOaHo1OXo3VEJBaHlhSnBMYVZrczdCRE5GTkJIWTMtRG5wZUJiSzVoTDVwOVVCZmNQTks5eVpyNGxrLVNUR0ViVm1xOEpwdTYwSWhMaXBObVBfQmtuN3ZMV2s?oc=5",
+    "domain": "guardian.ng",
+    "outlet": "The Guardian Nigeria News",
+    "tier": "local",
+    "published_at": "2026-12-12T03:33:20+00:00",
+    "pathogens": [
+      "Malaria"
+    ],
+    "location": "Nigeria",
+    "score": 10.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "novel",
+      "death_update"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 10.5
   },
   {
     "id": "5bf2c595eebd",
@@ -715,6 +740,29 @@
     "base_score": 5.5
   },
   {
+    "id": "164bd83d9ae3",
+    "title": "FDA’s E. coli O145:H28 Outbreak Grew From 35 to 44 Sick in a Week, and Inspectors Are Now at a Facility. Still No Food, No States, No Hospital Count and No CDC Notice, While CDC’s Own E. coli Tally Went Down.",
+    "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQNUlKczRlR1YyTU9sM0Jhd0twWUx2MlhuQlh0eUQtbnlvYS1wdmJaX01CN21JQlJjeEtyZmVRU1NwMXlzTVpGOXlQZ084VWtYLXdZSnY0ZVNtNVZsejBRbXVXTkNna2U1UUxRMFlXMnd6aTR3cU5yQlVKVThGLXFiOFNEd1Nhc3J5YWlsWldwcjg1Ty16RUZFSGJIRUN5YjktT1RFMkRWWERhazlLODRCLURsa1dnNTVubFdNVThncU9NRzc3eWlGNUhjd2doa2ZlQl9IdWU5eXJEeThBdzQybUpEbzdKZENzN3pvN0FxZU91eVRHQ0hEWnpZWWJybjN2b3VxajJSZWw4TkFQWlZuYUdkVGhjYkZPdW1maDRxNW15c1pkU0xyRmQ4UkNkZi02?oc=5",
+    "domain": "marlerblog.com",
+    "outlet": "Marler Blog",
+    "tier": "local",
+    "published_at": "2026-12-10T16:16:56+00:00",
+    "pathogens": [
+      "E. coli"
+    ],
+    "location": "",
+    "score": 6.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.0
+  },
+  {
     "id": "ced0d7b8c4aa",
     "title": "Gavi pledges $50 million more for Ebola in Congo as it reverses vaccine funding cuts",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWmNGQnlDaHRDUlN1ck04Mm5MUGNsbndIdmlIeVZ1NGRWa25jODlDcnZUemx0algzT214YjZ1V0stcVg0U2hsOGpFcEl1MDVmX2pJNkJkZ3k5SUxCUzdVRGswVm45V1kwNWhIUDc1NzZ2eDZOSXRucW44MEhVVG5wajJKMk5sakVhU21rcnhaTmhxWmdQRmlmcW5WQmxWWmVoWGdiVGRUR2NFU3E0RndLTTI3ZDIzaktiRWU3S1d4Y1EtRVVzcFU5VlJUaXRrNDFGeXBrSE52aEc5dFdQc0E?oc=5",
@@ -760,27 +808,27 @@
     "base_score": 2.5
   },
   {
-    "id": "164bd83d9ae3",
-    "title": "FDA’s E. coli O145:H28 Outbreak Grew From 35 to 44 Sick in a Week, and Inspectors Are Now at a Facility. Still No Food, No States, No Hospital Count and No CDC Notice, While CDC’s Own E. coli Tally Went Down.",
-    "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQNUlKczRlR1YyTU9sM0Jhd0twWUx2MlhuQlh0eUQtbnlvYS1wdmJaX01CN21JQlJjeEtyZmVRU1NwMXlzTVpGOXlQZ084VWtYLXdZSnY0ZVNtNVZsejBRbXVXTkNna2U1UUxRMFlXMnd6aTR3cU5yQlVKVThGLXFiOFNEd1Nhc3J5YWlsWldwcjg1Ty16RUZFSGJIRUN5YjktT1RFMkRWWERhazlLODRCLURsa1dnNTVubFdNVThncU9NRzc3eWlGNUhjd2doa2ZlQl9IdWU5eXJEeThBdzQybUpEbzdKZENzN3pvN0FxZU91eVRHQ0hEWnpZWWJybjN2b3VxajJSZWw4TkFQWlZuYUdkVGhjYkZPdW1maDRxNW15c1pkU0xyRmQ4UkNkZi02?oc=5",
-    "domain": "marlerblog.com",
-    "outlet": "Marler Blog",
+    "id": "b77ec83d3e69",
+    "title": "Chickenpox cases confirmed at Georgia jail",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGtSZzUzVFNKN05kU1pJREV1RDdQNWg2Yi1NRGs4SFFpeDQwN3NwMUFONGJhWkxlVHU5OWRxNjdRNUphS0U5d19XYWhQMDRLczNHcy1LZGFjeVZOV3VTeFI2RnloakZNNno2bXRSaG1xZWJYaUFWemhCOXJVOE1PUl9ObnowdHNaWGIyTkFHbXNGc1l1TDhiLVg5UjlTS24zdXVxM9IBuAFBVV95cUxPMG1rQXhYemRubDJkNmpfWXlnY1VrdE00M0djeFRpcmE0LWt0WGRqeGJsN2N5YV91Q0NaS0JtNVpsLWM1b2dHWkJmV3k5X01zUzVOck1XbFJDTTY2bWtsb1JhZWt5OE9mZUdpbllibWp6N0w0ZHRuODlhaXc4VmE3TkM1YlUzeWdOWUxPc0hpZ0dCWUtfWUdzZG9QN0MzRWRUa3dKR2tkYjlxQVpuUlpqRWY0bkdZLTRF?oc=5",
+    "domain": "wsbtv.com",
+    "outlet": "WSB-TV",
     "tier": "local",
-    "published_at": "2026-12-10T16:16:56+00:00",
+    "published_at": "2026-12-10T17:54:02+00:00",
     "pathogens": [
-      "E. coli"
+      "Varicella"
     ],
-    "location": "",
-    "score": 6.0,
+    "location": "Georgia",
+    "score": 5.5,
     "is_novel": true,
     "related": 0,
     "score_reasons": [
-      "policy",
+      "us",
       "novel"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 6.0
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "05e2689fe01a",
@@ -803,29 +851,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "b77ec83d3e69",
-    "title": "Chickenpox cases confirmed at Georgia jail",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGtSZzUzVFNKN05kU1pJREV1RDdQNWg2Yi1NRGs4SFFpeDQwN3NwMUFONGJhWkxlVHU5OWRxNjdRNUphS0U5d19XYWhQMDRLczNHcy1LZGFjeVZOV3VTeFI2RnloakZNNno2bXRSaG1xZWJYaUFWemhCOXJVOE1PUl9ObnowdHNaWGIyTkFHbXNGc1l1TDhiLVg5UjlTS24zdXVxM9IBuAFBVV95cUxPMG1rQXhYemRubDJkNmpfWXlnY1VrdE00M0djeFRpcmE0LWt0WGRqeGJsN2N5YV91Q0NaS0JtNVpsLWM1b2dHWkJmV3k5X01zUzVOck1XbFJDTTY2bWtsb1JhZWt5OE9mZUdpbllibWp6N0w0ZHRuODlhaXc4VmE3TkM1YlUzeWdOWUxPc0hpZ0dCWUtfWUdzZG9QN0MzRWRUa3dKR2tkYjlxQVpuUlpqRWY0bkdZLTRF?oc=5",
-    "domain": "wsbtv.com",
-    "outlet": "WSB-TV",
-    "tier": "local",
-    "published_at": "2026-12-10T17:54:02+00:00",
-    "pathogens": [
-      "Varicella"
-    ],
-    "location": "Georgia",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
   },
   {
     "id": "078ff85ddf2a",
@@ -868,26 +893,6 @@
     "base_score": 3.0
   },
   {
-    "id": "cacc5cd73f28",
-    "title": "Publisher's Platform: An FDA official says the agency is considering naming the companies behind outbreaks",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc0kydXl6YjVTaUFSNzByVk9jVnkyaVdPd0p4UUFveUlEZ2pyZUFVVXBuRlYxbkxJd2d5eTBGMDE1YmhQT3pQYUZjdDhzb2xzLXkwbWdBSzRBV2pEdnhGcHJ4eDV1NldGblA3QmxzckJRR2k5V1JNcWE5R2kwV3JRNHd4LWg5RTBZTG03QmZQenRYRUtnOEpTRFZocksyd181aXREaDRJQ2RyLVQtalY5b0lYelNnc3BOWkZsNm1COFBqOW9LUThYbjJ2NWotWnlnOGRzN3MtLUNmcFdR?oc=5",
-    "domain": "foodsafetynews.com",
-    "outlet": "Food Safety News",
-    "tier": "trade",
-    "published_at": "2026-12-12T03:15:40+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
     "id": "1c660230bbb0",
     "title": "Taliban ban on Afghan women polio vaccine workers poses ‘serious’ health risk",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdlBuUExHOE50WV9JN1ZqMHU4eDlBeWRUWHdVd2JheldpWUtsWFdpYkRfaG8tN3ZNbkM2X0lYbWR0TVhTTmV5bF9SS3FJaHdKR2h4cWlyajVGZ2NGWnBVSlBNT3M3Q1JsYk9kb1ZpcDNTcW42LWIzS2l1ZGhZNC1XUktzX0NtR1JYR0I3NTFYbGhzZ3BCaUlwV29oZ1Z5NTRsenQwS19KMTdtalpqYjF1aDJjdUpvME5VYmN2aU5qTUp2VlE?oc=5",
@@ -910,26 +915,6 @@
     "base_score": 4.0
   },
   {
-    "id": "7cba611e506e",
-    "title": "Pennsylvania Schools Report Immunization Rates Below 90 Percent at Two Elementary Schools",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMmE4Zkx4azd1MVoxRmhCbWFYRlFteWhydnNIcklaZWl2SFpOYUE4VUFpcDNuZ0JkTXA3M2FPbV93LW4tYV9nTkdPeXYydFp6a1RYVlptYmM4R2I5Zk11aFNla3NTLW8yOWlhMnJZblhUVFR4SVlxUVlaU001UFl4SGpNajM5NFJYNTdGNnpNMVNBdmxWZVE?oc=5",
-    "domain": "wisevoter.com",
-    "outlet": "Wisevoter",
-    "tier": "local",
-    "published_at": "2026-12-13T09:30:00+00:00",
-    "pathogens": [],
-    "location": "Pennsylvania",
-    "score": 2.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 2.5
-  },
-  {
     "id": "1b3d611ffbdb",
     "title": "Screwworm.gov | Animal and Plant Health Inspection Service",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUzc2WGdFNVZjSHFEWUM2M2ZGYmhIZ0lpd2FiMzlYSVU3eUNQUEl0bHBpNjI3Z1JwOEo3djV1UHJiV3ptREJVRE5jbVNxZTZ3QjZpcFZReWZJTGVBSUhIYlh3aXRjeFo1Ml9DREUyQUEzZ2dheU5COTB5dFNidHNoSkdiQjNtWm1rQnVTeWFpa1RBZ0FnRHJlZw?oc=5",
@@ -950,18 +935,35 @@
     "base_score": 4.0
   },
   {
-    "id": "be3d373cf49e",
-    "title": "Gavi restores malaria vaccine support and puts US$100m into Congo's Ebola fight",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94STZrY2FzSFRRMmVkbFA5cG95eVJnWnZacVduSXZFSlJsUE13Z0s5ZDNKWS1Mb1ppUHhSSlgtUERnQ1R2OW5qMU92VWpYbUhJNEsxVHZLS1EtR3VuNUxKeE9OeGRFOE81dU9GOGZKRGY?oc=5",
-    "domain": "3news.com",
-    "outlet": "3News",
-    "tier": "local",
-    "published_at": "2026-12-12T07:32:18+00:00",
-    "pathogens": [
-      "Malaria",
-      "Ebola"
+    "id": "cacc5cd73f28",
+    "title": "Publisher's Platform: An FDA official says the agency is considering naming the companies behind outbreaks",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc0kydXl6YjVTaUFSNzByVk9jVnkyaVdPd0p4UUFveUlEZ2pyZUFVVXBuRlYxbkxJd2d5eTBGMDE1YmhQT3pQYUZjdDhzb2xzLXkwbWdBSzRBV2pEdnhGcHJ4eDV1NldGblA3QmxzckJRR2k5V1JNcWE5R2kwV3JRNHd4LWg5RTBZTG03QmZQenRYRUtnOEpTRFZocksyd181aXREaDRJQ2RyLVQtalY5b0lYelNnc3BOWkZsNm1COFBqOW9LUThYbjJ2NWotWnlnOGRzN3MtLUNmcFdR?oc=5",
+    "domain": "foodsafetynews.com",
+    "outlet": "Food Safety News",
+    "tier": "trade",
+    "published_at": "2026-12-12T03:15:40+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
     ],
-    "location": "Congo",
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
+    "id": "7cba611e506e",
+    "title": "Pennsylvania Schools Report Immunization Rates Below 90 Percent at Two Elementary Schools",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMmE4Zkx4azd1MVoxRmhCbWFYRlFteWhydnNIcklaZWl2SFpOYUE4VUFpcDNuZ0JkTXA3M2FPbV93LW4tYV9nTkdPeXYydFp6a1RYVlptYmM4R2I5Zk11aFNla3NTLW8yOWlhMnJZblhUVFR4SVlxUVlaU001UFl4SGpNajM5NFJYNTdGNnpNMVNBdmxWZVE?oc=5",
+    "domain": "wisevoter.com",
+    "outlet": "Wisevoter",
+    "tier": "local",
+    "published_at": "2026-12-13T09:30:00+00:00",
+    "pathogens": [],
+    "location": "Pennsylvania",
     "score": 2.5,
     "is_novel": false,
     "related": 0,
@@ -992,6 +994,28 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.0
+  },
+  {
+    "id": "363a5b42ea85",
+    "title": "Norovirus Cases Nearly Double in Three Weeks in South Korea",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSEhLTno1cnl0RThGNmpyZDVUTVJRZ1RfNG53b3AxMmd0enBjanNiWWlQTWp6blhRSFRETTYwWHhlRUtMQnpJNF9Kd2NVSjB3cXZHMERwY1plYlBra2V3QzdPd2lfUlpEdHNsM01yQ0ctQnZjZ2pYZTM1eXpQM0FxaDQ2TVJ4ZW8wVU1BQnNsdkc3WkdOZ0VOeTlZeGJoSzNJVFJJYw?oc=5",
+    "domain": "sedaily.com",
+    "outlet": "Seoul Economic Daily",
+    "tier": "local",
+    "published_at": "2026-12-12T04:15:46+00:00",
+    "pathogens": [
+      "Norovirus"
+    ],
+    "location": "South Korea",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
   },
   {
     "id": "4707e696750a",
@@ -1168,26 +1192,27 @@
     "base_score": 4.5
   },
   {
-    "id": "5dbace3c7c6e",
-    "title": "Doctor warns hand sanitizer won't protect against norovirus as cases climb ahead of Christmas",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUhuLTVwYzBQTnE2NTdzdng2aTNGdi02Yk80Smo1S3VrVFlMNV9JQ2JfeTZaTGRDUmJUNk1mcjJ4RXMxTDNiV3JYU09YSEpFbFFwVXRMYTNyM1dHZDlBbFhHTmxIakNEWTJZc2p6NE0xVjVNMF84aGRHTmhvNVJuVlk1NlZGcVFk?oc=5",
-    "domain": "yahoo.com",
-    "outlet": "Yahoo Health",
+    "id": "be3d373cf49e",
+    "title": "Gavi restores malaria vaccine support and puts US$100m into Congo's Ebola fight",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94STZrY2FzSFRRMmVkbFA5cG95eVJnWnZacVduSXZFSlJsUE13Z0s5ZDNKWS1Mb1ppUHhSSlgtUERnQ1R2OW5qMU92VWpYbUhJNEsxVHZLS1EtR3VuNUxKeE9OeGRFOE81dU9GOGZKRGY?oc=5",
+    "domain": "3news.com",
+    "outlet": "3News",
     "tier": "local",
-    "published_at": "2026-12-11T07:04:00+00:00",
+    "published_at": "2026-12-12T07:32:18+00:00",
     "pathogens": [
-      "Norovirus"
+      "Malaria",
+      "Ebola"
     ],
-    "location": "",
-    "score": 4.0,
-    "is_novel": true,
+    "location": "Congo",
+    "score": 2.5,
+    "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "novel"
+      "us"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 4.0
+    "topic": "policy",
+    "base_score": 2.5
   },
   {
     "id": "f85cbcbe01fc",
@@ -1297,27 +1322,5 @@
     "ref": "",
     "topic": "",
     "base_score": 2.5
-  },
-  {
-    "id": "d2ca61f2221f",
-    "title": "Rocky Mountain spotted fever prompts travel notice for Mexico",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR2NfY0R6TUhrOHNzQW80ZXdnZzZzTTJLV2VuajgyOEstTU1RQTJrWTlCWGFJU1U0OHZWbm9QTUxRV1Npd2hKanVyN0xTa2ZSbTRhV2s0NlhtandNdzdJbjFuMHNvRHZyU2U3bHVuczItWlJvV3JsV2tmU1h5TWVkSTZ2TQ?oc=5",
-    "domain": "substack.com",
-    "outlet": "Outbreak News Today",
-    "tier": "local",
-    "published_at": "2026-12-10T22:04:43+00:00",
-    "pathogens": [
-      "Spotted fever"
-    ],
-    "location": "Mexico",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
   }
 ]
