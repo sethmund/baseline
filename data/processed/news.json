@@ -48,6 +48,29 @@
     "base_score": 5.5
   },
   {
+    "id": "e9bb90f05007",
+    "title": "Two new measles cases confirmed in Erie County",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeTJGMzNXZHhmUnpBTVBKdnVyeERyYUVvWTRzeUVzTS1FMFdkQm9qLW9KSGRLdG0wVHZ4R2NPNmZlZGNLdFdUOUlCVjdGX1ZFMjFXZE1EcE1pQkM1Zm5uVEgwS2pVNHJyZjNmQURtUkZHeE5XcURMWTBnM0laSG5nZjhaRkRPUzVjV3NwbkFGN1ZVLTBTLXZOQWFMMDLSAaIBQVVfeXFMTVdiRVM2Q19TSURuRDNtT0o0azBWamNPRVFYRGJfWENwTjlEUUNWT0pkZTU5aFpSR3FueXNsODJGU0E1dHlncV9iblU5Z2J0dE1mdHNqNUlteDBLV3pvcFg4U0pwVzdlX09SazhlZjhWb0dQZDUyYVBsb3BPUmo5ZnJobjUteGc0UVRObGszUXFsZnR5eVgwT2pBTjRWbmhVT3Zn?oc=5",
+    "domain": "wivb.com",
+    "outlet": "WIVB News 4",
+    "tier": "local",
+    "published_at": "2026-12-12T22:31:34+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Erie County",
+    "score": 6.0,
+    "is_novel": true,
+    "related": 2,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "fae7365550a2",
     "title": "Shapiro jabs at CDC, Kennedy on acknowledgement of measles deaths",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYXR2OU9oOVVCbzFQTHdDY1Fma2g4aXoxcWhUMVg1VW9TeS1IZ0xYdlIweVBrUXhMZEpBTVdmY1ZpRWVZVGdXRmpzX0Z2OXAxRG4yQzJNZ2tpNTlPVkNtRVQyZE9pMGVmZzJnQzBTZ184MDRRcXZEdXIzaFpPSi15UFNSMmFnemJGR1hjZFNn0gGTAUFVX3lxTE1nWEU3ams1YWJRY3BwbmlxUFRLdTBKZzg4bzF3SmhmalpJdzl6VjNnMzE3ZnZZX2xCckpJaVp2M1ZzWEQ1ZWN6V09taWhRNTUwNWZabmNMRWhOLTltTGNOSjlWdmhmR01JaUh4eTh0dXZvSllPdl9WcV9TTkVKVWU3Tk8wMGNfOE0zVHVGYTIwT21mUQ?oc=5",
@@ -71,29 +94,6 @@
     "base_score": 6.5
   },
   {
-    "id": "e9bb90f05007",
-    "title": "Two new measles cases confirmed in Erie County",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeTJGMzNXZHhmUnpBTVBKdnVyeERyYUVvWTRzeUVzTS1FMFdkQm9qLW9KSGRLdG0wVHZ4R2NPNmZlZGNLdFdUOUlCVjdGX1ZFMjFXZE1EcE1pQkM1Zm5uVEgwS2pVNHJyZjNmQURtUkZHeE5XcURMWTBnM0laSG5nZjhaRkRPUzVjV3NwbkFGN1ZVLTBTLXZOQWFMMDLSAaIBQVVfeXFMTVdiRVM2Q19TSURuRDNtT0o0azBWamNPRVFYRGJfWENwTjlEUUNWT0pkZTU5aFpSR3FueXNsODJGU0E1dHlncV9iblU5Z2J0dE1mdHNqNUlteDBLV3pvcFg4U0pwVzdlX09SazhlZjhWb0dQZDUyYVBsb3BPUmo5ZnJobjUteGc0UVRObGszUXFsZnR5eVgwT2pBTjRWbmhVT3Zn?oc=5",
-    "domain": "wivb.com",
-    "outlet": "WIVB News 4",
-    "tier": "local",
-    "published_at": "2026-12-12T22:31:34+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Erie County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "05e2689fe01a",
     "title": "NIH to study Ozempic as long Covid treatment",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2xweUg3UEpQN3hUdFJCaG52S3NpcnViNDU0MDNNOVhQM0tDel93bFpWbjFDZHV1SUdHZWdVelRFZ3hNQ0lycjczZDZCTmZwblh1YUE4c1VBWFd6bnVLb2xGWk9mX0hRMzNEelM2dXJwdl9ob05Ga2ZCSlFkM1YwbXNpa1QzbDNqU1Y5WG5aWGdzdlRTSHdXOWZtelc?oc=5",
@@ -107,7 +107,7 @@
     "location": "",
     "score": 7.5,
     "is_novel": false,
-    "related": 25,
+    "related": 26,
     "score_reasons": [
       "policy_topic"
     ],
@@ -137,6 +137,29 @@
     "ref": "",
     "topic": "",
     "base_score": 5.0
+  },
+  {
+    "id": "fd34db64133e",
+    "title": "Flu cases surge past 8 million nationwide as Fresno County sees spike in activity",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNanc1VlRWNEdCeDBoTDNFZGs0Vm80dm5MVHJvSzFHVWNBUUFseEcyZzlSS1JlLUNPYUx4Vm5zRzZlZV9EajNtUnpoMzNEbEhJVnhEMktUU0RXQnZiZHhHMEdzQU9ZT3NsXzgyTXByMGdzUHFPcXJiX1lsSDdYdEc0Zk1yYzRCajFsTWxscC1KZmM4YTV1enZFaEhfU0YwX1ZBWXltU2h1VGdGdnlC0gGyAUFVX3lxTFB3cmkxaF9xbUxScVoydXJKWV9tT29od2NuU0ZHTmVqdnRIalN0eTB5dEE1M0ROQ19jaVFXX1ZzUTdyaFRtZjJPLTVDOFlhQ0ktdTN1S3JMaDgzX0RRanZVZlRSamlrcDlSQllsMnB1OHlXQ3ROajlsUFV3MFB4anZTaVlyemIxdXpoNDBsNkNqeUV0ek9IaW1xV3FzTkVWOVhWRjAzZXVUQnNzc1pJWnhRcHc?oc=5",
+    "domain": "abc30.com",
+    "outlet": "ABC30 Fresno",
+    "tier": "local",
+    "published_at": "2026-12-12T07:23:54+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "Fresno County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "e6a32acb9674",
@@ -323,6 +346,28 @@
     "base_score": 7.5
   },
   {
+    "id": "e664273cfe5a",
+    "title": "Maryland Department of Health reports possible measles exposure in Bethesda",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQVJsZFRfUmFEUndKUzVfNGRkaC0zN2xzdW02c3BzYWludUt2T2dwb3A4NzFLUmxXOFMxWGdCeksySU1lWmxfTmg4aGxkX1ZKbXJfeVBQNFNCWnIxTWx0cnNmeEpQMlE0TzVKcU01NlIwQjVzQkxfM3QtY2dBNXRxb2VXRzNjT3pwa0xuQ1NwZi1aX3F1aERWMVhrZ2o0QkdMWW43SzFOUFNSbFRFVEVCVTROdk5vVjQ?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "published_at": "2026-12-13T00:37:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Maryland",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
     "id": "8c172e34a212",
     "title": "Measles cases surpass 300 in Kentucky, 400 in Indiana; nearly all unvaccinated",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjczdmVIa01KYlc3NzdDOVBGZ2xGeUNtU0dXZTdfelB0M3NSLTBsTG1NZzE3TGZZSjVQaVZfNzJOdWpnMjhGY2hxTmZLbHdnX3BZMWU4REJIWkdXQ3VxQTVFU3ozM0FySkpfVnBLazJ5Ym4yWndRX3BGemFmUVZvWGpvc2xSOVlKVlZv?oc=5",
@@ -451,13 +496,57 @@
     "location": "Wisconsin",
     "score": 5.5,
     "is_novel": false,
-    "related": 13,
+    "related": 14,
     "score_reasons": [
       "us"
     ],
     "ref": "",
     "topic": "",
     "base_score": 2.5
+  },
+  {
+    "id": "2d647e77e3bb",
+    "title": "US CDC reports 13 measles-related deaths in 2026 as nationwide outbreak surges",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xUEg1MlFvQnRKb0g4eUp2R09zYTZrMl9QbWhhZ2N3VGxGSmpwaHd2ei03TGFkbnhGX2N3eUZhVXJmUVFOVnpfYUlxMFJDZ1FDVDdVNTZ2eVZyTnhMQXZrMEFMSENUY1RkVGdJQkdQQU9QY1FRaHZ0Sw?oc=5",
+    "domain": "aol.com",
+    "outlet": "AOL.com",
+    "tier": "local",
+    "published_at": "2026-12-11T02:58:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 7.25,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
+  },
+  {
+    "id": "a94bbf51941f",
+    "title": "Experimental vaccine targets a key mechanism of breast cancer drug resistance",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmtmaVdYaHU2SFVWaHZLaWNEd0ZXajVNNGc5czBham1PX0RDREtZckxBNHFxSkJ0cU9XUzliRU5FeHI0LWxZUE1INmxuV1QwSGNCclh6djA4T0gyQmt3OHZaR21WR3hoUnVYZlBqYXN2aHJIeWpaYnBBbjlGOXh0NlAwZWF1X2p5T21INUkyX3FfMkpVYnVCNHlpdy00T1A5NkpqVUNaR0NpRW1lRHo1dkVvVkhsMndoR0U1azY0LUVmS2c?oc=5",
+    "domain": "news-medical.net",
+    "outlet": "News-Medical",
+    "tier": "trade",
+    "published_at": "2026-12-12T02:43:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "9c4d71295f2b",
@@ -481,26 +570,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
-  },
-  {
-    "id": "a94bbf51941f",
-    "title": "Experimental vaccine targets a key mechanism of breast cancer drug resistance",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmtmaVdYaHU2SFVWaHZLaWNEd0ZXajVNNGc5czBham1PX0RDREtZckxBNHFxSkJ0cU9XUzliRU5FeHI0LWxZUE1INmxuV1QwSGNCclh6djA4T0gyQmt3OHZaR21WR3hoUnVYZlBqYXN2aHJIeWpaYnBBbjlGOXh0NlAwZWF1X2p5T21INUkyX3FfMkpVYnVCNHlpdy00T1A5NkpqVUNaR0NpRW1lRHo1dkVvVkhsMndoR0U1azY0LUVmS2c?oc=5",
-    "domain": "news-medical.net",
-    "outlet": "News-Medical",
-    "tier": "trade",
-    "published_at": "2026-12-12T02:43:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
   },
   {
     "id": "f1590e8307be",
@@ -663,6 +732,50 @@
     "base_score": 3.0
   },
   {
+    "id": "8c76779acf23",
+    "title": "Measles exposures reported in Warrenton; Virginia cases cont...",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcmJaSXdPc2l1U2p6Sk5oYWRTbU8zUzBHRWFSZ3pVYldHYUY2dDYzaUw5c1FsOXNEZTRfdEFLa2F5QjFNb0RhYnVza01maWFfbzlqVXNlSXBLWUZ2S2FNRDB3X2g3RlpDZmtOa0F0TXZIaF9jU0xIcmJ0b3FsMjMwM2pWN184VlZvM2pUaTR1b0hpUzZBcXNVMDRHSG5rck00T2taZ0dWWWtUaUppMHZxdTJUUQ?oc=5",
+    "domain": "insidenova.com",
+    "outlet": "InsideNoVa",
+    "tier": "local",
+    "published_at": "2026-12-12T15:48:44+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Virginia",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 2,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.5
+  },
+  {
+    "id": "7c204aec6a83",
+    "title": "Measles cases and concerns spread in Minnesota",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUZ0kyYklKaE51R29GQndGbVpiVldfbHUzUzNSYkRHS3ZlTHJ0TTdTcndQWE13M3hwV0NGRmUyd2pTQjhtQ1U1MXdrTFVmUFJuNTMtU1dtdDRRd2_SAWBBVV95cUxNYU5vZG8wbE9QSjJKYmZEVmd5N1Q2c2NYeXI1LUd1ckhXNDJEWGxvUjZUOUk4WHhBZElmQUttYVYtSGVkSFd0SmVsOVZCcWEwYVJvZ2d3emxDNmliVHk1Ykg?oc=5",
+    "domain": "fox9.com",
+    "outlet": "FOX 9 Minneapolis-St. Paul",
+    "tier": "local",
+    "published_at": "2026-12-13T00:57:12+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Minnesota",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.5
+  },
+  {
     "id": "6d41ac615f57",
     "title": "Quick takes: More Gavi funds for Ebola, flu vax efficacy in UK, LA County bird flu alert",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1FWYlVDeXNkZEI2R3R1N3BwWkVUd2JnQVg1Z0JmQWNoRkJINmwxLVlmRFRqemhHN0VrX2J4blFjWmN1cEZMcnBPOTFsQWw1LUs0M3VhaE04ZF9mbVNmNUd6MGtDX1YwZ19DY2F2anQwTjV1elVDbmptUWY0SG5la2VkU09Ba0hWWnBOZlVvWmVUX19sWXVnVnByU1I2QkgySkN6Sm1VM1JnZ0NyS2ZINw?oc=5",
@@ -687,6 +800,28 @@
     "base_score": 4.5
   },
   {
+    "id": "ee978a5e0e0d",
+    "title": "Measles Cases Confirmed In Neighboring Counties As Missouri Cases Rise",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHVqQ0J1ODVPcTFpZFBJaEFxX2dSOHlLdFNGWjBrUmpHNjVodm5LcmhFWE4yNVgwZHBsc2NVczFMZlRlamZRaEtyQTlPeXBuM0hBU0xsUVVLWnFXdnJGbTBjZUZ5S040UjVMcFlpMmQ3ZmJKUE1RZlp0NFRjYmlMcHdscHRyMmsxQk8tMm5jb2RqVFVkQ01kcGpDamQ4a1dfeDdhMmJ5LUdvNDE1M3NnRnVJNnY?oc=5",
+    "domain": "memphisdemocrat.com",
+    "outlet": "Memphis Democrat",
+    "tier": "local",
+    "published_at": "2026-12-13T00:21:29+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Missouri",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.5
+  },
+  {
     "id": "9d95bb535374",
     "title": "AAP Recommends ‘Zero’ MMR Dose for Infants Traveling to US Epidemic Areas",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUg5QV91alNTbmg3Ukwxb255MUs3WnJER2tSRzkzemtYNlNUZEdDdTZ3YlVKNFRDOUtGVWNtQzNCVk9UWFRyYlB1TEU5eUYzNlVhd2VLeHlkQ0ZhNWFqbnJXWm05V3g0SnRicERXX3VwWUlXRnZxd2FGNkNWVXIydFVTY0hGa2RrZVJDZnUzOFpBZ1IxVzljZ0NEOHAzMXNxN2dZU3dEUDdYWjk5?oc=5",
@@ -706,6 +841,28 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.0
+  },
+  {
+    "id": "8ad5d948d2a9",
+    "title": "Erie County announces MMR vaccine clinic after confirming 2 new measles cases",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMGxIOVlNS0dWUU5Ba2JadGp5akEwbE5DeDBCdjdnT0tvamFXRGxWRUlCbVY2VkJNSHlteksyVHNjZW4xM0Qxd2hiellyMmtXZF9UcUhBQUcwM2owd3RWSWEwSm1UUnp6eHJNdVpobWk5Z3Ffa1paVUV3VDI3QTlfQjZ4ZlVvMTBTZDA4ZWhjeU84SUM5emRqalQtbGdKN1JQNS0zN0cwemVqdWtrWHdPVnhHUWlFeUVPRkR3YVhLdjhYMUF5bXhqcVBtQ0JNZmZoeUhCNThDMjg1OUFyU0tZ?oc=5",
+    "domain": "wgrz.com",
+    "outlet": "WGRZ",
+    "tier": "local",
+    "published_at": "2026-12-12T23:48:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Erie County",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 2.5
   },
   {
     "id": "58bdc8b67205",
@@ -787,7 +944,7 @@
     "location": "India",
     "score": 8.5,
     "is_novel": true,
-    "related": 37,
+    "related": 38,
     "score_reasons": [
       "milestone",
       "novel"
@@ -843,28 +1000,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 10.5
-  },
-  {
-    "id": "8c76779acf23",
-    "title": "Measles exposures reported in Warrenton; Virginia cases cont...",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcmJaSXdPc2l1U2p6Sk5oYWRTbU8zUzBHRWFSZ3pVYldHYUY2dDYzaUw5c1FsOXNEZTRfdEFLa2F5QjFNb0RhYnVza01maWFfbzlqVXNlSXBLWUZ2S2FNRDB3X2g3RlpDZmtOa0F0TXZIaF9jU0xIcmJ0b3FsMjMwM2pWN184VlZvM2pUaTR1b0hpUzZBcXNVMDRHSG5rck00T2taZ0dWWWtUaUppMHZxdTJUUQ?oc=5",
-    "domain": "insidenova.com",
-    "outlet": "InsideNoVa",
-    "tier": "local",
-    "published_at": "2026-12-12T15:48:44+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Virginia",
-    "score": 2.75,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 2.5
   },
   {
     "id": "8af33bae1c95",
@@ -1040,6 +1175,51 @@
     "base_score": 2.5
   },
   {
+    "id": "ec0309b1f719",
+    "title": "AAP Expands Early Measles Vaccine Guidance for US Infants",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14emdXMG9MZUxRYURBU1Z0b0ZoR1V2Z1hZcG9VZlV6ZHZldDlydGJpZDkzYWxvVldvQVpkUG5VZ3VvSFZtSVV6ZTVLZGZVWXljT3lSREN5RW9kSnMtSTc1WS1aQWpHUF9G?oc=5",
+    "domain": "bsinews.id",
+    "outlet": "bsinews.id",
+    "tier": "local",
+    "published_at": "2026-12-12T07:42:29+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 2.5
+  },
+  {
+    "id": "4852fff12228",
+    "title": "\"Fatality rate 40-70%, early care crucial\": Former WHO chief scientist on Nipah outbreak in Telangana",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZjg5c0g4aGFkSjVBaFFIUVRnbHhDY3JYeDIyX0hCVWhxT0FudUsyU2Y3WHg3b3FnS2ZQNkVQdEt2YjBIMjNnVDRRV3FsbWFqSFNWZkdXaTlicndleU91UUVsVU1PQWU1UmwySng5Uk0ybGozb2c4ODJhRU1aVlVsYTl0bTBlaFJGcFRDN3Y3SFV1RmN6dFZFbzZOUlcxYU5MNG9QT2JyZkZ1eTVxUWVrQlJsS3hpMnh0QjVfYXhTUDRDUFRENFBNakRvSWV4dnltbUgyZ0MtWVBjQnN6d2pINGpnUlphQktCSkN5c1drdTA5OFk?oc=5",
+    "domain": "aninews.in",
+    "outlet": "ANI News",
+    "tier": "local",
+    "published_at": "2026-12-10T07:44:00+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "e066b618c999",
     "title": "As Cases Climb, Most US Adults Say Flu Vaccine Protects Against Severe Illness",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUEJPd0IybzRtSFI4Nl91TWdVQWhONjRsb1hfUjVZSlQzOVcydHdPaThWd2RObExPXzFkdGViNjFRejRDbGhIcmRGRTlfZGxhUjRXZEVmUnJ0eE1hWS1aVnNna2VTYnhoaUUxVnNhdGFYMjhGX2dwQVZDeXE0QjgyUm9nLWZBTFBvcjZldFgyTDVTZmZ6N3FobFN5eVY2dlljc2t1d1ZPanNtaEVFaGFQT1BB?oc=5",
@@ -1051,6 +1231,28 @@
       "Influenza"
     ],
     "location": "",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 2.5
+  },
+  {
+    "id": "5d8d2d17e4d8",
+    "title": "Walz takes action against vaccine misinformation as measles cases surge in Minnesota",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYk9zX0NOclhLcmV4akRiVUxGZ3hpTTFHODkxRkE3Z3pRNnkxaEQtUjVMVFRNZXBDQ2M1NGdNVWMyS1QxdVFlRmh1T2ZyVVFoTkJRNk9nUnVfTXZtNTBfWHFhbTFvQXJoLXQ4ZzE3dXI1enhnMmQxSVZxU0xCTC0yVg?oc=5",
+    "domain": "sahanjournal.com",
+    "outlet": "Sahan Journal",
+    "tier": "local",
+    "published_at": "2026-12-11T15:56:42+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Minnesota",
     "score": 2.5,
     "is_novel": false,
     "related": 0,
@@ -1081,28 +1283,6 @@
     ],
     "ref": "",
     "topic": "",
-    "base_score": 2.5
-  },
-  {
-    "id": "5d8d2d17e4d8",
-    "title": "Walz takes action against vaccine misinformation as measles cases surge in Minnesota",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYk9zX0NOclhLcmV4akRiVUxGZ3hpTTFHODkxRkE3Z3pRNnkxaEQtUjVMVFRNZXBDQ2M1NGdNVWMyS1QxdVFlRmh1T2ZyVVFoTkJRNk9nUnVfTXZtNTBfWHFhbTFvQXJoLXQ4ZzE3dXI1enhnMmQxSVZxU0xCTC0yVg?oc=5",
-    "domain": "sahanjournal.com",
-    "outlet": "Sahan Journal",
-    "tier": "local",
-    "published_at": "2026-12-11T15:56:42+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Minnesota",
-    "score": 2.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
     "base_score": 2.5
   },
   {
