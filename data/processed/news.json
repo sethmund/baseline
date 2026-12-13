@@ -368,29 +368,6 @@
     "base_score": 3.5
   },
   {
-    "id": "adef432cad53",
-    "title": "US cuts to HIV funds could lead to 200,000 AIDS deaths, more cervical cancer in Kenya, analysis finds",
-    "url": "https://www.cidrap.umn.edu/hivaids/us-cuts-hiv-funds-could-lead-200000-aids-deaths-more-cervical-cancer-kenya-analysis-finds",
-    "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
-    "tier": "trade",
-    "published_at": "2026-12-11T19:33:00+00:00",
-    "pathogens": [],
-    "location": "Kenya",
-    "score": 7.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "research_coverage",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
     "id": "8c172e34a212",
     "title": "Measles cases surpass 300 in Kentucky, 400 in Indiana; nearly all unvaccinated",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjczdmVIa01KYlc3NzdDOVBGZ2xGeUNtU0dXZTdfelB0M3NSLTBsTG1NZzE3TGZZSjVQaVZfNzJOdWpnMjhGY2hxTmZLbHdnX3BZMWU4REJIWkdXQ3VxQTVFU3ozM0FySkpfVnBLazJ5Ym4yWndRX3BGemFmUVZvWGpvc2xSOVlKVlZv?oc=5",
@@ -412,6 +389,29 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
+  },
+  {
+    "id": "adef432cad53",
+    "title": "US cuts to HIV funds could lead to 200,000 AIDS deaths, more cervical cancer in Kenya, analysis finds",
+    "url": "https://www.cidrap.umn.edu/hivaids/us-cuts-hiv-funds-could-lead-200000-aids-deaths-more-cervical-cancer-kenya-analysis-finds",
+    "domain": "cidrap.umn.edu",
+    "outlet": "cidrap.umn.edu",
+    "tier": "trade",
+    "published_at": "2026-12-11T19:33:00+00:00",
+    "pathogens": [],
+    "location": "Kenya",
+    "score": 7.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "research_coverage",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
   },
   {
     "id": "ed73eb5eb199",
@@ -1042,6 +1042,30 @@
     "base_score": 5.5
   },
   {
+    "id": "8af33bae1c95",
+    "title": "What to know about Perijove, the new COVID-19 variant driving cases across the U.S.",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSDlNb1VQRlIyVlRrbkl1bjlzb3k4WDZnaWY3SmlpeDZCV1Y3RFlRaDQyYW8wUExZUmV1UnZnQ05FS3VlZkVySThOOXQwamQzUWNoa19faDJmdTdxNkEyWGtVU0lYYlhOLUJlTmVtQTE0WjFvdm1kZEZSWW05WkU4WGxNN0pWOElrUXI3aXJWcnAzcTl3cHZ2NHJDZGJ0NnRFMlhDTlpWYWYzS1ZPSzZmSVFFWnNtRzZiUE5sM2phTWVVeVVrLWNrMG9nZF93UQ?oc=5",
+    "domain": "wusa9.com",
+    "outlet": "WUSA9",
+    "tier": "local",
+    "published_at": "2026-12-12T17:28:00+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "new_variant",
+      "explainer",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.5
+  },
+  {
     "id": "774ce3b4f8e3",
     "title": "Early measles vaccine for babies and a study on ‘vaccine burden’ and autism: The State of US Vaccine Policy",
     "url": "https://www.cidrap.umn.edu/state-us-vaccine-policy/early-measles-vaccine-babies-and-study-vaccine-burden-and-autism-state-us",
@@ -1065,30 +1089,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 10.5
-  },
-  {
-    "id": "8af33bae1c95",
-    "title": "What to know about Perijove, the new COVID-19 variant driving cases across the U.S.",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSDlNb1VQRlIyVlRrbkl1bjlzb3k4WDZnaWY3SmlpeDZCV1Y3RFlRaDQyYW8wUExZUmV1UnZnQ05FS3VlZkVySThOOXQwamQzUWNoa19faDJmdTdxNkEyWGtVU0lYYlhOLUJlTmVtQTE0WjFvdm1kZEZSWW05WkU4WGxNN0pWOElrUXI3aXJWcnAzcTl3cHZ2NHJDZGJ0NnRFMlhDTlpWYWYzS1ZPSzZmSVFFWnNtRzZiUE5sM2phTWVVeVVrLWNrMG9nZF93UQ?oc=5",
-    "domain": "wusa9.com",
-    "outlet": "WUSA9",
-    "tier": "local",
-    "published_at": "2026-12-12T17:28:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 2.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "new_variant",
-      "explainer",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 2.5
   },
   {
     "id": "99707448634f",
