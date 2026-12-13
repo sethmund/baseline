@@ -213,7 +213,6 @@
     "mers": "MERS",
     "lassa": "Lassa fever",
     "yellow fever": "Yellow fever",
-    "plague": "Plague",
     "anthrax": "Anthrax",
     "candida auris": "Candida auris",
     "c. auris": "Candida auris",
@@ -328,7 +327,20 @@
     "unexplained illness": "Unknown illness",
     "undiagnosed illness": "Unknown illness",
     "unidentified illness": "Unknown illness",
-    "disease x": "Unknown illness"
+    "disease x": "Unknown illness",
+    "bubonic plague": "Plague",
+    "pneumonic plague": "Plague",
+    "septicemic plague": "Plague",
+    "yersinia pestis": "Plague",
+    "plague case": "Plague",
+    "plague cases": "Plague",
+    "case of plague": "Plague",
+    "plague outbreak": "Plague",
+    "human plague": "Plague",
+    "plague death": "Plague",
+    "dies of plague": "Plague",
+    "died of plague": "Plague",
+    "tests positive for plague": "Plague"
   },
   "tier3_pathogen_chunks": [
     [
@@ -524,6 +536,11 @@
       "name": "exposure_notice",
       "weight": -5.0,
       "pattern": "\\b(?:possible|potential) (?:\\w+ )?exposures?\\b|\\bexposure (?:sites?|locations?|alerts?|warnings?|notices?)\\b|\\bwarns? (?:of|about) (?:possible |potential )?(?:\\w+ )?exposures?\\b|\\bwarned (?:of|about) (?:possible |potential )?(?:\\w+ )?exposures?\\b|\\bmay have been exposed\\b"
+    },
+    {
+      "name": "personal_story",
+      "weight": -5.0,
+      "pattern": "(?:^|[\\s:'\\\"‘“])I (?:survived|had|caught|got|beat|was|nearly|almost|thought)\\b|\\bmy (?:battle|fight|journey|story|experience) with\\b|\\bsurvivor (?:shares|tells|recalls)\\b|\\bhow I (?:survived|beat|caught)\\b"
     }
   ],
   "press_wire_domains": [
@@ -663,7 +680,7 @@
     "ecdc.europa.eu"
   ],
   "_feed_only_domains": "Agencies with their own feeds above. Search results from these sites are mostly evergreen topic and update pages, so only their feeds are used.",
-  "_blocked_sources": "Social media posts aren't news sources: dropped by domain, or by outlet name when Google News hides the domain.",
+  "_blocked_sources": "Not news sources: social media posts, and data/chart sites (Our World in Data). Dropped by domain, or by outlet name when Google News hides the domain.",
   "blocked_sources": [
     "instagram.com",
     "facebook.com",
@@ -682,7 +699,8 @@
     "nextdoor.com",
     "snapchat.com",
     "t.me",
-    "telegram.org"
+    "telegram.org",
+    "ourworldindata.org"
   ],
   "blocked_outlet_names": [
     "Instagram",

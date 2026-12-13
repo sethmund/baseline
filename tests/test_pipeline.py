@@ -824,3 +824,39 @@ def test_political_stories_are_policy_and_exposure_alerts_dropped(tmp_path):
     st["items"][0]["topic"] = "policy"
     out = news.process([], cfg, st, now)   # re-checked from the headline alone: keeps its policy tag
     assert out[0]["topic"] == "policy"
+
+
+def test_rescored_story_is_not_judged_against_itself_and_noise_is_dropped(tmp_path):
+    U = dt.timezone.utc
+    now = dt.datetime(2026, 12, 13, 20, tzinfo=U)
+    cfg = load_json(CONFIG / "news.json")
+    mk = lambda t, d, h, n: {"title": t, "link": f"https://www.{d}/{n}", "domain": d, "outlet": d, "text": "",
+                             "feed": "t2_0_0", "tier_hint": 2, "published": dt.datetime(2026, 12, 12, h, tzinfo=U)}
+    wapo = mk("Health officials found 'major' irregularities at plant linked to cyclospora outbreak", "washingtonpost.com", 18, 1)
+    st = news.load_state(tmp_path / "s.json")
+    st["pathogens"]["Cyclospora"] = "2026-12-12T18:00:00+00:00"   # its own sighting, old string format
+    out = news.process([wapo], cfg, st, now)
+    assert "novel" in out[0]["score_reasons"]
+    raw = [mk("Catching the Black Death: 'I survived the bubonic plague'", "nowtolove.co.nz", 10, 2),
+           mk("Death rate from malaria, 2024", "ourworldindata.org", 11, 3),
+           mk("GOP divisions plague the 119th Congress right to the very end", "usatoday.com", 12, 4)]
+    out = news.process(raw, cfg, news.load_state(tmp_path / "t.json"), now)
+    assert all("Plague" not in i["pathogens"] for i in out)
+    assert not any(i["domain"] in ("nowtolove.co.nz", "ourworldindata.org") for i in out)
+
+
+def test_stored_stories_get_new_penalties_and_hide_overrides(tmp_path):
+    U = dt.timezone.utc
+    now = dt.datetime(2026, 12, 13, 20, tzinfo=U)
+    cfg = load_json(CONFIG / "news.json")
+    st = news.load_state(tmp_path / "s.json")
+    base = {"domain": "example.com", "outlet": "Example", "tier": "national", "location": "", "topic": "",
+            "related": 0, "is_novel": False, "published_at": "2026-12-13T10:00:00+00:00"}
+    st["items"] = [{**base, "id": "a", "url": "https://example.com/a", "pathogens": ["Measles"], "score": 4.0,
+                    "base_score": 4.0, "score_reasons": [],
+                    "title": "Maryland reports possible measles exposure in Bethesda"},
+                   {**base, "id": "b", "url": "https://example.com/b", "pathogens": ["Measles"], "score": 9.0,
+                    "base_score": 9.0, "score_reasons": [], "title": "Measles outbreak grows to 40 cases",
+                    "published_at": "2026-12-13T08:00:00+00:00"}]
+    out = news.process([], cfg, st, now, {"https://example.com/b": {"hide": True}})
+    assert out == []   # a: exposure alert penalty applied to the stored headline; b: hidden by override
