@@ -781,3 +781,20 @@ def test_more_diseases_and_mystery_illness_recognized():
              "Rift Valley fever outbreak in Senegal": ["Rift Valley fever"]}
     for title, want in cases.items():
         assert news.find_pathogens(title, pats) == want, title
+
+
+def test_week_news_archive_keeps_best_and_top_list_is_one_per_event(tmp_path):
+    item = lambda i, t, p, loc, score, dom="nbcnews.com": {
+        "id": i, "title": t, "url": f"https://{dom}/{i}", "domain": dom, "outlet": dom, "tier": "national",
+        "published_at": "2026-12-01T10:00:00+00:00", "pathogens": [p], "location": loc, "score": score,
+        "related": 0, "topic": ""}
+    news.archive_week_news([item("a", "Wisconsin baby dies of congenital measles", "Measles", "Wisconsin", 9)], tmp_path)
+    news.archive_week_news([item("a", "Wisconsin baby dies of congenital measles", "Measles", "Wisconsin", 7),
+                            item("b", "Baby dies of measles, fourth death in Wisconsin", "Measles", "Wisconsin", 8),
+                            item("c", "Chikungunya in Honduras - Level 2 - Practice Enhanced Precautions", "Chikungunya", "Honduras", 12),
+                            item("d", "Genomic landscape of Salmonella resistance", "Salmonella", "China", 13, "chinacdc.cn"),
+                            item("e", "Ebola deaths top 6,000 in DR Congo", "Ebola", "Congo", 6)], tmp_path)
+    week = load_json(tmp_path / "2026-W48.json")
+    assert next(i for i in week if i["id"] == "a")["score"] == 9          # a story keeps its best score
+    top = news.top_week_news(week, load_json(CONFIG / "news.json"))
+    assert [i["id"] for i in top] == ["a", "e"]   # one Wisconsin death story; no travel notice or journal paper

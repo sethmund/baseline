@@ -510,8 +510,8 @@
     if (s.tier !== "agency" && isAbroad(s.location)) return el("span", { class: "tag tag-global", text: "Global" });
     return el("span", { class: "tag tag-" + (s.tier === "agency" ? "official" : "news"), text: TIER_LABEL[s.tier] || s.tier });
   }
-  const NEWS_SHOWN = 12;
-  const NEWS_SHOWN_PHONE = 6;
+  const NEWS_SHOWN = 14;
+  const NEWS_SHOWN_PHONE = 8;
   const isPhone = () => window.matchMedia("(max-width: 640px)").matches;
 
   function renderNews(data, kind, all) {

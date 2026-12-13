@@ -12,7 +12,7 @@ import urllib.parse
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
-from . import disease_pages, og_image, share_cards
+from . import disease_pages, news, og_image, share_cards
 from .common import CONFIG, CONTENT, PROCESSED, SITE, WEB, is_safe_url, load_json, now_utc, write_json
 
 log = logging.getLogger(__name__)
@@ -147,7 +147,22 @@ def fmt_ratio(r) -> str:
     return f"{r:.1f}×" if isinstance(r, (int, float)) else "–"
 
 
-def week_body(snap: dict, note: dict | None, prev: str | None, nxt: str | None, author: str) -> str:
+def week_news_html(stories: list[dict]) -> str:
+    if not stories:
+        return ""
+    esc = html.escape
+    lis = []
+    for s in stories:
+        meta = " · ".join(x for x in [", ".join(s.get("pathogens") or []), s.get("location") or "",
+                                      s.get("outlet") or "", fmt_day(s["published_at"])] if x)
+        lis.append(f'<li><a href="{esc(s["url"])}" rel="noopener">{esc(s["title"])}</a>'
+                   f'<span class="week-news-meta">{esc(meta)}</span></li>')
+    return ('    <h2>Top news</h2>\n'
+            f'    <ol class="week-news">{"".join(lis)}</ol>')
+
+
+def week_body(snap: dict, note: dict | None, prev: str | None, nxt: str | None, author: str,
+              stories: list[dict] | None = None) -> str:
     esc = html.escape
     cur, head = snap["current"], snap["headline"]
     assessable = head["normal"] + head["above"] + head["below"]
@@ -183,6 +198,8 @@ def week_body(snap: dict, note: dict | None, prev: str | None, nxt: str | None, 
     else:
         parts.append('    <p>The full disease table wasn\'t archived for this week, only the headline counts. '
                      'See <a href="/methods.html">Methods</a>.</p>')
+    if stories:
+        parts.append(week_news_html(stories))
     nav_prev = f'<a href="/{prev}">← Previous week</a>' if prev else "<span></span>"
     nav_next = f'<a href="/{nxt}">Next week →</a>' if nxt else '<a href="/">This week →</a>'
     parts.append(f'    <nav class="week-nav" aria-label="Weeks">{nav_prev}<a href="/archive.html">All weeks</a>{nav_next}</nav>')
@@ -321,15 +338,19 @@ def build_weeks(data_dir: Path, out: Path, values: dict[str, str]) -> list[str]:
     snaps = [s for s in snaps if s["results"] or note_for(s["current"], notes, issues)]
     slugs = [week_slug(s["current"]) for s in snaps]
     author = html.unescape(values["AUTHOR"])
+    news_cfg = load_json(CONFIG / "news.json")
     for i, snap in enumerate(snaps):
         cur = snap["current"]
         wk_note = note_for(cur, notes, issues)
+        wk_news = data_dir / "news_weeks" / f"{cur['year']}-W{cur['week']:02d}.json"
+        stories = news.top_week_news(load_json(wk_news), news_cfg) if wk_news.exists() else []
+        stories = [x for x in stories if str(x.get("url", "")).startswith("https://")]
         page = dict(values, PAGE_TITLE=f"Week {cur['week']}, {cur['year']}",
                     PAGE_DESC=html.escape(preview_text((wk_note or {}).get("paragraphs") or [])
                                           or f"US infectious disease baseline for MMWR week {cur['week']}, {cur['year']}."),
                     PAGE_URL=slugs[i],
                     PAGE_BODY=week_body(snap, note_for(cur, notes, issues), slugs[i - 1] if i else None,
-                                        slugs[i + 1] if i + 1 < len(snaps) else None, author))
+                                        slugs[i + 1] if i + 1 < len(snaps) else None, author, stories))
         (out / slugs[i]).write_text(render(template, page), encoding="utf-8")
 
     have = set(slugs)
