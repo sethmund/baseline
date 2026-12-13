@@ -807,3 +807,20 @@ def test_one_busy_outbreak_does_not_fill_the_ranking():
     items = [mk(f"m{k}", "Measles", 8 - 0.1 * k) for k in range(6)] + [mk("t", "Typhus", 5.0)]
     assert [i["id"] for i in news.rank(items, 0.0, now)].index("t") == 6
     assert [i["id"] for i in news.rank(items, 0.0, now, disease_penalty=0.75)].index("t") <= 4
+
+
+def test_political_stories_are_policy_and_exposure_alerts_dropped(tmp_path):
+    U = dt.timezone.utc
+    now = dt.datetime(2026, 12, 13, 12, tzinfo=U)
+    mk = lambda t, d, n: {"title": t, "link": f"https://www.{d}/{n}", "domain": d, "outlet": d, "text": "",
+                          "feed": "t2_0_0", "tier_hint": 2, "published": dt.datetime(2026, 12, 13, 9, n, tzinfo=U)}
+    cfg = load_json(CONFIG / "news.json")
+    st = news.load_state(tmp_path / "s.json")
+    raw = [mk("Shapiro jabs at CDC, Kennedy on acknowledgement of measles deaths", "inquirer.com", 1),
+           mk("As measles cases tick up, state officials warn of exposure in Montgomery County", "pennlive.com", 2),
+           mk("Maryland Department of Health reports possible measles exposure in Bethesda", "cbsnews.com", 3)]
+    out = news.process(raw, cfg, st, now)
+    assert [(i["domain"], i["topic"]) for i in out] == [("inquirer.com", "policy")]
+    st["items"][0]["topic"] = "policy"
+    out = news.process([], cfg, st, now)   # re-checked from the headline alone: keeps its policy tag
+    assert out[0]["topic"] == "policy"

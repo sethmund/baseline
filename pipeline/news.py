@@ -520,8 +520,10 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             del kept[k]
             continue
         was = i.get("topic") == "policy"
-        i["topic"] = "policy" if policy_topic(i["title"], i["title"], i["pathogens"], i["tier"]) else ""
-        if was and not i["topic"] and not i["pathogens"]:   # only got in as policy
+        now_policy = policy_topic(i["title"], i["title"], i["pathogens"], i["tier"])
+        # only the headline is stored, so a story tagged policy from its summary keeps the tag
+        i["topic"] = "policy" if (was or now_policy) else ""
+        if was and not now_policy and not i["pathogens"]:   # only got in as policy
             del kept[k]
         elif i["topic"] and i["tier"] == "local" and any(   # weak local policy stories from before these penalties
                 s["name"] in ("question_headline", "political_claim") and s["rx"].search(i["title"])

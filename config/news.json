@@ -519,6 +519,11 @@
       "name": "political_claim",
       "weight": -2.5,
       "pattern": "\\baccus(?:es|ed|ing)\\b|\\binsists?\\b|\\brumou?rs?\\b|\\bclaims? (?:that|it|usaid|vaccines?)\\b|\\bconspiracy\\b"
+    },
+    {
+      "name": "exposure_notice",
+      "weight": -4.0,
+      "pattern": "\\b(?:possible|potential) (?:\\w+ )?exposures?\\b|\\bexposure (?:sites?|locations?|alerts?|warnings?|notices?)\\b|\\bwarns? (?:of|about) (?:possible |potential )?(?:\\w+ )?exposures?\\b|\\bwarned (?:of|about) (?:possible |potential )?(?:\\w+ )?exposures?\\b|\\bmay have been exposed\\b"
     }
   ],
   "press_wire_domains": [
@@ -697,7 +702,7 @@
   ],
   "policy": {
     "_comment": "Vaccines, policy and clinical stories. A headline matching 'pattern' is tagged policy when it also names a pathogen, or its headline or summary matches 'anchors', or (from official, specialty, wire or national outlets only) 'outlet_anchors'. Policy stories skip the outbreak filters, group with each other by headline overlap, aren't penalized as research coverage, and keep up to 'slots' places. 'boost' doesn't apply to local outlets. 'queries' are extra Google News searches (last 2 days).",
-    "pattern": "\\bvaccin|\\bimmuni[sz]|\\bexemptions?\\b|\\bmandat|\\bacip\\b|\\bfunding\\b|\\bbudgets?\\b|\\bcuts?\\b|\\blayoffs?\\b|\\blegislat|\\bbills?\\b|\\blaws?\\b|\\bsenators?\\b|\\blawmakers?\\b|\\bgovernor\\b|\\bpolic(?:y|ies)\\b|\\bforecast|\\bfda\\b|\\bapprov|\\bclinical trials?\\b|\\bphase (?:1|2|3|i|ii|iii)\\b|\\btreatments?\\b|\\bantivirals?\\b|\\bantibiotics?\\b|\\bmonoclonal|\\bencephalitis\\b|\\blong covid\\b|\\bguidance\\b|\\brecommend|\\bdoge\\b|\\busaid\\b|\\bpepfar\\b|\\bgavi\\b|\\bnih\\b|\\bhhs\\b|\\brfk\\b",
+    "pattern": "\\bvaccin|\\bimmuni[sz]|\\bexemptions?\\b|\\bmandat|\\bacip\\b|\\bfunding\\b|\\bbudgets?\\b|\\bcuts?\\b|\\blayoffs?\\b|\\blegislat|\\bbills?\\b|\\blaws?\\b|\\bsenators?\\b|\\blawmakers?\\b|\\bgovernor\\b|\\bpolic(?:y|ies)\\b|\\bforecast|\\bfda\\b|\\bapprov|\\bclinical trials?\\b|\\bphase (?:1|2|3|i|ii|iii)\\b|\\btreatments?\\b|\\bantivirals?\\b|\\bantibiotics?\\b|\\bmonoclonal|\\bencephalitis\\b|\\blong covid\\b|\\bguidance\\b|\\brecommend|\\bdoge\\b|\\busaid\\b|\\bpepfar\\b|\\bgavi\\b|\\bnih\\b|\\bhhs\\b|\\brfk\\b|\\bkennedy\\b(?! (?:international|airport|space|center))|\\bhhs secretary\\b|\\bhealth secretary\\b|\\bwhite house\\b|\\bcongress(?:ional)?\\b|\\bsenate\\b|\\bjabs? at\\b|\\bslams?\\b|\\bblasts?\\b|\\bcriticiz|\\brebuk|\\bfeud\\b|\\blawsuits?\\b|\\bsues?\\b|\\bsued\\b|\\bcourts?\\b",
     "anchors": "\\bvaccin|\\bimmuni[sz]|\\bacip\\b|\\bpepfar\\b|\\bgavi\\b|\\binfectious\\b|\\boutbreaks?\\b|\\bepidemics?\\b|\\bpandemics?\\b",
     "boost": 1.5,
     "slots": 15,
