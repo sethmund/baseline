@@ -229,7 +229,14 @@
     "eee": "EEE",
     "eastern equine": "EEE",
     "oropouche virus": "Oropouche",
-    "rift valley fever": "Rift Valley fever"
+    "rift valley fever": "Rift Valley fever",
+    "typhus": "Typhus",
+    "murine typhus": "Typhus",
+    "scrub typhus": "Typhus",
+    "flea-borne typhus": "Typhus",
+    "flea borne typhus": "Typhus",
+    "epidemic typhus": "Typhus",
+    "rickettsia typhi": "Typhus"
   },
   "tier3_pathogen_chunks": [
     [
@@ -268,7 +275,8 @@
       "screwworm",
       "tularemia",
       "\"bourbon virus\"",
-      "meningitis"
+      "meningitis",
+      "typhus"
     ],
     [
       "covid",

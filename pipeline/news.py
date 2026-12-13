@@ -275,10 +275,11 @@ def load_state(path: Path = STATE) -> dict:
         try:
             st = load_json(path)
             st.setdefault("urls", {}), st.setdefault("pairs", {}), st.setdefault("pathogens", {}), st.setdefault("items", [])
+            st.setdefault("rules", "")
             return st
         except (OSError, ValueError):
             log.warning("state file unreadable; starting fresh")
-    return {"urls": {}, "pairs": {}, "pathogens": {}, "items": []}
+    return {"urls": {}, "pairs": {}, "pathogens": {}, "items": [], "rules": ""}
 
 
 def prune_state(st: dict, now: dt.datetime, keep_days: int) -> None:
@@ -445,8 +446,22 @@ def reserve(ranked: list[dict], n: int, slots: int) -> list[dict]:
     return [i for i in top if i["id"] not in drop] + extra[: len(drop)]
 
 
+def rules_version(cfg: dict) -> str:
+    """Changes whenever the news config or this file changes."""
+    h = hashlib.sha256(json.dumps(cfg, sort_keys=True).encode())
+    h.update(Path(__file__).read_bytes())
+    return h.hexdigest()[:12]
+
+
 def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: dict | None = None) -> list[dict]:
     overrides = overrides or {}
+    # new rules: forget stories dropped within the window, so this run scores them again
+    version = rules_version(cfg)
+    if st.get("rules") != version:
+        listed = {canonical_url(i["url"]) for i in st.get("items", []) if i.get("url")}
+        start = (now - dt.timedelta(days=cfg["window_days"])).isoformat()
+        st["urls"] = {u: t for u, t in st["urls"].items() if t < start or u in listed}
+        st["rules"] = version
     pats = compile_terms(cfg["pathogens"])
     epi = compile_terms(cfg["epi_terms"])
     countries = compile_terms(cfg["locations"])

@@ -750,3 +750,20 @@ def test_outbreak_linked_to_a_source_is_not_research_and_dropped_stories_keep_no
     assert "research_coverage" not in wapo["score_reasons"] and "novel" in wapo["score_reasons"]
     rx = next(p["pattern"] for p in load_json(CONFIG / "news.json")["penalties"] if p["name"] == "research_coverage")
     assert re.search(rx, "Vaccine exemptions tied to 16% higher risk of outbreaks")
+
+
+def test_typhus_tracked_and_rule_change_rescores_dropped_stories(tmp_path):
+    U = dt.timezone.utc
+    now = dt.datetime(2026, 12, 13, 12, tzinfo=U)
+    raw = [{"title": "Los Angeles County reports rise in flea-borne typhus cases", "link": "https://www.latimes.com/t",
+            "domain": "latimes.com", "outlet": "Los Angeles Times", "text": "", "feed": "t2_0_0", "tier_hint": 2,
+            "published": dt.datetime(2026, 12, 12, 9, tzinfo=U)}]
+    cfg = load_json(CONFIG / "news.json")
+    st = news.load_state(tmp_path / "s.json")
+    st["urls"][news.canonical_url(raw[0]["link"])] = "2026-12-12T10:00:00+00:00"   # dropped under old rules
+    st["rules"] = "old"
+    out = news.process(raw, cfg, st, now)
+    assert [i["pathogens"] for i in out] == [["Typhus"]]
+    assert st["rules"] == news.rules_version(cfg)
+    st["items"] = []
+    assert news.process(raw, cfg, st, now) == []   # same rules: a seen URL is not scored again
