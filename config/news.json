@@ -10,6 +10,8 @@
   "half_life_hours": 36,
   "_half_life_comment": "Ranking discounts each story by age: its score counts half after half_life_hours, a quarter after twice that. Scores themselves aren't changed.",
   "_outlet_repeat_penalty": "Each further item from the same outlet loses this much when ranking, so one prolific source can't fill the list.",
+  "disease_repeat_penalty": 0.75,
+  "_disease_repeat_penalty": "Each further item about the same lead pathogen loses this much when ranking, so one busy outbreak (measles) can't fill the list and crowd out smaller stories.",
   "us_boost": 1.5,
   "_us_boost": "Added when a headline names a US state, a county, or the US.",
   "death_update_boost": 2.0,

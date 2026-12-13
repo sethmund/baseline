@@ -798,3 +798,12 @@ def test_week_news_archive_keeps_best_and_top_list_is_one_per_event(tmp_path):
     assert next(i for i in week if i["id"] == "a")["score"] == 9          # a story keeps its best score
     top = news.top_week_news(week, load_json(CONFIG / "news.json"))
     assert [i["id"] for i in top] == ["a", "e"]   # one Wisconsin death story; no travel notice or journal paper
+
+
+def test_one_busy_outbreak_does_not_fill_the_ranking():
+    now = dt.datetime(2026, 12, 13, 12, tzinfo=dt.timezone.utc)
+    mk = lambda i, p, score: {"id": i, "domain": f"d{i}.com", "pathogens": [p], "score": score,
+                              "published_at": "2026-12-13T10:00:00+00:00"}
+    items = [mk(f"m{k}", "Measles", 8 - 0.1 * k) for k in range(6)] + [mk("t", "Typhus", 5.0)]
+    assert [i["id"] for i in news.rank(items, 0.0, now)].index("t") == 6
+    assert [i["id"] for i in news.rank(items, 0.0, now, disease_penalty=0.75)].index("t") <= 4
