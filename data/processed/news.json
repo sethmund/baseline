@@ -94,6 +94,29 @@
     "base_score": 6.5
   },
   {
+    "id": "b06cf48bf93d",
+    "title": "Measles Confirmed in Sheridan County",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3S0xRUDJzaFVIWTlva1I0RndkejVwZk9xUU50aEh3WDY3cDd2WmRYTXlOS0dFdDVDYk1mc3Vta0szUzJ1dVp6TlU5UEdCb0RwMEVtR2pmSHFiZEhJUE5XVkR6YmtDQ2pWb3ZISA?oc=5",
+    "domain": "wyo.gov",
+    "outlet": "Wyoming Department of Health (.gov)",
+    "tier": "local",
+    "published_at": "2026-12-12T21:51:32+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Sheridan County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "05e2689fe01a",
     "title": "NIH to study Ozempic as long Covid treatment",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2xweUg3UEpQN3hUdFJCaG52S3NpcnViNDU0MDNNOVhQM0tDel93bFpWbjFDZHV1SUdHZWdVelRFZ3hNQ0lycjczZDZCTmZwblh1YUE4c1VBWFd6bnVLb2xGWk9mX0hRMzNEelM2dXJwdl9ob05Ga2ZCSlFkM1YwbXNpa1QzbDNqU1Y5WG5aWGdzdlRTSHdXOWZtelc?oc=5",
@@ -323,6 +346,28 @@
     "base_score": 5.5
   },
   {
+    "id": "e664273cfe5a",
+    "title": "Maryland Department of Health reports possible measles exposure in Bethesda",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQVJsZFRfUmFEUndKUzVfNGRkaC0zN2xzdW02c3BzYWludUt2T2dwb3A4NzFLUmxXOFMxWGdCeksySU1lWmxfTmg4aGxkX1ZKbXJfeVBQNFNCWnIxTWx0cnNmeEpQMlE0TzVKcU01NlIwQjVzQkxfM3QtY2dBNXRxb2VXRzNjT3pwa0xuQ1NwZi1aX3F1aERWMVhrZ2o0QkdMWW43SzFOUFNSbFRFVEVCVTROdk5vVjQ?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "published_at": "2026-12-13T00:37:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Maryland",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
     "id": "adef432cad53",
     "title": "US cuts to HIV funds could lead to 200,000 AIDS deaths, more cervical cancer in Kenya, analysis finds",
     "url": "https://www.cidrap.umn.edu/hivaids/us-cuts-hiv-funds-could-lead-200000-aids-deaths-more-cervical-cancer-kenya-analysis-finds",
@@ -344,28 +389,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
-  },
-  {
-    "id": "e664273cfe5a",
-    "title": "Maryland Department of Health reports possible measles exposure in Bethesda",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQVJsZFRfUmFEUndKUzVfNGRkaC0zN2xzdW02c3BzYWludUt2T2dwb3A4NzFLUmxXOFMxWGdCeksySU1lWmxfTmg4aGxkX1ZKbXJfeVBQNFNCWnIxTWx0cnNmeEpQMlE0TzVKcU01NlIwQjVzQkxfM3QtY2dBNXRxb2VXRzNjT3pwa0xuQ1NwZi1aX3F1aERWMVhrZ2o0QkdMWW43SzFOUFNSbFRFVEVCVTROdk5vVjQ?oc=5",
-    "domain": "cbsnews.com",
-    "outlet": "CBS News",
-    "tier": "national",
-    "published_at": "2026-12-13T00:37:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Maryland",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
   },
   {
     "id": "8c172e34a212",
@@ -529,6 +552,26 @@
     "base_score": 7.0
   },
   {
+    "id": "cacc5cd73f28",
+    "title": "Publisher's Platform: An FDA official says the agency is considering naming the companies behind outbreaks",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc0kydXl6YjVTaUFSNzByVk9jVnkyaVdPd0p4UUFveUlEZ2pyZUFVVXBuRlYxbkxJd2d5eTBGMDE1YmhQT3pQYUZjdDhzb2xzLXkwbWdBSzRBV2pEdnhGcHJ4eDV1NldGblA3QmxzckJRR2k5V1JNcWE5R2kwV3JRNHd4LWg5RTBZTG03QmZQenRYRUtnOEpTRFZocksyd181aXREaDRJQ2RyLVQtalY5b0lYelNnc3BOWkZsNm1COFBqOW9LUThYbjJ2NWotWnlnOGRzN3MtLUNmcFdR?oc=5",
+    "domain": "foodsafetynews.com",
+    "outlet": "Food Safety News",
+    "tier": "trade",
+    "published_at": "2026-12-12T03:15:40+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
     "id": "a94bbf51941f",
     "title": "Experimental vaccine targets a key mechanism of breast cancer drug resistance",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmtmaVdYaHU2SFVWaHZLaWNEd0ZXajVNNGc5czBham1PX0RDREtZckxBNHFxSkJ0cU9XUzliRU5FeHI0LWxZUE1INmxuV1QwSGNCclh6djA4T0gyQmt3OHZaR21WR3hoUnVYZlBqYXN2aHJIeWpaYnBBbjlGOXh0NlAwZWF1X2p5T21INUkyX3FfMkpVYnVCNHlpdy00T1A5NkpqVUNaR0NpRW1lRHo1dkVvVkhsMndoR0U1azY0LUVmS2c?oc=5",
@@ -666,6 +709,28 @@
     "base_score": 3.5
   },
   {
+    "id": "8c76779acf23",
+    "title": "Measles exposures reported in Warrenton; Virginia cases cont...",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcmJaSXdPc2l1U2p6Sk5oYWRTbU8zUzBHRWFSZ3pVYldHYUY2dDYzaUw5c1FsOXNEZTRfdEFLa2F5QjFNb0RhYnVza01maWFfbzlqVXNlSXBLWUZ2S2FNRDB3X2g3RlpDZmtOa0F0TXZIaF9jU0xIcmJ0b3FsMjMwM2pWN184VlZvM2pUaTR1b0hpUzZBcXNVMDRHSG5rck00T2taZ0dWWWtUaUppMHZxdTJUUQ?oc=5",
+    "domain": "insidenova.com",
+    "outlet": "InsideNoVa",
+    "tier": "local",
+    "published_at": "2026-12-12T15:48:44+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Virginia",
+    "score": 3.25,
+    "is_novel": false,
+    "related": 3,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.5
+  },
+  {
     "id": "4707e696750a",
     "title": "Colombia’s Yellow Fever Outbreak Exposes Gaps in Regional Preparedness",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQckNNb1ZmeEtUNWdFYTRwN0lyMFRIUzYzNXl2TGFfaFRFbHR0Ml82M0hkcGc3UlI5c3V4enJteE55VW1uYW9oNGE0R3RNWXRYMkNJWG9aVDNFcFNScDNpeDlQRUZQbW5Yc0pYcGFPanN1TUdzMmJqdURPYWZmWUhNTXRVUXg1SFFMSGRJbGQ5aUV5U0kyS3pnWW9n?oc=5",
@@ -710,6 +775,28 @@
     "base_score": 3.5
   },
   {
+    "id": "fa698be1ecaf",
+    "title": "US bird flu vaccine to be trialled in SA sea lions",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY0lFV1NWMEtQTjd1ODRmOG13RllIR3YxREtFU21MZ1hxT3k2LWxHWDZkWXhyam95a0RWQ19mQWN0dWxqb2tvMGlWX2FNb0dYb1lReXBNR0RxZHpmS3o5c2lQc3dhSHpyYzAwTmhKT3Blcl8tUlNDbzh6cElmNkxTR3VmM21tMS1GMUx6WFpRcXhQdzVrSzA3RDRQZHlxNnhD?oc=5",
+    "domain": "net.au",
+    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "tier": "local",
+    "published_at": "2026-12-13T03:28:17+00:00",
+    "pathogens": [
+      "H5N1"
+    ],
+    "location": "",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 2.5
+  },
+  {
     "id": "7f6a9c5ada36",
     "title": "Health Groups Fill CDC Gaps as Measles Outbreak Spreads",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUGJJT2p1Y0dGUFNZNkxvSWRQZVpnXzlLV0MyRVNpbVpneEQweGp6NXFua1ZOUXJWa3VCdFFQMzUxUFJrcG9vSmlaTEM0Y3VETnA5cU1qckdianczem9iRE1UQ0lWamQ4bFlKSExrbGNFaWZCNUFMdGw3TFhtYnlfT0ZKaVVMU1Vh?oc=5",
@@ -730,28 +817,6 @@
     "ref": "",
     "topic": "",
     "base_score": 3.0
-  },
-  {
-    "id": "8c76779acf23",
-    "title": "Measles exposures reported in Warrenton; Virginia cases cont...",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcmJaSXdPc2l1U2p6Sk5oYWRTbU8zUzBHRWFSZ3pVYldHYUY2dDYzaUw5c1FsOXNEZTRfdEFLa2F5QjFNb0RhYnVza01maWFfbzlqVXNlSXBLWUZ2S2FNRDB3X2g3RlpDZmtOa0F0TXZIaF9jU0xIcmJ0b3FsMjMwM2pWN184VlZvM2pUaTR1b0hpUzZBcXNVMDRHSG5rck00T2taZ0dWWWtUaUppMHZxdTJUUQ?oc=5",
-    "domain": "insidenova.com",
-    "outlet": "InsideNoVa",
-    "tier": "local",
-    "published_at": "2026-12-12T15:48:44+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Virginia",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 2,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 2.5
   },
   {
     "id": "7c204aec6a83",
@@ -1284,25 +1349,5 @@
     "ref": "",
     "topic": "",
     "base_score": 2.5
-  },
-  {
-    "id": "85e4cea0b5e4",
-    "title": "Concerned parents react to federal investigation targeting Long Island school districts over vaccine exemption policies",
-    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQSlExMXM1dHNyU2txVjY0d3hfb0FKV2RIc05hV1JUQ1BteU9ROElyQ3lxcHczUXFyanRqZ0hva0dHY01hSnJVMTVvQ21XX1pXOThteWp4NWg3NXNGYTdYaG5DQzBJcjAtMEpJaGxpV1pQbVVad0dPRW84TU9EaXN1RVVyNDZMd2stWGFIZDVKWWxPdHlhTU8xVWJaYy1Jd2tpOE1LZl82bTF3cU14Vm9kU3ZXTzNQaHJLRS1XSldsZXVRY0xDclhybVVOVHZiSVg2YjhUZ0hRZUtTWUl1VzBaLXB4bmU3dGNMU3BHWHpPdWJRenM3X3ZKNzVMblJHd1JCY2pUc09lVEF5QmduWFB3?oc=5",
-    "domain": "news12.com",
-    "outlet": "News12 | New Jersey",
-    "tier": "local",
-    "published_at": "2026-12-11T00:33:45+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
   }
 ]
