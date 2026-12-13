@@ -522,7 +522,7 @@
     },
     {
       "name": "exposure_notice",
-      "weight": -4.0,
+      "weight": -5.0,
       "pattern": "\\b(?:possible|potential) (?:\\w+ )?exposures?\\b|\\bexposure (?:sites?|locations?|alerts?|warnings?|notices?)\\b|\\bwarns? (?:of|about) (?:possible |potential )?(?:\\w+ )?exposures?\\b|\\bwarned (?:of|about) (?:possible |potential )?(?:\\w+ )?exposures?\\b|\\bmay have been exposed\\b"
     }
   ],
