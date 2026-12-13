@@ -1,4 +1,9 @@
 {
-  "_comment": "Keyed by the news item's link URL. 'ref' adds a reference point line, 'hide' drops it, 'pin' keeps it at the top.",
-  "overrides": {}
+  "_comment": "Keyed by the news item's link URL. 'ref' adds a reference point line, 'hide' drops it (also once listed), 'pin' keeps it at the top.",
+  "overrides": {
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdXNOSlFuWjhFVHFvNUJOaDZCX21xN2ppWHRWcUttb0gtZTJxdm9ZTUtmYk9vZkpPQTJ0bWNXLXM3cDJKc1VDdmZTTllmdXJZZTc1RS1QalktSVJXZFRvQVREWm5sV01hMFV0WUdSWHItVjFNMlRtU3VPYXhuR19qSUlNc19RbHBYdmJad1hobXVWUUxNa0ZZZVM1Q3NXTVp3ZzdPZVdJTm1pMVdsRjd5N0dKa3dZaFBEZXRTOA?oc=5": {
+      "hide": true,
+      "_why": "'plague' as a verb was read as the disease"
+    }
+  }
 }

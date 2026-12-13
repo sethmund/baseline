@@ -286,6 +286,8 @@ def load_state(path: Path = STATE) -> dict:
             st = load_json(path)
             st.setdefault("urls", {}), st.setdefault("pairs", {}), st.setdefault("pathogens", {}), st.setdefault("items", [])
             st.setdefault("rules", "")
+            # pathogen sightings were one latest time each; now a list, so a story isn't judged against itself
+            st["pathogens"] = {k: ([v] if isinstance(v, str) else v) for k, v in st["pathogens"].items()}
             return st
         except (OSError, ValueError):
             log.warning("state file unreadable; starting fresh")
@@ -296,7 +298,7 @@ def prune_state(st: dict, now: dt.datetime, keep_days: int) -> None:
     cutoff = (now - dt.timedelta(days=keep_days)).isoformat()
     st["urls"] = {k: v for k, v in st["urls"].items() if v >= cutoff}
     st["pairs"] = {k: v for k, v in st["pairs"].items() if v["last_seen"] >= cutoff}
-    st["pathogens"] = {k: v for k, v in st["pathogens"].items() if v >= cutoff}
+    st["pathogens"] = {k: kept for k, v in st["pathogens"].items() if (kept := sorted(t for t in v if t >= cutoff)[-30:])}
 
 
 # --- main pipeline -------------------------------------------------------------------------
@@ -468,6 +470,35 @@ def rules_version(cfg: dict) -> str:
     return h.hexdigest()[:12]
 
 
+def rescore_headline(i: dict, cfg: dict, compiled: dict, st: dict, listed: dict | None = None) -> None:
+    """Apply headline rules a stored story wasn't scored with (only its headline is kept): penalties added
+    since, and novelty it was denied when an earlier run found its own listing as the pathogen's last news."""
+    policy = i.get("topic") == "policy"
+    reasons = i.setdefault("score_reasons", [])
+    delta = 0.0
+    for pen in compiled["penalties"]:
+        if pen["name"] in reasons or (policy and pen["name"] == "research_coverage"):
+            continue
+        if pen["rx"].search(i["title"]):
+            delta += pen["weight"]
+            reasons.append(pen["name"])
+    primary = (i.get("pathogens") or [""])[0]
+    if primary and "novel" not in reasons:
+        own = i["published_at"]
+        cut = (dt.datetime.fromisoformat(own) - dt.timedelta(days=cfg["novelty_days"])).isoformat()
+        # Stored stories have lost the record of what came before them, so be strict: novel only if no
+        # other story about this pathogen, earlier or later, is in the window (its own sighting doesn't count)
+        seen = st["pathogens"].get(primary, []) + (listed or {}).get(primary, [])
+        if not any(t >= cut and t != own for t in seen):
+            delta += 3.0
+            reasons.append("novel")
+            i["is_novel"] = True
+    if delta:
+        i["score"] = round(i["score"] + delta, 2)
+        if "base_score" in i:
+            i["base_score"] = round(i["base_score"] + delta, 2)
+
+
 def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: dict | None = None) -> list[dict]:
     overrides = overrides or {}
     # new rules: forget stories dropped within the window, so this run scores them again
@@ -501,9 +532,14 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             if i["published_at"] >= window.isoformat() and registered_domain(i["domain"]) not in paper_domains}
     blocked = {d.lower() for d in cfg.get("blocked_sources", [])}
     blocked_names = {n.lower() for n in cfg.get("blocked_outlet_names", [])}
+    listed: dict[str, list[str]] = {}
+    for i in kept.values():
+        if i.get("pathogens"):
+            listed.setdefault(i["pathogens"][0], []).append(i["published_at"])
     for k in list(kept):   # re-check carried-over items against the current rules
         i = kept[k]
-        if blocked_source(i["domain"], i["outlet"], blocked, blocked_names):
+        ov = overrides.get(i.get("url", "")) or overrides.get(canonical_url(i.get("url", ""))) or {}
+        if ov.get("hide") or blocked_source(i["domain"], i["outlet"], blocked, blocked_names):
             del kept[k]
             continue
         i["title"] = clean_title(i["title"])
@@ -529,6 +565,10 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
                 s["name"] in ("question_headline", "political_claim") and s["rx"].search(i["title"])
                 for s in compiled["penalties"]):
             del kept[k]
+        else:
+            rescore_headline(i, cfg, compiled, st, listed)
+            if i["score"] < cfg["min_score"]:   # pinned stories carry +100
+                del kept[k]
     # stored policy stories from earlier runs may repeat each other; keep the best source of each
     best = []
     for i in sorted((i for i in kept.values() if i["topic"] == "policy"),
@@ -632,9 +672,13 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         pair_key = f"{primary}|{location}" if primary and location else ""
         if is_policy:   # policy stories never join an outbreak's thread; they group by headline overlap instead
             pair_key = ""
-        novel = bool(primary) and st["pathogens"].get(primary, "") < novelty_cut
+        # novel: no other story about this pathogen in the novelty window before this one. Only earlier
+        # sightings count: a story rescored after a rule change must not find its own earlier listing.
+        own = r["published"].isoformat()
+        novel = bool(primary) and not any(novelty_cut <= t < own for t in st["pathogens"].get(primary, []))
         prev = st["pairs"].get(pair_key) if pair_key else None
-        if pair_key and (not prev or prev["last_seen"] < novelty_cut):
+        prior_pair = prev if prev and prev.get("item_id") != item["id"] else None
+        if pair_key and (not prior_pair or prior_pair["last_seen"] < novelty_cut):
             novel = True
         if novel:
             score += 3.0
@@ -722,7 +766,10 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if item["score"] < cfg["min_score"] and not ov.get("pin"):
             continue
         if primary:   # only a story that makes the list counts as the pathogen's latest news
-            st["pathogens"][primary] = max(st["pathogens"].get(primary, ""), item["published_at"])
+            seen = st["pathogens"].setdefault(primary, [])
+            if item["published_at"] not in seen:
+                seen.append(item["published_at"])
+                seen.sort()
         kept[item["id"]] = item
         seen_titles.add(title_key)
 
