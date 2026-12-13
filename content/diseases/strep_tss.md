@@ -1,6 +1,7 @@
 name: Streptococcal toxic shock syndrome
 cdc: https://www.cdc.gov/group-a-strep/
 case_definition: https://ndc.services.cdc.gov/conditions/streptococcal-toxic-shock-syndrome/
+news: Group A strep
 news_words: toxic shock, strep a, group a strep, strep throat, invasive strep
 
 ## What it is

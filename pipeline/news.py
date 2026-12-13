@@ -71,7 +71,7 @@ def compile_terms(terms) -> list[tuple[re.Pattern, str]]:
 
 def find_pathogens(text: str, pats) -> list[str]:
     """Longest terms win and claim their text, so "Rift Valley fever" isn't also "valley fever"."""
-    seen, taken = [], []
+    seen, taken, generic_only = [], [], set()
     for rx, name in pats:  # already sorted longest first
         for m in rx.finditer(text):
             if any(m.start() < b and a < m.end() for a, b in taken):
@@ -79,7 +79,16 @@ def find_pathogens(text: str, pats) -> list[str]:
             taken.append(m.span())
             if name not in seen:
                 seen.append(name)
+                generic_only.add(name)
+            if m.group(0).lower() not in GENERIC_FLU:
+                generic_only.discard(name)
+    # "H5N5 bird flu": a named subtype beats the H5N1 that "bird flu" stands for by default
+    if "H5N1" in generic_only and any(re.fullmatch(r"H\d+N\d+v?", n) and n != "H5N1" for n in seen):
+        seen.remove("H5N1")
     return seen
+
+
+GENERIC_FLU = {"bird flu", "avian influenza"}
 
 
 # Place names that are part of a pathogen or disease name, not where the story happened:

@@ -1,5 +1,6 @@
 cdc: https://www.cdc.gov/giardia/
 case_definition: https://ndc.services.cdc.gov/conditions/giardiasis/
+news: Giardia
 news_words: giardia
 
 ## What it is

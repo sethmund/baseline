@@ -1,6 +1,7 @@
 name: Meningococcal disease
 cdc: https://www.cdc.gov/meningococcal/
 case_definition: https://ndc.services.cdc.gov/conditions/meningococcal-disease/
+news: Meningitis
 news_words: meningococcal
 
 ## What it is

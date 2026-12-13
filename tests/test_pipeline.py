@@ -767,3 +767,17 @@ def test_typhus_tracked_and_rule_change_rescores_dropped_stories(tmp_path):
     assert st["rules"] == news.rules_version(cfg)
     st["items"] = []
     assert news.process(raw, cfg, st, now) == []   # same rules: a seen URL is not scored again
+
+
+def test_more_diseases_and_mystery_illness_recognized():
+    pats = news.compile_terms(load_json(CONFIG / "news.json")["pathogens"])
+    cases = {"Salmonellosis cases rise in Arizona": ["Salmonella"],
+             "Mystery illness sickens dozens in Congo village": ["Unknown illness"],
+             "Brain-eating amoeba kills child in Texas": ["Naegleria"],
+             "Chickenpox outbreak at Ohio school": ["Varicella"],
+             "Strep A deaths rise among children": ["Group A strep"],
+             "H5N5 bird flu death in Washington": ["H5N5"],
+             "Bird flu found in dairy herd": ["H5N1"],
+             "Rift Valley fever outbreak in Senegal": ["Rift Valley fever"]}
+    for title, want in cases.items():
+        assert news.find_pathogens(title, pats) == want, title

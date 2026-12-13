@@ -1,6 +1,7 @@
 name: Haemophilus influenzae, invasive
 cdc: https://www.cdc.gov/hi-disease/
 case_definition: https://ndc.services.cdc.gov/conditions/haemophilus-influenzae-invasive-disease/
+news: Hib
 news_words: haemophilus, hib disease
 
 ## What it is

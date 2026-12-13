@@ -1,5 +1,6 @@
 cdc: https://www.cdc.gov/gonorrhea/
 case_definition: https://ndc.services.cdc.gov/conditions/gonorrhea/
+news: Gonorrhea
 news_words: gonorrhea, gonorrhoea
 
 ## What it is

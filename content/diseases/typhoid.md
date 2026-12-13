@@ -1,6 +1,7 @@
 name: Typhoid fever
 cdc: https://www.cdc.gov/typhoid-fever/
 case_definition: https://ndc.services.cdc.gov/conditions/salmonella-typhi-infection-salmonella-enterica-serotype-typhi/
+news: Typhoid
 news_words: typhoid
 
 ## What it is
