@@ -735,3 +735,18 @@ def test_same_event_under_different_headlines_kept_once(tmp_path):
     cdc = [i for i in out if "17" in i["title"] or "tally" in i["title"].lower()]
     assert len(cdc) == 1 and cdc[0]["related"] >= 3
     assert sum("South Carolina" in i["title"] for i in out) == 2   # same place and disease, different stories
+
+
+def test_outbreak_linked_to_a_source_is_not_research_and_dropped_stories_keep_novelty(tmp_path):
+    U = dt.timezone.utc
+    mk = lambda t, d, h: {"title": t, "link": f"https://www.{d}/{h}", "domain": d, "outlet": d, "text": "",
+                          "feed": "t2_0_0", "tier_hint": 2, "published": dt.datetime(2026, 12, 12, h, tzinfo=U)}
+    raw = [mk("Researchers study cyclospora in imported herbs", "example-local.com", 7),   # low score: dropped
+           mk("Health officials found 'major' irregularities at plant linked to cyclospora outbreak",
+              "washingtonpost.com", 10)]
+    out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"),
+                       dt.datetime(2026, 12, 12, 12, tzinfo=U))
+    wapo = next(i for i in out if i["domain"] == "washingtonpost.com")
+    assert "research_coverage" not in wapo["score_reasons"] and "novel" in wapo["score_reasons"]
+    rx = next(p["pattern"] for p in load_json(CONFIG / "news.json")["penalties"] if p["name"] == "research_coverage")
+    assert re.search(rx, "Vaccine exemptions tied to 16% higher risk of outbreaks")

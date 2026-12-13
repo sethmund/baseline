@@ -358,7 +358,7 @@
     {
       "name": "research_coverage",
       "weight": -1.5,
-      "pattern": "\\bstud(?:y|ies)\\b|\\banalysis (?:finds|shows|suggests)|\\b(?:linked|tied) to\\b|\\bresearchers\\b|\\bsurvey (?:finds|shows)|\\bmeta-analysis\\b"
+      "pattern": "\\bstud(?:y|ies)\\b|\\banalysis (?:finds|shows|suggests)|\\b(?:linked|tied) to (?:an? )?(?:\\d+% )?(?:higher|lower|increased|reduced|greater|elevated) (?:risk|odds|rates?|chance)|\\bresearchers\\b|\\bsurvey (?:finds|shows)|\\bmeta-analysis\\b"
     },
     {
       "name": "explainer",

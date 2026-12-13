@@ -687,10 +687,10 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if pair_key:
             st["pairs"][pair_key].update({"item_id": item["id"], "tier": tier,
                                           "max_number": max(number, prev.get("max_number", 0) if prev else 0)})
-        if primary:
-            st["pathogens"][primary] = max(st["pathogens"].get(primary, ""), item["published_at"])
         if item["score"] < cfg["min_score"] and not ov.get("pin"):
             continue
+        if primary:   # only a story that makes the list counts as the pathogen's latest news
+            st["pathogens"][primary] = max(st["pathogens"].get(primary, ""), item["published_at"])
         kept[item["id"]] = item
         seen_titles.add(title_key)
 
