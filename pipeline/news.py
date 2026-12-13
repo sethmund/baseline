@@ -21,7 +21,8 @@ import time
 import urllib.parse
 from pathlib import Path
 
-from .common import AREA_NAMES, CONFIG, CONTENT, DATA, PROCESSED, http_get, is_safe_url, load_json, now_utc, write_json
+from .common import (AREA_NAMES, CONFIG, CONTENT, DATA, PROCESSED, http_get, is_safe_url, load_json, mmwr_week_of,
+                     now_utc, write_json)
 from .feeds import parse_date, parse_feed, parse_who_don, strip_html
 
 log = logging.getLogger(__name__)
@@ -71,7 +72,7 @@ def compile_terms(terms) -> list[tuple[re.Pattern, str]]:
 
 def find_pathogens(text: str, pats) -> list[str]:
     """Longest terms win and claim their text, so "Rift Valley fever" isn't also "valley fever"."""
-    seen, taken = [], []
+    seen, taken, generic_only = [], [], set()
     for rx, name in pats:  # already sorted longest first
         for m in rx.finditer(text):
             if any(m.start() < b and a < m.end() for a, b in taken):
@@ -79,7 +80,16 @@ def find_pathogens(text: str, pats) -> list[str]:
             taken.append(m.span())
             if name not in seen:
                 seen.append(name)
+                generic_only.add(name)
+            if m.group(0).lower() not in GENERIC_FLU:
+                generic_only.discard(name)
+    # "H5N5 bird flu": a named subtype beats the H5N1 that "bird flu" stands for by default
+    if "H5N1" in generic_only and any(re.fullmatch(r"H\d+N\d+v?", n) and n != "H5N1" for n in seen):
+        seen.remove("H5N1")
     return seen
+
+
+GENERIC_FLU = {"bird flu", "avian influenza"}
 
 
 # Place names that are part of a pathogen or disease name, not where the story happened:
@@ -275,10 +285,11 @@ def load_state(path: Path = STATE) -> dict:
         try:
             st = load_json(path)
             st.setdefault("urls", {}), st.setdefault("pairs", {}), st.setdefault("pathogens", {}), st.setdefault("items", [])
+            st.setdefault("rules", "")
             return st
         except (OSError, ValueError):
             log.warning("state file unreadable; starting fresh")
-    return {"urls": {}, "pairs": {}, "pathogens": {}, "items": []}
+    return {"urls": {}, "pairs": {}, "pathogens": {}, "items": [], "rules": ""}
 
 
 def prune_state(st: dict, now: dt.datetime, keep_days: int) -> None:
@@ -445,8 +456,22 @@ def reserve(ranked: list[dict], n: int, slots: int) -> list[dict]:
     return [i for i in top if i["id"] not in drop] + extra[: len(drop)]
 
 
+def rules_version(cfg: dict) -> str:
+    """Changes whenever the news config or this file changes."""
+    h = hashlib.sha256(json.dumps(cfg, sort_keys=True).encode())
+    h.update(Path(__file__).read_bytes())
+    return h.hexdigest()[:12]
+
+
 def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: dict | None = None) -> list[dict]:
     overrides = overrides or {}
+    # new rules: forget stories dropped within the window, so this run scores them again
+    version = rules_version(cfg)
+    if st.get("rules") != version:
+        listed = {canonical_url(i["url"]) for i in st.get("items", []) if i.get("url")}
+        start = (now - dt.timedelta(days=cfg["window_days"])).isoformat()
+        st["urls"] = {u: t for u, t in st["urls"].items() if t < start or u in listed}
+        st["rules"] = version
     pats = compile_terms(cfg["pathogens"])
     epi = compile_terms(cfg["epi_terms"])
     countries = compile_terms(cfg["locations"])
@@ -706,6 +731,60 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     return ranked
 
 
+WEEK_KEEP = 25   # stories kept per week in the archive; week pages show the top 10
+WEEK_FIELDS = ("id", "title", "url", "domain", "outlet", "tier", "published_at", "pathogens", "location",
+               "score", "related", "topic")
+
+
+def archive_week_news(items: list[dict], week_dir: Path) -> None:
+    """Keep each MMWR week's top stories (by the week they were published) for the archived week pages.
+    A story seen across runs keeps its highest score and coverage count."""
+    by_week: dict[str, list[dict]] = {}
+    for i in items:
+        y, w = mmwr_week_of(dt.date.fromisoformat(i["published_at"][:10]))
+        by_week.setdefault(f"{y}-W{w:02d}", []).append(i)
+    for key, new in by_week.items():
+        path = week_dir / f"{key}.json"
+        old = {i["id"]: i for i in (load_json(path) if path.exists() else [])}
+        for i in new:
+            rec = {k: i.get(k) for k in WEEK_FIELDS}
+            if i["id"] in old:
+                rec["score"] = max(rec["score"] or 0, old[i["id"]].get("score") or 0)
+                rec["related"] = max(rec["related"] or 0, old[i["id"]].get("related") or 0)
+            old[i["id"]] = rec
+        top = sorted(old.values(), key=lambda r: -(r.get("score") or 0))[:WEEK_KEEP]
+        week_dir.mkdir(parents=True, exist_ok=True)
+        write_json(path, top)
+
+
+TRAVEL_NOTICE = re.compile(r"\bLevel [1-4]\b|Travel Health Notice|\bAreas at Risk\b|Practice (?:Enhanced|Usual) Precautions", re.I)
+
+
+def top_week_news(stories: list[dict], cfg: dict | None = None, n: int = 10, per_pathogen: int = 3) -> list[dict]:
+    """A week's top stories: one per event, judged across the whole week, so a story told from one place
+    (the Wisconsin congenital death, Nipah in India) appears once under its best-scored headline.
+    Stories the current rules would drop (journal articles, social posts) and CDC travel notices are left out,
+    since the archive also holds stories listed before those rules existed. At most `per_pathogen` per disease."""
+    cfg = cfg or {}
+    papers = {registered_domain(d) for d in cfg.get("paper_domains", [])}
+    blocked = {d.lower() for d in cfg.get("blocked_sources", [])}
+    names = {o.lower() for o in cfg.get("blocked_outlet_names", [])}
+    out: list[dict] = []
+    for s in sorted(stories, key=lambda r: -(r.get("score") or 0)):
+        if not s.get("title") or TRAVEL_NOTICE.search(s["title"]):
+            continue
+        if registered_domain(s.get("domain") or "") in papers or blocked_source(s.get("domain"), s.get("outlet"), blocked, names):
+            continue
+        lead = ((s.get("pathogens") or [""])[0], s.get("location") or "")
+        if lead[0] and sum((o.get("pathogens") or [""])[0] == lead[0] for o in out) >= per_pathogen:
+            continue   # a heavy measles week shouldn't crowd out everything else
+        if any((lead[0] and lead[1] and lead == ((o.get("pathogens") or [""])[0], o.get("location") or ""))
+               or story_twin(s, o) for o in out):
+            continue
+        out.append(s)
+    return out[:n]
+
+
 def run(fetch=http_get, out_dir: Path = PROCESSED, state_path: Path = STATE) -> list[dict]:
     cfg = load_json(CONFIG / "news.json")
     ov_path = CONTENT / "news_overrides.json"
@@ -720,6 +799,7 @@ def run(fetch=http_get, out_dir: Path = PROCESSED, state_path: Path = STATE) -> 
     if changed:
         write_json(out_path, items)
         write_json(state_path, st, compact=True)
+        archive_week_news(items, out_dir / "news_weeks")
     log.info("news: %d items from %d fetched (%d feed errors)%s", len(items), len(raw), len(errors),
              "" if changed else "; no change")
     return items

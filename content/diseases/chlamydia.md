@@ -1,5 +1,6 @@
 cdc: https://www.cdc.gov/chlamydia/
 case_definition: https://ndc.services.cdc.gov/conditions/chlamydia-trachomatis-infection/
+news: Chlamydia
 news_words: chlamydia
 
 ## What it is

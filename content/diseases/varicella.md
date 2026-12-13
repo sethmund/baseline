@@ -1,6 +1,7 @@
 name: Varicella (chickenpox)
 cdc: https://www.cdc.gov/chickenpox/
 case_definition: https://ndc.services.cdc.gov/conditions/varicella/
+news: Varicella
 news_words: chickenpox, varicella
 
 ## What it is

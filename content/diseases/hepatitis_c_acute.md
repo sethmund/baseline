@@ -1,6 +1,7 @@
 name: Hepatitis C, acute
 cdc: https://www.cdc.gov/hepatitis-c/
 case_definition: https://ndc.services.cdc.gov/conditions/hepatitis-c-acute/
+news: Hepatitis C
 news_words: hepatitis c
 
 ## What it is

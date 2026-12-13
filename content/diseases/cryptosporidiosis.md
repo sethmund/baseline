@@ -1,5 +1,6 @@
 cdc: https://www.cdc.gov/cryptosporidium/
 case_definition: https://ndc.services.cdc.gov/conditions/cryptosporidiosis/
+news: Cryptosporidium
 news_words: cryptosporidium, cryptosporidiosis
 
 ## What it is

@@ -1,7 +1,7 @@
 name: Novel influenza A (incl. H5N1)
 cdc: https://www.cdc.gov/bird-flu/
 case_definition: https://ndc.services.cdc.gov/conditions/novel-influenza-a-virus-infections/
-news: H5N1, H9N2, H1N2v
+news: H5N1, H5N5, H7N9, H9N2, H1N2v
 news_words: bird flu, avian influenza, h5n1, h5n5, swine flu variant, variant flu
 
 ## What it is

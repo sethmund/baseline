@@ -1,5 +1,6 @@
 cdc: https://www.cdc.gov/campylobacter/
 case_definition: https://ndc.services.cdc.gov/conditions/campylobacteriosis/
+news: Campylobacter
 news_words: campylobacter
 
 ## What it is

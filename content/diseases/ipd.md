@@ -1,6 +1,7 @@
 name: Invasive pneumococcal disease
 cdc: https://www.cdc.gov/pneumococcal/
 case_definition: https://ndc.services.cdc.gov/conditions/invasive-pneumococcal-disease/
+news: Pneumococcal
 news_words: pneumococcal
 
 ## What it is

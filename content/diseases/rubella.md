@@ -1,5 +1,6 @@
 cdc: https://www.cdc.gov/rubella/
 case_definition: https://ndc.services.cdc.gov/conditions/rubella/
+news: Rubella
 news_words: rubella
 
 ## What it is

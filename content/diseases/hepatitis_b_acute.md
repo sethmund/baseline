@@ -1,6 +1,7 @@
 name: Hepatitis B, acute
 cdc: https://www.cdc.gov/hepatitis-b/
 case_definition: https://ndc.services.cdc.gov/conditions/hepatitis-b-acute-v2/
+news: Hepatitis B
 news_words: hepatitis b
 
 ## What it is

@@ -1,5 +1,6 @@
 cdc: https://www.cdc.gov/tetanus/
 case_definition: https://ndc.services.cdc.gov/conditions/tetanus/
+news: Tetanus
 news_words: tetanus
 
 ## What it is

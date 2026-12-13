@@ -750,3 +750,51 @@ def test_outbreak_linked_to_a_source_is_not_research_and_dropped_stories_keep_no
     assert "research_coverage" not in wapo["score_reasons"] and "novel" in wapo["score_reasons"]
     rx = next(p["pattern"] for p in load_json(CONFIG / "news.json")["penalties"] if p["name"] == "research_coverage")
     assert re.search(rx, "Vaccine exemptions tied to 16% higher risk of outbreaks")
+
+
+def test_typhus_tracked_and_rule_change_rescores_dropped_stories(tmp_path):
+    U = dt.timezone.utc
+    now = dt.datetime(2026, 12, 13, 12, tzinfo=U)
+    raw = [{"title": "Los Angeles County reports rise in flea-borne typhus cases", "link": "https://www.latimes.com/t",
+            "domain": "latimes.com", "outlet": "Los Angeles Times", "text": "", "feed": "t2_0_0", "tier_hint": 2,
+            "published": dt.datetime(2026, 12, 12, 9, tzinfo=U)}]
+    cfg = load_json(CONFIG / "news.json")
+    st = news.load_state(tmp_path / "s.json")
+    st["urls"][news.canonical_url(raw[0]["link"])] = "2026-12-12T10:00:00+00:00"   # dropped under old rules
+    st["rules"] = "old"
+    out = news.process(raw, cfg, st, now)
+    assert [i["pathogens"] for i in out] == [["Typhus"]]
+    assert st["rules"] == news.rules_version(cfg)
+    st["items"] = []
+    assert news.process(raw, cfg, st, now) == []   # same rules: a seen URL is not scored again
+
+
+def test_more_diseases_and_mystery_illness_recognized():
+    pats = news.compile_terms(load_json(CONFIG / "news.json")["pathogens"])
+    cases = {"Salmonellosis cases rise in Arizona": ["Salmonella"],
+             "Mystery illness sickens dozens in Congo village": ["Unknown illness"],
+             "Brain-eating amoeba kills child in Texas": ["Naegleria"],
+             "Chickenpox outbreak at Ohio school": ["Varicella"],
+             "Strep A deaths rise among children": ["Group A strep"],
+             "H5N5 bird flu death in Washington": ["H5N5"],
+             "Bird flu found in dairy herd": ["H5N1"],
+             "Rift Valley fever outbreak in Senegal": ["Rift Valley fever"]}
+    for title, want in cases.items():
+        assert news.find_pathogens(title, pats) == want, title
+
+
+def test_week_news_archive_keeps_best_and_top_list_is_one_per_event(tmp_path):
+    item = lambda i, t, p, loc, score, dom="nbcnews.com": {
+        "id": i, "title": t, "url": f"https://{dom}/{i}", "domain": dom, "outlet": dom, "tier": "national",
+        "published_at": "2026-12-01T10:00:00+00:00", "pathogens": [p], "location": loc, "score": score,
+        "related": 0, "topic": ""}
+    news.archive_week_news([item("a", "Wisconsin baby dies of congenital measles", "Measles", "Wisconsin", 9)], tmp_path)
+    news.archive_week_news([item("a", "Wisconsin baby dies of congenital measles", "Measles", "Wisconsin", 7),
+                            item("b", "Baby dies of measles, fourth death in Wisconsin", "Measles", "Wisconsin", 8),
+                            item("c", "Chikungunya in Honduras - Level 2 - Practice Enhanced Precautions", "Chikungunya", "Honduras", 12),
+                            item("d", "Genomic landscape of Salmonella resistance", "Salmonella", "China", 13, "chinacdc.cn"),
+                            item("e", "Ebola deaths top 6,000 in DR Congo", "Ebola", "Congo", 6)], tmp_path)
+    week = load_json(tmp_path / "2026-W48.json")
+    assert next(i for i in week if i["id"] == "a")["score"] == 9          # a story keeps its best score
+    top = news.top_week_news(week, load_json(CONFIG / "news.json"))
+    assert [i["id"] for i in top] == ["a", "e"]   # one Wisconsin death story; no travel notice or journal paper

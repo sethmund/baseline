@@ -1,5 +1,6 @@
 cdc: https://www.cdc.gov/q-fever/
 case_definition: https://ndc.services.cdc.gov/conditions/q-fever/
+news: Q fever
 news_words: q fever, coxiella
 
 ## What it is
