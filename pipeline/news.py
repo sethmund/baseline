@@ -353,18 +353,23 @@ def freshness(item: dict, now: dt.datetime, half_life_h: float) -> float:
     return 0.5 ** (age_h / half_life_h)
 
 
-def rank(items: list[dict], repeat_penalty: float, now: dt.datetime | None = None, half_life_h: float = 0.0) -> list[dict]:
-    """Highest score first, discounted by age, and each further item from an outlet already listed counts
-    repeat_penalty less."""
+def rank(items: list[dict], repeat_penalty: float, now: dt.datetime | None = None, half_life_h: float = 0.0,
+         disease_penalty: float = 0.0) -> list[dict]:
+    """Highest score first, discounted by age. Each further item from an outlet already listed counts
+    repeat_penalty less, and each further item about a disease already listed counts disease_penalty less,
+    so one busy outbreak can't fill the list and push out smaller stories."""
     now = now or dt.datetime.now(dt.timezone.utc)
     eff = {id(i): i["score"] * freshness(i, now, half_life_h) for i in items}
     order = sorted(items, key=lambda i: (eff[id(i)], i["published_at"]), reverse=True)
-    out, used = [], {}
+    lead = lambda i: (i.get("pathogens") or [None])[0] or ("", id(i))   # no pathogen: never a repeat
+    out, used, seen = [], {}, {}
     while order:
-        best = max(order, key=lambda i: (eff[id(i)] - repeat_penalty * used.get(i["domain"], 0), i["published_at"]))
+        best = max(order, key=lambda i: (eff[id(i)] - repeat_penalty * used.get(i["domain"], 0)
+                                         - disease_penalty * seen.get(lead(i), 0), i["published_at"]))
         order.remove(best)
         out.append(best)
         used[best["domain"]] = used.get(best["domain"], 0) + 1
+        seen[lead(best)] = seen.get(lead(best), 0) + 1
     return out
 
 
@@ -515,8 +520,10 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             del kept[k]
             continue
         was = i.get("topic") == "policy"
-        i["topic"] = "policy" if policy_topic(i["title"], i["title"], i["pathogens"], i["tier"]) else ""
-        if was and not i["topic"] and not i["pathogens"]:   # only got in as policy
+        now_policy = policy_topic(i["title"], i["title"], i["pathogens"], i["tier"])
+        # only the headline is stored, so a story tagged policy from its summary keeps the tag
+        i["topic"] = "policy" if (was or now_policy) else ""
+        if was and not now_policy and not i["pathogens"]:   # only got in as policy
             del kept[k]
         elif i["topic"] and i["tier"] == "local" and any(   # weak local policy stories from before these penalties
                 s["name"] in ("question_headline", "political_claim") and s["rx"].search(i["title"])
@@ -724,7 +731,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         base = i.setdefault("base_score", i["score"])
         i["score"] = round(base + min(i["related"] * cfg["coverage_weight"], cfg["coverage_cap"]), 2)
     ranked = reserve(rank(list(kept.values()), cfg.get("outlet_repeat_penalty", 0.0), now,
-                          cfg.get("half_life_hours", 0.0)), cfg["max_items"],
+                          cfg.get("half_life_hours", 0.0), cfg.get("disease_repeat_penalty", 0.0)), cfg["max_items"],
                      cfg.get("policy", {}).get("slots", 0))
     st["items"] = ranked
     prune_state(st, now, cfg["novelty_days"] + 1)
