@@ -860,3 +860,16 @@ def test_stored_stories_get_new_penalties_and_hide_overrides(tmp_path):
                     "published_at": "2026-12-13T08:00:00+00:00"}]
     out = news.process([], cfg, st, now, {"https://example.com/b": {"hide": True}})
     assert out == []   # a: exposure alert penalty applied to the stored headline; b: hidden by override
+
+
+def test_outlet_country_places_unplaced_foreign_headlines():
+    cfg = load_json(CONFIG / "news.json")
+    countries = news.compile_terms(cfg["locations"])
+    place = lambda t, d, o, tier="local": news.place(t, d, o, tier, cfg, countries)
+    assert place("Dengue cases surge 80% to 92,562, deaths rise to 84", "themalaysianreserve.com", "The Malaysian Reserve") == "Malaysia"
+    assert place("Rubella outbreak at a school", "thestar.com.my", "The Star") == "Malaysia"
+    assert place("Mum's MenB vaccine plea", "bbc.com", "BBC", "national") == "United Kingdom"
+    assert place("Taliban ban on Afghan women polio workers", "france24.com", "France 24") == ""
+    assert place("Measles cases climb", "cbsnews.com", "CBS News", "national") == ""
+    assert place("Yellow fever spreads", "paho.org", "PAHO", "agency") == ""
+    assert place("Measles in Ohio", "thestar.com.my", "The Star") == "Ohio"   # the headline's place wins

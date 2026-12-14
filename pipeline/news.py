@@ -424,6 +424,17 @@ def story_twin(a: dict, b: dict) -> bool:
 
 
 CC_OK = {"us", "tv", "fm", "io"}   # two-letter endings US outlets use
+CC_COUNTRY = {
+    "my": "Malaysia", "ng": "Nigeria", "in": "India", "uk": "United Kingdom", "au": "Australia", "ph": "Philippines",
+    "pk": "Pakistan", "bd": "Bangladesh", "ke": "Kenya", "za": "South Africa", "sg": "Singapore", "ca": "Canada",
+    "nz": "New Zealand", "ie": "Ireland", "gh": "Ghana", "ug": "Uganda", "tz": "Tanzania", "zm": "Zambia",
+    "zw": "Zimbabwe", "lk": "Sri Lanka", "np": "Nepal", "vn": "Vietnam", "th": "Thailand", "id": "Indonesia",
+    "cn": "China", "hk": "Hong Kong", "tw": "Taiwan", "jp": "Japan", "kr": "South Korea", "br": "Brazil",
+    "mx": "Mexico", "ar": "Argentina", "co": "Colombia", "pe": "Peru", "cl": "Chile", "de": "Germany",
+    "fr": "France", "es": "Spain", "it": "Italy", "nl": "Netherlands", "gr": "Greece", "pl": "Poland",
+    "ru": "Russia", "ua": "Ukraine", "tr": "Turkey", "il": "Israel", "eg": "Egypt", "sa": "Saudi Arabia",
+    "ae": "United Arab Emirates", "jm": "Jamaica", "et": "Ethiopia", "rw": "Rwanda", "mw": "Malawi",
+}
 
 
 _US_COUNTIES: set[str] | None = None
@@ -439,6 +450,37 @@ def unplaceable_county(location: str, domain: str, outlet: str) -> bool:
         path = CONFIG / "us_counties.json"
         _US_COUNTIES = set(load_json(path)["counties"]) if path.exists() else set()
     return foreign_outlet(domain, outlet) or (bool(_US_COUNTIES) and location not in _US_COUNTIES)
+
+
+def outlet_country(domain: str, outlet: str, cfg: dict, countries) -> str:
+    """Where a foreign outlet is based, for a headline that names no place ("Dengue cases surge 80%" from
+    The Malaysian Reserve). Empty for US outlets and anything we can't tell."""
+    domain = (domain or "").lower()
+    for d, country in cfg.get("outlet_countries", {}).items():
+        if domain == d or domain.endswith("." + d):
+            return country
+    parts = domain.rsplit(".", 2)
+    for tld in (parts[-1], ".".join(parts[-2:])):   # thestar.com.my, abc.net.au
+        if tld in CC_COUNTRY:
+            return CC_COUNTRY[tld]
+    for word, country in cfg.get("outlet_demonyms", {}).items():
+        if re.search(rf"(?<![\w]){re.escape(word)}(?![\w])", outlet or ""):
+            return country
+    for rx, name in countries:
+        if name not in CONTINENTS and name not in ("New York City", "NYC") and rx.search(outlet or ""):
+            return {"DRC": "Congo", "UK": "United Kingdom"}.get(name, name)
+    return ""
+
+
+CONTINENTS = {"Africa", "Asia", "Europe", "Latin America"}
+
+
+def place(title: str, domain: str, outlet: str, tier: str, cfg: dict, countries) -> str:
+    """The headline's place; failing that, a foreign outlet's country. Agencies (WHO, PAHO) stay unplaced."""
+    loc = find_location(title, countries)
+    if loc or tier == "agency":
+        return loc
+    return outlet_country(domain, outlet, cfg, countries)
 
 
 def foreign_outlet(domain: str, outlet: str) -> bool:
@@ -543,7 +585,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             del kept[k]
             continue
         i["title"] = clean_title(i["title"])
-        loc = find_location(i["title"], countries)   # place rules may have changed since it was stored
+        loc = place(i["title"], i["domain"], i["outlet"], i["tier"], cfg, countries)   # place rules may have changed since it was stored
         if loc != i["location"]:
             i["location"] = loc
             if "us" in i.get("score_reasons", []) and not is_us(loc, i["title"]):
@@ -639,7 +681,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             continue
         if tier == "local" and not epi_hit and not is_policy:
             continue
-        location = find_location(r["title"], countries)
+        location = place(r["title"], domain, r.get("outlet", ""), tier, cfg, countries)
         # a county with no state or country named: it has to be a real US county from a US outlet
         if unplaceable_county(location, domain, r.get("outlet", "")):
             continue
