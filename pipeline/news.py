@@ -105,11 +105,26 @@ def find_location(title: str, countries) -> str:
     for s in STATES:
         if re.search(rf"\b{re.escape(s)}\b", title):
             return s
+    for rx, state in us_city_terms():
+        if rx.search(title):
+            return state
     for rx, name in countries:
         if rx.search(title):
             return {"DRC": "Congo", "UK": "United Kingdom", "NYC": "New York City"}.get(name, name)
     m = COUNTY.search(title)
     return f"{m.group(1)} County" if m else ""
+
+
+_US_CITIES: list | None = None
+
+
+def us_city_terms() -> list:
+    """config/news.json us_cities, compiled once: "Typhus outbreaks in Los Angeles" is a California story."""
+    global _US_CITIES
+    if _US_CITIES is None:
+        path = CONFIG / "news.json"
+        _US_CITIES = compile_terms(load_json(path).get("us_cities", {})) if path.exists() else []
+    return _US_CITIES
 
 
 US_RX = re.compile(r"\bU\.S\.|\bUS\b|\bUnited States\b|\bAmericans?\b")
@@ -478,7 +493,7 @@ CONTINENTS = {"Africa", "Asia", "Europe", "Latin America"}
 def place(title: str, domain: str, outlet: str, tier: str, cfg: dict, countries) -> str:
     """The headline's place; failing that, a foreign outlet's country. Agencies (WHO, PAHO) stay unplaced."""
     loc = find_location(title, countries)
-    if loc or tier == "agency":
+    if loc or tier == "agency" or US_RX.search(NAMED_FOR_PLACE.sub(" ", title.replace("US$", " "))):   # "US cuts to HIV funds": not the outlet's country
         return loc
     return outlet_country(domain, outlet, cfg, countries)
 

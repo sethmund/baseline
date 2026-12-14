@@ -873,3 +873,14 @@ def test_outlet_country_places_unplaced_foreign_headlines():
     assert place("Measles cases climb", "cbsnews.com", "CBS News", "national") == ""
     assert place("Yellow fever spreads", "paho.org", "PAHO", "agency") == ""
     assert place("Measles in Ohio", "thestar.com.my", "The Star") == "Ohio"   # the headline's place wins
+
+
+def test_us_city_headline_from_foreign_outlet_is_us():
+    cfg = load_json(CONFIG / "news.json")
+    countries = news.compile_terms(cfg["locations"])
+    place = lambda t, d, o, tier="local": news.place(t, d, o, tier, cfg, countries)
+    assert place("Typhus outbreaks in Los Angeles send 10 people to the hospital", "independent.co.uk", "The Independent", "national") == "California"
+    assert place("Flu sends hundreds to hospital", "independent.co.uk", "The Independent", "national") == ""
+    assert place("US bird flu vaccine to be trialled in SA sea lions", "abc.net.au", "ABC News") == ""
+    assert news.find_location("St. Louis encephalitis found in mosquitoes", countries) == ""
+    assert place("Startup raises US$3.7m for long COVID", "htworld.co.uk", "Health Tech World") == "United Kingdom"

@@ -652,7 +652,25 @@
     "bbc.com": "United Kingdom", "bbc.co.uk": "United Kingdom", "itv.com": "United Kingdom",
     "businessdailyafrica.com": "Kenya", "inshorts.com": "India", "inquirer.net": "Philippines",
     "manilatimes.net": "Philippines", "ekathimerini.com": "Greece",
-    "france24.com": "", "aljazeera.com": "", "dw.com": "", "euronews.com": ""
+    "france24.com": "", "aljazeera.com": "", "dw.com": "", "euronews.com": "",
+    "independent.co.uk": "", "the-independent.com": "", "dailymail.co.uk": "", "theguardian.com": ""
+  },
+  "_us_cities": "US cities named in headlines without their state, mapped to the state (or New York City) so the story reads as US news.",
+  "us_cities": {
+    "Los Angeles": "California", "L.A.": "California", "San Francisco": "California", "San Diego": "California",
+    "San Jose": "California", "Sacramento": "California", "Fresno": "California", "Oakland": "California",
+    "Chicago": "Illinois", "Houston": "Texas", "Dallas": "Texas", "San Antonio": "Texas", "Fort Worth": "Texas",
+    "El Paso": "Texas", "Phoenix": "Arizona", "Tucson": "Arizona", "Philadelphia": "Pennsylvania",
+    "Pittsburgh": "Pennsylvania", "Seattle": "Washington", "Spokane": "Washington", "Denver": "Colorado",
+    "Boston": "Massachusetts", "Atlanta": "Georgia", "Miami": "Florida", "Tampa": "Florida", "Orlando": "Florida",
+    "Jacksonville": "Florida", "Detroit": "Michigan", "Baltimore": "Maryland", "Las Vegas": "Nevada",
+    "Reno": "Nevada", "Nashville": "Tennessee", "Memphis": "Tennessee", "New Orleans": "Louisiana",
+    "Minneapolis": "Minnesota", "St. Paul": "Minnesota", "Kansas City": "Missouri", "Cleveland": "Ohio",
+    "Cincinnati": "Ohio", "Indianapolis": "Indiana", "Evansville": "Indiana", "Milwaukee": "Wisconsin",
+    "Salt Lake City": "Utah", "Honolulu": "Hawaii", "Anchorage": "Alaska", "Albuquerque": "New Mexico",
+    "Charlotte": "North Carolina", "Raleigh": "North Carolina", "Oklahoma City": "Oklahoma",
+    "Louisville": "Kentucky", "Omaha": "Nebraska", "Boise": "Idaho", "Brooklyn": "New York City",
+    "Bronx": "New York City", "Queens": "New York City", "Manhattan": "New York City", "Long Island": "New York"
   },
   "outlet_demonyms": {
     "Malaysian": "Malaysia", "Nigerian": "Nigeria", "Pakistani": "Pakistan", "Philippine": "Philippines",
