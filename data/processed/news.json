@@ -13,7 +13,7 @@
     "location": "Ohio",
     "score": 10.0,
     "is_novel": false,
-    "related": 12,
+    "related": 24,
     "score_reasons": [
       "mortality",
       "us",
@@ -50,6 +50,26 @@
     "base_score": 10.5
   },
   {
+    "id": "56beda632f23",
+    "title": "Investigational vaccine boosts CAR T-cell expansion in aggressive lymphoma patients",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMnB3UFZkVnJGdEluYnN3M3VBTG9RT1Iwck44enBHQldoNlg3TEpkdDZ0aTJZZHFSNnZob1NkWDNQT1hMVTRHY0pFWEFqX0hDUUF5TjFKaEloQU9VdE9NRVNoeEpQZGc5Tmp6ZzdrUTVKQmdVajNvbHVpdVFKRjBrZTJKN1dzcXl2VXR5c0RaN3hGNkZ3NVdMWGZHVnlWSFhxV09Vc2dTZ09seEc5aV95bU1RbW9xNENCbVZ4bzlpUTRSdWc5VUd6N3BkWQ?oc=5",
+    "domain": "news-medical.net",
+    "outlet": "News-Medical",
+    "tier": "trade",
+    "published_at": "2026-12-14T03:22:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
     "id": "7206f4e49ccf",
     "title": "CDC says 8,000 cases of measles have been reported in the U.S. in 2026",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa1g5dEwxanN4NVQxWFpiMjU0SG9QMGNrYTNvUHRIM0I5VEpWTE1DMm12XzFuaWFDd25UOXJyY1pxekVCTnYtcXN4eVpsSXNPTDE0VW8wTVNpZUtPYVFwVXZWajBLeVZoSURXdlFoZHRSRU4zVDY1T2wwMTRxM19IcXdWWkNjLUdKUzJkZDB4WWtWYUZqSnpMUkU5NnZlSTQ?oc=5",
@@ -84,9 +104,9 @@
       "COVID-19"
     ],
     "location": "Malaysia",
-    "score": 6.5,
+    "score": 6.75,
     "is_novel": true,
-    "related": 2,
+    "related": 3,
     "score_reasons": [
       "new_variant",
       "novel"
@@ -94,6 +114,26 @@
     "ref": "",
     "topic": "",
     "base_score": 6.0
+  },
+  {
+    "id": "bee21167e65d",
+    "title": "Evaxion provides update on EVX-04, an off-the-shelf therapeutic vaccine for acute myeloid leukemia",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb193THl1dW9RdnFRLXk2NlcxbWZuaGVvNjVDaldYZ2loVDRsb1hBNXNsYUNFeE5sbFJfZDBORjloNzVkckc5S3VwXzNQTjNITENxNjkyY1h6ZjhZakJrSEtJS1NxaC02S3dnNFAxUHh4N2pURzUwTmJlRm1qQUl5WUFLemVicV9RUjVrVkdsOTh3LUd3QU5uX2s0czhvSGx1Q1J0Wl9RcW5JUjBDZVJrZW41bGE3V3NCenIxeU9YTkxyT09NYXNuRVlSSVp1Nk5MMjgw?oc=5",
+    "domain": "biospace.com",
+    "outlet": "BioSpace",
+    "tier": "trade",
+    "published_at": "2026-12-14T01:56:18+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "efa27725530a",
@@ -119,6 +159,49 @@
     "ref": "",
     "topic": "",
     "base_score": 10.5
+  },
+  {
+    "id": "4554043b5cf2",
+    "title": "CIA, State Department Treated American Protesters Who Opposed Vaccine Mandates Like National Security Threat",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQkI3V3RTNDB6cmx2QzdIcVZFR19Da1ZhS3pwX3l5ZDQzTkFNd1NCR1otVS1QWjVfd2JtdF9abmM0V3IzakxZMnNLT3RlRXZEb2d3eGJEeGE1U2RTcFE0eFZFdjd2TzV2TDE3VDIwdUI5ZUFkdklmSzBMS19weTlSSTZITjhlcW9z?oc=5",
+    "domain": "aol.com",
+    "outlet": "AOL.com",
+    "tier": "local",
+    "published_at": "2026-12-13T18:16:16+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
+    "id": "1f0a082c0824",
+    "title": "Bavarian Nordic Reports Positive Topline Results from Pivotal Study Supporting a Next-Generation Manufacturing Process for Mpox/Smallpox Vaccine",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPX2k3UGR1c1RXM1BOYkdZaUFrVGVmZ1BNd0hSaG5BN0ZYa3AtMmY5M1VTbWR2YnVsLV9xdDF5em9CVDJMSlpFZG9EWmNrbGdLWjh4bjdsOXdoN3BpVXlob3RDaHJsVktQOFdaazVac1gwajVZdjJlakxqQlUxRTV4MEpHaFZMcEpaNlZpTWJhWFd4V2JJUTBxd0RpVi1kMC1HOGlRVFA4cnB1bmtqZTBJd00xcVRDZUhQNTFDMXZvVkZqSWIzX1h5cjAyTjNfV2ZoTjVfVXpVRVI1TGhiUEFqYUc3SFFwWUZMUHVyb0swUHN4SzctU0U4a1Z5UzZud2JOZkF6OFZZS084dEZaUUhZa0lR?oc=5",
+    "domain": "biospace.com",
+    "outlet": "BioSpace",
+    "tier": "trade",
+    "published_at": "2026-12-14T00:57:55+00:00",
+    "pathogens": [
+      "Mpox"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "5bf2c595eebd",
@@ -168,6 +251,30 @@
     "base_score": 3.5
   },
   {
+    "id": "0d36d9351461",
+    "title": "Arizona flu and COVID cases spike before holidays",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhZ2RYN2xqTEZTdkwzdDdFTVd1SUc4em9fbTBuelV2ajBSbnppeDFfeG9CWFBObmFZZUg3ZkoxWlIyd2FjZzItVUxudDlFYlFUX0daWlU4eVFlaEhTS1pfQXhmWFRkQdIBa0FVX3lxTE83ZXFOZEthYnhta29Qa1RiWkFsUHNNUy12NVVidVIwb3hDZ1hwN1JQWGw4N0paQVhmdTJtTGFWMjFsUmtheVBWRS1jaldoUHI4dlA0UDN6UVlTOXExcjhjTTU0UUlVZHA0R3o0?oc=5",
+    "domain": "fox10phoenix.com",
+    "outlet": "FOX 10 Phoenix",
+    "tier": "local",
+    "published_at": "2026-12-13T04:09:25+00:00",
+    "pathogens": [
+      "COVID-19",
+      "Influenza"
+    ],
+    "location": "Arizona",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "d672f73f7fd6",
     "title": "North Carolina flu deaths rise to 45 this season",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUUhjS3ZjbmVfZHVUTnpNeWN2dmpWMGRFeGM2S2MwcVoyYjluRmVRUjUxQWxBUEliVnlCZm5IU0VIbmtEUXVVc21UNEFadnJWU2pfYkVnRXRiNVVjWkF2QkpzczkydUNNa0FpX1lvS2FHVUd6OV9BX1hQcmU2eWllWUhwc2g?oc=5",
@@ -215,6 +322,28 @@
     "base_score": 5.0
   },
   {
+    "id": "43a87ce8980c",
+    "title": "Telangana reports 7 Nipah cases, 5 deaths as of Dec 12",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZEM3dXlRQjZ5Y3dHOFU0dnJQdU1Pc05TSFNSYUFQVWJSb1k4OHY4YktXVEUxSVd2X05OYzRzS0hZR3N0b0FUT3J2azN3cFVlSVdlSy01LVZUZHFUVFBsR244Yk56Q3NIVnRSeWhMOUkzRGd0WEFOWVRRQkRDb1Y5ajdrcUNlQktiYXpzUGpweEJTSXQ2VlRYd05hbFcwdw?oc=5",
+    "domain": "inshorts.com",
+    "outlet": "Inshorts",
+    "tier": "local",
+    "published_at": "2026-12-13T12:02:31+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
     "id": "c5a94f7ea7fa",
     "title": "Ebola: How neglect and funding cuts left DRC vulnerable to its deadliest outbreak",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcGxaSW55WEt0ZF8xeXR4dWg0UzZ4Vk5iZlh3aG13OGh3YmYwUGY1RWstc0VhcVVnZjVsQ0pwZ2YxWlRMMjg4Vm05TUVwdldSWE5hOVBFY2p1eVRFNUNmMVBzTWtRa0ZxQWxuVUVIVkx1dU1jdjlSa0xXcVd4Y19EcjI3MWU5RDlmdG1lQ2h5bW5jUVYycVQxeE1PTE5TYWlQM3JzMHE4QzBEcnpxUzRDSHNMQl9iMEVVQkNMUkV5TnA4YzhHeGJwRw?oc=5",
@@ -235,6 +364,28 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.0
+  },
+  {
+    "id": "0ffb39babaeb",
+    "title": "Experts urge LGUs to boost pneumococcal vaccination",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOWxqcXNaSUFha1d1RmpadEVHUHQwN0U0VW1EWTh6NDd1X0dEZnNUOFdla2QyM3ZqUGpqb2pQRVdpekxaeExkUzh2OU5WWlFmV0ppWjhCRC1td0ljTkxBamsyWUZESHU5NkNKV2Fzc2wxR19mMlZZbWdIWkptSG9DdnU4dHp4SzlqYlp2RkR1YXV2T09NSEE3VdIBngFBVV95cUxPbWtYMldqN29YNzlybFhldk9icHpzNkhVb3hKbWgzSHFRYXB0VGhIMFVhUkNpMjRuWXN2MFdQYnkwTWQ3aXJJRU9sOWsxSFhxYVUyQXRQczVieWIyQTNZZ2FrbVIxdk5LNy15V2Rld0pITERVbDlzTEhpbHdjVTBWdU8tWE4yUnVSb1ZrWnZsR3R5T1lpM0gwanVwZGwzZw?oc=5",
+    "domain": "inquirer.net",
+    "outlet": "Cebu Daily News",
+    "tier": "local",
+    "published_at": "2026-12-13T02:03:00+00:00",
+    "pathogens": [
+      "Pneumococcal"
+    ],
+    "location": "",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.0
   },
   {
     "id": "d2a5274eda75",
@@ -278,29 +429,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 7.5
-  },
-  {
-    "id": "e9bb90f05007",
-    "title": "Two new measles cases confirmed in Erie County",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeTJGMzNXZHhmUnpBTVBKdnVyeERyYUVvWTRzeUVzTS1FMFdkQm9qLW9KSGRLdG0wVHZ4R2NPNmZlZGNLdFdUOUlCVjdGX1ZFMjFXZE1EcE1pQkM1Zm5uVEgwS2pVNHJyZjNmQURtUkZHeE5XcURMWTBnM0laSG5nZjhaRkRPUzVjV3NwbkFGN1ZVLTBTLXZOQWFMMDLSAaIBQVVfeXFMTVdiRVM2Q19TSURuRDNtT0o0azBWamNPRVFYRGJfWENwTjlEUUNWT0pkZTU5aFpSR3FueXNsODJGU0E1dHlncV9iblU5Z2J0dE1mdHNqNUlteDBLV3pvcFg4U0pwVzdlX09SazhlZjhWb0dQZDUyYVBsb3BPUmo5ZnJobjUteGc0UVRObGszUXFsZnR5eVgwT2pBTjRWbmhVT3Zn?oc=5",
-    "domain": "wivb.com",
-    "outlet": "WIVB News 4",
-    "tier": "local",
-    "published_at": "2026-12-12T22:31:34+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Erie County",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 8,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
   },
   {
     "id": "bb3b6816a7f8",
@@ -411,28 +539,27 @@
     "base_score": 2.5
   },
   {
-    "id": "5a7ad03aa86d",
-    "title": "US sees rise in ‘mystery virus’ complaints as flu, RSV and Covid cases increase | Hindustan Times",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYkpBMGFrZDJic19XaDEtODcyelZsbEhNbVF1aWpnSnVMSTg5RzBhY0x3aUNYelNMMV9lTlhTTWcwRlBBRjhueDY0VEpBcWZqOWVzLUNxaUwzOWlvbnR5MmdmbDVaU2xobE9EeE91alZkSW1DalRPTDc4Tm0zR1RJWlB6UDdJUDNNODlIMVBEcVNtOTJTMlQ2RXE1cG9BQ0VYczRUVmZSZ1JmLTNOejdoZGdIQzFua0hvSHh6d2VGYWYwb0VpcGw4RW9GWUUtY2pwRWpQdnN1MmpORVY1NngtN9IB5gFBVV95cUxNcEZzNElETjBFTmp6OXVpcG5fcGhuQXNaY1BKdFBiV0FER1lSM25rRDBYWFZjalFWX0ZtSjIwVzNDN1FLbzhMRV8yRmJDS3NJaEpnOHlHc0VyQ2hIWVA1REJkcmdIQ2NuTHBqWTlyR2tjamJjSEE0Q0I5ckJSSnI5VTRiR2VSRWt6dFBBVXZ3VXVycHpSdmdnNlk3Mm15alYyWU5JejExYmY4SXVvdGYyM3hsQm4tY2JKb2hwVHhGZ0dSQ25BcEM4bUJPN1pGUG1vZElnTHZMZEJtNnZwYklsbGJQN2xJUQ?oc=5",
-    "domain": "hindustantimes.com",
-    "outlet": "Hindustan Times",
+    "id": "e9bb90f05007",
+    "title": "Two new measles cases confirmed in Erie County",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeTJGMzNXZHhmUnpBTVBKdnVyeERyYUVvWTRzeUVzTS1FMFdkQm9qLW9KSGRLdG0wVHZ4R2NPNmZlZGNLdFdUOUlCVjdGX1ZFMjFXZE1EcE1pQkM1Zm5uVEgwS2pVNHJyZjNmQURtUkZHeE5XcURMWTBnM0laSG5nZjhaRkRPUzVjV3NwbkFGN1ZVLTBTLXZOQWFMMDLSAaIBQVVfeXFMTVdiRVM2Q19TSURuRDNtT0o0azBWamNPRVFYRGJfWENwTjlEUUNWT0pkZTU5aFpSR3FueXNsODJGU0E1dHlncV9iblU5Z2J0dE1mdHNqNUlteDBLV3pvcFg4U0pwVzdlX09SazhlZjhWb0dQZDUyYVBsb3BPUmo5ZnJobjUteGc0UVRObGszUXFsZnR5eVgwT2pBTjRWbmhVT3Zn?oc=5",
+    "domain": "wivb.com",
+    "outlet": "WIVB News 4",
     "tier": "local",
-    "published_at": "2026-12-13T10:19:11+00:00",
+    "published_at": "2026-12-12T22:31:34+00:00",
     "pathogens": [
-      "COVID-19",
-      "RSV",
-      "Influenza"
+      "Measles"
     ],
-    "location": "",
-    "score": 3.75,
-    "is_novel": false,
-    "related": 5,
+    "location": "Erie County",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 8,
     "score_reasons": [
-      "us"
+      "us",
+      "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 2.5
+    "base_score": 5.5
   },
   {
     "id": "d820489a09be",
@@ -478,51 +605,6 @@
     "base_score": 5.5
   },
   {
-    "id": "adef432cad53",
-    "title": "US cuts to HIV funds could lead to 200,000 AIDS deaths, more cervical cancer in Kenya, analysis finds",
-    "url": "https://www.cidrap.umn.edu/hivaids/us-cuts-hiv-funds-could-lead-200000-aids-deaths-more-cervical-cancer-kenya-analysis-finds",
-    "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
-    "tier": "trade",
-    "published_at": "2026-12-11T19:33:00+00:00",
-    "pathogens": [],
-    "location": "Kenya",
-    "score": 7.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "research_coverage",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
-    "id": "58bdc8b67205",
-    "title": "Haryana on Nipah alert after three deaths among residents returning from Telangana",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeWRXVmdBUFZsUlljNk9ibUsyY24tT0VaWWl2YUpoSl9xOVRNbWtsaUtnaEhkT3poMXlnSjlzN1c3VkptVEVZWWZ4dnVnSEo1Q1pRTV9yZjJLZkd1eGhsR1BBV3VqVE9FcmdWTEJZRkZGczJydnFUYVBEaWJlblhOX09DWXZqM3Nwci1ycGZ1VGpkUzB2a0ZlekpQcXVrejh1VVJWcWtibTVWZlR5TTZfcWRuZ19JcWdpUXVlQlNaQkhaZTNxOTBkQ2xWRdIB0AFBVV95cUxOSThmbWFNT3NLWm10TmhMNzliRVlIbnpJUWZzMmVHYUhXa2dtRHU2TU9tOHhWYzl1eWlBM213MFVlLWxSTHBac0sydTBWS09tSTJGdDZaZlBtdTExa3NTWVJXYXNzM0E4dDhUeFhuVlZTRzhTcThHTUJkSGQwLTBnQmJPaDVRVjRxcjhzVFhJMFJVcnkyZ2N0WXhiWFpIWWlRLUZLazVqaUV5eEVZblhyYXZVeGxGcG1HUm1tbS05LTQ4Z1RHZWhaRU1lNS1IdEt1?oc=5",
-    "domain": "telegraphindia.com",
-    "outlet": "Telegraph India",
-    "tier": "local",
-    "published_at": "2026-12-12T05:19:20+00:00",
-    "pathogens": [
-      "Nipah"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 4,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
-  },
-  {
     "id": "d3ce3e37d997",
     "title": "Outbreak reports lack transparency and ultra-processed foods definition proposed",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMmN1MDVPakhvRnY5bWU1bFpJMHQyVGxfWnJsYkFXTFpuYUZQMnEtRFMyU3VVQnNFVF9FZzN6TjRPY252dHhSTE1fZ1ljdkJqVFNNRGVCeHg4MW84ZTk5MkJQVHRwWk41YjJjd1N1RUgxNzBwQ3BzbFF1bEI5emlRZVJ4WXYxQzluLWRTSjZsUTRsenFrWmpVbHB0MnJiOW1iaEVySkdqR0xPekhCdm11LWRUR2lvYllYLVZKdDg1MDQ?oc=5",
@@ -563,24 +645,27 @@
     "base_score": 5.0
   },
   {
-    "id": "a94bbf51941f",
-    "title": "Experimental vaccine targets a key mechanism of breast cancer drug resistance",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmtmaVdYaHU2SFVWaHZLaWNEd0ZXajVNNGc5czBham1PX0RDREtZckxBNHFxSkJ0cU9XUzliRU5FeHI0LWxZUE1INmxuV1QwSGNCclh6djA4T0gyQmt3OHZaR21WR3hoUnVYZlBqYXN2aHJIeWpaYnBBbjlGOXh0NlAwZWF1X2p5T21INUkyX3FfMkpVYnVCNHlpdy00T1A5NkpqVUNaR0NpRW1lRHo1dkVvVkhsMndoR0U1azY0LUVmS2c?oc=5",
-    "domain": "news-medical.net",
-    "outlet": "News-Medical",
+    "id": "adef432cad53",
+    "title": "US cuts to HIV funds could lead to 200,000 AIDS deaths, more cervical cancer in Kenya, analysis finds",
+    "url": "https://www.cidrap.umn.edu/hivaids/us-cuts-hiv-funds-could-lead-200000-aids-deaths-more-cervical-cancer-kenya-analysis-finds",
+    "domain": "cidrap.umn.edu",
+    "outlet": "cidrap.umn.edu",
     "tier": "trade",
-    "published_at": "2026-12-12T02:43:00+00:00",
+    "published_at": "2026-12-11T19:33:00+00:00",
     "pathogens": [],
-    "location": "",
-    "score": 4.5,
+    "location": "Kenya",
+    "score": 7.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "policy_topic"
+      "mortality",
+      "policy",
+      "research_coverage",
+      "us"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
+    "topic": "",
+    "base_score": 7.5
   },
   {
     "id": "7c69f771dcda",
@@ -608,6 +693,26 @@
     "base_score": 5.5
   },
   {
+    "id": "99707448634f",
+    "title": "WV Senate Health Chair Will Push Bill Allowing Religious Exemptions For School Vaccine Requirements",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc0wtMzdLSy1GWHd0UkVXenJMbTUtREg1VVpNSUxhT29pdlJEZ0g2SHN1MUJMdE9YS25wbGdrRVdES2NJbVJjbEFwOEhHLUFHQkhjdUxpcHJUMmZEMXlkUnUyVEtsQWpsTWxLMUQ3UjJ0VUk5ZVRsekN1OVVzRzcwRWx6QnI?oc=5",
+    "domain": "cedarnews.net",
+    "outlet": "cedarnews.net",
+    "tier": "local",
+    "published_at": "2026-12-12T05:18:45+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 3.75,
+    "is_novel": false,
+    "related": 3,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
+  },
+  {
     "id": "cd944c70608c",
     "title": "Florida’s dengue outbreak is waning, but experts worry the disease could be taking root",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSG1SeHJZbWtpQWFsVWNmTXFNM1M5UndXWlpadGtPTEVHd1VUYlZwTl9ibTdVRHBhV0RWYzNIRV9jTWd1eUxMNVZvSW1lWWZQUTFjek1tSDJ1RC1BOVNkVmd6cEhxV1pBQndCaEh1RmlfYS1DRlltME1MQTk0QW1zODRKSkowVjdYWnRBZXN1bnl0ZUs2SW5hejNJZw?oc=5",
@@ -628,49 +733,6 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
-  },
-  {
-    "id": "8ac92157360e",
-    "title": "GeoVax Gets Approval for Phase 3 Trial of Mpox and Smallpox Vaccine",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNGJTMTh2SHVxWWhMU2Q2YnlueHlhbEtjYnpkX1dILVZvZTlreGd0ZFBMSGl6ZWNtMDA2dF9PaWRFNEZrSlJjZTR3ZUYzZU5NaUYyblVSRjY0aXI5QTBlVElyazhaZXE3ZEVoNGNxVlFfN1l0LXhzZ1VYdl9hN2dUWms1eHBPTGtMekxQNk9DUFJjQWFQSngxc01wYzkzak0tNzZNTy1WR1ZSVFE?oc=5",
-    "domain": "biospace.com",
-    "outlet": "BioSpace",
-    "tier": "trade",
-    "published_at": "2026-12-10T16:23:43+00:00",
-    "pathogens": [
-      "Mpox"
-    ],
-    "location": "",
-    "score": 7.75,
-    "is_novel": false,
-    "related": 3,
-    "score_reasons": [
-      "clinical_amr",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 7.0
-  },
-  {
-    "id": "99707448634f",
-    "title": "WV Senate Health Chair Will Push Bill Allowing Religious Exemptions For School Vaccine Requirements",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc0wtMzdLSy1GWHd0UkVXenJMbTUtREg1VVpNSUxhT29pdlJEZ0g2SHN1MUJMdE9YS25wbGdrRVdES2NJbVJjbEFwOEhHLUFHQkhjdUxpcHJUMmZEMXlkUnUyVEtsQWpsTWxLMUQ3UjJ0VUk5ZVRsekN1OVVzRzcwRWx6QnI?oc=5",
-    "domain": "cedarnews.net",
-    "outlet": "cedarnews.net",
-    "tier": "local",
-    "published_at": "2026-12-12T05:18:45+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.75,
-    "is_novel": false,
-    "related": 3,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
   },
   {
     "id": "9d95bb535374",
@@ -694,27 +756,26 @@
     "base_score": 6.0
   },
   {
-    "id": "d19a72d44f9c",
-    "title": "Virginia reports 241 measles cases as outbreak spans five counties",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfemRRUVF2YXVhdlpRLUxhaVhSYU0wdFlQVVVLMWhTV0tQMTFpMUViYnFvT3lpVU5md0xtZS03cGstWWpZRTBEcHYyeXhlNGlMck5QT1YzbDI4clJNUDZrVVRnYUpvUGs3YXdBaXEya0lOQQ?oc=5",
-    "domain": "casrai.org",
-    "outlet": "CASRAI",
+    "id": "fa698be1ecaf",
+    "title": "US bird flu vaccine to be trialled in SA sea lions",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY0lFV1NWMEtQTjd1ODRmOG13RllIR3YxREtFU21MZ1hxT3k2LWxHWDZkWXhyam95a0RWQ19mQWN0dWxqb2tvMGlWX2FNb0dYb1lReXBNR0RxZHpmS3o5c2lQc3dhSHpyYzAwTmhKT3Blcl8tUlNDbzh6cElmNkxTR3VmM21tMS1GMUx6WFpRcXhQdzVrSzA3RDRQZHlxNnhD?oc=5",
+    "domain": "net.au",
+    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
     "tier": "local",
-    "published_at": "2026-12-12T22:43:07+00:00",
+    "published_at": "2026-12-13T03:28:17+00:00",
     "pathogens": [
-      "Measles"
+      "H5N1"
     ],
-    "location": "Virginia",
-    "score": 7.0,
+    "location": "",
+    "score": 3.25,
     "is_novel": false,
-    "related": 25,
+    "related": 3,
     "score_reasons": [
-      "us",
-      "milestone"
+      "us"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 4.0
+    "topic": "policy",
+    "base_score": 2.5
   },
   {
     "id": "2f40f8e7997f",
@@ -763,48 +824,27 @@
     "base_score": 6.0
   },
   {
-    "id": "ced0d7b8c4aa",
-    "title": "Gavi pledges $50 million more for Ebola in Congo as it reverses vaccine funding cuts",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWmNGQnlDaHRDUlN1ck04Mm5MUGNsbndIdmlIeVZ1NGRWa25jODlDcnZUemx0algzT214YjZ1V0stcVg0U2hsOGpFcEl1MDVmX2pJNkJkZ3k5SUxCUzdVRGswVm45V1kwNWhIUDc1NzZ2eDZOSXRucW44MEhVVG5wajJKMk5sakVhU21rcnhaTmhxWmdQRmlmcW5WQmxWWmVoWGdiVGRUR2NFU3E0RndLTTI3ZDIzaktiRWU3S1d4Y1EtRVVzcFU5VlJUaXRrNDFGeXBrSE52aEc5dFdQc0E?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-12-11T15:33:36+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.0
-  },
-  {
-    "id": "fa698be1ecaf",
-    "title": "US bird flu vaccine to be trialled in SA sea lions",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY0lFV1NWMEtQTjd1ODRmOG13RllIR3YxREtFU21MZ1hxT3k2LWxHWDZkWXhyam95a0RWQ19mQWN0dWxqb2tvMGlWX2FNb0dYb1lReXBNR0RxZHpmS3o5c2lQc3dhSHpyYzAwTmhKT3Blcl8tUlNDbzh6cElmNkxTR3VmM21tMS1GMUx6WFpRcXhQdzVrSzA3RDRQZHlxNnhD?oc=5",
-    "domain": "net.au",
-    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "id": "5a7ad03aa86d",
+    "title": "US sees rise in ‘mystery virus’ complaints as flu, RSV and Covid cases increase | Hindustan Times",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYkpBMGFrZDJic19XaDEtODcyelZsbEhNbVF1aWpnSnVMSTg5RzBhY0x3aUNYelNMMV9lTlhTTWcwRlBBRjhueDY0VEpBcWZqOWVzLUNxaUwzOWlvbnR5MmdmbDVaU2xobE9EeE91alZkSW1DalRPTDc4Tm0zR1RJWlB6UDdJUDNNODlIMVBEcVNtOTJTMlQ2RXE1cG9BQ0VYczRUVmZSZ1JmLTNOejdoZGdIQzFua0hvSHh6d2VGYWYwb0VpcGw4RW9GWUUtY2pwRWpQdnN1MmpORVY1NngtN9IB5gFBVV95cUxNcEZzNElETjBFTmp6OXVpcG5fcGhuQXNaY1BKdFBiV0FER1lSM25rRDBYWFZjalFWX0ZtSjIwVzNDN1FLbzhMRV8yRmJDS3NJaEpnOHlHc0VyQ2hIWVA1REJkcmdIQ2NuTHBqWTlyR2tjamJjSEE0Q0I5ckJSSnI5VTRiR2VSRWt6dFBBVXZ3VXVycHpSdmdnNlk3Mm15alYyWU5JejExYmY4SXVvdGYyM3hsQm4tY2JKb2hwVHhGZ0dSQ25BcEM4bUJPN1pGUG1vZElnTHZMZEJtNnZwYklsbGJQN2xJUQ?oc=5",
+    "domain": "hindustantimes.com",
+    "outlet": "Hindustan Times",
     "tier": "local",
-    "published_at": "2026-12-13T03:28:17+00:00",
+    "published_at": "2026-12-13T10:19:11+00:00",
     "pathogens": [
-      "H5N1"
+      "COVID-19",
+      "RSV",
+      "Influenza"
     ],
     "location": "",
-    "score": 3.0,
+    "score": 3.75,
     "is_novel": false,
-    "related": 2,
+    "related": 5,
     "score_reasons": [
       "us"
     ],
     "ref": "",
-    "topic": "policy",
+    "topic": "",
     "base_score": 2.5
   },
   {
@@ -831,28 +871,6 @@
     "base_score": 5.5
   },
   {
-    "id": "05e2689fe01a",
-    "title": "NIH to study Ozempic as long Covid treatment",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2xweUg3UEpQN3hUdFJCaG52S3NpcnViNDU0MDNNOVhQM0tDel93bFpWbjFDZHV1SUdHZWdVelRFZ3hNQ0lycjczZDZCTmZwblh1YUE4c1VBWFd6bnVLb2xGWk9mX0hRMzNEelM2dXJwdl9ob05Ga2ZCSlFkM1YwbXNpa1QzbDNqU1Y5WG5aWGdzdlRTSHdXOWZtelc?oc=5",
-    "domain": "statnews.com",
-    "outlet": "STAT",
-    "tier": "trade",
-    "published_at": "2026-12-11T18:39:10+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 7.5,
-    "is_novel": false,
-    "related": 45,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
     "id": "078ff85ddf2a",
     "title": "New York denying ‘valid’ vaccine exemptions for students with disabilities, feds say",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnQ5Y3BmMVU4SFZWeWlwbHRWV2dzOXpLMjV3RkM3aGpEM012UjRseC11UXlUZ1RzQkhTN1ZfSktsVWVxU1pMdFUyd3pCVlp4aDJVaE9LYVpkekUwOHlBSnIzaTNwaE1GRTRPejhYeG14X0dmX1VlWnRmTGwtNXoxY0VxMWxMWlUtUmFidHZXWjBlXzdESGFuemdQYXhIMnFINkZSMmhaYXZQVmc4dXc?oc=5",
@@ -871,6 +889,29 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.0
+  },
+  {
+    "id": "ced0d7b8c4aa",
+    "title": "Gavi pledges $50 million more for Ebola in Congo as it reverses vaccine funding cuts",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWmNGQnlDaHRDUlN1ck04Mm5MUGNsbndIdmlIeVZ1NGRWa25jODlDcnZUemx0algzT214YjZ1V0stcVg0U2hsOGpFcEl1MDVmX2pJNkJkZ3k5SUxCUzdVRGswVm45V1kwNWhIUDc1NzZ2eDZOSXRucW44MEhVVG5wajJKMk5sakVhU21rcnhaTmhxWmdQRmlmcW5WQmxWWmVoWGdiVGRUR2NFU3E0RndLTTI3ZDIzaktiRWU3S1d4Y1EtRVVzcFU5VlJUaXRrNDFGeXBrSE52aEc5dFdQc0E?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-11T15:33:36+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Congo",
+    "score": 6.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.0
   },
   {
     "id": "623138b5d145",
@@ -935,6 +976,28 @@
     "base_score": 4.0
   },
   {
+    "id": "58bdc8b67205",
+    "title": "Haryana on Nipah alert after three deaths among residents returning from Telangana",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeWRXVmdBUFZsUlljNk9ibUsyY24tT0VaWWl2YUpoSl9xOVRNbWtsaUtnaEhkT3poMXlnSjlzN1c3VkptVEVZWWZ4dnVnSEo1Q1pRTV9yZjJLZkd1eGhsR1BBV3VqVE9FcmdWTEJZRkZGczJydnFUYVBEaWJlblhOX09DWXZqM3Nwci1ycGZ1VGpkUzB2a0ZlekpQcXVrejh1VVJWcWtibTVWZlR5TTZfcWRuZ19JcWdpUXVlQlNaQkhaZTNxOTBkQ2xWRdIB0AFBVV95cUxOSThmbWFNT3NLWm10TmhMNzliRVlIbnpJUWZzMmVHYUhXa2dtRHU2TU9tOHhWYzl1eWlBM213MFVlLWxSTHBac0sydTBWS09tSTJGdDZaZlBtdTExa3NTWVJXYXNzM0E4dDhUeFhuVlZTRzhTcThHTUJkSGQwLTBnQmJPaDVRVjRxcjhzVFhJMFJVcnkyZ2N0WXhiWFpIWWlRLUZLazVqaUV5eEVZblhyYXZVeGxGcG1HUm1tbS05LTQ4Z1RHZWhaRU1lNS1IdEt1?oc=5",
+    "domain": "telegraphindia.com",
+    "outlet": "Telegraph India",
+    "tier": "local",
+    "published_at": "2026-12-12T05:19:20+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 4,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
     "id": "cacc5cd73f28",
     "title": "Publisher's Platform: An FDA official says the agency is considering naming the companies behind outbreaks",
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc0kydXl6YjVTaUFSNzByVk9jVnkyaVdPd0p4UUFveUlEZ2pyZUFVVXBuRlYxbkxJd2d5eTBGMDE1YmhQT3pQYUZjdDhzb2xzLXkwbWdBSzRBV2pEdnhGcHJ4eDV1NldGblA3QmxzckJRR2k5V1JNcWE5R2kwV3JRNHd4LWg5RTBZTG03QmZQenRYRUtnOEpTRFZocksyd181aXREaDRJQ2RyLVQtalY5b0lYelNnc3BOWkZsNm1COFBqOW9LUThYbjJ2NWotWnlnOGRzN3MtLUNmcFdR?oc=5",
@@ -996,6 +1059,49 @@
     "base_score": 6.0
   },
   {
+    "id": "a94bbf51941f",
+    "title": "Experimental vaccine targets a key mechanism of breast cancer drug resistance",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmtmaVdYaHU2SFVWaHZLaWNEd0ZXajVNNGc5czBham1PX0RDREtZckxBNHFxSkJ0cU9XUzliRU5FeHI0LWxZUE1INmxuV1QwSGNCclh6djA4T0gyQmt3OHZaR21WR3hoUnVYZlBqYXN2aHJIeWpaYnBBbjlGOXh0NlAwZWF1X2p5T21INUkyX3FfMkpVYnVCNHlpdy00T1A5NkpqVUNaR0NpRW1lRHo1dkVvVkhsMndoR0U1azY0LUVmS2c?oc=5",
+    "domain": "news-medical.net",
+    "outlet": "News-Medical",
+    "tier": "trade",
+    "published_at": "2026-12-12T02:43:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
+    "id": "d19a72d44f9c",
+    "title": "Virginia reports 241 measles cases as outbreak spans five counties",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfemRRUVF2YXVhdlpRLUxhaVhSYU0wdFlQVVVLMWhTV0tQMTFpMUViYnFvT3lpVU5md0xtZS03cGstWWpZRTBEcHYyeXhlNGlMck5QT1YzbDI4clJNUDZrVVRnYUpvUGs3YXdBaXEya0lOQQ?oc=5",
+    "domain": "casrai.org",
+    "outlet": "CASRAI",
+    "tier": "local",
+    "published_at": "2026-12-12T22:43:07+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Virginia",
+    "score": 7.0,
+    "is_novel": false,
+    "related": 25,
+    "score_reasons": [
+      "us",
+      "milestone"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
     "id": "363a5b42ea85",
     "title": "Norovirus Cases Nearly Double in Three Weeks in South Korea",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSEhLTno1cnl0RThGNmpyZDVUTVJRZ1RfNG53b3AxMmd0enBjanNiWWlQTWp6blhRSFRETTYwWHhlRUtMQnpJNF9Kd2NVSjB3cXZHMERwY1plYlBra2V3QzdPd2lfUlpEdHNsM01yQ0ctQnZjZ2pYZTM1eXpQM0FxaDQ2TVJ4ZW8wVU1BQnNsdkc3WkdOZ0VOeTlZeGJoSzNJVFJJYw?oc=5",
@@ -1038,28 +1144,6 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
-  },
-  {
-    "id": "d06cf9e2e875",
-    "title": "Telangana reports no new Nipah cases or deaths as all 67 samples test negative",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNW0yTnpkcFloc2lXaW9mQ1FKdWlCTGFLaTdOcEp1a1VUOXNCZnlxME5PbHF0R25tem00cnlUeV9CWXd6bE1NYUMzajdJMGJ1NUMzdXFONnlmMDZsc3VJNnNpUXJ2Tm4yLS1sRWR2Zjd5VWI1VXd6UnJUSU1xV0dpOHRPYllnYmEzZFUybGZGWm5GNHJBdlZLWHNrVWZGRjczbDluQklYNjZDQ3Q0S1liS0V3?oc=5",
-    "domain": "openthemagazine.com",
-    "outlet": "Open Magazine",
-    "tier": "local",
-    "published_at": "2026-12-11T03:14:41+00:00",
-    "pathogens": [
-      "Nipah"
-    ],
-    "location": "",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 10,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
   },
   {
     "id": "016b0668457c",
@@ -1172,16 +1256,18 @@
     "base_score": 3.5
   },
   {
-    "id": "362e8a8acfb3",
-    "title": "NIH fellowship supports research into how respiratory viruses disrupt cell connections",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOalFpS2R1eFp1T1VrT1VpN0VJR0pDVjJoaFlPUUNqaTZZa3dfaWNkd1prVGFRUkY0U3JETDh1S3pqVWtaYUE4ci1UZUZIek14dVhMWVlSZUpEaDdkVHNxNGFlNmhkUHhRSzlETk5wTmV5N1JYdHBnUE9YOTRneDJvTDJSNHJKQzZ4OF9VNGhFcHItenpocjRtOXJyUTVhVHRzWURYa3IyRXZnLXg0YmF0UGkxWEZMZ1p4T0JYRDA2SF8zUnMtRlVNVnkyQXBLVEU?oc=5",
-    "domain": "news-medical.net",
-    "outlet": "News-Medical",
-    "tier": "trade",
-    "published_at": "2026-12-11T02:59:00+00:00",
-    "pathogens": [],
+    "id": "4d932373ea0b",
+    "title": "Meningitis vaccine 'could save your life'",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xU1dIbUQyM1NDaEpmMXhDbGlCR0g1WVlmLTdwX0x1TEFzdmhjSVFacGZ1dmU1Wm5vYWVwN1Z6OUluTG1taDJXVlRIdmFxUXdia016YVk1bkpVaTg?oc=5",
+    "domain": "bbc.co.uk",
+    "outlet": "BBC",
+    "tier": "national",
+    "published_at": "2026-12-09T17:17:43+00:00",
+    "pathogens": [
+      "Meningitis"
+    ],
     "location": "",
-    "score": 4.5,
+    "score": 3.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
@@ -1189,7 +1275,7 @@
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 4.5
+    "base_score": 3.5
   },
   {
     "id": "be3d373cf49e",
@@ -1215,29 +1301,6 @@
     "base_score": 2.5
   },
   {
-    "id": "f85cbcbe01fc",
-    "title": "COVID-19 cases spike in US: Florida, Virginia and 20 other states report very high viral activity — Check",
-    "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPZ3FjdC0zSmJEaWhHeTdfUmtZY0lyZ2xpSEtpY3FZcWM2cDN4XzAyaDU3RE1ha1otVEd5NVl2SXNNTG9acF9fcGVTSnVjdjlKMXFEbTM2S1ZPMlAtSTQzOVE2NlVOU1IxUzVqMUJfc0VodkgzTnRELWNhNFdKa1o2R1NTRDZZLURTYUpQYWZfa2cyZ3NLaWZNTDY4b2J2b3NmNmJTOGNxd0dwUFQyNHM0clVLSnFWR29lZ2VWYUp2Q2hBcldfcHhFV2hfV25RanFWQTRRbVA1VHd5WVhJVGJoaGQ5aVUtNjRFU19iY09MX1dmUW9xUHN3N2lZWmhDQlA0SWFCZGxTUUtKUnFXN3VuWVFhWEtDVkQxY1FvZlgtV3puZmREMnlLZmtmaGJqSV9IQ3RPMW1uZXRFREVNOU4w0gHEAkFVX3lxTE9XaF8wVGxRY1VteXVDeEN3SEZGSUstM2lmMzJPZHZ1MGhvQ1Y2ZXRoTG9zMmZjWWNfdFBDVlVTQXNncjhWVWRrN01vUUJ6eGFOWHphREdtWjZtZE5oaVdrbHEzSjlUT2xERm5wRld5SGxlN0dsUjFMeFduM0VzOEtIR0oxVDg0bGpEZHlKdjkyYlYzQ2c4Y2o0NHpUVDNSUldacllSQW5mMUdHQldnRm11MWVqTi1uNjF1ZXV0ejZNa253UExHdWxTRnR5UWJfeFBNOE93QjVlSExJMlZFYmY3OXhBS2w2S1BXWkhIbjU1SHFhQWd6OGlXQjA5TGs2dzE2bTBCdi1JeGhlMXAzR2VsSnJ6dHRxdkprT0FEWWNITlpWNjFuV05hSWlad3JoMVQ2N2FHSDVfVERnR0E4TXllWUhTeA?oc=5",
-    "domain": "economictimes.com",
-    "outlet": "The Economic Times",
-    "tier": "local",
-    "published_at": "2026-12-12T15:55:27+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Virginia",
-    "score": 4.75,
-    "is_novel": false,
-    "related": 3,
-    "score_reasons": [
-      "us",
-      "milestone"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
     "id": "5758f027c486",
     "title": "Biscuits sold at Waffle House, Wendy's and more recalled due to possible listeria contamination",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSjFUbW9MWE9NOF8tVHhmeDZISHRQTnczdnUzMVF3OENNaG1hQmowV1h0S18yd0U2Um1iNTRKMkpsbllFVXZEdVRRdVJwQjlDc3BoZ1o1eTlfdGwzU3hKUmJER2pzWmRQVV9lYlRsWk5GSXR6eVNRaG1JV3g4N3dGcjJkLUQ0NW80YVNsbkVjWFZsekpPSF9xRE4yRFFteU82cUV6ZWR3?oc=5",
@@ -1249,78 +1312,12 @@
       "Listeria"
     ],
     "location": "",
-    "score": 3.0,
+    "score": 3.25,
     "is_novel": false,
-    "related": 4,
+    "related": 5,
     "score_reasons": [],
     "ref": "",
     "topic": "",
     "base_score": 2.0
-  },
-  {
-    "id": "ea3a40fc8024",
-    "title": "Vaccine Integrity Project reimagines ACIP and the US vaccine recommendation process",
-    "url": "https://www.cidrap.umn.edu/vaccine-integrity-project/vaccine-integrity-project-reimagines-acip-and-us-vaccine-recommendation",
-    "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
-    "tier": "trade",
-    "published_at": "2026-12-10T16:42:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 8.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 8.0
-  },
-  {
-    "id": "2bd3dfafb46b",
-    "title": "Get vaccinated against meningitis, urges grieving dad",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FZGtpSU5ONlpIUzROOEthdnhoYUZhZzZUZTFoZ1BxcmExNUtRZkZFSzFUVGc4OVNZMUIzU1FqS0tLNjNvQVdwSzctOFVfTGVIS0drQzJfcTM3X28?oc=5",
-    "domain": "bbc.com",
-    "outlet": "BBC",
-    "tier": "national",
-    "published_at": "2026-12-11T06:08:57+00:00",
-    "pathogens": [
-      "Meningitis"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
-    "id": "1938f13814ba",
-    "title": "New World screwworm case confirmed in Wilson County",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV3lVam9yWmdDVHNsamgyR3NhUXRnMnBGMnMtQk5WaXJ1am13cnZMbjhiVFlvNFN4QWJHLUdCWG5idEFYeFlQdDFneXZ2RmZNcmRaX29SdFNDWnRTUmpjanR0VmJPTUVNNHZzSGIyTG9KVlFhUlpwYUpmT2VHRDNRdm1xd01lMDBWMUtkVENLSkdlZkJYdy1mNWxB?oc=5",
-    "domain": "wilsoncountynews.com",
-    "outlet": "Wilson County News",
-    "tier": "local",
-    "published_at": "2026-12-11T22:37:38+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "Wilson County",
-    "score": 2.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 2.5
   }
 ]

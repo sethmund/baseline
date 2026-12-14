@@ -28,7 +28,7 @@
     ],
     "location": "Ohio",
     "score": 10.0,
-    "related": 12,
+    "related": 24,
     "topic": ""
   },
   {
@@ -43,8 +43,8 @@
       "COVID-19"
     ],
     "location": "Malaysia",
-    "score": 6.5,
-    "related": 2,
+    "score": 6.75,
+    "related": 3,
     "topic": ""
   },
   {
@@ -64,6 +64,23 @@
     "topic": ""
   },
   {
+    "id": "0d36d9351461",
+    "title": "Arizona flu and COVID cases spike before holidays",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhZ2RYN2xqTEZTdkwzdDdFTVd1SUc4em9fbTBuelV2ajBSbnppeDFfeG9CWFBObmFZZUg3ZkoxWlIyd2FjZzItVUxudDlFYlFUX0daWlU4eVFlaEhTS1pfQXhmWFRkQdIBa0FVX3lxTE83ZXFOZEthYnhta29Qa1RiWkFsUHNNUy12NVVidVIwb3hDZ1hwN1JQWGw4N0paQVhmdTJtTGFWMjFsUmtheVBWRS1jaldoUHI4dlA0UDN6UVlTOXExcjhjTTU0UUlVZHA0R3o0?oc=5",
+    "domain": "fox10phoenix.com",
+    "outlet": "FOX 10 Phoenix",
+    "tier": "local",
+    "published_at": "2026-12-13T04:09:25+00:00",
+    "pathogens": [
+      "COVID-19",
+      "Influenza"
+    ],
+    "location": "Arizona",
+    "score": 5.5,
+    "related": 0,
+    "topic": ""
+  },
+  {
     "id": "c12a69195065",
     "title": "Bangladesh records three more dengue deaths, yearly toll reaches 550",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GTnZWZXhFMlZwNUdTNFUyM0NGRE9KcnU2MHBxZnpqT2dmeVBUSndjWFBhNVV4RzI0cDFzdzlReHVNeHd6NWU2bm1GcHJTaEk?oc=5",
@@ -78,6 +95,80 @@
     "score": 4.5,
     "related": 4,
     "topic": ""
+  },
+  {
+    "id": "56beda632f23",
+    "title": "Investigational vaccine boosts CAR T-cell expansion in aggressive lymphoma patients",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMnB3UFZkVnJGdEluYnN3M3VBTG9RT1Iwck44enBHQldoNlg3TEpkdDZ0aTJZZHFSNnZob1NkWDNQT1hMVTRHY0pFWEFqX0hDUUF5TjFKaEloQU9VdE9NRVNoeEpQZGc5Tmp6ZzdrUTVKQmdVajNvbHVpdVFKRjBrZTJKN1dzcXl2VXR5c0RaN3hGNkZ3NVdMWGZHVnlWSFhxV09Vc2dTZ09seEc5aV95bU1RbW9xNENCbVZ4bzlpUTRSdWc5VUd6N3BkWQ?oc=5",
+    "domain": "news-medical.net",
+    "outlet": "News-Medical",
+    "tier": "trade",
+    "published_at": "2026-12-14T03:22:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
+    "related": 0,
+    "topic": "policy"
+  },
+  {
+    "id": "bee21167e65d",
+    "title": "Evaxion provides update on EVX-04, an off-the-shelf therapeutic vaccine for acute myeloid leukemia",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb193THl1dW9RdnFRLXk2NlcxbWZuaGVvNjVDaldYZ2loVDRsb1hBNXNsYUNFeE5sbFJfZDBORjloNzVkckc5S3VwXzNQTjNITENxNjkyY1h6ZjhZakJrSEtJS1NxaC02S3dnNFAxUHh4N2pURzUwTmJlRm1qQUl5WUFLemVicV9RUjVrVkdsOTh3LUd3QU5uX2s0czhvSGx1Q1J0Wl9RcW5JUjBDZVJrZW41bGE3V3NCenIxeU9YTkxyT09NYXNuRVlSSVp1Nk5MMjgw?oc=5",
+    "domain": "biospace.com",
+    "outlet": "BioSpace",
+    "tier": "trade",
+    "published_at": "2026-12-14T01:56:18+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
+    "related": 0,
+    "topic": "policy"
+  },
+  {
+    "id": "4554043b5cf2",
+    "title": "CIA, State Department Treated American Protesters Who Opposed Vaccine Mandates Like National Security Threat",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQkI3V3RTNDB6cmx2QzdIcVZFR19Da1ZhS3pwX3l5ZDQzTkFNd1NCR1otVS1QWjVfd2JtdF9abmM0V3IzakxZMnNLT3RlRXZEb2d3eGJEeGE1U2RTcFE0eFZFdjd2TzV2TDE3VDIwdUI5ZUFkdklmSzBMS19weTlSSTZITjhlcW9z?oc=5",
+    "domain": "aol.com",
+    "outlet": "AOL.com",
+    "tier": "local",
+    "published_at": "2026-12-13T18:16:16+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
+    "related": 0,
+    "topic": "policy"
+  },
+  {
+    "id": "1f0a082c0824",
+    "title": "Bavarian Nordic Reports Positive Topline Results from Pivotal Study Supporting a Next-Generation Manufacturing Process for Mpox/Smallpox Vaccine",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPX2k3UGR1c1RXM1BOYkdZaUFrVGVmZ1BNd0hSaG5BN0ZYa3AtMmY5M1VTbWR2YnVsLV9xdDF5em9CVDJMSlpFZG9EWmNrbGdLWjh4bjdsOXdoN3BpVXlob3RDaHJsVktQOFdaazVac1gwajVZdjJlakxqQlUxRTV4MEpHaFZMcEpaNlZpTWJhWFd4V2JJUTBxd0RpVi1kMC1HOGlRVFA4cnB1bmtqZTBJd00xcVRDZUhQNTFDMXZvVkZqSWIzX1h5cjAyTjNfV2ZoTjVfVXpVRVI1TGhiUEFqYUc3SFFwWUZMUHVyb0swUHN4SzctU0U4a1Z5UzZud2JOZkF6OFZZS084dEZaUUhZa0lR?oc=5",
+    "domain": "biospace.com",
+    "outlet": "BioSpace",
+    "tier": "trade",
+    "published_at": "2026-12-14T00:57:55+00:00",
+    "pathogens": [
+      "Mpox"
+    ],
+    "location": "",
+    "score": 4.5,
+    "related": 0,
+    "topic": "policy"
+  },
+  {
+    "id": "0ffb39babaeb",
+    "title": "Experts urge LGUs to boost pneumococcal vaccination",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOWxqcXNaSUFha1d1RmpadEVHUHQwN0U0VW1EWTh6NDd1X0dEZnNUOFdla2QyM3ZqUGpqb2pQRVdpekxaeExkUzh2OU5WWlFmV0ppWjhCRC1td0ljTkxBamsyWUZESHU5NkNKV2Fzc2wxR19mMlZZbWdIWkptSG9DdnU4dHp4SzlqYlp2RkR1YXV2T09NSEE3VdIBngFBVV95cUxPbWtYMldqN29YNzlybFhldk9icHpzNkhVb3hKbWgzSHFRYXB0VGhIMFVhUkNpMjRuWXN2MFdQYnkwTWQ3aXJJRU9sOWsxSFhxYVUyQXRQczVieWIyQTNZZ2FrbVIxdk5LNy15V2Rld0pITERVbDlzTEhpbHdjVTBWdU8tWE4yUnVSb1ZrWnZsR3R5T1lpM0gwanVwZGwzZw?oc=5",
+    "domain": "inquirer.net",
+    "outlet": "Cebu Daily News",
+    "tier": "local",
+    "published_at": "2026-12-13T02:03:00+00:00",
+    "pathogens": [
+      "Pneumococcal"
+    ],
+    "location": "",
+    "score": 4.0,
+    "related": 0,
+    "topic": "policy"
   },
   {
     "id": "e664273cfe5a",
@@ -178,6 +269,38 @@
     "topic": "policy"
   },
   {
+    "id": "43a87ce8980c",
+    "title": "Telangana reports 7 Nipah cases, 5 deaths as of Dec 12",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZEM3dXlRQjZ5Y3dHOFU0dnJQdU1Pc05TSFNSYUFQVWJSb1k4OHY4YktXVEUxSVd2X05OYzRzS0hZR3N0b0FUT3J2azN3cFVlSVdlSy01LVZUZHFUVFBsR244Yk56Q3NIVnRSeWhMOUkzRGd0WEFOWVRRQkRDb1Y5ajdrcUNlQktiYXpzUGpweEJTSXQ2VlRYd05hbFcwdw?oc=5",
+    "domain": "inshorts.com",
+    "outlet": "Inshorts",
+    "tier": "local",
+    "published_at": "2026-12-13T12:02:31+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "",
+    "score": 3.5,
+    "related": 0,
+    "topic": ""
+  },
+  {
+    "id": "fa698be1ecaf",
+    "title": "US bird flu vaccine to be trialled in SA sea lions",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY0lFV1NWMEtQTjd1ODRmOG13RllIR3YxREtFU21MZ1hxT3k2LWxHWDZkWXhyam95a0RWQ19mQWN0dWxqb2tvMGlWX2FNb0dYb1lReXBNR0RxZHpmS3o5c2lQc3dhSHpyYzAwTmhKT3Blcl8tUlNDbzh6cElmNkxTR3VmM21tMS1GMUx6WFpRcXhQdzVrSzA3RDRQZHlxNnhD?oc=5",
+    "domain": "net.au",
+    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "tier": "local",
+    "published_at": "2026-12-13T03:28:17+00:00",
+    "pathogens": [
+      "H5N1"
+    ],
+    "location": "",
+    "score": 3.25,
+    "related": 3,
+    "topic": "policy"
+  },
+  {
     "id": "ee978a5e0e0d",
     "title": "Measles Cases Confirmed In Neighboring Counties As Missouri Cases Rise",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHVqQ0J1ODVPcTFpZFBJaEFxX2dSOHlLdFNGWjBrUmpHNjVodm5LcmhFWE4yNVgwZHBsc2NVczFMZlRlamZRaEtyQTlPeXBuM0hBU0xsUVVLWnFXdnJGbTBjZUZ5S040UjVMcFlpMmQ3ZmJKUE1RZlp0NFRjYmlMcHdscHRyMmsxQk8tMm5jb2RqVFVkQ01kcGpDamQ4a1dfeDdhMmJ5LUdvNDE1M3NnRnVJNnY?oc=5",
@@ -240,22 +363,6 @@
     "topic": "policy"
   },
   {
-    "id": "fa698be1ecaf",
-    "title": "US bird flu vaccine to be trialled in SA sea lions",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY0lFV1NWMEtQTjd1ODRmOG13RllIR3YxREtFU21MZ1hxT3k2LWxHWDZkWXhyam95a0RWQ19mQWN0dWxqb2tvMGlWX2FNb0dYb1lReXBNR0RxZHpmS3o5c2lQc3dhSHpyYzAwTmhKT3Blcl8tUlNDbzh6cElmNkxTR3VmM21tMS1GMUx6WFpRcXhQdzVrSzA3RDRQZHlxNnhD?oc=5",
-    "domain": "net.au",
-    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "tier": "local",
-    "published_at": "2026-12-13T03:28:17+00:00",
-    "pathogens": [
-      "H5N1"
-    ],
-    "location": "",
-    "score": 3.0,
-    "related": 2,
-    "topic": "policy"
-  },
-  {
     "id": "d3ce3e37d997",
     "title": "Outbreak reports lack transparency and ultra-processed foods definition proposed",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMmN1MDVPakhvRnY5bWU1bFpJMHQyVGxfWnJsYkFXTFpuYUZQMnEtRFMyU3VVQnNFVF9FZzN6TjRPY252dHhSTE1fZ1ljdkJqVFNNRGVCeHg4MW84ZTk5MkJQVHRwWk41YjJjd1N1RUgxNzBwQ3BzbFF1bEI5emlRZVJ4WXYxQzluLWRTSjZsUTRsenFrWmpVbHB0MnJiOW1iaEVySkdqR0xPekhCdm11LWRUR2lvYllYLVZKdDg1MDQ?oc=5",
@@ -284,93 +391,5 @@
     "score": 2.5,
     "related": 0,
     "topic": ""
-  },
-  {
-    "id": "fd4d0b9c6d32",
-    "title": "Vermont Urges Early Measles Vaccination for Infants Amid Outbreak",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qbVNQM2FoU1dVYzQtLWRUMlpERVpKY3dkcHV6bTliLVl0bTZXTk81b3hweFFuS1JXWThwVG5nSkZkMGZyd3BPekFiR1ZHQ1Y4Q1FVQU8yQnRjRnkzNElmZUxkelJLbnJJSlBFRnczdWExUQ?oc=5",
-    "domain": "cwibc.co.id",
-    "outlet": "cwibc.co.id",
-    "tier": "local",
-    "published_at": "2026-12-13T08:17:26+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Vermont",
-    "score": 2.5,
-    "related": 0,
-    "topic": "policy"
-  },
-  {
-    "id": "7cba611e506e",
-    "title": "Pennsylvania Schools Report Immunization Rates Below 90 Percent at Two Elementary Schools",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMmE4Zkx4azd1MVoxRmhCbWFYRlFteWhydnNIcklaZWl2SFpOYUE4VUFpcDNuZ0JkTXA3M2FPbV93LW4tYV9nTkdPeXYydFp6a1RYVlptYmM4R2I5Zk11aFNla3NTLW8yOWlhMnJZblhUVFR4SVlxUVlaU001UFl4SGpNajM5NFJYNTdGNnpNMVNBdmxWZVE?oc=5",
-    "domain": "wisevoter.com",
-    "outlet": "Wisevoter",
-    "tier": "local",
-    "published_at": "2026-12-13T09:30:00+00:00",
-    "pathogens": [],
-    "location": "Pennsylvania",
-    "score": 2.5,
-    "related": 0,
-    "topic": "policy"
-  },
-  {
-    "id": "d820489a09be",
-    "title": "Nurse and Pediatrician Urge Trust-Building as New Hampshire Vaccine Gaps Widen",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSEQ2ZzQwc3VJcTNOWWV1NFVyZzVGYTBhYXBmTTBEM2hKV256UXE1ampldWRhVllobV85WmExbDU0QURkZ0NSeDNmVTZmZUx2UlBKR0t2cmRxazlEZzVpb1FKaUhPMTROQ0JuNEdod3FIVTJ4SXZ5UmQyaUpoTnZFdDVuMEZzUWtfWk1sWGs5RXI2NTJrU1NqYWM1UkllWWRrdGV0R1VR?oc=5",
-    "domain": "wisevoter.com",
-    "outlet": "Wisevoter",
-    "tier": "local",
-    "published_at": "2026-12-13T13:21:00+00:00",
-    "pathogens": [],
-    "location": "New Hampshire",
-    "score": 2.5,
-    "related": 0,
-    "topic": "policy"
-  },
-  {
-    "id": "bc3b45418b4c",
-    "title": "EXCLUSIVE: Gavi Investigators Question US$615,188 In DR Congo Health Ministry Vaccine Contracts As One Airline Took Nearly 70 Per Cent Of The Programme's Procurement Money",
-    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPX0pKWFhrM1ZUYmQxTFpZRzd2aEZpVlVKRXpaMFJSTUhmcm8xU241UUxDbFAwWktJUV9FM1BBQ0hlUTZ1LU5ncHN1VGhHTElmbHpzZjdVWjBoWS1zUWRJSTJVSkpQZ1hfdVQ3TnAwUmVrTFNmN3cyOHRsOVhJSk1tMjhpRzFkN0xRQ00yNUNYa0pNQkJsMGlLckZLZnR1V3o3U0FrVm5pQzQ0a1EzU1ZyNW95d1FSTG1fTUFyUzFrYmY5dlpfS0pCaHpjZmpUcGlFWkZNNklxWnROQU1OTEt3M0ZobFhzekc1MFJhbk5GdXFYejVUbnlyWlphVzBZd19HeWtncURhUGJabDVHYWhGY3c3NmNiTzZ0dy0xTTB6V2p5UGJ4cVgtMk1zb0E?oc=5",
-    "domain": "secretsreporter.com",
-    "outlet": "Secret Reporters",
-    "tier": "local",
-    "published_at": "2026-12-13T17:23:35+00:00",
-    "pathogens": [],
-    "location": "Congo",
-    "score": 2.5,
-    "related": 0,
-    "topic": "policy"
-  },
-  {
-    "id": "985912611c46",
-    "title": "Early measles shot recommended for infants traveling in US",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWjlGd29NSDFjb29uWkltWjBaRDFJM3hYU2RvR05kM0ppd3ozakUyZUhrenprMXRScTdMSnVobWJQVU5vZUVZckVxeXB6YTVISElnUlJqTzFOZW9xTFR2M3BKRHN1TkFNM2JuY3NQR3lIek5ZaUlDeTB0cENpcnNONC1tOEhIajJwTXpVNVFqdFpUU0pqcTJQTm1nZTY5SzR2ZjlBLdIBpAFBVV95cUxQWjlGd29NSDFjb29uWkltWjBaRDFJM3hYU2RvR05kM0ppd3ozakUyZUhrenprMXRScTdMSnVobWJQVU5vZUVZckVxeXB6YTVISElnUlJqTzFOZW9xTFR2M3BKRHN1TkFNM2JuY3NQR3lIek5ZaUlDeTB0cENpcnNONC1tOEhIajJwTXpVNVFqdFpUU0pqcTJQTm1nZTY5SzR2ZjlBLQ?oc=5",
-    "domain": "kxan.com",
-    "outlet": "KXAN Austin",
-    "tier": "local",
-    "published_at": "2026-12-13T10:42:53+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 2.5,
-    "related": 0,
-    "topic": "policy"
-  },
-  {
-    "id": "bb3b6816a7f8",
-    "title": "Florida's proposed rollback of four vaccine requirements falls to Gov.-elect Byron Donalds",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTjBwUVkyRzVIMjNHVWhWZmM2NkhiaXZZV2lfdmFNck9UZTJjSXdXTjdidU9DSlotZGtaWXYzWXVlYmVZSy1sVGJXWFVfdDI0SWVOWHdrbVN3bF83RzJ3bnFhd3NDV2ZfVWp5LXJXNmd5ZkYyRkZLam40UEh5enpGR3BGdm9PVlIteUhRNUFwRUdENkVPYzFYXzVNdXFiZE1BV2E1bXJQY3lPRU5YQkNFV1VpaWo1cWpqazZWTDRpTmRMdW0xRXVibQ?oc=5",
-    "domain": "theapopkavoice.com",
-    "outlet": "The Apopka Voice",
-    "tier": "local",
-    "published_at": "2026-12-13T20:50:32+00:00",
-    "pathogens": [],
-    "location": "Florida",
-    "score": 2.5,
-    "related": 0,
-    "topic": "policy"
   }
 ]
