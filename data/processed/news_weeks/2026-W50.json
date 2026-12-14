@@ -11,8 +11,8 @@
       "Influenza"
     ],
     "location": "California",
-    "score": 10.75,
-    "related": 1,
+    "score": 11.0,
+    "related": 2,
     "topic": ""
   },
   {
@@ -44,7 +44,7 @@
     ],
     "location": "Ohio",
     "score": 10.0,
-    "related": 31,
+    "related": 60,
     "topic": ""
   },
   {
@@ -75,8 +75,24 @@
       "Measles"
     ],
     "location": "",
-    "score": 6.5,
-    "related": 4,
+    "score": 6.75,
+    "related": 5,
+    "topic": ""
+  },
+  {
+    "id": "c12a69195065",
+    "title": "Bangladesh records three more dengue deaths, yearly toll reaches 550",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GTnZWZXhFMlZwNUdTNFUyM0NGRE9KcnU2MHBxZnpqT2dmeVBUSndjWFBhNVV4RzI0cDFzdzlReHVNeHd6NWU2bm1GcHJTaEk?oc=5",
+    "domain": "bdnews24.com",
+    "outlet": "bdnews24.com",
+    "tier": "local",
+    "published_at": "2026-12-13T11:59:00+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "Bangladesh",
+    "score": 6.25,
+    "related": 11,
     "topic": ""
   },
   {
@@ -93,6 +109,22 @@
     "location": "Asia",
     "score": 6.0,
     "related": 0,
+    "topic": ""
+  },
+  {
+    "id": "43a87ce8980c",
+    "title": "Telangana reports 7 Nipah cases, 5 deaths as of Dec 12",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZEM3dXlRQjZ5Y3dHOFU0dnJQdU1Pc05TSFNSYUFQVWJSb1k4OHY4YktXVEUxSVd2X05OYzRzS0hZR3N0b0FUT3J2azN3cFVlSVdlSy01LVZUZHFUVFBsR244Yk56Q3NIVnRSeWhMOUkzRGd0WEFOWVRRQkRDb1Y5ajdrcUNlQktiYXpzUGpweEJTSXQ2VlRYd05hbFcwdw?oc=5",
+    "domain": "inshorts.com",
+    "outlet": "Inshorts",
+    "tier": "local",
+    "published_at": "2026-12-13T12:02:31+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "India",
+    "score": 6.0,
+    "related": 10,
     "topic": ""
   },
   {
@@ -113,20 +145,18 @@
     "topic": ""
   },
   {
-    "id": "c12a69195065",
-    "title": "Bangladesh records three more dengue deaths, yearly toll reaches 550",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GTnZWZXhFMlZwNUdTNFUyM0NGRE9KcnU2MHBxZnpqT2dmeVBUSndjWFBhNVV4RzI0cDFzdzlReHVNeHd6NWU2bm1GcHJTaEk?oc=5",
-    "domain": "bdnews24.com",
-    "outlet": "bdnews24.com",
-    "tier": "local",
-    "published_at": "2026-12-13T11:59:00+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "Bangladesh",
-    "score": 5.0,
-    "related": 6,
-    "topic": ""
+    "id": "56beda632f23",
+    "title": "Investigational vaccine boosts CAR T-cell expansion in aggressive lymphoma patients",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMnB3UFZkVnJGdEluYnN3M3VBTG9RT1Iwck44enBHQldoNlg3TEpkdDZ0aTJZZHFSNnZob1NkWDNQT1hMVTRHY0pFWEFqX0hDUUF5TjFKaEloQU9VdE9NRVNoeEpQZGc5Tmp6ZzdrUTVKQmdVajNvbHVpdVFKRjBrZTJKN1dzcXl2VXR5c0RaN3hGNkZ3NVdMWGZHVnlWSFhxV09Vc2dTZ09seEc5aV95bU1RbW9xNENCbVZ4bzlpUTRSdWc5VUd6N3BkWQ?oc=5",
+    "domain": "news-medical.net",
+    "outlet": "News-Medical",
+    "tier": "trade",
+    "published_at": "2026-12-14T03:22:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 5.5,
+    "related": 4,
+    "topic": "policy"
   },
   {
     "id": "f70949bfd851",
@@ -143,20 +173,6 @@
     "score": 5.0,
     "related": 0,
     "topic": ""
-  },
-  {
-    "id": "56beda632f23",
-    "title": "Investigational vaccine boosts CAR T-cell expansion in aggressive lymphoma patients",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMnB3UFZkVnJGdEluYnN3M3VBTG9RT1Iwck44enBHQldoNlg3TEpkdDZ0aTJZZHFSNnZob1NkWDNQT1hMVTRHY0pFWEFqX0hDUUF5TjFKaEloQU9VdE9NRVNoeEpQZGc5Tmp6ZzdrUTVKQmdVajNvbHVpdVFKRjBrZTJKN1dzcXl2VXR5c0RaN3hGNkZ3NVdMWGZHVnlWSFhxV09Vc2dTZ09seEc5aV95bU1RbW9xNENCbVZ4bzlpUTRSdWc5VUd6N3BkWQ?oc=5",
-    "domain": "news-medical.net",
-    "outlet": "News-Medical",
-    "tier": "trade",
-    "published_at": "2026-12-14T03:22:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.75,
-    "related": 1,
-    "topic": "policy"
   },
   {
     "id": "bee21167e65d",
@@ -213,10 +229,58 @@
     "pathogens": [
       "Pneumococcal"
     ],
+    "location": "Philippines",
+    "score": 4.0,
+    "related": 0,
+    "topic": "policy"
+  },
+  {
+    "id": "bc57799d7051",
+    "title": "Scancell Announces First Patient Dosed for Global Phase 3 Trial of Lead Cancer Vaccine Inzitagene Plasmivec in Advanced Melanoma",
+    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNZlZ1QldLN1poTHd2S1FiSDBHUU13R2FaR05LOVZGc21zNE1ZSU00alVvMlF1UFM1U3kxcHl4cWwyWkdYZHlOaW5QLVM4WFdwN2tyVXdtM2pwZndkQTJSQVl3LXozd2VzNlZ6SDZNemhaMXJMSy1vYjBTS0xhbnZ5R0hOcEN3WVZwWURJYWhqR3UtdTAzd3RVeE94UXNRbmx2OXdiRjUySmVOOG5yZWY5Ulh1U0M4YVpoSFZTb3FaUmE2Y2txZ0lLYTdCcEowTmNNMGhVOWFzR3l4WHJreEY0QklXT2JXcTlZalY1Y014VzM1dkF5T0NkWnNfQnZWRjdzRVQ1SEFuUmxtRl9yUlR1T0xLQUFsVkVjMTdGdjY0MHd3WEx3eGdMZjd30gGvAkFVX3lxTE5SU2pXU1JKNS1PUzVXVGlFcHJTb2Zla2hHbGQ1ZURGN3ZSd2hiaTZOcFNqM1VNcFgtMWJMU3VVQm53Y0pmN3RJcF9pdF9WZHFLa256UjdIZl9NU1lOZTYyamdkUE9XM0F3TVlFeGVBM3NxNDVPTEFmN08wLVhGX3ZtYVRVLTBFWTVmLWQ4WkdGUGtKcjRiU2FzM21yVnItbTJLbVd1ejlwUXVqVTUtSldYeFdYVEdXSF9DMUV2TGIzM2xXYXRlbnFDU3F1cDN2eGdQR1lSSU9uRFZPSXN2cE1YV2syS1hWcENXYkQ2b2J5LUF0RlJFNk9MZDFOcmNiUmI1RnFCOG1xdmY5S2F6aWQ1emZfUVlIakJvSWtFVVBTcUZOQUMzaWlFZU9oYTRwTQ?oc=5",
+    "domain": "manilatimes.net",
+    "outlet": "The Manila Times",
+    "tier": "local",
+    "published_at": "2026-12-14T07:02:15+00:00",
+    "pathogens": [],
+    "location": "Philippines",
+    "score": 4.0,
+    "related": 2,
+    "topic": "policy"
+  },
+  {
+    "id": "1a2bbd001a2b",
+    "title": "Gunmen kill 2 Pakistani health workers during polio vaccination campaign",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWk9fXzAtcWg4VXdkeW1KbndqM1ZGUFRLVURRandJM0ludzdoUnYxS09qOHhSWi1XLTFLWlpGbFBxN1ZCdUgySXVVNTNHVE53c25SRHlaWWFLNVUybGE1ZS05eklyTlEyaEFIaTh2TXN2UEFlWDlCLXNrTlFFcTJzTnM3bjVuV1h3dnNQSnNfSVNxcGs1VjZ0cHZwZVdEeHowMXc?oc=5",
+    "domain": "apnews.com",
+    "outlet": "AP News",
+    "tier": "wire",
+    "published_at": "2026-12-14T11:13:00+00:00",
+    "pathogens": [
+      "Polio"
+    ],
     "location": "",
     "score": 4.0,
     "related": 0,
     "topic": "policy"
+  },
+  {
+    "id": "82a29e18b75d",
+    "title": "Mumbai reports 6,303 malaria, dengue and leptospirosis cases during monsoon; BMC detects 27,352 mosquito",
+    "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPRmVmTHVSdjNHamF4c3c5azRqclZTM1lzckRLT2o3LXpsdU1uNjJEWHRfeGpZR0E2cGc1bWJIbEtCaWpIM3JoY0ZTNHlvVEFBemwyS29ZOGhaakdxY2ItdjZGSWRCSHNZcEhoVk4wUlZMYUtVR2dzMmFCWmFNSVEyTm9YN0FmUE8xMnhZeDlDRVFhVGQzRHZnN1BnRC1rWlJTb0IwWFltam9uZjlOMDhZcWhvbjdOaDBWTFdqdXF3UmloOGd4MXVidV9JbnpTSWItdU5xcHhuaWtvN0NTUmdDSkthRkpqZEcxVnVtWk9BUDVYOTR1cUJtTUxZX3Fic2Y0R0JWaHpSZXBUNjJKWEVuYTliR0NuN1pMNldoTkp1SDFtXzhBVmdjbnVmeWhTSGx5bmR2WmNfMFFwWDQ5X1RtRHYyQnQyWV9XeVUzOTZBam5ZZ3Bya3VyRzVlU2N6R3hyc3Npc0F5em1rMlpvczgzNVZkZXRQUzZz0gH-AkFVX3lxTFBRb3BmTXhleEFEdU5OZ21TSFhIckRiZkxxcFZCQWVtbzg0UzNkQTJBbmpacHZWN1VSU2I1Tkk3OVdfc1IzQmItZ043RXBaaUVCWXE3VXpONTdkUEZXS2tSbzRhY3dVNzA4eVVLUUhWcG9UVFZsNUNDd2dVdE0tZV91YW9tV1NpS1BZNS1CbHc2NnpqMW0wMVRMME9iR0tiQVkxcnNRbjBrSjBiT3BEQXd2MUFiRlp5d1UtY2YwcUY3X0JEYy1tcERCV3R0WmNUU3hDZWpJMFFNOVFHakpVdTV4TVRFc2V6VVZJV2hHZU9RSDFXZjc1NnNxUjk2QV96NHBRclFqNGYwcHMtUGlnY0hXdFI5eUtEZUtVYVo5QUVVRC1uTlYxY2xfQjg4Y19Rbnp0MnRCUER4dVoxWm5rUkxfbkd1NXpCUVNZYWI4WG5nYURVaGc3emtPdkpoMWlMQVB3WXJRZ2M1NGN4S05sNzFtc0dMczVEa0VMZ2ZOaXc?oc=5",
+    "domain": "indiatimes.com",
+    "outlet": "The Times of India",
+    "tier": "local",
+    "published_at": "2026-12-14T10:42:00+00:00",
+    "pathogens": [
+      "Leptospirosis",
+      "Malaria",
+      "Dengue"
+    ],
+    "location": "India",
+    "score": 4.0,
+    "related": 0,
+    "topic": ""
   },
   {
     "id": "e664273cfe5a",
@@ -253,33 +317,35 @@
     "topic": ""
   },
   {
-    "id": "43a87ce8980c",
-    "title": "Telangana reports 7 Nipah cases, 5 deaths as of Dec 12",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZEM3dXlRQjZ5Y3dHOFU0dnJQdU1Pc05TSFNSYUFQVWJSb1k4OHY4YktXVEUxSVd2X05OYzRzS0hZR3N0b0FUT3J2azN3cFVlSVdlSy01LVZUZHFUVFBsR244Yk56Q3NIVnRSeWhMOUkzRGd0WEFOWVRRQkRDb1Y5ajdrcUNlQktiYXpzUGpweEJTSXQ2VlRYd05hbFcwdw?oc=5",
-    "domain": "inshorts.com",
-    "outlet": "Inshorts",
+    "id": "00df2f92012c",
+    "title": "Family of girl killed in Kent meningitis outbreak call for vaccine change | ITV News",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFBUM1ZOQ05XeUlwZUo2Q3Z0UjZHcFo0Rng2SVpJaXpNNWNWQkNXY1U1RmctNGQtQURCQVI5eW5RVFR5ZTA1VmNpNWc1SS0wZ3lkR2MzREVUYnBkeTJ6eUNlUTh0Wjd0cVFIcmduVjU0Y3RQNlYtaHhDRGVTb0ttZS1raWd5YndsSGNUQ2hGSnJNSjlzdGIxSmxiNzRkRENkRGpZTWlwOENMQXV3WlE?oc=5",
+    "domain": "itv.com",
+    "outlet": "ITVX",
     "tier": "local",
-    "published_at": "2026-12-13T12:02:31+00:00",
+    "published_at": "2026-12-14T06:35:57+00:00",
     "pathogens": [
-      "Nipah"
+      "Meningitis"
     ],
-    "location": "",
+    "location": "United Kingdom",
     "score": 3.75,
     "related": 1,
-    "topic": ""
+    "topic": "policy"
   },
   {
-    "id": "bc57799d7051",
-    "title": "Scancell Announces First Patient Dosed for Global Phase 3 Trial of Lead Cancer Vaccine Inzitagene Plasmivec in Advanced Melanoma",
-    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNZlZ1QldLN1poTHd2S1FiSDBHUU13R2FaR05LOVZGc21zNE1ZSU00alVvMlF1UFM1U3kxcHl4cWwyWkdYZHlOaW5QLVM4WFdwN2tyVXdtM2pwZndkQTJSQVl3LXozd2VzNlZ6SDZNemhaMXJMSy1vYjBTS0xhbnZ5R0hOcEN3WVZwWURJYWhqR3UtdTAzd3RVeE94UXNRbmx2OXdiRjUySmVOOG5yZWY5Ulh1U0M4YVpoSFZTb3FaUmE2Y2txZ0lLYTdCcEowTmNNMGhVOWFzR3l4WHJreEY0QklXT2JXcTlZalY1Y014VzM1dkF5T0NkWnNfQnZWRjdzRVQ1SEFuUmxtRl9yUlR1T0xLQUFsVkVjMTdGdjY0MHd3WEx3eGdMZjd30gGvAkFVX3lxTE5SU2pXU1JKNS1PUzVXVGlFcHJTb2Zla2hHbGQ1ZURGN3ZSd2hiaTZOcFNqM1VNcFgtMWJMU3VVQm53Y0pmN3RJcF9pdF9WZHFLa256UjdIZl9NU1lOZTYyamdkUE9XM0F3TVlFeGVBM3NxNDVPTEFmN08wLVhGX3ZtYVRVLTBFWTVmLWQ4WkdGUGtKcjRiU2FzM21yVnItbTJLbVd1ejlwUXVqVTUtSldYeFdYVEdXSF9DMUV2TGIzM2xXYXRlbnFDU3F1cDN2eGdQR1lSSU9uRFZPSXN2cE1YV2syS1hWcENXYkQ2b2J5LUF0RlJFNk9MZDFOcmNiUmI1RnFCOG1xdmY5S2F6aWQ1emZfUVlIakJvSWtFVVBTcUZOQUMzaWlFZU9oYTRwTQ?oc=5",
-    "domain": "manilatimes.net",
-    "outlet": "The Manila Times",
+    "id": "fa698be1ecaf",
+    "title": "US bird flu vaccine to be trialled in SA sea lions",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY0lFV1NWMEtQTjd1ODRmOG13RllIR3YxREtFU21MZ1hxT3k2LWxHWDZkWXhyam95a0RWQ19mQWN0dWxqb2tvMGlWX2FNb0dYb1lReXBNR0RxZHpmS3o5c2lQc3dhSHpyYzAwTmhKT3Blcl8tUlNDbzh6cElmNkxTR3VmM21tMS1GMUx6WFpRcXhQdzVrSzA3RDRQZHlxNnhD?oc=5",
+    "domain": "net.au",
+    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
     "tier": "local",
-    "published_at": "2026-12-14T07:02:15+00:00",
-    "pathogens": [],
-    "location": "",
+    "published_at": "2026-12-13T03:28:17+00:00",
+    "pathogens": [
+      "H5N1"
+    ],
+    "location": "Australia",
     "score": 3.75,
-    "related": 1,
+    "related": 5,
     "topic": "policy"
   },
   {
@@ -329,69 +395,5 @@
     "score": 3.5,
     "related": 0,
     "topic": ""
-  },
-  {
-    "id": "e48e6598d32a",
-    "title": "GOP divisions plague the 119th Congress right to the very end",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdXNOSlFuWjhFVHFvNUJOaDZCX21xN2ppWHRWcUttb0gtZTJxdm9ZTUtmYk9vZkpPQTJ0bWNXLXM3cDJKc1VDdmZTTllmdXJZZTc1RS1QalktSVJXZFRvQVREWm5sV01hMFV0WUdSWHItVjFNMlRtU3VPYXhuR19qSUlNc19RbHBYdmJad1hobXVWUUxNa0ZZZVM1Q3NXTVp3ZzdPZVdJTm1pMVdsRjd5N0dKa3dZaFBEZXRTOA?oc=5",
-    "domain": "usatoday.com",
-    "outlet": "USA Today",
-    "tier": "national",
-    "published_at": "2026-12-13T17:29:00+00:00",
-    "pathogens": [
-      "Plague"
-    ],
-    "location": "",
-    "score": 3.5,
-    "related": 0,
-    "topic": "policy"
-  },
-  {
-    "id": "00df2f92012c",
-    "title": "Family of girl killed in Kent meningitis outbreak call for vaccine change | ITV News",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFBUM1ZOQ05XeUlwZUo2Q3Z0UjZHcFo0Rng2SVpJaXpNNWNWQkNXY1U1RmctNGQtQURCQVI5eW5RVFR5ZTA1VmNpNWc1SS0wZ3lkR2MzREVUYnBkeTJ6eUNlUTh0Wjd0cVFIcmduVjU0Y3RQNlYtaHhDRGVTb0ttZS1raWd5YndsSGNUQ2hGSnJNSjlzdGIxSmxiNzRkRENkRGpZTWlwOENMQXV3WlE?oc=5",
-    "domain": "itv.com",
-    "outlet": "ITVX",
-    "tier": "local",
-    "published_at": "2026-12-14T06:35:57+00:00",
-    "pathogens": [
-      "Meningitis"
-    ],
-    "location": "",
-    "score": 3.5,
-    "related": 0,
-    "topic": "policy"
-  },
-  {
-    "id": "8337b9ea75fe",
-    "title": "Dengue cases surge 80% to 92,562, deaths rise to 84",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2E5b285UW9LOUpWcXZYSUprd2U4VGNCWHUxZzB3S1psOXlydzVHZHFIVExlUGNNTjhpbmM4NTI4WnJDRDAySEFUVzNrMDhqWmJRMGQ2bk1KWjhmclBla21yZlk2cl82ZEZvZjNieHpiWXR4clpMOW85bWFrUmlSbkhCQk56TDViYmMwV1p1d3dFSzYzSnVF?oc=5",
-    "domain": "themalaysianreserve.com",
-    "outlet": "The Malaysian Reserve",
-    "tier": "local",
-    "published_at": "2026-12-14T05:01:14+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "",
-    "score": 3.5,
-    "related": 0,
-    "topic": ""
-  },
-  {
-    "id": "d0881dd2f8ec",
-    "title": "A horrible new flu season is here – so why are vaccination rates so low? | Devi Sridhar",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV2lfRC00RFE5aW55S0hnOXQ1ZHBYbTZOZnV5dngzOWE3OC1zZEFmQWh3RktQeF9aRHVOVTFQUTh1UkVxLXdTNG5xZGJyeW51NWV5VHdNZkRtU1JJdmVXVzNHQzlhZXRnaFBwRVBqNUtpN2FUQzJZZnNnX051VnZ6d2J6MlJyTHFKOEppMDlQTGV4VG96cFA3SWpTLUFWakVa?oc=5",
-    "domain": "theguardian.com",
-    "outlet": "The Guardian",
-    "tier": "national",
-    "published_at": "2026-12-14T09:30:00+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "",
-    "score": 3.5,
-    "related": 0,
-    "topic": "policy"
   }
 ]
