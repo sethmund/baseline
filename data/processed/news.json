@@ -39,7 +39,7 @@
     "location": "Ohio",
     "score": 10.0,
     "is_novel": false,
-    "related": 30,
+    "related": 31,
     "score_reasons": [
       "mortality",
       "us",
@@ -71,6 +71,29 @@
     "ref": "",
     "topic": "",
     "base_score": 6.0
+  },
+  {
+    "id": "f70949bfd851",
+    "title": "US measles death count climbs as cases surge",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTzF3R0l1a2pkTVlsZUFpUVZ0ZTV0dWIyRF9VbGFLX0tkS3FyZWU3VmJrbXB4RTBkeFMxOXlDVkc0SmJEeWRpRlJFcE5rMmJvWHM3RkthVnlMSXphdmRsa1FQcHZ4RXRLcEl3S0ZpQjJmVkJwUW5LUjBuOUp5enJkUnlKNTVCanNvUzJLQUdFbmo0VUl1d2RVRWI3XzBtWkNtQkZtV0tFQTNFUjVJdWlnd2tmVHI?oc=5",
+    "domain": "tradingview.com",
+    "outlet": "TradingView",
+    "tier": "local",
+    "published_at": "2026-12-14T10:45:36+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 5.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
   },
   {
     "id": "56beda632f23",
@@ -114,29 +137,6 @@
     "ref": "",
     "topic": "",
     "base_score": 6.0
-  },
-  {
-    "id": "7206f4e49ccf",
-    "title": "CDC says 8,000 cases of measles have been reported in the U.S. in 2026",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa1g5dEwxanN4NVQxWFpiMjU0SG9QMGNrYTNvUHRIM0I5VEpWTE1DMm12XzFuaWFDd25UOXJyY1pxekVCTnYtcXN4eVpsSXNPTDE0VW8wTVNpZUtPYVFwVXZWajBLeVZoSURXdlFoZHRSRU4zVDY1T2wwMTRxM19IcXdWWkNjLUdKUzJkZDB4WWtWYUZqSnpMUkU5NnZlSTQ?oc=5",
-    "domain": "cbsnews.com",
-    "outlet": "CBS News",
-    "tier": "national",
-    "published_at": "2026-12-13T16:26:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 4,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
   },
   {
     "id": "bee21167e65d",
@@ -247,26 +247,49 @@
     "base_score": 3.5
   },
   {
-    "id": "8337b9ea75fe",
-    "title": "Dengue cases surge 80% to 92,562, deaths rise to 84",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2E5b285UW9LOUpWcXZYSUprd2U4VGNCWHUxZzB3S1psOXlydzVHZHFIVExlUGNNTjhpbmM4NTI4WnJDRDAySEFUVzNrMDhqWmJRMGQ2bk1KWjhmclBla21yZlk2cl82ZEZvZjNieHpiWXR4clpMOW85bWFrUmlSbkhCQk56TDViYmMwV1p1d3dFSzYzSnVF?oc=5",
-    "domain": "themalaysianreserve.com",
-    "outlet": "The Malaysian Reserve",
+    "id": "c12a69195065",
+    "title": "Bangladesh records three more dengue deaths, yearly toll reaches 550",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GTnZWZXhFMlZwNUdTNFUyM0NGRE9KcnU2MHBxZnpqT2dmeVBUSndjWFBhNVV4RzI0cDFzdzlReHVNeHd6NWU2bm1GcHJTaEk?oc=5",
+    "domain": "bdnews24.com",
+    "outlet": "bdnews24.com",
     "tier": "local",
-    "published_at": "2026-12-14T05:01:14+00:00",
+    "published_at": "2026-12-13T11:59:00+00:00",
     "pathogens": [
       "Dengue"
     ],
-    "location": "",
-    "score": 3.5,
+    "location": "Bangladesh",
+    "score": 5.0,
     "is_novel": false,
-    "related": 0,
+    "related": 6,
     "score_reasons": [
       "mortality"
     ],
     "ref": "",
     "topic": "",
     "base_score": 3.5
+  },
+  {
+    "id": "7206f4e49ccf",
+    "title": "CDC says 8,000 cases of measles have been reported in the U.S. in 2026",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa1g5dEwxanN4NVQxWFpiMjU0SG9QMGNrYTNvUHRIM0I5VEpWTE1DMm12XzFuaWFDd25UOXJyY1pxekVCTnYtcXN4eVpsSXNPTDE0VW8wTVNpZUtPYVFwVXZWajBLeVZoSURXdlFoZHRSRU4zVDY1T2wwMTRxM19IcXdWWkNjLUdKUzJkZDB4WWtWYUZqSnpMUkU5NnZlSTQ?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "published_at": "2026-12-13T16:26:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 4,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "1f0a082c0824",
@@ -291,31 +314,6 @@
     "base_score": 4.5
   },
   {
-    "id": "5bf2c595eebd",
-    "title": "CDC updates measles death toll, tacitly acknowledges that Pennsylvania's first measles deaths were not fabricated",
-    "url": "https://www.cidrap.umn.edu/measles/cdc-updates-measles-death-toll-tacitly-acknowledges-pennsylvanias-first-measles-deaths-were",
-    "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
-    "tier": "trade",
-    "published_at": "2026-12-11T21:44:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Pennsylvania",
-    "score": 14.0,
-    "is_novel": false,
-    "related": 108,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "us",
-      "death_update"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 11.0
-  },
-  {
     "id": "d0881dd2f8ec",
     "title": "A horrible new flu season is here – so why are vaccination rates so low? | Devi Sridhar",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV2lfRC00RFE5aW55S0hnOXQ1ZHBYbTZOZnV5dngzOWE3OC1zZEFmQWh3RktQeF9aRHVOVTFQUTh1UkVxLXdTNG5xZGJyeW51NWV5VHdNZkRtU1JJdmVXVzNHQzlhZXRnaFBwRVBqNUtpN2FUQzJZZnNnX051VnZ6d2J6MlJyTHFKOEppMDlQTGV4VG96cFA3SWpTLUFWakVa?oc=5",
@@ -338,20 +336,20 @@
     "base_score": 3.5
   },
   {
-    "id": "c12a69195065",
-    "title": "Bangladesh records three more dengue deaths, yearly toll reaches 550",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GTnZWZXhFMlZwNUdTNFUyM0NGRE9KcnU2MHBxZnpqT2dmeVBUSndjWFBhNVV4RzI0cDFzdzlReHVNeHd6NWU2bm1GcHJTaEk?oc=5",
-    "domain": "bdnews24.com",
-    "outlet": "bdnews24.com",
+    "id": "8337b9ea75fe",
+    "title": "Dengue cases surge 80% to 92,562, deaths rise to 84",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2E5b285UW9LOUpWcXZYSUprd2U4VGNCWHUxZzB3S1psOXlydzVHZHFIVExlUGNNTjhpbmM4NTI4WnJDRDAySEFUVzNrMDhqWmJRMGQ2bk1KWjhmclBla21yZlk2cl82ZEZvZjNieHpiWXR4clpMOW85bWFrUmlSbkhCQk56TDViYmMwV1p1d3dFSzYzSnVF?oc=5",
+    "domain": "themalaysianreserve.com",
+    "outlet": "The Malaysian Reserve",
     "tier": "local",
-    "published_at": "2026-12-13T11:59:00+00:00",
+    "published_at": "2026-12-14T05:01:14+00:00",
     "pathogens": [
       "Dengue"
     ],
-    "location": "Bangladesh",
-    "score": 4.75,
+    "location": "",
+    "score": 3.5,
     "is_novel": false,
-    "related": 5,
+    "related": 0,
     "score_reasons": [
       "mortality"
     ],
@@ -404,6 +402,29 @@
     "ref": "",
     "topic": "",
     "base_score": 5.0
+  },
+  {
+    "id": "adef432cad53",
+    "title": "US cuts to HIV funds could lead to 200,000 AIDS deaths, more cervical cancer in Kenya, analysis finds",
+    "url": "https://www.cidrap.umn.edu/hivaids/us-cuts-hiv-funds-could-lead-200000-aids-deaths-more-cervical-cancer-kenya-analysis-finds",
+    "domain": "cidrap.umn.edu",
+    "outlet": "cidrap.umn.edu",
+    "tier": "trade",
+    "published_at": "2026-12-11T19:33:00+00:00",
+    "pathogens": [],
+    "location": "Kenya",
+    "score": 7.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "research_coverage",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
   },
   {
     "id": "c5a94f7ea7fa",
@@ -752,29 +773,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
-  },
-  {
-    "id": "adef432cad53",
-    "title": "US cuts to HIV funds could lead to 200,000 AIDS deaths, more cervical cancer in Kenya, analysis finds",
-    "url": "https://www.cidrap.umn.edu/hivaids/us-cuts-hiv-funds-could-lead-200000-aids-deaths-more-cervical-cancer-kenya-analysis-finds",
-    "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
-    "tier": "trade",
-    "published_at": "2026-12-11T19:33:00+00:00",
-    "pathogens": [],
-    "location": "Kenya",
-    "score": 7.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "research_coverage",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
   },
   {
     "id": "7c69f771dcda",
@@ -1252,6 +1250,31 @@
     "base_score": 4.0
   },
   {
+    "id": "5bf2c595eebd",
+    "title": "CDC updates measles death toll, tacitly acknowledges that Pennsylvania's first measles deaths were not fabricated",
+    "url": "https://www.cidrap.umn.edu/measles/cdc-updates-measles-death-toll-tacitly-acknowledges-pennsylvanias-first-measles-deaths-were",
+    "domain": "cidrap.umn.edu",
+    "outlet": "cidrap.umn.edu",
+    "tier": "trade",
+    "published_at": "2026-12-11T21:44:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Pennsylvania",
+    "score": 14.0,
+    "is_novel": false,
+    "related": 108,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "us",
+      "death_update"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 11.0
+  },
+  {
     "id": "1a30d7242f37",
     "title": "Quick takes: Ebola vaccine trial expands, more Salmonella linked to oysters, 2 H9N2 avian flu cases in China",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTC1oOTdXT2JvQmFKbEdyZ0gwekMzQkxaRHplVWF5TnhCN2ZIaEQxZzVhWEk2SGdQQVRCcUZPTzljNGVMMy10bnVPamhWbEhXZmFMTGR1bFZKSlQwX3Z4b1NNWVJYNkZSZEZYNTVJX1B0VjlUZGh2VVU0bzFIcHRVRXNxQVNvUUFFMmNwcVllamFZVXBvb0RmUnBVREllaU5UcjgzWDRfWlA2dzJqeGhBaEJPMHFPS29QSWM1NUN1Zk84OHRa?oc=5",
@@ -1294,29 +1317,6 @@
     "related": 39,
     "score_reasons": [
       "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "d19a72d44f9c",
-    "title": "Virginia reports 241 measles cases as outbreak spans five counties",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfemRRUVF2YXVhdlpRLUxhaVhSYU0wdFlQVVVLMWhTV0tQMTFpMUViYnFvT3lpVU5md0xtZS03cGstWWpZRTBEcHYyeXhlNGlMck5QT1YzbDI4clJNUDZrVVRnYUpvUGs3YXdBaXEya0lOQQ?oc=5",
-    "domain": "casrai.org",
-    "outlet": "CASRAI",
-    "tier": "local",
-    "published_at": "2026-12-12T22:43:07+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Virginia",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 25,
-    "score_reasons": [
-      "us",
-      "milestone"
     ],
     "ref": "",
     "topic": "",

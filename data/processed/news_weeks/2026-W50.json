@@ -44,7 +44,7 @@
     ],
     "location": "Ohio",
     "score": 10.0,
-    "related": 30,
+    "related": 31,
     "topic": ""
   },
   {
@@ -124,8 +124,24 @@
       "Dengue"
     ],
     "location": "Bangladesh",
-    "score": 4.75,
-    "related": 5,
+    "score": 5.0,
+    "related": 6,
+    "topic": ""
+  },
+  {
+    "id": "f70949bfd851",
+    "title": "US measles death count climbs as cases surge",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTzF3R0l1a2pkTVlsZUFpUVZ0ZTV0dWIyRF9VbGFLX0tkS3FyZWU3VmJrbXB4RTBkeFMxOXlDVkc0SmJEeWRpRlJFcE5rMmJvWHM3RkthVnlMSXphdmRsa1FQcHZ4RXRLcEl3S0ZpQjJmVkJwUW5LUjBuOUp5enJkUnlKNTVCanNvUzJLQUdFbmo0VUl1d2RVRWI3XzBtWkNtQkZtV0tFQTNFUjVJdWlnd2tmVHI?oc=5",
+    "domain": "tradingview.com",
+    "outlet": "TradingView",
+    "tier": "local",
+    "published_at": "2026-12-14T10:45:36+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 5.0,
+    "related": 0,
     "topic": ""
   },
   {
@@ -376,22 +392,6 @@
     "location": "",
     "score": 3.5,
     "related": 0,
-    "topic": "policy"
-  },
-  {
-    "id": "fa698be1ecaf",
-    "title": "US bird flu vaccine to be trialled in SA sea lions",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY0lFV1NWMEtQTjd1ODRmOG13RllIR3YxREtFU21MZ1hxT3k2LWxHWDZkWXhyam95a0RWQ19mQWN0dWxqb2tvMGlWX2FNb0dYb1lReXBNR0RxZHpmS3o5c2lQc3dhSHpyYzAwTmhKT3Blcl8tUlNDbzh6cElmNkxTR3VmM21tMS1GMUx6WFpRcXhQdzVrSzA3RDRQZHlxNnhD?oc=5",
-    "domain": "net.au",
-    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "tier": "local",
-    "published_at": "2026-12-13T03:28:17+00:00",
-    "pathogens": [
-      "H5N1"
-    ],
-    "location": "",
-    "score": 3.25,
-    "related": 3,
     "topic": "policy"
   }
 ]
