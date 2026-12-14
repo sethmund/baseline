@@ -884,3 +884,45 @@ def test_us_city_headline_from_foreign_outlet_is_us():
     assert place("US bird flu vaccine to be trialled in SA sea lions", "abc.net.au", "ABC News") == ""
     assert news.find_location("St. Louis encephalitis found in mosquitoes", countries) == ""
     assert place("Startup raises US$3.7m for long COVID", "htworld.co.uk", "Health Tech World") == "United Kingdom"
+
+
+def test_lead_pathogen_is_the_first_named():
+    pats = news.compile_terms(load_json(CONFIG / "news.json")["pathogens"])
+    assert news.find_pathogens("Dengue and chikungunya cases rise in Brazil", pats)[:2] == ["Dengue", "Chikungunya"]
+
+
+def test_death_increments_and_nearby_us():
+    assert news.death_count("Ohio reports 2 new measles deaths") == (0, False)
+    assert news.death_count("3 additional flu deaths in Iowa") == (0, False)
+    assert news.death_count("Texas: CDC says US measles deaths reach 3") == (3, True)
+    assert news.death_count("Texas measles deaths reach 3") == (3, False)
+
+
+def test_registered_domain_second_levels():
+    assert news.registered_domain("abc.net.au") == "abc.net.au"
+    assert news.registered_domain("www.mhlw.go.jp") == "mhlw.go.jp"
+    assert news.registered_domain("thestar.com.my") == "thestar.com.my"
+
+
+def test_better_source_replaces_earlier_syndicated_copy(tmp_path):
+    U = dt.timezone.utc
+    mk = lambda d, o, m, feed, hint: {"title": "Measles cases top 900 in Wisconsin outbreak", "link": f"https://www.{d}/x",
+                                      "domain": d, "outlet": o, "published": dt.datetime(2026, 11, 29, 12, m, tzinfo=U),
+                                      "text": "", "feed": feed, "tier_hint": hint}
+    raw = [mk("wkow.com", "WKOW", 0, "t3_gnews_0", 3), mk("apnews.com", "AP News", 30, "t2_0_0", 2)]
+    out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW)
+    assert [(i["domain"], i["related"]) for i in out] == [("apnews.com", 1)]
+
+
+def test_weak_story_never_replaces_a_listed_one(tmp_path):
+    U = dt.timezone.utc
+    cfg = load_json(CONFIG / "news.json")
+    raw = [{"title": "Wisconsin measles cases climb to 120", "link": "https://www.wkow.com/a", "domain": "wkow.com",
+            "outlet": "WKOW", "published": dt.datetime(2026, 11, 29, 12, tzinfo=U), "text": "", "feed": "t3_gnews_0", "tier_hint": 3},
+           {"title": "Wisconsin measles cases climb to 140", "link": "https://www.apnews.com/b", "domain": "apnews.com",
+            "outlet": "AP News", "published": dt.datetime(2026, 11, 29, 14, tzinfo=U), "text": "", "feed": "t2_0_0", "tier_hint": 2}]
+    st = news.load_state(tmp_path / "s.json")
+    first = news.process(raw[:1], cfg, st, NOW)
+    cfg["tier_weights"]["wire"] = -50    # the AP story now scores under min_score
+    out = news.process(raw[1:], cfg, st, NOW)
+    assert [i["domain"] for i in out] == ["wkow.com"] and out[0]["related"] == 1 and first
