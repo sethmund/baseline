@@ -647,6 +647,21 @@
     "New York City",
     "NYC"
   ],
+  "_outlet_countries": "When a headline names no place, the outlet's country stands in: a country-code domain (.my, .co.uk), a country or demonym in the outlet's name, or one of these domains (empty: an international outlet, left unplaced).",
+  "outlet_countries": {
+    "bbc.com": "United Kingdom", "bbc.co.uk": "United Kingdom", "itv.com": "United Kingdom",
+    "businessdailyafrica.com": "Kenya", "inshorts.com": "India", "inquirer.net": "Philippines",
+    "manilatimes.net": "Philippines", "ekathimerini.com": "Greece",
+    "france24.com": "", "aljazeera.com": "", "dw.com": "", "euronews.com": ""
+  },
+  "outlet_demonyms": {
+    "Malaysian": "Malaysia", "Nigerian": "Nigeria", "Pakistani": "Pakistan", "Philippine": "Philippines",
+    "Filipino": "Philippines", "Kenyan": "Kenya", "Ghanaian": "Ghana", "Bangladeshi": "Bangladesh",
+    "Australian": "Australia", "Canadian": "Canada", "Singaporean": "Singapore", "Vietnamese": "Vietnam",
+    "Ugandan": "Uganda", "Tanzanian": "Tanzania", "Zambian": "Zambia", "Zimbabwean": "Zimbabwe",
+    "South African": "South Africa", "Sri Lankan": "Sri Lanka", "Nepali": "Nepal", "Irish": "Ireland",
+    "British": "United Kingdom", "Scottish": "United Kingdom", "Brazilian": "Brazil", "Jamaican": "Jamaica"
+  },
   "paper_domains": [
     "medrxiv.org",
     "biorxiv.org",
