@@ -6,6 +6,8 @@
 
 (function () {
   const SVG = "http://www.w3.org/2000/svg";
+  // data/ sits two folders above this script, so pages in subfolders (/news/) load the same files.
+  const DATA = new URL("../../data/", (document.currentScript && document.currentScript.src) || window.location.href).href;
   const STATUS = {
     above: { text: "Above baseline", cls: "st-above" },
     below: { text: "Below baseline", cls: "st-below" },
@@ -58,7 +60,7 @@
   function $(id) { return document.getElementById(id); }
   async function load(name) {
     try {
-      const r = await fetch("data/" + name, { cache: "no-cache" });
+      const r = await fetch(DATA + name, { cache: "no-cache" });
       return r.ok ? await r.json() : null;
     } catch (e) {
       return null;
@@ -513,12 +515,13 @@
   const NEWS_SHOWN = 14;
   const NEWS_SHOWN_PHONE = 8;
   const isPhone = () => window.matchMedia("(max-width: 640px)").matches;
+  const isNewsPage = () => document.body.dataset.page === "news";
 
   function renderNews(data, kind, all) {
     const box = $("news-list");
     clear(box);
     const matching = (Array.isArray(data) ? data : []).filter((s) => inKind(s, kind));
-    const items = matching.slice(0, all || !isPhone() ? NEWS_SHOWN : NEWS_SHOWN_PHONE);
+    const items = isNewsPage() ? matching : matching.slice(0, all || !isPhone() ? NEWS_SHOWN : NEWS_SHOWN_PHONE);
     const more = $("news-more");
     if (more) {
       more.hidden = items.length >= Math.min(matching.length, NEWS_SHOWN);
@@ -538,13 +541,22 @@
     }
   }
 
+  // On /news/, ?topic=politics opens the Politics tab, so either tab can be shared as a link.
   function setupNews(data) {
     const buttons = document.querySelectorAll("#news-filters button");
+    const pick = (kind) => buttons.forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.kind === kind)));
     buttons.forEach((b) => b.addEventListener("click", () => {
-      buttons.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      pick(b.dataset.kind);
+      if (isNewsPage()) {
+        const url = new URL(window.location.href);
+        if (b.dataset.kind === "policy") url.searchParams.set("topic", "politics"); else url.searchParams.delete("topic");
+        window.history.replaceState(null, "", url);
+      }
       renderNews(data, b.dataset.kind);
     }));
-    renderNews(data, "outbreaks");
+    const start = isNewsPage() && new URLSearchParams(window.location.search).get("topic") === "politics" ? "policy" : "outbreaks";
+    pick(start);
+    renderNews(data, start);
   }
 
   // ---- subscribe ---------------------------------------------------------
@@ -566,6 +578,13 @@
 
   // ---- boot --------------------------------------------------------------------
   async function main() {
+    if (isNewsPage()) {   // the news-only page: no baseline panels, just the ranked list
+      const [site, base, newsItems] = await Promise.all(["site.json", "baseline.json", "news.json"].map(load));
+      renderSite(site);
+      if (base) summary = base;   // area names tell US stories from abroad
+      setupNews(newsItems);
+      return;
+    }
     const [site, base, note, newsItems, usArea, fc, rt, ww] = await Promise.all(
       ["site.json", "baseline.json", "note.json", "news.json", "areas/US.json",
        "forecasts.json", "rt.json", "wastewater.json"].map(load));

@@ -609,13 +609,16 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
         text = (WEB / page).read_text(encoding="utf-8")
         (out / page).write_text(render(text, values), encoding="utf-8")
 
+    (out / "news").mkdir()
+    (out / "news" / "index.html").write_text(render((WEB / "news.html").read_text(encoding="utf-8"), values), encoding="utf-8")
+
     week_pages = build_weeks(data_dir, out, values)
     disease_urls = build_diseases(data_dir, out, values, cfg, base)
     build_csv(data_dir, out)
 
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
     today = dt.date.today().isoformat()
-    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", *adv, "methods.html", "about.html", "archive.html", *disease_urls, *week_pages))
+    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "news/", *adv, "methods.html", "about.html", "archive.html", *disease_urls, *week_pages))
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                      f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n',
                                      encoding="utf-8")
