@@ -49,7 +49,7 @@ def registered_domain(host_or_url: str) -> str:
     host = urllib.parse.urlsplit(host_or_url).netloc if "://" in host_or_url else host_or_url
     host = host.lower().removeprefix("www.").split(":")[0]
     parts = host.split(".")
-    if len(parts) >= 3 and parts[-2] in ("co", "com", "org", "gov", "ac") and len(parts[-1]) == 2:
+    if len(parts) >= 3 and parts[-2] in ("co", "com", "org", "gov", "ac", "net", "edu", "go", "or", "ne", "gc") and len(parts[-1]) == 2:
         return ".".join(parts[-3:])
     return ".".join(parts[-2:]) if len(parts) >= 2 else host
 
@@ -71,18 +71,21 @@ def compile_terms(terms) -> list[tuple[re.Pattern, str]]:
 
 
 def find_pathogens(text: str, pats) -> list[str]:
-    """Longest terms win and claim their text, so "Rift Valley fever" isn't also "valley fever"."""
-    seen, taken, generic_only = [], [], set()
+    """Longest terms win and claim their text, so "Rift Valley fever" isn't also "valley fever".
+    Listed in the order they first appear, so the headline's lead pathogen comes first."""
+    first, taken, generic_only = {}, [], set()
     for rx, name in pats:  # already sorted longest first
         for m in rx.finditer(text):
             if any(m.start() < b and a < m.end() for a, b in taken):
                 continue
             taken.append(m.span())
-            if name not in seen:
-                seen.append(name)
+            if name not in first:
+                first[name] = m.start()
                 generic_only.add(name)
+            first[name] = min(first[name], m.start())
             if m.group(0).lower() not in GENERIC_FLU:
                 generic_only.discard(name)
+    seen = sorted(first, key=first.get)
     # "H5N5 bird flu": a named subtype beats the H5N1 that "bird flu" stands for by default
     if "H5N1" in generic_only and any(re.fullmatch(r"H\d+N\d+v?", n) and n != "H5N1" for n in seen):
         seen.remove("H5N1")
@@ -144,7 +147,7 @@ DEATH_RX = [
                r"(?:tops?|exceeds?|surpass(?:es)?|reach(?:es)?|rises? to|climbs? to|hits?|pass(?:es)?)\s+"
                + _N + r"(?!\d|,\d)(?!\s*(?:cases|infections|people|patients))", re.I),                  # deaths top 6,000
     re.compile(r"\bdeath toll\b[\w\s]{0,12}?\b(?:to|at|reaches|hits|of)\s+" + _N, re.I),      # death toll reaches 535
-    re.compile(r"(?<![\w.,-])" + _N + r"\s+(?!more\b)(?:[A-Za-z]+\s){0,2}?deaths?\b", re.I),    # 83 deaths, 1 death
+    re.compile(r"(?<![\w.,-])" + _N + r"\s+(?!(?:more|new|additional|further|other)\b)(?:[A-Za-z]+\s){0,2}?deaths?\b", re.I),    # 83 deaths, 1 death
 ]
 
 
@@ -154,7 +157,7 @@ NATIONAL_RX = re.compile(r"\bU\.?S\.?\b|\bnation(?:al|wide)\b|\bcountry\b", re.I
 def death_count(title: str) -> tuple[int, bool]:
     """The cumulative death count a headline reports (0 if none), and whether it's a national total
     ("CDC tallies 12 US deaths" is about the US, not the state the headline starts with).
-    "2 more deaths" is an increment, so it's skipped."""
+    "2 more deaths" (or new, additional, further) is an increment, so it's skipped."""
     best, national = 0, False
     for rx in DEATH_RX:
         for m in rx.finditer(title):
@@ -162,7 +165,8 @@ def death_count(title: str) -> tuple[int, bool]:
             n = ORDINAL_WORDS.get(g) or int(g.replace(",", ""))
             if (1900 <= n <= 2100 and "," not in g) or n <= best:
                 continue
-            best, national = n, bool(NATIONAL_RX.search(m.group(0)))
+            # "Texas: CDC says US measles deaths reach 3": the US can come just before the count's own words
+            best, national = n, bool(NATIONAL_RX.search(title[max(0, m.start() - 25):m.end()]))
     return best, national
 
 
@@ -654,7 +658,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         kept[head]["related"] += i["related"] + 1
         members[head].append(dict(i))
         del kept[i["id"]]
-    seen_titles = {title_key_of(i["title"]) for i in kept.values()}
+    seen_titles = {title_key_of(i["title"]): i["id"] for i in kept.values()}   # headline -> the story listed under it
 
     # oldest first, so the first report of a story claims it; a bigger number or a more authoritative source can replace it
     raw = sorted((r for r in raw if r.get("published")), key=lambda r: r["published"])
@@ -676,8 +680,10 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if registered_domain(domain) in feed_only and r["feed"] not in direct_ids:   # topic pages found by search
             continue
         title_key = title_key_of(r["title"])   # same headline from bbc.com and bbc.co.uk, or a syndicated wire story
-        if title_key in seen_titles:
-            st["urls"][canon] = now.isoformat()
+        same = kept.get(seen_titles.get(title_key, ""))
+        if title_key in seen_titles and not (
+                same and cfg["tier_rank"].get(tier_of(domain, cfg), 1) > cfg["tier_rank"].get(same["tier"], 1)):
+            st["urls"][canon] = now.isoformat()   # a copy from a better source (AP's own site) goes on to replace it
             continue
         hay = r["title"] + " " + r.get("text", "")
         pathogens = find_pathogens(hay, pats)
@@ -766,6 +772,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             score += 100
         item["score"], item["is_novel"], item["score_reasons"] = round(score, 2), novel, hits
         item["base_score"] = item["score"]
+        # a story too weak to list never replaces one that is listed; it only counts as its coverage
+        weak = item["score"] < cfg["min_score"] and not ov.get("pin")
 
         prev_seen = prev.get("last_seen", "") if prev else ""
         if pair_key:
@@ -774,7 +782,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if prev and prev.get("item_id") in kept and (prev_seen >= cluster_cut or death_update):
             bigger = number > prev.get("max_number", 0) or death_update
             better = cfg["tier_rank"][tier] > cfg["tier_rank"].get(prev.get("tier", "local"), 1)
-            if not (bigger or better):
+            if weak or not (bigger or better):
                 kept[prev["item_id"]]["related"] += 1
                 continue
             replaced = kept.pop(prev["item_id"])
@@ -788,7 +796,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             twin = next((k for k in kept.values() if k.get("topic") == "policy"   # policy stories echo for days
                          and same_story(k["title"], item["title"])), None)
             if twin:
-                if cfg["tier_rank"][tier] <= cfg["tier_rank"].get(twin["tier"], 1):
+                if weak or cfg["tier_rank"][tier] <= cfg["tier_rank"].get(twin["tier"], 1):
                     twin["related"] += 1
                     continue
                 kept.pop(twin["id"])
@@ -805,7 +813,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
                 members.setdefault(twin_id, [kept[twin_id]]).extend(members.pop(k, []))
         if twin_id:
             twin = kept[twin_id]
-            if cfg["tier_rank"][tier] <= cfg["tier_rank"].get(twin["tier"], 1):
+            if weak or cfg["tier_rank"][tier] <= cfg["tier_rank"].get(twin["tier"], 1):
                 twin["related"] += 1
                 members.setdefault(twin_id, [twin]).append(dict(item))
                 continue
@@ -817,27 +825,33 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
                 item["score"] = round(item["score"] + 3.0, 2)
                 item["base_score"] = item["score"]
                 item["score_reasons"].append("novel")
-        if pair_key:
+        if pair_key and not weak:
             st["pairs"][pair_key].update({"item_id": item["id"], "tier": tier,
                                           "max_number": max(number, prev.get("max_number", 0) if prev else 0)})
-        if item["score"] < cfg["min_score"] and not ov.get("pin"):
+        if weak:
             continue
         if primary:   # only a story that makes the list counts as the pathogen's latest news
             seen = st["pathogens"].setdefault(primary, [])
             if item["published_at"] not in seen:
                 seen.append(item["published_at"])
                 seen.sort()
+        dup = kept.pop(seen_titles.get(title_key, ""), None)   # the earlier copy of this exact headline
+        if dup and dup["id"] != item["id"]:
+            item["related"] += dup["related"] + 1
         kept[item["id"]] = item
-        seen_titles.add(title_key)
+        seen_titles[title_key] = item["id"]
 
     # coverage: a story many outlets are reporting ranks a little higher (capped)
     for i in kept.values():
         base = i.setdefault("base_score", i["score"])
         i["score"] = round(base + min(i["related"] * cfg["coverage_weight"], cfg["coverage_cap"]), 2)
-    ranked = reserve(rank(list(kept.values()), cfg.get("outlet_repeat_penalty", 0.0), now,
-                          cfg.get("half_life_hours", 0.0), cfg.get("disease_repeat_penalty", 0.0)), cfg["max_items"],
-                     cfg.get("policy", {}).get("slots", 0))
-    st["items"] = ranked
+    full = rank(list(kept.values()), cfg.get("outlet_repeat_penalty", 0.0), now,
+                cfg.get("half_life_hours", 0.0), cfg.get("disease_repeat_penalty", 0.0))
+    ranked = reserve(full, cfg["max_items"], cfg.get("policy", {}).get("slots", 0))
+    # carry a reserve past the published list, so a story that ages out or is hidden leaves a gap that the next
+    # best one fills, instead of being lost once its URL is remembered as seen
+    shown = {i["id"] for i in ranked}
+    st["items"] = ranked + [i for i in full if i["id"] not in shown][: cfg["max_items"]]
     prune_state(st, now, cfg["novelty_days"] + 1)
     return ranked
 
