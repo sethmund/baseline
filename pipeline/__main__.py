@@ -2,6 +2,7 @@
 
   baseline   fetch CDC NNDSS data and rebuild the baseline JSON
   news       fetch, dedupe and rank infectious disease news (the News section)
+  bluesky    post new top-three news stories to Bluesky (needs BSKY_HANDLE, BSKY_APP_PASSWORD)
   resp       forecast hub ensembles, CFA Rt, NWSS wastewater (Forecasts page)
   flu        state flu forecast model (Forecasts page; about 2 minutes)
   aphis      USDA APHIS H5N1 detections in wild birds (H5 section; --csv FILE to use a downloaded table)
@@ -18,14 +19,14 @@ import sys
 
 from pathlib import Path
 
-from . import aphis, build_site, content, flu, news, nndss, resp, sample
+from . import aphis, bluesky, build_site, content, flu, news, nndss, resp, sample
 from .common import PROCESSED, SAMPLE
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="pipeline", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["baseline", "news", "resp", "flu", "aphis", "content", "site", "sample", "all"])
+    ap.add_argument("command", choices=["baseline", "news", "bluesky", "resp", "flu", "aphis", "content", "site", "sample", "all"])
     ap.add_argument("--csv", type=Path, help="aphis: summarize this downloaded APHIS CSV instead of fetching it")
     ap.add_argument("--prod", action="store_true", help="build for the production domain (analytics, CNAME)")
     ap.add_argument("--sample", action="store_true", help="build the site from data/sample instead of real data")
@@ -46,6 +47,9 @@ def main(argv: list[str] | None = None) -> int:
         nndss.run()
     if args.command in ("news", "all"):
         news.run()
+    if args.command == "bluesky":
+        bluesky.run()
+        return 0
     if args.command in ("resp", "all"):
         resp.run()
     if args.command in ("flu", "all"):

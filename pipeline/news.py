@@ -225,7 +225,8 @@ def site_query(domains: list[str], terms: str) -> str:
 def build_requests(cfg: dict) -> list[dict]:
     reqs = []
     for f in cfg["tier1_direct"]:
-        reqs.append({"id": f["id"], "url": f["url"], "kind": f.get("type", "rss"), "tier_hint": 1, "domain": f["domain"]})
+        reqs.append({"id": f["id"], "url": f["url"], "kind": f.get("type", "rss"), "tier_hint": 1, "domain": f["domain"],
+                     "outlet": f.get("outlet", "")})
     gn = cfg["google_news"]
     for i, group in enumerate(cfg["tier1_site_groups"]):
         q = site_query(group, cfg["tier1_topic_query"])
@@ -258,7 +259,7 @@ def fetch_all(cfg: dict, fetch=http_get, pause: float = 1.0) -> tuple[list[dict]
             elif r["kind"] == "who_don":
                 got = [{**x, "outlet": "WHO", "domain": r["domain"]} for x in parse_who_don(data)]
             else:
-                got = [{**x, "outlet": "", "domain": r["domain"]} for x in parse_feed(data)]
+                got = [{**x, "outlet": r.get("outlet", ""), "domain": r["domain"]} for x in parse_feed(data)]
         except Exception as exc:  # one dead feed never stops the run
             log.warning("feed %s failed: %s", r["id"], str(exc)[:200])
             errors.append({"feed": r["id"], "error": str(exc)[:200]})
@@ -575,6 +576,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     paper_domains = {registered_domain(d) for d in cfg.get("paper_domains", [])}
     feed_only = {registered_domain(d) for d in cfg.get("feed_only_domains", [])}
     direct_ids = {f["id"] for f in cfg["tier1_direct"]}
+    direct_names = {f["domain"]: f["outlet"] for f in cfg["tier1_direct"] if f.get("outlet")}
     compiled = {k: [{**s, "rx": re.compile(s["pattern"], re.I)} for s in cfg[k]] for k in ("boosts", "penalties")}
     pol = cfg.get("policy", {})
     policy_rx = re.compile(pol["pattern"], re.I) if pol.get("pattern") else None
@@ -604,6 +606,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             del kept[k]
             continue
         i["title"] = clean_title(i["title"])
+        if i["outlet"] == i["domain"]:   # stored before the direct feeds had outlet names
+            i["outlet"] = direct_names.get(i["domain"], i["outlet"])
         loc = place(i["title"], i["domain"], i["outlet"], i["tier"], cfg, countries)   # place rules may have changed since it was stored
         if loc != i["location"]:
             i["location"] = loc

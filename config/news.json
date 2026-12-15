@@ -96,33 +96,33 @@
     {
       "id": "cidrap",
       "url": "https://www.cidrap.umn.edu/news/all/rss",
-      "domain": "cidrap.umn.edu"
+      "domain": "cidrap.umn.edu", "outlet": "CIDRAP"
     },
     {
       "id": "who_news",
       "url": "https://www.who.int/rss-feeds/news-english.xml",
-      "domain": "who.int"
+      "domain": "who.int", "outlet": "WHO"
     },
     {
       "id": "who_don",
       "url": "https://www.who.int/api/news/diseaseoutbreaknews?$orderby=PublicationDateAndTime%20desc&$top=25",
-      "domain": "who.int",
+      "domain": "who.int", "outlet": "WHO",
       "type": "who_don"
     },
     {
       "id": "cdc_emergency",
       "url": "https://www2c.cdc.gov/podcasts/createrss.asp?c=19&t=r",
-      "domain": "cdc.gov"
+      "domain": "cdc.gov", "outlet": "CDC"
     },
     {
       "id": "ecdc_threats",
       "url": "https://www.ecdc.europa.eu/en/taxonomy/term/1505/feed",
-      "domain": "ecdc.europa.eu"
+      "domain": "ecdc.europa.eu", "outlet": "ECDC"
     },
     {
       "id": "ecdc_epi",
       "url": "https://www.ecdc.europa.eu/en/taxonomy/term/1310/feed",
-      "domain": "ecdc.europa.eu"
+      "domain": "ecdc.europa.eu", "outlet": "ECDC"
     }
   ],
   "tier1_site_groups": [
