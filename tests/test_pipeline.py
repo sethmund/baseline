@@ -947,23 +947,23 @@ class FakeBsky:
 
 
 def test_bluesky_posts_only_new_top_three(tmp_path):
-    items = [{"id": str(n), "title": f"Measles story number {n} in Ohio", "outlet": "CIDRAP", "domain": "cidrap.umn.edu"}
+    items = [{"id": str(n), "title": f"Measles story number {n} in Ohio", "outlet": f"Outlet {n}", "domain": f"o{n}.com"}
              for n in range(5)]
     write_json(tmp_path / "news.json", items)
     fake = FakeBsky()
     rec = bluesky.run(tmp_path / "news.json", tmp_path / "posted.json", client=fake, env={})
-    assert len(fake.posts) == 1 and rec["text"].count("(CIDRAP)") == 3
+    assert len(fake.posts) == 1 and rec["text"].count("Measles story") == 3 and "Outlet" not in rec["text"]
     assert rec["embed"]["external"]["uri"].endswith("/news/") and rec["embed"]["external"]["thumb"]
     assert bluesky.run(tmp_path / "news.json", tmp_path / "posted.json", client=fake, env={}) is None   # nothing new
-    write_json(tmp_path / "news.json", [{**items[0], "id": "new", "title": "Bird flu in Iowa"}] + items[:2])
+    write_json(tmp_path / "news.json", [{**items[0], "id": "new", "title": "Bird flu in Iowa", "domain": "new.com"}] + items[:2])
     rec = bluesky.run(tmp_path / "news.json", tmp_path / "posted.json", client=fake, env={})
-    assert rec["text"] == "Bird flu in Iowa (CIDRAP)" and len(fake.posts) == 2
+    assert rec["text"] == "Bird flu in Iowa" and len(fake.posts) == 2
 
 
 def test_bluesky_text_fits_and_skips_without_secrets(tmp_path):
     long = [{"id": str(n), "title": "Very long headline about an outbreak " * 4, "outlet": "Outlet"} for n in range(3)]
     text = bluesky.post_text(long)
-    assert len(text) <= 300 and text.count("(Outlet)") == 3
+    assert len(text) <= 300 and text.count("\n\n") == 2
     assert bluesky.run(tmp_path / "n.json", tmp_path / "p.json", env={}) is None
 
 
@@ -984,3 +984,9 @@ def test_non_infectious_vaccine_trials_left_out(tmp_path):
     titles = " | ".join(i["title"] for i in out)
     assert "Scancell" not in titles and "Nuravax" not in titles
     assert "HPV" in titles and "Rhinovirus" in titles
+
+
+def test_bluesky_top_three_come_from_three_sources():
+    mk = lambda n, d: {"id": str(n), "title": f"Story {n}", "domain": d}
+    items = [mk(0, "cidrap.umn.edu"), mk(1, "cidrap.umn.edu"), mk(2, "apnews.com"), mk(3, "apnews.com"), mk(4, "wkow.com")]
+    assert [i["id"] for i in bluesky.top_by_source(items)] == ["0", "2", "4"]
