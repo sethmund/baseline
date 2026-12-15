@@ -44,7 +44,7 @@
     ],
     "location": "Congo",
     "score": 10.5,
-    "related": 24,
+    "related": 25,
     "topic": ""
   },
   {
@@ -76,7 +76,7 @@
     ],
     "location": "Ohio",
     "score": 10.0,
-    "related": 206,
+    "related": 211,
     "topic": ""
   },
   {
@@ -236,6 +236,22 @@
     "topic": "policy"
   },
   {
+    "id": "87f1b2b33ae4",
+    "title": "COVID-19 cases climb in Michigan as new variant gains ground nationwide",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcUpOeG8zMWViaDhXVGQ2X1psYU5ieDE0S0djV0g1LVZzR1RPdDRLSDNtaEUwbWp6VEh0NWwxZ01DQ3VmOFFVOTlOaW9LQVVmQkVRRU1UamlNM3ZDNUVyem5wVExJNDNoUG9vOFRPR0daN3R0UHBja0xhcGdRMEpYanJ6QUxrQ1FwTkVlV1p5UXpiMlYxdkxnMG1BUGVFenVnX2tRcTJYUTRGWm9JMDJNNll0Yk5CTmxobmtQUXZVYXBLQ0QwcEZ2OFV4b1l2WlZYalVKd1Z2UFppb3FTandV?oc=5",
+    "domain": "detroitnews.com",
+    "outlet": "The Detroit News",
+    "tier": "local",
+    "published_at": "2026-12-15T05:15:00+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Michigan",
+    "score": 7.5,
+    "related": 0,
+    "topic": ""
+  },
+  {
     "id": "7206f4e49ccf",
     "title": "CDC says 8,000 cases of measles have been reported in the U.S. in 2026",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa1g5dEwxanN4NVQxWFpiMjU0SG9QMGNrYTNvUHRIM0I5VEpWTE1DMm12XzFuaWFDd25UOXJyY1pxekVCTnYtcXN4eVpsSXNPTDE0VW8wTVNpZUtPYVFwVXZWajBLeVZoSURXdlFoZHRSRU4zVDY1T2wwMTRxM19IcXdWWkNjLUdKUzJkZDB4WWtWYUZqSnpMUkU5NnZlSTQ?oc=5",
@@ -378,21 +394,5 @@
     "score": 6.5,
     "related": 74,
     "topic": ""
-  },
-  {
-    "id": "1c9948fcaed8",
-    "title": "HIV deaths rose by 26% in Zambia after USAID cuts",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTGpzOWJuekdKNVVKR3BCV2hNeHF4YTQwaUVpT25kNXJxeWtkcGwtZkFaek92eE5iT284RzJ6czBXZXplN0ZKeUl0a1huRTFGSDZaTUo1dmhLN0tQNWRKZy01NUxxTmhUb1lWNWRpTjJNaThYRUJlSklWamtwT09xZU90TTJGWHYwN3FBSnhfQzBoOWFjTXFJLQ?oc=5",
-    "domain": "npr.org",
-    "outlet": "NPR",
-    "tier": "national",
-    "published_at": "2026-12-14T21:57:10+00:00",
-    "pathogens": [
-      "HIV"
-    ],
-    "location": "Zambia",
-    "score": 6.25,
-    "related": 1,
-    "topic": "policy"
   }
 ]

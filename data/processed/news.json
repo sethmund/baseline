@@ -13,10 +13,34 @@
     "location": "Congo",
     "score": 10.5,
     "is_novel": false,
-    "related": 24,
+    "related": 25,
     "score_reasons": [
       "mortality",
       "death_update"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
+    "id": "87f1b2b33ae4",
+    "title": "COVID-19 cases climb in Michigan as new variant gains ground nationwide",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcUpOeG8zMWViaDhXVGQ2X1psYU5ieDE0S0djV0g1LVZzR1RPdDRLSDNtaEUwbWp6VEh0NWwxZ01DQ3VmOFFVOTlOaW9LQVVmQkVRRU1UamlNM3ZDNUVyem5wVExJNDNoUG9vOFRPR0daN3R0UHBja0xhcGdRMEpYanJ6QUxrQ1FwTkVlV1p5UXpiMlYxdkxnMG1BUGVFenVnX2tRcTJYUTRGWm9JMDJNNll0Yk5CTmxobmtQUXZVYXBLQ0QwcEZ2OFV4b1l2WlZYalVKd1Z2UFppb3FTandV?oc=5",
+    "domain": "detroitnews.com",
+    "outlet": "The Detroit News",
+    "tier": "local",
+    "published_at": "2026-12-15T05:15:00+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Michigan",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "new_variant",
+      "us",
+      "novel"
     ],
     "ref": "",
     "topic": "",
@@ -36,7 +60,7 @@
     "location": "Ohio",
     "score": 10.0,
     "is_novel": false,
-    "related": 206,
+    "related": 211,
     "score_reasons": [
       "mortality",
       "us"
@@ -387,29 +411,6 @@
     "base_score": 4.5
   },
   {
-    "id": "19bfe216f455",
-    "title": "CDC: New Jersey COVID Wastewater Activity Very High As Holiday Travel Nears",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdzhxOUQ3TTFhR3dza3ctX1hKUjJrWFdPejFDbG96N2QtSm9GNFdla1o1enFUa0tRSFJPQTdxeldwVWRqdndJZTRiU1FyY3hJTTdxUUwwX2F5b29FdlBZV1NOY3RreFdsQVFveDFUUVhQSDlRWnlVV3VkVC01RWJnTTNmalg3VlBXQXZxNTU2eVktNHdfeEIxUEk3RkdmRlo5eDBEbnZENjdQTXFXUGc40gHEAUFVX3lxTE5FUVZRU1F2cnBITTVGejR1VFdDUFBERm5heDRJUENkRnk3MTlVR1NMZUg2OEc4bG4wUHhwZmp6dXZXOWJySXE0YTA2UDJ2bVpZaHZqUGJxTWNaZFcxbXhzWktyWTRwdUtxbTJUM0VoWUIzZjloRHN2d1hpT3UzZE12Ym8tSjVQTTl3OHBoNFFxU01SanN6T2V3WTBfWlRUckFIY0FUbENYOG5tVjBNZWF5WnJ1N1pmR1JWZDNnbkJUY0llNVc?oc=5",
-    "domain": "patch.com",
-    "outlet": "Patch",
-    "tier": "local",
-    "published_at": "2026-12-14T14:44:50+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "New Jersey",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
     "id": "d7e8d8709fb8",
     "title": "Zimbabwe: 12 Hippos Found Dead Along Hunyani River in Suspected Anthrax Outbreak",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vUWN0Y0o3UHZwT3ZxVTNYRDRjX3JnOTNReHVwb2pxWmpyd1lNREdnUXZZLVFnWXlkeHlIeGlJUWszenI4Q2Z3bjZFSUFHaEJ4RjJ2LVJXbUQ2V1U?oc=5",
@@ -424,6 +425,28 @@
     "score": 5.0,
     "is_novel": true,
     "related": 4,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
+    "id": "c4d06f7b4ce4",
+    "title": "COVID cases jump 51 per cent ahead of Christmas as stark warning issued for families to protect elderly relatives",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbWw0TzhDd3NuR3BlVllJTlVfZUFBZ2Y2U0lpekl1VmlYQmJ3WTI3bTZtYUtSd3Z1bVkteVlGeHEtT2VfOXRXZ0dqT1FNVUN5a2M1dDl4S0NUNnk4THRZUkJ3TWlhWFQ4Z2lzZTVQNGtlTEZjM1ZUUS1HYUtJNG4waHVFM0FzRzlWN1pGaTVwV1hBOHBTb0gyUmFlTkUtVFdCZFdMVUlXR2tIVy1YLTVsT0VMZUFaTmxfSUQ2RFdEM3NvY0dfVDdERDdkQmQzbFYzOEFibENCMElVWHZVMEhfa0xNNk13Q2hWVjhqbUR4VzNFeUpUYVlV0gH8AUFVX3lxTE9WQXNuMGtBVnBMNjVZS3E0WGZzbW5wYnRRajVrZEtfYlB4eTBtZ0dNdmh4WUhCR3piZzAzQ0hFVVRfZ3dWTHVJbjJwX2F1bzhfd3RuS21heElZOXZDSEl3RmNldGhpTl96RVJnU09mNFdoM1RITzFrVm1KaDhEU0tsRlJwUEdvbVVQVWRzeGpiQkxLLUgxbUQ1TDFGV0tEc0tsZlZiNGdPMDNxNTRQWGhscnlqZG9KY1FHcmFPelJzcEtYdUlvelQtZTJTUmhZbUQ5Ry12cVU2ZzJkZXZvMWdEWjNQQ3hmTmUwUzMtNTRrZUtRalZEWXZJbFlLdA?oc=5",
+    "domain": "7news.com.au",
+    "outlet": "7NEWS",
+    "tier": "local",
+    "published_at": "2026-12-15T05:27:00+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Australia",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
     "score_reasons": [
       "novel"
     ],
@@ -476,29 +499,6 @@
     "base_score": 4.0
   },
   {
-    "id": "a9e5164341a2",
-    "title": "Texas lawmakers press Trump to fast-track screwworm fly facility",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOTlOMVdraVM3SGVJQzJ4eU5kTHV1RjVZcjZZbVkxSU9QOTFNZnBsZXplUDRNWThfdmVCcWFENlY3aldmY2s5aHg0TkE3MmIzTFdGUHRXOXhkUHVoZnoyOVdya0U5YWNxLTlFVFZ6b0dVOEFBU3RadzZNTU5KUDAwSEdXcXhuZzBoZmhxMlZtODJCSWhCbHR6ZEJOb3FMdmxqaUJQMVRKbjVrREljbldBcldoSVRfaUJZWXIteE0xTWZaSHVlV2RJNjBneU9lemJNUlBzV0d3?oc=5",
-    "domain": "usatoday.com",
-    "outlet": "USA Today",
-    "tier": "national",
-    "published_at": "2026-12-14T12:56:00+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "Texas",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 4,
-    "score_reasons": [
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.0
-  },
-  {
     "id": "23a6fc321a04",
     "title": "FDA finds Listeria in peaches and enoki mushrooms Salmonella in dog treats",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWFpjc1djV3U3cER5VG45c19jM1Nhd2pvbk9Pb21EV1hBRnE2S0VESzloUHI3OVdkRXJtcnlIMkhTV2pQWGI0ZVlNNWxjSmZacTZ6d3R0M3lJT1JjUDVMcTQ2SUtoLVBFNWVoSXdqXzMtV24wb0k2S2NVN0NJekdsNU1DQmNYUUNMdld5dXd0ZFlDVXVQeVhYXzVFWUJOdTVmaGNQXzJaZXBSTVQxRV8zckFrREE?oc=5",
@@ -520,30 +520,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "87c00004d9f1",
-    "title": "CDC changes US measles death toll",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR0VkSDhFdTloVWludXE5Y2hrc1gzdlFJWFRzV2V5bllMWGZEb0Eyb3JveEU1bXBoOWdYbkFSdWMwMl9Xemo0LTR0YzQ5T2tVejFreXJBcDRTRW9oNFFtWEVULXVIVnNiOFRZSHNfV2xmT0NVWEhZcVVuRzhjV0ZEWnEtWGR2VzY1VGV4cHR1TlZlb25QaXo4NW1lcThkNDZ2N215QU9UWTY2MVZlOTRTNWdB?oc=5",
-    "domain": "wpsdlocal6.com",
-    "outlet": "WPSD Local 6",
-    "tier": "local",
-    "published_at": "2026-12-14T19:39:41+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.0
   },
   {
     "id": "49795f629791",
@@ -590,6 +566,29 @@
     "base_score": 4.0
   },
   {
+    "id": "a9e5164341a2",
+    "title": "Texas lawmakers press Trump to fast-track screwworm fly facility",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOTlOMVdraVM3SGVJQzJ4eU5kTHV1RjVZcjZZbVkxSU9QOTFNZnBsZXplUDRNWThfdmVCcWFENlY3aldmY2s5aHg0TkE3MmIzTFdGUHRXOXhkUHVoZnoyOVdya0U5YWNxLTlFVFZ6b0dVOEFBU3RadzZNTU5KUDAwSEdXcXhuZzBoZmhxMlZtODJCSWhCbHR6ZEJOb3FMdmxqaUJQMVRKbjVrREljbldBcldoSVRfaUJZWXIteE0xTWZaSHVlV2RJNjBneU9lemJNUlBzV0d3?oc=5",
+    "domain": "usatoday.com",
+    "outlet": "USA Today",
+    "tier": "national",
+    "published_at": "2026-12-14T12:56:00+00:00",
+    "pathogens": [
+      "Screwworm"
+    ],
+    "location": "Texas",
+    "score": 6.0,
+    "is_novel": false,
+    "related": 4,
+    "score_reasons": [
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 5.0
+  },
+  {
     "id": "77b95135b8e9",
     "title": "Groups urge CDC to include geriatrics, long-term care expertise on vaccine panel",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3RRZ19IdE1LN2lKbktnOWJJdk1zWl9lOVVHYzhUUGpxaUo5MUtDaGQ5X2N3X1VPdFhPWVR6Ui13dGpkQk4xTFZ4SWhOVFg2ZE90VDFEOEFCSzRNejJJbjRnZkxldjFEc1lCdVVscmFUTW1aNTNjOUVtUzZlb0xxWUdfMFZOUE1pQ1cwRk9WbUN6SEpoQ1I4N3VtMldMUEFrVFhPTkRSUnhBOG5jZTJldQ?oc=5",
@@ -608,6 +607,30 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.0
+  },
+  {
+    "id": "87c00004d9f1",
+    "title": "CDC changes US measles death toll",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR0VkSDhFdTloVWludXE5Y2hrc1gzdlFJWFRzV2V5bllMWGZEb0Eyb3JveEU1bXBoOWdYbkFSdWMwMl9Xemo0LTR0YzQ5T2tVejFreXJBcDRTRW9oNFFtWEVULXVIVnNiOFRZSHNfV2xmT0NVWEhZcVVuRzhjV0ZEWnEtWGR2VzY1VGV4cHR1TlZlb25QaXo4NW1lcThkNDZ2N215QU9UWTY2MVZlOTRTNWdB?oc=5",
+    "domain": "wpsdlocal6.com",
+    "outlet": "WPSD Local 6",
+    "tier": "local",
+    "published_at": "2026-12-14T19:39:41+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 7.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
   },
   {
     "id": "75edc2447915",
@@ -630,6 +653,31 @@
     "ref": "",
     "topic": "",
     "base_score": 3.5
+  },
+  {
+    "id": "efa27725530a",
+    "title": "WHO: Nigeria, others miss 2025 malaria targets as global deaths hit 634,000",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0hnSlREd3piZWJ0YXpJeUpqcm1aQXc4TDlXdEJyWmJXYklFOGY3Y2o1ZmRpVlRRV2x0N2o3ZXdnVlZhZkJOaHo1OXo3VEJBaHlhSnBMYVZrczdCRE5GTkJIWTMtRG5wZUJiSzVoTDVwOVVCZmNQTks5eVpyNGxrLVNUR0ViVm1xOEpwdTYwSWhMaXBObVBfQmtuN3ZMV2s?oc=5",
+    "domain": "guardian.ng",
+    "outlet": "The Guardian Nigeria News",
+    "tier": "local",
+    "published_at": "2026-12-12T03:33:20+00:00",
+    "pathogens": [
+      "Malaria"
+    ],
+    "location": "Nigeria",
+    "score": 10.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "novel",
+      "death_update"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 10.5
   },
   {
     "id": "7e143a85a748",
@@ -672,31 +720,6 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
-  },
-  {
-    "id": "efa27725530a",
-    "title": "WHO: Nigeria, others miss 2025 malaria targets as global deaths hit 634,000",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0hnSlREd3piZWJ0YXpJeUpqcm1aQXc4TDlXdEJyWmJXYklFOGY3Y2o1ZmRpVlRRV2x0N2o3ZXdnVlZhZkJOaHo1OXo3VEJBaHlhSnBMYVZrczdCRE5GTkJIWTMtRG5wZUJiSzVoTDVwOVVCZmNQTks5eVpyNGxrLVNUR0ViVm1xOEpwdTYwSWhMaXBObVBfQmtuN3ZMV2s?oc=5",
-    "domain": "guardian.ng",
-    "outlet": "The Guardian Nigeria News",
-    "tier": "local",
-    "published_at": "2026-12-12T03:33:20+00:00",
-    "pathogens": [
-      "Malaria"
-    ],
-    "location": "Nigeria",
-    "score": 10.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "novel",
-      "death_update"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 10.5
   },
   {
     "id": "00df2f92012c",
@@ -807,29 +830,6 @@
     "base_score": 4.0
   },
   {
-    "id": "9fd1b86d4a58",
-    "title": "Malaysia detects one case of new Covid-19 variant PJ.2.1, says Dr Dzulkefly",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU1hkRVEzYzRKNTRoNzdNVG9wZDA5d3V3YlB3MjBvLWduV2FiZFRNRWVkQ2NkbWRiRXBVZUxHZzEtTzNyRVlFVlBTbXNoUkk1SDNjY0wtZVJrZ1RzWnl5aWt3MVA4MFBLNDJrZHB2c2hVclhHVGlIUVNaUDhFVm9SdW5iMXQ3LUlYMVU1eXpuTTIteWJPdGMwNC1FQ0hmVUwxY2daemJXNmZhSGVFNlhCOGp2YVJJbERoWXVLOA?oc=5",
-    "domain": "thevibes.com",
-    "outlet": "The Vibes",
-    "tier": "local",
-    "published_at": "2026-12-13T06:04:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Malaysia",
-    "score": 6.75,
-    "is_novel": true,
-    "related": 3,
-    "score_reasons": [
-      "new_variant",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.0
-  },
-  {
     "id": "222179a20db0",
     "title": "New Oral Polio Vaccine Type 2 (NOPV2) Prequalified By WHO",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSDJOaUxyMHJhT2VvY1JTMVVWQkZMLUpMZzB6M1JrRERFMFBFMVFSMTVxdXV4dDZRZjUwT2RvT1hFUi1fSGdhR2cyY05BSldpVkloU0gydzlyV08zOEJuck9WQlZSRjlTWE9jV1VhM2ROZkRwVWNmZDUxbnYyVlNDaEFNSVR5b0VSVVNpQlA5Y2xlaWxjSDJSbGd0RHowb001aHlxb0hnNF84UVNmRy1oTTh4VjNFblhVRUxZeGhaUlliODh2UHl2Q0l1anlKUlljamc?oc=5",
@@ -850,6 +850,51 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.0
+  },
+  {
+    "id": "19bfe216f455",
+    "title": "CDC: New Jersey COVID Wastewater Activity Very High As Holiday Travel Nears",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdzhxOUQ3TTFhR3dza3ctX1hKUjJrWFdPejFDbG96N2QtSm9GNFdla1o1enFUa0tRSFJPQTdxeldwVWRqdndJZTRiU1FyY3hJTTdxUUwwX2F5b29FdlBZV1NOY3RreFdsQVFveDFUUVhQSDlRWnlVV3VkVC01RWJnTTNmalg3VlBXQXZxNTU2eVktNHdfeEIxUEk3RkdmRlo5eDBEbnZENjdQTXFXUGc40gHEAUFVX3lxTE5FUVZRU1F2cnBITTVGejR1VFdDUFBERm5heDRJUENkRnk3MTlVR1NMZUg2OEc4bG4wUHhwZmp6dXZXOWJySXE0YTA2UDJ2bVpZaHZqUGJxTWNaZFcxbXhzWktyWTRwdUtxbTJUM0VoWUIzZjloRHN2d1hpT3UzZE12Ym8tSjVQTTl3OHBoNFFxU01SanN6T2V3WTBfWlRUckFIY0FUbENYOG5tVjBNZWF5WnJ1N1pmR1JWZDNnbkJUY0llNVc?oc=5",
+    "domain": "patch.com",
+    "outlet": "Patch",
+    "tier": "local",
+    "published_at": "2026-12-14T14:44:50+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "New Jersey",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
+  },
+  {
+    "id": "c257eb719269",
+    "title": "Health officials found ‘major’ irregularities at plant linked to cyclospora outbreak",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWhYV01PejlxT25QMjBwZnZZeWtFbHdqVElJdEg1VVROajJKUTVQM3lBZ0cxV1pqcFZjN3RIeWFIUFhWTmVUT0VfQjg1cmJ6UllRQ1ZVYTRJa3ZUa0pUaVk1aWdYV0tIaktwazNZRFlJa1pYaGNpUTNlSzZHNjQzQlpPQTNYSWtXTUpMOWhrQ25mdW9iUTF4Y3R2VUVDSmZ3UDJzSW41WkRjcWVxSUZQdmJiSUFxbGIwUVJULW5ZZHFsbThG?oc=5",
+    "domain": "washingtonpost.com",
+    "outlet": "The Washington Post",
+    "tier": "national",
+    "published_at": "2026-12-12T18:00:00+00:00",
+    "pathogens": [
+      "Cyclospora"
+    ],
+    "location": "",
+    "score": 5.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
   },
   {
     "id": "36604ee4090a",
@@ -875,28 +920,6 @@
     "base_score": 4.0
   },
   {
-    "id": "c257eb719269",
-    "title": "Health officials found ‘major’ irregularities at plant linked to cyclospora outbreak",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWhYV01PejlxT25QMjBwZnZZeWtFbHdqVElJdEg1VVROajJKUTVQM3lBZ0cxV1pqcFZjN3RIeWFIUFhWTmVUT0VfQjg1cmJ6UllRQ1ZVYTRJa3ZUa0pUaVk1aWdYV0tIaktwazNZRFlJa1pYaGNpUTNlSzZHNjQzQlpPQTNYSWtXTUpMOWhrQ25mdW9iUTF4Y3R2VUVDSmZ3UDJzSW41WkRjcWVxSUZQdmJiSUFxbGIwUVJULW5ZZHFsbThG?oc=5",
-    "domain": "washingtonpost.com",
-    "outlet": "The Washington Post",
-    "tier": "national",
-    "published_at": "2026-12-12T18:00:00+00:00",
-    "pathogens": [
-      "Cyclospora"
-    ],
-    "location": "",
-    "score": 5.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
     "id": "4554043b5cf2",
     "title": "CIA, State Department Treated American Protesters Who Opposed Vaccine Mandates Like National Security Threat",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQkI3V3RTNDB6cmx2QzdIcVZFR19Da1ZhS3pwX3l5ZDQzTkFNd1NCR1otVS1QWjVfd2JtdF9abmM0V3IzakxZMnNLT3RlRXZEb2d3eGJEeGE1U2RTcFE0eFZFdjd2TzV2TDE3VDIwdUI5ZUFkdklmSzBMS19weTlSSTZITjhlcW9z?oc=5",
@@ -916,29 +939,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "60a99dd44c96",
-    "title": "This county sees highest number of measles cases in Kentucky, with more than 300 cases reported statewide",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQWpLR0FXcHU5QmtEcTcybGVObWlqb3ZmVWlZRFFBWVJQTkJRZVJxTnZBc2xMRDdsSFZoNzZ2eGNhUFRZTTRWSl9aWmJMeldLem0xbzBOQWxpUXpsVWkwWm5TenBWOVFfaVlSVlV5MU9lUU9RWGFObXREOVlHNEtzWTAxR2pfcU9YVXpKdXZZWEc4TWkwTUo3LUw5akROYXJiT2NvM2FDWWxZLVZ1SEVGSXN3OWlNTlhYcUp1V0JfdkRwUGFINGNVbVh3OA?oc=5",
-    "domain": "wsmv.com",
-    "outlet": "WSMV",
-    "tier": "local",
-    "published_at": "2026-12-14T20:07:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Kentucky",
-    "score": 6.25,
-    "is_novel": true,
-    "related": 3,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
   },
   {
     "id": "0ffb39babaeb",
@@ -981,28 +981,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.0
-  },
-  {
-    "id": "43a87ce8980c",
-    "title": "Telangana reports 7 Nipah cases, 5 deaths as of Dec 12",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZEM3dXlRQjZ5Y3dHOFU0dnJQdU1Pc05TSFNSYUFQVWJSb1k4OHY4YktXVEUxSVd2X05OYzRzS0hZR3N0b0FUT3J2azN3cFVlSVdlSy01LVZUZHFUVFBsR244Yk56Q3NIVnRSeWhMOUkzRGd0WEFOWVRRQkRDb1Y5ajdrcUNlQktiYXpzUGpweEJTSXQ2VlRYd05hbFcwdw?oc=5",
-    "domain": "inshorts.com",
-    "outlet": "Inshorts",
-    "tier": "local",
-    "published_at": "2026-12-13T12:02:31+00:00",
-    "pathogens": [
-      "Nipah"
-    ],
-    "location": "India",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 74,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
   },
   {
     "id": "e6a32acb9674",
@@ -1050,6 +1028,28 @@
     "base_score": 4.0
   },
   {
+    "id": "43a87ce8980c",
+    "title": "Telangana reports 7 Nipah cases, 5 deaths as of Dec 12",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZEM3dXlRQjZ5Y3dHOFU0dnJQdU1Pc05TSFNSYUFQVWJSb1k4OHY4YktXVEUxSVd2X05OYzRzS0hZR3N0b0FUT3J2azN3cFVlSVdlSy01LVZUZHFUVFBsR244Yk56Q3NIVnRSeWhMOUkzRGd0WEFOWVRRQkRDb1Y5ajdrcUNlQktiYXpzUGpweEJTSXQ2VlRYd05hbFcwdw?oc=5",
+    "domain": "inshorts.com",
+    "outlet": "Inshorts",
+    "tier": "local",
+    "published_at": "2026-12-13T12:02:31+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "India",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 74,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
     "id": "bb3b6816a7f8",
     "title": "Florida's proposed rollback of four vaccine requirements falls to Gov.-elect Byron Donalds",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTjBwUVkyRzVIMjNHVWhWZmM2NkhiaXZZV2lfdmFNck9UZTJjSXdXTjdidU9DSlotZGtaWXYzWXVlYmVZSy1sVGJXWFVfdDI0SWVOWHdrbVN3bF83RzJ3bnFhd3NDV2ZfVWp5LXJXNmd5ZkYyRkZLam40UEh5enpGR3BGdm9PVlIteUhRNUFwRUdENkVPYzFYXzVNdXFiZE1BV2E1bXJQY3lPRU5YQkNFV1VpaWo1cWpqazZWTDRpTmRMdW0xRXVibQ?oc=5",
@@ -1090,26 +1090,27 @@
     "base_score": 2.5
   },
   {
-    "id": "d900edc9044e",
-    "title": "Burlington County Animal Shelter Holding Final Free Rabies Vaccine Clinic of 2026 on Wednesday",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQ0xzRzcwbndIMVNPTmxzQTB4ZnI4OUs5a1FCMTVUV2ZtZTdaQ3dCQ1BkTHVtVjlHT0JrWTdJbVd5M2ZuLWlUU0dIV05LTUVEc2N0NWlVc1RVM2ZjNWVmLXJDNVBPRW5PZnFuLU1teWtIbkZsOEhPdlFXT21lN3hXcFBzS21Ud2dMVFlRQXYyZ3BYRHV4LWtKek1uX0dObkQ5dnh5NVhIYVhFRmRKRlJxbm9NWXFHenZqWFZxcXJQeHdTSVZqNGRZT1VQcWFHakRVbXUtcnYySFM3TnpoeVozclZEbEhhRVhuNW9SVlJaYy02TVM0WUpZVjZ4eUJoeXZ4bU9v?oc=5",
-    "domain": "tapinto.net",
-    "outlet": "TAPinto",
+    "id": "60a99dd44c96",
+    "title": "This county sees highest number of measles cases in Kentucky, with more than 300 cases reported statewide",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQWpLR0FXcHU5QmtEcTcybGVObWlqb3ZmVWlZRFFBWVJQTkJRZVJxTnZBc2xMRDdsSFZoNzZ2eGNhUFRZTTRWSl9aWmJMeldLem0xbzBOQWxpUXpsVWkwWm5TenBWOVFfaVlSVlV5MU9lUU9RWGFObXREOVlHNEtzWTAxR2pfcU9YVXpKdXZZWEc4TWkwTUo3LUw5akROYXJiT2NvM2FDWWxZLVZ1SEVGSXN3OWlNTlhYcUp1V0JfdkRwUGFINGNVbVh3OA?oc=5",
+    "domain": "wsmv.com",
+    "outlet": "WSMV",
     "tier": "local",
-    "published_at": "2026-12-14T16:00:00+00:00",
+    "published_at": "2026-12-14T20:07:00+00:00",
     "pathogens": [
-      "Rabies"
+      "Measles"
     ],
-    "location": "Burlington County",
-    "score": 2.5,
-    "is_novel": false,
-    "related": 0,
+    "location": "Kentucky",
+    "score": 6.25,
+    "is_novel": true,
+    "related": 3,
     "score_reasons": [
-      "us"
+      "us",
+      "novel"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 2.5
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "d820489a09be",
@@ -1155,48 +1156,26 @@
     "base_score": 5.5
   },
   {
-    "id": "91115c78d3a1",
-    "title": "New variant spurs COVID cases",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWEZiRE1XQ001YWxMV245a0ZDdXBxWnFWMmc3SmMyWFdrVk9GY0FLckJFZUU3WUNTelNYR21YRHR4a2hhLVZuRzRsUG40bmxpYzZCWlV1X0VpNDFFT2U0YlVlckowVE02ZkJ6V3ctTmtxU25GeGZUNUt4QWlvZnFmdkpQQQ?oc=5",
-    "domain": "iolaregister.com",
-    "outlet": "The Iola Register",
+    "id": "d900edc9044e",
+    "title": "Burlington County Animal Shelter Holding Final Free Rabies Vaccine Clinic of 2026 on Wednesday",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQ0xzRzcwbndIMVNPTmxzQTB4ZnI4OUs5a1FCMTVUV2ZtZTdaQ3dCQ1BkTHVtVjlHT0JrWTdJbVd5M2ZuLWlUU0dIV05LTUVEc2N0NWlVc1RVM2ZjNWVmLXJDNVBPRW5PZnFuLU1teWtIbkZsOEhPdlFXT21lN3hXcFBzS21Ud2dMVFlRQXYyZ3BYRHV4LWtKek1uX0dObkQ5dnh5NVhIYVhFRmRKRlJxbm9NWXFHenZqWFZxcXJQeHdTSVZqNGRZT1VQcWFHakRVbXUtcnYySFM3TnpoeVozclZEbEhhRVhuNW9SVlJaYy02TVM0WUpZVjZ4eUJoeXZ4bU9v?oc=5",
+    "domain": "tapinto.net",
+    "outlet": "TAPinto",
     "tier": "local",
-    "published_at": "2026-12-14T21:07:03+00:00",
+    "published_at": "2026-12-14T16:00:00+00:00",
     "pathogens": [
-      "COVID-19"
+      "Rabies"
     ],
-    "location": "",
-    "score": 3.0,
+    "location": "Burlington County",
+    "score": 2.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "new_variant"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.0
-  },
-  {
-    "id": "5ca31edea37f",
-    "title": "Two Polio Workers Killed in Shooting in Bajaur During Vaccination Drive",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGh1R3dDbEphdWR1a0U0UU5nS0NkQk9ZdWlzbHk5akF0RlIzS0daTFNPcTFobkNxWW5NRGlHQ2R4S3lHaFdvaWJwanZIRUI0NVVhWm9sOTdOYXhfcmY2LVBUbG5uam0xRHdsTVRjQjJkS3R3SFlWQnJJWTN4MG5NQmN5MVNIRUFwRG5mclRiMUJGZw?oc=5",
-    "domain": "urdupoint.com",
-    "outlet": "UrduPoint",
-    "tier": "local",
-    "published_at": "2026-12-14T13:05:22+00:00",
-    "pathogens": [
-      "Polio"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
+      "us"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 3.5
+    "base_score": 2.5
   },
   {
     "id": "4ba579be4a9b",
@@ -1221,6 +1200,28 @@
     "base_score": 4.0
   },
   {
+    "id": "5ca31edea37f",
+    "title": "Two Polio Workers Killed in Shooting in Bajaur During Vaccination Drive",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGh1R3dDbEphdWR1a0U0UU5nS0NkQk9ZdWlzbHk5akF0RlIzS0daTFNPcTFobkNxWW5NRGlHQ2R4S3lHaFdvaWJwanZIRUI0NVVhWm9sOTdOYXhfcmY2LVBUbG5uam0xRHdsTVRjQjJkS3R3SFlWQnJJWTN4MG5NQmN5MVNIRUFwRG5mclRiMUJGZw?oc=5",
+    "domain": "urdupoint.com",
+    "outlet": "UrduPoint",
+    "tier": "local",
+    "published_at": "2026-12-14T13:05:22+00:00",
+    "pathogens": [
+      "Polio"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
     "id": "99707448634f",
     "title": "WV Senate Health Chair Will Push Bill Allowing Religious Exemptions For School Vaccine Requirements",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc0wtMzdLSy1GWHd0UkVXenJMbTUtREg1VVpNSUxhT29pdlJEZ0g2SHN1MUJMdE9YS25wbGdrRVdES2NJbVJjbEFwOEhHLUFHQkhjdUxpcHJUMmZEMXlkUnUyVEtsQWpsTWxLMUQ3UjJ0VUk5ZVRsekN1OVVzRzcwRWx6QnI?oc=5",
@@ -1233,28 +1234,6 @@
     "score": 3.75,
     "is_novel": false,
     "related": 3,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
-  },
-  {
-    "id": "c5a94f7ea7fa",
-    "title": "Ebola: How neglect and funding cuts left DRC vulnerable to its deadliest outbreak",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcGxaSW55WEt0ZF8xeXR4dWg0UzZ4Vk5iZlh3aG13OGh3YmYwUGY1RWstc0VhcVVnZjVsQ0pwZ2YxWlRMMjg4Vm05TUVwdldSWE5hOVBFY2p1eVRFNUNmMVBzTWtRa0ZxQWxuVUVIVkx1dU1jdjlSa0xXcVd4Y19EcjI3MWU5RDlmdG1lQ2h5bW5jUVYycVQxeE1PTE5TYWlQM3JzMHE4QzBEcnpxUzRDSHNMQl9iMEVVQkNMUkV5TnA4YzhHeGJwRw?oc=5",
-    "domain": "k24.digital",
-    "outlet": "K24 Digital",
-    "tier": "local",
-    "published_at": "2026-12-13T17:29:05+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
     "score_reasons": [
       "policy"
     ],
@@ -1286,26 +1265,26 @@
     "base_score": 6.0
   },
   {
-    "id": "0dd8b9e15952",
-    "title": "Flu shot divide: Federal data reveals stark vaccination gaps at Northeast Florida hospitals",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQ0ZQRllZODFoRmkzeU40c2VKendkM3NOTnpBTHVDaXlHbjlVRmV5UFFmZEV6V1ZmMlQyVGJuRUp0ck9FMUxtdzBZaFJyU08yOXEyaUd4TGQ3VUJqV3c2QzVlTm1zYmdjWlp3dWRaY1hiLUxDWml5Q2lwRlhJRE5UcTczU3dWUF85dktBQlRCbHdWMDc1cmdCRjMxZ0JVTTNKMlpsLTVnZTJEMDR2eVc3WE9USzR0OS1tN2MwLUZ6Y3dtVnpCZDZXMzhRVFJoZFdEd1hldHd4c3lORldrdUFhS0JJemNRRExHS2NzdtIBgAJBVV95cUxQOThUZ2xiTkpaRnczZmpDQjZUdm52S1dOdTVDOTNXTWxncWw1MllHaEZCa3RFUmpkb2F4WXZFQVVVejJBQkpHWWw0ZC1iWlZlQTF4U0FIZHNEMktZZ0IwRUt4elJjYkRDX2Y0eFdad2g2bS1SZ01GOVNrZDltYXlOTnBWcDNqM0t5Q3Y4dlozNXZVRVVubzhKVzlXOGFET29xazMyX2pkT3d0UmlaLUlUc01uT0hxMmhmTERaWDd5ZXBKVkFiZVY4LVh2c3FydUFlczlWN0ktb1BsS19nS0tKaGstcHdRSFM5Z0tQV3ROYjlycUdSdHdGQm5tMG1JU1F5?oc=5",
-    "domain": "actionnewsjax.com",
-    "outlet": "Action News Jax",
+    "id": "c5a94f7ea7fa",
+    "title": "Ebola: How neglect and funding cuts left DRC vulnerable to its deadliest outbreak",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcGxaSW55WEt0ZF8xeXR4dWg0UzZ4Vk5iZlh3aG13OGh3YmYwUGY1RWstc0VhcVVnZjVsQ0pwZ2YxWlRMMjg4Vm05TUVwdldSWE5hOVBFY2p1eVRFNUNmMVBzTWtRa0ZxQWxuVUVIVkx1dU1jdjlSa0xXcVd4Y19EcjI3MWU5RDlmdG1lQ2h5bW5jUVYycVQxeE1PTE5TYWlQM3JzMHE4QzBEcnpxUzRDSHNMQl9iMEVVQkNMUkV5TnA4YzhHeGJwRw?oc=5",
+    "domain": "k24.digital",
+    "outlet": "K24 Digital",
     "tier": "local",
-    "published_at": "2026-12-14T22:46:13+00:00",
+    "published_at": "2026-12-13T17:29:05+00:00",
     "pathogens": [
-      "Influenza"
+      "Ebola"
     ],
-    "location": "Florida",
-    "score": 2.5,
+    "location": "Congo",
+    "score": 3.0,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "us"
+      "policy"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 2.5
+    "base_score": 3.0
   },
   {
     "id": "b77ec83d3e69",
@@ -1329,5 +1308,25 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "078ff85ddf2a",
+    "title": "New York denying ‘valid’ vaccine exemptions for students with disabilities, feds say",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnQ5Y3BmMVU4SFZWeWlwbHRWV2dzOXpLMjV3RkM3aGpEM012UjRseC11UXlUZ1RzQkhTN1ZfSktsVWVxU1pMdFUyd3pCVlp4aDJVaE9LYVpkekUwOHlBSnIzaTNwaE1GRTRPejhYeG14X0dmX1VlWnRmTGwtNXoxY0VxMWxMWlUtUmFidHZXWjBlXzdESGFuemdQYXhIMnFINkZSMmhaYXZQVmc4dXc?oc=5",
+    "domain": "k12dive.com",
+    "outlet": "K-12 Dive",
+    "tier": "local",
+    "published_at": "2026-12-12T00:37:41+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
   }
 ]
