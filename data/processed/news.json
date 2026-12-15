@@ -4,7 +4,7 @@
     "title": "Unvaccinated teen in Ohio dies from measles complications, the state's first such death in decades",
     "url": "https://www.cidrap.umn.edu/measles/unvaccinated-teen-ohio-dies-measles-complications-states-first-such-death-decades",
     "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
+    "outlet": "CIDRAP",
     "tier": "trade",
     "published_at": "2026-12-14T19:25:00+00:00",
     "pathogens": [
@@ -13,13 +13,57 @@
     "location": "Ohio",
     "score": 10.0,
     "is_novel": false,
-    "related": 19,
+    "related": 79,
     "score_reasons": [
       "mortality",
       "us"
     ],
     "ref": "",
     "topic": "",
+    "base_score": 7.0
+  },
+  {
+    "id": "bbc2e0327b97",
+    "title": "Fighting has reached large refugee camp in DR Congo, hindering Ebola response, as deaths top 6,600",
+    "url": "https://www.cidrap.umn.edu/viral-hemorrhagic-fever/fighting-has-reached-large-refugee-camp-dr-congo-hindering-ebola-response",
+    "domain": "cidrap.umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-14T21:42:00+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Congo",
+    "score": 9.25,
+    "is_novel": false,
+    "related": 7,
+    "score_reasons": [
+      "mortality",
+      "death_update"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
+    "id": "94802f47bbf8",
+    "title": "Scancell Announces First Patient Dosed for Global Phase 3 Trial of Lead Cancer Vaccine Inzitagene Plasmivec in Advanced Melanoma",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPOXBUUnNuRnZQRnRENmxkQlRka0Mtc2ZuM2hLblJiTllmSFhKbjVLYnVKdDZWM01PcDQxaExPRXM4cENhajhBMng1a2FaLW5hNjVYT0ZtblVOeWpOcDcxTWFzQlNtWlQxbW1DalVTREtxczRFWXpKdkt5YUhRcTg3WmFIZXFra2ZxclpnWTRCTDdrUF8tVTNGSm9RZUhGMGJNX0lDWVYyODd5cXNqaG9ZQ3VCRkplTlhKRFlGXzJxMFpJNWE0a2QxQTRjcUk2aERaUUgwV1h2aUczcml5NHVvak10SWdxejFjSGRZdzQ1dW11Q1AwNVpjeDBJWTI?oc=5",
+    "domain": "biospace.com",
+    "outlet": "BioSpace",
+    "tier": "trade",
+    "published_at": "2026-12-14T12:37:47+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 9.75,
+    "is_novel": false,
+    "related": 11,
+    "score_reasons": [
+      "clinical_amr",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
     "base_score": 7.0
   },
   {
@@ -47,25 +91,27 @@
     "base_score": 8.5
   },
   {
-    "id": "94802f47bbf8",
-    "title": "Scancell Announces First Patient Dosed for Global Phase 3 Trial of Lead Cancer Vaccine Inzitagene Plasmivec in Advanced Melanoma",
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPOXBUUnNuRnZQRnRENmxkQlRka0Mtc2ZuM2hLblJiTllmSFhKbjVLYnVKdDZWM01PcDQxaExPRXM4cENhajhBMng1a2FaLW5hNjVYT0ZtblVOeWpOcDcxTWFzQlNtWlQxbW1DalVTREtxczRFWXpKdkt5YUhRcTg3WmFIZXFra2ZxclpnWTRCTDdrUF8tVTNGSm9RZUhGMGJNX0lDWVYyODd5cXNqaG9ZQ3VCRkplTlhKRFlGXzJxMFpJNWE0a2QxQTRjcUk2aERaUUgwV1h2aUczcml5NHVvak10SWdxejFjSGRZdzQ1dW11Q1AwNVpjeDBJWTI?oc=5",
-    "domain": "biospace.com",
-    "outlet": "BioSpace",
-    "tier": "trade",
-    "published_at": "2026-12-14T12:37:47+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 9.0,
-    "is_novel": false,
-    "related": 8,
+    "id": "02077e312c8e",
+    "title": "How to protect yourself after Erie County reports 2 new measles cases over the weekend",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdDZlT2kwNndRZzlZcS1NM1JGTW1tWWZXTWNFcTluWE81ZE1ISzJWWGQ5OXdsazE0M05JdmJUZkQ5OEZOMUZoZmVlRFBwX3hlcDlKS2hGUTJRMmtUejdocF9xSkdHMWFwQ3dKLS11N1l1OThpMjR0anRPY1htRFFwU1h5TTBrZEFMSE13ZFQ5aUs5aVh4RWljOXBUUHl0QUltVElGM2dvN2wtYmRCZFk2ekl1MFZGTnNyUzVsb2RyVTFhUk96Rk5HRHpFcUhUeGM?oc=5",
+    "domain": "wgrz.com",
+    "outlet": "WGRZ",
+    "tier": "local",
+    "published_at": "2026-12-14T23:15:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Erie County",
+    "score": 8.25,
+    "is_novel": true,
+    "related": 11,
     "score_reasons": [
-      "clinical_amr",
-      "policy_topic"
+      "us",
+      "novel"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 7.0
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "53301954e773",
@@ -79,9 +125,9 @@
       "Pertussis"
     ],
     "location": "Delaware",
-    "score": 6.75,
+    "score": 7.0,
     "is_novel": true,
-    "related": 1,
+    "related": 2,
     "score_reasons": [
       "us",
       "novel"
@@ -89,29 +135,6 @@
     "ref": "",
     "topic": "",
     "base_score": 6.5
-  },
-  {
-    "id": "bbc2e0327b97",
-    "title": "Fighting has reached large refugee camp in DR Congo, hindering Ebola response, as deaths top 6,600",
-    "url": "https://www.cidrap.umn.edu/viral-hemorrhagic-fever/fighting-has-reached-large-refugee-camp-dr-congo-hindering-ebola-response",
-    "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
-    "tier": "trade",
-    "published_at": "2026-12-14T21:42:00+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 7.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "death_update"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
   },
   {
     "id": "1c9948fcaed8",
@@ -135,6 +158,51 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.0
+  },
+  {
+    "id": "1a2bbd001a2b",
+    "title": "Gunmen kill 2 Pakistani health workers during polio vaccination campaign",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWk9fXzAtcWg4VXdkeW1KbndqM1ZGUFRLVURRandJM0ludzdoUnYxS09qOHhSWi1XLTFLWlpGbFBxN1ZCdUgySXVVNTNHVE53c25SRHlaWWFLNVUybGE1ZS05eklyTlEyaEFIaTh2TXN2UEFlWDlCLXNrTlFFcTJzTnM3bjVuV1h3dnNQSnNfSVNxcGs1VjZ0cHZwZVdEeHowMXc?oc=5",
+    "domain": "apnews.com",
+    "outlet": "AP News",
+    "tier": "wire",
+    "published_at": "2026-12-14T11:13:00+00:00",
+    "pathogens": [
+      "Polio"
+    ],
+    "location": "",
+    "score": 7.0,
+    "is_novel": false,
+    "related": 14,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.0
+  },
+  {
+    "id": "55622bbc0f48",
+    "title": "New World screwworm confirmed in Goliad County cattle, following November horse case",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOTjlvSDFHYm9Tb2pBNURXZDc3cHd4TzhUVGxfOUdfZmRkdV9QZnhYTFU1R3ByNkdZcElaS1JXUUNwd3ZVWVMtak45OFMtRFAyWlJmMTUxUDlCVkNiRXNwS0ZxSkRzY0htbnRUQ2haTk9sdGNnU0M0ejV0NUhRc2l6YnY5ck82akVlNmttM0daYVZnOV9VY3djcEhObDNvZVBIa0p3Y3RocWtOdnFudWxvY0RhQVJxMWZia2NQOERwQkVTVVZ3SlBGUXBsLVNGTTRpTFlsNDRhTmdaVjd4NDlBSElEMjNJYVFTRkxhVC1NTnlLeHJZakEtem9yczFsRkFhVHRtZWU0X3I3b1JELXc?oc=5",
+    "domain": "crossroadstoday.com",
+    "outlet": "crossroadstoday.com",
+    "tier": "local",
+    "published_at": "2026-12-14T23:43:00+00:00",
+    "pathogens": [
+      "Screwworm"
+    ],
+    "location": "Goliad County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "9a8675c1e67d",
@@ -170,37 +238,15 @@
     "published_at": "2026-12-14T03:22:00+00:00",
     "pathogens": [],
     "location": "",
-    "score": 7.0,
+    "score": 7.5,
     "is_novel": false,
-    "related": 10,
+    "related": 12,
     "score_reasons": [
       "policy_topic"
     ],
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "1a2bbd001a2b",
-    "title": "Gunmen kill 2 Pakistani health workers during polio vaccination campaign",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWk9fXzAtcWg4VXdkeW1KbndqM1ZGUFRLVURRandJM0ludzdoUnYxS09qOHhSWi1XLTFLWlpGbFBxN1ZCdUgySXVVNTNHVE53c25SRHlaWWFLNVUybGE1ZS05eklyTlEyaEFIaTh2TXN2UEFlWDlCLXNrTlFFcTJzTnM3bjVuV1h3dnNQSnNfSVNxcGs1VjZ0cHZwZVdEeHowMXc?oc=5",
-    "domain": "apnews.com",
-    "outlet": "AP News",
-    "tier": "wire",
-    "published_at": "2026-12-14T11:13:00+00:00",
-    "pathogens": [
-      "Polio"
-    ],
-    "location": "",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 8,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.0
   },
   {
     "id": "7f59d0b89482",
@@ -226,36 +272,13 @@
     "base_score": 6.0
   },
   {
-    "id": "a9e5164341a2",
-    "title": "Texas lawmakers press Trump to fast-track screwworm fly facility",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOTlOMVdraVM3SGVJQzJ4eU5kTHV1RjVZcjZZbVkxSU9QOTFNZnBsZXplUDRNWThfdmVCcWFENlY3aldmY2s5aHg0TkE3MmIzTFdGUHRXOXhkUHVoZnoyOVdya0U5YWNxLTlFVFZ6b0dVOEFBU3RadzZNTU5KUDAwSEdXcXhuZzBoZmhxMlZtODJCSWhCbHR6ZEJOb3FMdmxqaUJQMVRKbjVrREljbldBcldoSVRfaUJZWXIteE0xTWZaSHVlV2RJNjBneU9lemJNUlBzV0d3?oc=5",
-    "domain": "usatoday.com",
-    "outlet": "USA Today",
-    "tier": "national",
-    "published_at": "2026-12-14T12:56:00+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "Texas",
-    "score": 5.25,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.0
-  },
-  {
-    "id": "a53913a25548",
-    "title": "New Standardized Measles Death Definition Recommended",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFE5UnpyaVNsd3hDNXBuWnhXMTN5aUhPY0tpWE5vclFOdjk5ZkZTWEZSN2h6X2FZUHpLUnM1VmJjWHpfOXZ3bFRoZnNIb3pPZVB4TU51Y1RXSF8zRWlpdFhMcXdacFJBcklfeGtiTW5mNGprNWlVTWZaZTRfaktXUHJibnlzYWxRZEs1djdHbVZpVmd4NFFXUG5ZQ0UyQ2xKbmpZQU1ZRjU?oc=5",
-    "domain": "medscape.com",
-    "outlet": "Medscape",
-    "tier": "trade",
-    "published_at": "2026-12-14T10:48:06+00:00",
+    "id": "87c00004d9f1",
+    "title": "CDC changes US measles death toll",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR0VkSDhFdTloVWludXE5Y2hrc1gzdlFJWFRzV2V5bllMWGZEb0Eyb3JveEU1bXBoOWdYbkFSdWMwMl9Xemo0LTR0YzQ5T2tVejFreXJBcDRTRW9oNFFtWEVULXVIVnNiOFRZSHNfV2xmT0NVWEhZcVVuRzhjV0ZEWnEtWGR2VzY1VGV4cHR1TlZlb25QaXo4NW1lcThkNDZ2N215QU9UWTY2MVZlOTRTNWdB?oc=5",
+    "domain": "wpsdlocal6.com",
+    "outlet": "WPSD Local 6",
+    "tier": "local",
+    "published_at": "2026-12-14T19:39:41+00:00",
     "pathogens": [
       "Measles"
     ],
@@ -265,11 +288,35 @@
     "related": 0,
     "score_reasons": [
       "mortality",
-      "policy_topic"
+      "policy",
+      "us"
     ],
     "ref": "",
-    "topic": "policy",
+    "topic": "",
     "base_score": 7.0
+  },
+  {
+    "id": "3d2647e4af50",
+    "title": "Salmonella outbreak tied to Virginia raw oysters grows to 37 cases in 16 states, CDC says",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM05Relg5SmFmZlJsUFc4TzBnMkhhTmhERkFuM1J4Qk1raUZkYWRfaTh3VXBIWDZMc1VjejRuVk5aeHlUQkdBdUlLU0FWdXdmd19iWDZrdDNmeEpneHlfbzlTamlaZXBUX09oQmtsZzRhT3ZYclM1MGkwX25sS2luWW1MZmM4WHE5?oc=5",
+    "domain": "aol.com",
+    "outlet": "AOL.com",
+    "tier": "local",
+    "published_at": "2026-12-14T13:55:08+00:00",
+    "pathogens": [
+      "Salmonella"
+    ],
+    "location": "Virginia",
+    "score": 4.75,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
   },
   {
     "id": "19bfe216f455",
@@ -295,29 +342,6 @@
     "base_score": 4.5
   },
   {
-    "id": "3d2647e4af50",
-    "title": "Salmonella outbreak tied to Virginia raw oysters grows to 37 cases in 16 states, CDC says",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM05Relg5SmFmZlJsUFc4TzBnMkhhTmhERkFuM1J4Qk1raUZkYWRfaTh3VXBIWDZMc1VjejRuVk5aeHlUQkdBdUlLU0FWdXdmd19iWDZrdDNmeEpneHlfbzlTamlaZXBUX09oQmtsZzRhT3ZYclM1MGkwX25sS2luWW1MZmM4WHE5?oc=5",
-    "domain": "aol.com",
-    "outlet": "AOL.com",
-    "tier": "local",
-    "published_at": "2026-12-14T13:55:08+00:00",
-    "pathogens": [
-      "Salmonella"
-    ],
-    "location": "Virginia",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
     "id": "650016be4114",
     "title": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZW82dElMaVZSSWluMm1xZDN0Z0Vpd2JMTG9KQVh1TVlFY3ZmdW1EZVoyLV8tTVJaT01VMktXT3A4aGtZYlNqc21rcDF4eWZpWUtpME0tNTdjOTZKNFBDRV9EQ3lIdFZBWUtDcWpNa2RLSjF3eENlMjZyU3VRczdCYUJTOGVES1puck9Jb190dkQ5X3EwRUh2YmRFNXd0VmRQcjh4cHFHTkpQRUkzb3FVVXpxblYwUkxEZHU3akh2LTQzWWpmVXRneEZBbUxqY2lyOExKWVB6Zw?oc=5",
@@ -329,15 +353,80 @@
       "H5N1"
     ],
     "location": "",
-    "score": 5.25,
+    "score": 5.5,
     "is_novel": false,
-    "related": 7,
+    "related": 8,
     "score_reasons": [
       "policy_topic"
     ],
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
+  },
+  {
+    "id": "a9e5164341a2",
+    "title": "Texas lawmakers press Trump to fast-track screwworm fly facility",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOTlOMVdraVM3SGVJQzJ4eU5kTHV1RjVZcjZZbVkxSU9QOTFNZnBsZXplUDRNWThfdmVCcWFENlY3aldmY2s5aHg0TkE3MmIzTFdGUHRXOXhkUHVoZnoyOVdya0U5YWNxLTlFVFZ6b0dVOEFBU3RadzZNTU5KUDAwSEdXcXhuZzBoZmhxMlZtODJCSWhCbHR6ZEJOb3FMdmxqaUJQMVRKbjVrREljbldBcldoSVRfaUJZWXIteE0xTWZaSHVlV2RJNjBneU9lemJNUlBzV0d3?oc=5",
+    "domain": "usatoday.com",
+    "outlet": "USA Today",
+    "tier": "national",
+    "published_at": "2026-12-14T12:56:00+00:00",
+    "pathogens": [
+      "Screwworm"
+    ],
+    "location": "Texas",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 2,
+    "score_reasons": [
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 5.0
+  },
+  {
+    "id": "4481b3c27e8e",
+    "title": "Peru declares nationwide dengue emergency as El Niño heat fuels outbreak",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjNqWDlCVHdNYXFMclFiUlBHMmZXTHBZWTVBb1VBQmU4dC1kelF2QVZiV0ttX1ZJR29GSXBteEpHbzNJX3JmNkpHRVk0QjMyUEM0cWF1VHZGbzJOSWcwc3RSY0pXejhKTVFzWDdDa3FtbzBKdk1KdDRXZGFQR2dQR1RfY1NtZS1QSWptUy1VNnJBM3BrbklyY2NVVkN4dlRnLXRkT3FJaGhfRTRq?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-14T18:27:44+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "Peru",
+    "score": 4.0,
+    "is_novel": false,
+    "related": 6,
+    "score_reasons": [],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.5
+  },
+  {
+    "id": "4676ad27d487",
+    "title": "EMA Recommends mRNA Flu Shot, Oral LDL Drug, Nasal Spray",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNElGN3NRcTZMdHNQV0h2T0xQSWZXd1dEUENPYnZLR1otMjFMbG90eld3SjZ4VzBzRkZrRlFqUjlWUURHa1BFZ1dWMmtwekRiQXptRzd3YlBIUXAzbVRwdkt4ckZJS3FnTG1kU2JrTjRRcF9mOHZyNDRqSTRtcC16YTRweTBCUkhnOFpRWmJxNlJWS2dIUFo3MndVNkVQa3dDcmw0MDdScw?oc=5",
+    "domain": "medscape.com",
+    "outlet": "Medscape",
+    "tier": "trade",
+    "published_at": "2026-12-14T11:07:53+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "7a62e3832183",
@@ -362,48 +451,48 @@
     "base_score": 4.0
   },
   {
-    "id": "c12a69195065",
-    "title": "Bangladesh records three more dengue deaths, yearly toll reaches 550",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GTnZWZXhFMlZwNUdTNFUyM0NGRE9KcnU2MHBxZnpqT2dmeVBUSndjWFBhNVV4RzI0cDFzdzlReHVNeHd6NWU2bm1GcHJTaEk?oc=5",
-    "domain": "bdnews24.com",
-    "outlet": "bdnews24.com",
+    "id": "d7e8d8709fb8",
+    "title": "Zimbabwe: 12 Hippos Found Dead Along Hunyani River in Suspected Anthrax Outbreak",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vUWN0Y0o3UHZwT3ZxVTNYRDRjX3JnOTNReHVwb2pxWmpyd1lNREdnUXZZLVFnWXlkeHlIeGlJUWszenI4Q2Z3bjZFSUFHaEJ4RjJ2LVJXbUQ2V1U?oc=5",
+    "domain": "allafrica.com",
+    "outlet": "allAfrica.com",
     "tier": "local",
-    "published_at": "2026-12-13T11:59:00+00:00",
+    "published_at": "2026-12-14T07:30:25+00:00",
     "pathogens": [
-      "Dengue"
+      "Anthrax"
     ],
-    "location": "Bangladesh",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 21,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
-  },
-  {
-    "id": "e782504e2e43",
-    "title": "The incidence of influenza and acute respiratory viral infections has sharply increased in Kyiv region — more than 11,000 cases in a week",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQkdJenRMN3ZVWG5hVmx6NEhVMnpXdEVETFBjYi0wTkxRaEVZcndiN1lXSEU1dVczZktEWHdHbVEwcVNiUzBoSmpLMnNjTmJtSUVuZlRtdnVhamZ2aHBvMHpwb043dV93R3R5bXM1YWx1MXhSeHV1XzVoQzR1MS04UlJfZlVRQ1V3VlVVLW9FeWtSUUkxOUdQYzNDYnpqNGRvcVVNMmtZWTFsQTdqcUpPOE1ndWJrT0ZMdzR6NENnZFZEXzE2V2RXSGo4eE4waHM1VDBYcTVjU2dLclJSeXFSOFZRX1o4aG1NNXZ0am130gHsAUFVX3lxTE14bE90YlI5elIyT0pxYTQ4NU5NZXpCa0RlLXRYN0ZsTWR4bWNGbjg1Nl96aVdIQzJxeUpaMDROQ1FMZGZQaTBBUjBPSnFWay1NRHRPVlAydjNsdDRoTjNwR0lRc1Btak5vcDF2ZzVPZURtejhHaXAzRV9WQ0RfMnRPaElFVHg1Z2Yzb3BuaGdjdE1lbjZhSmRjQXZqLUM3SXdtU0ZfODg4SVhELVJINkFZWEQ4UWZJYW8wVEVRdWxTZndEVXk2ZG1udlp3QTI1aEV1bkpiNmtYRFJNd1lFdllIOUJ5cUFXR1R6dmlY?oc=5",
-    "domain": "unn.ua",
-    "outlet": "Українські Національні Новини (УНН)",
-    "tier": "local",
-    "published_at": "2026-12-14T12:17:29+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "Ukraine",
-    "score": 4.0,
+    "location": "Zimbabwe",
+    "score": 4.5,
     "is_novel": true,
-    "related": 0,
+    "related": 2,
     "score_reasons": [
       "novel"
     ],
     "ref": "",
     "topic": "",
     "base_score": 4.0
+  },
+  {
+    "id": "00df2f92012c",
+    "title": "Family of girl killed in Kent meningitis outbreak call for vaccine change | ITV News",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFBUM1ZOQ05XeUlwZUo2Q3Z0UjZHcFo0Rng2SVpJaXpNNWNWQkNXY1U1RmctNGQtQURCQVI5eW5RVFR5ZTA1VmNpNWc1SS0wZ3lkR2MzREVUYnBkeTJ6eUNlUTh0Wjd0cVFIcmduVjU0Y3RQNlYtaHhDRGVTb0ttZS1raWd5YndsSGNUQ2hGSnJNSjlzdGIxSmxiNzRkRENkRGpZTWlwOENMQXV3WlE?oc=5",
+    "domain": "itv.com",
+    "outlet": "ITVX",
+    "tier": "local",
+    "published_at": "2026-12-14T06:35:57+00:00",
+    "pathogens": [
+      "Meningitis"
+    ],
+    "location": "United Kingdom",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 4,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
   },
   {
     "id": "23a6fc321a04",
@@ -453,38 +542,14 @@
     "base_score": 4.0
   },
   {
-    "id": "d7e8d8709fb8",
-    "title": "Zimbabwe: 12 Hippos Found Dead Along Hunyani River in Suspected Anthrax Outbreak",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vUWN0Y0o3UHZwT3ZxVTNYRDRjX3JnOTNReHVwb2pxWmpyd1lNREdnUXZZLVFnWXlkeHlIeGlJUWszenI4Q2Z3bjZFSUFHaEJ4RjJ2LVJXbUQ2V1U?oc=5",
-    "domain": "allafrica.com",
-    "outlet": "allAfrica.com",
-    "tier": "local",
-    "published_at": "2026-12-14T07:30:25+00:00",
-    "pathogens": [
-      "Anthrax"
-    ],
-    "location": "Zimbabwe",
-    "score": 4.25,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "fd1c2c925979",
-    "title": "Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX1RvaG1mMmNJVEx3Mmg0VXYwQUxGTHl1ZktHNG9MVlVHVTkxS2tWS3p1ZDZzNm5OSUp5MnBWMWtqWGdnMXlENGtBUXhBb1Q4YVFuamppdUtTTlpQYVU2elRrazluOHpjZFc3aTJkcHVJMTdycmdWSkRPMWtGazJINkUyMDZXWW1rNnZWeWpYck52ZHRvSllCek5qTjNOOVRlN25WeWg4aW9CQVYwRWcyOHhZcTdjMmdqcGZ3ZDM1MGhOMjI2Ny1WUlVGU2NTQXhiT1dz?oc=5",
+    "id": "eb9030edf9b8",
+    "title": "Nuravax Inc. Announces First Milestone in Phase 1 Study of Novel Dual Vaccine Targeting Two Hallmarks of Alzheimer's Pathology",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORWZtYXBZdk5VeElrSmkzaEM4TTFkZ0s4NlJwN2NhSm9nT2tHbjdZYWpTSHlpV0VvYTRXeFluTDdZSmp4cUFnUEZJRV9lMk14SFlHajVRTmlSNC1pemoxTDBYN1Jtck92S2xfeFhCd0M0UHJoLTZwT2xjR05JTnJYVDlyZGgzSnh2V0FQVWpEajhaQXprTVBqZldIVkZERDFwc1pOZzIwY1RyR3d3NHR2Q0R1ZHVfMjlVcmxkTHdxX1hLQkgyR3cxOFJkOXo3S1VZMlM3a29wck15RHMwX21MYnlMUFdjODNlM0FabkxlWXFhMmZBYlFZ?oc=5",
     "domain": "biospace.com",
     "outlet": "BioSpace",
     "tier": "trade",
-    "published_at": "2026-12-14T15:32:15+00:00",
-    "pathogens": [
-      "Meningitis"
-    ],
+    "published_at": "2026-12-14T14:34:07+00:00",
+    "pathogens": [],
     "location": "",
     "score": 4.5,
     "is_novel": false,
@@ -546,7 +611,7 @@
     "title": "Quick takes: Japan pledges millions to CEPI, Congress blocks Trump’s research plan, new bipartisan bill on vaccine injury",
     "url": "https://www.cidrap.umn.edu/public-health/quick-takes-japan-pledges-millions-cepi-congress-blocks-trump-s-research-plan-new",
     "domain": "cidrap.umn.edu",
-    "outlet": "cidrap.umn.edu",
+    "outlet": "CIDRAP",
     "tier": "trade",
     "published_at": "2026-12-14T20:28:00+00:00",
     "pathogens": [],
@@ -560,29 +625,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "f021019fd1ec",
-    "title": "Gov. DeWine set to address measles outbreak after unvaccinated Wayne County teen dies",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0hLTUYzUXJULVVxZzZURDVjZGFnWmtVMDRtakxleEk1STB0VkNjY2x1VzBsWTFqZi0tUER1YnYtMGtxNy0zeDFOVkk1b0duM1BVbW5pQ3FlZWVMSWFjLVNIZXFJckZNRjVEQWFna1FCVzJMajAwZHlPR3JCNDB0LTA0UlFJdVlHSXE4QVVBT0xOTUpOREYxenRUdldjWHh6REVhY2FHdXhYdFU4bVRZM3BhOXJBMGJKVXhYV2VoNA?oc=5",
-    "domain": "abc6onyourside.com",
-    "outlet": "WSYX",
-    "tier": "local",
-    "published_at": "2026-12-14T20:45:08+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Wayne County",
-    "score": 5.25,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   },
   {
     "id": "328b26f62e22",
@@ -620,7 +662,7 @@
     "location": "India",
     "score": 6.5,
     "is_novel": false,
-    "related": 25,
+    "related": 35,
     "score_reasons": [
       "mortality"
     ],
@@ -629,66 +671,48 @@
     "base_score": 3.5
   },
   {
-    "id": "4481b3c27e8e",
-    "title": "Peru declares nationwide dengue emergency as El Niño heat fuels outbreak",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjNqWDlCVHdNYXFMclFiUlBHMmZXTHBZWTVBb1VBQmU4dC1kelF2QVZiV0ttX1ZJR29GSXBteEpHbzNJX3JmNkpHRVk0QjMyUEM0cWF1VHZGbzJOSWcwc3RSY0pXejhKTVFzWDdDa3FtbzBKdk1KdDRXZGFQR2dQR1RfY1NtZS1QSWptUy1VNnJBM3BrbklyY2NVVkN4dlRnLXRkT3FJaGhfRTRq?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-12-14T18:27:44+00:00",
+    "id": "c12a69195065",
+    "title": "Bangladesh records three more dengue deaths, yearly toll reaches 550",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GTnZWZXhFMlZwNUdTNFUyM0NGRE9KcnU2MHBxZnpqT2dmeVBUSndjWFBhNVV4RzI0cDFzdzlReHVNeHd6NWU2bm1GcHJTaEk?oc=5",
+    "domain": "bdnews24.com",
+    "outlet": "bdnews24.com",
+    "tier": "local",
+    "published_at": "2026-12-13T11:59:00+00:00",
     "pathogens": [
       "Dengue"
     ],
-    "location": "Peru",
-    "score": 3.5,
+    "location": "Bangladesh",
+    "score": 6.5,
     "is_novel": false,
-    "related": 4,
-    "score_reasons": [],
-    "ref": "",
-    "topic": "",
-    "base_score": 2.5
-  },
-  {
-    "id": "00df2f92012c",
-    "title": "Family of girl killed in Kent meningitis outbreak call for vaccine change | ITV News",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFBUM1ZOQ05XeUlwZUo2Q3Z0UjZHcFo0Rng2SVpJaXpNNWNWQkNXY1U1RmctNGQtQURCQVI5eW5RVFR5ZTA1VmNpNWc1SS0wZ3lkR2MzREVUYnBkeTJ6eUNlUTh0Wjd0cVFIcmduVjU0Y3RQNlYtaHhDRGVTb0ttZS1raWd5YndsSGNUQ2hGSnJNSjlzdGIxSmxiNzRkRENkRGpZTWlwOENMQXV3WlE?oc=5",
-    "domain": "itv.com",
-    "outlet": "ITVX",
-    "tier": "local",
-    "published_at": "2026-12-14T06:35:57+00:00",
-    "pathogens": [
-      "Meningitis"
-    ],
-    "location": "United Kingdom",
-    "score": 4.25,
-    "is_novel": false,
-    "related": 3,
+    "related": 23,
     "score_reasons": [
       "mortality"
     ],
     "ref": "",
-    "topic": "policy",
+    "topic": "",
     "base_score": 3.5
   },
   {
-    "id": "eb9030edf9b8",
-    "title": "Nuravax Inc. Announces First Milestone in Phase 1 Study of Novel Dual Vaccine Targeting Two Hallmarks of Alzheimer's Pathology",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORWZtYXBZdk5VeElrSmkzaEM4TTFkZ0s4NlJwN2NhSm9nT2tHbjdZYWpTSHlpV0VvYTRXeFluTDdZSmp4cUFnUEZJRV9lMk14SFlHajVRTmlSNC1pemoxTDBYN1Jtck92S2xfeFhCd0M0UHJoLTZwT2xjR05JTnJYVDlyZGgzSnh2V0FQVWpEajhaQXprTVBqZldIVkZERDFwc1pOZzIwY1RyR3d3NHR2Q0R1ZHVfMjlVcmxkTHdxX1hLQkgyR3cxOFJkOXo3S1VZMlM3a29wck15RHMwX21MYnlMUFdjODNlM0FabkxlWXFhMmZBYlFZ?oc=5",
-    "domain": "biospace.com",
-    "outlet": "BioSpace",
-    "tier": "trade",
-    "published_at": "2026-12-14T14:34:07+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
+    "id": "e782504e2e43",
+    "title": "The incidence of influenza and acute respiratory viral infections has sharply increased in Kyiv region — more than 11,000 cases in a week",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQkdJenRMN3ZVWG5hVmx6NEhVMnpXdEVETFBjYi0wTkxRaEVZcndiN1lXSEU1dVczZktEWHdHbVEwcVNiUzBoSmpLMnNjTmJtSUVuZlRtdnVhamZ2aHBvMHpwb043dV93R3R5bXM1YWx1MXhSeHV1XzVoQzR1MS04UlJfZlVRQ1V3VlVVLW9FeWtSUUkxOUdQYzNDYnpqNGRvcVVNMmtZWTFsQTdqcUpPOE1ndWJrT0ZMdzR6NENnZFZEXzE2V2RXSGo4eE4waHM1VDBYcTVjU2dLclJSeXFSOFZRX1o4aG1NNXZ0am130gHsAUFVX3lxTE14bE90YlI5elIyT0pxYTQ4NU5NZXpCa0RlLXRYN0ZsTWR4bWNGbjg1Nl96aVdIQzJxeUpaMDROQ1FMZGZQaTBBUjBPSnFWay1NRHRPVlAydjNsdDRoTjNwR0lRc1Btak5vcDF2ZzVPZURtejhHaXAzRV9WQ0RfMnRPaElFVHg1Z2Yzb3BuaGdjdE1lbjZhSmRjQXZqLUM3SXdtU0ZfODg4SVhELVJINkFZWEQ4UWZJYW8wVEVRdWxTZndEVXk2ZG1udlp3QTI1aEV1bkpiNmtYRFJNd1lFdllIOUJ5cUFXR1R6dmlY?oc=5",
+    "domain": "unn.ua",
+    "outlet": "Українські Національні Новини (УНН)",
+    "tier": "local",
+    "published_at": "2026-12-14T12:17:29+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "Ukraine",
+    "score": 4.0,
+    "is_novel": true,
     "related": 0,
     "score_reasons": [
-      "policy_topic"
+      "novel"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
+    "topic": "",
+    "base_score": 4.0
   },
   {
     "id": "9fd1b86d4a58",
@@ -714,38 +738,14 @@
     "base_score": 6.0
   },
   {
-    "id": "5ca31edea37f",
-    "title": "Two Polio Workers Killed in Shooting in Bajaur During Vaccination Drive",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGh1R3dDbEphdWR1a0U0UU5nS0NkQk9ZdWlzbHk5akF0RlIzS0daTFNPcTFobkNxWW5NRGlHQ2R4S3lHaFdvaWJwanZIRUI0NVVhWm9sOTdOYXhfcmY2LVBUbG5uam0xRHdsTVRjQjJkS3R3SFlWQnJJWTN4MG5NQmN5MVNIRUFwRG5mclRiMUJGZw?oc=5",
-    "domain": "urdupoint.com",
-    "outlet": "UrduPoint",
-    "tier": "local",
-    "published_at": "2026-12-14T13:05:22+00:00",
-    "pathogens": [
-      "Polio"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
-    "id": "4676ad27d487",
-    "title": "EMA Recommends mRNA Flu Shot, Oral LDL Drug, Nasal Spray",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNElGN3NRcTZMdHNQV0h2T0xQSWZXd1dEUENPYnZLR1otMjFMbG90eld3SjZ4VzBzRkZrRlFqUjlWUURHa1BFZ1dWMmtwekRiQXptRzd3YlBIUXAzbVRwdkt4ckZJS3FnTG1kU2JrTjRRcF9mOHZyNDRqSTRtcC16YTRweTBCUkhnOFpRWmJxNlJWS2dIUFo3MndVNkVQa3dDcmw0MDdScw?oc=5",
-    "domain": "medscape.com",
-    "outlet": "Medscape",
+    "id": "7e143a85a748",
+    "title": "Apollo Therapeutics Announces Positive Phase 1 Immunogenicity Data for APL-10456, the First Pan-Rhinovirus Vaccine for the Prevention of COPD Exacerbations",
+    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOakN6VEhjTDRmTk05cTRPeVU1dlZWQ0Z2bFBETWFQWlNwRDNzSTlUcWpNM1dPeHliS1Rwb2JuTk9ZZDE3Ql9acElxM05Cd2ZjUGE4WnZWNF9rMmJURVVCRnowdU1QQ0pDT1MtLW83d0Vmc2VreGpzclVkTF9zY0dEM1lhWTNadHVIejR3U0J6ckZseEMzNnpLT2tCTEduZGRyTGh2djBydWFTSHB5WjVSX3ZPUDJ2Umk0bkswN29QbUtPODU1QUZaXzJwRVJLckpRZUNPTXpYX1lYTGx2MmJYMUo0elI0aWZwZHJ4MC1JQUIyOS01b0lmd3c5dXlGdVVIcE9UZkU1b0h1SmxYc3pVTTZjdVVnWE1xYkx6N19Zbw?oc=5",
+    "domain": "biospace.com",
+    "outlet": "BioSpace",
     "tier": "trade",
-    "published_at": "2026-12-14T11:07:53+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
+    "published_at": "2026-12-14T13:35:57+00:00",
+    "pathogens": [],
     "location": "",
     "score": 4.5,
     "is_novel": false,
@@ -769,9 +769,9 @@
       "Typhus"
     ],
     "location": "California",
-    "score": 6.0,
+    "score": 6.5,
     "is_novel": true,
-    "related": 4,
+    "related": 6,
     "score_reasons": [
       "novel"
     ],
@@ -780,48 +780,71 @@
     "base_score": 5.0
   },
   {
-    "id": "8601d9343fdf",
-    "title": "Shelby health dept. urges measles vaccination after Wayne County teen’s death",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdWZpd0d0cHlEWlkwME5sTE9xTTZqYm9HQTVrSVF1eEQ4R0llbVA3UmJJTExVaUs2LTBWVlR5WGRZT2oxdERySU93Y3FRNUcyTjR6UkNZX2x1NUhiUjFuekR4ZUY5Mm43bWxVVmhvSHhnYlc2OUJ6NkJacV9LRkRnVmdNcVo?oc=5",
-    "domain": "richlandsource.com",
-    "outlet": "Richland Source",
+    "id": "5ca31edea37f",
+    "title": "Two Polio Workers Killed in Shooting in Bajaur During Vaccination Drive",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGh1R3dDbEphdWR1a0U0UU5nS0NkQk9ZdWlzbHk5akF0RlIzS0daTFNPcTFobkNxWW5NRGlHQ2R4S3lHaFdvaWJwanZIRUI0NVVhWm9sOTdOYXhfcmY2LVBUbG5uam0xRHdsTVRjQjJkS3R3SFlWQnJJWTN4MG5NQmN5MVNIRUFwRG5mclRiMUJGZw?oc=5",
+    "domain": "urdupoint.com",
+    "outlet": "UrduPoint",
     "tier": "local",
-    "published_at": "2026-12-14T22:00:00+00:00",
+    "published_at": "2026-12-14T13:05:22+00:00",
+    "pathogens": [
+      "Polio"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
+    "id": "f021019fd1ec",
+    "title": "Gov. DeWine set to address measles outbreak after unvaccinated Wayne County teen dies",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0hLTUYzUXJULVVxZzZURDVjZGFnWmtVMDRtakxleEk1STB0VkNjY2x1VzBsWTFqZi0tUER1YnYtMGtxNy0zeDFOVkk1b0duM1BVbW5pQ3FlZWVMSWFjLVNIZXFJckZNRjVEQWFna1FCVzJMajAwZHlPR3JCNDB0LTA0UlFJdVlHSXE4QVVBT0xOTUpOREYxenRUdldjWHh6REVhY2FHdXhYdFU4bVRZM3BhOXJBMGJKVXhYV2VoNA?oc=5",
+    "domain": "abc6onyourside.com",
+    "outlet": "WSYX",
+    "tier": "local",
+    "published_at": "2026-12-14T20:45:08+00:00",
     "pathogens": [
       "Measles"
     ],
     "location": "Wayne County",
-    "score": 5.0,
+    "score": 5.5,
     "is_novel": false,
-    "related": 0,
+    "related": 2,
     "score_reasons": [
       "mortality",
       "us"
     ],
     "ref": "",
-    "topic": "policy",
+    "topic": "",
     "base_score": 5.0
   },
   {
-    "id": "4554043b5cf2",
-    "title": "CIA, State Department Treated American Protesters Who Opposed Vaccine Mandates Like National Security Threat",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQkI3V3RTNDB6cmx2QzdIcVZFR19Da1ZhS3pwX3l5ZDQzTkFNd1NCR1otVS1QWjVfd2JtdF9abmM0V3IzakxZMnNLT3RlRXZEb2d3eGJEeGE1U2RTcFE0eFZFdjd2TzV2TDE3VDIwdUI5ZUFkdklmSzBMS19weTlSSTZITjhlcW9z?oc=5",
-    "domain": "aol.com",
-    "outlet": "AOL.com",
+    "id": "3497ac7a3b0b",
+    "title": "‘Her tears turned red with blood’ - dad recalls daughter's death from meningitis",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaUYzUTB0dDdybU9fc0dBU1pQSlZuNFYzRGhLZGlsTWR0SjhkbWc5QW1mdnVYQzZSRGhKUm5pNmFwcHYyc3RqQnBVdy1tYS00Zk5UdnhXRkhralkwSjhidmZwaWF3SEEwV19rMjVQOTVRMkJLRTN3a0FIZUlhd25mWDJ0N3lpYnM?oc=5",
+    "domain": "thesun.co.uk",
+    "outlet": "The Sun",
     "tier": "local",
-    "published_at": "2026-12-13T18:16:16+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.5,
+    "published_at": "2026-12-14T11:56:00+00:00",
+    "pathogens": [
+      "Meningitis"
+    ],
+    "location": "United Kingdom",
+    "score": 3.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "policy",
-      "us"
+      "mortality"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
+    "topic": "",
+    "base_score": 3.5
   },
   {
     "id": "c257eb719269",
@@ -846,27 +869,25 @@
     "base_score": 5.0
   },
   {
-    "id": "b3faf0d7dbfa",
-    "title": "Texas lawmakers say screwworm requires urgency Trump had with COVID-19 vaccine",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON1A4R2NBSjB5QnJNcm1DZERPbWV0TWlUckgwS0ZNZFVBd1RobHQ3ZnlRcGoxYzRvMmc0cVIxVy1wV1VCOHRSbFFiajRrWnlnZjNIU3k4bWpKTEYtc2VnQXZ1b3N2dUVkS0N1LVJicTExWkVsclZiYUZnOGZncG9ENUp0OU5YeXJGUFpGYTdHRDE2UTF5eXdtdFRFZVVLbG90d1lYVUlvLUxxbHpnY3ZXSjljTE82TlhQNUJSQXJZcFZaOXdKM0RNLWtqdUdBQmRqTFpaLTZsV19DQdIB3wFBVV95cUxPSE5KYmZPSDNHTURwM3ZmVG95aWMtTWNSMHBYcHpwZ01sQkVVZ2k2aGNhbEtwNDJJZnZmLTFyVE9nSFFtYUtORUUwZHB3MEhNajBPcUtYd3FMQUlRelNqZkt5eDA5YlVxSkFzOVZDYVUwSlhnT0NvbWk2X0pqNjVyejBpY3FsMnpfbm1xZFFKN1V0RFBocEtldTU1T3JDNEpMOFdVdHNSaC1WUHAxR0twcWQ0T0lwMjBaUzNZM3BxQ3Bscmh0R0J5N1V1UTRCZHFrSHpDSy1ULWlEazNZQ200?oc=5",
-    "domain": "dcnewsnow.com",
-    "outlet": "DC News Now",
+    "id": "4554043b5cf2",
+    "title": "CIA, State Department Treated American Protesters Who Opposed Vaccine Mandates Like National Security Threat",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQkI3V3RTNDB6cmx2QzdIcVZFR19Da1ZhS3pwX3l5ZDQzTkFNd1NCR1otVS1QWjVfd2JtdF9abmM0V3IzakxZMnNLT3RlRXZEb2d3eGJEeGE1U2RTcFE0eFZFdjd2TzV2TDE3VDIwdUI5ZUFkdklmSzBMS19weTlSSTZITjhlcW9z?oc=5",
+    "domain": "aol.com",
+    "outlet": "AOL.com",
     "tier": "local",
-    "published_at": "2026-12-14T22:48:58+00:00",
-    "pathogens": [
-      "Screwworm",
-      "COVID-19"
-    ],
-    "location": "Texas",
-    "score": 2.5,
+    "published_at": "2026-12-13T18:16:16+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
+      "policy",
       "us"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 2.5
+    "base_score": 4.5
   },
   {
     "id": "0ffb39babaeb",
@@ -934,26 +955,26 @@
     "base_score": 7.5
   },
   {
-    "id": "83a506631a45",
-    "title": "Dengue Death Sparks Protest, NSU Complain Against 30 Students",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaFNZSE1XeE5nODBVS2p3VW9KQmxKMzFiYmN1Q1NCT2swSkxLVU9zcEYybzRWcmR1dDFXYXNQd2V5RjI0cjJQZFF3VTdrcVpLYXp1TmNHNnpvekpjZEFucGIwTUNIX2pNZmhNbEMwbkZ2Q2NNanhwd0doc0RuODNOUHBWTlkyVkJPdG8yMnJ0NmRYVi1xclh0NEhkdm9GeWlhTzVpZDd1YzZINzVEMFExUl8ya2xjTHFKeXg4MEZaemQ0V0Y1aUlrNkFnY9IB0AFBVV95cUxOQV8zQW1hQVdfd0JTTVYzSFhlOEZnREo0ZEkyV1ByOVlTMGVKVkhDV0ZMa1RyN1FEM3NsdEZPUEVMc1ZGakhEd0o4TEtaZTRNVG5paEIxNTdPV0RHUm53MmZnbXdkZVJPSmVPWkFDd3FqNzdQd2R5Y0NmUGt6LWlkMlQwdlJBa2xjeG5OdnNDc3MxbWZxYXRMcnlpY1BoZEhmSlFsSHRlclJKUE91QWVJSWVqMndWVVUwYk5RaUNzbTZOMVpYRUhoV1N6bGF4U3Fm?oc=5",
-    "domain": "deccanchronicle.com",
-    "outlet": "Deccan Chronicle",
+    "id": "cd6cfd71e1e7",
+    "title": "Screwworm outbreak spreads to Kleberg County as Texas restricts movement of warm-blooded animals",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVEJ5RnpOMEtkcjNidlE5UWNHbUZNVk5yRTFaWmQtblBmeElTY0QzMS1ab3owTUJwY1lzSDE5RWJRU2wtWnFhNEdMa1FzWENrazZoNGk1Q1dmWGpmZ2htRUFBQWNxZmRsQTdlZnNxbTAzSF9RYnNxck85Z3J2MTRQOFFyYVNjbGxMZF9SVFpWSkdEd3VmbVdzaFozUTV4djhyTFVxelVrNDFKdW5IYndOVWZOQ05aWFpySE1rdHIwZWpibWNIbkxZRjl1ak9YMmtt?oc=5",
+    "domain": "kristv.com",
+    "outlet": "KRIS 6 News Corpus Christi",
     "tier": "local",
-    "published_at": "2026-12-14T16:26:56+00:00",
+    "published_at": "2026-12-14T20:43:21+00:00",
     "pathogens": [
-      "Dengue"
+      "Screwworm"
     ],
-    "location": "",
-    "score": 3.5,
+    "location": "Texas",
+    "score": 3.25,
     "is_novel": false,
-    "related": 0,
+    "related": 3,
     "score_reasons": [
-      "mortality"
+      "us"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 3.5
+    "base_score": 2.5
   },
   {
     "id": "bb3b6816a7f8",
@@ -976,24 +997,46 @@
     "base_score": 2.5
   },
   {
-    "id": "7e143a85a748",
-    "title": "Apollo Therapeutics Announces Positive Phase 1 Immunogenicity Data for APL-10456, the First Pan-Rhinovirus Vaccine for the Prevention of COPD Exacerbations",
-    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOakN6VEhjTDRmTk05cTRPeVU1dlZWQ0Z2bFBETWFQWlNwRDNzSTlUcWpNM1dPeHliS1Rwb2JuTk9ZZDE3Ql9acElxM05Cd2ZjUGE4WnZWNF9rMmJURVVCRnowdU1QQ0pDT1MtLW83d0Vmc2VreGpzclVkTF9zY0dEM1lhWTNadHVIejR3U0J6ckZseEMzNnpLT2tCTEduZGRyTGh2djBydWFTSHB5WjVSX3ZPUDJ2Umk0bkswN29QbUtPODU1QUZaXzJwRVJLckpRZUNPTXpYX1lYTGx2MmJYMUo0elI0aWZwZHJ4MC1JQUIyOS01b0lmd3c5dXlGdVVIcE9UZkU1b0h1SmxYc3pVTTZjdVVnWE1xYkx6N19Zbw?oc=5",
-    "domain": "biospace.com",
-    "outlet": "BioSpace",
-    "tier": "trade",
-    "published_at": "2026-12-14T13:35:57+00:00",
-    "pathogens": [],
+    "id": "83a506631a45",
+    "title": "Dengue Death Sparks Protest, NSU Complain Against 30 Students",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaFNZSE1XeE5nODBVS2p3VW9KQmxKMzFiYmN1Q1NCT2swSkxLVU9zcEYybzRWcmR1dDFXYXNQd2V5RjI0cjJQZFF3VTdrcVpLYXp1TmNHNnpvekpjZEFucGIwTUNIX2pNZmhNbEMwbkZ2Q2NNanhwd0doc0RuODNOUHBWTlkyVkJPdG8yMnJ0NmRYVi1xclh0NEhkdm9GeWlhTzVpZDd1YzZINzVEMFExUl8ya2xjTHFKeXg4MEZaemQ0V0Y1aUlrNkFnY9IB0AFBVV95cUxOQV8zQW1hQVdfd0JTTVYzSFhlOEZnREo0ZEkyV1ByOVlTMGVKVkhDV0ZMa1RyN1FEM3NsdEZPUEVMc1ZGakhEd0o4TEtaZTRNVG5paEIxNTdPV0RHUm53MmZnbXdkZVJPSmVPWkFDd3FqNzdQd2R5Y0NmUGt6LWlkMlQwdlJBa2xjeG5OdnNDc3MxbWZxYXRMcnlpY1BoZEhmSlFsSHRlclJKUE91QWVJSWVqMndWVVUwYk5RaUNzbTZOMVpYRUhoV1N6bGF4U3Fm?oc=5",
+    "domain": "deccanchronicle.com",
+    "outlet": "Deccan Chronicle",
+    "tier": "local",
+    "published_at": "2026-12-14T16:26:56+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
     "location": "",
-    "score": 4.5,
+    "score": 3.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "policy_topic"
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
+    "id": "bc3b45418b4c",
+    "title": "EXCLUSIVE: Gavi Investigators Question US$615,188 In DR Congo Health Ministry Vaccine Contracts As One Airline Took Nearly 70 Per Cent Of The Programme's Procurement Money",
+    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPX0pKWFhrM1ZUYmQxTFpZRzd2aEZpVlVKRXpaMFJSTUhmcm8xU241UUxDbFAwWktJUV9FM1BBQ0hlUTZ1LU5ncHN1VGhHTElmbHpzZjdVWjBoWS1zUWRJSTJVSkpQZ1hfdVQ3TnAwUmVrTFNmN3cyOHRsOVhJSk1tMjhpRzFkN0xRQ00yNUNYa0pNQkJsMGlLckZLZnR1V3o3U0FrVm5pQzQ0a1EzU1ZyNW95d1FSTG1fTUFyUzFrYmY5dlpfS0pCaHpjZmpUcGlFWkZNNklxWnROQU1OTEt3M0ZobFhzekc1MFJhbk5GdXFYejVUbnlyWlphVzBZd19HeWtncURhUGJabDVHYWhGY3c3NmNiTzZ0dy0xTTB6V2p5UGJ4cVgtMk1zb0E?oc=5",
+    "domain": "secretsreporter.com",
+    "outlet": "Secret Reporters",
+    "tier": "local",
+    "published_at": "2026-12-13T17:23:35+00:00",
+    "pathogens": [],
+    "location": "Congo",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 4.5
+    "base_score": 2.5
   },
   {
     "id": "d900edc9044e",
@@ -1007,26 +1050,6 @@
       "Rabies"
     ],
     "location": "Burlington County",
-    "score": 2.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 2.5
-  },
-  {
-    "id": "bc3b45418b4c",
-    "title": "EXCLUSIVE: Gavi Investigators Question US$615,188 In DR Congo Health Ministry Vaccine Contracts As One Airline Took Nearly 70 Per Cent Of The Programme's Procurement Money",
-    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPX0pKWFhrM1ZUYmQxTFpZRzd2aEZpVlVKRXpaMFJSTUhmcm8xU241UUxDbFAwWktJUV9FM1BBQ0hlUTZ1LU5ncHN1VGhHTElmbHpzZjdVWjBoWS1zUWRJSTJVSkpQZ1hfdVQ3TnAwUmVrTFNmN3cyOHRsOVhJSk1tMjhpRzFkN0xRQ00yNUNYa0pNQkJsMGlLckZLZnR1V3o3U0FrVm5pQzQ0a1EzU1ZyNW95d1FSTG1fTUFyUzFrYmY5dlpfS0pCaHpjZmpUcGlFWkZNNklxWnROQU1OTEt3M0ZobFhzekc1MFJhbk5GdXFYejVUbnlyWlphVzBZd19HeWtncURhUGJabDVHYWhGY3c3NmNiTzZ0dy0xTTB6V2p5UGJ4cVgtMk1zb0E?oc=5",
-    "domain": "secretsreporter.com",
-    "outlet": "Secret Reporters",
-    "tier": "local",
-    "published_at": "2026-12-13T17:23:35+00:00",
-    "pathogens": [],
-    "location": "Congo",
     "score": 2.5,
     "is_novel": false,
     "related": 0,
@@ -1103,6 +1126,51 @@
     "base_score": 5.5
   },
   {
+    "id": "05da9c1fbb98",
+    "title": "Student group demands answers from IIUM over rubella outbreak",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVNoaWYxZGdKMnFUMDhVVjJ1U0Vobll1UFpEZzVlbHVtcTNoVTkwbG45aUhjdWwxUTZNbm9rM3ZBWGZIMmc3NUoxVDJMdzB0QnJmR29Vb21yZmI4ZzFCNVpQRUk4MnNtOVFOZi1jRTNlTjJILVlucEVoWHAza0FYcVRjU2o1ZUkyMFZ1Zy1PZkY3LUltVXVnaDdEVFJNSHFxQlhGZEl6b0dRRzjSAbABQVVfeXFMTmR3Uk5qamxhY1hQcUFmUXByemRySktIUDkxemV4Vi15WmpZeVRlNmlZT3pqNGxvcFBJZEN4X0FTTUJsdS1lNFpKVG00REw2NU56LXM0WmtSNVdwZEZYd3dDb1FTSlNDS1IwM3JCR010dHg5UWJTS2RlS2NFa3AydTdwRXZhMUlQWFdOUXFSaC02TjdlaHF0VWMyc3JvRlpPUEJKUEp3MFgtQWZaMjJOSEo?oc=5",
+    "domain": "nst.com.my",
+    "outlet": "NST Online",
+    "tier": "local",
+    "published_at": "2026-12-12T06:10:28+00:00",
+    "pathogens": [
+      "Rubella"
+    ],
+    "location": "Malaysia",
+    "score": 4.5,
+    "is_novel": true,
+    "related": 2,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
+    "id": "6df67e6b8b1b",
+    "title": "Wisconsin's record-high measles outbreak likely to continue",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbXBFTjFzc3BnSHAtSkdYZl9NOENEUVJudERJbzVfNWE3ZHhoWFVBaWR0UHhtRUZuZS1zU3hRMnBMdWl5Z2UtWTlTR0szVnlQSURKTjItRmstMW9ibmJkUnhTQnNlMG9IQ3hHemJMRXFJaEdKTHlFc0RKNUxxay0wQ0M4MFpnMTZNR1lOZUZYQmk2TWh4WGFIeS05YjZ5UGsyMzhtSWpMSG9VU2VxUDVhN1YwQVE?oc=5",
+    "domain": "spectrumnews1.com",
+    "outlet": "Spectrum News",
+    "tier": "local",
+    "published_at": "2026-12-14T20:05:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Wisconsin",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "4ba579be4a9b",
     "title": "Singapore reports 14 mpox cases in a week as annual total hits record high",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGZqTmpfWXdMdnFiNnhwNjRudWhTQXZScDQ2Yll0REdZZmRYN19rQUlJQnROVjBVeldDVHBoOEJWcUxDRnl6Vl9ZVWxKN3c3X1RhRmdvZkRfQUdGQzlLckVJZzN1S1hTb0lXdEtwQ0JLeDMzMjVhWlNYSTdmU1A5NU5zWmM2OXpmRkpDM3FYTTh4TzNLdnhfa1Bud21TUFZpUWp3MkpRUlhoODNpa1Vj?oc=5",
@@ -1116,29 +1184,7 @@
     "location": "Singapore",
     "score": 7.0,
     "is_novel": true,
-    "related": 24,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "c6ad89fd9b0b",
-    "title": "'Serious implications': Taliban bar women from polio drives as Afghan cases nearly double",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRFpRRFNQTjRsV2k4UnA4aUl1bUl2bndxN0lEbkwtY3llYWc4VWRXcHdGWkk5U1Y3bFc5b25PUVJUcGlTekVLOVVrZGFsMHZwcFZmYm02S01wLUFuVVlkT2NxQ08xM0I5MFBBakNnS2JYamdWVXpjVkVNM2NVNC0xOXZYbWxSalcza3JrNDFHR1ZEek9HdE1rckJKblZCaWdsZjNpTXI3VjZ5ZjRLR09JNjZudkEtWFlHUG5mOU54dmJJVU5BTG1abFZ2VnlmMTdyZTNRRFAxYU5ORGRVYU1ZOFhxUlNva2NTWmNNcGF1QV9RM1NlNEdzZC1R0gH_AUFVX3lxTE9WaFdVei1GT3VhT1BDWWMwOE03SWdodHFvM0hJS2J2RGstTGJCaGd3OWdCOGRpaDc2RWY1MFhaWElhNXp6dFFNMXZHTjJmRkpCVU5jbHVuLVZ3YkJJZXJFUHFMVkRPQlhEbXdMNE0tUUlLNEhzclJKYWMxUEdkOXBVazUtZW1MeWpCWmxIaXA2X2JNbThfNUhtdlhpZVJxWHlVLUREWlN4TGRPVXplZlJyWWxXOUF0bENPV1B3UGpLaFJRMGZvMWZQbHlFNHFhUUZlZTlndnhQUjFXQVBfZTF1M0FMWGJtMHVma2EzcVdxalJja3ZzaEFtSEhrdWVGQQ?oc=5",
-    "domain": "indiatimes.com",
-    "outlet": "The Times of India",
-    "tier": "local",
-    "published_at": "2026-12-14T15:59:00+00:00",
-    "pathogens": [
-      "Polio"
-    ],
-    "location": "India",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
+    "related": 27,
     "score_reasons": [
       "novel"
     ],
@@ -1172,17 +1218,17 @@
     "base_score": 5.5
   },
   {
-    "id": "05da9c1fbb98",
-    "title": "Student group demands answers from IIUM over rubella outbreak",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVNoaWYxZGdKMnFUMDhVVjJ1U0Vobll1UFpEZzVlbHVtcTNoVTkwbG45aUhjdWwxUTZNbm9rM3ZBWGZIMmc3NUoxVDJMdzB0QnJmR29Vb21yZmI4ZzFCNVpQRUk4MnNtOVFOZi1jRTNlTjJILVlucEVoWHAza0FYcVRjU2o1ZUkyMFZ1Zy1PZkY3LUltVXVnaDdEVFJNSHFxQlhGZEl6b0dRRzjSAbABQVVfeXFMTmR3Uk5qamxhY1hQcUFmUXByemRySktIUDkxemV4Vi15WmpZeVRlNmlZT3pqNGxvcFBJZEN4X0FTTUJsdS1lNFpKVG00REw2NU56LXM0WmtSNVdwZEZYd3dDb1FTSlNDS1IwM3JCR010dHg5UWJTS2RlS2NFa3AydTdwRXZhMUlQWFdOUXFSaC02TjdlaHF0VWMyc3JvRlpPUEJKUEp3MFgtQWZaMjJOSEo?oc=5",
-    "domain": "nst.com.my",
-    "outlet": "NST Online",
+    "id": "c6ad89fd9b0b",
+    "title": "'Serious implications': Taliban bar women from polio drives as Afghan cases nearly double",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRFpRRFNQTjRsV2k4UnA4aUl1bUl2bndxN0lEbkwtY3llYWc4VWRXcHdGWkk5U1Y3bFc5b25PUVJUcGlTekVLOVVrZGFsMHZwcFZmYm02S01wLUFuVVlkT2NxQ08xM0I5MFBBakNnS2JYamdWVXpjVkVNM2NVNC0xOXZYbWxSalcza3JrNDFHR1ZEek9HdE1rckJKblZCaWdsZjNpTXI3VjZ5ZjRLR09JNjZudkEtWFlHUG5mOU54dmJJVU5BTG1abFZ2VnlmMTdyZTNRRFAxYU5ORGRVYU1ZOFhxUlNva2NTWmNNcGF1QV9RM1NlNEdzZC1R0gH_AUFVX3lxTE9WaFdVei1GT3VhT1BDWWMwOE03SWdodHFvM0hJS2J2RGstTGJCaGd3OWdCOGRpaDc2RWY1MFhaWElhNXp6dFFNMXZHTjJmRkpCVU5jbHVuLVZ3YkJJZXJFUHFMVkRPQlhEbXdMNE0tUUlLNEhzclJKYWMxUEdkOXBVazUtZW1MeWpCWmxIaXA2X2JNbThfNUhtdlhpZVJxWHlVLUREWlN4TGRPVXplZlJyWWxXOUF0bENPV1B3UGpLaFJRMGZvMWZQbHlFNHFhUUZlZTlndnhQUjFXQVBfZTF1M0FMWGJtMHVma2EzcVdxalJja3ZzaEFtSEhrdWVGQQ?oc=5",
+    "domain": "indiatimes.com",
+    "outlet": "The Times of India",
     "tier": "local",
-    "published_at": "2026-12-12T06:10:28+00:00",
+    "published_at": "2026-12-14T15:59:00+00:00",
     "pathogens": [
-      "Rubella"
+      "Polio"
     ],
-    "location": "Malaysia",
+    "location": "India",
     "score": 4.0,
     "is_novel": true,
     "related": 0,
@@ -1236,41 +1282,17 @@
     "base_score": 3.0
   },
   {
-    "id": "0d36d9351461",
-    "title": "Arizona flu and COVID cases spike before holidays",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhZ2RYN2xqTEZTdkwzdDdFTVd1SUc4em9fbTBuelV2ajBSbnppeDFfeG9CWFBObmFZZUg3ZkoxWlIyd2FjZzItVUxudDlFYlFUX0daWlU4eVFlaEhTS1pfQXhmWFRkQdIBa0FVX3lxTE83ZXFOZEthYnhta29Qa1RiWkFsUHNNUy12NVVidVIwb3hDZ1hwN1JQWGw4N0paQVhmdTJtTGFWMjFsUmtheVBWRS1jaldoUHI4dlA0UDN6UVlTOXExcjhjTTU0UUlVZHA0R3o0?oc=5",
-    "domain": "fox10phoenix.com",
-    "outlet": "FOX 10 Phoenix",
+    "id": "0dd8b9e15952",
+    "title": "Flu shot divide: Federal data reveals stark vaccination gaps at Northeast Florida hospitals",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQ0ZQRllZODFoRmkzeU40c2VKendkM3NOTnpBTHVDaXlHbjlVRmV5UFFmZEV6V1ZmMlQyVGJuRUp0ck9FMUxtdzBZaFJyU08yOXEyaUd4TGQ3VUJqV3c2QzVlTm1zYmdjWlp3dWRaY1hiLUxDWml5Q2lwRlhJRE5UcTczU3dWUF85dktBQlRCbHdWMDc1cmdCRjMxZ0JVTTNKMlpsLTVnZTJEMDR2eVc3WE9USzR0OS1tN2MwLUZ6Y3dtVnpCZDZXMzhRVFJoZFdEd1hldHd4c3lORldrdUFhS0JJemNRRExHS2NzdtIBgAJBVV95cUxQOThUZ2xiTkpaRnczZmpDQjZUdm52S1dOdTVDOTNXTWxncWw1MllHaEZCa3RFUmpkb2F4WXZFQVVVejJBQkpHWWw0ZC1iWlZlQTF4U0FIZHNEMktZZ0IwRUt4elJjYkRDX2Y0eFdad2g2bS1SZ01GOVNrZDltYXlOTnBWcDNqM0t5Q3Y4dlozNXZVRVVubzhKVzlXOGFET29xazMyX2pkT3d0UmlaLUlUc01uT0hxMmhmTERaWDd5ZXBKVkFiZVY4LVh2c3FydUFlczlWN0ktb1BsS19nS0tKaGstcHdRSFM5Z0tQV3ROYjlycUdSdHdGQm5tMG1JU1F5?oc=5",
+    "domain": "actionnewsjax.com",
+    "outlet": "Action News Jax",
     "tier": "local",
-    "published_at": "2026-12-13T04:09:25+00:00",
+    "published_at": "2026-12-14T22:46:13+00:00",
     "pathogens": [
-      "COVID-19",
       "Influenza"
     ],
-    "location": "Arizona",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "cd6cfd71e1e7",
-    "title": "Screwworm outbreak spreads to Kleberg County as Texas restricts movement of warm-blooded animals",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVEJ5RnpOMEtkcjNidlE5UWNHbUZNVk5yRTFaWmQtblBmeElTY0QzMS1ab3owTUJwY1lzSDE5RWJRU2wtWnFhNEdMa1FzWENrazZoNGk1Q1dmWGpmZ2htRUFBQWNxZmRsQTdlZnNxbTAzSF9RYnNxck85Z3J2MTRQOFFyYVNjbGxMZF9SVFpWSkdEd3VmbVdzaFozUTV4djhyTFVxelVrNDFKdW5IYndOVWZOQ05aWFpySE1rdHIwZWpibWNIbkxZRjl1ak9YMmtt?oc=5",
-    "domain": "kristv.com",
-    "outlet": "KRIS 6 News Corpus Christi",
-    "tier": "local",
-    "published_at": "2026-12-14T20:43:21+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "Texas",
+    "location": "Florida",
     "score": 2.5,
     "is_novel": false,
     "related": 0,
@@ -1278,33 +1300,8 @@
       "us"
     ],
     "ref": "",
-    "topic": "",
+    "topic": "policy",
     "base_score": 2.5
-  },
-  {
-    "id": "d672f73f7fd6",
-    "title": "North Carolina flu deaths rise to 45 this season",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUUhjS3ZjbmVfZHVUTnpNeWN2dmpWMGRFeGM2S2MwcVoyYjluRmVRUjUxQWxBUEliVnlCZm5IU0VIbmtEUXVVc21UNEFadnJWU2pfYkVnRXRiNVVjWkF2QkpzczkydUNNa0FpX1lvS2FHVUd6OV9BX1hQcmU2eWllWUhwc2g?oc=5",
-    "domain": "wcti12.com",
-    "outlet": "WCTI",
-    "tier": "local",
-    "published_at": "2026-12-11T20:20:41+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "North Carolina",
-    "score": 10.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us",
-      "novel",
-      "death_update"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 10.0
   },
   {
     "id": "164bd83d9ae3",
