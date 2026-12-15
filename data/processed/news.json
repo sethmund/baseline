@@ -13,7 +13,7 @@
     "location": "Congo",
     "score": 10.5,
     "is_novel": false,
-    "related": 23,
+    "related": 24,
     "score_reasons": [
       "mortality",
       "death_update"
@@ -36,7 +36,7 @@
     "location": "Ohio",
     "score": 10.0,
     "is_novel": false,
-    "related": 202,
+    "related": 206,
     "score_reasons": [
       "mortality",
       "us"
@@ -68,6 +68,30 @@
     "ref": "",
     "topic": "",
     "base_score": 8.5
+  },
+  {
+    "id": "edbfe6eeb9c0",
+    "title": "Ohio governor calls for vaccinations after measles death",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSXRFc0wxZG5MME1SLXZGRGd6bldFc1hLai02REJIb1VOb3ZVLVNqT3lwc1VVNTl5LXY2aWh6aUNwQVRyb3JRR2pNYTFqUkt6bDJyMWlSdmg5ZncwVlJ4NTFRa2pyZTU3QUZNRzZUaDFyQmZ6WTlNeTJYQkFtekdGTVF5NFhkS2VyLTE3YVJVZTExVlYwTTR5WTNqNHZxNDl4czloOUF6UF9Wdw?oc=5",
+    "domain": "nbcnews.com",
+    "outlet": "NBC News",
+    "tier": "national",
+    "published_at": "2026-12-15T04:18:56+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Ohio",
+    "score": 7.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 7.5
   },
   {
     "id": "53301954e773",
@@ -116,30 +140,6 @@
     "base_score": 6.0
   },
   {
-    "id": "9a8675c1e67d",
-    "title": "Ohio teen's measles death highlights growing outbreak, West Virginia cases",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQX0ZUQTZUMllUSG9pa1V1cFZjZnJEQ2xJRFQwRTRmY1ZFdzhSNkZ2UFMtSmFaQmR1dzcwZFItUXZSbnNfUDl5MHhyenNjTmRUb3F4VEhKZ05yTHdDWDQxMjRfbFRxREFLczgyUm9kNmhOQ18weF9qTDlUb2RyVGRCTk9xbGlvelRIVzdDNWE0b1hISFpMN3VKSl9FZU5iRXVNcDltdTNKODRtZThzdWU5dXBwcXZ1SDdiamZhOHB6V0Q0ZlBPR2daVWxfc0wwWFFOQnVTN0VIR3RYNUFJbV9xd1N0NzdHcW53RUJZd3JB?oc=5",
-    "domain": "wvnews.com",
-    "outlet": "WV News",
-    "tier": "local",
-    "published_at": "2026-12-14T15:06:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "West Virginia",
-    "score": 8.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 8.0
-  },
-  {
     "id": "1a2bbd001a2b",
     "title": "Gunmen kill 2 Pakistani health workers during polio vaccination campaign",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWk9fXzAtcWg4VXdkeW1KbndqM1ZGUFRLVURRandJM0ludzdoUnYxS09qOHhSWi1XLTFLWlpGbFBxN1ZCdUgySXVVNTNHVE53c25SRHlaWWFLNVUybGE1ZS05eklyTlEyaEFIaTh2TXN2UEFlWDlCLXNrTlFFcTJzTnM3bjVuV1h3dnNQSnNfSVNxcGs1VjZ0cHZwZVdEeHowMXc?oc=5",
@@ -185,28 +185,28 @@
     "base_score": 5.5
   },
   {
-    "id": "87c00004d9f1",
-    "title": "CDC changes US measles death toll",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR0VkSDhFdTloVWludXE5Y2hrc1gzdlFJWFRzV2V5bllMWGZEb0Eyb3JveEU1bXBoOWdYbkFSdWMwMl9Xemo0LTR0YzQ5T2tVejFreXJBcDRTRW9oNFFtWEVULXVIVnNiOFRZSHNfV2xmT0NVWEhZcVVuRzhjV0ZEWnEtWGR2VzY1VGV4cHR1TlZlb25QaXo4NW1lcThkNDZ2N215QU9UWTY2MVZlOTRTNWdB?oc=5",
-    "domain": "wpsdlocal6.com",
-    "outlet": "WPSD Local 6",
+    "id": "9a8675c1e67d",
+    "title": "Ohio teen's measles death highlights growing outbreak, West Virginia cases",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQX0ZUQTZUMllUSG9pa1V1cFZjZnJEQ2xJRFQwRTRmY1ZFdzhSNkZ2UFMtSmFaQmR1dzcwZFItUXZSbnNfUDl5MHhyenNjTmRUb3F4VEhKZ05yTHdDWDQxMjRfbFRxREFLczgyUm9kNmhOQ18weF9qTDlUb2RyVGRCTk9xbGlvelRIVzdDNWE0b1hISFpMN3VKSl9FZU5iRXVNcDltdTNKODRtZThzdWU5dXBwcXZ1SDdiamZhOHB6V0Q0ZlBPR2daVWxfc0wwWFFOQnVTN0VIR3RYNUFJbV9xd1N0NzdHcW53RUJZd3JB?oc=5",
+    "domain": "wvnews.com",
+    "outlet": "WV News",
     "tier": "local",
-    "published_at": "2026-12-14T19:39:41+00:00",
+    "published_at": "2026-12-14T15:06:00+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "",
-    "score": 7.0,
-    "is_novel": false,
+    "location": "West Virginia",
+    "score": 8.0,
+    "is_novel": true,
     "related": 0,
     "score_reasons": [
       "mortality",
-      "policy",
-      "us"
+      "us",
+      "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 7.0
+    "base_score": 8.0
   },
   {
     "id": "9232dca80fee",
@@ -353,9 +353,9 @@
       "Measles"
     ],
     "location": "Wisconsin",
-    "score": 6.75,
+    "score": 7.0,
     "is_novel": true,
-    "related": 5,
+    "related": 6,
     "score_reasons": [
       "us",
       "novel"
@@ -522,6 +522,30 @@
     "base_score": 4.5
   },
   {
+    "id": "87c00004d9f1",
+    "title": "CDC changes US measles death toll",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR0VkSDhFdTloVWludXE5Y2hrc1gzdlFJWFRzV2V5bllMWGZEb0Eyb3JveEU1bXBoOWdYbkFSdWMwMl9Xemo0LTR0YzQ5T2tVejFreXJBcDRTRW9oNFFtWEVULXVIVnNiOFRZSHNfV2xmT0NVWEhZcVVuRzhjV0ZEWnEtWGR2VzY1VGV4cHR1TlZlb25QaXo4NW1lcThkNDZ2N215QU9UWTY2MVZlOTRTNWdB?oc=5",
+    "domain": "wpsdlocal6.com",
+    "outlet": "WPSD Local 6",
+    "tier": "local",
+    "published_at": "2026-12-14T19:39:41+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 7.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
+  },
+  {
     "id": "49795f629791",
     "title": "State Senate Health chair plans 2027 bill adding religious exemptions to school vaccine law",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHhEcHB2Mlh2SjRQalVicUtPV1lhS1Bvd2JmQ1lDbnN2a0N6bWJRRnBvRkFOVnByRG12TU5pNldJUUpFUEZ4QlJDSHV6YmNiYUdPd01BckhWRDdreThzRVFxanFJdjRTeFZJaTNoWDVUdW1zcGRDb2FfVENRLWtabUtxTmFqZzVoNUZyM004VWtyNDZXNkphM0U0T2V0anVfdThDLXo2YzMxcDNVQWduWGNsczhPVm9MWnhKR0psazI3TEE?oc=5",
@@ -584,6 +608,28 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.0
+  },
+  {
+    "id": "75edc2447915",
+    "title": "Amid Nipah outbreak, Jagtial Collector seeks private hospitals’ death records",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVUJhYmhPX0VRNHRndHhlSGRyRVRMUVFGTG9rZHVxR29IeXlZMnM2akxvQUNJQUhMd1c3dDU5b2pnX05hRWMydXg4dXl0NVFfeHg2eC1WYnhiaUx0VXZabEZxRW53dHpRbU1RN0ZHdlBMXy1ReUZOZ09OQVExQ0EyLTJ5Nk9NWWI1WHdWWTRXVE1ETVNYLTZXcUZ6YXpxYXgyUHdYbnVUQVRSYWZUdWJQYmJCd3VCUQ?oc=5",
+    "domain": "thenewsminute.com",
+    "outlet": "The News Minute",
+    "tier": "local",
+    "published_at": "2026-12-15T03:02:50+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
   },
   {
     "id": "7e143a85a748",
@@ -675,49 +721,6 @@
     "base_score": 3.5
   },
   {
-    "id": "25c406ca21ce",
-    "title": "Quick takes: Japan pledges millions to CEPI, Congress blocks Trump’s research plan, new bipartisan bill on vaccine injury",
-    "url": "https://www.cidrap.umn.edu/public-health/quick-takes-japan-pledges-millions-cepi-congress-blocks-trump-s-research-plan-new",
-    "domain": "cidrap.umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-14T20:28:00+00:00",
-    "pathogens": [],
-    "location": "Japan",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "60a99dd44c96",
-    "title": "This county sees highest number of measles cases in Kentucky, with more than 300 cases reported statewide",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQWpLR0FXcHU5QmtEcTcybGVObWlqb3ZmVWlZRFFBWVJQTkJRZVJxTnZBc2xMRDdsSFZoNzZ2eGNhUFRZTTRWSl9aWmJMeldLem0xbzBOQWxpUXpsVWkwWm5TenBWOVFfaVlSVlV5MU9lUU9RWGFObXREOVlHNEtzWTAxR2pfcU9YVXpKdXZZWEc4TWkwTUo3LUw5akROYXJiT2NvM2FDWWxZLVZ1SEVGSXN3OWlNTlhYcUp1V0JfdkRwUGFINGNVbVh3OA?oc=5",
-    "domain": "wsmv.com",
-    "outlet": "WSMV",
-    "tier": "local",
-    "published_at": "2026-12-14T20:07:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Kentucky",
-    "score": 6.25,
-    "is_novel": true,
-    "related": 3,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "328b26f62e22",
     "title": "Ukraine received nearly 29 thousand doses of rabies vaccine from WHO with the support of Norway",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU3hVVkZlMk9PMWhrd2wtdzgxS1dOR3dsbzF4M2c5SEJCNDlFQzNhWnJNbjBNZE5pZzV4cXE1QnV2VUVhTElhcFRfNmtVd3VxM1Jya3pjZDZnX3RHY3o5YmhmNjZHMG5wMU5aNkdsanRpeXJpaTVGUnpIWjNaMnlwY0VPMHhvcURZM0IyRmVWdVJNZE9VYlB6WktlRTRablZTSzUzUEhqdTJXaUpDLUdaUUpYNmJCYVlYTlZmS1B2QVZhUGh0TGxjWk1xdDkwbTdRWFE?oc=5",
@@ -740,26 +743,24 @@
     "base_score": 3.0
   },
   {
-    "id": "43a87ce8980c",
-    "title": "Telangana reports 7 Nipah cases, 5 deaths as of Dec 12",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZEM3dXlRQjZ5Y3dHOFU0dnJQdU1Pc05TSFNSYUFQVWJSb1k4OHY4YktXVEUxSVd2X05OYzRzS0hZR3N0b0FUT3J2azN3cFVlSVdlSy01LVZUZHFUVFBsR244Yk56Q3NIVnRSeWhMOUkzRGd0WEFOWVRRQkRDb1Y5ajdrcUNlQktiYXpzUGpweEJTSXQ2VlRYd05hbFcwdw?oc=5",
-    "domain": "inshorts.com",
-    "outlet": "Inshorts",
-    "tier": "local",
-    "published_at": "2026-12-13T12:02:31+00:00",
-    "pathogens": [
-      "Nipah"
-    ],
-    "location": "India",
-    "score": 6.5,
+    "id": "25c406ca21ce",
+    "title": "Quick takes: Japan pledges millions to CEPI, Congress blocks Trump’s research plan, new bipartisan bill on vaccine injury",
+    "url": "https://www.cidrap.umn.edu/public-health/quick-takes-japan-pledges-millions-cepi-congress-blocks-trump-s-research-plan-new",
+    "domain": "cidrap.umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-14T20:28:00+00:00",
+    "pathogens": [],
+    "location": "Japan",
+    "score": 4.5,
     "is_novel": false,
-    "related": 74,
+    "related": 0,
     "score_reasons": [
-      "mortality"
+      "policy_topic"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 3.5
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "69e2725bc75c",
@@ -851,6 +852,29 @@
     "base_score": 3.0
   },
   {
+    "id": "36604ee4090a",
+    "title": "Florida Dengue Outbreak Slows After 707 Local Infections in 2026",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcGdIak9tV19BRFEybklQb0dyb0pSUEJnTEJlLTZHQmpaYkFqTExtUmJtZDFPOGx1eEhMTXcyTG40dU0wNDF6Sk1kY2N0bDFnZmJXSG1VaHNuUWF5QmdLUmd0X3pXYkVGalhZTlkyMjgxMjNreHZtTXJQcDB0U2lHYjJhSkg0NmZDMTk5NjdPV0tDR1N0eWpVb1NDcHkxcU9nVmVZcTV5emhzYzBGd3NrczB3RFctNkFLMDJ0bXUtaVNlZHViSlUxOElQYVlxWnc?oc=5",
+    "domain": "iheart.com",
+    "outlet": "NewsRadio WFLA",
+    "tier": "local",
+    "published_at": "2026-12-14T17:00:00+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "Florida",
+    "score": 4.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "milestone"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
     "id": "c257eb719269",
     "title": "Health officials found ‘major’ irregularities at plant linked to cyclospora outbreak",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWhYV01PejlxT25QMjBwZnZZeWtFbHdqVElJdEg1VVROajJKUTVQM3lBZ0cxV1pqcFZjN3RIeWFIUFhWTmVUT0VfQjg1cmJ6UllRQ1ZVYTRJa3ZUa0pUaVk1aWdYV0tIaktwazNZRFlJa1pYaGNpUTNlSzZHNjQzQlpPQTNYSWtXTUpMOWhrQ25mdW9iUTF4Y3R2VUVDSmZ3UDJzSW41WkRjcWVxSUZQdmJiSUFxbGIwUVJULW5ZZHFsbThG?oc=5",
@@ -894,26 +918,27 @@
     "base_score": 4.5
   },
   {
-    "id": "c12a69195065",
-    "title": "Bangladesh records three more dengue deaths, yearly toll reaches 550",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GTnZWZXhFMlZwNUdTNFUyM0NGRE9KcnU2MHBxZnpqT2dmeVBUSndjWFBhNVV4RzI0cDFzdzlReHVNeHd6NWU2bm1GcHJTaEk?oc=5",
-    "domain": "bdnews24.com",
-    "outlet": "bdnews24.com",
+    "id": "60a99dd44c96",
+    "title": "This county sees highest number of measles cases in Kentucky, with more than 300 cases reported statewide",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQWpLR0FXcHU5QmtEcTcybGVObWlqb3ZmVWlZRFFBWVJQTkJRZVJxTnZBc2xMRDdsSFZoNzZ2eGNhUFRZTTRWSl9aWmJMeldLem0xbzBOQWxpUXpsVWkwWm5TenBWOVFfaVlSVlV5MU9lUU9RWGFObXREOVlHNEtzWTAxR2pfcU9YVXpKdXZZWEc4TWkwTUo3LUw5akROYXJiT2NvM2FDWWxZLVZ1SEVGSXN3OWlNTlhYcUp1V0JfdkRwUGFINGNVbVh3OA?oc=5",
+    "domain": "wsmv.com",
+    "outlet": "WSMV",
     "tier": "local",
-    "published_at": "2026-12-13T11:59:00+00:00",
+    "published_at": "2026-12-14T20:07:00+00:00",
     "pathogens": [
-      "Dengue"
+      "Measles"
     ],
-    "location": "Bangladesh",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 31,
+    "location": "Kentucky",
+    "score": 6.25,
+    "is_novel": true,
+    "related": 3,
     "score_reasons": [
-      "mortality"
+      "us",
+      "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 3.5
+    "base_score": 5.5
   },
   {
     "id": "0ffb39babaeb",
@@ -938,29 +963,6 @@
     "base_score": 4.0
   },
   {
-    "id": "f021019fd1ec",
-    "title": "Gov. DeWine set to address measles outbreak after unvaccinated Wayne County teen dies",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0hLTUYzUXJULVVxZzZURDVjZGFnWmtVMDRtakxleEk1STB0VkNjY2x1VzBsWTFqZi0tUER1YnYtMGtxNy0zeDFOVkk1b0duM1BVbW5pQ3FlZWVMSWFjLVNIZXFJckZNRjVEQWFna1FCVzJMajAwZHlPR3JCNDB0LTA0UlFJdVlHSXE4QVVBT0xOTUpOREYxenRUdldjWHh6REVhY2FHdXhYdFU4bVRZM3BhOXJBMGJKVXhYV2VoNA?oc=5",
-    "domain": "abc6onyourside.com",
-    "outlet": "WSYX",
-    "tier": "local",
-    "published_at": "2026-12-14T20:45:08+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Wayne County",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 4,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
     "id": "d2a5274eda75",
     "title": "Sh3bn budget gap threatens disease surveillance, action outbreak response",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQVE4aVpMNk9zMWtvVmV3RzFPVmRJUy1yd3dBSVVyQ2Y5a0hoenMyZ2tYblNaSjBOYTlJcGVuTGVZSnF3Rm9fSGxHNnJRLV9mYVdfWGtmM1U2ZFAwWnJWQWdsaWlEZHdidHY1S1BkbDF5eUI3eGhVeGVLUEhacFFWT0M3Q3o3OU1zdUFzT3dCVzFLTjhxck4xRlJvcDJUd3F6cllCTXJjOWU1c1NGOElQYVpHLWFYemcwODc4dEJn?oc=5",
@@ -979,6 +981,28 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.0
+  },
+  {
+    "id": "43a87ce8980c",
+    "title": "Telangana reports 7 Nipah cases, 5 deaths as of Dec 12",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZEM3dXlRQjZ5Y3dHOFU0dnJQdU1Pc05TSFNSYUFQVWJSb1k4OHY4YktXVEUxSVd2X05OYzRzS0hZR3N0b0FUT3J2azN3cFVlSVdlSy01LVZUZHFUVFBsR244Yk56Q3NIVnRSeWhMOUkzRGd0WEFOWVRRQkRDb1Y5ajdrcUNlQktiYXpzUGpweEJTSXQ2VlRYd05hbFcwdw?oc=5",
+    "domain": "inshorts.com",
+    "outlet": "Inshorts",
+    "tier": "local",
+    "published_at": "2026-12-13T12:02:31+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "India",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 74,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
   },
   {
     "id": "e6a32acb9674",
@@ -1131,28 +1155,6 @@
     "base_score": 5.5
   },
   {
-    "id": "68f7a848856b",
-    "title": "Nipah Virus In India Explained: 3 States In 2026, 40-75% Fatality Rate, No Vaccine And Why It Is So Hard To Stop",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOR1lpcHo0SkxpeENYMkpSZDhyN2hDZDUxeWJ1LWl2bnQ3QUtNaWN4SzNCUFdubVo5Vk1CSEpMWFBVRXV1eGVXMjNDczlUUWVWZjE4a2JHLUp2S2Rvbi1QaklUNDA5d1VZam1ER3ZaZ3pjdExMT2kzNlF1RDMwSlA3WWhLSGgyZzlKbHRzaWhtS3dEZldJM3FVVEEzODc5Skhzdk5WaU1ORHBZSkJYRU5pa0pNV0VvRDYteWVhQi1zejZnbWktS3RhZDhCMkkyTXdpSTNjZmF0WEpqaGc?oc=5",
-    "domain": "news18.com",
-    "outlet": "News18",
-    "tier": "local",
-    "published_at": "2026-12-14T13:30:00+00:00",
-    "pathogens": [
-      "Nipah"
-    ],
-    "location": "India",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
     "id": "91115c78d3a1",
     "title": "New variant spurs COVID cases",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWEZiRE1XQ001YWxMV245a0ZDdXBxWnFWMmc3SmMyWFdrVk9GY0FLckJFZUU3WUNTelNYR21YRHR4a2hhLVZuRzRsUG40bmxpYzZCWlV1X0VpNDFFT2U0YlVlckowVE02ZkJ6V3ctTmtxU25GeGZUNUt4QWlvZnFmdkpQQQ?oc=5",
@@ -1261,28 +1263,6 @@
     "base_score": 3.0
   },
   {
-    "id": "0dd8b9e15952",
-    "title": "Flu shot divide: Federal data reveals stark vaccination gaps at Northeast Florida hospitals",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQ0ZQRllZODFoRmkzeU40c2VKendkM3NOTnpBTHVDaXlHbjlVRmV5UFFmZEV6V1ZmMlQyVGJuRUp0ck9FMUxtdzBZaFJyU08yOXEyaUd4TGQ3VUJqV3c2QzVlTm1zYmdjWlp3dWRaY1hiLUxDWml5Q2lwRlhJRE5UcTczU3dWUF85dktBQlRCbHdWMDc1cmdCRjMxZ0JVTTNKMlpsLTVnZTJEMDR2eVc3WE9USzR0OS1tN2MwLUZ6Y3dtVnpCZDZXMzhRVFJoZFdEd1hldHd4c3lORldrdUFhS0JJemNRRExHS2NzdtIBgAJBVV95cUxQOThUZ2xiTkpaRnczZmpDQjZUdm52S1dOdTVDOTNXTWxncWw1MllHaEZCa3RFUmpkb2F4WXZFQVVVejJBQkpHWWw0ZC1iWlZlQTF4U0FIZHNEMktZZ0IwRUt4elJjYkRDX2Y0eFdad2g2bS1SZ01GOVNrZDltYXlOTnBWcDNqM0t5Q3Y4dlozNXZVRVVubzhKVzlXOGFET29xazMyX2pkT3d0UmlaLUlUc01uT0hxMmhmTERaWDd5ZXBKVkFiZVY4LVh2c3FydUFlczlWN0ktb1BsS19nS0tKaGstcHdRSFM5Z0tQV3ROYjlycUdSdHdGQm5tMG1JU1F5?oc=5",
-    "domain": "actionnewsjax.com",
-    "outlet": "Action News Jax",
-    "tier": "local",
-    "published_at": "2026-12-14T22:46:13+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "Florida",
-    "score": 2.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 2.5
-  },
-  {
     "id": "164bd83d9ae3",
     "title": "FDA’s E. coli O145:H28 Outbreak Grew From 35 to 44 Sick in a Week, and Inspectors Are Now at a Facility. Still No Food, No States, No Hospital Count and No CDC Notice, While CDC’s Own E. coli Tally Went Down.",
     "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQNUlKczRlR1YyTU9sM0Jhd0twWUx2MlhuQlh0eUQtbnlvYS1wdmJaX01CN21JQlJjeEtyZmVRU1NwMXlzTVpGOXlQZ084VWtYLXdZSnY0ZVNtNVZsejBRbXVXTkNna2U1UUxRMFlXMnd6aTR3cU5yQlVKVThGLXFiOFNEd1Nhc3J5YWlsWldwcjg1Ty16RUZFSGJIRUN5YjktT1RFMkRWWERhazlLODRCLURsa1dnNTVubFdNVThncU9NRzc3eWlGNUhjd2doa2ZlQl9IdWU5eXJEeThBdzQybUpEbzdKZENzN3pvN0FxZU91eVRHQ0hEWnpZWWJybjN2b3VxajJSZWw4TkFQWlZuYUdkVGhjYkZPdW1maDRxNW15c1pkU0xyRmQ4UkNkZi02?oc=5",
@@ -1304,6 +1284,28 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.0
+  },
+  {
+    "id": "0dd8b9e15952",
+    "title": "Flu shot divide: Federal data reveals stark vaccination gaps at Northeast Florida hospitals",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQ0ZQRllZODFoRmkzeU40c2VKendkM3NOTnpBTHVDaXlHbjlVRmV5UFFmZEV6V1ZmMlQyVGJuRUp0ck9FMUxtdzBZaFJyU08yOXEyaUd4TGQ3VUJqV3c2QzVlTm1zYmdjWlp3dWRaY1hiLUxDWml5Q2lwRlhJRE5UcTczU3dWUF85dktBQlRCbHdWMDc1cmdCRjMxZ0JVTTNKMlpsLTVnZTJEMDR2eVc3WE9USzR0OS1tN2MwLUZ6Y3dtVnpCZDZXMzhRVFJoZFdEd1hldHd4c3lORldrdUFhS0JJemNRRExHS2NzdtIBgAJBVV95cUxQOThUZ2xiTkpaRnczZmpDQjZUdm52S1dOdTVDOTNXTWxncWw1MllHaEZCa3RFUmpkb2F4WXZFQVVVejJBQkpHWWw0ZC1iWlZlQTF4U0FIZHNEMktZZ0IwRUt4elJjYkRDX2Y0eFdad2g2bS1SZ01GOVNrZDltYXlOTnBWcDNqM0t5Q3Y4dlozNXZVRVVubzhKVzlXOGFET29xazMyX2pkT3d0UmlaLUlUc01uT0hxMmhmTERaWDd5ZXBKVkFiZVY4LVh2c3FydUFlczlWN0ktb1BsS19nS0tKaGstcHdRSFM5Z0tQV3ROYjlycUdSdHdGQm5tMG1JU1F5?oc=5",
+    "domain": "actionnewsjax.com",
+    "outlet": "Action News Jax",
+    "tier": "local",
+    "published_at": "2026-12-14T22:46:13+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "Florida",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 2.5
   },
   {
     "id": "b77ec83d3e69",
