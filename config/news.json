@@ -182,6 +182,9 @@
     "hantavirus": "Hantavirus",
     "andes virus": "Hantavirus",
     "mpox": "Mpox",
+    "HPV": "HPV",
+    "human papillomavirus": "HPV",
+    "papillomavirus": "HPV",
     "monkeypox": "Mpox",
     "h5n1": "H5N1",
     "bird flu": "H5N1",
@@ -751,6 +754,8 @@
     "Twitter",
     "X (formerly Twitter)"
   ],
+  "_non_infectious": "Stories about these conditions are left out unless they also name a pathogen (an HPV vaccine and cervical cancer story stays). Checked against the headline and summary.",
+  "non_infectious": "\\bcancers?\\b|\\btumou?rs?\\b|\\boncolog|\\bmelanoma\\b|\\blymphoma\\b|\\bleuka?emia\\b|\\bmyeloma\\b|\\bcarcinoma\\b|\\bsarcoma\\b|\\bglioblastoma\\b|\\bcar[- ]t\\b|\\balzheimer|\\bdementia\\b|\\bparkinson|\\bamyloid\\b|\\bdiabet|\\bobesity\\b|\\bglp-1\\b|\\bsemaglutide\\b|\\btirzepatide\\b|\\bcholesterol\\b|\\bhypertension\\b|\\bfentanyl vaccine|\\bnicotine vaccine|\\bcocaine vaccine|\\bopioid vaccine",
   "policy": {
     "_comment": "Vaccines, policy and clinical stories. A headline matching 'pattern' is tagged policy when it also names a pathogen, or its headline or summary matches 'anchors', or (from official, specialty, wire or national outlets only) 'outlet_anchors'. Policy stories skip the outbreak filters, group with each other by headline overlap, aren't penalized as research coverage, and keep up to 'slots' places. 'boost' doesn't apply to local outlets. 'queries' are extra Google News searches (last 2 days).",
     "pattern": "\\bvaccin|\\bimmuni[sz]|\\bexemptions?\\b|\\bmandat|\\bacip\\b|\\bfunding\\b|\\bbudgets?\\b|\\bcuts?\\b|\\blayoffs?\\b|\\blegislat|\\bbills?\\b|\\blaws?\\b|\\bsenators?\\b|\\blawmakers?\\b|\\bgovernor\\b|\\bpolic(?:y|ies)\\b|\\bforecast|\\bfda\\b|\\bapprov|\\bclinical trials?\\b|\\bphase (?:1|2|3|i|ii|iii)\\b|\\btreatments?\\b|\\bantivirals?\\b|\\bantibiotics?\\b|\\bmonoclonal|\\bencephalitis\\b|\\blong covid\\b|\\bguidance\\b|\\brecommend|\\bdoge\\b|\\busaid\\b|\\bpepfar\\b|\\bgavi\\b|\\bnih\\b|\\bhhs\\b|\\brfk\\b|\\bkennedy\\b(?! (?:international|airport|space|center))|\\bhhs secretary\\b|\\bhealth secretary\\b|\\bwhite house\\b|\\bcongress(?:ional)?\\b|\\bsenate\\b|\\bjabs? at\\b|\\bslams?\\b|\\bblasts?\\b|\\bcriticiz|\\brebuk|\\bfeud\\b|\\blawsuits?\\b|\\bsues?\\b|\\bsued\\b|\\bcourts?\\b",
