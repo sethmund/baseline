@@ -520,6 +520,7 @@
       "weight": -2.0,
       "pattern": "\\bwhat (?:you need )?to know\\b|\\bhere'?s (?:what|where|how|why|who)\\b|\\byou (?:need|should|must) (?:to )?know\\b|\\bwhat we know\\b|\\beverything (?:to|you) (?:need to )?know\\b|\\bexplainer\\b"
     },
+    {"name": "how_to", "weight": -4.0, "pattern": "^how to\\b|\\bhow to (?:protect|prevent|avoid|stay (?:safe|healthy)|spot|tell|keep|reduce|lower|recognize|know if)\\b|\\btips (?:to|for) (?:avoid|prevent|stay)"},
     {
       "name": "clickbait",
       "weight": -5.0,
