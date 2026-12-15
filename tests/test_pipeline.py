@@ -990,3 +990,12 @@ def test_bluesky_top_three_come_from_three_sources():
     mk = lambda n, d: {"id": str(n), "title": f"Story {n}", "domain": d}
     items = [mk(0, "cidrap.umn.edu"), mk(1, "cidrap.umn.edu"), mk(2, "apnews.com"), mk(3, "apnews.com"), mk(4, "wkow.com")]
     assert [i["id"] for i in bluesky.top_by_source(items)] == ["0", "2", "4"]
+
+
+def test_how_to_service_pieces_are_penalized():
+    cfg = load_json(CONFIG / "news.json")
+    compiled = {k: [{**s, "rx": re.compile(s["pattern"], re.I)} for s in cfg[k]] for k in ("boosts", "penalties")}
+    hit = lambda t: "how_to" in news.score_item({"title": t, "tier": "local", "domain": "wgrz.com"}, cfg, compiled)[1]
+    assert hit("How to protect yourself after Erie County reports 2 new measles cases over the weekend")
+    assert hit("Flea-borne typhus is spreading in L.A. Symptoms and how to stay safe")
+    assert not hit("Doctors learn how to treat Nipah") and not hit("CDC changes how to count measles cases")
