@@ -1,7 +1,7 @@
 """Post the news list's new top stories to Bluesky, once per update.
 
-Each update looks at the top three stories in news.json and posts the ones not posted before, as one
-post: their headlines and outlets, with a link card to the site's News page (most story links are
+Each update looks at the top three stories in news.json, from three different sources, and posts the ones
+not posted before, as one post: their headlines, with a link card to the site's News page (most story links are
 Google News redirects, which make bad link cards). An update with nothing new in the top three posts
 nothing. Needs BSKY_HANDLE and BSKY_APP_PASSWORD; without them it does nothing.
 """
@@ -25,8 +25,7 @@ KEEP_DAYS = 14       # how long a posted story is remembered
 
 
 def story_line(item: dict) -> str:
-    outlet = (item.get("outlet") or item.get("domain") or "").strip()
-    return f"{item['title'].strip()} ({outlet})" if outlet else item["title"].strip()
+    return item["title"].strip()   # headline only; the outlet would eat into the 300 characters
 
 
 def shorten(title: str, n: int) -> str:
@@ -53,8 +52,25 @@ def post_text(items: list[dict], limit: int = LIMIT) -> str:
     return text
 
 
+def source_of(item: dict) -> str:
+    return (item.get("domain") or item.get("outlet") or "").lower()
+
+
+def top_by_source(items: list[dict], n: int = TOP) -> list[dict]:
+    """The n highest-ranked stories from n different sources: a second CIDRAP story gives way to the next outlet's."""
+    out, used = [], set()
+    for i in items:
+        if source_of(i) in used:
+            continue
+        out.append(i)
+        used.add(source_of(i))
+        if len(out) == n:
+            break
+    return out
+
+
 def new_top(items: list[dict], posted: dict, n: int = TOP) -> list[dict]:
-    return [i for i in items[:n] if i["id"] not in posted]
+    return [i for i in top_by_source(items, n) if i["id"] not in posted]
 
 
 class Client:
