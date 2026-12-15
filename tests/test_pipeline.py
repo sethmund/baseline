@@ -926,3 +926,47 @@ def test_weak_story_never_replaces_a_listed_one(tmp_path):
     cfg["tier_weights"]["wire"] = -50    # the AP story now scores under min_score
     out = news.process(raw[1:], cfg, st, NOW)
     assert [i["domain"] for i in out] == ["wkow.com"] and out[0]["related"] == 1 and first
+
+
+# --- bluesky ----------------------------------------------------------------------
+
+from pipeline import bluesky   # noqa: E402
+from pipeline.common import write_json   # noqa: E402
+
+
+class FakeBsky:
+    def __init__(self):
+        self.posts, self.did = [], "did:plc:x"
+
+    def upload(self, data, mime):
+        return {"$type": "blob", "mimeType": mime, "size": len(data)}
+
+    def post(self, record):
+        self.posts.append(record)
+        return {}
+
+
+def test_bluesky_posts_only_new_top_three(tmp_path):
+    items = [{"id": str(n), "title": f"Measles story number {n} in Ohio", "outlet": "CIDRAP", "domain": "cidrap.umn.edu"}
+             for n in range(5)]
+    write_json(tmp_path / "news.json", items)
+    fake = FakeBsky()
+    rec = bluesky.run(tmp_path / "news.json", tmp_path / "posted.json", client=fake, env={})
+    assert len(fake.posts) == 1 and rec["text"].count("(CIDRAP)") == 3
+    assert rec["embed"]["external"]["uri"].endswith("/news/") and rec["embed"]["external"]["thumb"]
+    assert bluesky.run(tmp_path / "news.json", tmp_path / "posted.json", client=fake, env={}) is None   # nothing new
+    write_json(tmp_path / "news.json", [{**items[0], "id": "new", "title": "Bird flu in Iowa"}] + items[:2])
+    rec = bluesky.run(tmp_path / "news.json", tmp_path / "posted.json", client=fake, env={})
+    assert rec["text"] == "Bird flu in Iowa (CIDRAP)" and len(fake.posts) == 2
+
+
+def test_bluesky_text_fits_and_skips_without_secrets(tmp_path):
+    long = [{"id": str(n), "title": "Very long headline about an outbreak " * 4, "outlet": "Outlet"} for n in range(3)]
+    text = bluesky.post_text(long)
+    assert len(text) <= 300 and text.count("(Outlet)") == 3
+    assert bluesky.run(tmp_path / "n.json", tmp_path / "p.json", env={}) is None
+
+
+def test_direct_feeds_carry_outlet_names():
+    reqs = {r["domain"]: r["outlet"] for r in news.build_requests(load_json(CONFIG / "news.json")) if r.get("domain")}
+    assert reqs["cidrap.umn.edu"] == "CIDRAP" and reqs["cdc.gov"] == "CDC"
