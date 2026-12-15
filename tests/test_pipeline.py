@@ -970,3 +970,17 @@ def test_bluesky_text_fits_and_skips_without_secrets(tmp_path):
 def test_direct_feeds_carry_outlet_names():
     reqs = {r["domain"]: r["outlet"] for r in news.build_requests(load_json(CONFIG / "news.json")) if r.get("domain")}
     assert reqs["cidrap.umn.edu"] == "CIDRAP" and reqs["cdc.gov"] == "CDC"
+
+
+def test_non_infectious_vaccine_trials_left_out(tmp_path):
+    U = dt.timezone.utc
+    mk = lambda t, n: {"title": t, "link": f"https://www.biospace.com/{n}", "domain": "biospace.com", "outlet": "BioSpace",
+                       "published": dt.datetime(2026, 11, 29, 12, n, tzinfo=U), "text": "", "feed": "t3_policy_4", "tier_hint": 3}
+    raw = [mk("Scancell Announces First Patient Dosed for Global Phase 3 Trial of Lead Cancer Vaccine in Advanced Melanoma", 1),
+           mk("Nuravax Announces Phase 1 Study of Dual Vaccine Targeting Two Hallmarks of Alzheimer's Pathology", 2),
+           mk("HPV vaccine cuts cervical cancer rates in phase 3 follow-up", 3),
+           mk("Apollo Announces Phase 1 Data for the First Pan-Rhinovirus Vaccine", 4)]
+    out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW)
+    titles = " | ".join(i["title"] for i in out)
+    assert "Scancell" not in titles and "Nuravax" not in titles
+    assert "HPV" in titles and "Rhinovirus" in titles

@@ -582,6 +582,9 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     policy_rx = re.compile(pol["pattern"], re.I) if pol.get("pattern") else None
     anchor_rx = re.compile(pol["anchors"], re.I) if pol.get("anchors") else None
     outlet_rx = re.compile(pol["outlet_anchors"], re.I) if pol.get("outlet_anchors") else None
+    non_id_rx = re.compile(cfg["non_infectious"], re.I) if cfg.get("non_infectious") else None
+    # a cancer or Alzheimer's vaccine trial isn't infectious disease news; one naming a pathogen (HPV) is
+    non_id = lambda text, pathogens: bool(non_id_rx and not pathogens and non_id_rx.search(text))
 
     def policy_topic(title: str, hay: str, pathogens: list, tier: str) -> bool:
         if not (policy_rx and policy_rx.search(title)):
@@ -606,6 +609,9 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             del kept[k]
             continue
         i["title"] = clean_title(i["title"])
+        if non_id(i["title"], i["pathogens"]):
+            del kept[k]
+            continue
         if i["outlet"] == i["domain"]:   # stored before the direct feeds had outlet names
             i["outlet"] = direct_names.get(i["domain"], i["outlet"])
         loc = place(i["title"], i["domain"], i["outlet"], i["tier"], cfg, countries)   # place rules may have changed since it was stored
@@ -693,6 +699,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         pathogens = find_pathogens(hay, pats)
         tier = tier_of(domain, cfg)
         epi_hit = bool(find_pathogens(hay, epi))
+        if non_id(hay, pathogens):
+            continue
         # vaccines, policy and clinical: their own section, so they skip the outbreak filters below
         is_policy = policy_topic(r["title"], hay, pathogens, tier)
         needs_pathogen = tier in ("wire", "national", "local") or domain in cfg["require_match_domains"]
