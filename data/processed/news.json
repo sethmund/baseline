@@ -13,7 +13,7 @@
     "location": "Ohio",
     "score": 10.0,
     "is_novel": false,
-    "related": 79,
+    "related": 80,
     "score_reasons": [
       "mortality",
       "us"
@@ -662,7 +662,7 @@
     "location": "India",
     "score": 6.5,
     "is_novel": false,
-    "related": 35,
+    "related": 37,
     "score_reasons": [
       "mortality"
     ],
@@ -738,6 +738,28 @@
     "base_score": 6.0
   },
   {
+    "id": "222179a20db0",
+    "title": "New Oral Polio Vaccine Type 2 (NOPV2) Prequalified By WHO",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSDJOaUxyMHJhT2VvY1JTMVVWQkZMLUpMZzB6M1JrRERFMFBFMVFSMTVxdXV4dDZRZjUwT2RvT1hFUi1fSGdhR2cyY05BSldpVkloU0gydzlyV08zOEJuck9WQlZSRjlTWE9jV1VhM2ROZkRwVWNmZDUxbnYyVlNDaEFNSVR5b0VSVVNpQlA5Y2xlaWxjSDJSbGd0RHowb001aHlxb0hnNF84UVNmRy1oTTh4VjNFblhVRUxZeGhaUlliODh2UHl2Q0l1anlKUlljamc?oc=5",
+    "domain": "legal500.com",
+    "outlet": "Legal 500",
+    "tier": "local",
+    "published_at": "2026-12-14T22:45:49+00:00",
+    "pathogens": [
+      "Polio"
+    ],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
+  },
+  {
     "id": "7e143a85a748",
     "title": "Apollo Therapeutics Announces Positive Phase 1 Immunogenicity Data for APL-10456, the First Pan-Rhinovirus Vaccine for the Prevention of COPD Exacerbations",
     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOakN6VEhjTDRmTk05cTRPeVU1dlZWQ0Z2bFBETWFQWlNwRDNzSTlUcWpNM1dPeHliS1Rwb2JuTk9ZZDE3Ql9acElxM05Cd2ZjUGE4WnZWNF9rMmJURVVCRnowdU1QQ0pDT1MtLW83d0Vmc2VreGpzclVkTF9zY0dEM1lhWTNadHVIejR3U0J6ckZseEMzNnpLT2tCTEduZGRyTGh2djBydWFTSHB5WjVSX3ZPUDJ2Umk0bkswN29QbUtPODU1QUZaXzJwRVJLckpRZUNPTXpYX1lYTGx2MmJYMUo0elI0aWZwZHJ4MC1JQUIyOS01b0lmd3c5dXlGdVVIcE9UZkU1b0h1SmxYc3pVTTZjdVVnWE1xYkx6N19Zbw?oc=5",
@@ -778,28 +800,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.0
-  },
-  {
-    "id": "5ca31edea37f",
-    "title": "Two Polio Workers Killed in Shooting in Bajaur During Vaccination Drive",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGh1R3dDbEphdWR1a0U0UU5nS0NkQk9ZdWlzbHk5akF0RlIzS0daTFNPcTFobkNxWW5NRGlHQ2R4S3lHaFdvaWJwanZIRUI0NVVhWm9sOTdOYXhfcmY2LVBUbG5uam0xRHdsTVRjQjJkS3R3SFlWQnJJWTN4MG5NQmN5MVNIRUFwRG5mclRiMUJGZw?oc=5",
-    "domain": "urdupoint.com",
-    "outlet": "UrduPoint",
-    "tier": "local",
-    "published_at": "2026-12-14T13:05:22+00:00",
-    "pathogens": [
-      "Polio"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
   },
   {
     "id": "f021019fd1ec",
@@ -1103,6 +1103,28 @@
     "base_score": 2.5
   },
   {
+    "id": "5ca31edea37f",
+    "title": "Two Polio Workers Killed in Shooting in Bajaur During Vaccination Drive",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGh1R3dDbEphdWR1a0U0UU5nS0NkQk9ZdWlzbHk5akF0RlIzS0daTFNPcTFobkNxWW5NRGlHQ2R4S3lHaFdvaWJwanZIRUI0NVVhWm9sOTdOYXhfcmY2LVBUbG5uam0xRHdsTVRjQjJkS3R3SFlWQnJJWTN4MG5NQmN5MVNIRUFwRG5mclRiMUJGZw?oc=5",
+    "domain": "urdupoint.com",
+    "outlet": "UrduPoint",
+    "tier": "local",
+    "published_at": "2026-12-14T13:05:22+00:00",
+    "pathogens": [
+      "Polio"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
     "id": "41e7a9225b04",
     "title": "Florida reports new West Nile virus cases in Pinellas and Clay counties",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeTYwdmxMb3JZZzN4VE5JMzhBNkFxWmszbkl6bzlmRm1UbUdFc0YwMXNKMlUteE9mVDg3Q3VxR3NSUlVXaW5HUEx1Q3dVdzJRR2U4b3F5LUFWSllCU1g4Rm15WUY2TjlvbmdxbmVNeGRORU8xTVRvenRPdmEzQ2R1T3VR?oc=5",
@@ -1148,6 +1170,28 @@
     "base_score": 4.0
   },
   {
+    "id": "4ba579be4a9b",
+    "title": "Singapore reports 14 mpox cases in a week as annual total hits record high",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGZqTmpfWXdMdnFiNnhwNjRudWhTQXZScDQ2Yll0REdZZmRYN19rQUlJQnROVjBVeldDVHBoOEJWcUxDRnl6Vl9ZVWxKN3c3X1RhRmdvZkRfQUdGQzlLckVJZzN1S1hTb0lXdEtwQ0JLeDMzMjVhWlNYSTdmU1A5NU5zWmM2OXpmRkpDM3FYTTh4TzNLdnhfa1Bud21TUFZpUWp3MkpRUlhoODNpa1Vj?oc=5",
+    "domain": "zaobao.com.sg",
+    "outlet": "联合早报",
+    "tier": "local",
+    "published_at": "2026-12-12T06:37:23+00:00",
+    "pathogens": [
+      "Mpox"
+    ],
+    "location": "Singapore",
+    "score": 7.0,
+    "is_novel": true,
+    "related": 27,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
     "id": "6df67e6b8b1b",
     "title": "Wisconsin's record-high measles outbreak likely to continue",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbXBFTjFzc3BnSHAtSkdYZl9NOENEUVJudERJbzVfNWE3ZHhoWFVBaWR0UHhtRUZuZS1zU3hRMnBMdWl5Z2UtWTlTR0szVnlQSURKTjItRmstMW9ibmJkUnhTQnNlMG9IQ3hHemJMRXFJaEdKTHlFc0RKNUxxay0wQ0M4MFpnMTZNR1lOZUZYQmk2TWh4WGFIeS05YjZ5UGsyMzhtSWpMSG9VU2VxUDVhN1YwQVE?oc=5",
@@ -1169,28 +1213,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
-  },
-  {
-    "id": "4ba579be4a9b",
-    "title": "Singapore reports 14 mpox cases in a week as annual total hits record high",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGZqTmpfWXdMdnFiNnhwNjRudWhTQXZScDQ2Yll0REdZZmRYN19rQUlJQnROVjBVeldDVHBoOEJWcUxDRnl6Vl9ZVWxKN3c3X1RhRmdvZkRfQUdGQzlLckVJZzN1S1hTb0lXdEtwQ0JLeDMzMjVhWlNYSTdmU1A5NU5zWmM2OXpmRkpDM3FYTTh4TzNLdnhfa1Bud21TUFZpUWp3MkpRUlhoODNpa1Vj?oc=5",
-    "domain": "zaobao.com.sg",
-    "outlet": "联合早报",
-    "tier": "local",
-    "published_at": "2026-12-12T06:37:23+00:00",
-    "pathogens": [
-      "Mpox"
-    ],
-    "location": "Singapore",
-    "score": 7.0,
-    "is_novel": true,
-    "related": 27,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
   },
   {
     "id": "7c69f771dcda",
@@ -1216,28 +1238,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
-  },
-  {
-    "id": "c6ad89fd9b0b",
-    "title": "'Serious implications': Taliban bar women from polio drives as Afghan cases nearly double",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRFpRRFNQTjRsV2k4UnA4aUl1bUl2bndxN0lEbkwtY3llYWc4VWRXcHdGWkk5U1Y3bFc5b25PUVJUcGlTekVLOVVrZGFsMHZwcFZmYm02S01wLUFuVVlkT2NxQ08xM0I5MFBBakNnS2JYamdWVXpjVkVNM2NVNC0xOXZYbWxSalcza3JrNDFHR1ZEek9HdE1rckJKblZCaWdsZjNpTXI3VjZ5ZjRLR09JNjZudkEtWFlHUG5mOU54dmJJVU5BTG1abFZ2VnlmMTdyZTNRRFAxYU5ORGRVYU1ZOFhxUlNva2NTWmNNcGF1QV9RM1NlNEdzZC1R0gH_AUFVX3lxTE9WaFdVei1GT3VhT1BDWWMwOE03SWdodHFvM0hJS2J2RGstTGJCaGd3OWdCOGRpaDc2RWY1MFhaWElhNXp6dFFNMXZHTjJmRkpCVU5jbHVuLVZ3YkJJZXJFUHFMVkRPQlhEbXdMNE0tUUlLNEhzclJKYWMxUEdkOXBVazUtZW1MeWpCWmxIaXA2X2JNbThfNUhtdlhpZVJxWHlVLUREWlN4TGRPVXplZlJyWWxXOUF0bENPV1B3UGpLaFJRMGZvMWZQbHlFNHFhUUZlZTlndnhQUjFXQVBfZTF1M0FMWGJtMHVma2EzcVdxalJja3ZzaEFtSEhrdWVGQQ?oc=5",
-    "domain": "indiatimes.com",
-    "outlet": "The Times of India",
-    "tier": "local",
-    "published_at": "2026-12-14T15:59:00+00:00",
-    "pathogens": [
-      "Polio"
-    ],
-    "location": "India",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
   },
   {
     "id": "99707448634f",
