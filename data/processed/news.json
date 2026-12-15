@@ -13,7 +13,7 @@
     "location": "Congo",
     "score": 10.5,
     "is_novel": false,
-    "related": 14,
+    "related": 15,
     "score_reasons": [
       "mortality",
       "death_update"
@@ -36,7 +36,7 @@
     "location": "Ohio",
     "score": 10.0,
     "is_novel": false,
-    "related": 140,
+    "related": 146,
     "score_reasons": [
       "mortality",
       "us"
@@ -206,6 +206,29 @@
     "ref": "",
     "topic": "",
     "base_score": 8.0
+  },
+  {
+    "id": "9232dca80fee",
+    "title": "Possible Norovirus outbreak forces Kansas school to close Monday",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2w1NzBUSjV6VXVqNHpUVDlFZDI5bGNTVU5wbHRDWkszV2piRzRDbHpMeklaYjZQNXlsTzZBWkJYc0x3QkVaS3BmMFJoRWFSai05NnhpdmRLWUJrOGxHZzNLMllURnFXMmM4NTY2NTctRFBqM0QyYkJCWnR3b2dadUpWdGJNQdIBiwFBVV95cUxOUzNZUy1sSUVCMUROaUFPRHNxRzZfSXN2T1BqLURPMVA2OHJzUTRFR0g5bEZtY0VHaWZnekVtbEpIZTFQcmVSMXBUUExMSEwxR0JoRW5DeTcySGZjUjlOZm40d0liNjZEZGVURzBFek1UWkJicVpBUTlFVDdOLVAzanpQNzY5Si1tYjVF?oc=5",
+    "domain": "ksn.com",
+    "outlet": "KSN.com",
+    "tier": "local",
+    "published_at": "2026-12-14T14:57:44+00:00",
+    "pathogens": [
+      "Norovirus"
+    ],
+    "location": "Kansas",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "7f59d0b89482",
@@ -1064,28 +1087,6 @@
     "base_score": 2.5
   },
   {
-    "id": "68f7a848856b",
-    "title": "Nipah Virus In India Explained: 3 States In 2026, 40-75% Fatality Rate, No Vaccine And Why It Is So Hard To Stop",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOR1lpcHo0SkxpeENYMkpSZDhyN2hDZDUxeWJ1LWl2bnQ3QUtNaWN4SzNCUFdubVo5Vk1CSEpMWFBVRXV1eGVXMjNDczlUUWVWZjE4a2JHLUp2S2Rvbi1QaklUNDA5d1VZam1ER3ZaZ3pjdExMT2kzNlF1RDMwSlA3WWhLSGgyZzlKbHRzaWhtS3dEZldJM3FVVEEzODc5Skhzdk5WaU1ORHBZSkJYRU5pa0pNV0VvRDYteWVhQi1zejZnbWktS3RhZDhCMkkyTXdpSTNjZmF0WEpqaGc?oc=5",
-    "domain": "news18.com",
-    "outlet": "News18",
-    "tier": "local",
-    "published_at": "2026-12-14T13:30:00+00:00",
-    "pathogens": [
-      "Nipah"
-    ],
-    "location": "India",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
     "id": "d820489a09be",
     "title": "Nurse and Pediatrician Urge Trust-Building as New Hampshire Vaccine Gaps Widen",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSEQ2ZzQwc3VJcTNOWWV1NFVyZzVGYTBhYXBmTTBEM2hKV256UXE1ampldWRhVllobV85WmExbDU0QURkZ0NSeDNmVTZmZUx2UlBKR0t2cmRxazlEZzVpb1FKaUhPMTROQ0JuNEdod3FIVTJ4SXZ5UmQyaUpoTnZFdDVuMEZzUWtfWk1sWGs5RXI2NTJrU1NqYWM1UkllWWRrdGV0R1VR?oc=5",
@@ -1127,6 +1128,28 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "68f7a848856b",
+    "title": "Nipah Virus In India Explained: 3 States In 2026, 40-75% Fatality Rate, No Vaccine And Why It Is So Hard To Stop",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOR1lpcHo0SkxpeENYMkpSZDhyN2hDZDUxeWJ1LWl2bnQ3QUtNaWN4SzNCUFdubVo5Vk1CSEpMWFBVRXV1eGVXMjNDczlUUWVWZjE4a2JHLUp2S2Rvbi1QaklUNDA5d1VZam1ER3ZaZ3pjdExMT2kzNlF1RDMwSlA3WWhLSGgyZzlKbHRzaWhtS3dEZldJM3FVVEEzODc5Skhzdk5WaU1ORHBZSkJYRU5pa0pNV0VvRDYteWVhQi1zejZnbWktS3RhZDhCMkkyTXdpSTNjZmF0WEpqaGc?oc=5",
+    "domain": "news18.com",
+    "outlet": "News18",
+    "tier": "local",
+    "published_at": "2026-12-14T13:30:00+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "India",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
   },
   {
     "id": "5ca31edea37f",
@@ -1173,31 +1196,6 @@
     "base_score": 4.0
   },
   {
-    "id": "7c69f771dcda",
-    "title": "Douglas County Flu Cases Started December at Nine Times the Usual Level as RSV and Norovirus Also Spread",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlBlYnpEUFRWbndyeG9Mek9CS2hpRVU4RnlSMXl5M2lLVmo0ZU1DREpoV3h2WnFTTTJ4SG5oY05GUm93dnVTLS11bldKdl9HeTFVU2ZHWlJpQ2VTcHcyWXpqMTZzdzZnZGczeVlmYXNSRHVhbDlsQVRobXBJS2VSYw?oc=5",
-    "domain": "medicaldaily.com",
-    "outlet": "Medical Daily",
-    "tier": "local",
-    "published_at": "2026-12-11T13:47:56+00:00",
-    "pathogens": [
-      "Norovirus",
-      "RSV",
-      "Influenza"
-    ],
-    "location": "Douglas County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "99707448634f",
     "title": "WV Senate Health Chair Will Push Bill Allowing Religious Exemptions For School Vaccine Requirements",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc0wtMzdLSy1GWHd0UkVXenJMbTUtREg1VVpNSUxhT29pdlJEZ0g2SHN1MUJMdE9YS25wbGdrRVdES2NJbVJjbEFwOEhHLUFHQkhjdUxpcHJUMmZEMXlkUnUyVEtsQWpsTWxLMUQ3UjJ0VUk5ZVRsekN1OVVzRzcwRWx6QnI?oc=5",
@@ -1216,6 +1214,28 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.0
+  },
+  {
+    "id": "eddbee3538e1",
+    "title": "Ex-Cardinals DB Tay Gowan Shares COVID-19 Vaccine Story About Arizona",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaC10cVJveTZuUE9qVGMzZ3JvSkcxLWpMNlJScE1MMWk1U3hWb3NBa1RibXlGczFPWXJnanZLdTlScVhpRFVwSjRCQjg0ME1iMGs5czhUNkpXWmhYdUREd1h5NzRaaG9VVXhtR3R3cS1sMVRwbVBNaF9iTU83M2IwbVd0bXVvajQ?oc=5",
+    "domain": "heavy.com",
+    "outlet": "Heavy.com",
+    "tier": "local",
+    "published_at": "2026-12-15T02:39:00+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Arizona",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 2.5
   },
   {
     "id": "c5a94f7ea7fa",
@@ -1283,30 +1303,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.0
-  },
-  {
-    "id": "0d36d9351461",
-    "title": "Arizona flu and COVID cases spike before holidays",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhZ2RYN2xqTEZTdkwzdDdFTVd1SUc4em9fbTBuelV2ajBSbnppeDFfeG9CWFBObmFZZUg3ZkoxWlIyd2FjZzItVUxudDlFYlFUX0daWlU4eVFlaEhTS1pfQXhmWFRkQdIBa0FVX3lxTE83ZXFOZEthYnhta29Qa1RiWkFsUHNNUy12NVVidVIwb3hDZ1hwN1JQWGw4N0paQVhmdTJtTGFWMjFsUmtheVBWRS1jaldoUHI4dlA0UDN6UVlTOXExcjhjTTU0UUlVZHA0R3o0?oc=5",
-    "domain": "fox10phoenix.com",
-    "outlet": "FOX 10 Phoenix",
-    "tier": "local",
-    "published_at": "2026-12-13T04:09:25+00:00",
-    "pathogens": [
-      "COVID-19",
-      "Influenza"
-    ],
-    "location": "Arizona",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
   },
   {
     "id": "b77ec83d3e69",
