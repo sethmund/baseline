@@ -1,9 +1,8 @@
 """Post the news list's new top stories to Bluesky, once per update.
 
-Each update looks at the top three stories in news.json, from three different sources, and posts the ones
-not posted before, as one post: their headlines, with a link card to the site's News page (most story links are
-Google News redirects, which make bad link cards). An update with nothing new in the top three posts
-nothing. Needs BSKY_HANDLE and BSKY_APP_PASSWORD; without them it does nothing.
+Every 3 hours (its own workflow) it posts the two highest-ranked stories in news.json that haven't been
+posted before, from two different sources, as one post: their headlines, with a link card to the site's News page (most story links are
+Google News redirects, which make bad link cards). With nothing left to post, it posts nothing. Needs BSKY_HANDLE and BSKY_APP_PASSWORD; without them it does nothing.
 """
 from __future__ import annotations
 
@@ -19,7 +18,7 @@ from .common import CONFIG, DATA, PROCESSED, USER_AGENT, load_json, now_utc, wri
 log = logging.getLogger(__name__)
 STATE = DATA / "state" / "bsky_posted.json"
 IMAGE = Path(__file__).resolve().parent.parent / "web" / "assets" / "img" / "og-default.png"
-TOP = 3
+TOP = 2              # stories per post; posts go out every 3 hours, two per 6-hour news update
 LIMIT = 300          # Bluesky's limit, in graphemes; headlines are almost all plain text, so characters
 KEEP_DAYS = 14       # how long a posted story is remembered
 
@@ -70,7 +69,8 @@ def top_by_source(items: list[dict], n: int = TOP) -> list[dict]:
 
 
 def new_top(items: list[dict], posted: dict, n: int = TOP) -> list[dict]:
-    return [i for i in top_by_source(items, n) if i["id"] not in posted]
+    """The n highest-ranked stories not posted before, from n different sources."""
+    return top_by_source([i for i in items if i["id"] not in posted], n)
 
 
 class Client:
@@ -123,7 +123,7 @@ def run(news_path: Path = PROCESSED / "news.json", state_path: Path = STATE, cli
     items = load_json(news_path) if news_path.exists() else []
     fresh = new_top(items, state["posted"])
     if not fresh:
-        log.info("bluesky: nothing new in the top %d", TOP)
+        log.info("bluesky: no unposted stories left")
         write_json(state_path, state)
         return None
     site = load_json(CONFIG / "site.json")

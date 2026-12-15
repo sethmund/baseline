@@ -946,18 +946,18 @@ class FakeBsky:
         return {}
 
 
-def test_bluesky_posts_only_new_top_three(tmp_path):
+def test_bluesky_posts_the_next_two_unposted(tmp_path):
     items = [{"id": str(n), "title": f"Measles story number {n} in Ohio", "outlet": f"Outlet {n}", "domain": f"o{n}.com"}
              for n in range(5)]
     write_json(tmp_path / "news.json", items)
     fake = FakeBsky()
-    rec = bluesky.run(tmp_path / "news.json", tmp_path / "posted.json", client=fake, env={})
-    assert len(fake.posts) == 1 and rec["text"].count("Measles story") == 3 and "Outlet" not in rec["text"]
+    run = lambda: bluesky.run(tmp_path / "news.json", tmp_path / "posted.json", client=fake, env={})
+    rec = run()
+    assert rec["text"] == "Measles story number 0 in Ohio\n\nMeasles story number 1 in Ohio" and "Outlet" not in rec["text"]
     assert rec["embed"]["external"]["uri"].endswith("/news/") and rec["embed"]["external"]["thumb"]
-    assert bluesky.run(tmp_path / "news.json", tmp_path / "posted.json", client=fake, env={}) is None   # nothing new
-    write_json(tmp_path / "news.json", [{**items[0], "id": "new", "title": "Bird flu in Iowa", "domain": "new.com"}] + items[:2])
-    rec = bluesky.run(tmp_path / "news.json", tmp_path / "posted.json", client=fake, env={})
-    assert rec["text"] == "Bird flu in Iowa" and len(fake.posts) == 2
+    assert run()["text"] == "Measles story number 2 in Ohio\n\nMeasles story number 3 in Ohio"   # same list, next two
+    assert run()["text"] == "Measles story number 4 in Ohio"
+    assert run() is None and len(fake.posts) == 3   # nothing left
 
 
 def test_bluesky_text_fits_and_skips_without_secrets(tmp_path):
@@ -989,7 +989,8 @@ def test_non_infectious_vaccine_trials_left_out(tmp_path):
 def test_bluesky_top_three_come_from_three_sources():
     mk = lambda n, d: {"id": str(n), "title": f"Story {n}", "domain": d}
     items = [mk(0, "cidrap.umn.edu"), mk(1, "cidrap.umn.edu"), mk(2, "apnews.com"), mk(3, "apnews.com"), mk(4, "wkow.com")]
-    assert [i["id"] for i in bluesky.top_by_source(items)] == ["0", "2", "4"]
+    assert [i["id"] for i in bluesky.top_by_source(items, 3)] == ["0", "2", "4"]
+    assert [i["id"] for i in bluesky.new_top(items, {"0": "x"})] == ["1", "2"]   # posted ones skipped, then sources
 
 
 def test_how_to_service_pieces_are_penalized():

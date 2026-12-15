@@ -1,0 +1,49 @@
+name: Post to Bluesky
+
+on:
+  schedule:
+    # Every 3 hours: 30 minutes after each news update (:07 past 5, 11, 17, 23 UTC) and again 3 hours later,
+    # so each 6-hour news list gives two posts of two stories each.
+    - cron: "37 2,5,8,11,14,17,20,23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: post-bluesky
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Post the next two stories
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+        run: python -m pipeline bluesky
+
+      - name: Commit what was posted
+        run: |
+          git config user.name "baseline-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/state/bsky_posted.json
+          if git diff --cached --quiet; then
+            echo "Nothing posted."
+            exit 0
+          fi
+          git commit -m "bluesky: posted $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs --quiet && git push && exit 0
+            sleep 5
+          done
+          exit 1
