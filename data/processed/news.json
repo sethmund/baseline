@@ -1,5 +1,27 @@
 [
   {
+    "id": "712938dcfe80",
+    "title": "Anthrax outbreak: How five pipo kpai and ova 20 odas land for hospital afta dem chop hippopotamus meat for Kenya",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwb3RIYUZQeUdEd3AzQTFwaFRsRUMtakxiZFE3T3pLV1pZSDAtSDZCZVZ4UzZ5Z1Y1Zk9uU2lJZHEyUHFKeTA0NFRfSWJWWG84Y3BhSGF0X3o0UExWWXfSAWNBVV95cUxQX3Z4YUVhU1BUWWRHN1ZxcVlFTTczMU1XVDFfTDV5R19BWUNJa0FaWWdkc0U4U1AtMVlzN2lSN015TFFmQkg5R00teWk2NDNTM2JIcVM1YXkzb21LY3h3NUtsa00?oc=5",
+    "domain": "bbc.com",
+    "outlet": "BBC",
+    "tier": "national",
+    "published_at": "2026-12-16T10:24:05+00:00",
+    "pathogens": [
+      "Anthrax"
+    ],
+    "location": "Kenya",
+    "score": 8.0,
+    "is_novel": true,
+    "related": 12,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "78c4b5d2d9ba",
     "title": "Lassa Fever: Nigeria Records 283 Deaths, 1,266 Confirmed Cases In 2026",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMXJRWUNxR0MwbDRkdjVBWE5uZFAwM0htMG40eGs5b09jVHRERlpELW02M25QMFk4OHI0WmhEU2FsY21BTmEtZmVCc2dRaEZ1b0hQem5YWkVmdXhwTXpiaHdUb3luUTBmVTRKZFBBd1V1Nm11N3hEaWtrZWF3ekk0SGpmNjVEbUhfX1VxdHBmUmhtVmJx?oc=5",
@@ -22,28 +44,6 @@
     "ref": "",
     "topic": "",
     "base_score": 8.0
-  },
-  {
-    "id": "712938dcfe80",
-    "title": "Anthrax outbreak: How five pipo kpai and ova 20 odas land for hospital afta dem chop hippopotamus meat for Kenya",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwb3RIYUZQeUdEd3AzQTFwaFRsRUMtakxiZFE3T3pLV1pZSDAtSDZCZVZ4UzZ5Z1Y1Zk9uU2lJZHEyUHFKeTA0NFRfSWJWWG84Y3BhSGF0X3o0UExWWXfSAWNBVV95cUxQX3Z4YUVhU1BUWWRHN1ZxcVlFTTczMU1XVDFfTDV5R19BWUNJa0FaWWdkc0U4U1AtMVlzN2lSN015TFFmQkg5R00teWk2NDNTM2JIcVM1YXkzb21LY3h3NUtsa00?oc=5",
-    "domain": "bbc.com",
-    "outlet": "BBC",
-    "tier": "national",
-    "published_at": "2026-12-16T10:24:05+00:00",
-    "pathogens": [
-      "Anthrax"
-    ],
-    "location": "Kenya",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 10,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   },
   {
     "id": "1505ccd52566",
@@ -81,7 +81,7 @@
     "location": "Wisconsin",
     "score": 9.5,
     "is_novel": true,
-    "related": 28,
+    "related": 29,
     "score_reasons": [
       "us",
       "novel"
@@ -160,6 +160,28 @@
     "ref": "",
     "topic": "policy",
     "base_score": 7.0
+  },
+  {
+    "id": "81656c8850cf",
+    "title": "Australia warns of dramatic spike in Covid cases due to ‘perijove’ strain",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFplTTY3MGtuLTRzc05OS2Zwdl83bjFIVTJfODZJZFZFWC0wNXhYQUNjaXlRWkgtSHpvLWg4cFBpcllTWXB1RzUweDFNYnoxWXd1Tk0xS09CemRPQWJQLWFIQkFMVUpJaERnajRqNjhHU3dnUU5PeGE4d1pEN3ZGTUs2YXJLYWpJdVNjRUNHbEFraXdHT19mS3lWVjdFWFdGYmJNamo2andkY0pDR3dBNmFEa19JQmU3QUwwTmVLN04?oc=5",
+    "domain": "independent.co.uk",
+    "outlet": "The Independent",
+    "tier": "national",
+    "published_at": "2026-12-16T10:57:00+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Australia",
+    "score": 5.75,
+    "is_novel": true,
+    "related": 3,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
   },
   {
     "id": "55df8cf1b53f",
@@ -278,29 +300,6 @@
     "base_score": 5.5
   },
   {
-    "id": "62aead80e446",
-    "title": "Perijove COVID variant detected in US: What symptoms should you watch for as new strain now accounts for 2",
-    "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQQjF1dmQ3azBJVmlMaVFPVXNweG5zSFlIS19DTThhbjViYzhyV2t6YXB4MGJzaTdLbVNPbFpYVU5OeEFuWERYNlFXNmJTcHQtaFdMY0pGX0tFSGpfY3pBdEJvSXZWNF9QaDJ0b2RNVmhUMzRzMXlZRVJZTTJZUEZZMDJHcmo4d19XSnpwZmZiVEhKaG5BM01kQnJKNWN0SFVIMlJkZGlZaWZqR3M4OXNrVzZYNVBXanFhMVRQdzY0VzF0Q1RBX3ZxNHRZNVIwazRGeF9oYzNZNTM4d29tM0FVZ0l1OE5HSDVSdmpFRHVkY2R1NlpuQU0xMFhVa2YtNUxXaDMybW5uc0xxLXRuT0VCbEEweFA3YmV5d296LWFIUjdxa3Q4TE9ramxuSHdmekRMbmVFNUtMMktySEdpOTZ0eHROMUFYSi0yUHk1MkdKeW11TnVRZldyTNIB3gJBVV95cUxOTFJySGc0elZNckYybnhiNVZUNWd0S24zMHRvRDdkUnIxY3Vtdk5rUWRDNUp4U3UzMTZ3WVRaX2hhTlI5NGJJWWhnYXNyQTlyZ05YYTJ6dENBYnlsZHFkVlJDTFllaFd3TElhYVk2QTQ0cnVlX3JZakd6WHFBaXp4czVHVTBlZ3JjM1pWekpGTFpRU2xST0lrM2JyRnF0YXZERGtLT0JDOFZaTDZvX29nM201NGtQOFpoS2FTRXRxRXYtMXAxa1J4VzUtT28yV1VSaEs4Z1ZKMXk4TGtHblVWeGtqN083anQ5dVQxd19FenZ0c0RRdVVWVmVXLWJnb215R0FaRkpHb0VzX3BMY0ZRVmxlQmUyZkpBV2ZCTzg3Y2pPdFdTWmZLZnM3MXVDaDYwOEJpNlRrMnhQeElRVk0yUWdlNHVZTG9yZ2NOSU56N0ZGTWthY0hzRWVJQmFhdw?oc=5",
-    "domain": "economictimes.com",
-    "outlet": "The Economic Times",
-    "tier": "local",
-    "published_at": "2026-12-16T14:19:35+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "new_variant",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
     "id": "06aaaadcae3a",
     "title": "Six measles cases reported in Barren County",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWVBaU254bUthd3BHVEFPaDB0dDhmRmZZUjlJUmNNNW5wdUVHWmRlOXRlclp4c2RYNW9IbHJSNEswd2FxWFVLZWp4SjBCbnJyMWZ2dXM0b2NtQWdNQVRnYlU1c0lNZWdSb2xPVE15cW96N0ZUTkQ5UUEyM0g3TFlnbS1ES3haVVMw?oc=5",
@@ -345,6 +344,29 @@
     "ref": "",
     "topic": "",
     "base_score": 6.5
+  },
+  {
+    "id": "62aead80e446",
+    "title": "Perijove COVID variant detected in US: What symptoms should you watch for as new strain now accounts for 2",
+    "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQQjF1dmQ3azBJVmlMaVFPVXNweG5zSFlIS19DTThhbjViYzhyV2t6YXB4MGJzaTdLbVNPbFpYVU5OeEFuWERYNlFXNmJTcHQtaFdMY0pGX0tFSGpfY3pBdEJvSXZWNF9QaDJ0b2RNVmhUMzRzMXlZRVJZTTJZUEZZMDJHcmo4d19XSnpwZmZiVEhKaG5BM01kQnJKNWN0SFVIMlJkZGlZaWZqR3M4OXNrVzZYNVBXanFhMVRQdzY0VzF0Q1RBX3ZxNHRZNVIwazRGeF9oYzNZNTM4d29tM0FVZ0l1OE5HSDVSdmpFRHVkY2R1NlpuQU0xMFhVa2YtNUxXaDMybW5uc0xxLXRuT0VCbEEweFA3YmV5d296LWFIUjdxa3Q4TE9ramxuSHdmekRMbmVFNUtMMktySEdpOTZ0eHROMUFYSi0yUHk1MkdKeW11TnVRZldyTNIB3gJBVV95cUxOTFJySGc0elZNckYybnhiNVZUNWd0S24zMHRvRDdkUnIxY3Vtdk5rUWRDNUp4U3UzMTZ3WVRaX2hhTlI5NGJJWWhnYXNyQTlyZ05YYTJ6dENBYnlsZHFkVlJDTFllaFd3TElhYVk2QTQ0cnVlX3JZakd6WHFBaXp4czVHVTBlZ3JjM1pWekpGTFpRU2xST0lrM2JyRnF0YXZERGtLT0JDOFZaTDZvX29nM201NGtQOFpoS2FTRXRxRXYtMXAxa1J4VzUtT28yV1VSaEs4Z1ZKMXk4TGtHblVWeGtqN083anQ5dVQxd19FenZ0c0RRdVVWVmVXLWJnb215R0FaRkpHb0VzX3BMY0ZRVmxlQmUyZkpBV2ZCTzg3Y2pPdFdTWmZLZnM3MXVDaDYwOEJpNlRrMnhQeElRVk0yUWdlNHVZTG9yZ2NOSU56N0ZGTWthY0hzRWVJQmFhdw?oc=5",
+    "domain": "economictimes.com",
+    "outlet": "The Economic Times",
+    "tier": "local",
+    "published_at": "2026-12-16T14:19:35+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "new_variant",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
   },
   {
     "id": "985b2ffd70e1",
@@ -413,30 +435,6 @@
     "ref": "",
     "topic": "",
     "base_score": 6.5
-  },
-  {
-    "id": "87f1b2b33ae4",
-    "title": "COVID-19 cases climb in Michigan as new variant gains ground nationwide",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcUpOeG8zMWViaDhXVGQ2X1psYU5ieDE0S0djV0g1LVZzR1RPdDRLSDNtaEUwbWp6VEh0NWwxZ01DQ3VmOFFVOTlOaW9LQVVmQkVRRU1UamlNM3ZDNUVyem5wVExJNDNoUG9vOFRPR0daN3R0UHBja0xhcGdRMEpYanJ6QUxrQ1FwTkVlV1p5UXpiMlYxdkxnMG1BUGVFenVnX2tRcTJYUTRGWm9JMDJNNll0Yk5CTmxobmtQUXZVYXBLQ0QwcEZ2OFV4b1l2WlZYalVKd1Z2UFppb3FTandV?oc=5",
-    "domain": "detroitnews.com",
-    "outlet": "The Detroit News",
-    "tier": "local",
-    "published_at": "2026-12-15T05:15:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Michigan",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "new_variant",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
   },
   {
     "id": "f4adad43d612",
@@ -595,6 +593,28 @@
     "base_score": 4.0
   },
   {
+    "id": "9fb25347e5ad",
+    "title": "No new Nipah cases or deaths reported in Telangana on Tuesday",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pUDdCaVlad29Yc3hZVGNsVjd3M2szVVhGZXRNZWwybURwSkpmT3lfZHJmbnZfdUNpOG9seTdsNF9aYnZqVXBJYkFvd1d0SEc4UFplTkFvMjB2Z0ZNU0RIV2tPZmtJVklkTTB5NWFLd0Z1Z01Wbnc?oc=5",
+    "domain": "telanganatoday.com",
+    "outlet": "Telangana Today",
+    "tier": "local",
+    "published_at": "2026-12-15T16:44:11+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "",
+    "score": 4.25,
+    "is_novel": false,
+    "related": 3,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
     "id": "69ac4c9d6788",
     "title": "Ghana to put US$46m into children’s vaccines in 2027",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5acThoNWVzR3JPcEZ2cGNWbHRvSXJTTlZSWHBVQ19KSWEycWdJZDczdkZucnpMYmc4Z2RzYXlxdGUwUGdIOGdPaVZtdVNGVklTY3U5TVdGRXlCT2pRM2Zic0JGR3lxNWUtQ0NSSFBB?oc=5",
@@ -679,6 +699,28 @@
     "base_score": 3.0
   },
   {
+    "id": "4e0bf48055f4",
+    "title": "Los Angeles County saw record 220 flea-borne typhus cases last year",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSXBNbU84RzBvQk4zZWJ0dmI3ekVnWjV2SERtUFlaVnFVTlNqN1owMnN2cE5XYWlqZGVjTG1QM2FkTXdtSjJpVXZQWFFZYnVDRHVoUzJBZGE0UWxTUVc0QXdnNnFLUnYxY0RmWGJXcS1FYnhrU0otTllRd2JGeDZ5UW9n?oc=5",
+    "domain": "thecooldown.com",
+    "outlet": "The Cool Down",
+    "tier": "local",
+    "published_at": "2026-12-16T16:12:00+00:00",
+    "pathogens": [
+      "Typhus"
+    ],
+    "location": "California",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.5
+  },
+  {
     "id": "db0c42e9f733",
     "title": "China's AIM Vaccine Wins Clinical Trial Approval for Bivalent HPV Therapeutic mRNA Cancer Vaccine Targeting HPV16/18-Related Advanced Solid Tumors",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UbEExYWE4NF9qb3lGNHZER043MnRSWE8yZDJ5YXNGZjJKNGpFMVpYTmFfNHYySnRkTnVYQzlyVldPSUFSSHpiWnBzR0x4WWswTHR3SDh6MF9sRW01cS1OZk5UVUdBRDdYblVWazFRWjRORXM2c2c?oc=5",
@@ -723,28 +765,6 @@
     "base_score": 4.0
   },
   {
-    "id": "9fb25347e5ad",
-    "title": "No new Nipah cases or deaths reported in Telangana on Tuesday",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pUDdCaVlad29Yc3hZVGNsVjd3M2szVVhGZXRNZWwybURwSkpmT3lfZHJmbnZfdUNpOG9seTdsNF9aYnZqVXBJYkFvd1d0SEc4UFplTkFvMjB2Z0ZNU0RIV2tPZmtJVklkTTB5NWFLd0Z1Z01Wbnc?oc=5",
-    "domain": "telanganatoday.com",
-    "outlet": "Telangana Today",
-    "tier": "local",
-    "published_at": "2026-12-15T16:44:11+00:00",
-    "pathogens": [
-      "Nipah"
-    ],
-    "location": "",
-    "score": 3.75,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
-  },
-  {
     "id": "e73e682b8e6b",
     "title": "Mumbai sees 48% rise in malaria cases, over 12,500 infections till October 2026",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc0JYb2NtamJyLXVEankySUR0MHdPbzhnY3ZQVWFCRDRKa1FrWWd5MmpHTEJfLWswcWdvdnZDY1JUaTYtV1lyR2I2LU5KbVR3dnhoYUJFTWhTODVJTlhkczR1cEZENFh5ck9zNVZfY3ZfM0F4S0E5SUt0aDFXNzJLRVFsdlF6bmM2RHlfdVFiTjhSdU9BcmN6WTFPUG9UYy1NNXkyN3RJSEk3aXNMMElmUTdXWEN5bEdISEpXZ0xFZ21BX05oNXdHZGY4WV9zMGfSAdQBQVVfeXFMTXFGTnE2UEtqNHRhUW4yTFplQThyRDR3aFdmSEEzZmx2VGJPOUZBbDJ1U2pPalNZWEJIODc4MVJ1dlJYdzdvUm40ajdVam5pZWx1NXAwZnZJdjQwWHN4MGtQV0ZzRElmRWRBSDJRRE9RNkxrS193SW9xSlQ5U2diQmVzV29MWkZyZ1RDb0hUSVZCZmd2SmdhQm5mM2VVUGZTbmt0Smppc3VsaTlNYzNDTUFnM09RSVNNQWFEaTNiVVVXc0Y3S2pyTXZTTUltNUpLTmhUYVk?oc=5",
@@ -767,6 +787,30 @@
     "base_score": 4.0
   },
   {
+    "id": "87f1b2b33ae4",
+    "title": "COVID-19 cases climb in Michigan as new variant gains ground nationwide",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcUpOeG8zMWViaDhXVGQ2X1psYU5ieDE0S0djV0g1LVZzR1RPdDRLSDNtaEUwbWp6VEh0NWwxZ01DQ3VmOFFVOTlOaW9LQVVmQkVRRU1UamlNM3ZDNUVyem5wVExJNDNoUG9vOFRPR0daN3R0UHBja0xhcGdRMEpYanJ6QUxrQ1FwTkVlV1p5UXpiMlYxdkxnMG1BUGVFenVnX2tRcTJYUTRGWm9JMDJNNll0Yk5CTmxobmtQUXZVYXBLQ0QwcEZ2OFV4b1l2WlZYalVKd1Z2UFppb3FTandV?oc=5",
+    "domain": "detroitnews.com",
+    "outlet": "The Detroit News",
+    "tier": "local",
+    "published_at": "2026-12-15T05:15:00+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Michigan",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "new_variant",
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "961036564ea0",
     "title": "U.S. Issues Guidance On Vaccine Requirement",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTlNbUVpLU1pdzk1UVVxS2xEb0NBV2kyWDB3azZVdjNzX3NIOXdVQ3ozYU5GQ0M4WElFRXowUnNzTEI5RENHYWtTSTBmdUZvRGQ3S2U4UnlYLVRaX1NoWFhlaUo0LTQ2NVEwZXdKTVliT2U3UDlHWFNSZDlJcFdmeVlEa0tOaFFlVzctM3ZLSXFGQ2JvR0lJTGhZdWRtdE9UTmdza29vcFBTZ0o1Z0t5UQ?oc=5",
@@ -785,6 +829,28 @@
     "ref": "",
     "topic": "policy",
     "base_score": 2.5
+  },
+  {
+    "id": "719b28e931c4",
+    "title": "World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5",
+    "domain": "leadership.ng",
+    "outlet": "LEADERSHIP Newspapers",
+    "tier": "local",
+    "published_at": "2026-12-16T15:26:27+00:00",
+    "pathogens": [
+      "HIV"
+    ],
+    "location": "Nigeria",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
   },
   {
     "id": "e6f0ac7bc3f4",
@@ -807,52 +873,6 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
-  },
-  {
-    "id": "a5f0ba858f33",
-    "title": "Measles cases increasing in Medina County",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMXRCemFINXoyeXJDSXljWjlGbGFCWjRxWVdjV3pXYXR1dWxpTjdoLUR0U0hWaFZ0d3FsSG1JSU1aaF96MWZsc2ctWWdxbUhRUlpnamRUUVRPNDRLTUZ1ZUZlbGFnTEZMcUVCcFA4c0o2VDRELVdCQmxqWHpHaU9ZTnYwZU9sTkdk?oc=5",
-    "domain": "medina-gazette.com",
-    "outlet": "Medina Gazette",
-    "tier": "local",
-    "published_at": "2026-12-16T03:00:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Medina County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "1c9948fcaed8",
-    "title": "HIV deaths rose by 26% in Zambia after USAID cuts",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTGpzOWJuekdKNVVKR3BCV2hNeHF4YTQwaUVpT25kNXJxeWtkcGwtZkFaek92eE5iT284RzJ6czBXZXplN0ZKeUl0a1huRTFGSDZaTUo1dmhLN0tQNWRKZy01NUxxTmhUb1lWNWRpTjJNaThYRUJlSklWamtwT09xZU90TTJGWHYwN3FBSnhfQzBoOWFjTXFJLQ?oc=5",
-    "domain": "npr.org",
-    "outlet": "NPR",
-    "tier": "national",
-    "published_at": "2026-12-14T21:57:10+00:00",
-    "pathogens": [
-      "HIV"
-    ],
-    "location": "Zambia",
-    "score": 6.25,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "mortality",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.0
   },
   {
     "id": "3d2647e4af50",
@@ -878,6 +898,29 @@
     "base_score": 4.5
   },
   {
+    "id": "a5f0ba858f33",
+    "title": "Measles cases increasing in Medina County",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMXRCemFINXoyeXJDSXljWjlGbGFCWjRxWVdjV3pXYXR1dWxpTjdoLUR0U0hWaFZ0d3FsSG1JSU1aaF96MWZsc2ctWWdxbUhRUlpnamRUUVRPNDRLTUZ1ZUZlbGFnTEZMcUVCcFA4c0o2VDRELVdCQmxqWHpHaU9ZTnYwZU9sTkdk?oc=5",
+    "domain": "medina-gazette.com",
+    "outlet": "Medina Gazette",
+    "tier": "local",
+    "published_at": "2026-12-16T03:00:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Medina County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "56e748d6f9e5",
     "title": "WHO’s Global Public Health Intelligence Activities – 2025",
     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
@@ -899,29 +942,6 @@
     "related": 0,
     "score_reasons": [
       "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.0
-  },
-  {
-    "id": "3c89b6906bac",
-    "title": "COVID-19 cases rising in Ukraine: Doctor explains new strain",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc2pOS3dubERtY2hJWUxvSjZ3cXVHeVdCSm9mbWNkNHgtamVkOHRuWFU1SEtYMnZZbW9TMVRPY3ZVOU0zUVR4U2t6MGI2UEh5SHc0RUU2VHlDRlh5NEoxNzNJYWNpNElpanJRZUFVOEV4cWRrSXJiUkdjTlJZWjJrbThWcFJCVVdoV05VcWpvUXZ6cW5Mb1hUMVgzR05iVVVBak8yRFpKbjhFLWxCZHpYX3ZR0gG3AUFVX3lxTFBwN2dTMFNVLTJ1aC1wUlhFTVRPV3JkX0Nxd1pseWxBLTNvUk5vRmZOU2EtdUpuXzlkMXNTamt1ODUtbWxZQ1o1S3lrRmN4aTdPQnhtXy1qMnFDWk9wVkgtZDM1OVJnZzBZdGFnWkVUYjhyTWNxaWdaMTZ5YUgxZGxUbVFsc2VnZGd6VHhQaGYyOW1JOEZvVFNoYjBycERWT0ZZTmhURmt5RExNYVI3TV9FUmJvUW1xOA?oc=5",
-    "domain": "ukrinform.net",
-    "outlet": "Ukrinform",
-    "tier": "local",
-    "published_at": "2026-12-15T10:23:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Ukraine",
-    "score": 6.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "new_variant",
-      "novel"
     ],
     "ref": "",
     "topic": "",
@@ -1192,6 +1212,29 @@
     "base_score": 3.0
   },
   {
+    "id": "1c9948fcaed8",
+    "title": "HIV deaths rose by 26% in Zambia after USAID cuts",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTGpzOWJuekdKNVVKR3BCV2hNeHF4YTQwaUVpT25kNXJxeWtkcGwtZkFaek92eE5iT284RzJ6czBXZXplN0ZKeUl0a1huRTFGSDZaTUo1dmhLN0tQNWRKZy01NUxxTmhUb1lWNWRpTjJNaThYRUJlSklWamtwT09xZU90TTJGWHYwN3FBSnhfQzBoOWFjTXFJLQ?oc=5",
+    "domain": "npr.org",
+    "outlet": "NPR",
+    "tier": "national",
+    "published_at": "2026-12-14T21:57:10+00:00",
+    "pathogens": [
+      "HIV"
+    ],
+    "location": "Zambia",
+    "score": 6.25,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "mortality",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.0
+  },
+  {
     "id": "08a2f6ba6a2b",
     "title": "Flu Cases Surge Early This Season, With CDC Estimating at Least 8.2 Million Illnesses",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOHRZOEp2dlEwSVBrNHRMaDhXczh5X1FFRkJsaVNBLTlqRXRiV3BKOUNWOG1vR3dDeTJ0amlURndMUGRfNHVQY1oxMlZvRWFRVm9XSXJWOUJzbEVCRm94dFZiSUZ6SE10bTBKSDQ4MVVnTEJ5MUxXZ2VHT2luMGVEUEp0Wl93eUR2SFhyckdiSXdlUHljS2FEZTJpRmxIQXhIMEs4LWxKQVZPVU1ycV9kVQ?oc=5",
@@ -1254,26 +1297,27 @@
     "base_score": 2.5
   },
   {
-    "id": "69e2725bc75c",
-    "title": "Typhus outbreaks in Los Angeles send 10 people to the hospital",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0ZKUzU5VWx6aUk1SFVCOHR5WXFGMlUtVFJLVEhOaDR6Ym10dkNGQjRNWjVyZDVKSzF6bTdiTEticlF3OFR5TzV5bWVnckV2R1FRdTlDMl9LRUtHeDViUEdIWDFZeHpFOVQ5cEl6RUt0N2lHZmJLTHJfN1g2UXV4ZTlTQ1lLd05jMVdqVmFVdk5zYVU5RHdfY1pzV3p6MXVZS2ZXR1JXaw?oc=5",
-    "domain": "independent.co.uk",
-    "outlet": "The Independent",
-    "tier": "national",
-    "published_at": "2026-12-12T13:24:00+00:00",
+    "id": "3c89b6906bac",
+    "title": "COVID-19 cases rising in Ukraine: Doctor explains new strain",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc2pOS3dubERtY2hJWUxvSjZ3cXVHeVdCSm9mbWNkNHgtamVkOHRuWFU1SEtYMnZZbW9TMVRPY3ZVOU0zUVR4U2t6MGI2UEh5SHc0RUU2VHlDRlh5NEoxNzNJYWNpNElpanJRZUFVOEV4cWRrSXJiUkdjTlJZWjJrbThWcFJCVVdoV05VcWpvUXZ6cW5Mb1hUMVgzR05iVVVBak8yRFpKbjhFLWxCZHpYX3ZR0gG3AUFVX3lxTFBwN2dTMFNVLTJ1aC1wUlhFTVRPV3JkX0Nxd1pseWxBLTNvUk5vRmZOU2EtdUpuXzlkMXNTamt1ODUtbWxZQ1o1S3lrRmN4aTdPQnhtXy1qMnFDWk9wVkgtZDM1OVJnZzBZdGFnWkVUYjhyTWNxaWdaMTZ5YUgxZGxUbVFsc2VnZGd6VHhQaGYyOW1JOEZvVFNoYjBycERWT0ZZTmhURmt5RExNYVI3TV9FUmJvUW1xOA?oc=5",
+    "domain": "ukrinform.net",
+    "outlet": "Ukrinform",
+    "tier": "local",
+    "published_at": "2026-12-15T10:23:00+00:00",
     "pathogens": [
-      "Typhus"
+      "COVID-19"
     ],
-    "location": "California",
-    "score": 7.5,
+    "location": "Ukraine",
+    "score": 6.0,
     "is_novel": true,
-    "related": 10,
+    "related": 0,
     "score_reasons": [
+      "new_variant",
       "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 5.0
+    "base_score": 6.0
   },
   {
     "id": "0b0312806262",
@@ -1297,47 +1341,5 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
-  },
-  {
-    "id": "7e143a85a748",
-    "title": "Apollo Therapeutics Announces Positive Phase 1 Immunogenicity Data for APL-10456, the First Pan-Rhinovirus Vaccine for the Prevention of COPD Exacerbations",
-    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOakN6VEhjTDRmTk05cTRPeVU1dlZWQ0Z2bFBETWFQWlNwRDNzSTlUcWpNM1dPeHliS1Rwb2JuTk9ZZDE3Ql9acElxM05Cd2ZjUGE4WnZWNF9rMmJURVVCRnowdU1QQ0pDT1MtLW83d0Vmc2VreGpzclVkTF9zY0dEM1lhWTNadHVIejR3U0J6ckZseEMzNnpLT2tCTEduZGRyTGh2djBydWFTSHB5WjVSX3ZPUDJ2Umk0bkswN29QbUtPODU1QUZaXzJwRVJLckpRZUNPTXpYX1lYTGx2MmJYMUo0elI0aWZwZHJ4MC1JQUIyOS01b0lmd3c5dXlGdVVIcE9UZkU1b0h1SmxYc3pVTTZjdVVnWE1xYkx6N19Zbw?oc=5",
-    "domain": "biospace.com",
-    "outlet": "BioSpace",
-    "tier": "trade",
-    "published_at": "2026-12-14T13:35:57+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "c203dd705d1a",
-    "title": "UCF Researchers Develop New NIH-Funded Approaches to Syphilis Prevention",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdndRc3FtLW1fRHdtR2pCVVU4VjdPdHFESU5yeVZiLXUwS2lhUG9HODdLVlRHVnp4SVdIUUlfNXIzdFN0ZHlhVlVyVHdXNFNDUHpOYVZKMWFjZTBCWndTd1VOOE5mQzB6Q1VjczhGampZcDQ5R0F3UkQ4UUo3TmxubTBHU2VHWXBPMFFlUFdKaGRReVNkamJ2eERLRWpfY00?oc=5",
-    "domain": "ucf.edu",
-    "outlet": "University of Central Florida",
-    "tier": "local",
-    "published_at": "2026-12-15T14:13:47+00:00",
-    "pathogens": [
-      "Syphilis"
-    ],
-    "location": "",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.0
   }
 ]
