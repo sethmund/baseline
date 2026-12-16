@@ -1,10 +1,10 @@
 name: Post to Bluesky
 
+# Started by the endemicity-cron Cloudflare Worker at :37 past 2, 5, 8, 11, 14, 17, 20 and 23 UTC: 30 minutes
+# after each news update and again 3 hours later, so each 6-hour news list gives two posts of two stories.
+# No GitHub schedule here: GitHub's rarely fires for this repo, and a late one on top of the Worker's would
+# post extra stories.
 on:
-  schedule:
-    # Every 3 hours: 30 minutes after each news update (:07 past 5, 11, 17, 23 UTC) and again 3 hours later,
-    # so each 6-hour news list gives two posts of two stories each.
-    - cron: "37 2,5,8,11,14,17,20,23 * * *"
   workflow_dispatch:
 
 permissions:
