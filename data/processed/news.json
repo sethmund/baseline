@@ -24,6 +24,28 @@
     "base_score": 8.0
   },
   {
+    "id": "1505ccd52566",
+    "title": "Publisher's Platform: Are they the same outbreak? Somebody knows the serotype, but FDA, CDC and Massachusetts have not said",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS1JpUXN2Y1BpUzlZOHEzMnVxdXJ2SG1rU2gwQWJST3FBSVROaUt6eE5HUzducmkzVVFxdGYzdWpoTGtaN1dhbS1SdzVKMGZqQkRkOUxtUm5ydTc1cjBGUVRoTWRtdDRvUlNtWFBRYUxqZm5QdEFjQTNjV3dkZl8xcFZKRFViZGpJQTk2VVZvN2kwMExfa2J4Q3llWXlvenFQajU2Z0tGTnFrVUpiYmhsUXdMUXdmQ3NVS2w0RnZMR3pKMTJzOU5mYXBnMThOOUJYTmVWRno4ZzlTejhxV3RRSU84ak1jSXk0Z25DajZtYw?oc=5",
+    "domain": "foodsafetynews.com",
+    "outlet": "Food Safety News",
+    "tier": "trade",
+    "published_at": "2026-12-16T05:07:57+00:00",
+    "pathogens": [],
+    "location": "Massachusetts",
+    "score": 8.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 8.0
+  },
+  {
     "id": "1f2aeac45a8b",
     "title": "A rare inside look at Wisconsin Amish Country’s massive measles outbreak",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOajFDbExjdzVTZmVYSkI2NTBNWVJkTXhiX2FGT2JidXlyc1ZyZS14REpYbTZiMzMxNW5vOVFfcmNiN0diX21qbHF5bFhmTmw1SFFoM19RLVl4eDhqM2F6OXd6TXI4LXY1dUVhQXF2QjhZQnlpS0xXODdHcDgybm5PN2NaWEN0SUNuQ1BGTnRnTVMwYTVCdW1IWGxFU2theWJVNUU0WFhPc2hSc29qUktrM2JoNTNLU09jSG5j?oc=5",
@@ -37,7 +59,7 @@
     "location": "Wisconsin",
     "score": 9.5,
     "is_novel": true,
-    "related": 25,
+    "related": 26,
     "score_reasons": [
       "us",
       "novel"
@@ -93,6 +115,28 @@
     "ref": "",
     "topic": "",
     "base_score": 7.0
+  },
+  {
+    "id": "712938dcfe80",
+    "title": "Anthrax outbreak: How five pipo kpai and ova 20 odas land for hospital afta dem chop hippopotamus meat for Kenya",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwb3RIYUZQeUdEd3AzQTFwaFRsRUMtakxiZFE3T3pLV1pZSDAtSDZCZVZ4UzZ5Z1Y1Zk9uU2lJZHEyUHFKeTA0NFRfSWJWWG84Y3BhSGF0X3o0UExWWXfSAWNBVV95cUxQX3Z4YUVhU1BUWWRHN1ZxcVlFTTczMU1XVDFfTDV5R19BWUNJa0FaWWdkc0U4U1AtMVlzN2lSN015TFFmQkg5R00teWk2NDNTM2JIcVM1YXkzb21LY3h3NUtsa00?oc=5",
+    "domain": "bbc.com",
+    "outlet": "BBC",
+    "tier": "national",
+    "published_at": "2026-12-16T10:24:05+00:00",
+    "pathogens": [
+      "Anthrax"
+    ],
+    "location": "Kenya",
+    "score": 6.5,
+    "is_novel": true,
+    "related": 6,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
   },
   {
     "id": "596a065a617b",
@@ -199,9 +243,9 @@
       "Screwworm"
     ],
     "location": "Texas",
-    "score": 6.5,
+    "score": 6.75,
     "is_novel": false,
-    "related": 4,
+    "related": 5,
     "score_reasons": [
       "policy_topic",
       "us"
@@ -235,29 +279,6 @@
     "base_score": 7.5
   },
   {
-    "id": "c59b62ec0abc",
-    "title": "Public Health Alerts report highlights 5 measles importations into Washington state early this year",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNnNNUXZpbnlXbkFFSGhLenlHOEtkUFRick54blEtOGc1RVpELW9KcmV4RjlwNHdFQXg1cGVHY0I4U29OWVVjNEc3c29jVV9GcDhaTVhfQk5YMzdRUkM0UUFkbm56WGZfVGx3UTBRZm1Kdjg0WUlFc255RlZwbDYxY1dRRy1MaDdzVmlRUzFkbW5XRldreTVLXzNEdXl4TDl3V3BUbnNRd3lmbHBrdVBVOVdOTkpLZzQ?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-15T23:48:11+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Washington",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
     "id": "ed12fadc4fdf",
     "title": "How Bird Flu on a Utah Mink Farm Could Turn Into a Deadly ‘Experiment’",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNkVrajl4QkdBRUtJcTN4ME9mcHBBQmdqYW52ck04Mjg0M2tJWkdqZTJfV2h5eUpVOEs2dmRrSllhT1pQejdRQ0V4cU11aXVxT3c5TEF6eXg1RGt1VkFnYmEtM0gxTFBxZGptR0tJWkNlcHRNOWEwOHJXVjUyRHJEcw?oc=5",
@@ -279,6 +300,51 @@
     "ref": "",
     "topic": "",
     "base_score": 6.5
+  },
+  {
+    "id": "985b2ffd70e1",
+    "title": "New Zealand Sets 2030 Campylobacter Target as 2025 Salmonellosis Cases Surge",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRHZ0VG5GbElYenI2NlItZ0xvN25nM2hvRFA1SGFMNGFIU2oxZU9xcndib2ljSHlfVVB5RE04WE1GUC1fTjEtei01VGpEMnFhU0VFSA?oc=5",
+    "domain": "poultrymed.com",
+    "outlet": "PoultryMed",
+    "tier": "local",
+    "published_at": "2026-12-16T10:11:06+00:00",
+    "pathogens": [
+      "Campylobacter",
+      "Salmonella"
+    ],
+    "location": "",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
+    "id": "22144c8169bc",
+    "title": "The 259 people affected by the Magrudis listeriosis outbreak will receive 5 million euros",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU1pOekJQZ1NSOVVxVXVNMXRPemRfWW9ZVnFNRTBnZnZ6RWVrMDUtcFBFaXVKa2RuXzBWMzlVVjlSMWVPU05kcVVQT3BGNDlTWmFLWVJLZ05PczJPWFBUY20zbDNIcmg0enJMaHRYTlR3QWQzLXVfWDllSDFXRGV2NmxhLUl5eDlhT0Q5Wm51ejJRcGx4ODJnaUFadVlmU3l5Q09Fc3ktWWVfQVozYzh6MHU0QTBpNFBxMGFZN2VDZTVZdnfSAcgBQVVfeXFMT0NtMmlBSTJJdVVYbnA1SmpuUnY3b0s1QWNJWHFCV3ZCbzA5SWNPZjQ1czRramNUdWoxbjRJZzhReHVENXpraEZOb1d1c211ZURhc0RzTzJ2d1RKSHJPSWNaRllNNDlpUUhTVExBZDU5RHF1bzZlRXJtTWhDWWNQclk5emViWlRTelN1NE1tSTVlbnJQX1NVc0V4cTFBdndvN0lGVF8waEVsOWxuV0R2RWZtVGY4MEJ2WW54Q2V4RUU1eFpNNXMxV24?oc=5",
+    "domain": "democrata.es",
+    "outlet": "Demócrata",
+    "tier": "local",
+    "published_at": "2026-12-16T09:52:39+00:00",
+    "pathogens": [
+      "Listeria"
+    ],
+    "location": "Spain",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
   },
   {
     "id": "3721fad740c9",
@@ -304,6 +370,29 @@
     "base_score": 6.5
   },
   {
+    "id": "c59b62ec0abc",
+    "title": "Public Health Alerts report highlights 5 measles importations into Washington state early this year",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNnNNUXZpbnlXbkFFSGhLenlHOEtkUFRick54blEtOGc1RVpELW9KcmV4RjlwNHdFQXg1cGVHY0I4U29OWVVjNEc3c29jVV9GcDhaTVhfQk5YMzdRUkM0UUFkbm56WGZfVGx3UTBRZm1Kdjg0WUlFc255RlZwbDYxY1dRRy1MaDdzVmlRUzFkbW5XRldreTVLXzNEdXl4TDl3V3BUbnNRd3lmbHBrdVBVOVdOTkpLZzQ?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-15T23:48:11+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Washington",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "ce087a3b5ee2",
     "title": "Fighting and funding shortfalls threaten Ebola response. See maps",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaFZaODNPUWxsM2UtOTFjT1ZBYm5fMVpzZ2djdGZGQWkzZUV4TnVBNmQxUFduT3hESkprZEljRWZRcURDTk9FeDItQ2N2YzRfQlFtelpUMTNJMlVJYWw4eExkeFdzaEVzdEFzWUwtR0Rvc0lRdmhMaU9QWlFtSzd0LXdEYW81YWhxWU1EUjlHWkZlRFk2OWVXM3pJaFFjb1Y4TkJKakFmZzQ5bDV5X2pJWFp1UQ?oc=5",
@@ -325,6 +414,26 @@
     "ref": "",
     "topic": "policy",
     "base_score": 5.5
+  },
+  {
+    "id": "6af0a74b981d",
+    "title": "Confounded by Privacy Protections, RFK Jr. Is Setting Up New Vaccine Monitoring System",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGJIdVM4X1VpYkRlcGtNa0xUeHo3cUE1VDdHRHk3NUZlcHhSSVMyaDhVSVhBUDdqWk5DeUpxRjU4V25hQVZfeGpXN3dkVHlWbzBrelRzZF8zdnVldnR1V2FNZUtvMlo2SFRJTTBuaDg1dUFzTm1hVmpOOWRpaWpXSFlPZzh5cUZ4cnE5TWtJbUNTRk84NGp1RG9lNlhuQWxfNTZQMEln?oc=5",
+    "domain": "kffhealthnews.org",
+    "outlet": "KFF Health News",
+    "tier": "trade",
+    "published_at": "2026-12-15T10:03:51+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 5.25,
+    "is_novel": false,
+    "related": 3,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "aeea45b8c26c",
@@ -349,49 +458,6 @@
     "ref": "",
     "topic": "",
     "base_score": 8.5
-  },
-  {
-    "id": "6af0a74b981d",
-    "title": "Confounded by Privacy Protections, RFK Jr. Is Setting Up New Vaccine Monitoring System",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGJIdVM4X1VpYkRlcGtNa0xUeHo3cUE1VDdHRHk3NUZlcHhSSVMyaDhVSVhBUDdqWk5DeUpxRjU4V25hQVZfeGpXN3dkVHlWbzBrelRzZF8zdnVldnR1V2FNZUtvMlo2SFRJTTBuaDg1dUFzTm1hVmpOOWRpaWpXSFlPZzh5cUZ4cnE5TWtJbUNTRk84NGp1RG9lNlhuQWxfNTZQMEln?oc=5",
-    "domain": "kffhealthnews.org",
-    "outlet": "KFF Health News",
-    "tier": "trade",
-    "published_at": "2026-12-15T10:03:51+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 2,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "3c89b6906bac",
-    "title": "COVID-19 cases rising in Ukraine: Doctor explains new strain",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc2pOS3dubERtY2hJWUxvSjZ3cXVHeVdCSm9mbWNkNHgtamVkOHRuWFU1SEtYMnZZbW9TMVRPY3ZVOU0zUVR4U2t6MGI2UEh5SHc0RUU2VHlDRlh5NEoxNzNJYWNpNElpanJRZUFVOEV4cWRrSXJiUkdjTlJZWjJrbThWcFJCVVdoV05VcWpvUXZ6cW5Mb1hUMVgzR05iVVVBak8yRFpKbjhFLWxCZHpYX3ZR0gG3AUFVX3lxTFBwN2dTMFNVLTJ1aC1wUlhFTVRPV3JkX0Nxd1pseWxBLTNvUk5vRmZOU2EtdUpuXzlkMXNTamt1ODUtbWxZQ1o1S3lrRmN4aTdPQnhtXy1qMnFDWk9wVkgtZDM1OVJnZzBZdGFnWkVUYjhyTWNxaWdaMTZ5YUgxZGxUbVFsc2VnZGd6VHhQaGYyOW1JOEZvVFNoYjBycERWT0ZZTmhURmt5RExNYVI3TV9FUmJvUW1xOA?oc=5",
-    "domain": "ukrinform.net",
-    "outlet": "Ukrinform",
-    "tier": "local",
-    "published_at": "2026-12-15T10:23:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Ukraine",
-    "score": 6.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "new_variant",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.0
   },
   {
     "id": "6f3ff80ffcb4",
@@ -436,6 +502,71 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.0
+  },
+  {
+    "id": "3c89b6906bac",
+    "title": "COVID-19 cases rising in Ukraine: Doctor explains new strain",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc2pOS3dubERtY2hJWUxvSjZ3cXVHeVdCSm9mbWNkNHgtamVkOHRuWFU1SEtYMnZZbW9TMVRPY3ZVOU0zUVR4U2t6MGI2UEh5SHc0RUU2VHlDRlh5NEoxNzNJYWNpNElpanJRZUFVOEV4cWRrSXJiUkdjTlJZWjJrbThWcFJCVVdoV05VcWpvUXZ6cW5Mb1hUMVgzR05iVVVBak8yRFpKbjhFLWxCZHpYX3ZR0gG3AUFVX3lxTFBwN2dTMFNVLTJ1aC1wUlhFTVRPV3JkX0Nxd1pseWxBLTNvUk5vRmZOU2EtdUpuXzlkMXNTamt1ODUtbWxZQ1o1S3lrRmN4aTdPQnhtXy1qMnFDWk9wVkgtZDM1OVJnZzBZdGFnWkVUYjhyTWNxaWdaMTZ5YUgxZGxUbVFsc2VnZGd6VHhQaGYyOW1JOEZvVFNoYjBycERWT0ZZTmhURmt5RExNYVI3TV9FUmJvUW1xOA?oc=5",
+    "domain": "ukrinform.net",
+    "outlet": "Ukrinform",
+    "tier": "local",
+    "published_at": "2026-12-15T10:23:00+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Ukraine",
+    "score": 6.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "new_variant",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
+  },
+  {
+    "id": "3de646bdcd8c",
+    "title": "Reports of a major syphilis outbreak in Japan draw attention; Singapore’s incidence rate falls for third straight year",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOS0tNmJfSkM1WUxsV0YxV3dSS0JvTXV1VVFTay1kZ3hDWGk3YU42Y2V3OG5TaXVqaUt0bTBSRThqbzRYMXZ0eXR2OW94S0tPcF9lYzgwXzdtTWVheEYyNElKRnZuVnk4TnFRNEpQbnUxajJiNElUMkZHZ1F5VjNNX0dyODB3aXVtY2ZXXzZRRnNuWmtKNk1ERmlOVVMteEVaUjMtWE5uczZ6NmhBUDAwTENjRTFWY09IYXE2dTA2TkFHWTBKVldPSXRONUpLTlRDLXJ2dlZ6MG5qU1E?oc=5",
+    "domain": "zaobao.com.sg",
+    "outlet": "联合早报",
+    "tier": "local",
+    "published_at": "2026-12-16T06:37:58+00:00",
+    "pathogens": [
+      "Syphilis"
+    ],
+    "location": "Japan",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
+    "id": "3376e795ccaa",
+    "title": "Who is David Geier? The HHS analyst RFK Jr. picked to work on vaccine and autism data",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY3ZrcnJRTTJvTzJWalBPSGFFWXJCcTM1VUtOTDZsQTBiR1dTUWdxR3ZMWDZIWV9LaThuWmZvdFNCNVhqZUgyQkRsTVBTc3dEQlJGblZpRXV5UVhUYTZQejZkMThnQXNVZW9ZRlZNUVpZMWFHQmwyUGllRkR6SVN4bEh6N0dDMWZHZlJPbWpyZlJIa1liaHZWcnoxbw?oc=5",
+    "domain": "nacionale.com",
+    "outlet": "Nacionale",
+    "tier": "local",
+    "published_at": "2026-12-16T06:46:10+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
   },
   {
     "id": "f4adad43d612",
@@ -549,26 +680,24 @@
     "base_score": 4.0
   },
   {
-    "id": "a8e1f9bea2be",
-    "title": "FDA plans to continue cucumber tests because of Salmonella outbreaks",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORG90aXEyU0dKWUpQZGJUaDFJMnp1SV81MXJMb3I2Tm10U19jcGVFOVh2bzZGTThsZnY0TkdGWnpnRFh3RWpESDE2WF9uOG9qQ09OakJ1WVpLWUdTV2FRT01TTFRqNy1RaVpuSk1XcU5tVDFRVXhaY2g0RUxLWHNpbFVRMnRNbEIwLXJFX3ZoRGVUSlZESEFpQ0ZkNUNCckdQY2JkeEZMWF93NHY2?oc=5",
-    "domain": "foodsafetynews.com",
-    "outlet": "Food Safety News",
-    "tier": "trade",
-    "published_at": "2026-12-15T05:20:35+00:00",
-    "pathogens": [
-      "Salmonella"
-    ],
-    "location": "",
-    "score": 4.5,
+    "id": "69ac4c9d6788",
+    "title": "Ghana to put US$46m into children’s vaccines in 2027",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5acThoNWVzR3JPcEZ2cGNWbHRvSXJTTlZSWHBVQ19KSWEycWdJZDczdkZucnpMYmc4Z2RzYXlxdGUwUGdIOGdPaVZtdVNGVklTY3U5TVdGRXlCT2pRM2Zic0JGR3lxNWUtQ0NSSFBB?oc=5",
+    "domain": "newsghana.com.gh",
+    "outlet": "NewsGhana",
+    "tier": "local",
+    "published_at": "2026-12-16T10:22:00+00:00",
+    "pathogens": [],
+    "location": "Ghana",
+    "score": 2.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "policy_topic"
+      "us"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 4.5
+    "base_score": 2.5
   },
   {
     "id": "9fb25347e5ad",
@@ -593,27 +722,27 @@
     "base_score": 3.5
   },
   {
-    "id": "0b0312806262",
-    "title": "Three Measles Cases Confirmed in Cumberland County",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZkxGcnJjd0tKSUtOcVpNMVpPeTNydmhXMzdEN3NoTjRJYk5QU0xDbWhTSzdaNHc1dFpmMzBhWHpzaC0zM3hweWJvaDN3V1N0eFRGUUg0Vnd4NXAzTWRLYXhrS3lIT2h4anNBanhCTF9XcU5fMDIyZXJKbE56YW1QZ21tYlUxWGs?oc=5",
-    "domain": "lakercountry.com",
-    "outlet": "Laker Country 104.9 WJRS",
-    "tier": "local",
-    "published_at": "2026-12-16T00:13:02+00:00",
+    "id": "1c9948fcaed8",
+    "title": "HIV deaths rose by 26% in Zambia after USAID cuts",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTGpzOWJuekdKNVVKR3BCV2hNeHF4YTQwaUVpT25kNXJxeWtkcGwtZkFaek92eE5iT284RzJ6czBXZXplN0ZKeUl0a1huRTFGSDZaTUo1dmhLN0tQNWRKZy01NUxxTmhUb1lWNWRpTjJNaThYRUJlSklWamtwT09xZU90TTJGWHYwN3FBSnhfQzBoOWFjTXFJLQ?oc=5",
+    "domain": "npr.org",
+    "outlet": "NPR",
+    "tier": "national",
+    "published_at": "2026-12-14T21:57:10+00:00",
     "pathogens": [
-      "Measles"
+      "HIV"
     ],
-    "location": "Cumberland County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
+    "location": "Zambia",
+    "score": 6.25,
+    "is_novel": false,
+    "related": 1,
     "score_reasons": [
-      "us",
-      "novel"
+      "mortality",
+      "policy_topic"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 5.5
+    "topic": "policy",
+    "base_score": 6.0
   },
   {
     "id": "56e748d6f9e5",
@@ -643,49 +772,50 @@
     "base_score": 6.0
   },
   {
-    "id": "1c9948fcaed8",
-    "title": "HIV deaths rose by 26% in Zambia after USAID cuts",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTGpzOWJuekdKNVVKR3BCV2hNeHF4YTQwaUVpT25kNXJxeWtkcGwtZkFaek92eE5iT284RzJ6czBXZXplN0ZKeUl0a1huRTFGSDZaTUo1dmhLN0tQNWRKZy01NUxxTmhUb1lWNWRpTjJNaThYRUJlSklWamtwT09xZU90TTJGWHYwN3FBSnhfQzBoOWFjTXFJLQ?oc=5",
-    "domain": "npr.org",
-    "outlet": "NPR",
-    "tier": "national",
-    "published_at": "2026-12-14T21:57:10+00:00",
-    "pathogens": [
-      "HIV"
-    ],
-    "location": "Zambia",
-    "score": 6.25,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "mortality",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.0
-  },
-  {
-    "id": "6e435d5b2dda",
-    "title": "Anthrax Vaccine Market: How Advancements and FDA Approvals Are Driving Industry Growth",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeDluM3lJclU2NW41eHlHdW5uN01MNTYxbFRvMmhNRlFaQTRHVzRodFJhaW1ZVUpKQ0JqTE5UVFFNSk93Y0lzT1JEYkFzWlc3QzU4V2RxSWRMZXZqUHVlV1VtdHVib0RUVHZ5LXF3U09PTGtrN1EtdWRNREwzWW0zOTRNZ1FFQklsVm4zcnN2SXVuU1FrV054TQ?oc=5",
-    "domain": "openpr.com",
-    "outlet": "openPR.com",
+    "id": "0b0312806262",
+    "title": "Three Measles Cases Confirmed in Cumberland County",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZkxGcnJjd0tKSUtOcVpNMVpPeTNydmhXMzdEN3NoTjRJYk5QU0xDbWhTSzdaNHc1dFpmMzBhWHpzaC0zM3hweWJvaDN3V1N0eFRGUUg0Vnd4NXAzTWRLYXhrS3lIT2h4anNBanhCTF9XcU5fMDIyZXJKbE56YW1QZ21tYlUxWGs?oc=5",
+    "domain": "lakercountry.com",
+    "outlet": "Laker Country 104.9 WJRS",
     "tier": "local",
-    "published_at": "2026-12-15T12:30:18+00:00",
+    "published_at": "2026-12-16T00:13:02+00:00",
     "pathogens": [
-      "Anthrax"
+      "Measles"
     ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
+    "location": "Cumberland County",
+    "score": 5.5,
+    "is_novel": true,
     "related": 0,
     "score_reasons": [
-      "clinical_amr"
+      "us",
+      "novel"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "3d2647e4af50",
+    "title": "Salmonella outbreak tied to Virginia raw oysters grows to 37 cases in 16 states, CDC says",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM05Relg5SmFmZlJsUFc4TzBnMkhhTmhERkFuM1J4Qk1raUZkYWRfaTh3VXBIWDZMc1VjejRuVk5aeHlUQkdBdUlLU0FWdXdmd19iWDZrdDNmeEpneHlfbzlTamlaZXBUX09oQmtsZzRhT3ZYclM1MGkwX25sS2luWW1MZmM4WHE5?oc=5",
+    "domain": "aol.com",
+    "outlet": "AOL.com",
+    "tier": "local",
+    "published_at": "2026-12-14T13:55:08+00:00",
+    "pathogens": [
+      "Salmonella"
+    ],
+    "location": "Virginia",
+    "score": 5.25,
+    "is_novel": false,
+    "related": 3,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
   },
   {
     "id": "1a2bbd001a2b",
@@ -755,28 +885,6 @@
     "base_score": 3.5
   },
   {
-    "id": "c203dd705d1a",
-    "title": "UCF Researchers Develop New NIH-Funded Approaches to Syphilis Prevention",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdndRc3FtLW1fRHdtR2pCVVU4VjdPdHFESU5yeVZiLXUwS2lhUG9HODdLVlRHVnp4SVdIUUlfNXIzdFN0ZHlhVlVyVHdXNFNDUHpOYVZKMWFjZTBCWndTd1VOOE5mQzB6Q1VjczhGampZcDQ5R0F3UkQ4UUo3TmxubTBHU2VHWXBPMFFlUFdKaGRReVNkamJ2eERLRWpfY00?oc=5",
-    "domain": "ucf.edu",
-    "outlet": "University of Central Florida",
-    "tier": "local",
-    "published_at": "2026-12-15T14:13:47+00:00",
-    "pathogens": [
-      "Syphilis"
-    ],
-    "location": "",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.0
-  },
-  {
     "id": "346ccc485804",
     "title": "Hong Kong Investigates Two New Mpox Cases, One Locally Acquired",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcmQwSHllU011RUVvdENmSnE4NER2eWprVmZHMkcxYnQ3VkpzT3BxY2FiVDR1QWxWcGdiT291ZllrdGNwUS1NZkhTRTJTRWZiVnJqV2x4bkNMZ3NUa2tEcHRzY3RBQzNjaGw4NTU1aGtBclRkdEJSWjBJRE5RQ25nNEZYcGJfdEFFVmJINmFaM1ZPUHVreWNQMWtUSzhwMGZVdnBqSnlKSnBHdlJSVmJZUlVQWmVJQ1h6TEVEZ3l5OA?oc=5",
@@ -796,28 +904,6 @@
     ],
     "ref": "",
     "topic": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "e92e182e68a4",
-    "title": "Hepatitis B diagnoses fall in Australia as vaccination rates decline report",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeU1yRGNQNnhFb1RXTHdlaWFGeWdtZVo2N3Y5MUw5RVBUdVhCWjRLa05FZGZoaF91ZHNoaU85cXZhNmt1RGd2X0FZZXkwQXFVZXRMeUZ3YmRVN2F4NTZ4Mll1OC1WQjRHSy1hdHdIb3IxYUdCTjdBOW1uOFltWHk3SmNxZmRUSWtJeHdzZDJXR0VYcVg1ZmdfRmJjMWVuRnZWVjdjWWZVWnpPYW5sS0F0bC1MVVVDcjIwV01NcUVQSThnQQ?oc=5",
-    "domain": "thepeninsulaqatar.com",
-    "outlet": "The Peninsula Qatar",
-    "tier": "local",
-    "published_at": "2026-12-15T10:47:36+00:00",
-    "pathogens": [
-      "Hepatitis B"
-    ],
-    "location": "Australia",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "policy",
     "base_score": 4.0
   },
   {
@@ -843,6 +929,28 @@
     "base_score": 3.5
   },
   {
+    "id": "e92e182e68a4",
+    "title": "Hepatitis B diagnoses fall in Australia as vaccination rates decline report",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeU1yRGNQNnhFb1RXTHdlaWFGeWdtZVo2N3Y5MUw5RVBUdVhCWjRLa05FZGZoaF91ZHNoaU85cXZhNmt1RGd2X0FZZXkwQXFVZXRMeUZ3YmRVN2F4NTZ4Mll1OC1WQjRHSy1hdHdIb3IxYUdCTjdBOW1uOFltWHk3SmNxZmRUSWtJeHdzZDJXR0VYcVg1ZmdfRmJjMWVuRnZWVjdjWWZVWnpPYW5sS0F0bC1MVVVDcjIwV01NcUVQSThnQQ?oc=5",
+    "domain": "thepeninsulaqatar.com",
+    "outlet": "The Peninsula Qatar",
+    "tier": "local",
+    "published_at": "2026-12-15T10:47:36+00:00",
+    "pathogens": [
+      "Hepatitis B"
+    ],
+    "location": "Australia",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.0
+  },
+  {
     "id": "44c7973725e6",
     "title": "FDA Has a 44-Person E. coli O145:H28 Outbreak With No Food Named. Massachusetts Has a Tufts E. coli Outbreak With Romaine Named and Sequencing That Reaches Other States. They May Well Be the Same Outbreak, Somebody Knows the Serotype, a",
     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNUnJnTW1JMWdKUGdLQkd3ak9xeE1CN0NTakhfZ0JzUHgzbXFpUi1FcExTbjRDNmZNVzJjSWNCMHhaOHAxZkFuXzZkWTV3c2ZHeHNZeFBNNHo3R3JBZTVxNjc3OGhQTDNVcEluU2tkRkdHenpVbi1tVThOdXNnNDNHWlhuTEtBU0xsWmVsZm1YRXdBZHZRM0NXTUJJWGYwUEF6cVhyTm1HRllCR0J2ZUNlXzI0b195cU8zLWZtNHR5YXVQVzNKNWNOeEM2OTRoRVVzSWQ2aklCa3hNcWVNWHIyajI5VWg0WVVYLWRDbmxFTWZhRnhYYW8tRVBlSGhROW8xdElROEVlMFFtc1ltZGVjbEZsUG9sRHFaSi15UWxkYjlVYjROanNuT2M2YWJmaHI4OEppOTZmcFI?oc=5",
@@ -863,29 +971,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 2.5
-  },
-  {
-    "id": "909d0db40371",
-    "title": "The CDC takes an overdue step forward on measles-related deaths",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVFFpOUVwQjFjTTFDTWhSLWd0N3Qzc080RndfTTVCc3RtQVNMWVE0Qk9neWRQVm1uSzIxWVowUzNWeF9YZUV3NmhzN0VNblQ0aHpLdnlPeEROa3hJNGRUNVJhV1dPMXoyRllMR3g3SDNxb1RGa0N6NzNlQmxtZGRtbGlCNNIBiAFBVV95cUxOZkFMWTduaXBWVU5mNjJRQnFucmhKMnZzVTNCdW1nTmJmQlpZTXhGT3U3eDh0dHVhWUd6SXZwb3FfYl9aVEl2TmdGR19WdUlLSHFMT2dtOVlxbVZCUFJkQTRlVElpMVdOWnluQ1VRd1ZPb2h2MmZaaS1Ba1NCQmlCdlUxbGhqcTZG?oc=5",
-    "domain": "thehill.com",
-    "outlet": "The Hill",
-    "tier": "national",
-    "published_at": "2026-12-15T14:30:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
   },
   {
     "id": "9232dca80fee",
@@ -909,29 +994,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
-  },
-  {
-    "id": "7f59d0b89482",
-    "title": "WHO and CEPI Strengthen Nipah Outbreak Preparedness in Asia",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ0VYMlhrYklhYndQOUJ6TU1uMEtNQ2JCSnVXbGxoN0NaME84MlJESVk4TFhmdDFrZzBjcmdpSDBVTDlSdXZQSXJKbnZneUVqTUU2QzRHaVctUDQ1VHNWVlBhcEM5SFVIWS1FWkJrS3ltSHdfZE5FUno4N3kyM2JmblVlb2Z0TkcxR1NSLThHRkJTLURuUzFuNlR3?oc=5",
-    "domain": "vohnetwork.com",
-    "outlet": "Voice of Healthcare",
-    "tier": "local",
-    "published_at": "2026-12-14T08:55:47+00:00",
-    "pathogens": [
-      "Nipah"
-    ],
-    "location": "Asia",
-    "score": 6.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.0
   },
   {
     "id": "49795f629791",
@@ -978,6 +1040,71 @@
     "base_score": 4.0
   },
   {
+    "id": "7f59d0b89482",
+    "title": "WHO and CEPI Strengthen Nipah Outbreak Preparedness in Asia",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ0VYMlhrYklhYndQOUJ6TU1uMEtNQ2JCSnVXbGxoN0NaME84MlJESVk4TFhmdDFrZzBjcmdpSDBVTDlSdXZQSXJKbnZneUVqTUU2QzRHaVctUDQ1VHNWVlBhcEM5SFVIWS1FWkJrS3ltSHdfZE5FUno4N3kyM2JmblVlb2Z0TkcxR1NSLThHRkJTLURuUzFuNlR3?oc=5",
+    "domain": "vohnetwork.com",
+    "outlet": "Voice of Healthcare",
+    "tier": "local",
+    "published_at": "2026-12-14T08:55:47+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "Asia",
+    "score": 6.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
+  },
+  {
+    "id": "6e435d5b2dda",
+    "title": "Anthrax Vaccine Market: How Advancements and FDA Approvals Are Driving Industry Growth",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeDluM3lJclU2NW41eHlHdW5uN01MNTYxbFRvMmhNRlFaQTRHVzRodFJhaW1ZVUpKQ0JqTE5UVFFNSk93Y0lzT1JEYkFzWlc3QzU4V2RxSWRMZXZqUHVlV1VtdHVib0RUVHZ5LXF3U09PTGtrN1EtdWRNREwzWW0zOTRNZ1FFQklsVm4zcnN2SXVuU1FrV054TQ?oc=5",
+    "domain": "openpr.com",
+    "outlet": "openPR.com",
+    "tier": "local",
+    "published_at": "2026-12-15T12:30:18+00:00",
+    "pathogens": [
+      "Anthrax"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "clinical_amr"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
+    "id": "77b95135b8e9",
+    "title": "Groups urge CDC to include geriatrics, long-term care expertise on vaccine panel",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3RRZ19IdE1LN2lKbktnOWJJdk1zWl9lOVVHYzhUUGpxaUo5MUtDaGQ5X2N3X1VPdFhPWVR6Ui13dGpkQk4xTFZ4SWhOVFg2ZE90VDFEOEFCSzRNejJJbjRnZkxldjFEc1lCdVVscmFUTW1aNTNjOUVtUzZlb0xxWUdfMFZOUE1pQ1cwRk9WbUN6SEpoQ1I4N3VtMldMUEFrVFhPTkRSUnhBOG5jZTJldQ?oc=5",
+    "domain": "mcknights.com",
+    "outlet": "McKnight's Long-Term Care News",
+    "tier": "local",
+    "published_at": "2026-12-14T23:03:45+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
+  },
+  {
     "id": "7a2e293b02d1",
     "title": "Gavi restores funding for malaria, other vaccine programmes, commits $100m to Ebola response",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNajJjOGZWY2ZyV1NIdFcwQlFSN29GenlQMHNIUmxDV3FUZUFtMXl4RlhfMGNHaFFHa0NCcUh6N25Ta3FPbVhvQ2t2VUJ0MVNvRHZnNmVOQ3dHX0RQWUVYNmVubWIyNHhZV3BRUWd1XzJsTGpZbm9ERDJCZHlqeEdNZDNLR2duZVI0cUtkaGEycFZqV0E0a0h0QWdHXzNPdk1JYnFJRXVYbWtMOXdsWHRxdjR6akxHdkVCRGVnaEwzdG1VWFY2?oc=5",
@@ -1001,37 +1128,16 @@
     "base_score": 3.0
   },
   {
-    "id": "3d2647e4af50",
-    "title": "Salmonella outbreak tied to Virginia raw oysters grows to 37 cases in 16 states, CDC says",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM05Relg5SmFmZlJsUFc4TzBnMkhhTmhERkFuM1J4Qk1raUZkYWRfaTh3VXBIWDZMc1VjejRuVk5aeHlUQkdBdUlLU0FWdXdmd19iWDZrdDNmeEpneHlfbzlTamlaZXBUX09oQmtsZzRhT3ZYclM1MGkwX25sS2luWW1MZmM4WHE5?oc=5",
-    "domain": "aol.com",
-    "outlet": "AOL.com",
+    "id": "08a2f6ba6a2b",
+    "title": "Flu Cases Surge Early This Season, With CDC Estimating at Least 8.2 Million Illnesses",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOHRZOEp2dlEwSVBrNHRMaDhXczh5X1FFRkJsaVNBLTlqRXRiV3BKOUNWOG1vR3dDeTJ0amlURndMUGRfNHVQY1oxMlZvRWFRVm9XSXJWOUJzbEVCRm94dFZiSUZ6SE10bTBKSDQ4MVVnTEJ5MUxXZ2VHT2luMGVEUEp0Wl93eUR2SFhyckdiSXdlUHljS2FEZTJpRmxIQXhIMEs4LWxKQVZPVU1ycV9kVQ?oc=5",
+    "domain": "ssbcrack.com",
+    "outlet": "SSBCrack",
     "tier": "local",
-    "published_at": "2026-12-14T13:55:08+00:00",
+    "published_at": "2026-12-15T18:05:19+00:00",
     "pathogens": [
-      "Salmonella"
+      "Influenza"
     ],
-    "location": "Virginia",
-    "score": 5.25,
-    "is_novel": false,
-    "related": 3,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
-    "id": "77b95135b8e9",
-    "title": "Groups urge CDC to include geriatrics, long-term care expertise on vaccine panel",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3RRZ19IdE1LN2lKbktnOWJJdk1zWl9lOVVHYzhUUGpxaUo5MUtDaGQ5X2N3X1VPdFhPWVR6Ui13dGpkQk4xTFZ4SWhOVFg2ZE90VDFEOEFCSzRNejJJbjRnZkxldjFEc1lCdVVscmFUTW1aNTNjOUVtUzZlb0xxWUdfMFZOUE1pQ1cwRk9WbUN6SEpoQ1I4N3VtMldMUEFrVFhPTkRSUnhBOG5jZTJldQ?oc=5",
-    "domain": "mcknights.com",
-    "outlet": "McKnight's Long-Term Care News",
-    "tier": "local",
-    "published_at": "2026-12-14T23:03:45+00:00",
-    "pathogens": [],
     "location": "",
     "score": 3.0,
     "is_novel": false,
@@ -1040,7 +1146,7 @@
       "policy"
     ],
     "ref": "",
-    "topic": "policy",
+    "topic": "",
     "base_score": 3.0
   },
   {
@@ -1064,111 +1170,27 @@
     "base_score": 4.5
   },
   {
-    "id": "956bc3366c79",
-    "title": "Delays in NIH grant renewals containing frowned-upon language quadruple since 2025",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDFrRkpnZkRfeHlFOVBNd3N4UmJyQ1kyZGpSSXFRMjRiUEVqSXphVXNkYTRzNl9qeDRMd3lFSWtLRUxKcE5Oc1lBSzVHUnN1eTVDNkJhaVJqM1B6c0djSndpdUZLVGp1am1WMzJnSEs2N3lVMmk5Y1BrdnB4MllzUTJGM0tHT3FPeThYalJnZUhlMldELUVfVFhLZWw2dHR4ZTg2VjlHZkZUMWczbEoyQm14NA?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-15T21:06:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "49363a500dba",
-    "title": "Flu, COVID cases surge in Peterborough area",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObFlIRFVlN3gzUWg5R1dteU5naS01LXRZQkFwb3VvelpaX0FPWXVFMURpSmtvd0hiRGMzUmc5bEVFMW5mcVROSEJPU2hVaUpzY1V4aFRMRTVyc1FyZDNBX2Z6Uzljc2hXSFJLSjZFS0NwcjJSZ0pBQ3dFX2VIdXA1RXlxaWQ3X00?oc=5",
-    "domain": "globalnews.ca",
-    "outlet": "Global News",
-    "tier": "local",
-    "published_at": "2026-12-14T23:35:10+00:00",
+    "id": "909d0db40371",
+    "title": "The CDC takes an overdue step forward on measles-related deaths",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVFFpOUVwQjFjTTFDTWhSLWd0N3Qzc080RndfTTVCc3RtQVNMWVE0Qk9neWRQVm1uSzIxWVowUzNWeF9YZUV3NmhzN0VNblQ0aHpLdnlPeEROa3hJNGRUNVJhV1dPMXoyRllMR3g3SDNxb1RGa0N6NzNlQmxtZGRtbGlCNNIBiAFBVV95cUxOZkFMWTduaXBWVU5mNjJRQnFucmhKMnZzVTNCdW1nTmJmQlpZTXhGT3U3eDh0dHVhWUd6SXZwb3FfYl9aVEl2TmdGR19WdUlLSHFMT2dtOVlxbVZCUFJkQTRlVElpMVdOWnluQ1VRd1ZPb2h2MmZaaS1Ba1NCQmlCdlUxbGhqcTZG?oc=5",
+    "domain": "thehill.com",
+    "outlet": "The Hill",
+    "tier": "national",
+    "published_at": "2026-12-15T14:30:00+00:00",
     "pathogens": [
-      "Influenza",
-      "COVID-19"
-    ],
-    "location": "Canada",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "45ace8631e6f",
-    "title": "Maternal Syphilis Is Rising Fastest in Vulnerable Counties",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb2hMZVV1QlZtaGpVWk4ydlBEbC1pM0VqNXNsVmZDb2kycVpRcXUtdFZHQklGU3g3bS05NUpxSm1rbkcwSTBPeU9UalE4UXhNLU80NmYwSUVfWlBNTTY2ZmdKYTNrcENXaklVQXlKaEUzS3gtdXlfM1hCRS16SEh1elJLWjFuWTktbXVnQU9FWC1vTUw4cTE3S1ZhRFBic3V3SmNwcXAzdGpnbU9ILVBj?oc=5",
-    "domain": "medscape.com",
-    "outlet": "Medscape",
-    "tier": "trade",
-    "published_at": "2026-12-16T04:20:41+00:00",
-    "pathogens": [
-      "Syphilis"
+      "Measles"
     ],
     "location": "",
-    "score": 3.0,
+    "score": 6.5,
     "is_novel": false,
     "related": 0,
-    "score_reasons": [],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.0
-  },
-  {
-    "id": "cd6cfd71e1e7",
-    "title": "Screwworm outbreak spreads to Kleberg County as Texas restricts movement of warm-blooded animals",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVEJ5RnpOMEtkcjNidlE5UWNHbUZNVk5yRTFaWmQtblBmeElTY0QzMS1ab3owTUJwY1lzSDE5RWJRU2wtWnFhNEdMa1FzWENrazZoNGk1Q1dmWGpmZ2htRUFBQWNxZmRsQTdlZnNxbTAzSF9RYnNxck85Z3J2MTRQOFFyYVNjbGxMZF9SVFpWSkdEd3VmbVdzaFozUTV4djhyTFVxelVrNDFKdW5IYndOVWZOQ05aWFpySE1rdHIwZWpibWNIbkxZRjl1ak9YMmtt?oc=5",
-    "domain": "kristv.com",
-    "outlet": "KRIS 6 News Corpus Christi",
-    "tier": "local",
-    "published_at": "2026-12-14T20:43:21+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "Texas",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 16,
     "score_reasons": [
-      "us"
+      "mortality",
+      "policy"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 2.5
-  },
-  {
-    "id": "d7e8d8709fb8",
-    "title": "Zimbabwe: 12 Hippos Found Dead Along Hunyani River in Suspected Anthrax Outbreak",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vUWN0Y0o3UHZwT3ZxVTNYRDRjX3JnOTNReHVwb2pxWmpyd1lNREdnUXZZLVFnWXlkeHlIeGlJUWszenI4Q2Z3bjZFSUFHaEJ4RjJ2LVJXbUQ2V1U?oc=5",
-    "domain": "allafrica.com",
-    "outlet": "allAfrica.com",
-    "tier": "local",
-    "published_at": "2026-12-14T07:30:25+00:00",
-    "pathogens": [
-      "Anthrax"
-    ],
-    "location": "Zimbabwe",
-    "score": 5.25,
-    "is_novel": true,
-    "related": 5,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
+    "base_score": 6.5
   },
   {
     "id": "063651cdd5df",
@@ -1213,6 +1235,70 @@
     "base_score": 5.0
   },
   {
+    "id": "956bc3366c79",
+    "title": "Delays in NIH grant renewals containing frowned-upon language quadruple since 2025",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDFrRkpnZkRfeHlFOVBNd3N4UmJyQ1kyZGpSSXFRMjRiUEVqSXphVXNkYTRzNl9qeDRMd3lFSWtLRUxKcE5Oc1lBSzVHUnN1eTVDNkJhaVJqM1B6c0djSndpdUZLVGp1am1WMzJnSEs2N3lVMmk5Y1BrdnB4MllzUTJGM0tHT3FPeThYalJnZUhlMldELUVfVFhLZWw2dHR4ZTg2VjlHZkZUMWczbEoyQm14NA?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-15T21:06:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
+    "id": "c203dd705d1a",
+    "title": "UCF Researchers Develop New NIH-Funded Approaches to Syphilis Prevention",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdndRc3FtLW1fRHdtR2pCVVU4VjdPdHFESU5yeVZiLXUwS2lhUG9HODdLVlRHVnp4SVdIUUlfNXIzdFN0ZHlhVlVyVHdXNFNDUHpOYVZKMWFjZTBCWndTd1VOOE5mQzB6Q1VjczhGampZcDQ5R0F3UkQ4UUo3TmxubTBHU2VHWXBPMFFlUFdKaGRReVNkamJ2eERLRWpfY00?oc=5",
+    "domain": "ucf.edu",
+    "outlet": "University of Central Florida",
+    "tier": "local",
+    "published_at": "2026-12-15T14:13:47+00:00",
+    "pathogens": [
+      "Syphilis"
+    ],
+    "location": "",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.0
+  },
+  {
+    "id": "cd6cfd71e1e7",
+    "title": "Screwworm outbreak spreads to Kleberg County as Texas restricts movement of warm-blooded animals",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVEJ5RnpOMEtkcjNidlE5UWNHbUZNVk5yRTFaWmQtblBmeElTY0QzMS1ab3owTUJwY1lzSDE5RWJRU2wtWnFhNEdMa1FzWENrazZoNGk1Q1dmWGpmZ2htRUFBQWNxZmRsQTdlZnNxbTAzSF9RYnNxck85Z3J2MTRQOFFyYVNjbGxMZF9SVFpWSkdEd3VmbVdzaFozUTV4djhyTFVxelVrNDFKdW5IYndOVWZOQ05aWFpySE1rdHIwZWpibWNIbkxZRjl1ak9YMmtt?oc=5",
+    "domain": "kristv.com",
+    "outlet": "KRIS 6 News Corpus Christi",
+    "tier": "local",
+    "published_at": "2026-12-14T20:43:21+00:00",
+    "pathogens": [
+      "Screwworm"
+    ],
+    "location": "Texas",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 16,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.5
+  },
+  {
     "id": "7e143a85a748",
     "title": "Apollo Therapeutics Announces Positive Phase 1 Immunogenicity Data for APL-10456, the First Pan-Rhinovirus Vaccine for the Prevention of COPD Exacerbations",
     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOakN6VEhjTDRmTk05cTRPeVU1dlZWQ0Z2bFBETWFQWlNwRDNzSTlUcWpNM1dPeHliS1Rwb2JuTk9ZZDE3Ql9acElxM05Cd2ZjUGE4WnZWNF9rMmJURVVCRnowdU1QQ0pDT1MtLW83d0Vmc2VreGpzclVkTF9zY0dEM1lhWTNadHVIejR3U0J6ckZseEMzNnpLT2tCTEduZGRyTGh2djBydWFTSHB5WjVSX3ZPUDJ2Umk0bkswN29QbUtPODU1QUZaXzJwRVJLckpRZUNPTXpYX1lYTGx2MmJYMUo0elI0aWZwZHJ4MC1JQUIyOS01b0lmd3c5dXlGdVVIcE9UZkU1b0h1SmxYc3pVTTZjdVVnWE1xYkx6N19Zbw?oc=5",
@@ -1233,113 +1319,25 @@
     "base_score": 4.5
   },
   {
-    "id": "4481b3c27e8e",
-    "title": "Peru declares nationwide dengue emergency as El Niño heat fuels outbreak",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjNqWDlCVHdNYXFMclFiUlBHMmZXTHBZWTVBb1VBQmU4dC1kelF2QVZiV0ttX1ZJR29GSXBteEpHbzNJX3JmNkpHRVk0QjMyUEM0cWF1VHZGbzJOSWcwc3RSY0pXejhKTVFzWDdDa3FtbzBKdk1KdDRXZGFQR2dQR1RfY1NtZS1QSWptUy1VNnJBM3BrbklyY2NVVkN4dlRnLXRkT3FJaGhfRTRq?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-12-14T18:27:44+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "Peru",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 14,
-    "score_reasons": [],
-    "ref": "",
-    "topic": "",
-    "base_score": 2.5
-  },
-  {
-    "id": "b0911676bcfe",
-    "title": "How the COVID-19 Pandemic ‘Put Vaccines on Trial’ Before Measles Resurgence",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUG5MVHFHVGxRdFF4Ql9ncEp4ZkgxeHVpM1NkYnJqaGlJeFJpVjA4aVpGWVFLS3I2VV84S0NuTndKVnV3OXVvZWc0UEExeG5SMWpKZXB1N21qaHA1NDFNTEdHLTVPNnJaZXppa2QzUGU4Q0ozR21nc3dtaW5iaV9MUkY5dFJpQXVsY3FvVF9aYV9GN3I3WjlLS1VMUQ?oc=5",
-    "domain": "pbs.org",
-    "outlet": "PBS",
-    "tier": "national",
-    "published_at": "2026-12-15T16:33:51+00:00",
-    "pathogens": [
-      "COVID-19",
-      "Measles"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
-    "id": "7a62e3832183",
-    "title": "The number of MPOX cases in Germany has unexpectedly increased.",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hRGtFX3o2OTVsaVJrekJzdExnRjZtdFV6dXNvcXlyVy1LVFJwNVcybEpmT0QtcW15ZkxGV0hzNzczUWVhNkJ5U25pZUcxdEFSMXdWR3M2VjBQTDlFODBwVDFsMDFScS0xRndpSXN3?oc=5",
-    "domain": "vietnam.vn",
-    "outlet": "Vietnam.vn",
+    "id": "c4d06f7b4ce4",
+    "title": "COVID cases jump 51 per cent ahead of Christmas as stark warning issued for families to protect elderly relatives",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbWw0TzhDd3NuR3BlVllJTlVfZUFBZ2Y2U0lpekl1VmlYQmJ3WTI3bTZtYUtSd3Z1bVkteVlGeHEtT2VfOXRXZ0dqT1FNVUN5a2M1dDl4S0NUNnk4THRZUkJ3TWlhWFQ4Z2lzZTVQNGtlTEZjM1ZUUS1HYUtJNG4waHVFM0FzRzlWN1pGaTVwV1hBOHBTb0gyUmFlTkUtVFdCZFdMVUlXR2tIVy1YLTVsT0VMZUFaTmxfSUQ2RFdEM3NvY0dfVDdERDdkQmQzbFYzOEFibENCMElVWHZVMEhfa0xNNk13Q2hWVjhqbUR4VzNFeUpUYVlV0gH8AUFVX3lxTE9WQXNuMGtBVnBMNjVZS3E0WGZzbW5wYnRRajVrZEtfYlB4eTBtZ0dNdmh4WUhCR3piZzAzQ0hFVVRfZ3dWTHVJbjJwX2F1bzhfd3RuS21heElZOXZDSEl3RmNldGhpTl96RVJnU09mNFdoM1RITzFrVm1KaDhEU0tsRlJwUEdvbVVQVWRzeGpiQkxLLUgxbUQ1TDFGV0tEc0tsZlZiNGdPMDNxNTRQWGhscnlqZG9KY1FHcmFPelJzcEtYdUlvelQtZTJTUmhZbUQ5Ry12cVU2ZzJkZXZvMWdEWjNQQ3hmTmUwUzMtNTRrZUtRalZEWXZJbFlLdA?oc=5",
+    "domain": "7news.com.au",
+    "outlet": "7NEWS",
     "tier": "local",
-    "published_at": "2026-12-14T16:18:24+00:00",
+    "published_at": "2026-12-15T05:27:00+00:00",
     "pathogens": [
-      "Mpox"
+      "COVID-19"
     ],
-    "location": "Germany",
-    "score": 4.0,
+    "location": "Australia",
+    "score": 4.5,
     "is_novel": true,
-    "related": 0,
+    "related": 2,
     "score_reasons": [
       "novel"
     ],
     "ref": "",
     "topic": "",
     "base_score": 4.0
-  },
-  {
-    "id": "8a656798d701",
-    "title": "Rabies vaccine bait to be spread around Bexar County, other south TX areas in January",
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcG9lTGRaX0tRTHlTZmNzZlB5ZVVYTDl2d3MxWGpkRW5yZFdaRmNRWDFXWHM1TkdXckxZa3VaSmFvWVlfMWZLWGdLblE1aXNuYjdicTFaZS10aDJRN21nNWFmN2RLbUdxY1ZnNjk4UEhGZXpyZ01KMVNzMTVrZ205WVdoWHAydVlTSW90VEFQR2xuY2dvdi1ZdkpqS2hIMGtxQ0tLdllRTlY5NjVjM25pekxIVHQ5M0s4ZHVTdjROU1k5Smk4R3NKeWFIdTVWZUozRFMtRlNQVURsaHJabVp0NUQ1dEVteF9SX3pIMEV0TUs4aGo2V3pNQUwwR2w?oc=5",
-    "domain": "kens5.com",
-    "outlet": "kens5.com",
-    "tier": "local",
-    "published_at": "2026-12-15T15:09:18+00:00",
-    "pathogens": [
-      "Rabies"
-    ],
-    "location": "Bexar County",
-    "score": 2.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 2.5
-  },
-  {
-    "id": "7cc6f0e0a1b8",
-    "title": "Campbell County Health tightens visitor rules amid regional measles cases",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb0xBbFNvZVNLbFRQbnR2VEtFN0lNb2dnaVczdndsYXljUjJ2OEVveFNWcEotbGJvaEhRWVZKR1B3MlVINjc0QWZ1dVFnMWVzQTNpU1d3RHNub3BNd3VKLUZ4OTNwR1N6SXgwd2FvTmRLcHRuTmMyQUVSMWdNWWlCOXFGOHZZdVo4YUgyWmcyNHVwRHJZMm5LMzQ5T2w3TEF0b3FMdnBoXzB0cDBH0gHAAUFVX3lxTE5aV2RmZ2VhZ3ZnTFBDcnVra2YtWjlUdGdDcVdVZHZSNlpYMHJpUFlnajU4NjJpWm5LN0haQ1RIWUp6ZHkyUGw2QTZqakFFanVrVTNGeG1NSnItbmMwNHc0UTBoNGgydVBTRVZKZXY4emRWRFVFa3ZwdGU1Wi1nLTNUNDBzTmFuMTdPQVpxWDY0YThxSUtsVU14UnBEWlAtOWFUVEZDZUFIT2w4NVdoanF5RHFfejR2Tm92Mm1PY1I4NA?oc=5",
-    "domain": "kotatv.com",
-    "outlet": "KOTA Territory News",
-    "tier": "local",
-    "published_at": "2026-12-15T23:00:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Campbell County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
   }
 ]
