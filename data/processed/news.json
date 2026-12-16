@@ -60,7 +60,7 @@
     "location": "Kenya",
     "score": 8.0,
     "is_novel": true,
-    "related": 16,
+    "related": 17,
     "score_reasons": [
       "novel"
     ],
@@ -426,7 +426,7 @@
     "location": "Wisconsin",
     "score": 9.5,
     "is_novel": true,
-    "related": 31,
+    "related": 32,
     "score_reasons": [
       "us",
       "novel"
@@ -688,9 +688,9 @@
     "published_at": "2026-12-15T10:03:51+00:00",
     "pathogens": [],
     "location": "",
-    "score": 5.25,
+    "score": 5.5,
     "is_novel": false,
-    "related": 3,
+    "related": 4,
     "score_reasons": [
       "policy_topic"
     ],
@@ -831,29 +831,6 @@
     "base_score": 4.0
   },
   {
-    "id": "6af8f3b96e57",
-    "title": "3 measles cases confirmed in Cumberland County",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVTEtLWJRZUlUUGFrNEpHNU1QSTlDMmFkMTRpZUJFY2NyTUhjemlmUktTUTRSWVNvNzI0OXBNamJqUUlWMWVhVWpHUlpLY01yY3FJelNOUlU5Zkk5cDF5OHNrVDJxUzNyVVROTWlUN3FzaG5qVm9aX01ZeVc5Q2I3NWJn?oc=5",
-    "domain": "wbko.com",
-    "outlet": "WBKO",
-    "tier": "local",
-    "published_at": "2026-12-16T19:19:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Cumberland County",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "aeea45b8c26c",
     "title": "Bird flu confirmed at Pennsylvania farm with 40,000 chickens; first case in 5 months",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnB5S2lUOEtRNE91Y3E0SDRTZUEwNnBtQ3dFbEhMSXF1cDlYckhicjM0VVdkaDBPLTNtNjFKcTVpM09OTUdZZVB0YW5UZWJJT3RBakNhVGNzWFdTWWx2X1hoajFKYUY4ZTRvWlBqa1o3cE8wTVItMHdMTGlPbElaaEdpYUlQbTdUTUswUmJLNmRYT0otTFVGa05OZGNkMHhWbjlLcGpTSTh0QjlhYjcxcUh3?oc=5",
@@ -876,6 +853,29 @@
     "ref": "",
     "topic": "",
     "base_score": 8.5
+  },
+  {
+    "id": "6af8f3b96e57",
+    "title": "3 measles cases confirmed in Cumberland County",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVTEtLWJRZUlUUGFrNEpHNU1QSTlDMmFkMTRpZUJFY2NyTUhjemlmUktTUTRSWVNvNzI0OXBNamJqUUlWMWVhVWpHUlpLY01yY3FJelNOUlU5Zkk5cDF5OHNrVDJxUzNyVVROTWlUN3FzaG5qVm9aX01ZeVc5Q2I3NWJn?oc=5",
+    "domain": "wbko.com",
+    "outlet": "WBKO",
+    "tier": "local",
+    "published_at": "2026-12-16T19:19:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Cumberland County",
+    "score": 5.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "3376e795ccaa",
