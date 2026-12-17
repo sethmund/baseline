@@ -295,7 +295,22 @@ def score_item(item: dict, cfg: dict, compiled: dict) -> tuple[float, list[str]]
     if item["domain"] in cfg["press_wire_domains"] and not re.search(cfg["press_wire_exempt"], hay, re.I):
         score += cfg["press_wire_penalty"]
         hits.append("press_wire")
+    if is_aggregator(item["domain"], cfg):
+        score += cfg.get("aggregator_penalty", 0.0)
+        hits.append("aggregator")
     return score, hits
+
+
+def is_aggregator(domain: str, cfg: dict) -> bool:
+    """Sites that repost or rewrite other outlets' stories (NewsBreak and the like)."""
+    agg = {d.lower() for d in cfg.get("aggregator_domains", [])}
+    return registered_domain(domain or "").lower() in agg or (domain or "").lower() in agg
+
+
+def policy_head(title: str) -> str:
+    """The part of a headline that says what the story is about. "Leprosy cases surge amid falling vaccination
+    rates" is about leprosy cases; the vaccine clause after "amid" is background, not the story."""
+    return re.split(r"\samid\s", title, maxsplit=1, flags=re.I)[0]
 
 
 # --- state ------------------------------------------------------------------------------
@@ -544,6 +559,9 @@ def rescore_headline(i: dict, cfg: dict, compiled: dict, st: dict, listed: dict 
         if pen["rx"].search(i["title"]):
             delta += pen["weight"]
             reasons.append(pen["name"])
+    if "aggregator" not in reasons and is_aggregator(i.get("domain", ""), cfg):
+        delta += cfg.get("aggregator_penalty", 0.0)
+        reasons.append("aggregator")
     primary = (i.get("pathogens") or [""])[0]
     if primary and "novel" not in reasons:
         own = i["published_at"]
@@ -587,7 +605,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     non_id = lambda text, pathogens: bool(non_id_rx and not pathogens and non_id_rx.search(text))
 
     def policy_topic(title: str, hay: str, pathogens: list, tier: str) -> bool:
-        if not (policy_rx and policy_rx.search(title)):
+        if not (policy_rx and policy_rx.search(policy_head(title))):
             return False
         if pathogens or (anchor_rx and anchor_rx.search(hay)):
             return True
@@ -628,6 +646,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             continue
         was = i.get("topic") == "policy"
         now_policy = policy_topic(i["title"], i["title"], i["pathogens"], i["tier"])
+        if was and policy_rx and policy_rx.search(i["title"]) and not policy_rx.search(policy_head(i["title"])):
+            was = False   # tagged by a background clause ("... amid falling vaccination rates")
         # only the headline is stored, so a story tagged policy from its summary keeps the tag
         i["topic"] = "policy" if (was or now_policy) else ""
         if was and not now_policy and not i["pathogens"]:   # only got in as policy

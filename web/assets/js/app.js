@@ -13,6 +13,7 @@
     below: { text: "Below baseline", cls: "st-below" },
     normal: { text: "At baseline", cls: "" },
     sparse: { text: "Too few to compare", cls: "" },
+    untracked: { text: "Too few for a baseline", cls: "" },
     no_history: { text: "No baseline", cls: "" },
     incomplete: { text: "Data missing", cls: "" },
   };
@@ -153,7 +154,7 @@
       chart,
       el("div", { class: "panel-foot" },
         el("span", { text: "Jan" }),
-        el("span", { class: "st-flag " + st.cls, text: st.text.toUpperCase() }),
+        el("span", { class: "st-flag " + st.cls, text: (result.few ? st.text + " · few cases" : st.text).toUpperCase() }),
         el("span", { text: "Dec" })),
       result.driver ? el("span", { class: "panel-driver",
         text: "Mostly " + result.driver.name + " (" + fmtNum(result.driver.current) + " of " + fmtNum(result.current) + ")" }) : null);
@@ -174,6 +175,7 @@
 
   // Diseases whose ratio moved most since last week (same revised data, window one week earlier).
   function renderMovers(code) {
+    if (!$("mover-list")) return;
     const res = summary.results[code] || {};
     const ok = (s) => ["normal", "above", "below"].includes(s);
     const names = Object.fromEntries(summary.diseases.map((d) => [d.id, d.name]));
@@ -203,8 +205,9 @@
   async function renderArea(code) {
     renderHeadline(code);
     renderMovers(code);
-    $("csv-link").setAttribute("href", "data/csv/" + code + ".csv");
     const box = $("panels");
+    if (!box) return;   // the home page: headline and movers only
+    $("csv-link").setAttribute("href", "/data/csv/" + code + ".csv");
     if (!areaCache[code]) areaCache[code] = await load("areas/" + code + ".json");
     const data = areaCache[code];
     clear(box);
@@ -215,7 +218,8 @@
       { name: "Above baseline", items: ordered.filter((d) => st(d) === "above") },
       { name: "Below baseline", items: ordered.filter((d) => st(d) === "below") },
       { name: "At baseline", items: ordered.filter((d) => st(d) === "normal") },
-      { name: "Can't compare", items: ordered.filter((d) => !["above", "below", "normal"].includes(st(d))) },
+      { name: "Too few cases for a baseline", items: ordered.filter((d) => st(d) === "untracked") },
+      { name: "Can't compare", items: ordered.filter((d) => !["above", "below", "normal", "untracked"].includes(st(d))) },
     ];
     for (const sec of sections) {
       if (!sec.items.length) continue;
@@ -230,11 +234,12 @@
     const cur = summary.current;
     $("strip-week").textContent = "MMWR week " + cur.week + " · ending " + fmtDate(cur.week_ending);
     $("strip-updated").textContent = "Updated " + fmtDate(summary.generated);
-    $("legend-year").textContent = cur.year + ", 3-week average";
     $("sample-banner").hidden = !summary.sample;
+    const select = $("area-select");
+    if (!select) { renderArea("US"); return; }   // the home page: US headline and movers
+    $("legend-year").textContent = cur.year + ", 3-week average";
     const yrs = summary.baseline_years;
     $("legend-band").textContent = "Range, " + yrs[0] + "–" + yrs[yrs.length - 1];
-    const select = $("area-select");
     for (const a of summary.areas) select.appendChild(el("option", { value: a.id, text: a.name }));
     const start = areaFromUrl(summary.areas);
     select.value = start;
@@ -250,6 +255,7 @@
   // ---- note ------------------------------------------------------------------
   function renderNote(note) {
     const box = $("note-body");
+    if (!box) return;
     clear(box);
     const paras = (note && note.paragraphs) || [];
     if (!paras.length) { box.appendChild(el("p", { text: "No note this week." })); return; }
@@ -593,11 +599,11 @@
     renderSite(site);
     renderNote(note);
     if (base) summary = base;   // news uses the area names to tell US from abroad
-    setupNews(newsItems);
+    if ($("news-list")) setupNews(newsItems);
     if (base) {
       summary = base;
       setupBaseline();
-      renderWatch();
+      if ($("watchlist")) renderWatch();
     } else {
       $("headline").textContent = "No baseline data yet.";
       $("strip-week").textContent = "Run the pipeline to load CDC data.";

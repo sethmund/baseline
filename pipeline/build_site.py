@@ -130,8 +130,9 @@ def footer(cfg: dict) -> str:
 
 
 STATUS_LABEL = {"above": ("Above baseline", "st-above"), "below": ("Below baseline", "st-below"),
-                "normal": ("At baseline", ""), "sparse": ("Too few to compare", "")}
-STATUS_ORDER = {"above": 0, "below": 1, "normal": 2, "sparse": 3}
+                "normal": ("At baseline", ""), "sparse": ("Too few to compare", ""),
+                "untracked": ("Too few for a baseline", "")}
+STATUS_ORDER = {"above": 0, "below": 1, "normal": 2, "sparse": 3, "untracked": 4}
 
 
 def week_slug(cur: dict) -> str:
@@ -404,12 +405,17 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
     items = [(d, None) for d in summary["diseases"] if d["id"] in us["results"] and d["id"] in us["season"]]
     baseline_ids = {d["id"] for d, _ in items}
     items += [(None, w) for w in summary.get("watchlist", []) if w["id"] not in baseline_ids]   # one page per disease
+    other_ids = {w["id"] for w in summary.get("other", [])} - baseline_ids - {w["id"] for _, w in items if w}
+    items += [(None, w) for w in summary.get("other", []) if w["id"] in other_ids]
+    news_tags = {o["id"]: o.get("news") for o in load_json(CONFIG / "baseline.json").get("other", [])}
     for d, w in items:
         did, name = (d or w)["id"], (d or w)["name"]
         if not SAFE_CODE.match(did):
             continue
         ref = disease_pages.load_reference(did)
         name = ref["meta"].get("name") or name
+        if not ref["meta"].get("news") and news_tags.get(did):   # news pathogen tags from config, for "other" pages
+            ref["meta"]["news"] = news_tags[did]
         r = us["results"].get(did) if d else None
         if d:
             body = disease_pages.baseline_body(dict(d, name=name), summary, areas, ref, news)
@@ -421,9 +427,10 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
             extra = ""
             if did == "measles" and (data_dir / "vaccines.json").exists():
                 extra = disease_pages.mmr_html(load_json(data_dir / "vaccines.json").get("measles"), share_cards.state_paths())
-            body = disease_pages.watch_body(dict(w, name=name), summary, ref, news, extra)
-            label, cls = f"{w.get('ytd', 0):,} this year", ""
-            line = f"{w.get('ytd', 0):,} US cases in {cur['year']} · {w.get('prev_ytd', 0):,} by now last year"
+            kind = "Notifiable condition" if did in other_ids else "Watchlist"
+            body = disease_pages.watch_body(dict(w, name=name), summary, ref, news, extra, kind=kind)
+            label, cls = f"{w.get('ytd') or 0:,} this year", ""
+            line = f"{w.get('ytd') or 0:,} US cases in {cur['year']} · {w.get('prev_ytd') or 0:,} by now last year"
             card = og_image.disease_card_html(cfg["title"], cfg["base_url"], name, line, "", weekly=w.get("weekly") or [])
         folder = out / "disease" / did
         folder.mkdir(parents=True, exist_ok=True)
@@ -446,7 +453,7 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
         if did == "measles" and (data_dir / "vaccines.json").exists():
             mmr_share(load_json(data_dir / "vaccines.json").get("measles"), out, values, og_rel)
         pages.append(rel)
-        entries.append((name, did, label, cls, "baseline" if d else "watch"))
+        entries.append((name, did, label, cls, "baseline" if d else "other" if did in other_ids else "watch"))
     # COVID-19, flu and RSV, from the respiratory data
     hubs = load_json(data_dir / "forecasts.json") if (data_dir / "forecasts.json").exists() else {}
     for v in disease_pages.RESP_PAGES:
@@ -611,6 +618,8 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
 
     (out / "news").mkdir()
     (out / "news" / "index.html").write_text(render((WEB / "news.html").read_text(encoding="utf-8"), values), encoding="utf-8")
+    (out / "baseline").mkdir()
+    (out / "baseline" / "index.html").write_text(render((WEB / "baseline.html").read_text(encoding="utf-8"), values), encoding="utf-8")
 
     week_pages = build_weeks(data_dir, out, values)
     disease_urls = build_diseases(data_dir, out, values, cfg, base)
@@ -618,7 +627,7 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
 
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
     today = dt.date.today().isoformat()
-    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "news/", *adv, "methods.html", "about.html", "archive.html", *disease_urls, *week_pages))
+    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "news/", "baseline/", *adv, "methods.html", "about.html", "archive.html", *disease_urls, *week_pages))
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                      f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n',
                                      encoding="utf-8")

@@ -37,7 +37,7 @@
     </a>
     <nav aria-label="Main" class="nav">
       <a href="/news/">News</a>
-      <a href="#baseline">Baseline</a>
+      <a href="/baseline/">Baseline</a>
       <a href="/advanced/covid/">Advanced</a>
       <a href="/disease/">Index</a>
       <a class="nav-cta" href="https://ko-fi.com/sethedmunds" rel="noopener noreferrer" target="_blank">Support</a>
@@ -71,9 +71,12 @@
         <p class="note-byline">{{AUTHOR}}</p>
         <a class="note-more" href="archive.html">Past weeks</a>
       </aside>
-      <div class="movers" id="movers" hidden>
-        <div class="kicker" id="movers-title">Biggest moves since last week</div>
-        <ul class="mover-list" id="mover-list" aria-labelledby="movers-title"></ul>
+      <div class="movers-wrap">
+        <div class="movers" id="movers" hidden>
+          <div class="kicker" id="movers-title">Biggest moves since last week</div>
+          <ul class="mover-list" id="mover-list" aria-labelledby="movers-title"></ul>
+        </div>
+        <a class="note-more" href="/baseline/">Full baseline →</a>
       </div>
     </div>
   </section>
@@ -97,30 +100,6 @@
     <div class="grid3" id="news-list"></div>
     <button type="button" class="more-btn" id="news-more" hidden>More news</button>
     <p class="news-all"><a href="/news/">All news →</a></p>
-  </section>
-
-  <section id="baseline" aria-labelledby="baseline-title">
-    <div class="section-head">
-      <div>
-        <h2 id="baseline-title">Weekly baseline</h2>
-      </div>
-    </div>
-    <div class="controls">
-      <ul class="legend" aria-label="Chart legend">
-        <li><span class="sw sw-band"></span><span id="legend-band">Baseline years</span></li>
-        <li><span class="sw sw-median"></span>Median</li>
-        <li><span class="sw sw-line"></span><span id="legend-year">This year</span></li>
-      </ul>
-      <label class="picker">State
-        <select id="area-select" aria-describedby="area-help"></select>
-      </label>
-      <span id="area-help" class="visually-hidden">Changes every chart on the page to the selected state.</span>
-    </div>
-    <div id="panels" aria-live="polite"></div>
-    <div class="baseline-foot">
-      <p>Lines are 3-week averages of weekly case counts.</p>
-      <a class="csv-link" id="csv-link" href="data/csv/US.csv" download>Download CSV</a>
-    </div>
   </section>
 
   <section class="dark watchlist" id="watchlist" aria-labelledby="wl-title" hidden>
