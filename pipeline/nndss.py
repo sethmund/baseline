@@ -36,7 +36,7 @@ def soql_quote(s: str) -> str:
 def fetch_rows(cfg: dict, years: list[int]) -> list[dict]:
     """Pull the configured diseases for the given years from Socrata, paging as needed."""
     src = cfg["source"]
-    labels = sorted({norm_label(lab) for d in cfg["diseases"] + cfg.get("watchlist", [])
+    labels = sorted({norm_label(lab) for d in cfg["diseases"] + cfg.get("watchlist", []) + cfg.get("other", [])
                      for y in years for lab in labels_for(d, y)})
     where = (f"year in({','.join(soql_quote(str(y)) for y in years)}) "
              f"AND upper(label) in({','.join(soql_quote(lab) for lab in labels)})")
@@ -108,15 +108,18 @@ def build_series(rows: list[dict], cfg: dict):
     return series
 
 
-def build_watchlist(rows: list[dict], cfg: dict, current: tuple[int, int], by_area: dict | None = None) -> list[dict]:
+def build_watchlist(rows: list[dict], cfg: dict, current: tuple[int, int], by_area: dict | None = None,
+                    key: str = "watchlist") -> list[dict]:
     """Rare conditions: cases reported so far this year (CDC's cumulative count) vs the same point last year.
     When by_area is given, it is filled with each area's own numbers, {area: {disease: {ytd, prev_ytd, weekly}}},
-    for the state picker on the disease pages."""
+    for the state picker on the disease pages. key picks the config list: "watchlist", or "other" for the
+    notifiable conditions that only get a disease page and an index entry."""
     year, week = current
-    lookup = {norm_label(lab): w["id"] for w in cfg.get("watchlist", []) for lab in labels_for(w, year)}
+    conds = cfg.get(key, [])
+    lookup = {norm_label(lab): w["id"] for w in conds for lab in labels_for(w, year)}
     n_weeks = bs.mmwr_weeks_in_year(year)
     acc: dict = {w["id"]: {"weekly": [None] * week, "ytd": {}, "prev_ytd": {}, "area_weekly": defaultdict(lambda: [None] * week)}
-                 for w in cfg.get("watchlist", [])}
+                 for w in conds}
     for r in rows:
         if r.get("year") != str(year):
             continue
@@ -142,7 +145,7 @@ def build_watchlist(rows: list[dict], cfg: dict, current: tuple[int, int], by_ar
                     dest_map[code] = dest_map.get(code, 0) + v
     rule = cfg.get("off_chart", {"min_ratio": 2.0, "min_cases": 50})
     out = []
-    for w in cfg.get("watchlist", []):
+    for w in conds:
         a = acc[w["id"]]
         ytd, prev = a["ytd"].get("US"), a["prev_ytd"].get("US")
         off = bool(ytd and ytd >= rule["min_cases"] and (not prev or ytd >= rule["min_ratio"] * prev))
@@ -169,7 +172,7 @@ def build_watchlist(rows: list[dict], cfg: dict, current: tuple[int, int], by_ar
                     "ratio": round(ytd / prev, 1) if ytd and prev else None})
     out.sort(key=lambda x: (not x["off_chart"], -(x["ytd"] or 0)))
     if by_area is not None:
-        for w in cfg.get("watchlist", []):
+        for w in conds:
             a = acc[w["id"]]
             a["area_weekly"]["US"] = a["weekly"]
             for code in set(a["ytd"]) | set(a["prev_ytd"]) | set(a["area_weekly"]):
@@ -215,9 +218,13 @@ def compute(series, cfg: dict, *, sample: bool = False, rows: list[dict] | None 
                 continue
             args = (years, n, cfg["sd_multiplier"], cfg["min_hist_mean"],
                     cfg.get("above_ratio", 1.2), cfg.get("below_ratio", 0.8))
-            res = bs.figure1(values, keys, pos, current, *args)
+            # whether this disease is common enough here for a baseline: fixed for the baseline years
+            level = bs.history_level(values, keys, pos, years, n)
+            tracked = level is not None and level >= cfg.get("eligible_mean", cfg["min_hist_mean"])
+            res = bs.track(bs.figure1(values, keys, pos, current, *args), tracked)
+            res["level"] = None if level is None else round(level, 2)
             if prev_key:   # last week's ratio from the same (revised) data, for Biggest moves
-                prev = bs.figure1(values, keys, pos, prev_key, *args)
+                prev = bs.track(bs.figure1(values, keys, pos, prev_key, *args), tracked)
                 res["prev_ratio"], res["prev_status"] = prev["ratio"], prev["status"]
             area_res[d["id"]] = res
             area_season[d["id"]] = bs.season(values, keys, pos, current, years, cfg["smooth_weeks"])
@@ -239,6 +246,7 @@ def compute(series, cfg: dict, *, sample: bool = False, rows: list[dict] | None 
     counts = defaultdict(int)
     for r in us.values():
         counts[r["status"]] += 1
+    tracked_n = len(us) - counts["untracked"]
     summary = {
         "sample": sample,
         "generated": now_utc().isoformat(),
@@ -254,10 +262,13 @@ def compute(series, cfg: dict, *, sample: bool = False, rows: list[dict] | None 
         "groups": cfg.get("groups", []),
         "diseases": [{"id": d["id"], "name": d["name"], "group": d.get("group", "")} for d in cfg["diseases"]],
         "areas": [{"id": c, "name": AREA_NAMES[c]} for c, _, _ in AREAS if c in summary_results],
-        "headline": {"total": len(us), "normal": counts["normal"], "above": counts["above"],
-                     "below": counts["below"], "other": len(us) - counts["normal"] - counts["above"] - counts["below"]},
+        # total: diseases with a baseline this year (fixed until the baseline years change)
+        "headline": {"total": tracked_n, "normal": counts["normal"], "above": counts["above"],
+                     "below": counts["below"], "other": tracked_n - counts["normal"] - counts["above"] - counts["below"],
+                     "untracked": counts["untracked"]},
         "results": summary_results,
         "watchlist": build_watchlist(rows or [], cfg, current, by_area=watch_areas),
+        "other": build_watchlist(rows or [], cfg, current, by_area=watch_areas, key="other"),
     }
     for code, obj in area_files.items():
         obj["watch"] = watch_areas.get(code, {})

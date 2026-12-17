@@ -16,6 +16,7 @@ REF_DIR = CONTENT / "diseases"
 esc = html.escape
 STATUS = {"above": ("Above baseline", "st-above"), "below": ("Below baseline", "st-below"),
           "normal": ("At baseline", ""), "sparse": ("Too few to compare", ""),
+          "untracked": ("Too few for a baseline", ""),
           "no_history": ("No baseline", ""), "incomplete": ("Data missing", "")}
 MONTHS = [(0, "Jan"), (3, "Apr"), (6, "Jul"), (9, "Oct")]
 
@@ -297,7 +298,7 @@ def baseline_body(d: dict, summary: dict, areas: dict, ref: dict, news: list) ->
     yrs = summary["baseline_years"]
     ratio = f'{r["ratio"]:.1f}×' if r.get("ratio") else "–"
     options = "".join(f'<option value="{esc(a["id"])}">{esc(a["name"])}</option>' for a in summary["areas"])
-    return f"""    <p class="dz-crumb"><a href="/">Baseline</a> / <a href="/disease/">Index</a></p>
+    return f"""    <p class="dz-crumb"><a href="/baseline/">Baseline</a> / <a href="/disease/">Index</a></p>
     <h1>{esc(d["name"])}</h1>
     <p class="week-dek">MMWR week {cur["week"]}, {cur["year"]} · <span class="{cls}" id="dz-status">{esc(label)}</span></p>
     <div class="dz-panel" id="dz" data-disease="{esc(did)}">
@@ -391,16 +392,16 @@ def mmr_html(m: dict, paths: dict) -> str:
             '<p class="dz-note">CDC SchoolVaxView, reported by states each school year.</p></section>')
 
 
-def watch_body(w: dict, summary: dict, ref: dict, news: list, extra: str = "") -> str:
+def watch_body(w: dict, summary: dict, ref: dict, news: list, extra: str = "", kind: str = "Watchlist") -> str:
     cur = summary["current"]
     states = " · ".join(f'<a href="?area={esc(s["id"])}">{esc(s["name"])}</a> {s["ytd"]:,}' for s in w.get("states", []))
     options = "".join(f'<option value="{esc(a["id"])}">{esc(a["name"])}</option>' for a in summary["areas"])
     late = "1" if w.get("late_weekly") else ""
     more = w.get("n_states", 0) - len(w.get("states", []))
     lag = '<p class="dz-note">Counts for this disease reach CDC weeks late, so recent weeks will fill in.</p>' if w.get("late_weekly") else ""
-    return f"""    <p class="dz-crumb"><a href="/">Baseline</a> / <a href="/disease/">Index</a></p>
+    return f"""    <p class="dz-crumb"><a href="/">Home</a> / <a href="/disease/">Index</a></p>
     <h1>{esc(w["name"])}</h1>
-    <p class="week-dek">MMWR week {cur["week"]}, {cur["year"]} · Watchlist{' · high priority' if w.get("high_consequence") else ''}</p>
+    <p class="week-dek">MMWR week {cur["week"]}, {cur["year"]} · {esc(kind)}{' · high priority' if w.get("high_consequence") else ''}</p>
     <div class="dz-panel" id="dz" data-disease="{esc(w["id"])}" data-kind="watch" data-late="{late}">
       <div class="dz-panel-head">
         <label class="dz-pick"><span class="visually-hidden">Area</span><select id="dz-area">{options}</select></label>
@@ -485,15 +486,16 @@ def description(name: str, r: dict | None, w: dict | None, cur: dict) -> str:
         word = {"above": "above", "below": "below", "normal": "at"}[r["status"]]
         lead = f"{name} is {word} baseline in the US ({r['ratio']:.1f}×), MMWR week {cur['week']}."
     elif w:
-        lead = f"{name}: {w.get('ytd', 0):,} US cases in {cur['year']} so far, {w.get('prev_ytd', 0):,} by this week last year."
+        lead = f"{name}: {w.get('ytd') or 0:,} US cases in {cur['year']} so far, {w.get('prev_ytd') or 0:,} by this week last year."
     else:
         lead = f"{name} in the US, MMWR week {cur['week']}."
     return lead + " Weekly CDC counts, news, symptoms and case definition."
 
 
 def index_body(entries: list) -> str:
-    """Every disease with a page, in three groups: weekly baseline diseases with this week's status, rare and
-    seasonal diseases with this year's count, and the respiratory viruses with their 3-week change."""
+    """Every disease with a page, in four groups: weekly baseline diseases with this week's status, rare and
+    seasonal diseases with this year's count, the respiratory viruses with their 3-week change, and every other
+    weekly notifiable condition with this year's count."""
     def rows(kind):
         return "".join(f'<li><a href="/disease/{esc(i)}/">{esc(n)}</a><span class="{c}">{esc(s)}</span></li>'
                        for n, i, s, c, k in sorted(entries, key=lambda e: e[0].lower()) if k == kind)
@@ -501,4 +503,5 @@ def index_body(entries: list) -> str:
     return (f'    <h1>Disease index</h1>\n    <p class="dz-lede">{n} diseases, from CDC data.</p>\n'
             f'    <h2 class="dz-group">Weekly baseline</h2>\n    <ul class="dz-index">{rows("baseline")}</ul>\n'
             f'    <h2 class="dz-group">Rare and seasonal</h2>\n    <ul class="dz-index">{rows("watch")}</ul>\n'
-            f'    <h2 class="dz-group">Respiratory</h2>\n    <ul class="dz-index">{rows("resp")}</ul>')
+            f'    <h2 class="dz-group">Respiratory</h2>\n    <ul class="dz-index">{rows("resp")}</ul>\n'
+            f'    <h2 class="dz-group">Other notifiable conditions</h2>\n    <ul class="dz-index">{rows("other")}</ul>')

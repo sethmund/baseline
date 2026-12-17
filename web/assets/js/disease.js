@@ -11,7 +11,7 @@
   const NS = "http://www.w3.org/2000/svg";
   const STATUS = {
     above: ["Above baseline", "st-above"], below: ["Below baseline", "st-below"], normal: ["At baseline", ""],
-    sparse: ["Too few to compare", ""], no_history: ["No baseline", ""], incomplete: ["Data missing", ""],
+    sparse: ["Too few to compare", ""], untracked: ["Too few for a baseline", ""], no_history: ["No baseline", ""], incomplete: ["Data missing", ""],
   };
   const MONTHS = [[0, "Jan"], [3, "Apr"], [6, "Jul"], [9, "Oct"]];
   const W = 720, H = 250, LEFT = 56;

@@ -15,6 +15,7 @@ SHAPES = {
     "shigellosis": (33, 0.4, 150, 1.0), "cryptosporidiosis": (33, 2.0, 80, 1.05),
     "giardiasis": (30, 0.5, 130, 0.9), "legionellosis": (32, 1.6, 50, 1.35),
     "ipd": (2, 1.0, 160, 1.05), "mumps": (14, 0.5, 2, 0.8), "measles": (12, 0.6, 4, 9.0),
+    "q_fever": (30, 0.5, 0.6, 1.0), "tularemia": (26, 1.5, 0.3, 3.0),   # too rare for a baseline
 }
 
 
@@ -57,8 +58,8 @@ def synthetic_rows(cfg: dict, current: tuple[int, int], seed: int = 7) -> list[d
                     else:
                         row["m1"] = str(n)
                     rows.append(row)
-    for i, w in enumerate(cfg.get("watchlist", [])):
-        level = [3.0, 1.5, 0.4, 0.1][min(i, 3)] if i < 6 else 0.0
+    for i, w in enumerate(cfg.get("watchlist", []) + cfg.get("other", [])):
+        level = ([3.0, 1.5, 0.4, 0.1][min(i, 3)] if i < 6 else 0.0) if w in cfg.get("watchlist", []) else 0.3
         ytd, prev = 0, 0
         for week in range(1, current[1] + 1):
             n = poisson(rng, level * (8 if w["id"] == "measles" and week > 20 else 1))

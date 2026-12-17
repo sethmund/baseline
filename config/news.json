@@ -552,6 +552,17 @@
     "businesswire.com",
     "globenewswire.com"
   ],
+  "_aggregator_domains": "Sites that repost or rewrite other outlets' stories. They still show up, but rank below the original reporting.",
+  "aggregator_domains": [
+    "newsbreak.com",
+    "biztoc.com",
+    "headtopics.com",
+    "newsnow.co.uk",
+    "ground.news",
+    "flipboard.com",
+    "inkl.com"
+  ],
+  "aggregator_penalty": -3.0,
   "press_wire_penalty": -2.0,
   "press_wire_exempt": "\\bphase (?:2|3|ii|iii)\\b|efficacy",
   "locations": [

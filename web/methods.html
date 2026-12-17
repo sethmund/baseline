@@ -39,8 +39,10 @@
     <ul>
       <li><b>Ratio</b>: the current 4-week total divided by the mean of the comparison totals.</li>
       <li><b>Above or below baseline</b>: a ratio of 1.2 or more, or 0.8 or less, after rounding to one decimal. The label always matches the ratio shown, so 1.17 displays as 1.2× and counts as above.</li>
-      <li><b>Too few to compare</b>: both the current total and the historical mean are under 5.</li>
+      <li><b>Few cases</b>: in a quiet stretch, when both the current total and the historical mean are under 5, the disease counts as at baseline.</li>
+      <li><b>Too few for a baseline</b>: a disease whose 4-week totals averaged under 5 across every week of the baseline years. It keeps its chart and page but isn't labeled above or below and doesn't count in the headline.</li>
     </ul>
+    <p>Which diseases get a baseline is decided from the baseline years as a whole, not week by week, so the number in the headline stays the same until the baseline years change.</p>
 
     <h2>Baseline years</h2>
     <p>The baseline uses 2023, 2024 and 2025. The 2020 to 2022 seasons are left out because COVID-19 changed both transmission and testing for many of these diseases. CDC's weekly dataset on data.cdc.gov starts in 2022, so the baseline will grow to five years as more years are published.</p>
@@ -51,6 +53,9 @@
 
     <h2>Which diseases</h2>
     <p>A disease is included only when CDC publishes it weekly and its case definition stayed the same across the baseline years. Diseases reported only annually, and diseases whose definitions changed recently (Lyme disease in 2022, syphilis in 2026), are left out because a comparison with earlier years would measure the definition change, not the disease. Mpox is missing from part of the baseline period, so its ratio uses 6 comparison periods instead of 9.</p>
+
+    <h2>Other notifiable conditions</h2>
+    <p>Every other condition CDC publishes weekly in NNDSS has its own page in the <a href="/disease/">Index</a>, with cases reported so far this year against the same point last year. They don't appear on the home page.</p>
 
     <h2>Watchlist</h2>
     <p>Rare and imported diseases have no useful baseline, because a ratio built on a handful of cases says nothing. They're tracked by CDC's count of cases reported so far this year, compared with the count by the same week last year.</p>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b1312" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#070c0b" media="(prefers-color-scheme: dark)">
+<meta http-equiv="Content-Security-Policy" content="{{CSP}}">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Weekly baseline · {{TITLE}}</title>
+<meta name="description" content="Every tracked disease this week against its own 2023–2025 baseline, nationally and by state, from CDC NNDSS data.">
+<link rel="canonical" href="{{BASE_URL}}/baseline/">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{TITLE}}">
+<meta property="og:title" content="Weekly baseline · {{TITLE}}">
+<meta property="og:description" content="Every tracked disease this week against its own 2023–2025 baseline, nationally and by state, from CDC NNDSS data.">
+<meta property="og:url" content="{{BASE_URL}}/baseline/">
+<meta property="og:image" content="{{OG_IMAGE}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/css/site.css?v={{ASSET_V}}">
+<script src="/assets/js/app.js?v={{ASSET_V}}" defer></script>
+{{ANALYTICS}}
+</head>
+<body data-page="baseline">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="/">
+      <span class="wordmark">{{TITLE}}</span>
+      <span class="tagline">{{TAGLINE}}</span>
+    </a>
+    <nav aria-label="Main" class="nav">
+      <a href="/news/">News</a>
+      <a href="/baseline/" aria-current="page">Baseline</a>
+      <a href="/advanced/covid/">Advanced</a>
+      <a href="/disease/">Index</a>
+      <a class="nav-cta" href="https://ko-fi.com/sethedmunds" rel="noopener noreferrer" target="_blank">Support</a>
+    </nav>
+  </div>
+</header>
+<section id="follow" class="signup-bar" aria-labelledby="follow-title">
+  <div class="wrap signup-inner">
+    <h2 id="follow-title">{{TITLE}} {{PRODUCT}}: the week in US infectious disease</h2>
+    <div class="subscribe-actions" id="subscribe-actions">
+      <a class="follow-link" href="https://bsky.app/profile/endemicity.org" rel="noopener noreferrer" target="_blank">Follow on Bluesky</a>
+    </div>
+  </div>
+</section>
+
+<main id="main" class="wrap">
+  <div class="strip" id="strip">
+    <span id="strip-week">Loading…</span>
+    <span>Source: CDC NNDSS</span>
+    <span class="strip-right" id="strip-updated"></span>
+  </div>
+  <div class="sample-banner" id="sample-banner" hidden>Sample data. Every number on this page is synthetic.</div>
+  <noscript><p class="noscript">The charts on this page need JavaScript. The data files are in <a href="/data/baseline.json">data/</a>.</p></noscript>
+
+  <section id="baseline" class="section-first" aria-labelledby="headline">
+    <div class="section-head">
+      <div>
+        <h1 id="headline">Weekly baseline</h1>
+      </div>
+    </div>
+    <div class="controls">
+      <ul class="legend" aria-label="Chart legend">
+        <li><span class="sw sw-band"></span><span id="legend-band">Baseline years</span></li>
+        <li><span class="sw sw-median"></span>Median</li>
+        <li><span class="sw sw-line"></span><span id="legend-year">This year</span></li>
+      </ul>
+      <label class="picker">State
+        <select id="area-select" aria-describedby="area-help"></select>
+      </label>
+      <span id="area-help" class="visually-hidden">Changes every chart on the page to the selected state.</span>
+    </div>
+    <div id="panels" aria-live="polite"></div>
+    <div class="baseline-foot">
+      <p>Lines are 3-week averages of weekly case counts.</p>
+      <a class="csv-link" id="csv-link" href="/data/csv/US.csv" download>Download CSV</a>
+    </div>
+  </section>
+
+</main>
+
+{{FOOTER}}
+</body>
+</html>

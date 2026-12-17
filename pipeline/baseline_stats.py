@@ -123,6 +123,29 @@ def figure1(values: dict[Key, int | None], keys: list[Key], pos: dict[Key, int],
     return out
 
 
+def history_level(values: dict[Key, int | None], keys: list[Key], pos: dict[Key, int],
+                  baseline_years: list[int], n: int = 4) -> float | None:
+    """Average n-week total across every reported week of the baseline years: how common a disease is,
+    regardless of season. Decides once per set of baseline years whether a disease gets a baseline at all,
+    so the list compared against baseline doesn't change from week to week."""
+    weekly = [values.get(k) for k in keys if k[0] in baseline_years]
+    weekly = [v for v in weekly if v is not None]
+    if not weekly:
+        return None
+    return statistics.fmean(weekly) * n
+
+
+def track(res: dict, tracked: bool) -> dict:
+    """Apply the yearly eligibility to one week's result. Untracked diseases never count toward the headline;
+    a tracked disease in a quiet stretch (too few cases this time of year) counts as at baseline."""
+    st = res.get("status")
+    if not tracked and st in ("above", "below", "normal", "sparse"):
+        res["status"] = "untracked"
+    elif tracked and st == "sparse":
+        res["status"], res["few"] = "normal", True
+    return res
+
+
 def trailing_mean(values: dict[Key, int | None], keys: list[Key], end: int, n: int) -> float | None:
     s = window_sum(values, keys, end, n)
     return None if s is None else round(s / n, 2)

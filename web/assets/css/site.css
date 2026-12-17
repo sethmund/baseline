@@ -154,7 +154,8 @@ section { margin-top: 64px; }
         grid-template-areas: "head note" "movers note"; gap: 28px 48px; align-items: start; }
 .hero h1 { grid-area: head; font-size: clamp(40px, 6vw, 64px); line-height: 0.98; letter-spacing: -0.025em; }
 .note { grid-area: note; border-left: 3px solid var(--hot); padding-left: 18px; }
-.hero .movers { grid-area: movers; margin-top: 0; }
+.hero .movers-wrap { grid-area: movers; }
+.hero .movers { margin-top: 0; }
 @media (max-width: 800px) {
   .hero { grid-template-columns: 1fr; grid-template-rows: none; grid-template-areas: "head" "note" "movers"; gap: 24px; }
 }

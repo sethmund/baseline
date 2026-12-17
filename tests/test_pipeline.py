@@ -156,8 +156,12 @@ def test_full_compute_on_synthetic_rows():
     rows = sample.synthetic_rows(cfg, (2026, 40))
     summary, areas = nndss.compute(nndss.build_series(rows, cfg), cfg, sample=True, rows=rows)
     assert summary["current"]["week"] == 40
-    assert summary["headline"]["total"] == len(cfg["diseases"])
+    # the sample makes Q fever and tularemia too rare for a baseline: they're kept but don't count
+    assert summary["headline"]["total"] == len(cfg["diseases"]) - 2 and summary["headline"]["untracked"] == 2
+    assert summary["results"]["US"]["q_fever"]["status"] == "untracked"
     assert summary["results"]["US"]["pertussis"]["status"] == "above"
+    other = {w["id"]: w for w in summary["other"]}
+    assert "leprosy" in other and other["leprosy"]["ytd"] > 0
     assert len(areas["US"]["season"]["pertussis"]["this_year"]) == mmwr_weeks_in_year(2026)
     watch = summary["watchlist"]
     assert all("off_chart" in w for w in watch)
@@ -1000,3 +1004,24 @@ def test_how_to_service_pieces_are_penalized():
     assert hit("How to protect yourself after Erie County reports 2 new measles cases over the weekend")
     assert hit("Flea-borne typhus is spreading in L.A. Symptoms and how to stay safe")
     assert not hit("Doctors learn how to treat Nipah") and not hit("CDC changes how to count measles cases")
+
+
+def test_history_level_and_track():
+    keys, pos = bs.week_index(2023, (2026, 10))
+    rare = {k: (1 if k[1] % 4 == 0 else 0) for k in keys}          # about one case every 4 weeks
+    common = {k: 3 for k in keys}                                   # 12 per 4 weeks
+    assert bs.history_level(rare, keys, pos, [2023, 2024, 2025]) < 5
+    assert bs.history_level(common, keys, pos, [2023, 2024, 2025]) == 12
+    assert bs.track({"status": "above"}, False)["status"] == "untracked"
+    quiet = bs.track({"status": "sparse"}, True)
+    assert quiet["status"] == "normal" and quiet["few"]
+    assert bs.track({"status": "incomplete"}, True)["status"] == "incomplete"
+
+
+def test_policy_head_and_aggregators():
+    from pipeline import news
+    assert news.policy_head("Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates") == \
+        "Florida Leprosy Cases Surge: Brevard County Leads"
+    assert news.policy_head("RFK Jr. cuts vaccine funding amid measles outbreak") == "RFK Jr. cuts vaccine funding"
+    cfg = {"aggregator_domains": ["newsbreak.com"]}
+    assert news.is_aggregator("www.newsbreak.com", cfg) and not news.is_aggregator("apnews.com", cfg)
