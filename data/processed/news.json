@@ -37,7 +37,7 @@
     "location": "United Kingdom",
     "score": 9.5,
     "is_novel": false,
-    "related": 12,
+    "related": 13,
     "score_reasons": [
       "mortality",
       "death_update"
@@ -70,16 +70,38 @@
     "base_score": 7.5
   },
   {
-    "id": "c4a8092192ff",
-    "title": "CDC backs vaccines in measles fight",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORkhPUUlFWlVzZl9pZVQ4c0xocGZuZi14djZHTlRSdEZLd1d1c1d4SzJXOGVBano0RkJmbGVWSDRYRmNMa2toMWVqVElfSndaNnRTSGxLZTd2aUpNcHRpYzlmVmR4ZkdmRjMzZW1SeHdCVjdRQ0hOMGtmbUppU2RpNkpQVWRnS0NzZXVlMHhTREZaU3d6U2phSnVUbXRjWnVLZ05icg?oc=5",
-    "domain": "statnews.com",
-    "outlet": "STAT",
-    "tier": "trade",
-    "published_at": "2026-12-17T15:17:25+00:00",
+    "id": "4855f7acc03a",
+    "title": "'Real-life consequences': Pennsylvania Gov. Shapiro, RFK Jr. spar over measles-associated deaths",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTJ5Ukw2X0ZnT1VaWVdSaklNd2lEWGl2VmR6NncyeDBMYzhMamwwcHBsWURQYmxBT3hYdjN5Y1FjdUtrRjNxMHQ4R2hfd296amhSVTFta2FsUUJ2TjJLYkE3dW9aWTRVYnVNeHRHM01sY195NEY5MXZxUXZhUEU1UnVHM2NmWjN4eXpiYUMteTFaZGpjN3VtTjRTNjBQY19wN21MNNIBqgFBVV95cUxPRTUwYmhwOUcyV2R1b1RTV0Ytek95RkRyYnUwRjBRMDRkTUw2dXdyRnVNWHpJR0Nvd2hZVWl2V0pVRXJWQjNyY3FITXdBb0JMN0twbXRGYW43ZFR3SmZkb3JXQmw0VGNDVTB5eHFXeE1TMl9tVW85WUFiTk9MOGtVVEZCelphTUdhWDY0YVprem81ZG5BcG5DTVlsT1AxeFZYQ2h3RGxCeGU2dw?oc=5",
+    "domain": "abcnews.com",
+    "outlet": "ABC News - Breaking News, Latest News and Videos",
+    "tier": "national",
+    "published_at": "2026-12-17T11:16:16+00:00",
     "pathogens": [
       "Measles"
     ],
+    "location": "Pennsylvania",
+    "score": 7.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 7.5
+  },
+  {
+    "id": "70e0d791a2fc",
+    "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVRkR2FUVEg5WGJWYzkwbEZjT0hPUTRsSG42eUg5QkFuYmxfQ3pERXVLb0NWUk1kdmZoSlJWV3N4RTNBenkyVV96M2luVy1qd25uWTlmVjZodmQwVkN0aWdFZEJMTk5ZX2VqV1BydEdsVkVibDVwSnZ3aUVOM2laUFQtQUJvSUFnQm1KUDhYSl9xaXVYZW1PWEZMdXRkZUVzWW1HbG9sOGhJUkJrN2tOelhDQWJYampWODZxTA?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-17T21:46:00+00:00",
+    "pathogens": [],
     "location": "",
     "score": 6.5,
     "is_novel": false,
@@ -117,27 +139,27 @@
     "base_score": 8.5
   },
   {
-    "id": "27e41002d699",
-    "title": "Pennsylvania says 2 more people have died from measles, bringing state total to 11 deaths",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTG1hM0t6NklMRU5uNXNuS2lvSVZaTTJhXzFGSFFFcWhHY1BkWWtjaVpBMlB2YnNkNmNjTkdrc21GOENrbmJlb1BfR2VaeFd0clBabWE3WFIyZWZPNG85UmlSbFFVdjRDaWlvUV8zV3F3b1pQeGZnWVRxRmpDQldzeWNpNGIwbDlvY1Nta18xMmhNOUp3c2ZUelUxWTR3Y1JTUGItZUJiOXE2M1E5SDBZU2tWOTF6UQ?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
+    "id": "c4a8092192ff",
+    "title": "CDC backs vaccines in measles fight",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORkhPUUlFWlVzZl9pZVQ4c0xocGZuZi14djZHTlRSdEZLd1d1c1d4SzJXOGVBano0RkJmbGVWSDRYRmNMa2toMWVqVElfSndaNnRTSGxLZTd2aUpNcHRpYzlmVmR4ZkdmRjMzZW1SeHdCVjdRQ0hOMGtmbUppU2RpNkpQVWRnS0NzZXVlMHhTREZaU3d6U2phSnVUbXRjWnVLZ05icg?oc=5",
+    "domain": "statnews.com",
+    "outlet": "STAT",
     "tier": "trade",
-    "published_at": "2026-12-16T21:52:00+00:00",
+    "published_at": "2026-12-17T15:17:25+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "Pennsylvania",
-    "score": 10.0,
+    "location": "",
+    "score": 6.5,
     "is_novel": false,
-    "related": 43,
+    "related": 0,
     "score_reasons": [
-      "mortality",
-      "us"
+      "policy",
+      "policy_topic"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 7.0
+    "topic": "policy",
+    "base_score": 6.5
   },
   {
     "id": "0e88bb001cd3",
@@ -298,6 +320,29 @@
     "base_score": 8.0
   },
   {
+    "id": "610624130de6",
+    "title": "Vernon County Health officials report to county board on local measles outbreak and response",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeFVaQTJlTzhwZjR4bkIzSkJ5OFJLVnpHR3FXODU3YjB4UXpVV3IyWkx6QWUtM2JDbDROV2liMVhocEpOSEJEclBzMG5NSTFmNGZ3WHkyRTdvYU01T0YyMnpkZmdzVUxHQ2RiNlRVRW04aEFKbXp2Q2JQekE2eGlOZzNrcnNwNDBnUTk1aHViNXRmWVQ4aUNhcXVMUTRiTDdoajFYa013OUNYYU02S2ZWc2pPcmwxTXgyZzVNdQ?oc=5",
+    "domain": "vernonreporter.com",
+    "outlet": "VernonReporter",
+    "tier": "local",
+    "published_at": "2026-12-17T22:26:23+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Vernon County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "368981c1d024",
     "title": "Settlement reached in fatal Magrudis Listeria case",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNV9MczJILWMxNHNPUDgwczY4QktyTUtBMzYyRlE4ay1VVUwwWm85VkxmbGIxbGNoMEx3LXFsSjlDaUk2dUJFRHc0d0pqRWpGTFRLa0xfRlo4bGFsa3N3SXQ5MlJLR0t3NHRpQ2xGQzBWX2FaZWZ1UmJnWkJfSEZrZWFFQ21ublJmLU9VTGtvR1BhQ01J?oc=5",
@@ -318,30 +363,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
-  },
-  {
-    "id": "1c29129336c1",
-    "title": "What the CDC’s shift on measles deaths reveals about the U.S. outbreak",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2hYR2xDc2hGOVRaYm9tdzJLZEYtdjZLU25yTzh1MC14XzRnaFJHNnRZZU9TT0NZZ1B6d2hUR1hhc0hyRzZvSlR1NUZDNndIMk9hbWRoWVVpdFJqSFFzQndwNGhnNWJHYW1uM3haQ3pWZ0ZuX2NoMjV5TXhMaGtiLXY5VUt0UEt0bzl4MEdJRk1ERDBOY1QwVURFVGk3dEVJU1BMSEdVaXAtdw?oc=5",
-    "domain": "washingtonpost.com",
-    "outlet": "The Washington Post",
-    "tier": "national",
-    "published_at": "2026-12-16T23:51:49+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 8.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 8.0
   },
   {
     "id": "10e04e8aa5f7",
@@ -388,6 +409,26 @@
     "base_score": 4.0
   },
   {
+    "id": "16344a9227c3",
+    "title": "Vaccine advisory committee selects chair with ties to anti-vaccine movement",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZmlLUnFhc3RkQmtURGI4a0c3cy1EUGpEY1lsamZUckdSaTBjekF6U25uWmZFeThmZEZnQnQtbDRrTTk5WmhQWDMxM1VwV0p5enk3eGF1aFcwNTdXX2ZlY2Ezd2lnTld2S2JnZ3M5bVFyNWoyZkthWHV1X01fako4dXBCSGtHeXNSMVNPaDBlc3U4OERBemtkSlRIaWVxRTBhT3BsMnJRblM1VVhPX3IxZl9velNuNXdQSHNweVlsSQ?oc=5",
+    "domain": "politico.com",
+    "outlet": "Politico",
+    "tier": "national",
+    "published_at": "2026-12-17T23:04:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
     "id": "a476cb73f4c3",
     "title": "CordenPharma Joins FAR-M100 French Consortium to Advance Lipid Supply for Accelerated mRNA Vaccine Development",
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNa1RqdE5RU1RlZTU5WUxza1FXSWt0OWJiSDFUb2Y0VzU0Q05GMnhFNm55OGJSYWE1bUJycjNUcFhSOW9sTW8ybXdoSjhSaFZwelRoRlVQRU02VW1jWWhoT0dNdk9SR2c2dkotM1FFR2pKOGNKeUpRVnVCYXpkTXBWMDRUNzdsczBYS2hRUWtoU3p6Y0lPdGhuRW8xQW4zUHZUSHFfRzF1NzBSVUFFNjdIbnlQZW1CUzV6cWVJT18zbmNMWVFPQWdsQ1ExTi1HaDBTRmZma1NIWWhZbXVIVU0zQUs3VjI?oc=5",
@@ -408,13 +449,35 @@
     "base_score": 4.5
   },
   {
-    "id": "2f63d0b17219",
-    "title": "Federal advisory group’s meeting with new members critical of vaccines sparks concern",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU3JPZ1N4blRjczdNeUR6b3RXZjVZRjAwekJFRkxPSjlPYllVVUxvanplelN2VXlRNXhqejVwblh4SGRxY3VYQVZLQVptZkNGS2xKY2ZhMFE2VmR4Sk9HdDJ4ak9vMU45UlZVRWQ1ang3UkZGWERIaDBMYXJHZTRhQXJn?oc=5",
+    "id": "79b641b9b8c8",
+    "title": "CDC ends its probe into Salmonella outbreak linked to raw oysters",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGNMMmE5dzliQmU1b0YycE56ek1BeTF1MWdIbkh5akZFc1h4aVdVVWFQWnF4YWtFWjFTZmVBOFFGMEEtQXFSZVJOTmtmR2NrT1J4and6MjVMMlh6NXlxN3pEbXE5M2MzeDkzRU5vcFBxNWZiRW5CS3N6LWk3eUFOX21CMjVWMHBmQkRWb29NZm9tbTZPaDUyZzlPNA?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-17T21:51:00+00:00",
+    "pathogens": [
+      "Salmonella"
+    ],
+    "location": "",
+    "score": 5.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
+    "id": "89a737f4a205",
+    "title": "‘We’ve lost honor’: acting FDA head grilled by staff on vaccines and peptides",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTURDc3pUNEZDbU9MdVZrQmlPMVdUSUx2QTlJTTFwM3dSZlhxNXg5VWE4b3lkSDRJLS1LLXpxV0Flcm1NQ1dkYWwzblBjZGlTbnRaNFNFaEdxLTJ4UDNWWlZiZkJQNWt2c0JfQjE0TjZmdW1RZ0o2RlNNQzR5WDIwbEw1c01NY29QV0ZFaFUwS1VoRF8zVHhJb3lvdw?oc=5",
     "domain": "theguardian.com",
     "outlet": "The Guardian",
     "tier": "national",
-    "published_at": "2026-12-17T20:14:00+00:00",
+    "published_at": "2026-12-17T21:13:00+00:00",
     "pathogens": [],
     "location": "",
     "score": 3.5,
@@ -451,28 +514,6 @@
     "base_score": 5.5
   },
   {
-    "id": "1a3264869f5a",
-    "title": "Anger over fine for prison firm over inmate’s Covid death: ‘Where is the accountability?’",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ2RKYkFBM0pYdk1yMUNibTdDWWVzQ24wZnJlOXdZNE82Y1NyRXFGQUZ2Z1VnNktzemh1dHZsd1NkX0RsQUQ5Y2laQ2wtVkQ3dmlRR0s5ZkRTWlVMMnY3eVNpOHp4czRLckpPUGc4MUtremlZMVUtNTJQZ002ZnQ1NjFDMVlHM1dzaVNBSjYzOExsc3VpeUVVRQ?oc=5",
-    "domain": "independent.co.uk",
-    "outlet": "The Independent",
-    "tier": "national",
-    "published_at": "2026-12-17T15:10:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
     "id": "3f14faa0316b",
     "title": "Afghanistan launches polio vaccination campaign but bans female health workers",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObkJTb2ZSa2xFRzdLWldNRmVsemJWbUJlMnM2b1V3cUVlRmtUUjFvZThsMm5OVFlYVlhPWGZ0V05aeE5JS2NrR3JiWTgtakx2Ri1sSzdGQmd1VnBQY0RrcDg0WFYzNEUwRlVvOFpPNzB3UEVJMmdIenZUWjZSUmtPOFR2bEZEODBYd0Y1UHVnLU5YZkttbVIzWXYtNVJxZ3d6YjlDaUhydXZHTkRaUHJ5Y19QbFJmblo0YWZRajhSX25RM0xhT2dXM2J1WDE4MGkzdEE?oc=5",
@@ -493,6 +534,28 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.0
+  },
+  {
+    "id": "1a3264869f5a",
+    "title": "Anger over fine for prison firm over inmate’s Covid death: ‘Where is the accountability?’",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ2RKYkFBM0pYdk1yMUNibTdDWWVzQ24wZnJlOXdZNE82Y1NyRXFGQUZ2Z1VnNktzemh1dHZsd1NkX0RsQUQ5Y2laQ2wtVkQ3dmlRR0s5ZkRTWlVMMnY3eVNpOHp4czRLckpPUGc4MUtremlZMVUtNTJQZ002ZnQ1NjFDMVlHM1dzaVNBSjYzOExsc3VpeUVVRQ?oc=5",
+    "domain": "independent.co.uk",
+    "outlet": "The Independent",
+    "tier": "national",
+    "published_at": "2026-12-17T15:10:00+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
   },
   {
     "id": "ec3eb0a89d2d",
@@ -582,6 +645,30 @@
     "base_score": 3.5
   },
   {
+    "id": "1c29129336c1",
+    "title": "What the CDC’s shift on measles deaths reveals about the U.S. outbreak",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2hYR2xDc2hGOVRaYm9tdzJLZEYtdjZLU25yTzh1MC14XzRnaFJHNnRZZU9TT0NZZ1B6d2hUR1hhc0hyRzZvSlR1NUZDNndIMk9hbWRoWVVpdFJqSFFzQndwNGhnNWJHYW1uM3haQ3pWZ0ZuX2NoMjV5TXhMaGtiLXY5VUt0UEt0bzl4MEdJRk1ERDBOY1QwVURFVGk3dEVJU1BMSEdVaXAtdw?oc=5",
+    "domain": "washingtonpost.com",
+    "outlet": "The Washington Post",
+    "tier": "national",
+    "published_at": "2026-12-16T23:51:49+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 8.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.0
+  },
+  {
     "id": "1505ccd52566",
     "title": "Publisher's Platform: Are they the same outbreak? Somebody knows the serotype, but FDA, CDC and Massachusetts have not said",
     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS1JpUXN2Y1BpUzlZOHEzMnVxdXJ2SG1rU2gwQWJST3FBSVROaUt6eE5HUzducmkzVVFxdGYzdWpoTGtaN1dhbS1SdzVKMGZqQkRkOUxtUm5ydTc1cjBGUVRoTWRtdDRvUlNtWFBRYUxqZm5QdEFjQTNjV3dkZl8xcFZKRFViZGpJQTk2VVZvN2kwMExfa2J4Q3llWXlvenFQajU2Z0tGTnFrVUpiYmhsUXdMUXdmQ3NVS2w0RnZMR3pKMTJzOU5mYXBnMThOOUJYTmVWRno4ZzlTejhxV3RRSU84ak1jSXk0Z25DajZtYw?oc=5",
@@ -602,6 +689,26 @@
     "ref": "",
     "topic": "policy",
     "base_score": 8.0
+  },
+  {
+    "id": "2f63d0b17219",
+    "title": "Federal advisory group’s meeting with new members critical of vaccines sparks concern",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU3JPZ1N4blRjczdNeUR6b3RXZjVZRjAwekJFRkxPSjlPYllVVUxvanplelN2VXlRNXhqejVwblh4SGRxY3VYQVZLQVptZkNGS2xKY2ZhMFE2VmR4Sk9HdDJ4ak9vMU45UlZVRWQ1ang3UkZGWERIaDBMYXJHZTRhQXJn?oc=5",
+    "domain": "theguardian.com",
+    "outlet": "The Guardian",
+    "tier": "national",
+    "published_at": "2026-12-17T20:14:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
   },
   {
     "id": "bd500bca856d",
@@ -671,30 +778,6 @@
     "base_score": 7.0
   },
   {
-    "id": "d02917071c47",
-    "title": "Medina County reports 75 measles cases, 6 requiring hospitalization",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc2plOW9VVDRfR2VXY2R5OVBtcEtXMkZvMW1vRVl4MktHLV9iWDl3dGc4Mm80OHFKcHBzeXpuTTJkZl9PSGl4dEM3c3hteWthamJ2dmxNck0xWE1WZTZpbzF1NVU0a2l3LVdmOUN0eDI5UTdQNUgxTzFseGdwQlV4S0U0UmFobm5QbGxxV0R6VFBJYlXSAZgBQVVfeXFMTzVqb3lkV1RUZWJWTW5xUjh2WlcxcHR2b1U1UjExOFpOQUdfUDdxcG5QUERRUWpuNDhzbzh1Z0FNby1XXzVDMzFyaWxNRW1DNERQa1FaTkhHVkhCRERVcFhqREdxUVF4TTJpRllRN1ctUzd1aXB1b1ZHdnlBdkZWclpwRFVWUE1KMDVuVlBTS0p2SElxYUJQd3M?oc=5",
-    "domain": "fox8.com",
-    "outlet": "FOX 8 News",
-    "tier": "local",
-    "published_at": "2026-12-16T21:40:08+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Medina County",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 2,
-    "score_reasons": [
-      "us",
-      "milestone",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.0
-  },
-  {
     "id": "9483452df801",
     "title": "Diphtheria outbreak spreads to Gulf of Carpentaria communities",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTTk3T08xTndSUmdnQnM5QWw5Q09UWWFwZDRnRnlCVmhVdVV4ZTN0UVc0VzBxWTBidndxbzJjOWtHZnBsd3E0ZXU1azhXN3ZETHQ2U1BSZXJoaTh6Y3k0UnhqYUZNdG5EaXpoVU1aMDduRTJFZVA0eDFocGFDV25GOHlBNnBONUNpMjM2NjZpZFJYWVlCOUE0?oc=5",
@@ -737,6 +820,28 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
+  },
+  {
+    "id": "c7cf61cc43bd",
+    "title": "CDC Closed the Little Wicomico Oyster Salmonella Outbreak at 39 Sick in 17 States and Said, for the First Time, That the Strain Is One It Has Been Watching Since September. The River Is Still Closed, and Nobody Has Said Where the Salmonella Came From.",
+    "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxObkF0LVEzUWdMcFhGcXE0dVo2WThkcDhOdFZXelpKTldpa3VtWjlmUk9KN2xxNWpFcDJaVEFSSDFEMmRjYUxjOGc4bDR1NUFmeHZZZUxLYWN1Q0xkQ3VSOUlVQTBUYXpXZW1Scng4S1FZbnFaYS1oQ1F2d3BDMHN5OUk3YkIwNjJCb3FWR3JaMkZtRkp4X3p2eHVrUy1lcEd2UlhLNE1lR3M2ZkMxTkV6SFAyMGE0TU0ybFRmVTVnMWtWb2FKRkJ3RlBud3B5Q2h4SkRLVUk2RlBGaG43cTk4N18zd0VvcDdCbWFnQWp0MDhrNnVrU1RmTEh6ZEpUT0NnZ0dISnlVTy15MlcwVkgzam9ZV1VlMVVWNzFyVnB3VkJlUW5vYW14Z25SY1dsY090Zk5HMkE0RzFYUmhpSzdzS0tVcFk1U2ljbFpDNE1tVDBpQTlEcXo5X3N3bWxDTnFMODNDNnFucE0?oc=5",
+    "domain": "foodpoisonjournal.com",
+    "outlet": "Food Poison Journal",
+    "tier": "local",
+    "published_at": "2026-12-17T22:28:00+00:00",
+    "pathogens": [
+      "Salmonella"
+    ],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.0
   },
   {
     "id": "6027a6c27bda",
@@ -821,28 +926,6 @@
     "base_score": 5.0
   },
   {
-    "id": "0ef0111b1a9d",
-    "title": "FDA Says CDC Declares Salmonella Outbreak Investigation Related To Little Wicomico Oyster Co Over As Of Dec 16",
-    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdHlOeXdQSm9melczT25yTzE5MW5wTlBqZy10aUNqZnU3Q19mUWo3Y19wLUtvVmR5aGdUYTg4UjlFb1lfNEZ5OXBKXzNXY0dOWlZldVZWVkF6QXFlaTR0bTVpYWR5b01uUDdfZ21Jd25YRjIwekxEc0ltWmxuQTAtdGRTeGkzdkFacE5INkVGTTBBT3BOZmxKam4waUdwOF9HVjI1cEM4VEFqN0VmVU1ITXRURTZmd2J1VC01S2lRRWJHU2dROHJBNTJJa003eEJNUVpYMG5iWlRNblVaWU1tYkhTdzA3ZVNNQ1Z4MllPYkpuSmZwcW43NlZ4a1JFWm9FY2dfekVyb3ZIcnBn?oc=5",
-    "domain": "tradingview.com",
-    "outlet": "TradingView",
-    "tier": "local",
-    "published_at": "2026-12-16T18:49:11+00:00",
-    "pathogens": [
-      "Salmonella"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 2,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
-  },
-  {
     "id": "ed12fadc4fdf",
     "title": "How Bird Flu on a Utah Mink Farm Could Turn Into a Deadly ‘Experiment’",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNkVrajl4QkdBRUtJcTN4ME9mcHBBQmdqYW52ck04Mjg0M2tJWkdqZTJfV2h5eUpVOEs2dmRrSllhT1pQejdRQ0V4cU11aXVxT3c5TEF6eXg1RGt1VkFnYmEtM0gxTFBxZGptR0tJWkNlcHRNOWEwOHJXVjUyRHJEcw?oc=5",
@@ -884,31 +967,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 2.5
-  },
-  {
-    "id": "036c89903018",
-    "title": "Quick takes: Anthrax deaths in Kenya, Ebola outbreak continues, Tulane gets new funds for measles treatments",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWmE1ejd6OTFOZVNYSmZQdE8tblYtWUpvM1ctRDl3ZTRfZERDeG9td2FnUmxUVTkwUjZEcFNuaExkTERJN0F0cl9vcUtoWEZuVWx6Zm93ekZjLWdwQjRpbjBWUTc5R3NsamZ6c1dVbElHUzR6TGV0X05mNHpFWlE2dXRjUm1GdWQtUm5sNDZ3V1htcWFROEpodjJQSHB1QmFmVzNnSFY2b25HMzhYLTRoZHZjNWhJX3prSE5BUWtWOA?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-16T19:52:00+00:00",
-    "pathogens": [
-      "Anthrax",
-      "Ebola",
-      "Measles"
-    ],
-    "location": "Kenya",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 7.0
   },
   {
     "id": "69ac4c9d6788",
@@ -1052,7 +1110,7 @@
     "location": "Congo",
     "score": 10.5,
     "is_novel": false,
-    "related": 35,
+    "related": 36,
     "score_reasons": [
       "mortality",
       "death_update"
@@ -1080,6 +1138,52 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.0
+  },
+  {
+    "id": "d02917071c47",
+    "title": "Medina County reports 75 measles cases, 6 requiring hospitalization",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc2plOW9VVDRfR2VXY2R5OVBtcEtXMkZvMW1vRVl4MktHLV9iWDl3dGc4Mm80OHFKcHBzeXpuTTJkZl9PSGl4dEM3c3hteWthamJ2dmxNck0xWE1WZTZpbzF1NVU0a2l3LVdmOUN0eDI5UTdQNUgxTzFseGdwQlV4S0U0UmFobm5QbGxxV0R6VFBJYlXSAZgBQVVfeXFMTzVqb3lkV1RUZWJWTW5xUjh2WlcxcHR2b1U1UjExOFpOQUdfUDdxcG5QUERRUWpuNDhzbzh1Z0FNby1XXzVDMzFyaWxNRW1DNERQa1FaTkhHVkhCRERVcFhqREdxUVF4TTJpRllRN1ctUzd1aXB1b1ZHdnlBdkZWclpwRFVWUE1KMDVuVlBTS0p2SElxYUJQd3M?oc=5",
+    "domain": "fox8.com",
+    "outlet": "FOX 8 News",
+    "tier": "local",
+    "published_at": "2026-12-16T21:40:08+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Medina County",
+    "score": 7.75,
+    "is_novel": true,
+    "related": 3,
+    "score_reasons": [
+      "us",
+      "milestone",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
+  },
+  {
+    "id": "7b5b8d385df1",
+    "title": "UCLA researchers co-lead $10.8 million study to improve childhood flu vaccination",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2F6UmUxdFduMzJIb2ExcThaRU10ZHg5TnJWeENxU1lHS0ZiSWs5b2dGWWlnYUJaRm9KaTh4TkdzYjV2RDBmRWJ5VXc2VU5LcDE0QnVDNXF3d0xWY2wxS3J6RWxUQ2k2T1FtVi1ZeGhsVkRaN1VFN0x1VjFGRTdjZ0JmWFFLbmZxUEJvZ1JGMXpKWFNuamxIc25QQjFOeUJUNmVjb1hfUkVqbEZRWWlxM2RrbUxCR0RaWm1OVU02QzZQNWROZGZBbg?oc=5",
+    "domain": "news-medical.net",
+    "outlet": "News-Medical",
+    "tier": "trade",
+    "published_at": "2026-12-17T04:45:00+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "88bbe75c2f64",
@@ -1170,28 +1274,24 @@
     "base_score": 2.5
   },
   {
-    "id": "fcc5e5deb534",
-    "title": "COVID cases climbing in Florida. What should you do?",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZGljZEx5bXAyYnNzaFJGbGdDcXhDX2tRNUFua2gxbWpzQzN2SXBTOS13ck1maWJSOGVtdjZ3eWExMFpibURRS1BzWFhLcW9zb1ZBUTdLQmhDc0ZBZmlhaTVWS2IxNExwNkN0M2dVOHRGcjVUWkZEZE4zWUNDNDdVSkRLM2FaTHRwMnNjR0ZPdk1YR2ExTXdHcDBXZzA2N1FHRTBYYjBoTUZBZnZRbFZaVQ?oc=5",
-    "domain": "palmbeachpost.com",
-    "outlet": "The Palm Beach Post",
+    "id": "0a90685a6689",
+    "title": "From PEPFAR funding cuts to Lenacapavir: How South Africa can get back on track to end AIDS",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMHpxSHpCWGZuMEpDcnBGRU40b2RHdzRfUVk5UUFXT1J3ZHQ2dGFvRWRmX2t6ODA1OHJZMXBnLV9qQVB1dUJyTEZMUDJKQ0NhbmROM194SkFXSkFhdkY4S2p2Vm1xb0xQbjR4SUJkMktzVGFlcG9SVVpJemQ3dFh3QWVzMHR1bWtWcHhvRVF1SjY3ODBUYTFXVG9WSVRVbjJyRFU5bXlQMThJUHVJZE1TZ0RBSzlqZGdGZVVzWWVPTUpZWG9aRUhZ?oc=5",
+    "domain": "iol.co.za",
+    "outlet": "IOL",
     "tier": "local",
-    "published_at": "2026-12-17T12:59:36+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Florida",
-    "score": 3.5,
-    "is_novel": true,
+    "published_at": "2026-12-16T07:51:20+00:00",
+    "pathogens": [],
+    "location": "South Africa",
+    "score": 3.0,
+    "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "question_headline",
-      "us",
-      "novel"
+      "policy"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 3.5
+    "topic": "policy",
+    "base_score": 3.0
   },
   {
     "id": "7f615c418210",
@@ -1214,111 +1314,5 @@
     "ref": "",
     "topic": "",
     "base_score": 2.5
-  },
-  {
-    "id": "3376e795ccaa",
-    "title": "Who is David Geier? The HHS analyst RFK Jr. picked to work on vaccine and autism data",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY3ZrcnJRTTJvTzJWalBPSGFFWXJCcTM1VUtOTDZsQTBiR1dTUWdxR3ZMWDZIWV9LaThuWmZvdFNCNVhqZUgyQkRsTVBTc3dEQlJGblZpRXV5UVhUYTZQejZkMThnQXNVZW9ZRlZNUVpZMWFHQmwyUGllRkR6SVN4bEh6N0dDMWZHZlJPbWpyZlJIa1liaHZWcnoxbw?oc=5",
-    "domain": "nacionale.com",
-    "outlet": "Nacionale",
-    "tier": "local",
-    "published_at": "2026-12-16T06:46:10+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
-  },
-  {
-    "id": "c37345c674f9",
-    "title": "What replaced ACIP this flu season, and what's still missing",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSEgzRHRiRW83T2hXdTNrVFJTTjRDWkVqN2VXWlZBbUNhY1V6WXpENkRPbWotTnlEX2I5OTF0aC10MWVYMVdoQVE3ZmZ3ZDJXQ3BINl9MNk9IamRESXowNEpiYlludGd3QlZYZC15dkVWQ19IcG5UQUdqcWl3UEtvYTU3TVBZckpfR3VLdC0zZVpzY0J5ZHBJa2xGRDdUakZtRzc3OHBaSnprWGs?oc=5",
-    "domain": "managedhealthcareexecutive.com",
-    "outlet": "Managed Healthcare Executive",
-    "tier": "local",
-    "published_at": "2026-12-17T19:12:24+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
-  },
-  {
-    "id": "db0c42e9f733",
-    "title": "China's AIM Vaccine Wins Clinical Trial Approval for Bivalent HPV Therapeutic mRNA Cancer Vaccine Targeting HPV16/18-Related Advanced Solid Tumors",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UbEExYWE4NF9qb3lGNHZER043MnRSWE8yZDJ5YXNGZjJKNGpFMVpYTmFfNHYySnRkTnVYQzlyVldPSUFSSHpiWnBzR0x4WWswTHR3SDh6MF9sRW01cS1OZk5UVUdBRDdYblVWazFRWjRORXM2c2c?oc=5",
-    "domain": "biggo.com",
-    "outlet": "BigGo Finance",
-    "tier": "local",
-    "published_at": "2026-12-15T14:05:00+00:00",
-    "pathogens": [
-      "HPV"
-    ],
-    "location": "China",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.0
-  },
-  {
-    "id": "7338194380c9",
-    "title": "Pediatric wards across Belgium nearing capacity due to RSV outbreak",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTXQzQ1FkclQycDdKQjNhOWdzWjh1T1YyU1F4WG5jeVpEb2J5SUhHb2EySXdDVWw3bHBERVd3eDkzM1NhZGgxQWVVUkVhbHdqanhYRkhXYjRhd2xQbWc1ZlR6UWJwYVJhSEJkRWp6ZGs0dFRpZ2N5WmtEY05UVmx6LWdkTTdhNHZ3ZVVlY1hjQ0RHTlV1eU5kbDJXSVltSmhETlNBMjYycVV2T0k?oc=5",
-    "domain": "aa.com.tr",
-    "outlet": "Anadolu Ajansı",
-    "tier": "local",
-    "published_at": "2026-12-15T14:00:57+00:00",
-    "pathogens": [
-      "RSV"
-    ],
-    "location": "Turkey",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "aaefa6826044",
-    "title": "We can’t end vaccine hesitancy without confronting ableism",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRm1tMHdVQXQ3T1h0Mmd1V216d0ZOTV80QXJIWmpmSzhDSnpyS3BYdlBSbjVPNVBkXzJUNlBQZnFWekxrSkdPbnZUTVFCYnhDSnJpX3A5WHpCc0R5STl5Z2M0ZkVVQjM4cmVBZ0psNGNZQy1pRl9mTXdsRFQ0ZVUtRV9UbEU2QzJYZlM1RGp4RGJjR0UtTlNBaElZR0h6c3hjZWJJVVhLZGNmbHc?oc=5",
-    "domain": "washingtonpost.com",
-    "outlet": "The Washington Post",
-    "tier": "national",
-    "published_at": "2026-12-16T18:42:15+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
   }
 ]
