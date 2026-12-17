@@ -4,13 +4,14 @@
     "week": 49,
     "week_ending": "2026-12-12"
   },
-  "generated": "2026-12-16T22:14:48+00:00",
+  "generated": "2026-12-17T14:37:53+00:00",
   "headline": {
-    "total": 33,
-    "normal": 10,
-    "above": 13,
+    "total": 31,
+    "normal": 13,
+    "above": 12,
     "below": 6,
-    "other": 4
+    "other": 0,
+    "untracked": 2
   },
   "baseline_years": [
     2023,
@@ -322,12 +323,12 @@
       "prev_status": "normal"
     },
     "typhoid": {
-      "status": "sparse",
+      "status": "normal",
       "ratio": null,
       "current": 1,
       "mean": 3.22,
       "prev_ratio": null,
-      "prev_status": "sparse"
+      "prev_status": "normal"
     },
     "legionellosis": {
       "status": "above",
@@ -346,12 +347,12 @@
       "prev_status": "normal"
     },
     "flu_peds_deaths": {
-      "status": "sparse",
+      "status": "normal",
       "ratio": null,
       "current": 0,
       "mean": 1.78,
       "prev_ratio": null,
-      "prev_status": "sparse"
+      "prev_status": "normal"
     },
     "strep_tss": {
       "status": "below",
@@ -370,7 +371,7 @@
       "prev_status": "below"
     },
     "west_nile": {
-      "status": "sparse",
+      "status": "normal",
       "ratio": null,
       "current": 1,
       "mean": 4.78,
@@ -386,20 +387,20 @@
       "prev_status": "below"
     },
     "tularemia": {
-      "status": "above",
+      "status": "untracked",
       "ratio": 3.24,
       "current": 9,
       "mean": 2.78,
       "prev_ratio": 2.4,
-      "prev_status": "above"
+      "prev_status": "untracked"
     },
     "q_fever": {
-      "status": "sparse",
+      "status": "untracked",
       "ratio": null,
       "current": 4,
       "mean": 2.33,
       "prev_ratio": null,
-      "prev_status": "sparse"
+      "prev_status": "untracked"
     },
     "gonorrhea": {
       "status": "above",
