@@ -92,7 +92,23 @@
     ],
     "location": "Bangladesh",
     "score": 10.0,
-    "related": 32,
+    "related": 33,
+    "topic": ""
+  },
+  {
+    "id": "27e41002d699",
+    "title": "Pennsylvania says 2 more people have died from measles, bringing state total to 11 deaths",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTG1hM0t6NklMRU5uNXNuS2lvSVZaTTJhXzFGSFFFcWhHY1BkWWtjaVpBMlB2YnNkNmNjTkdrc21GOENrbmJlb1BfR2VaeFd0clBabWE3WFIyZWZPNG85UmlSbFFVdjRDaWlvUV8zV3F3b1pQeGZnWVRxRmpDQldzeWNpNGIwbDlvY1Nta18xMmhNOUp3c2ZUelUxWTR3Y1JTUGItZUJiOXE2M1E5SDBZU2tWOTF6UQ?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-16T21:52:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Pennsylvania",
+    "score": 10.0,
+    "related": 13,
     "topic": ""
   },
   {
@@ -138,7 +154,7 @@
     ],
     "location": "Wisconsin",
     "score": 9.5,
-    "related": 32,
+    "related": 34,
     "topic": ""
   },
   {
@@ -153,22 +169,6 @@
       "Pertussis"
     ],
     "location": "Delaware",
-    "score": 9.25,
-    "related": 9,
-    "topic": ""
-  },
-  {
-    "id": "27e41002d699",
-    "title": "Pennsylvania says 2 more people have died from measles, bringing state total to 11 deaths",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTG1hM0t6NklMRU5uNXNuS2lvSVZaTTJhXzFGSFFFcWhHY1BkWWtjaVpBMlB2YnNkNmNjTkdrc21GOENrbmJlb1BfR2VaeFd0clBabWE3WFIyZWZPNG85UmlSbFFVdjRDaWlvUV8zV3F3b1pQeGZnWVRxRmpDQldzeWNpNGIwbDlvY1Nta18xMmhNOUp3c2ZUelUxWTR3Y1JTUGItZUJiOXE2M1E5SDBZU2tWOTF6UQ?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-16T21:52:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Pennsylvania",
     "score": 9.25,
     "related": 9,
     "topic": ""
@@ -233,6 +233,22 @@
       "H5N1"
     ],
     "location": "Pennsylvania",
+    "score": 8.5,
+    "related": 0,
+    "topic": ""
+  },
+  {
+    "id": "31bb03fe9552",
+    "title": "Brazil Confirms Third Mpox Death in Rio State Ahead of Carnival",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBucFZLNTV0X3hDUG40elNrcEFDY0h3YkFhNWlOTFJNREVBS1BwTW00b1ZsT0g1bXctZlo1WXBNR3BlSmJPcDNya2pWdV9UdjZWaU1VMTRKNzhyamxhR1VXNDFaUQ?oc=5",
+    "domain": "gayety.com",
+    "outlet": "Gayety",
+    "tier": "local",
+    "published_at": "2026-12-16T23:28:19+00:00",
+    "pathogens": [
+      "Mpox"
+    ],
+    "location": "Brazil",
     "score": 8.5,
     "related": 0,
     "topic": ""
@@ -332,6 +348,22 @@
     "topic": ""
   },
   {
+    "id": "1c29129336c1",
+    "title": "What the CDC’s shift on measles deaths reveals about the U.S. outbreak",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2hYR2xDc2hGOVRaYm9tdzJLZEYtdjZLU25yTzh1MC14XzRnaFJHNnRZZU9TT0NZZ1B6d2hUR1hhc0hyRzZvSlR1NUZDNndIMk9hbWRoWVVpdFJqSFFzQndwNGhnNWJHYW1uM3haQ3pWZ0ZuX2NoMjV5TXhMaGtiLXY5VUt0UEt0bzl4MEdJRk1ERDBOY1QwVURFVGk3dEVJU1BMSEdVaXAtdw?oc=5",
+    "domain": "washingtonpost.com",
+    "outlet": "The Washington Post",
+    "tier": "national",
+    "published_at": "2026-12-16T23:51:49+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 8.0,
+    "related": 0,
+    "topic": ""
+  },
+  {
     "id": "56beda632f23",
     "title": "Investigational vaccine boosts CAR T-cell expansion in aggressive lymphoma patients",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMnB3UFZkVnJGdEluYnN3M3VBTG9RT1Iwck44enBHQldoNlg3TEpkdDZ0aTJZZHFSNnZob1NkWDNQT1hMVTRHY0pFWEFqX0hDUUF5TjFKaEloQU9VdE9NRVNoeEpQZGc5Tmp6ZzdrUTVKQmdVajNvbHVpdVFKRjBrZTJKN1dzcXl2VXR5c0RaN3hGNkZ3NVdMWGZHVnlWSFhxV09Vc2dTZ09seEc5aV95bU1RbW9xNENCbVZ4bzlpUTRSdWc5VUd6N3BkWQ?oc=5",
@@ -359,38 +391,6 @@
     "location": "Delaware",
     "score": 7.5,
     "related": 4,
-    "topic": ""
-  },
-  {
-    "id": "edbfe6eeb9c0",
-    "title": "Ohio governor calls for vaccinations after measles death",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSXRFc0wxZG5MME1SLXZGRGd6bldFc1hLai02REJIb1VOb3ZVLVNqT3lwc1VVNTl5LXY2aWh6aUNwQVRyb3JRR2pNYTFqUkt6bDJyMWlSdmg5ZncwVlJ4NTFRa2pyZTU3QUZNRzZUaDFyQmZ6WTlNeTJYQkFtekdGTVF5NFhkS2VyLTE3YVJVZTExVlYwTTR5WTNqNHZxNDl4czloOUF6UF9Wdw?oc=5",
-    "domain": "nbcnews.com",
-    "outlet": "NBC News",
-    "tier": "national",
-    "published_at": "2026-12-15T04:18:56+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Ohio",
-    "score": 7.5,
-    "related": 0,
-    "topic": "policy"
-  },
-  {
-    "id": "87f1b2b33ae4",
-    "title": "COVID-19 cases climb in Michigan as new variant gains ground nationwide",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcUpOeG8zMWViaDhXVGQ2X1psYU5ieDE0S0djV0g1LVZzR1RPdDRLSDNtaEUwbWp6VEh0NWwxZ01DQ3VmOFFVOTlOaW9LQVVmQkVRRU1UamlNM3ZDNUVyem5wVExJNDNoUG9vOFRPR0daN3R0UHBja0xhcGdRMEpYanJ6QUxrQ1FwTkVlV1p5UXpiMlYxdkxnMG1BUGVFenVnX2tRcTJYUTRGWm9JMDJNNll0Yk5CTmxobmtQUXZVYXBLQ0QwcEZ2OFV4b1l2WlZYalVKd1Z2UFppb3FTandV?oc=5",
-    "domain": "detroitnews.com",
-    "outlet": "The Detroit News",
-    "tier": "local",
-    "published_at": "2026-12-15T05:15:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Michigan",
-    "score": 7.5,
-    "related": 0,
     "topic": ""
   }
 ]
