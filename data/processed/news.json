@@ -13,7 +13,7 @@
     "location": "Pennsylvania",
     "score": 10.0,
     "is_novel": false,
-    "related": 18,
+    "related": 19,
     "score_reasons": [
       "mortality",
       "us"
@@ -69,6 +69,30 @@
     "ref": "",
     "topic": "",
     "base_score": 8.0
+  },
+  {
+    "id": "c1bf89b8ec06",
+    "title": "Flu, COVID cases climb in Oklahoma ahead of Christmas holidays",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUDQycWJNanFtUkRpSWtxVGhQc25lNERndUgtMUFXVDNzMERfOTk0QjNIVUlLUU1yNFdsZWtucW9xUVl1SlVOSHZXY0MxcVc3Mm0ycW9vSTJUTGl0RDdTbWVfSFlpR3VJUnZpLWpoVmlZVUlfVkZyMV8zLUk5SDVfbHVuMjgxZlhkNHF5VUlOZHRlbFZ4ckFOQmk1dDRoRGU5U2tTTHB5aVlSLXdPZTQ5cmVYT0RDajN3LS1BemVlNTUzUFdTbzIyTk9TZy1VZw?oc=5",
+    "domain": "oklahoman.com",
+    "outlet": "The Oklahoman",
+    "tier": "local",
+    "published_at": "2026-12-17T11:02:00+00:00",
+    "pathogens": [
+      "Influenza",
+      "COVID-19"
+    ],
+    "location": "Oklahoma",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "a3a92cfc1b72",
@@ -130,7 +154,7 @@
     "location": "Kenya",
     "score": 8.0,
     "is_novel": true,
-    "related": 19,
+    "related": 20,
     "score_reasons": [
       "novel"
     ],
@@ -161,29 +185,6 @@
     "ref": "",
     "topic": "",
     "base_score": 8.0
-  },
-  {
-    "id": "e174c32c27ad",
-    "title": "First child flu death reported in North Carolina of the 2026-27 season",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdERaejFOUzlGRGsybUVaNkhVWV9ONHBYUk05dUkwMlFIZ1VfcUVmQnFJTWxFS3kxa1l0TkhPMmhiY25vdDJNT3F5d2U2czVhckVwRWs0WmxHQ1Y3SnptYTVlZFNVenpTTEVmUHIwaHRQcjRGdmVDVlRWX09jS01ibk14Si1pQVcyU0ZmVFplc0tITEJsSU1xY3RhWVV5Nlly?oc=5",
-    "domain": "abc11.com",
-    "outlet": "ABC11 News",
-    "tier": "local",
-    "published_at": "2026-12-16T21:00:43+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "North Carolina",
-    "score": 6.25,
-    "is_novel": false,
-    "related": 5,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   },
   {
     "id": "ec3eb0a89d2d",
@@ -345,6 +346,29 @@
     "base_score": 5.5
   },
   {
+    "id": "e174c32c27ad",
+    "title": "First child flu death reported in North Carolina of the 2026-27 season",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdERaejFOUzlGRGsybUVaNkhVWV9ONHBYUk05dUkwMlFIZ1VfcUVmQnFJTWxFS3kxa1l0TkhPMmhiY25vdDJNT3F5d2U2czVhckVwRWs0WmxHQ1Y3SnptYTVlZFNVenpTTEVmUHIwaHRQcjRGdmVDVlRWX09jS01ibk14Si1pQVcyU0ZmVFplc0tITEJsSU1xY3RhWVV5Nlly?oc=5",
+    "domain": "abc11.com",
+    "outlet": "ABC11 News",
+    "tier": "local",
+    "published_at": "2026-12-16T21:00:43+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "North Carolina",
+    "score": 6.25,
+    "is_novel": false,
+    "related": 5,
+    "score_reasons": [
+      "mortality",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "9df89d44bafd",
     "title": "Household Psittacosis Cluster Points to a Suspected Basement Pigeon Loft",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGpoTGx5S25rQjFPUndGQS14aE9uUlZtRlY3Rmt0U0dsZXppYnFnQ3hfSTc5c2p5VUo2cHFnY2JBdVNqVUpDUlpmMS1yZFltYTN6VWoxelNNZXZWa0ZrQ0oxU0YtQWtXU0FlZmN4ZGF0UWhrQ19tS1c1OXBGZXI2S2w5X1gtR1JPTDU0emdFQ0hqUVBXel9Cd3VGaW9yQQ?oc=5",
@@ -389,6 +413,28 @@
     "base_score": 5.0
   },
   {
+    "id": "67fd8db73c9c",
+    "title": "India’s First Zika Vaccine Moves Closer to Phase I Human Clinical Trials",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUjhVUFlWNmx6Y2QzTG4xZTZpdHJsX2x0RmJGZ05Jc2prSFBXMTI2UEhDQnJoZlF1SndSb0RjMWk0WGx2LVR3bGpORExpVnJnX2JPRHBkcnZYWS10d1BWM3VnN1VUWHktVm9wSUFXblFFQkZqeHpxNmVvNnpYcXVPNnFsT1hjS1J1eFVlcmN3bVM1SXlrX3pET9IBngFBVV95cUxNVUhNTC1OLUVycHlWdU1ueTMyazNfckdHenRJdnZzNEZBbUU5Ulh2SjhMbXdwWnREYXFlZmk0NTBaS0pyM0F2SHVGMWVTRTlocTYtdVd6ZG1BYzB0LVlOZGdQT0xXRWFwSk91MGVaLTlQYV9UUklZZHlVM2dCNmE2S2I0MnFkOUVSNEEwUlNnZ3BEZjRtNGNoVVRRRmZaZw?oc=5",
+    "domain": "thebetterindia.com",
+    "outlet": "The Better India",
+    "tier": "local",
+    "published_at": "2026-12-17T07:16:39+00:00",
+    "pathogens": [
+      "Zika"
+    ],
+    "location": "India",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.0
+  },
+  {
     "id": "036c89903018",
     "title": "Quick takes: Anthrax deaths in Kenya, Ebola outbreak continues, Tulane gets new funds for measles treatments",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWmE1ejd6OTFOZVNYSmZQdE8tblYtWUpvM1ctRDl3ZTRfZERDeG9td2FnUmxUVTkwUjZEcFNuaExkTERJN0F0cl9vcUtoWEZuVWx6Zm93ekZjLWdwQjRpbjBWUTc5R3NsamZ6c1dVbElHUzR6TGV0X05mNHpFWlE2dXRjUm1GdWQtUm5sNDZ3V1htcWFROEpodjJQSHB1QmFmVzNnSFY2b25HMzhYLTRoZHZjNWhJX3prSE5BUWtWOA?oc=5",
@@ -412,28 +458,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 7.0
-  },
-  {
-    "id": "67fd8db73c9c",
-    "title": "India’s First Zika Vaccine Moves Closer to Phase I Human Clinical Trials",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUjhVUFlWNmx6Y2QzTG4xZTZpdHJsX2x0RmJGZ05Jc2prSFBXMTI2UEhDQnJoZlF1SndSb0RjMWk0WGx2LVR3bGpORExpVnJnX2JPRHBkcnZYWS10d1BWM3VnN1VUWHktVm9wSUFXblFFQkZqeHpxNmVvNnpYcXVPNnFsT1hjS1J1eFVlcmN3bVM1SXlrX3pET9IBngFBVV95cUxNVUhNTC1OLUVycHlWdU1ueTMyazNfckdHenRJdnZzNEZBbUU5Ulh2SjhMbXdwWnREYXFlZmk0NTBaS0pyM0F2SHVGMWVTRTlocTYtdVd6ZG1BYzB0LVlOZGdQT0xXRWFwSk91MGVaLTlQYV9UUklZZHlVM2dCNmE2S2I0MnFkOUVSNEEwUlNnZ3BEZjRtNGNoVVRRRmZaZw?oc=5",
-    "domain": "thebetterindia.com",
-    "outlet": "The Better India",
-    "tier": "local",
-    "published_at": "2026-12-17T07:16:39+00:00",
-    "pathogens": [
-      "Zika"
-    ],
-    "location": "India",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.0
   },
   {
     "id": "5c20a33467b7",
@@ -660,6 +684,28 @@
     "base_score": 4.0
   },
   {
+    "id": "3de646bdcd8c",
+    "title": "Reports of a major syphilis outbreak in Japan draw attention; Singapore’s incidence rate falls for third straight year",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOS0tNmJfSkM1WUxsV0YxV3dSS0JvTXV1VVFTay1kZ3hDWGk3YU42Y2V3OG5TaXVqaUt0bTBSRThqbzRYMXZ0eXR2OW94S0tPcF9lYzgwXzdtTWVheEYyNElKRnZuVnk4TnFRNEpQbnUxajJiNElUMkZHZ1F5VjNNX0dyODB3aXVtY2ZXXzZRRnNuWmtKNk1ERmlOVVMteEVaUjMtWE5uczZ6NmhBUDAwTENjRTFWY09IYXE2dTA2TkFHWTBKVldPSXRONUpLTlRDLXJ2dlZ6MG5qU1E?oc=5",
+    "domain": "zaobao.com.sg",
+    "outlet": "联合早报",
+    "tier": "local",
+    "published_at": "2026-12-16T06:37:58+00:00",
+    "pathogens": [
+      "Syphilis"
+    ],
+    "location": "Japan",
+    "score": 4.5,
+    "is_novel": true,
+    "related": 2,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
     "id": "6027a6c27bda",
     "title": "Novavax stock rises 6.2% after FDA approves updated 2026-2027 vaccine",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzROWXVmMmx3bmlWQ25uM0xJeW0xbWV3S2I3SFROTXUtU0ExQkhLX2dCWXFQakpTcDZQTVpXNXdQUlMwWDdDMUFtb2RBc0VhTVVCT3lPQi1YX2dSMmZadm5aVFN0aXBmVEhQeVZ4WGYwRGhRc1gzTTJWd3FDUVV1eW1mdVBtRThiR3hNcXhqMFMzVmZjc0pub0N1WnA5YTVDYjVxOWZORjluVXdVbE81Um9ic2pVWGt3Mnc?oc=5",
@@ -703,6 +749,26 @@
     "base_score": 6.5
   },
   {
+    "id": "a38adcc17275",
+    "title": "Cincinnati Public Schools tripled kindergarten vaccine rates, data suggests",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWHNaOXlGUHE1c083dEZVTzJvZ2F2cHlqNmJWX3V3Yy0wcktURDBiOC13NUZMNnpqVUw3V01HanhWTE1RSk1nZkhGQ2VlR1JaOU1BRFNXV0Z6ZVI1OUQ2c0F6OWF4YlFET3lHOVNWLVNLLVgxWHN4VURYZzF2SEVENll5TUQ4Z21raU1ra1dvb0pKVFpRMlhWYjBwNUNnYUczZkdrRzNZMl9DQThTRHVaaTBEMjJoQ0tQVlN4MjlKSFRBNkc5SUM0T2xWcFJnOFpORnQwUkp3?oc=5",
+    "domain": "cincinnati.com",
+    "outlet": "Cincinnati Enquirer",
+    "tier": "local",
+    "published_at": "2026-12-17T11:20:00+00:00",
+    "pathogens": [],
+    "location": "Ohio",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 2.5
+  },
+  {
     "id": "985b2ffd70e1",
     "title": "New Zealand Sets 2030 Campylobacter Target as 2025 Salmonellosis Cases Surge",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRHZ0VG5GbElYenI2NlItZ0xvN25nM2hvRFA1SGFMNGFIU2oxZU9xcndib2ljSHlfVVB5RE04WE1GUC1fTjEtei01VGpEMnFhU0VFSA?oc=5",
@@ -740,28 +806,6 @@
     "score": 4.0,
     "is_novel": true,
     "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "3de646bdcd8c",
-    "title": "Reports of a major syphilis outbreak in Japan draw attention; Singapore’s incidence rate falls for third straight year",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOS0tNmJfSkM1WUxsV0YxV3dSS0JvTXV1VVFTay1kZ3hDWGk3YU42Y2V3OG5TaXVqaUt0bTBSRThqbzRYMXZ0eXR2OW94S0tPcF9lYzgwXzdtTWVheEYyNElKRnZuVnk4TnFRNEpQbnUxajJiNElUMkZHZ1F5VjNNX0dyODB3aXVtY2ZXXzZRRnNuWmtKNk1ERmlOVVMteEVaUjMtWE5uczZ6NmhBUDAwTENjRTFWY09IYXE2dTA2TkFHWTBKVldPSXRONUpLTlRDLXJ2dlZ6MG5qU1E?oc=5",
-    "domain": "zaobao.com.sg",
-    "outlet": "联合早报",
-    "tier": "local",
-    "published_at": "2026-12-16T06:37:58+00:00",
-    "pathogens": [
-      "Syphilis"
-    ],
-    "location": "Japan",
-    "score": 4.25,
-    "is_novel": true,
-    "related": 1,
     "score_reasons": [
       "novel"
     ],
@@ -1051,29 +1095,6 @@
     "base_score": 3.5
   },
   {
-    "id": "06c8434c8327",
-    "title": "Dengue cases surpass 120,000 in 2026, deaths rise to 87",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTW5MaVZsTHJXTGRwNnpCM1UxQUpFTUpWWFVuSFRScENvNmNlaldVUDVSenlhR1RaNl9vY21aOXNpN2xRYkVIOVpEQi1ucF9HWW1uVTRkWmdVclFiMFVfUXIwQTE3X0hyOXFMamNGb3FJX3NpbDU3Z0RsVDhXck1nX2FtV21iekdxckpQb2JDTV9BNjlfWDFtOS11MmFENWdTdEhHZWNHaVdBdw?oc=5",
-    "domain": "dailymirror.lk",
-    "outlet": "Daily Mirror - Sri Lanka",
-    "tier": "local",
-    "published_at": "2026-12-16T10:11:00+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "Sri Lanka",
-    "score": 5.25,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "mortality",
-      "milestone"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
     "id": "3376e795ccaa",
     "title": "Who is David Geier? The HHS analyst RFK Jr. picked to work on vaccine and autism data",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY3ZrcnJRTTJvTzJWalBPSGFFWXJCcTM1VUtOTDZsQTBiR1dTUWdxR3ZMWDZIWV9LaThuWmZvdFNCNVhqZUgyQkRsTVBTc3dEQlJGblZpRXV5UVhUYTZQejZkMThnQXNVZW9ZRlZNUVpZMWFHQmwyUGllRkR6SVN4bEh6N0dDMWZHZlJPbWpyZlJIa1liaHZWcnoxbw?oc=5",
@@ -1116,6 +1137,29 @@
     "base_score": 2.5
   },
   {
+    "id": "06c8434c8327",
+    "title": "Dengue cases surpass 120,000 in 2026, deaths rise to 87",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTW5MaVZsTHJXTGRwNnpCM1UxQUpFTUpWWFVuSFRScENvNmNlaldVUDVSenlhR1RaNl9vY21aOXNpN2xRYkVIOVpEQi1ucF9HWW1uVTRkWmdVclFiMFVfUXIwQTE3X0hyOXFMamNGb3FJX3NpbDU3Z0RsVDhXck1nX2FtV21iekdxckpQb2JDTV9BNjlfWDFtOS11MmFENWdTdEhHZWNHaVdBdw?oc=5",
+    "domain": "dailymirror.lk",
+    "outlet": "Daily Mirror - Sri Lanka",
+    "tier": "local",
+    "published_at": "2026-12-16T10:11:00+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "Sri Lanka",
+    "score": 5.25,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "mortality",
+      "milestone"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "aeea45b8c26c",
     "title": "Bird flu confirmed at Pennsylvania farm with 40,000 chickens; first case in 5 months",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnB5S2lUOEtRNE91Y3E0SDRTZUEwNnBtQ3dFbEhMSXF1cDlYckhicjM0VVdkaDBPLTNtNjFKcTVpM09OTUdZZVB0YW5UZWJJT3RBakNhVGNzWFdTWWx2X1hoajFKYUY4ZTRvWlBqa1o3cE8wTVItMHdMTGlPbElaaEdpYUlQbTdUTUswUmJLNmRYT0otTFVGa05OZGNkMHhWbjlLcGpTSTh0QjlhYjcxcUh3?oc=5",
@@ -1138,29 +1182,6 @@
     "ref": "",
     "topic": "",
     "base_score": 8.5
-  },
-  {
-    "id": "62aead80e446",
-    "title": "Perijove COVID variant detected in US: What symptoms should you watch for as new strain now accounts for 2",
-    "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQQjF1dmQ3azBJVmlMaVFPVXNweG5zSFlIS19DTThhbjViYzhyV2t6YXB4MGJzaTdLbVNPbFpYVU5OeEFuWERYNlFXNmJTcHQtaFdMY0pGX0tFSGpfY3pBdEJvSXZWNF9QaDJ0b2RNVmhUMzRzMXlZRVJZTTJZUEZZMDJHcmo4d19XSnpwZmZiVEhKaG5BM01kQnJKNWN0SFVIMlJkZGlZaWZqR3M4OXNrVzZYNVBXanFhMVRQdzY0VzF0Q1RBX3ZxNHRZNVIwazRGeF9oYzNZNTM4d29tM0FVZ0l1OE5HSDVSdmpFRHVkY2R1NlpuQU0xMFhVa2YtNUxXaDMybW5uc0xxLXRuT0VCbEEweFA3YmV5d296LWFIUjdxa3Q4TE9ramxuSHdmekRMbmVFNUtMMktySEdpOTZ0eHROMUFYSi0yUHk1MkdKeW11TnVRZldyTNIB3gJBVV95cUxOTFJySGc0elZNckYybnhiNVZUNWd0S24zMHRvRDdkUnIxY3Vtdk5rUWRDNUp4U3UzMTZ3WVRaX2hhTlI5NGJJWWhnYXNyQTlyZ05YYTJ6dENBYnlsZHFkVlJDTFllaFd3TElhYVk2QTQ0cnVlX3JZakd6WHFBaXp4czVHVTBlZ3JjM1pWekpGTFpRU2xST0lrM2JyRnF0YXZERGtLT0JDOFZaTDZvX29nM201NGtQOFpoS2FTRXRxRXYtMXAxa1J4VzUtT28yV1VSaEs4Z1ZKMXk4TGtHblVWeGtqN083anQ5dVQxd19FenZ0c0RRdVVWVmVXLWJnb215R0FaRkpHb0VzX3BMY0ZRVmxlQmUyZkpBV2ZCTzg3Y2pPdFdTWmZLZnM3MXVDaDYwOEJpNlRrMnhQeElRVk0yUWdlNHVZTG9yZ2NOSU56N0ZGTWthY0hzRWVJQmFhdw?oc=5",
-    "domain": "economictimes.com",
-    "outlet": "The Economic Times",
-    "tier": "local",
-    "published_at": "2026-12-16T14:19:35+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 4.75,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "new_variant",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
   },
   {
     "id": "db0c42e9f733",
@@ -1205,6 +1226,29 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
+  },
+  {
+    "id": "62aead80e446",
+    "title": "Perijove COVID variant detected in US: What symptoms should you watch for as new strain now accounts for 2",
+    "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQQjF1dmQ3azBJVmlMaVFPVXNweG5zSFlIS19DTThhbjViYzhyV2t6YXB4MGJzaTdLbVNPbFpYVU5OeEFuWERYNlFXNmJTcHQtaFdMY0pGX0tFSGpfY3pBdEJvSXZWNF9QaDJ0b2RNVmhUMzRzMXlZRVJZTTJZUEZZMDJHcmo4d19XSnpwZmZiVEhKaG5BM01kQnJKNWN0SFVIMlJkZGlZaWZqR3M4OXNrVzZYNVBXanFhMVRQdzY0VzF0Q1RBX3ZxNHRZNVIwazRGeF9oYzNZNTM4d29tM0FVZ0l1OE5HSDVSdmpFRHVkY2R1NlpuQU0xMFhVa2YtNUxXaDMybW5uc0xxLXRuT0VCbEEweFA3YmV5d296LWFIUjdxa3Q4TE9ramxuSHdmekRMbmVFNUtMMktySEdpOTZ0eHROMUFYSi0yUHk1MkdKeW11TnVRZldyTNIB3gJBVV95cUxOTFJySGc0elZNckYybnhiNVZUNWd0S24zMHRvRDdkUnIxY3Vtdk5rUWRDNUp4U3UzMTZ3WVRaX2hhTlI5NGJJWWhnYXNyQTlyZ05YYTJ6dENBYnlsZHFkVlJDTFllaFd3TElhYVk2QTQ0cnVlX3JZakd6WHFBaXp4czVHVTBlZ3JjM1pWekpGTFpRU2xST0lrM2JyRnF0YXZERGtLT0JDOFZaTDZvX29nM201NGtQOFpoS2FTRXRxRXYtMXAxa1J4VzUtT28yV1VSaEs4Z1ZKMXk4TGtHblVWeGtqN083anQ5dVQxd19FenZ0c0RRdVVWVmVXLWJnb215R0FaRkpHb0VzX3BMY0ZRVmxlQmUyZkpBV2ZCTzg3Y2pPdFdTWmZLZnM3MXVDaDYwOEJpNlRrMnhQeElRVk0yUWdlNHVZTG9yZ2NOSU56N0ZGTWthY0hzRWVJQmFhdw?oc=5",
+    "domain": "economictimes.com",
+    "outlet": "The Economic Times",
+    "tier": "local",
+    "published_at": "2026-12-16T14:19:35+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 4.75,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "new_variant",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
   },
   {
     "id": "1237fc75c48e",
@@ -1294,49 +1338,5 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
-  },
-  {
-    "id": "00df2f92012c",
-    "title": "Family of girl killed in Kent meningitis outbreak call for vaccine change | ITV News",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFBUM1ZOQ05XeUlwZUo2Q3Z0UjZHcFo0Rng2SVpJaXpNNWNWQkNXY1U1RmctNGQtQURCQVI5eW5RVFR5ZTA1VmNpNWc1SS0wZ3lkR2MzREVUYnBkeTJ6eUNlUTh0Wjd0cVFIcmduVjU0Y3RQNlYtaHhDRGVTb0ttZS1raWd5YndsSGNUQ2hGSnJNSjlzdGIxSmxiNzRkRENkRGpZTWlwOENMQXV3WlE?oc=5",
-    "domain": "itv.com",
-    "outlet": "ITVX",
-    "tier": "local",
-    "published_at": "2026-12-14T06:35:57+00:00",
-    "pathogens": [
-      "Meningitis"
-    ],
-    "location": "United Kingdom",
-    "score": 5.25,
-    "is_novel": false,
-    "related": 7,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
-    "id": "6f3ff80ffcb4",
-    "title": "How Respiratory Vaccine Research in 2026 Could Shape Future Flu Seasons",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbWI3ZFhmeUt3c0tRV0dSUkVURFBvSGJBUlVrZmFxYVFBUTdMM1lONnBfNXVkRzFqczNLa0tZY09ZTWRZUmRlbTB3ODV1a2FCU0dyMzNVM2ZBMm1Nd1BQalJickc1b2tWYU9FR2o0MFNyeWZpUnBnXzdCRkhNVlBFcE5tN2ctX2NXU3Z4MHZFaGFEbXY5cnZQWWhKQTUwazNJV0RWQUdiU2oxcjNxbnNyU3BDQ21xWlpyRHBN?oc=5",
-    "domain": "news-medical.net",
-    "outlet": "News-Medical",
-    "tier": "trade",
-    "published_at": "2026-12-15T14:31:00+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
   }
 ]
