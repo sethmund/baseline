@@ -25,6 +25,29 @@
     "base_score": 10.0
   },
   {
+    "id": "73851d2be19e",
+    "title": "Indiana reports 2 measles-related deaths as US death toll rises to 22",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFc1Y2tta1RtY255Q1hZODJsc3ktZ1dYOFYxZmszQ21LV3VLVkpQb1FUTEJMamlCYldWTWg0OXl6M1RnSkRMa0pjOFNaMXVUWTRlYzc0aHBOR3VNYXhjUmtLYzc5VWFnY2x0RHMzOHl6SVlNU3c0OE1vQ0FoSHd2MUhVT0NjN0dCRjVPeDczOC1za0Q3c016dEtR?oc=5",
+    "domain": "usatoday.com",
+    "outlet": "USA Today",
+    "tier": "national",
+    "published_at": "2026-12-18T02:18:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Indiana",
+    "score": 9.0,
+    "is_novel": false,
+    "related": 12,
+    "score_reasons": [
+      "mortality",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
+  },
+  {
     "id": "d9bd716308af",
     "title": "Gaining access to the heart of Wisconsin’s measles outbreak",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN3Z1eUZSM0EwUHpFR2NhaVJXTzhldGdsQjVVQ0lCVTBIZjJHcl9oOWxTcFNfTGhXQXFIVGNPdHBfcTNfVVVrbHB3azB6cl9oRzhJWVlQTjQtRTloWFhuRk5XRFFBSzl0LWNEcTdHcFdrX3NoY1MwM20yQW5YQkN5M3E1eFRDNnk2NFMweHdyMV83UFhjdW1kdUNwdGg?oc=5",
@@ -46,29 +69,6 @@
     "ref": "",
     "topic": "",
     "base_score": 6.5
-  },
-  {
-    "id": "73851d2be19e",
-    "title": "Indiana reports 2 measles-related deaths as US death toll rises to 22",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFc1Y2tta1RtY255Q1hZODJsc3ktZ1dYOFYxZmszQ21LV3VLVkpQb1FUTEJMamlCYldWTWg0OXl6M1RnSkRMa0pjOFNaMXVUWTRlYzc0aHBOR3VNYXhjUmtLYzc5VWFnY2x0RHMzOHl6SVlNU3c0OE1vQ0FoSHd2MUhVT0NjN0dCRjVPeDczOC1za0Q3c016dEtR?oc=5",
-    "domain": "usatoday.com",
-    "outlet": "USA Today",
-    "tier": "national",
-    "published_at": "2026-12-18T02:18:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Indiana",
-    "score": 8.75,
-    "is_novel": false,
-    "related": 11,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.0
   },
   {
     "id": "5c9c12da4b47",
@@ -606,29 +606,6 @@
     "base_score": 5.5
   },
   {
-    "id": "c4a8092192ff",
-    "title": "CDC backs vaccines in measles fight",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORkhPUUlFWlVzZl9pZVQ4c0xocGZuZi14djZHTlRSdEZLd1d1c1d4SzJXOGVBano0RkJmbGVWSDRYRmNMa2toMWVqVElfSndaNnRTSGxLZTd2aUpNcHRpYzlmVmR4ZkdmRjMzZW1SeHdCVjdRQ0hOMGtmbUppU2RpNkpQVWRnS0NzZXVlMHhTREZaU3d6U2phSnVUbXRjWnVLZ05icg?oc=5",
-    "domain": "statnews.com",
-    "outlet": "STAT",
-    "tier": "trade",
-    "published_at": "2026-12-17T15:17:25+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.5
-  },
-  {
     "id": "ec3eb0a89d2d",
     "title": "Bexar County confirms first screwworm cases as outbreak grows",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGJVWlhJcjliaFlrakswak53QnNCNzV4Sk56TWg1YWw0c0hucXRNUjBPcDZDQ3BUcHFGaWNfNl9iMkJWUmFrZExWZWJKMmI3dlNkd3ZZN0tqNUtJSU1vaVhZbmVBMVR1UFdfcUh5NXZyMTBBRDZaTTM5Nlk5VmhxSFFOUmZPOVN0eUdZSXJhLXZ1X1d0VVlv?oc=5",
@@ -674,26 +651,27 @@
     "base_score": 4.0
   },
   {
-    "id": "1a3264869f5a",
-    "title": "Anger over fine for prison firm over inmate’s Covid death: ‘Where is the accountability?’",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ2RKYkFBM0pYdk1yMUNibTdDWWVzQ24wZnJlOXdZNE82Y1NyRXFGQUZ2Z1VnNktzemh1dHZsd1NkX0RsQUQ5Y2laQ2wtVkQ3dmlRR0s5ZkRTWlVMMnY3eVNpOHp4czRLckpPUGc4MUtremlZMVUtNTJQZ002ZnQ1NjFDMVlHM1dzaVNBSjYzOExsc3VpeUVVRQ?oc=5",
-    "domain": "independent.co.uk",
-    "outlet": "The Independent",
-    "tier": "national",
-    "published_at": "2026-12-17T15:10:00+00:00",
+    "id": "c4a8092192ff",
+    "title": "CDC backs vaccines in measles fight",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORkhPUUlFWlVzZl9pZVQ4c0xocGZuZi14djZHTlRSdEZLd1d1c1d4SzJXOGVBano0RkJmbGVWSDRYRmNMa2toMWVqVElfSndaNnRTSGxLZTd2aUpNcHRpYzlmVmR4ZkdmRjMzZW1SeHdCVjdRQ0hOMGtmbUppU2RpNkpQVWRnS0NzZXVlMHhTREZaU3d6U2phSnVUbXRjWnVLZ05icg?oc=5",
+    "domain": "statnews.com",
+    "outlet": "STAT",
+    "tier": "trade",
+    "published_at": "2026-12-17T15:17:25+00:00",
     "pathogens": [
-      "COVID-19"
+      "Measles"
     ],
     "location": "",
-    "score": 4.5,
+    "score": 6.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "mortality"
+      "policy",
+      "policy_topic"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 4.5
+    "topic": "policy",
+    "base_score": 6.5
   },
   {
     "id": "9df89d44bafd",
@@ -716,6 +694,28 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
+  },
+  {
+    "id": "1a3264869f5a",
+    "title": "Anger over fine for prison firm over inmate’s Covid death: ‘Where is the accountability?’",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ2RKYkFBM0pYdk1yMUNibTdDWWVzQ24wZnJlOXdZNE82Y1NyRXFGQUZ2Z1VnNktzemh1dHZsd1NkX0RsQUQ5Y2laQ2wtVkQ3dmlRR0s5ZkRTWlVMMnY3eVNpOHp4czRLckpPUGc4MUtremlZMVUtNTJQZ002ZnQ1NjFDMVlHM1dzaVNBSjYzOExsc3VpeUVVRQ?oc=5",
+    "domain": "independent.co.uk",
+    "outlet": "The Independent",
+    "tier": "national",
+    "published_at": "2026-12-17T15:10:00+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
   },
   {
     "id": "67fd8db73c9c",
@@ -804,6 +804,26 @@
     "base_score": 5.0
   },
   {
+    "id": "90b40680cf2a",
+    "title": "RWJBarnabas Health Vaccine Clinics Expand Across New Jersey this Holiday Season | Newswise",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb3pVc3R2UHM0cFZ5a18xeDZUVHg2R255cWlwUVY3c2dLU1JYRUwzSS1vRzgwc1VEbFRmaXhCOHlMTlpwbU5zZG03RFNoQVhwOG9ZS1pkSWZ1MVJlWmFQMDhXaFFpMHRpaE5SdWt1U0tRLUU2MlVER0JOT3ZyenBCWnlXRjFTMjhxcXlWVWkwTG4xR1ZSdVl3M0I3SnJJeDFMTzNkWkItOVY3SjFtZEdTd2VTeWVDSlRaVnhZbFoxTGMzalFzRERJVElYYlbSAcwBQVVfeXFMTW96VXN0dlBzNHBWeWtfMXg2VFR4NkdueXFpcFFWN3NnS1NSWEVMM0ktb0c4MHNVRGxUZml4Qjh5TE5acG1Oc2RtN0RTaEFYcDhvWUtaZElmdTFSZVphUDA4V2hRaTB0aWhOUnVrdVNLUS1FNjJVREdCTk92cnpwQlp5V0YxUzI4cXF5VlVpMExuMUdWUnVZdzNCN0pySXgxTE8zZFpCLTlWN0oxbWRHU3dlU3llQ0pUWlZ4WWxaMUxjM2pRc0RESVRJWGJW?oc=5",
+    "domain": "newswise.com",
+    "outlet": "Newswise",
+    "tier": "local",
+    "published_at": "2026-12-18T00:40:00+00:00",
+    "pathogens": [],
+    "location": "New Jersey",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 2.5
+  },
+  {
     "id": "3de646bdcd8c",
     "title": "Reports of a major syphilis outbreak in Japan draw attention; Singapore’s incidence rate falls for third straight year",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOS0tNmJfSkM1WUxsV0YxV3dSS0JvTXV1VVFTay1kZ3hDWGk3YU42Y2V3OG5TaXVqaUt0bTBSRThqbzRYMXZ0eXR2OW94S0tPcF9lYzgwXzdtTWVheEYyNElKRnZuVnk4TnFRNEpQbnUxajJiNElUMkZHZ1F5VjNNX0dyODB3aXVtY2ZXXzZRRnNuWmtKNk1ERmlOVVMteEVaUjMtWE5uczZ6NmhBUDAwTENjRTFWY09IYXE2dTA2TkFHWTBKVldPSXRONUpLTlRDLXJ2dlZ6MG5qU1E?oc=5",
@@ -824,6 +844,26 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
+  },
+  {
+    "id": "f08c522c9b8b",
+    "title": "Disease Outbreaks: CODE identifies funding delays, staff shortages in 6 states",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORFNGU1pia3ozSklQcVdoNlM1SHZRUlhCckpVVWt6UzFnbS1MejRlQzczMi03RnBSaWJyOXZlckVOZjVRcEJzMGpZM2JqelBDak9jekFocTZzQXk4aFpiQWU1bDhSZHBVS2Roc2Jhb3V6Q0NYanY4cllTYjlWazl6dEFCYkgtQ053eVk3YWNlQmQ2Y3ZRTzA5dlV2elhrUGQ2ZjladDlaRmRqdUZfMW5SNjVjNlhaLW9tVDhJN0FzZ0swNnl3cFE?oc=5",
+    "domain": "legit.ng",
+    "outlet": "Legit.ng",
+    "tier": "local",
+    "published_at": "2026-12-17T13:20:36+00:00",
+    "pathogens": [],
+    "location": "Nigeria",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
   },
   {
     "id": "2f63d0b17219",
@@ -868,26 +908,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.0
-  },
-  {
-    "id": "f08c522c9b8b",
-    "title": "Disease Outbreaks: CODE identifies funding delays, staff shortages in 6 states",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORFNGU1pia3ozSklQcVdoNlM1SHZRUlhCckpVVWt6UzFnbS1MejRlQzczMi03RnBSaWJyOXZlckVOZjVRcEJzMGpZM2JqelBDak9jekFocTZzQXk4aFpiQWU1bDhSZHBVS2Roc2Jhb3V6Q0NYanY4cllTYjlWazl6dEFCYkgtQ053eVk3YWNlQmQ2Y3ZRTzA5dlV2elhrUGQ2ZjladDlaRmRqdUZfMW5SNjVjNlhaLW9tVDhJN0FzZ0swNnl3cFE?oc=5",
-    "domain": "legit.ng",
-    "outlet": "Legit.ng",
-    "tier": "local",
-    "published_at": "2026-12-17T13:20:36+00:00",
-    "pathogens": [],
-    "location": "Nigeria",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
   },
   {
     "id": "596a065a617b",
@@ -975,30 +995,6 @@
     "base_score": 2.5
   },
   {
-    "id": "1c29129336c1",
-    "title": "What the CDC’s shift on measles deaths reveals about the U.S. outbreak",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2hYR2xDc2hGOVRaYm9tdzJLZEYtdjZLU25yTzh1MC14XzRnaFJHNnRZZU9TT0NZZ1B6d2hUR1hhc0hyRzZvSlR1NUZDNndIMk9hbWRoWVVpdFJqSFFzQndwNGhnNWJHYW1uM3haQ3pWZ0ZuX2NoMjV5TXhMaGtiLXY5VUt0UEt0bzl4MEdJRk1ERDBOY1QwVURFVGk3dEVJU1BMSEdVaXAtdw?oc=5",
-    "domain": "washingtonpost.com",
-    "outlet": "The Washington Post",
-    "tier": "national",
-    "published_at": "2026-12-17T03:43:40+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 8.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 8.0
-  },
-  {
     "id": "9fb25347e5ad",
     "title": "No new Nipah cases or deaths reported in Telangana on Tuesday",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pUDdCaVlad29Yc3hZVGNsVjd3M2szVVhGZXRNZWwybURwSkpmT3lfZHJmbnZfdUNpOG9seTdsNF9aYnZqVXBJYkFvd1d0SEc4UFplTkFvMjB2Z0ZNU0RIV2tPZmtJVklkTTB5NWFLd0Z1Z01Wbnc?oc=5",
@@ -1064,6 +1060,30 @@
     "base_score": 3.0
   },
   {
+    "id": "1c29129336c1",
+    "title": "What the CDC’s shift on measles deaths reveals about the U.S. outbreak",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2hYR2xDc2hGOVRaYm9tdzJLZEYtdjZLU25yTzh1MC14XzRnaFJHNnRZZU9TT0NZZ1B6d2hUR1hhc0hyRzZvSlR1NUZDNndIMk9hbWRoWVVpdFJqSFFzQndwNGhnNWJHYW1uM3haQ3pWZ0ZuX2NoMjV5TXhMaGtiLXY5VUt0UEt0bzl4MEdJRk1ERDBOY1QwVURFVGk3dEVJU1BMSEdVaXAtdw?oc=5",
+    "domain": "washingtonpost.com",
+    "outlet": "The Washington Post",
+    "tier": "national",
+    "published_at": "2026-12-17T03:43:40+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 8.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.0
+  },
+  {
     "id": "6af0a74b981d",
     "title": "Confounded by Privacy Protections, RFK Jr. Is Setting Up New Vaccine Monitoring System",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGJIdVM4X1VpYkRlcGtNa0xUeHo3cUE1VDdHRHk3NUZlcHhSSVMyaDhVSVhBUDdqWk5DeUpxRjU4V25hQVZfeGpXN3dkVHlWbzBrelRzZF8zdnVldnR1V2FNZUtvMlo2SFRJTTBuaDg1dUFzTm1hVmpOOWRpaWpXSFlPZzh5cUZ4cnE5TWtJbUNTRk84NGp1RG9lNlhuQWxfNTZQMEln?oc=5",
@@ -1082,28 +1102,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "cac00da1ede8",
-    "title": "Brazilian director’s death at 30 puts mpox outbreak in spotlight",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZkt6cmkyODY0WDF0M3RoT09pOTVpNjY5Q0ZBM1Q0MTRWUTJSay1GcXhZdkRHSU1wU0lBY3Z3TFlJWnRqV1dySUJNcFRhMEVjUFo4ZnU1SHl0d2NkRkQ1SlFZUFlKZWsxLTlfdF9zRnE1Z1hJbklQQm5hdjdBX2RvYnVLdS1JdTY3OE5iQzdsNlgtMjFBSDJGeFNuUzdnOXExUEtVX2pFdFc1MVZZTEE0STV3dndJZm1qYVJPelJ3c09FcmNZcGx0ag?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-12-17T14:39:24+00:00",
-    "pathogens": [
-      "Mpox"
-    ],
-    "location": "",
-    "score": 5.25,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   },
   {
     "id": "a38adcc17275",
@@ -1171,6 +1169,28 @@
     "base_score": 4.0
   },
   {
+    "id": "cac00da1ede8",
+    "title": "Brazilian director’s death at 30 puts mpox outbreak in spotlight",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZkt6cmkyODY0WDF0M3RoT09pOTVpNjY5Q0ZBM1Q0MTRWUTJSay1GcXhZdkRHSU1wU0lBY3Z3TFlJWnRqV1dySUJNcFRhMEVjUFo4ZnU1SHl0d2NkRkQ1SlFZUFlKZWsxLTlfdF9zRnE1Z1hJbklQQm5hdjdBX2RvYnVLdS1JdTY3OE5iQzdsNlgtMjFBSDJGeFNuUzdnOXExUEtVX2pFdFc1MVZZTEE0STV3dndJZm1qYVJPelJ3c09FcmNZcGx0ag?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-17T14:39:24+00:00",
+    "pathogens": [
+      "Mpox"
+    ],
+    "location": "",
+    "score": 5.25,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "3721fad740c9",
     "title": "11/17 KVCR Midday News: Late Civil Rights Leader Dolores Huerta Honored at State Capitol, Increase of Bats with Rabies Cases Rise Across California & More",
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUUhjQVlEZTNWeGxfaXBESnYzUEVZWTMxMlZjUzRqLXd4YW01Z0NfU19hM05fQ2NtM0tPTmZMcFVsNHNTbWNOSGZTdExmaUdUSEdrUFkwRHV2SVFiLTNrc3dMWUNTVENCUkpnREpST2lvOFUwZE9DUFNhd1ZEai1qSW9DVXQ2VExCOTNkZXBOZTBsUjcyZWhLZ2tZUW44UFh0YmRfMG5tMlNPZHQxOUNROHpaY1JtWXJwdjRvbG4tQ2hLYnRoQXRiRGhEdTZkY0hlX25mbk1HT0hBSEVr?oc=5",
@@ -1192,26 +1212,6 @@
     "ref": "",
     "topic": "",
     "base_score": 6.5
-  },
-  {
-    "id": "5c20a33467b7",
-    "title": "CDC reports oyster outbreak is over",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUTVLaEFTLXh5M0huVG84Rm1nX1pzc21kaGdwdHV3YkJ2MFdrYVFiQnVkTEtrdW9lQzhvR1FKNDdfNTZfXzhkeXVKWjdfOG05QVMwcE5UMmNWN1pNTnZ1WTkwYndITDFLVDJkQlB4MHZWck80bTg3R1hrQW1NYXlqWg?oc=5",
-    "domain": "foodsafetynews.com",
-    "outlet": "Food Safety News",
-    "tier": "trade",
-    "published_at": "2026-12-17T05:03:04+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   },
   {
     "id": "2c95976742ba",
@@ -1254,6 +1254,26 @@
     "base_score": 2.0
   },
   {
+    "id": "5c20a33467b7",
+    "title": "CDC reports oyster outbreak is over",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUTVLaEFTLXh5M0huVG84Rm1nX1pzc21kaGdwdHV3YkJ2MFdrYVFiQnVkTEtrdW9lQzhvR1FKNDdfNTZfXzhkeXVKWjdfOG05QVMwcE5UMmNWN1pNTnZ1WTkwYndITDFLVDJkQlB4MHZWck80bTg3R1hrQW1NYXlqWg?oc=5",
+    "domain": "foodsafetynews.com",
+    "outlet": "Food Safety News",
+    "tier": "trade",
+    "published_at": "2026-12-17T05:03:04+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 5.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "ac5b320409cc",
     "title": "CDC points to past failures on vaccines. Data shows it's not improving",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1famg2ZDQybFhjaFBLNm50dEt4R096Q3hFNXRwNTUwdXRiY1piSFZpbml2SmVvM2pxTzVmMy1RTDZUVnd0aGh3cGxnMVhQSXNkQUFR?oc=5",
@@ -1272,29 +1292,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.0
-  },
-  {
-    "id": "bbc2e0327b97",
-    "title": "Fighting has reached large refugee camp in DR Congo, hindering Ebola response, as deaths top 6,600",
-    "url": "https://www.cidrap.umn.edu/viral-hemorrhagic-fever/fighting-has-reached-large-refugee-camp-dr-congo-hindering-ebola-response",
-    "domain": "cidrap.umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-14T21:42:00+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 10.5,
-    "is_novel": false,
-    "related": 41,
-    "score_reasons": [
-      "mortality",
-      "death_update"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
   },
   {
     "id": "05e882cb6760",
