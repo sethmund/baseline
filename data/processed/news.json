@@ -13,7 +13,7 @@
     "location": "China",
     "score": 11.0,
     "is_novel": true,
-    "related": 27,
+    "related": 28,
     "score_reasons": [
       "mortality",
       "novel"
@@ -60,7 +60,7 @@
     "location": "Mozambique",
     "score": 8.5,
     "is_novel": true,
-    "related": 12,
+    "related": 13,
     "score_reasons": [
       "novel"
     ],
@@ -368,6 +368,29 @@
     "base_score": 6.0
   },
   {
+    "id": "f05df01322de",
+    "title": "Is the mystery illness RSV? What parents should know about symptoms, prevention, and treatment",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOG1SQzVvZ1hfMVRWc0hueHo1dWwxUFN6UlV3VEV6OGFuU0p4NGVfTFE0Q1VLaGRfa0lLaGNaZ3ZpdHc0TXhNTDYzclZNeW5QQjRwQlpJSHdpemxHekRZRkowdl9uRm00dVhvRDQ5YTZzM3c1d3dUVG9DYWhWaGVQdjlZV0xsY2l0MldRV2JfWWFYdWhqc0ZFQ3dmdmZ4TWRiNUdZb0RINWh0NEkzdUNWS1JQTllIdUVZZlhEakFn?oc=5",
+    "domain": "llu.edu",
+    "outlet": "Loma Linda University",
+    "tier": "local",
+    "published_at": "2026-12-18T16:17:37+00:00",
+    "pathogens": [
+      "Unknown illness",
+      "RSV"
+    ],
+    "location": "",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.0
+  },
+  {
     "id": "c7cf61cc43bd",
     "title": "CDC Closed the Little Wicomico Oyster Salmonella Outbreak at 39 Sick in 17 States and Said, for the First Time, That the Strain Is One It Has Been Watching Since September. The River Is Still Closed, and Nobody Has Said Where the Salmonella Came From.",
     "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxObkF0LVEzUWdMcFhGcXE0dVo2WThkcDhOdFZXelpKTldpa3VtWjlmUk9KN2xxNWpFcDJaVEFSSDFEMmRjYUxjOGc4bDR1NUFmeHZZZUxLYWN1Q0xkQ3VSOUlVQTBUYXpXZW1Scng4S1FZbnFaYS1oQ1F2d3BDMHN5OUk3YkIwNjJCb3FWR3JaMkZtRkp4X3p2eHVrUy1lcEd2UlhLNE1lR3M2ZkMxTkV6SFAyMGE0TU0ybFRmVTVnMWtWb2FKRkJ3RlBud3B5Q2h4SkRLVUk2RlBGaG43cTk4N18zd0VvcDdCbWFnQWp0MDhrNnVrU1RmTEh6ZEpUT0NnZ0dISnlVTy15MlcwVkgzam9ZV1VlMVVWNzFyVnB3VkJlUW5vYW14Z25SY1dsY090Zk5HMkE0RzFYUmhpSzdzS0tVcFk1U2ljbFpDNE1tVDBpQTlEcXo5X3N3bWxDTnFMODNDNnFucE0?oc=5",
@@ -610,6 +633,29 @@
     "base_score": 5.5
   },
   {
+    "id": "ec3eb0a89d2d",
+    "title": "Bexar County confirms first screwworm cases as outbreak grows",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGJVWlhJcjliaFlrakswak53QnNCNzV4Sk56TWg1YWw0c0hucXRNUjBPcDZDQ3BUcHFGaWNfNl9iMkJWUmFrZExWZWJKMmI3dlNkd3ZZN0tqNUtJSU1vaVhZbmVBMVR1UFdfcUh5NXZyMTBBRDZaTTM5Nlk5VmhxSFFOUmZPOVN0eUdZSXJhLXZ1X1d0VVlv?oc=5",
+    "domain": "expressnews.com",
+    "outlet": "San Antonio Express-News",
+    "tier": "local",
+    "published_at": "2026-12-16T21:26:25+00:00",
+    "pathogens": [
+      "Screwworm"
+    ],
+    "location": "Bexar County",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 8,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "f0ec5fa6c09c",
     "title": "Tignish Seniors Home looking for volunteers to serve meals amid COVID-19 outbreak",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeUgyeFNWM2RUQ2FQTTlYVEVaZTJvTF9SclFndjdTc2E3ZUhtdHUyY0w1aHV4SXM2OXdLYm8tQ09UNmVmZnN1dWw5eWZvZHZMNzE1YXFKNEJqenNOQmo0b0plM0tmd3diTkdEZVIxcGNTVHZyaFNnbXN3bUF5a2ktUHF4LU5tU3M?oc=5",
@@ -650,29 +696,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.0
-  },
-  {
-    "id": "ec3eb0a89d2d",
-    "title": "Bexar County confirms first screwworm cases as outbreak grows",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGJVWlhJcjliaFlrakswak53QnNCNzV4Sk56TWg1YWw0c0hucXRNUjBPcDZDQ3BUcHFGaWNfNl9iMkJWUmFrZExWZWJKMmI3dlNkd3ZZN0tqNUtJSU1vaVhZbmVBMVR1UFdfcUh5NXZyMTBBRDZaTTM5Nlk5VmhxSFFOUmZPOVN0eUdZSXJhLXZ1X1d0VVlv?oc=5",
-    "domain": "expressnews.com",
-    "outlet": "San Antonio Express-News",
-    "tier": "local",
-    "published_at": "2026-12-16T21:26:25+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "Bexar County",
-    "score": 7.25,
-    "is_novel": true,
-    "related": 7,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
   },
   {
     "id": "7e0e87dc3147",
@@ -1106,7 +1129,7 @@
     "location": "Texas",
     "score": 6.5,
     "is_novel": false,
-    "related": 28,
+    "related": 34,
     "score_reasons": [
       "us"
     ],
@@ -1302,27 +1325,5 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.0
-  },
-  {
-    "id": "79b641b9b8c8",
-    "title": "CDC ends its probe into Salmonella outbreak linked to raw oysters",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGNMMmE5dzliQmU1b0YycE56ek1BeTF1MWdIbkh5akZFc1h4aVdVVWFQWnF4YWtFWjFTZmVBOFFGMEEtQXFSZVJOTmtmR2NrT1J4and6MjVMMlh6NXlxN3pEbXE5M2MzeDkzRU5vcFBxNWZiRW5CS3N6LWk3eUFOX21CMjVWMHBmQkRWb29NZm9tbTZPaDUyZzlPNA?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-17T21:51:00+00:00",
-    "pathogens": [
-      "Salmonella"
-    ],
-    "location": "",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 4,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   }
 ]

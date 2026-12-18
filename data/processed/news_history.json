@@ -299,7 +299,7 @@
       ],
       "location": "Mozambique",
       "score": 8.5,
-      "related": 12,
+      "related": 13,
       "topic": ""
     },
     {
@@ -1520,7 +1520,7 @@
       ],
       "location": "China",
       "score": 11.0,
-      "related": 27,
+      "related": 28,
       "topic": ""
     },
     {
@@ -2366,6 +2366,23 @@
   ],
   "RSV": [
     {
+      "id": "f05df01322de",
+      "title": "Is the mystery illness RSV? What parents should know about symptoms, prevention, and treatment",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOG1SQzVvZ1hfMVRWc0hueHo1dWwxUFN6UlV3VEV6OGFuU0p4NGVfTFE0Q1VLaGRfa0lLaGNaZ3ZpdHc0TXhNTDYzclZNeW5QQjRwQlpJSHdpemxHekRZRkowdl9uRm00dVhvRDQ5YTZzM3c1d3dUVG9DYWhWaGVQdjlZV0xsY2l0MldRV2JfWWFYdWhqc0ZFQ3dmdmZ4TWRiNUdZb0RINWh0NEkzdUNWS1JQTllIdUVZZlhEakFn?oc=5",
+      "domain": "llu.edu",
+      "outlet": "Loma Linda University",
+      "tier": "local",
+      "published_at": "2026-12-18T16:17:37+00:00",
+      "pathogens": [
+        "Unknown illness",
+        "RSV"
+      ],
+      "location": "",
+      "score": 4.0,
+      "related": 0,
+      "topic": "policy"
+    },
+    {
       "id": "dcf78a33215f",
       "title": "Connecticut flu, COVID and RSV cases rise as holiday gatherings begin",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUjFRN1Y2V0U5MG1CWTN6M0FLLVlGa2pVTUQ0TVdTd2ZpSzJtSngza0RBRXFOeDVZZmZPQXRwY3UyOWt0SVg4SzlNb0VfVFNxbVZRc25WakZ0dEdYNnVSX3Z4Z0s5aVBNei1qVkNmb2xzUVJMNUo1ZjFaRTdPZ1lFdFFIUWFnaFFBcVlEbWJHVzJhM0Fn?oc=5",
@@ -2615,7 +2632,7 @@
       ],
       "location": "Texas",
       "score": 6.5,
-      "related": 28,
+      "related": 34,
       "topic": ""
     },
     {
@@ -2630,8 +2647,8 @@
         "Screwworm"
       ],
       "location": "Bexar County",
-      "score": 7.25,
-      "related": 7,
+      "score": 7.5,
+      "related": 8,
       "topic": ""
     },
     {
@@ -2769,6 +2786,25 @@
       "score": 6.5,
       "related": 0,
       "topic": ""
+    }
+  ],
+  "Unknown illness": [
+    {
+      "id": "f05df01322de",
+      "title": "Is the mystery illness RSV? What parents should know about symptoms, prevention, and treatment",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOG1SQzVvZ1hfMVRWc0hueHo1dWwxUFN6UlV3VEV6OGFuU0p4NGVfTFE0Q1VLaGRfa0lLaGNaZ3ZpdHc0TXhNTDYzclZNeW5QQjRwQlpJSHdpemxHekRZRkowdl9uRm00dVhvRDQ5YTZzM3c1d3dUVG9DYWhWaGVQdjlZV0xsY2l0MldRV2JfWWFYdWhqc0ZFQ3dmdmZ4TWRiNUdZb0RINWh0NEkzdUNWS1JQTllIdUVZZlhEakFn?oc=5",
+      "domain": "llu.edu",
+      "outlet": "Loma Linda University",
+      "tier": "local",
+      "published_at": "2026-12-18T16:17:37+00:00",
+      "pathogens": [
+        "Unknown illness",
+        "RSV"
+      ],
+      "location": "",
+      "score": 4.0,
+      "related": 0,
+      "topic": "policy"
     }
   ],
   "West Nile virus": [
