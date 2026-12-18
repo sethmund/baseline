@@ -1040,3 +1040,13 @@ def test_every_recognized_disease_is_searched_for():
     missing = [n for n, terms in by_name.items()
                if not any(t in searched or any(q in t.split() for q in queries) for t in terms)]
     assert missing == [], f"recognized but never searched for: {missing}"
+
+
+def test_single_case_local_story_is_kept(tmp_path):
+    """A local station's single-case report (TB at McGary Middle School) was dropped: "cases" counted, "case" didn't."""
+    U = dt.timezone.utc
+    raw = [{"title": "Vanderburgh County Health Dept. reports case of tuberculosis at McGary Middle School",
+            "link": "https://www.14news.com/tb", "domain": "14news.com", "outlet": "14 News",
+            "published": dt.datetime(2026, 11, 29, 12, tzinfo=U), "text": "", "feed": "t3_gnews_11", "tier_hint": 3}]
+    out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW)
+    assert [(i["pathogens"][0], i["location"]) for i in out] == [("Tuberculosis", "Vanderburgh County")]
