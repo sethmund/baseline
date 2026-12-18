@@ -233,15 +233,16 @@ ADVANCED = [
      "CDC National Immunization Survey."),
     ("flu", "Influenza", "Flu forecasts nationally and by state, Rt, wastewater levels, H5 detections and adult vaccination coverage.",
      "Sources: CDC FluSight; state flu forecast is my own model; CDC CFA epidemic trends; CDC NWSS wastewater viral "
-     "activity levels and A(H5) detections; USDA APHIS H5N1 detections in wild birds; CDC National Immunization Survey."),
+     "activity levels and A(H5) detections; CDC FluView pediatric deaths; USDA APHIS H5N1 detections in wild birds; "
+     "CDC National Immunization Survey."),
     ("rsv", "RSV", "RSV forecast, Rt by state and wastewater levels.",
      "Sources: CDC RSV Forecast Hub; CDC CFA epidemic trends; CDC NWSS wastewater viral activity levels."),
 ]
 ADV_SECTIONS = {"covid": ["forecasts", "rt", "wastewater", "vaccines"],
-                "flu": ["forecasts", "flu", "rt", "wastewater", "h5", "wildbirds", "vaccines"],
+                "flu": ["forecasts", "flu", "pediatric", "rt", "wastewater", "h5", "wildbirds", "vaccines"],
                 "rsv": ["forecasts", "rt", "wastewater", "vaccines"]}
 # the jump list under the tabs: one link per section this disease's page shows, in page order
-ADV_LABELS = {"forecasts": "Forecast", "flu": "By state", "rt": "Rt", "wastewater": "Wastewater", "h5": "H5 wastewater",
+ADV_LABELS = {"forecasts": "Forecast", "flu": "By state", "pediatric": "Pediatric deaths", "rt": "Rt", "wastewater": "Wastewater", "h5": "H5 wastewater",
               "wildbirds": "H5 wild birds", "vaccines": "Vaccination"}
 # each page's wastewater section names its own virus (the virus picker is hidden there)
 ADV_WW = {"covid": ("SARS-CoV-2 in wastewater", "Wastewater"), "flu": ("Influenza A in wastewater", "Flu A wastewater"),
@@ -263,6 +264,8 @@ def build_advanced(out: Path, values: dict, data_dir: Path) -> list[str]:
     template = (WEB / "advanced.html").read_text(encoding="utf-8")
     wb = load_json(data_dir / "wild_birds.json") if (data_dir / "wild_birds.json").exists() else {}
     wild_birds = disease_pages.wild_birds_html(wb)
+    fp = load_json(data_dir / "flu_peds.json") if (data_dir / "flu_peds.json").exists() else {}
+    flu_peds = disease_pages.flu_peds_html(fp)
     def tabs(cur):
         current = ' aria-current="page"'
         links = "".join(f'<a href="/advanced/{i}/"{current if i == cur else ""}>{html.escape(n)}</a>'
@@ -294,6 +297,7 @@ def build_advanced(out: Path, values: dict, data_dir: Path) -> list[str]:
     for i, name, desc, sources in ADVANCED:
         page = dict(values, ADV_ID=i, ADV_NAME=html.escape(name), ADV_DESC=html.escape(desc), ADV_URL=f"advanced/{i}/",
                     ADV_TABS=tabs(i), ADV_TOC=adv_toc(i), ADV_SOURCES=html.escape(sources), WILD_BIRDS=wild_birds if i == "flu" else "",
+                    FLU_PEDS=flu_peds if i == "flu" else "",
                     **({"OG_IMAGE": html.escape(f"{base}/{page_og[i]}")} if i in page_og else {}))
         text = RELATIVE.sub(lambda m: f'{m.group(1)}="/{m.group(2).removeprefix("./")}"', render(template, page))
         if i in ADV_WW:
@@ -304,7 +308,7 @@ def build_advanced(out: Path, values: dict, data_dir: Path) -> list[str]:
         urls.append(f"advanced/{i}/")
     # the stub: same page, no disease, so its script redirects (keeping ?query#hash) to the right one
     stub = dict(values, ADV_ID="", ADV_NAME="Advanced", ADV_DESC="Forecasts, Rt, wastewater and vaccination coverage.",
-                ADV_URL="advanced/covid/", ADV_TABS=tabs(""), ADV_TOC="", ADV_SOURCES="", WILD_BIRDS="")
+                ADV_URL="advanced/covid/", ADV_TABS=tabs(""), ADV_TOC="", ADV_SOURCES="", WILD_BIRDS="", FLU_PEDS="")
     (out / "advanced.html").write_text(render(template, stub), encoding="utf-8")
     for i, (target, sections) in ADV_RETIRED.items():
         for rel, hash_ in [("", "")] + [(f"{s}/", h) for s, h in sections.items()]:

@@ -1194,3 +1194,46 @@ def test_bluesky_tag_lines_and_hashtag_links():
     raw = text.encode()
     assert [raw[f["index"]["byteStart"]:f["index"]["byteEnd"]].decode() for f in facets] == ["#Chikungunya", "#Ecoli"]
     assert bluesky.hashtag("Hepatitis B") == "HepatitisB" and bluesky.hashtag("Unknown illness") == ""
+
+# --- pediatric flu deaths (FluView) -----------------------------------------------
+
+from pipeline import flu_peds   # noqa: E402
+
+
+def test_flu_peds_reads_fluview_wording():
+    p = lambda t: flu_peds.parse(t)
+    assert p("No influenza-associated pediatric deaths occurring during the 2026-2027 season have been reported to CDC.") \
+        == {"reported": 0, "total": 0}
+    assert p("The first influenza-associated pediatric death occurring during the 2026-27 influenza season was reported "
+             "to CDC this week.") == {"reported": 1, "total": 1}
+    assert p("Five pediatric deaths associated with seasonal influenza virus infection occurring during the 2026-2027 "
+             "influenza season were reported to CDC this week for a total of 15 deaths this season. Six "
+             "influenza-associated pediatric deaths were reported to CDC during Week 48.") == {"reported": 5, "total": 15}
+    assert p("Fifteen influenza-associated pediatric deaths occurring in the 2025-2026 season were reported to CDC this "
+             "week, bringing the season total to 32 reported influenza-related pediatric deaths.") == {"reported": 15, "total": 32}
+    assert flu_peds.to_int("twenty-three") == 23
+
+
+def test_flu_peds_update_fills_gaps_and_skips_unreadable(tmp_path):
+    pages = {
+        (2026, 40): "No influenza-associated pediatric deaths occurring during the 2026-2027 season have been reported.",
+        (2026, 41): "Two pediatric deaths associated with seasonal influenza virus infection occurring during the 2026-27 "
+                    "influenza season were reported to CDC this week.",
+        (2026, 42): "Nothing about children here.",
+        (2026, 43): "One pediatric death associated with seasonal influenza virus infection occurring during the 2026-2027 "
+                    "influenza season was reported to CDC this week for a total of 3 deaths this season.",
+    }
+
+    def fetch(url):
+        y, w = int(url.split("/")[-1][:4]), int(url.split("-week-")[1][:2])
+        if (y, w) not in pages:
+            raise OSError("404")
+        return pages[(y, w)].encode()
+
+    path = tmp_path / "fp.json"
+    assert flu_peds.update(fetch, path, today=dt.date(2026, 11, 7))   # week 44 now, so reports through week 43
+    rows = [(w["week"], w["reported"], w["total"]) for w in load_json(path)["weeks"]]
+    assert rows == [(40, 0, 0), (41, 2, 2), (43, 1, 3)]   # week 41's total filled; unreadable week 42 left out
+    from pipeline import disease_pages
+    html = disease_pages.flu_peds_html(load_json(path))
+    assert "<b>3</b> deaths this season (2026–27) as of week 43" in html and 'id="pediatric"' in html
