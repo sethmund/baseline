@@ -58,9 +58,9 @@
       "Cholera"
     ],
     "location": "Mozambique",
-    "score": 8.25,
+    "score": 8.5,
     "is_novel": true,
-    "related": 11,
+    "related": 12,
     "score_reasons": [
       "novel"
     ],
@@ -131,7 +131,7 @@
     "location": "Wisconsin",
     "score": 9.5,
     "is_novel": true,
-    "related": 76,
+    "related": 77,
     "score_reasons": [
       "us",
       "novel"
@@ -164,6 +164,29 @@
     "base_score": 6.5
   },
   {
+    "id": "f276955d1281",
+    "title": "Influenza evidence informs vaccine policy in Latin America and the Caribbean",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWVYyRGl0WFljU0o4V0x4cWZBWlZGQzc1WHd5ZnNpN0wtNGRlNmNGTjBDbXowcXBOM0ZxanJCU3RDd0tfQ1VpcUdJZXdtaERYZk03akFXQmwwS29VM0s4bXFBNEttWE5xMnZDeUo5bWtCV0M1cTRpR3ZKUURMVUNLcGs3WThJdHNESzRtSnphWWFwQkpjLVZaQ3RoZVlTSU9udWdFNU1TWTU2LUNyR0E?oc=5",
+    "domain": "paho.org",
+    "outlet": "Pan American Health Organization (PAHO)",
+    "tier": "agency",
+    "published_at": "2026-12-18T14:55:32+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "Latin America",
+    "score": 7.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 7.5
+  },
+  {
     "id": "92d0325a3791",
     "title": "Indiana reports 2 more measles deaths, including an infant",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd1RaYjJfejJxT2xwQUJXUTZvRVozeTJSN2pIWVlwT3AwbFN5d0xkWGpTZmlFMW1mYlR2S1Zub3MxYVM1aThJMnNhRFRzX05QMnplUDRFUEhIa0xhOWJGU2FPMVp3Z3VZWjFBNUxTUldpUTFTLTR6ZERUXzJlZWs1amNEZGFmS0JmZm81NV9iYkRseGhfdXFnbVRLQdIBoAFBVV95cUxORVF5YTZjTXVIaU9mWWVvcjVkTzh5REVKRmRCWlBfdmFRaEVSR0ktYjVPVVZ1azN6LTM4MGZ0U3RXUUxhR2g2T2VBcGkydF9SckE1ZDFKa0RfVGpsd1FHNktTVWJRZ0JmeGlodmV0QnVqM0Vxa1UwU2RxTmpZQ2VmVk9pYWY3THlwWkJvbGhHaHpLdUd1ZkVYVW9yY1RwemZY?oc=5",
@@ -177,7 +200,7 @@
     "location": "Indiana",
     "score": 9.0,
     "is_novel": false,
-    "related": 19,
+    "related": 20,
     "score_reasons": [
       "mortality",
       "us"
@@ -233,28 +256,47 @@
     "base_score": 6.5
   },
   {
-    "id": "926b76972f97",
-    "title": "North Carolina Child Dies of Flu in State's First Pediatric Death of Season as 71 Adults Lost and Cases Surge",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVdsX1lnbFFnYk81eFlPcFltejNxWUhlX3pmOV9LUDMyS0xxNm54QlR3RnVxMlphSGtOTnlhVlY4cUJYUHV5YzFNak92Rm5FczFpYWpXdV9Hd0p5WFJRSWN0RVRiVHJIRVF3eHpOVmRvaVhsQWNTSTBsQW9qNzQ0Ukx2RkZoT2RrLVFz?oc=5",
-    "domain": "ibtimes.com.au",
-    "outlet": "International Business Times Australia",
-    "tier": "local",
-    "published_at": "2026-12-17T17:31:13+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "North Carolina",
-    "score": 9.5,
+    "id": "1e203328f330",
+    "title": "CDC is bringing back 250 employees the Trump administration tried to cut, per internal email",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1EzYlU2bE1PMzhycDdnSUlna1Fpc016RUt1NHhfWW1TbU85Vzk1VURkdW5hV3JaT0tXWFl0dERnS1J2Tk1nN2lSQldISE5tbF8xRTBjV2RScC1wUERIOGY0TTRlc2xtOURuX2NBUDJRcjAzNXJhbmhXRlJEY0ZWRVpFV3gwaXFZZmQydGR1bUFUVFdKRHRybzEydU1lMzZ6M0taZjJhbW53V0E?oc=5",
+    "domain": "nbcnews.com",
+    "outlet": "NBC News",
+    "tier": "national",
+    "published_at": "2026-12-18T19:54:30+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 5.5,
     "is_novel": false,
-    "related": 53,
+    "related": 0,
     "score_reasons": [
-      "mortality",
-      "us",
-      "milestone"
+      "policy",
+      "policy_topic"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 6.5
+    "topic": "policy",
+    "base_score": 5.5
+  },
+  {
+    "id": "0505e99523ff",
+    "title": "GAO highlights data supporting hepatitis B vaccine birth dose",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYm1LRnI1RXJoU3JKaHpnWWFTOUQ5bjhPMUdvdUJLRE1xRmkzSjR0aFV5NnRWSGFMckJndHh2SGtGbk5NMmdQMWZfZ2haN25Pb1NGa0VPMnFhUW96NE01MldZODhxRUkxWnhaekJIZjMwb1pxbDlGWV81cWVhbkdqdWp1N0NwT2tkTURWVGloOHdNLTJoYzRCQ1FsZWJwQjh5Qk9SckJfV0hXc3c?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-18T20:03:00+00:00",
+    "pathogens": [
+      "Hepatitis B"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "5acdd4890e57",
@@ -279,24 +321,27 @@
     "base_score": 7.5
   },
   {
-    "id": "70e0d791a2fc",
-    "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVRkR2FUVEg5WGJWYzkwbEZjT0hPUTRsSG42eUg5QkFuYmxfQ3pERXVLb0NWUk1kdmZoSlJWV3N4RTNBenkyVV96M2luVy1qd25uWTlmVjZodmQwVkN0aWdFZEJMTk5ZX2VqV1BydEdsVkVibDVwSnZ3aUVOM2laUFQtQUJvSUFnQm1KUDhYSl9xaXVYZW1PWEZMdXRkZUVzWW1HbG9sOGhJUkJrN2tOelhDQWJYampWODZxTA?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-17T21:46:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 6.5,
+    "id": "926b76972f97",
+    "title": "North Carolina Child Dies of Flu in State's First Pediatric Death of Season as 71 Adults Lost and Cases Surge",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVdsX1lnbFFnYk81eFlPcFltejNxWUhlX3pmOV9LUDMyS0xxNm54QlR3RnVxMlphSGtOTnlhVlY4cUJYUHV5YzFNak92Rm5FczFpYWpXdV9Hd0p5WFJRSWN0RVRiVHJIRVF3eHpOVmRvaVhsQWNTSTBsQW9qNzQ0Ukx2RkZoT2RrLVFz?oc=5",
+    "domain": "ibtimes.com.au",
+    "outlet": "International Business Times Australia",
+    "tier": "local",
+    "published_at": "2026-12-17T17:31:13+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "North Carolina",
+    "score": 9.5,
     "is_novel": false,
-    "related": 0,
+    "related": 55,
     "score_reasons": [
-      "policy",
-      "policy_topic"
+      "mortality",
+      "us",
+      "milestone"
     ],
     "ref": "",
-    "topic": "policy",
+    "topic": "",
     "base_score": 6.5
   },
   {
@@ -437,6 +482,27 @@
     "base_score": 5.5
   },
   {
+    "id": "70e0d791a2fc",
+    "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVRkR2FUVEg5WGJWYzkwbEZjT0hPUTRsSG42eUg5QkFuYmxfQ3pERXVLb0NWUk1kdmZoSlJWV3N4RTNBenkyVV96M2luVy1qd25uWTlmVjZodmQwVkN0aWdFZEJMTk5ZX2VqV1BydEdsVkVibDVwSnZ3aUVOM2laUFQtQUJvSUFnQm1KUDhYSl9xaXVYZW1PWEZMdXRkZUVzWW1HbG9sOGhJUkJrN2tOelhDQWJYampWODZxTA?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-17T21:46:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.5
+  },
+  {
     "id": "b6ded00b51d3",
     "title": "Case Review Charts Brucellosis-Associated Guillain-Barré Syndrome in 24 Reports",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOUJvaThRSWhTaXJXemxHSUVCWFljZW9DY2pEbEVyYk0xdFhjQy1Fc0VoTGlCNExsQWpMYnhFbGMycDZDWldvbkIyd2tPWndkMFAwRzhFWG8xUUdpc09NX2NWaXE0SjFiZnAtUWRhUjlPcHlkVDk5MEJFenkxWnNHcWp0WTAzcHFnUUQ3MGVZaHVOWWFnejV4NDdGaW5aNlBrMnlBQlBNcw?oc=5",
@@ -497,6 +563,28 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
+  },
+  {
+    "id": "48a953ec7eeb",
+    "title": "Three MERS cases confirmed in Urumqi, leaving one dead",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ0hqSXlWb0VwQndQV3J5dUJKcGZKNmZ2Q21JalA0aXhQV19FZV9mYVYzLUFPZ0twZFR0cUEtOXBNRVU3WUNwcDgtTmI2czBKcFhENnZWZDZZZVZwbEw5czRQcHBPQmJVZGR3dG1sVTZ2WlYwUXZMejFKVmZKOU1neDJramNpMzkxMFY4LU9hR3hELXhHZFJJdDREaDZ5Y0FuRXRmdGVzSUw?oc=5",
+    "domain": "thestandard.com.hk",
+    "outlet": "The Standard (HK)",
+    "tier": "local",
+    "published_at": "2026-12-18T20:10:32+00:00",
+    "pathogens": [
+      "MERS"
+    ],
+    "location": "Hong Kong",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
   },
   {
     "id": "0e88bb001cd3",
@@ -784,29 +872,6 @@
     "base_score": 4.0
   },
   {
-    "id": "01d03cb41d45",
-    "title": "Avian flu strikes turkey operations in South Dakota",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM3RVMjZDbVFxTXBCTFFtbUZmSEE1UzJOVmgyUk1sQjN3R0o5RHZ3ZGpuZ09SelFXX2NOcGZFTFJhUVBkMi1XNktPSVdoSFhqbWJJMXdLM1d6eVBkUVVxdVU5Z25oS3l4ZVlMdHZrLTBPNVRBaV8tN05YNXF5YXhtVmpQZUl4N2ZRSHJYc0xNYXlIWG9pLVV3ZmtfWmxZN0JWV2c?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-17T20:53:00+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "South Dakota",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
     "id": "e2c28d27212c",
     "title": "Legionella bacteria found in Children's Village in Oakland County",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUF5SjdyNDhsZW5VX3JjRzVJWkJvVWlmNER1bHp3VmhzZVl6ODhKS2tHWDE3MXBLWndRM2MwUV9oS0tyZFMyVXVjcS1iZGs2TUl0LTVfR2p4bzhSRjZDSmhIbFBtX3RoN21pTHVEb3B3WEJNN1FtM2RLYmE0MFN0YzE1UnA0dENmeXFJWmUxc0NhV3BqZm5QeWV3TWZqcFMzczlhVDhuV1g1akZjb0Q3eGFRSWJtc0hlS3NZbkpKaFNjdkZSZHd4X1dPbjl2dw?oc=5",
@@ -850,6 +915,30 @@
     "ref": "",
     "topic": "",
     "base_score": 3.5
+  },
+  {
+    "id": "a6ae3de7fb4a",
+    "title": "51st case reported in Penobscot County HIV outbreak",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2lQdWdBWlBybkZUZ0dESjBhdU9wVUx2QjUxS1BtSEJleTFHZUlPQkZnd2taN3kxNkdZY2phYWtDQ3g3MTh2TEs5QlF4LVQ4REdRcjkxd2QwMGxUQV9tSUJ2ei1ZUXIwOVF6SS03RmdaSS1rZ3Z5ZGQyd21HNWdHdUs4cTlQVU5Td3hfcUM2MERmc0xPWFJDWk8zZ0RfeThXQ1Q2N0J6WFMwbWNSMTg2TkF4djEzQmdT?oc=5",
+    "domain": "newsbreak.com",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "tier": "local",
+    "published_at": "2026-12-18T19:35:20+00:00",
+    "pathogens": [
+      "HIV"
+    ],
+    "location": "Penobscot County",
+    "score": 2.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "aggregator",
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.5
   },
   {
     "id": "73a48cf29a79",
@@ -917,29 +1006,6 @@
     "base_score": 4.5
   },
   {
-    "id": "fec54712d31f",
-    "title": "Maine Used PrEP Shots to Slow an HIV Outbreak",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TQkVQWm1QMlYxRHh3WFVMOFloOHFldnNGdzY2N3JvTy1La21kS2ZpZTJpOTRON3B1MVh3Q3JrNXlEZEcyb215NTE5Ymo0LVUyLUsxek5MYlNuTDBMdFJWaXNsSzkyYnlsU1VwelNTcHQzcEgxQUxuQVFkaw?oc=5",
-    "domain": "metroweekly.com",
-    "outlet": "Metro Weekly",
-    "tier": "local",
-    "published_at": "2026-12-16T20:30:05+00:00",
-    "pathogens": [
-      "HIV"
-    ],
-    "location": "Maine",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "3de646bdcd8c",
     "title": "Reports of a major syphilis outbreak in Japan draw attention; Singapore’s incidence rate falls for third straight year",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOS0tNmJfSkM1WUxsV0YxV3dSS0JvTXV1VVFTay1kZ3hDWGk3YU42Y2V3OG5TaXVqaUt0bTBSRThqbzRYMXZ0eXR2OW94S0tPcF9lYzgwXzdtTWVheEYyNElKRnZuVnk4TnFRNEpQbnUxajJiNElUMkZHZ1F5VjNNX0dyODB3aXVtY2ZXXzZRRnNuWmtKNk1ERmlOVVMteEVaUjMtWE5uczZ6NmhBUDAwTENjRTFWY09IYXE2dTA2TkFHWTBKVldPSXRONUpLTlRDLXJ2dlZ6MG5qU1E?oc=5",
@@ -980,6 +1046,28 @@
     "ref": "",
     "topic": "policy",
     "base_score": 2.5
+  },
+  {
+    "id": "4c0ce1d9c1ec",
+    "title": "The Southern region recorded no domestically transmitted malaria cases, and tightened control over imported cases.",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRWRQamctaktsYVU3TGZfYUZVbEhxYmdYVFdQZ0tQWTRleHhNZTNjbWxiM0d3Q0NJN2VycW1DVy1KWVpFY2pHcHBldk9BVVd2M1hCbGlXQlhsaDJQWWlFdWllSThVZWdDZHRvUDJKdWtyQzJqRkxFVU9lWFBGbERYTGEyN3lEY0RKdEliY2FERHJ6SV9HdVlvTG41bkQ4S2lXUmpveVVjVFRNbU1SWU1EZjB3?oc=5",
+    "domain": "vietnam.vn",
+    "outlet": "Vietnam.vn",
+    "tier": "local",
+    "published_at": "2026-12-17T10:07:40+00:00",
+    "pathogens": [
+      "Malaria"
+    ],
+    "location": "Vietnam",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
   },
   {
     "id": "b19b6b25366e",
@@ -1027,28 +1115,6 @@
     "base_score": 3.5
   },
   {
-    "id": "4c0ce1d9c1ec",
-    "title": "The Southern region recorded no domestically transmitted malaria cases, and tightened control over imported cases.",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRWRQamctaktsYVU3TGZfYUZVbEhxYmdYVFdQZ0tQWTRleHhNZTNjbWxiM0d3Q0NJN2VycW1DVy1KWVpFY2pHcHBldk9BVVd2M1hCbGlXQlhsaDJQWWlFdWllSThVZWdDZHRvUDJKdWtyQzJqRkxFVU9lWFBGbERYTGEyN3lEY0RKdEliY2FERHJ6SV9HdVlvTG41bkQ4S2lXUmpveVVjVFRNbU1SWU1EZjB3?oc=5",
-    "domain": "vietnam.vn",
-    "outlet": "Vietnam.vn",
-    "tier": "local",
-    "published_at": "2026-12-17T10:07:40+00:00",
-    "pathogens": [
-      "Malaria"
-    ],
-    "location": "Vietnam",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
     "id": "05e882cb6760",
     "title": "U.S. Supreme Court Splits On Vaccine Mandates",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWnJyZEE1OVJCZGR0ekgzaHh1ZGpRcW93MW5PUklsYnFQTzBsMEdjcGhDeGVhTVFGWGFqN0FwczVvclgyYnBtdnRFT1NHSHlqb1RaQldYbERSUXUzdnM3QUZaRU4wdTBHelZ5dFZlZU1pX25qdzVoUDdFUERhOVdNMktyOUtlME9LbjVZQU5NeGVQSS1IREkwWkgza29qZVM0VmhIUjNjQ21ENmItbFVxV2JmQQ?oc=5",
@@ -1067,6 +1133,28 @@
     "ref": "",
     "topic": "policy",
     "base_score": 2.5
+  },
+  {
+    "id": "67fd8db73c9c",
+    "title": "India’s First Zika Vaccine Moves Closer to Phase I Human Clinical Trials",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUjhVUFlWNmx6Y2QzTG4xZTZpdHJsX2x0RmJGZ05Jc2prSFBXMTI2UEhDQnJoZlF1SndSb0RjMWk0WGx2LVR3bGpORExpVnJnX2JPRHBkcnZYWS10d1BWM3VnN1VUWHktVm9wSUFXblFFQkZqeHpxNmVvNnpYcXVPNnFsT1hjS1J1eFVlcmN3bVM1SXlrX3pET9IBngFBVV95cUxNVUhNTC1OLUVycHlWdU1ueTMyazNfckdHenRJdnZzNEZBbUU5Ulh2SjhMbXdwWnREYXFlZmk0NTBaS0pyM0F2SHVGMWVTRTlocTYtdVd6ZG1BYzB0LVlOZGdQT0xXRWFwSk91MGVaLTlQYV9UUklZZHlVM2dCNmE2S2I0MnFkOUVSNEEwUlNnZ3BEZjRtNGNoVVRRRmZaZw?oc=5",
+    "domain": "thebetterindia.com",
+    "outlet": "The Better India",
+    "tier": "local",
+    "published_at": "2026-12-17T07:16:39+00:00",
+    "pathogens": [
+      "Zika"
+    ],
+    "location": "India",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.0
   },
   {
     "id": "09687501e42c",
@@ -1090,28 +1178,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "67fd8db73c9c",
-    "title": "India’s First Zika Vaccine Moves Closer to Phase I Human Clinical Trials",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUjhVUFlWNmx6Y2QzTG4xZTZpdHJsX2x0RmJGZ05Jc2prSFBXMTI2UEhDQnJoZlF1SndSb0RjMWk0WGx2LVR3bGpORExpVnJnX2JPRHBkcnZYWS10d1BWM3VnN1VUWHktVm9wSUFXblFFQkZqeHpxNmVvNnpYcXVPNnFsT1hjS1J1eFVlcmN3bVM1SXlrX3pET9IBngFBVV95cUxNVUhNTC1OLUVycHlWdU1ueTMyazNfckdHenRJdnZzNEZBbUU5Ulh2SjhMbXdwWnREYXFlZmk0NTBaS0pyM0F2SHVGMWVTRTlocTYtdVd6ZG1BYzB0LVlOZGdQT0xXRWFwSk91MGVaLTlQYV9UUklZZHlVM2dCNmE2S2I0MnFkOUVSNEEwUlNnZ3BEZjRtNGNoVVRRRmZaZw?oc=5",
-    "domain": "thebetterindia.com",
-    "outlet": "The Better India",
-    "tier": "local",
-    "published_at": "2026-12-17T07:16:39+00:00",
-    "pathogens": [
-      "Zika"
-    ],
-    "location": "India",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.0
   },
   {
     "id": "29f4eb052f85",
@@ -1218,28 +1284,6 @@
     "base_score": 4.0
   },
   {
-    "id": "79b641b9b8c8",
-    "title": "CDC ends its probe into Salmonella outbreak linked to raw oysters",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGNMMmE5dzliQmU1b0YycE56ek1BeTF1MWdIbkh5akZFc1h4aVdVVWFQWnF4YWtFWjFTZmVBOFFGMEEtQXFSZVJOTmtmR2NrT1J4and6MjVMMlh6NXlxN3pEbXE5M2MzeDkzRU5vcFBxNWZiRW5CS3N6LWk3eUFOX21CMjVWMHBmQkRWb29NZm9tbTZPaDUyZzlPNA?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-17T21:51:00+00:00",
-    "pathogens": [
-      "Salmonella"
-    ],
-    "location": "",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 4,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
     "id": "f08c522c9b8b",
     "title": "Disease Outbreaks: CODE identifies funding delays, staff shortages in 6 states",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORFNGU1pia3ozSklQcVdoNlM1SHZRUlhCckpVVWt6UzFnbS1MejRlQzczMi03RnBSaWJyOXZlckVOZjVRcEJzMGpZM2JqelBDak9jekFocTZzQXk4aFpiQWU1bDhSZHBVS2Roc2Jhb3V6Q0NYanY4cllTYjlWazl6dEFCYkgtQ053eVk3YWNlQmQ2Y3ZRTzA5dlV2elhrUGQ2ZjladDlaRmRqdUZfMW5SNjVjNlhaLW9tVDhJN0FzZ0swNnl3cFE?oc=5",
@@ -1260,67 +1304,25 @@
     "base_score": 3.0
   },
   {
-    "id": "1505ccd52566",
-    "title": "Publisher's Platform: Are they the same outbreak? Somebody knows the serotype, but FDA, CDC and Massachusetts have not said",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS1JpUXN2Y1BpUzlZOHEzMnVxdXJ2SG1rU2gwQWJST3FBSVROaUt6eE5HUzducmkzVVFxdGYzdWpoTGtaN1dhbS1SdzVKMGZqQkRkOUxtUm5ydTc1cjBGUVRoTWRtdDRvUlNtWFBRYUxqZm5QdEFjQTNjV3dkZl8xcFZKRFViZGpJQTk2VVZvN2kwMExfa2J4Q3llWXlvenFQajU2Z0tGTnFrVUpiYmhsUXdMUXdmQ3NVS2w0RnZMR3pKMTJzOU5mYXBnMThOOUJYTmVWRno4ZzlTejhxV3RRSU84ak1jSXk0Z25DajZtYw?oc=5",
-    "domain": "foodsafetynews.com",
-    "outlet": "Food Safety News",
+    "id": "79b641b9b8c8",
+    "title": "CDC ends its probe into Salmonella outbreak linked to raw oysters",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGNMMmE5dzliQmU1b0YycE56ek1BeTF1MWdIbkh5akZFc1h4aVdVVWFQWnF4YWtFWjFTZmVBOFFGMEEtQXFSZVJOTmtmR2NrT1J4and6MjVMMlh6NXlxN3pEbXE5M2MzeDkzRU5vcFBxNWZiRW5CS3N6LWk3eUFOX21CMjVWMHBmQkRWb29NZm9tbTZPaDUyZzlPNA?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
     "tier": "trade",
-    "published_at": "2026-12-16T05:07:57+00:00",
-    "pathogens": [],
-    "location": "Massachusetts",
-    "score": 8.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 8.0
-  },
-  {
-    "id": "16344a9227c3",
-    "title": "Vaccine advisory committee selects chair with ties to anti-vaccine movement",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZmlLUnFhc3RkQmtURGI4a0c3cy1EUGpEY1lsamZUckdSaTBjekF6U25uWmZFeThmZEZnQnQtbDRrTTk5WmhQWDMxM1VwV0p5enk3eGF1aFcwNTdXX2ZlY2Ezd2lnTld2S2JnZ3M5bVFyNWoyZkthWHV1X01fako4dXBCSGtHeXNSMVNPaDBlc3U4OERBemtkSlRIaWVxRTBhT3BsMnJRblM1VVhPX3IxZl9velNuNXdQSHNweVlsSQ?oc=5",
-    "domain": "politico.com",
-    "outlet": "Politico",
-    "tier": "national",
-    "published_at": "2026-12-17T23:04:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
-    "id": "9483452df801",
-    "title": "Diphtheria outbreak spreads to Gulf of Carpentaria communities",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTTk3T08xTndSUmdnQnM5QWw5Q09UWWFwZDRnRnlCVmhVdVV4ZTN0UVc0VzBxWTBidndxbzJjOWtHZnBsd3E0ZXU1azhXN3ZETHQ2U1BSZXJoaTh6Y3k0UnhqYUZNdG5EaXpoVU1aMDduRTJFZVA0eDFocGFDV25GOHlBNnBONUNpMjM2NjZpZFJYWVlCOUE0?oc=5",
-    "domain": "abc.net.au",
-    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "tier": "local",
-    "published_at": "2026-12-16T19:55:47+00:00",
+    "published_at": "2026-12-17T21:51:00+00:00",
     "pathogens": [
-      "Diphtheria"
+      "Salmonella"
     ],
-    "location": "Australia",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
+    "location": "",
+    "score": 6.0,
+    "is_novel": false,
+    "related": 4,
     "score_reasons": [
-      "novel"
+      "policy"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 4.0
+    "base_score": 5.0
   }
 ]
