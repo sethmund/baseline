@@ -219,7 +219,7 @@
     "anthrax": "Anthrax",
     "candida auris": "Candida auris",
     "c. auris": "Candida auris",
-    "tuberculosis": "Tuberculosis",
+    "tuberculosis": "Tuberculosis", "TB case": "Tuberculosis", "TB cases": "Tuberculosis", "TB exposure": "Tuberculosis", "TB outbreak": "Tuberculosis",
     "malaria": "Malaria",
     "zika": "Zika",
     "covid": "COVID-19",
@@ -452,6 +452,44 @@
       "psittacosis",
       "trichinosis",
       "\"enterovirus d68\""
+    ],
+    [
+      "tuberculosis",
+      "\"TB case\"",
+      "\"TB exposure\"",
+      "malaria",
+      "leprosy",
+      "\"hansen's disease\"",
+      "tetanus",
+      "\"hepatitis c\""
+    ],
+    [
+      "\"eastern equine\"",
+      "\"la crosse\"",
+      "\"jamestown canyon\"",
+      "\"heartland virus\"",
+      "\"st. louis encephalitis\"",
+      "\"japanese encephalitis\"",
+      "\"crimean-congo\"",
+      "\"rift valley fever\""
+    ],
+    [
+      "blastomycosis",
+      "histoplasmosis",
+      "cronobacter",
+      "\"walking pneumonia\"",
+      "\"mycoplasma pneumoniae\"",
+      "\"fifth disease\"",
+      "pneumococcal",
+      "\"haemophilus influenzae\""
+    ],
+    [
+      "gonorrhea",
+      "chlamydia",
+      "HIV",
+      "HPV",
+      "chagas",
+      "\"hepatitis b\""
     ]
   ],
   "tier3_triggers": "(outbreak OR cluster OR death OR \"pediatric death\" OR wastewater OR cases OR confirmed OR vaccine OR exemption OR \"elimination status\" OR recall OR \"locally acquired\" OR autochthonous OR variant OR strain OR surge OR hospitalizations)",
