@@ -579,8 +579,18 @@ def rescore_headline(i: dict, cfg: dict, compiled: dict, st: dict, listed: dict 
             i["base_score"] = round(i["base_score"] + delta, 2)
 
 
-def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: dict | None = None) -> list[dict]:
+def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: dict | None = None,
+            drops: list | None = None) -> list[dict]:
+    """drops, if given, collects every story turned away this run, with the rule that turned it away."""
     overrides = overrides or {}
+    drops = [] if drops is None else drops
+
+    def drop(r: dict, reason: str, detail: str = "", **extra) -> None:
+        when = r.get("published") or r.get("published_at") or ""
+        drops.append({"title": r.get("title", ""), "url": r.get("link") or r.get("url", ""),
+                      "domain": r.get("domain", ""), "outlet": r.get("outlet", ""),
+                      "published_at": when.isoformat() if hasattr(when, "isoformat") else when,
+                      "feed": r.get("feed", ""), "reason": reason, "detail": detail, **extra})
     # new rules: forget stories dropped within the window, so this run scores them again
     version = rules_version(cfg)
     if st.get("rules") != version:
@@ -624,10 +634,12 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         i = kept[k]
         ov = overrides.get(i.get("url", "")) or overrides.get(canonical_url(i.get("url", ""))) or {}
         if ov.get("hide") or blocked_source(i["domain"], i["outlet"], blocked, blocked_names):
+            drop(i, "hidden" if ov.get("hide") else "blocked_source", "removed from the list")
             del kept[k]
             continue
         i["title"] = clean_title(i["title"])
         if non_id(i["title"], i["pathogens"]):
+            drop(i, "non_infectious", "removed from the list")
             del kept[k]
             continue
         if i["outlet"] == i["domain"]:   # stored before the direct feeds had outlet names
@@ -642,6 +654,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
                 if "base_score" in i:
                     i["base_score"] = round(i["base_score"] - boost, 3)
         if unplaceable_county(i["location"], i["domain"], i["outlet"]):
+            drop(i, "unplaceable_county", f"{i['location']}; removed from the list")
             del kept[k]
             continue
         was = i.get("topic") == "policy"
@@ -651,14 +664,18 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         # only the headline is stored, so a story tagged policy from its summary keeps the tag
         i["topic"] = "policy" if (was or now_policy) else ""
         if was and not now_policy and not i["pathogens"]:   # only got in as policy
+            drop(i, "no_pathogen", "no longer a policy story; removed from the list")
             del kept[k]
         elif i["topic"] and i["tier"] == "local" and any(   # weak local policy stories from before these penalties
                 s["name"] in ("question_headline", "political_claim") and s["rx"].search(i["title"])
                 for s in compiled["penalties"]):
+            drop(i, "local_policy_take", "removed from the list")
             del kept[k]
         else:
             rescore_headline(i, cfg, compiled, st, listed)
             if i["score"] < cfg["min_score"]:   # pinned stories carry +100
+                drop(i, "below_min_score", f"score {i['score']} after a rule change; removed from the list",
+                     score=i["score"], score_reasons=i.get("score_reasons", []))
                 del kept[k]
     # stored policy stories from earlier runs may repeat each other; keep the best source of each
     best = []
@@ -700,43 +717,57 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             r["published"] = now
         canon = canonical_url(r["link"])
         ov = overrides.get(r["link"]) or overrides.get(canon) or {}
-        if canon in st["urls"] or ov.get("hide"):
+        if canon in st["urls"]:
+            continue
+        if ov.get("hide"):
+            drop(r, "hidden")
             continue
         domain = r.get("domain") or registered_domain(canon)
+        r = {**r, "domain": domain}
         if blocked_source(domain, r.get("outlet", ""), blocked, blocked_names):   # social media posts aren't news sources
+            drop(r, "blocked_source")
             continue
         if registered_domain(domain) in paper_domains:   # journal articles and preprints aren't news
+            drop(r, "journal_article")
             continue
         if registered_domain(domain) in feed_only and r["feed"] not in direct_ids:   # topic pages found by search
+            drop(r, "topic_page")
             continue
         title_key = title_key_of(r["title"])   # same headline from bbc.com and bbc.co.uk, or a syndicated wire story
         same = kept.get(seen_titles.get(title_key, ""))
         if title_key in seen_titles and not (
                 same and cfg["tier_rank"].get(tier_of(domain, cfg), 1) > cfg["tier_rank"].get(same["tier"], 1)):
             st["urls"][canon] = now.isoformat()   # a copy from a better source (AP's own site) goes on to replace it
+            drop(r, "duplicate_headline", (same or {}).get("outlet", ""))
             continue
         hay = r["title"] + " " + r.get("text", "")
         pathogens = find_pathogens(hay, pats)
         tier = tier_of(domain, cfg)
         epi_hit = bool(find_pathogens(hay, epi))
         if non_id(hay, pathogens):
+            drop(r, "non_infectious")
             continue
         # vaccines, policy and clinical: their own section, so they skip the outbreak filters below
         is_policy = policy_topic(r["title"], hay, pathogens, tier)
         needs_pathogen = tier in ("wire", "national", "local") or domain in cfg["require_match_domains"]
         if needs_pathogen and not pathogens and not is_policy:
+            drop(r, "no_pathogen", tier)
             continue
         if not pathogens and not epi_hit and not is_policy:   # even agency feeds carry non-ID news
+            drop(r, "no_pathogen_or_outbreak_word", tier)
             continue
         # search results (not an outlet's own feed) also surface evergreen pages, trainings and travel
         # pages from agency sites, so those need both a pathogen and an epi term
         if r["tier_hint"] == 1 and r["feed"].startswith("t1_sites") and not (pathogens and epi_hit) and not is_policy:
+            drop(r, "agency_page", ", ".join(pathogens))
             continue
         if tier == "local" and not epi_hit and not is_policy:
+            drop(r, "local_no_outbreak_word", ", ".join(pathogens))
             continue
         location = place(r["title"], domain, r.get("outlet", ""), tier, cfg, countries)
         # a county with no state or country named: it has to be a real US county from a US outlet
         if unplaceable_county(location, domain, r.get("outlet", "")):
+            drop(r, "unplaceable_county", location)
             continue
         # remembered from here on: a story the filters above turned away is looked at again next run,
         # so a rule change (a new term, a new search) can still pick it up
@@ -755,6 +786,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
                 "topic": "policy" if is_policy else ""}
         score, hits = score_item({**item, "text": r.get("text", "")}, cfg, compiled)
         if is_policy and tier == "local" and {"question_headline", "political_claim"} & set(hits):
+            drop(r, "local_policy_take", ", ".join(hits))
             continue   # small outlets' takes on policy fights: leave those out
         if is_us(location, r["title"]):     # the site is about the US, so US stories get a lift
             score += cfg.get("us_boost", 0.0)
@@ -816,6 +848,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             better = cfg["tier_rank"][tier] > cfg["tier_rank"].get(prev.get("tier", "local"), 1)
             if weak or not (bigger or better):
                 kept[prev["item_id"]]["related"] += 1
+                drop(r, "coverage_of", kept[prev["item_id"]]["title"], score=item["score"], score_reasons=hits)
                 continue
             replaced = kept.pop(prev["item_id"])
             item["related"] = replaced["related"] + 1
@@ -830,6 +863,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             if twin:
                 if weak or cfg["tier_rank"][tier] <= cfg["tier_rank"].get(twin["tier"], 1):
                     twin["related"] += 1
+                    drop(r, "coverage_of", twin["title"], score=item["score"], score_reasons=hits)
                     continue
                 kept.pop(twin["id"])
                 item["related"] = twin["related"] + 1
@@ -848,6 +882,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             if weak or cfg["tier_rank"][tier] <= cfg["tier_rank"].get(twin["tier"], 1):
                 twin["related"] += 1
                 members.setdefault(twin_id, [twin]).append(dict(item))
+                drop(r, "coverage_of", twin["title"], score=item["score"], score_reasons=hits)
                 continue
             kept.pop(twin_id)
             item["related"] = twin["related"] + 1
@@ -861,6 +896,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             st["pairs"][pair_key].update({"item_id": item["id"], "tier": tier,
                                           "max_number": max(number, prev.get("max_number", 0) if prev else 0)})
         if weak:
+            drop(r, "below_min_score", f"score {item['score']} under {cfg['min_score']}",
+                 score=item["score"], score_reasons=hits)
             continue
         if primary:   # only a story that makes the list counts as the pathogen's latest news
             seen = st["pathogens"].setdefault(primary, [])
@@ -942,6 +979,57 @@ def top_week_news(stories: list[dict], cfg: dict | None = None, n: int = 10, per
     return out[:n]
 
 
+DROPPED = DATA / "state" / "news_dropped.json"
+DROPPED_KEEP_DAYS = 3
+DROPPED_MAX = 1000
+
+
+def update_dropped_log(drops: list[dict], items: list[dict], cfg: dict, now: dt.datetime,
+                       path: Path = DROPPED) -> dict:
+    """Keep the stories turned away in the last few days, with the rule that turned each away, so a missed
+    story can be found without rerunning anything. Only headlines naming a disease or an outbreak word are
+    kept; the rest (search noise, mostly) is only counted. A story that later makes the list leaves the log."""
+    pats, epi = compile_terms(cfg["pathogens"]), compile_terms(cfg["epi_terms"])
+    counts: dict[str, int] = {}
+    for d in drops:
+        counts[d["reason"]] = counts.get(d["reason"], 0) + 1
+    old = load_json(path) if path.exists() else {}
+    log_by_url = {canonical_url(e["url"]): e for e in old.get("stories", [])}
+    for d in drops:
+        title = d["title"]
+        if not (find_pathogens(title, pats) or find_pathogens(title, epi)):
+            continue
+        key = canonical_url(d["url"])
+        entry = {k: v for k, v in d.items() if v not in ("", [], None)}
+        entry["first_seen"] = log_by_url.get(key, {}).get("first_seen", now.replace(microsecond=0).isoformat())
+        log_by_url[key] = entry
+    listed = {canonical_url(i["url"]) for i in items}
+    cutoff = (now - dt.timedelta(days=DROPPED_KEEP_DAYS)).isoformat()
+    stories = sorted((e for k, e in log_by_url.items() if k not in listed and e["first_seen"] >= cutoff),
+                     key=lambda e: (e["first_seen"], e.get("published_at", "")), reverse=True)[:DROPPED_MAX]
+    out = {"_note": "Stories the news pipeline turned away in the last 3 days, newest first, with the rule that "
+                    "turned each away. Search: python -m pipeline dropped TERM",
+           "stories": stories}
+    if stories != old.get("stories") or not path.exists():   # the workflow commits it, so it must exist
+        text = "{\n" + f' "_note": {json.dumps(out["_note"])},\n "stories": [\n' + ",\n".join(
+            "  " + json.dumps(e, ensure_ascii=False) for e in stories) + "\n ]\n}\n"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")   # one story a line, so the commits diff cleanly
+    return counts
+
+
+def show_dropped(term: str = "", path: Path = DROPPED) -> list[dict]:
+    """Print logged drops whose headline, outlet or reason matches term (all of them if empty)."""
+    stories = load_json(path).get("stories", []) if path.exists() else []
+    rx = re.compile(re.escape(term), re.I) if term else None
+    hits = [e for e in stories if not rx or rx.search(" ".join(str(e.get(k, "")) for k in ("title", "outlet", "reason", "detail")))]
+    for e in hits:
+        print(f"{e.get('published_at', '')[:16]}  {e['reason']:<28} {e.get('outlet') or e.get('domain', ''):<22} {e['title']}"
+              + (f"  [{e['detail']}]" if e.get("detail") else ""))
+    print(f"{len(hits)} of {len(stories)} logged")
+    return hits
+
+
 def run(fetch=http_get, out_dir: Path = PROCESSED, state_path: Path = STATE) -> list[dict]:
     cfg = load_json(CONFIG / "news.json")
     ov_path = CONTENT / "news_overrides.json"
@@ -949,7 +1037,10 @@ def run(fetch=http_get, out_dir: Path = PROCESSED, state_path: Path = STATE) -> 
     now = now_utc()
     raw, errors = fetch_all(cfg, fetch)
     st = load_state(state_path)
-    items = process(raw, cfg, st, now, overrides)
+    drops: list[dict] = []
+    items = process(raw, cfg, st, now, overrides, drops)
+    counts = update_dropped_log(drops, items, cfg, now)
+    log.info("news: turned away %s", ", ".join(f"{k} {v}" for k, v in sorted(counts.items(), key=lambda x: -x[1])))
     out_path = out_dir / "news.json"
     previous = load_json(out_path) if out_path.exists() else None
     changed = previous != json.loads(json.dumps(items))

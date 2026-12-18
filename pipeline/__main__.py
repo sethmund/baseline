@@ -2,7 +2,8 @@
 
   baseline   fetch CDC NNDSS data and rebuild the baseline JSON
   news       fetch, dedupe and rank infectious disease news (the News section)
-  bluesky    post new top-three news stories to Bluesky (needs BSKY_HANDLE, BSKY_APP_PASSWORD)
+  bluesky    post the next two unposted news stories to Bluesky (needs BSKY_HANDLE, BSKY_APP_PASSWORD)
+  dropped    list news stories turned away in the last 3 days and why: python -m pipeline dropped tuberculosis
   resp       forecast hub ensembles, CFA Rt, NWSS wastewater (Forecasts page)
   flu        state flu forecast model (Forecasts page; about 2 minutes)
   aphis      USDA APHIS H5N1 detections in wild birds (H5 section; --csv FILE to use a downloaded table)
@@ -26,7 +27,8 @@ from .common import PROCESSED, SAMPLE
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="pipeline", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["baseline", "news", "bluesky", "resp", "flu", "aphis", "content", "site", "sample", "all"])
+    ap.add_argument("command", choices=["baseline", "news", "bluesky", "dropped", "resp", "flu", "aphis", "content", "site", "sample", "all"])
+    ap.add_argument("term", nargs="?", default="", help="dropped: only stories whose headline, outlet or reason has this")
     ap.add_argument("--csv", type=Path, help="aphis: summarize this downloaded APHIS CSV instead of fetching it")
     ap.add_argument("--prod", action="store_true", help="build for the production domain (analytics, CNAME)")
     ap.add_argument("--sample", action="store_true", help="build the site from data/sample instead of real data")
@@ -47,6 +49,9 @@ def main(argv: list[str] | None = None) -> int:
         nndss.run()
     if args.command in ("news", "all"):
         news.run()
+    if args.command == "dropped":
+        news.show_dropped(args.term)
+        return 0
     if args.command == "bluesky":
         bluesky.run()
         return 0

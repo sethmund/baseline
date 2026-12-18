@@ -1050,3 +1050,26 @@ def test_single_case_local_story_is_kept(tmp_path):
             "published": dt.datetime(2026, 11, 29, 12, tzinfo=U), "text": "", "feed": "t3_gnews_11", "tier_hint": 3}]
     out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW)
     assert [(i["pathogens"][0], i["location"]) for i in out] == [("Tuberculosis", "Vanderburgh County")]
+
+
+def test_dropped_stories_are_logged_with_their_reason(tmp_path):
+    U = dt.timezone.utc
+    mk = lambda t, d, n: {"title": t, "link": f"https://www.{d}/{n}", "domain": d, "outlet": d,
+                          "published": dt.datetime(2026, 11, 29, 12, n, tzinfo=U), "text": "", "feed": "t3_gnews_11",
+                          "tier_hint": 3}
+    raw = [mk("Measles cases climb to 140 in Ohio", "wkow.com", 1),                       # listed
+           mk("Tuberculosis reported at Evansville school", "wabx.net", 2),             # local, no outbreak word
+           mk("Cancer vaccine trial enrolls first patient", "biospace.com", 3),         # non-infectious
+           mk("Local bakery wins award", "wkow.com", 4)]                                # noise: counted, not logged
+    cfg, drops = load_json(CONFIG / "news.json"), []
+    items = news.process(raw, cfg, news.load_state(tmp_path / "s.json"), NOW, drops=drops)
+    path = tmp_path / "dropped.json"
+    counts = news.update_dropped_log(drops, items, cfg, NOW, path)
+    logged = {e["title"]: e["reason"] for e in load_json(path)["stories"]}
+    assert logged == {"Tuberculosis reported at Evansville school": "local_no_outbreak_word",
+                      "Cancer vaccine trial enrolls first patient": "non_infectious"}
+    assert counts["no_pathogen"] == 1 and counts["non_infectious"] == 1 and counts["local_no_outbreak_word"] == 1
+    assert news.show_dropped("evansville", path)[0]["outlet"] == "wabx.net"
+    # once a story makes the list it leaves the log
+    news.update_dropped_log([], [{"url": "https://www.wabx.net/2"}], cfg, NOW, path)
+    assert [e["title"] for e in load_json(path)["stories"]] == ["Cancer vaccine trial enrolls first patient"]
