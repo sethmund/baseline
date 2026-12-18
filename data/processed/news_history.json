@@ -147,7 +147,7 @@
       ],
       "location": "United Kingdom",
       "score": 9.5,
-      "related": 26,
+      "related": 30,
       "topic": ""
     },
     {
@@ -298,8 +298,8 @@
         "Cholera"
       ],
       "location": "Mozambique",
-      "score": 7.0,
-      "related": 6,
+      "score": 8.25,
+      "related": 11,
       "topic": ""
     },
     {
@@ -330,8 +330,8 @@
         "Cholera"
       ],
       "location": "Zambia",
-      "score": 6.25,
-      "related": 5,
+      "score": 6.5,
+      "related": 6,
       "topic": ""
     }
   ],
@@ -1048,7 +1048,7 @@
       ],
       "location": "North Carolina",
       "score": 9.5,
-      "related": 47,
+      "related": 53,
       "topic": ""
     },
     {
@@ -1347,8 +1347,8 @@
         "Legionella"
       ],
       "location": "California",
-      "score": 6.5,
-      "related": 0,
+      "score": 6.75,
+      "related": 1,
       "topic": ""
     }
   ],
@@ -1443,6 +1443,22 @@
     }
   ],
   "MERS": [
+    {
+      "id": "dcb13bd9beff",
+      "title": "China confirms first MERS cases since 2015, with one death",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRE04VXZScGtCckxiYVRuTjFWbXd3cHdJRWVITWJYb085TzZ4ZEhMQTB5WE5mWGM1U3NuT21tSG9SX2FnRFJicDhCY2FKYmg2UmpHN3pYRVg4eTE2NXI0Sm05NGFYdU8zQ2JoNmprcWlwWkFaOE5hVUoyNzU3VzJNRUJOb09xeVNkXzBkdFZKeGUtZnRxVlYxMWFYdjBMQnY1enUxMHlrdjlyQ2lkNlFaTUcxNW5tSlVrTnZqMXRsTHFVQkVrdGE0cHh6TXlxbnVqZEJUX3N3?oc=5",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "tier": "wire",
+      "published_at": "2026-12-18T11:56:32+00:00",
+      "pathogens": [
+        "MERS"
+      ],
+      "location": "China",
+      "score": 11.0,
+      "related": 27,
+      "topic": ""
+    },
     {
       "id": "0b0c4f9fba2a",
       "title": "China confirms 3 MERS cases, 1 death in Xinjiang",
@@ -1664,6 +1680,22 @@
       "topic": ""
     },
     {
+      "id": "92d0325a3791",
+      "title": "Indiana reports 2 more measles deaths, including an infant",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd1RaYjJfejJxT2xwQUJXUTZvRVozeTJSN2pIWVlwT3AwbFN5d0xkWGpTZmlFMW1mYlR2S1Zub3MxYVM1aThJMnNhRFRzX05QMnplUDRFUEhIa0xhOWJGU2FPMVp3Z3VZWjFBNUxTUldpUTFTLTR6ZERUXzJlZWs1amNEZGFmS0JmZm81NV9iYkRseGhfdXFnbVRLQdIBoAFBVV95cUxORVF5YTZjTXVIaU9mWWVvcjVkTzh5REVKRmRCWlBfdmFRaEVSR0ktYjVPVVZ1azN6LTM4MGZ0U3RXUUxhR2g2T2VBcGkydF9SckE1ZDFKa0RfVGpsd1FHNktTVWJRZ0JmeGlodmV0QnVqM0Vxa1UwU2RxTmpZQ2VmVk9pYWY3THlwWkJvbGhHaHpLdUd1ZkVYVW9yY1RwemZY?oc=5",
+      "domain": "abcnews.com",
+      "outlet": "ABC News - Breaking News, Latest News and Videos",
+      "tier": "national",
+      "published_at": "2026-12-18T00:56:13+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Indiana",
+      "score": 9.0,
+      "related": 19,
+      "topic": ""
+    },
+    {
       "id": "d9bd716308af",
       "title": "Gaining access to the heart of Wisconsin’s measles outbreak",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN3Z1eUZSM0EwUHpFR2NhaVJXTzhldGdsQjVVQ0lCVTBIZjJHcl9oOWxTcFNfTGhXQXFIVGNPdHBfcTNfVVVrbHB3azB6cl9oRzhJWVlQTjQtRTloWFhuRk5XRFFBSzl0LWNEcTdHcFdrX3NoY1MwM20yQW5YQkN5M3E1eFRDNnk2NFMweHdyMV83UFhjdW1kdUNwdGg?oc=5",
@@ -1676,7 +1708,7 @@
       ],
       "location": "Wisconsin",
       "score": 9.5,
-      "related": 60,
+      "related": 76,
       "topic": ""
     },
     {
@@ -1891,22 +1923,6 @@
       "score": 10.5,
       "related": 0,
       "topic": "policy"
-    },
-    {
-      "id": "fa301d13e2bf",
-      "title": "U.S. measles cases approach 7,000 in 2026 as Indiana reaches 350 cases and reports first death",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmlKbkI2MklQMUNhaWtjbms0NWpiUWs2elMxOW10NVVNWFVaeDNLNFRzazNQTmZKYklVandBV3JNSklYMUtId0lFOHhTSVNXSVNTVU9UT1VkX21XNWU2NmJOZ09VcnNMZ3RUajR4LW13X290QnhHZXQwMS0zR2VxYWE3X3BZdjFEQlRzVDRwQzAySFByOFc5N05GZ1ZJZVduRTZpUjl2amUtMmljQTB0ZXVoeUV4WTF1eHRrXzZJbXc1dVU?oc=5",
-      "domain": "wbiw.com",
-      "outlet": "WBIW",
-      "tier": "local",
-      "published_at": "2026-12-07T14:46:44+00:00",
-      "pathogens": [
-        "Measles"
-      ],
-      "location": "Indiana",
-      "score": 9.5,
-      "related": 43,
-      "topic": ""
     }
   ],
   "Meningitis": [
@@ -2262,7 +2278,7 @@
       ],
       "location": "Afghanistan",
       "score": 7.0,
-      "related": 30,
+      "related": 37,
       "topic": "policy"
     }
   ],
@@ -2451,8 +2467,8 @@
         "Salmonella"
       ],
       "location": "",
-      "score": 5.25,
-      "related": 9,
+      "score": 5.5,
+      "related": 10,
       "topic": ""
     },
     {
@@ -2467,8 +2483,8 @@
         "Salmonella"
       ],
       "location": "",
-      "score": 5.75,
-      "related": 3,
+      "score": 6.0,
+      "related": 4,
       "topic": ""
     },
     {
@@ -2617,8 +2633,8 @@
         "Syphilis"
       ],
       "location": "Japan",
-      "score": 6.5,
-      "related": 10,
+      "score": 7.0,
+      "related": 12,
       "topic": ""
     },
     {
