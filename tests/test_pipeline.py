@@ -1025,3 +1025,18 @@ def test_policy_head_and_aggregators():
     assert news.policy_head("RFK Jr. cuts vaccine funding amid measles outbreak") == "RFK Jr. cuts vaccine funding"
     cfg = {"aggregator_domains": ["newsbreak.com"]}
     assert news.is_aggregator("www.newsbreak.com", cfg) and not news.is_aggregator("apnews.com", cfg)
+
+
+def test_every_recognized_disease_is_searched_for():
+    """A disease the pipeline recognizes but never searches for only shows up when a big outlet covers it:
+    the McGary Middle School TB case from WFIE and WEHT was never fetched."""
+    cfg = load_json(CONFIG / "news.json")
+    queries = [t.strip('"').lower() for chunk in cfg["tier3_pathogen_chunks"] for t in chunk]
+    searched = " ".join(queries)
+    by_name = {}
+    for term, name in cfg["pathogens"].items():
+        by_name.setdefault(name, []).append(term.lower())
+    # "bubonic plague" is found by the plain "plague" search
+    missing = [n for n, terms in by_name.items()
+               if not any(t in searched or any(q in t.split() for q in queries) for t in terms)]
+    assert missing == [], f"recognized but never searched for: {missing}"
