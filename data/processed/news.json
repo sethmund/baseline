@@ -62,7 +62,7 @@
     "location": "Indiana",
     "score": 9.0,
     "is_novel": false,
-    "related": 26,
+    "related": 27,
     "score_reasons": [
       "mortality",
       "us"
@@ -70,6 +70,28 @@
     "ref": "",
     "topic": "",
     "base_score": 6.0
+  },
+  {
+    "id": "dcb13bd9beff",
+    "title": "China confirms three MERS cases in Xinjiang, says no new cases detected",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRE04VXZScGtCckxiYVRuTjFWbXd3cHdJRWVITWJYb085TzZ4ZEhMQTB5WE5mWGM1U3NuT21tSG9SX2FnRFJicDhCY2FKYmg2UmpHN3pYRVg4eTE2NXI0Sm05NGFYdU8zQ2JoNmprcWlwWkFaOE5hVUoyNzU3VzJNRUJOb09xeVNkXzBkdFZKeGUtZnRxVlYxMWFYdjBMQnY1enUxMHlrdjlyQ2lkNlFaTUcxNW5tSlVrTnZqMXRsTHFVQkVrdGE0cHh6TXlxbnVqZEJUX3N3?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-18T10:44:33+00:00",
+    "pathogens": [
+      "MERS"
+    ],
+    "location": "China",
+    "score": 7.0,
+    "is_novel": true,
+    "related": 6,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "d9bd716308af",
@@ -93,28 +115,6 @@
     "ref": "",
     "topic": "",
     "base_score": 6.5
-  },
-  {
-    "id": "dcb13bd9beff",
-    "title": "China confirms three MERS cases in Xinjiang, says no new cases detected",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRE04VXZScGtCckxiYVRuTjFWbXd3cHdJRWVITWJYb085TzZ4ZEhMQTB5WE5mWGM1U3NuT21tSG9SX2FnRFJicDhCY2FKYmg2UmpHN3pYRVg4eTE2NXI0Sm05NGFYdU8zQ2JoNmprcWlwWkFaOE5hVUoyNzU3VzJNRUJOb09xeVNkXzBkdFZKeGUtZnRxVlYxMWFYdjBMQnY1enUxMHlrdjlyQ2lkNlFaTUcxNW5tSlVrTnZqMXRsTHFVQkVrdGE0cHh6TXlxbnVqZEJUX3N3?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-12-18T10:44:33+00:00",
-    "pathogens": [
-      "MERS"
-    ],
-    "location": "China",
-    "score": 6.75,
-    "is_novel": true,
-    "related": 5,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
   },
   {
     "id": "5c9c12da4b47",
@@ -175,9 +175,9 @@
       "Cholera"
     ],
     "location": "Mozambique",
-    "score": 5.5,
+    "score": 5.75,
     "is_novel": true,
-    "related": 0,
+    "related": 1,
     "score_reasons": [
       "novel"
     ],
@@ -319,6 +319,28 @@
     "ref": "",
     "topic": "",
     "base_score": 3.5
+  },
+  {
+    "id": "31ba0cf90b59",
+    "title": "Rift Valley fever outbreak confirmed in Free State as farmers urged to vaccinate livestock",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMVJsYzU0aGh6anVSU3NhbTdBUkZIX0ZFdDBvamoxdXV0Yjh6LW0wRHZWNE5HRnZGVGlSM21EckViX0pnUU5BNGxhUHRPUmJPRy0zTTZhTlk5Ty1hY2hyRThYNm5vemxybEJjRUdQLUpzSGt0bktUQzBhV0RNY2RSSVYxUlhCekpEeXE2ZDBWVzhSQkNoN2dhRDUxX2JPLV9IRXdsQXNnbzlXNVJSQlp0OElGM0ZZay1uOUt6Y2xQNDMyVmxrcFd4TU9vdUFhb1hvdjgzc2VZZw?oc=5",
+    "domain": "iol.co.za",
+    "outlet": "IOL",
+    "tier": "local",
+    "published_at": "2026-12-18T13:33:16+00:00",
+    "pathogens": [
+      "Rift Valley fever"
+    ],
+    "location": "South Africa",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.0
   },
   {
     "id": "b6ded00b51d3",
@@ -847,29 +869,6 @@
     "base_score": 2.5
   },
   {
-    "id": "d71e4fe75d0c",
-    "title": "Black Hills Pediatrics suspends walk-in appointments as measles cases are reported in Wyoming",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQlF6eXluVXU4V2JrazlMZlZobVRiRWxuR1A2c2puSjdtby1UdExwcUZheVBqbUhCZWY0c0xoay1ZSjRpbWpQY3l6MWdpVHgwZE9JaDNiaEZlN3A1ZEVlVlZxRXBjMkRaUGhHaFZBaVU0Z3Q5RDgwSDZpWFp2NUNSbDhlTHNTMkZ1cG9RNWtrMzJuUnMxcnNac08zQzBNSC1nVWhFUXhRVmZTMi1qMnpuTVhKM3RnaVVJNkd0SnF3SQ?oc=5",
-    "domain": "kotatv.com",
-    "outlet": "KOTA Territory News",
-    "tier": "local",
-    "published_at": "2026-12-17T21:15:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Wyoming",
-    "score": 6.0,
-    "is_novel": true,
-    "related": 2,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "93cee90de1c9",
     "title": "Govt orders intensified health inspections as cholera cases reach 4,913, deaths hit 111",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ05NVDFVbFlIVGE3STltd1NhUGtqYndkcGFqdF9Ic1R0ZHFsYlBFRzZ0RUtVczYwN19XR0dhY210RnVRZnV6ZkFieVZkNnFwWGxRYnZPN0JWRXpOMFFuWDNLbEh4ZkZZWjVyTFBQYWFvQkhPd3FRRW51bU81YUhodUpBbGpYWXBhS0ViUDlXUzctX3ppS0NqdHcwMmZoc3JQckU5OVRUNl9IdVd1NkJ1V05KeHR1NFk?oc=5",
@@ -915,26 +914,27 @@
     "base_score": 4.0
   },
   {
-    "id": "3f14faa0316b",
-    "title": "Afghanistan launches polio vaccination campaign but bans female health workers",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObkJTb2ZSa2xFRzdLWldNRmVsemJWbUJlMnM2b1V3cUVlRmtUUjFvZThsMm5OVFlYVlhPWGZ0V05aeE5JS2NrR3JiWTgtakx2Ri1sSzdGQmd1VnBQY0RrcDg0WFYzNEUwRlVvOFpPNzB3UEVJMmdIenZUWjZSUmtPOFR2bEZEODBYd0Y1UHVnLU5YZkttbVIzWXYtNVJxZ3d6YjlDaUhydXZHTkRaUHJ5Y19QbFJmblo0YWZRajhSX25RM0xhT2dXM2J1WDE4MGkzdEE?oc=5",
-    "domain": "apnews.com",
-    "outlet": "AP News",
-    "tier": "wire",
-    "published_at": "2026-12-16T13:13:00+00:00",
+    "id": "d71e4fe75d0c",
+    "title": "Black Hills Pediatrics suspends walk-in appointments as measles cases are reported in Wyoming",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQlF6eXluVXU4V2JrazlMZlZobVRiRWxuR1A2c2puSjdtby1UdExwcUZheVBqbUhCZWY0c0xoay1ZSjRpbWpQY3l6MWdpVHgwZE9JaDNiaEZlN3A1ZEVlVlZxRXBjMkRaUGhHaFZBaVU0Z3Q5RDgwSDZpWFp2NUNSbDhlTHNTMkZ1cG9RNWtrMzJuUnMxcnNac08zQzBNSC1nVWhFUXhRVmZTMi1qMnpuTVhKM3RnaVVJNkd0SnF3SQ?oc=5",
+    "domain": "kotatv.com",
+    "outlet": "KOTA Territory News",
+    "tier": "local",
+    "published_at": "2026-12-17T21:15:00+00:00",
     "pathogens": [
-      "Polio"
+      "Measles"
     ],
-    "location": "Afghanistan",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 23,
+    "location": "Wyoming",
+    "score": 6.0,
+    "is_novel": true,
+    "related": 2,
     "score_reasons": [
-      "policy_topic"
+      "us",
+      "novel"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 4.0
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "6027a6c27bda",
@@ -955,6 +955,28 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
+  },
+  {
+    "id": "3f14faa0316b",
+    "title": "Afghanistan launches polio vaccination campaign but bans female health workers",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObkJTb2ZSa2xFRzdLWldNRmVsemJWbUJlMnM2b1V3cUVlRmtUUjFvZThsMm5OVFlYVlhPWGZ0V05aeE5JS2NrR3JiWTgtakx2Ri1sSzdGQmd1VnBQY0RrcDg0WFYzNEUwRlVvOFpPNzB3UEVJMmdIenZUWjZSUmtPOFR2bEZEODBYd0Y1UHVnLU5YZkttbVIzWXYtNVJxZ3d6YjlDaUhydXZHTkRaUHJ5Y19QbFJmblo0YWZRajhSX25RM0xhT2dXM2J1WDE4MGkzdEE?oc=5",
+    "domain": "apnews.com",
+    "outlet": "AP News",
+    "tier": "wire",
+    "published_at": "2026-12-16T13:13:00+00:00",
+    "pathogens": [
+      "Polio"
+    ],
+    "location": "Afghanistan",
+    "score": 7.0,
+    "is_novel": false,
+    "related": 23,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.0
   },
   {
     "id": "90b40680cf2a",
@@ -1019,26 +1041,6 @@
     "base_score": 3.0
   },
   {
-    "id": "89a737f4a205",
-    "title": "‘We’ve lost honor’: acting FDA head grilled by staff on vaccines and peptides",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTURDc3pUNEZDbU9MdVZrQmlPMVdUSUx2QTlJTTFwM3dSZlhxNXg5VWE4b3lkSDRJLS1LLXpxV0Flcm1NQ1dkYWwzblBjZGlTbnRaNFNFaEdxLTJ4UDNWWlZiZkJQNWt2c0JfQjE0TjZmdW1RZ0o2RlNNQzR5WDIwbEw1c01NY29QV0ZFaFUwS1VoRF8zVHhJb3lvdw?oc=5",
-    "domain": "theguardian.com",
-    "outlet": "The Guardian",
-    "tier": "national",
-    "published_at": "2026-12-17T21:13:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
     "id": "9483452df801",
     "title": "Diphtheria outbreak spreads to Gulf of Carpentaria communities",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTTk3T08xTndSUmdnQnM5QWw5Q09UWWFwZDRnRnlCVmhVdVV4ZTN0UVc0VzBxWTBidndxbzJjOWtHZnBsd3E0ZXU1azhXN3ZETHQ2U1BSZXJoaTh6Y3k0UnhqYUZNdG5EaXpoVU1aMDduRTJFZVA0eDFocGFDV25GOHlBNnBONUNpMjM2NjZpZFJYWVlCOUE0?oc=5",
@@ -1061,26 +1063,24 @@
     "base_score": 4.0
   },
   {
-    "id": "79b641b9b8c8",
-    "title": "CDC ends its probe into Salmonella outbreak linked to raw oysters",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGNMMmE5dzliQmU1b0YycE56ek1BeTF1MWdIbkh5akZFc1h4aVdVVWFQWnF4YWtFWjFTZmVBOFFGMEEtQXFSZVJOTmtmR2NrT1J4and6MjVMMlh6NXlxN3pEbXE5M2MzeDkzRU5vcFBxNWZiRW5CS3N6LWk3eUFOX21CMjVWMHBmQkRWb29NZm9tbTZPaDUyZzlPNA?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-17T21:51:00+00:00",
-    "pathogens": [
-      "Salmonella"
-    ],
+    "id": "89a737f4a205",
+    "title": "‘We’ve lost honor’: acting FDA head grilled by staff on vaccines and peptides",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTURDc3pUNEZDbU9MdVZrQmlPMVdUSUx2QTlJTTFwM3dSZlhxNXg5VWE4b3lkSDRJLS1LLXpxV0Flcm1NQ1dkYWwzblBjZGlTbnRaNFNFaEdxLTJ4UDNWWlZiZkJQNWt2c0JfQjE0TjZmdW1RZ0o2RlNNQzR5WDIwbEw1c01NY29QV0ZFaFUwS1VoRF8zVHhJb3lvdw?oc=5",
+    "domain": "theguardian.com",
+    "outlet": "The Guardian",
+    "tier": "national",
+    "published_at": "2026-12-17T21:13:00+00:00",
+    "pathogens": [],
     "location": "",
-    "score": 5.5,
+    "score": 3.5,
     "is_novel": false,
-    "related": 2,
+    "related": 0,
     "score_reasons": [
-      "policy"
+      "policy_topic"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 5.0
+    "topic": "policy",
+    "base_score": 3.5
   },
   {
     "id": "69ac4c9d6788",
@@ -1101,6 +1101,28 @@
     "ref": "",
     "topic": "policy",
     "base_score": 2.5
+  },
+  {
+    "id": "79b641b9b8c8",
+    "title": "CDC ends its probe into Salmonella outbreak linked to raw oysters",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGNMMmE5dzliQmU1b0YycE56ek1BeTF1MWdIbkh5akZFc1h4aVdVVWFQWnF4YWtFWjFTZmVBOFFGMEEtQXFSZVJOTmtmR2NrT1J4and6MjVMMlh6NXlxN3pEbXE5M2MzeDkzRU5vcFBxNWZiRW5CS3N6LWk3eUFOX21CMjVWMHBmQkRWb29NZm9tbTZPaDUyZzlPNA?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-17T21:51:00+00:00",
+    "pathogens": [
+      "Salmonella"
+    ],
+    "location": "",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 2,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
   },
   {
     "id": "bd500bca856d",
@@ -1297,25 +1319,5 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
-  },
-  {
-    "id": "a38adcc17275",
-    "title": "Cincinnati Public Schools tripled kindergarten vaccine rates, data suggests",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWHNaOXlGUHE1c083dEZVTzJvZ2F2cHlqNmJWX3V3Yy0wcktURDBiOC13NUZMNnpqVUw3V01HanhWTE1RSk1nZkhGQ2VlR1JaOU1BRFNXV0Z6ZVI1OUQ2c0F6OWF4YlFET3lHOVNWLVNLLVgxWHN4VURYZzF2SEVENll5TUQ4Z21raU1ra1dvb0pKVFpRMlhWYjBwNUNnYUczZkdrRzNZMl9DQThTRHVaaTBEMjJoQ0tQVlN4MjlKSFRBNkc5SUM0T2xWcFJnOFpORnQwUkp3?oc=5",
-    "domain": "cincinnati.com",
-    "outlet": "Cincinnati Enquirer",
-    "tier": "local",
-    "published_at": "2026-12-17T11:20:00+00:00",
-    "pathogens": [],
-    "location": "Ohio",
-    "score": 2.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 2.5
   }
 ]
