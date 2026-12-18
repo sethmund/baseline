@@ -215,7 +215,7 @@ def bars_svg(weekly: list) -> str:
 
 # ---- news ---------------------------------------------------------------------
 
-def news_for(meta: dict, name: str, news: list) -> list:
+def news_for(meta: dict, name: str, news: list, n: int = 8) -> list:
     labels = set(meta.get("news") or [name])
     words = [w.strip().lower() for w in meta.get("news_words", "").split(",") if w.strip()]
     hits = []
@@ -223,7 +223,7 @@ def news_for(meta: dict, name: str, news: list) -> list:
         title = item.get("title", "").lower()
         if labels & set(item.get("pathogens") or []) or any(re.search(rf"\b{re.escape(w)}", title) for w in words):
             hits.append(item)
-    return hits[:8]
+    return hits[:n]
 
 
 def news_html(items: list) -> str:
@@ -234,7 +234,7 @@ def news_html(items: list) -> str:
         when = it.get("published_at", "")[:10]
         try:
             d = dt.date.fromisoformat(when)
-            when = f"{d:%b} {d.day}"
+            when = f"{d:%b} {d.day}" if d.year == dt.date.today().year else f"{d:%b} {d.day}, {d.year}"
         except ValueError:
             pass
         url = it.get("url", "")
@@ -492,16 +492,41 @@ def description(name: str, r: dict | None, w: dict | None, cur: dict) -> str:
     return lead + " Weekly CDC counts, news, symptoms and case definition."
 
 
+# Display names for news pathogen labels that get a news-only page (a reference note's name: wins)
+NEWS_ONLY_NAMES = {
+    "Spotted fever": "Spotted fever rickettsiosis", "Naegleria": "Naegleria fowleri", "Mycoplasma": "Mycoplasma pneumoniae",
+    "Parvovirus": "Parvovirus B19", "Screwworm": "New World screwworm", "Unknown illness": "Unexplained illness clusters",
+    "Chandipura": "Chandipura virus", "MERS": "MERS", "HIV": "HIV", "HPV": "HPV", "Chagas": "Chagas disease",
+}
+
+
+def news_only_id(label: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "_", label.lower()).strip("_")
+
+
+def news_only_body(name: str, ref: dict, news: list) -> str:
+    """A disease CDC doesn't count weekly: the news the pipeline has kept for it, and the reference note."""
+    items = news_for(ref["meta"], name, news, n=15)
+    return f"""    <p class="dz-crumb"><a href="/">Home</a> / <a href="/disease/">Index</a></p>
+    <h1>{esc(name)}</h1>
+    <p class="week-dek">Tracked in the news · no weekly US counts</p>
+    {map_html(ref, name)}
+    {news_html(items) or '<section class="dz-news"><h2>In the news</h2><p class="dz-note">No stories yet.</p></section>'}
+    {reference_html(ref)}"""
+
+
 def index_body(entries: list) -> str:
-    """Every disease with a page, in four groups: weekly baseline diseases with this week's status, rare and
-    seasonal diseases with this year's count, the respiratory viruses with their 3-week change, and every other
-    weekly notifiable condition with this year's count."""
+    """Every disease with a page, in five groups: weekly baseline diseases with this week's status, rare and
+    seasonal diseases with this year's count, the respiratory viruses with their 3-week change, every other
+    weekly notifiable condition with this year's count, and diseases tracked only in the news with their
+    latest story's date."""
     def rows(kind):
         return "".join(f'<li><a href="/disease/{esc(i)}/">{esc(n)}</a><span class="{c}">{esc(s)}</span></li>'
                        for n, i, s, c, k in sorted(entries, key=lambda e: e[0].lower()) if k == kind)
     n = len(entries)
-    return (f'    <h1>Disease index</h1>\n    <p class="dz-lede">{n} diseases, from CDC data.</p>\n'
+    return (f'    <h1>Disease index</h1>\n    <p class="dz-lede">{n} diseases.</p>\n'
             f'    <h2 class="dz-group">Weekly baseline</h2>\n    <ul class="dz-index">{rows("baseline")}</ul>\n'
             f'    <h2 class="dz-group">Rare and seasonal</h2>\n    <ul class="dz-index">{rows("watch")}</ul>\n'
             f'    <h2 class="dz-group">Respiratory</h2>\n    <ul class="dz-index">{rows("resp")}</ul>\n'
-            f'    <h2 class="dz-group">Other notifiable conditions</h2>\n    <ul class="dz-index">{rows("other")}</ul>')
+            f'    <h2 class="dz-group">Other notifiable conditions</h2>\n    <ul class="dz-index">{rows("other")}</ul>\n'
+            f'    <h2 class="dz-group">In the news</h2>\n    <ul class="dz-index">{rows("news")}</ul>')

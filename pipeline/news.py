@@ -951,6 +951,27 @@ def archive_week_news(items: list[dict], week_dir: Path) -> None:
         write_json(path, top)
 
 
+HISTORY = PROCESSED / "news_history.json"
+HISTORY_KEEP = 20   # stories kept per disease
+
+
+def update_news_history(items: list[dict], path: Path = HISTORY, keep: int = HISTORY_KEEP) -> bool:
+    """The newest listed stories for each news pathogen, so a disease page keeps its news after the stories
+    leave the 60-story list (Chandipura's coverage was gone within days). Returns whether the file changed."""
+    old = load_json(path) if path.exists() else {}
+    hist = {k: {i["id"]: i for i in v} for k, v in old.items()}
+    for i in items:
+        rec = {k: i.get(k) for k in WEEK_FIELDS}
+        for p in i.get("pathogens") or []:
+            hist.setdefault(p, {})[i["id"]] = rec
+    new = {p: sorted(v.values(), key=lambda r: r.get("published_at") or "", reverse=True)[:keep]
+           for p, v in sorted(hist.items())}
+    if new == old and path.exists():
+        return False
+    write_json(path, new)
+    return True
+
+
 TRAVEL_NOTICE = re.compile(r"\bLevel [1-4]\b|Travel Health Notice|\bAreas at Risk\b|Practice (?:Enhanced|Usual) Precautions", re.I)
 
 
@@ -1044,6 +1065,7 @@ def run(fetch=http_get, out_dir: Path = PROCESSED, state_path: Path = STATE) -> 
     out_path = out_dir / "news.json"
     previous = load_json(out_path) if out_path.exists() else None
     changed = previous != json.loads(json.dumps(items))
+    update_news_history(items, out_dir / "news_history.json")
     if changed:
         write_json(out_path, items)
         write_json(state_path, st, compact=True)
