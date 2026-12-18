@@ -398,6 +398,13 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
     if "US" not in areas:
         return []
     news = load_json(data_dir / "news.json") if (data_dir / "news.json").exists() else []
+    # today's list plus each disease's kept history, newest first, so a page keeps its news after the
+    # stories leave the 60-story list
+    history = load_json(data_dir / "news_history.json") if (data_dir / "news_history.json").exists() else {}
+    pool = {i["id"]: i for stories in history.values() for i in stories}
+    pool.update({i["id"]: i for i in news})
+    news = sorted(pool.values(), key=lambda i: i.get("published_at") or "", reverse=True)
+    covered: set[str] = set()   # news pathogen labels some page already shows
     template = (WEB / "disease.html").read_text(encoding="utf-8")
     cur = summary["current"]
     us = areas["US"]
@@ -416,6 +423,7 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
         name = ref["meta"].get("name") or name
         if not ref["meta"].get("news") and news_tags.get(did):   # news pathogen tags from config, for "other" pages
             ref["meta"]["news"] = news_tags[did]
+        covered |= set(ref["meta"].get("news") or [name])
         r = us["results"].get(did) if d else None
         if d:
             body = disease_pages.baseline_body(dict(d, name=name), summary, areas, ref, news)
@@ -462,6 +470,7 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
             continue
         did = v["id"]
         ref = disease_pages.load_reference(did)
+        covered |= set(ref["meta"].get("news") or [v["name"]])
         body = disease_pages.resp_body(v, info, ref, news)
         line = f"{round(info['last']):,} hospital admissions, week ending {disease_pages.fmt_day(info['last_date'])}"
         if info["change"] is not None:
@@ -482,6 +491,34 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
         (folder / "index.html").write_text(render(template, page), encoding="utf-8")
         pages.append(rel)
         entries.append((v["name"], did, disease_pages.resp_label(info), "st-above" if (info["change"] or 0) > 10 else "", "resp"))
+    # every other disease the news pipeline tracks: a news-only page (its kept news and a reference note)
+    taken = {e[1] for e in entries}
+    for label in sorted(set(load_json(CONFIG / "news.json")["pathogens"].values()) - covered):
+        did = disease_pages.news_only_id(label)
+        if not SAFE_CODE.match(did) or did in taken:
+            continue
+        ref = disease_pages.load_reference(did)
+        ref["meta"].setdefault("news", [label])
+        if not ref["meta"]["news"]:
+            ref["meta"]["news"] = [label]
+        name = ref["meta"].get("name") or disease_pages.NEWS_ONLY_NAMES.get(label, label)
+        hits = disease_pages.news_for(ref["meta"], name, news, n=15)
+        folder = out / "disease" / did
+        folder.mkdir(parents=True, exist_ok=True)
+        rel = f"disease/{did}/"
+        desc = f"{name}: the latest news{', symptoms and how it spreads' if ref['sections'] else ''}."
+        page = dict(values, PAGE_TITLE=html.escape(name), PAGE_URL=rel, PAGE_DESC=html.escape(desc),
+                    OG_IMAGE=html.escape(f"{base}/assets/img/og-default.png"),
+                    PAGE_BODY=disease_pages.news_only_body(name, ref, news))
+        (folder / "index.html").write_text(render(template, page), encoding="utf-8")
+        pages.append(rel)
+        newest = (hits[0].get("published_at") or "")[:10] if hits else ""
+        try:
+            d0 = dt.date.fromisoformat(newest)
+            label_txt = f"latest {d0:%b} {d0.day}" + ("" if d0.year == cur["year"] else f", {d0.year}")
+        except ValueError:
+            label_txt = "no stories yet"
+        entries.append((name, did, label_txt, "", "news"))
     # newest matched headlines per disease, for the In focus cards on the home page
     (out / "data" / "disease_news.json").write_text(json.dumps(latest, separators=(",", ":")), encoding="utf-8")
     page = dict(values, PAGE_TITLE="Disease index", PAGE_URL="disease/",

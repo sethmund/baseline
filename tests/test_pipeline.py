@@ -1073,3 +1073,26 @@ def test_dropped_stories_are_logged_with_their_reason(tmp_path):
     # once a story makes the list it leaves the log
     news.update_dropped_log([], [{"url": "https://www.wabx.net/2"}], cfg, NOW, path)
     assert [e["title"] for e in load_json(path)["stories"]] == ["Cancer vaccine trial enrolls first patient"]
+
+
+def test_news_history_keeps_each_diseases_newest_stories(tmp_path):
+    mk = lambda n, p, day: {"id": str(n), "title": f"Story {n}", "url": f"https://x.com/{n}", "domain": "x.com",
+                            "outlet": "X", "tier": "local", "published_at": f"2026-12-{day:02d}T12:00:00+00:00",
+                            "pathogens": p, "location": "", "score": 5, "related": 0, "topic": ""}
+    path = tmp_path / "h.json"
+    assert news.update_news_history([mk(1, ["Typhus"], 1), mk(2, ["Chandipura", "Nipah"], 2)], path, keep=2)
+    news.update_news_history([mk(3, ["Typhus"], 3), mk(4, ["Typhus"], 4)], path, keep=2)   # story 1 leaves the list
+    h = load_json(path)
+    assert [i["id"] for i in h["Typhus"]] == ["4", "3"] and h["Chandipura"][0]["id"] == "2" == h["Nipah"][0]["id"]
+    assert not news.update_news_history([], path, keep=2)   # nothing new, nothing written
+
+
+def test_news_only_pages_cover_every_tracked_disease():
+    from pipeline import disease_pages
+    assert disease_pages.news_only_id("Spotted fever") == "spotted_fever"
+    ref = disease_pages.load_reference("typhus")
+    body = disease_pages.news_only_body("Typhus", ref, [{"title": "Flea-borne typhus cases rise", "url": "https://x.com/t",
+                                                          "pathogens": ["Typhus"], "published_at": "2026-12-12"}])
+    assert "Flea-borne typhus cases rise" in body and "Rickettsia typhi" in body
+    assert "No stories yet" in disease_pages.news_only_body("Bourbon virus", disease_pages.load_reference("bourbon_virus"), [])
+    assert "In the news" in disease_pages.index_body([("Typhus", "typhus", "latest Dec 18", "", "news")])
