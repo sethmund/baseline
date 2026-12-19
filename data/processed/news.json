@@ -37,7 +37,7 @@
     "location": "Indiana",
     "score": 11.5,
     "is_novel": false,
-    "related": 91,
+    "related": 92,
     "score_reasons": [
       "mortality",
       "us",
@@ -243,7 +243,7 @@
     "location": "Mozambique",
     "score": 8.5,
     "is_novel": true,
-    "related": 36,
+    "related": 37,
     "score_reasons": [
       "novel"
     ],
@@ -729,6 +729,26 @@
     "base_score": 4.0
   },
   {
+    "id": "7e0e87dc3147",
+    "title": "Gov. Kathy Hochul signs New York law protecting health care providers who administer vaccines",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMzBUU252Y0tBT1ZIVGJYRUxucDg3TlhhdHdpMkx5Y1hnUFNfbGpBcDUtMVBFZmplSFFBb3l1TF9JejNVdXprdWNLbWFUZXktNzJBNWlZMk55cDFIQW9Db3ZUdm4xNjhNTjBzVmcxdjlyUlByZF9fV3N1d3RuUXdjZUc1a2hLLUNiWHEtSG5kZ09mSTIzeTJOd1pzTkRHTk5EY0hCdnBlMXVWQlh3bHE5N0RFTF9TLUg1U0tEcnNqLTc4V1ZrSVI4TFZRWlUxNW1JWlkyZ25ZQ0x4MW16cVJiNTdic2JGV1M3eEhOcw?oc=5",
+    "domain": "news12.com",
+    "outlet": "News12 | Long Island",
+    "tier": "local",
+    "published_at": "2026-12-18T18:56:15+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 2,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
+  },
+  {
     "id": "4855f7acc03a",
     "title": "'Real-life consequences': Pennsylvania Gov. Shapiro, RFK Jr. spar over measles-associated deaths",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTJ5Ukw2X0ZnT1VaWVdSaklNd2lEWGl2VmR6NncyeDBMYzhMamwwcHBsWURQYmxBT3hYdjN5Y1FjdUtrRjNxMHQ4R2hfd296amhSVTFta2FsUUJ2TjJLYkE3dW9aWTRVYnVNeHRHM01sY195NEY5MXZxUXZhUEU1UnVHM2NmWjN4eXpiYUMteTFaZGpjN3VtTjRTNjBQY19wN21MNNIBqgFBVV95cUxPRTUwYmhwOUcyV2R1b1RTV0Ytek95RkRyYnUwRjBRMDRkTUw2dXdyRnVNWHpJR0Nvd2hZVWl2V0pVRXJWQjNyY3FITXdBb0JMN0twbXRGYW43ZFR3SmZkb3JXQmw0VGNDVTB5eHFXeE1TMl9tVW85WUFiTk9MOGtVVEZCelphTUdhWDY0YVprem81ZG5BcG5DTVlsT1AxeFZYQ2h3RGxCeGU2dw?oc=5",
@@ -813,26 +833,6 @@
     "ref": "",
     "topic": "",
     "base_score": 3.5
-  },
-  {
-    "id": "7e0e87dc3147",
-    "title": "Gov. Kathy Hochul signs New York law protecting health care providers who administer vaccines",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMzBUU252Y0tBT1ZIVGJYRUxucDg3TlhhdHdpMkx5Y1hnUFNfbGpBcDUtMVBFZmplSFFBb3l1TF9JejNVdXprdWNLbWFUZXktNzJBNWlZMk55cDFIQW9Db3ZUdm4xNjhNTjBzVmcxdjlyUlByZF9fV3N1d3RuUXdjZUc1a2hLLUNiWHEtSG5kZ09mSTIzeTJOd1pzTkRHTk5EY0hCdnBlMXVWQlh3bHE5N0RFTF9TLUg1U0tEcnNqLTc4V1ZrSVI4TFZRWlUxNW1JWlkyZ25ZQ0x4MW16cVJiNTdic2JGV1M3eEhOcw?oc=5",
-    "domain": "news12.com",
-    "outlet": "News12 | Long Island",
-    "tier": "local",
-    "published_at": "2026-12-18T18:56:15+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.25,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
   },
   {
     "id": "4754d19082be",
@@ -1033,6 +1033,26 @@
     "ref": "",
     "topic": "",
     "base_score": 8.0
+  },
+  {
+    "id": "808ab973ef69",
+    "title": "Alabama Vaccine Proposal Could Affect Workers and Employers Across the State",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFhBUXRpbGZhc2Z2Qk9UVlVOQy15RDlUVk1KMVdlOEFyVHNlakRLVFp2UTJHV2diZlBYR2RiWXpWYVhwVmFIWU5aaTJ4NFNSRlBuMFJJODJpRE9ZeFl2M19RN19WWGttS0E2aGlnQi1zbXBYd1M4SXowSDgzVnR4bUNzR3dZdkk?oc=5",
+    "domain": "weisradio.com",
+    "outlet": "weisradio.com",
+    "tier": "local",
+    "published_at": "2026-12-18T22:31:33+00:00",
+    "pathogens": [],
+    "location": "Alabama",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 2.5
   },
   {
     "id": "368981c1d024",
@@ -1317,28 +1337,5 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.0
-  },
-  {
-    "id": "ffa6743ddc22",
-    "title": "Measles Cases Top 2,600 in One State After US Loses Elimination Status",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNl85TGZHYmEtMnBSalNhaFo4ZjRGWFNVTUlUbUJ2SmtrNUgtdGtCUllLb3pUYjR2b29sZ0NpcVlWaDdYV25lT2dHLUxuMnpqS2xNY3cxbXFvcS1KNGl1ajhrNG51c1F5Qzd6ZzAtMFcyZlBKY2o1UkhoR3g1RTFkSmhqR3FuOTIxSlI5c0FEWFFIcVNIaWlvNlRBd2ZscHFDanZISmNR?oc=5",
-    "domain": "newsweek.com",
-    "outlet": "Newsweek",
-    "tier": "local",
-    "published_at": "2026-12-19T18:14:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
   }
 ]
