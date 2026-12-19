@@ -580,6 +580,8 @@
     {
       "name": "exposure_notice",
       "weight": -5.0,
+      "_unless": "Headlines that also report a confirmed case, a death or a hospitalization are case reports, not exposure alerts.",
+      "unless": "\\b(?:confirm(?:ed|s)|tests? positive|tested positive|new cases?|(?:first|second|third|\\d+(?:st|nd|rd|th)) (?:\\w+ )?cases?|cases? (?:of|in)|deaths?|dies|died|hospitali[sz]ed)\\b",
       "pattern": "\\b(?:possible|potential) (?:\\w+ )?exposures?\\b|\\bexposure (?:sites?|locations?|alerts?|warnings?|notices?)\\b|\\bwarns? (?:of|about) (?:possible |potential )?(?:\\w+ )?exposures?\\b|\\bwarned (?:of|about) (?:possible |potential )?(?:\\w+ )?exposures?\\b|\\bmay have been exposed\\b"
     },
     {

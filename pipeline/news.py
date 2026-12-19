@@ -274,6 +274,13 @@ def fetch_all(cfg: dict, fetch=http_get, pause: float = 1.0) -> tuple[list[dict]
 
 # --- scoring --------------------------------------------------------------------------
 
+def compile_scoring(cfg: dict) -> dict:
+    """boosts and penalties with their patterns compiled; a penalty's optional "unless" pattern exempts a headline."""
+    return {k: [{**s, "rx": re.compile(s["pattern"], re.I),
+                 "unless_rx": re.compile(s["unless"], re.I) if s.get("unless") else None} for s in cfg[k]]
+            for k in ("boosts", "penalties")}
+
+
 def score_item(item: dict, cfg: dict, compiled: dict) -> tuple[float, list[str]]:
     hay = item["title"] + " " + item.get("text", "")
     score = cfg["tier_weights"][item["tier"]]
@@ -289,7 +296,7 @@ def score_item(item: dict, cfg: dict, compiled: dict) -> tuple[float, list[str]]
     for s in compiled["penalties"]:
         if policy and s["name"] == "research_coverage":   # a study on exemptions or a trial result is the story here
             continue
-        if s["rx"].search(item["title"]):
+        if s["rx"].search(item["title"]) and not (s.get("unless_rx") and s["unless_rx"].search(item["title"])):
             score += s["weight"]
             hits.append(s["name"])
     if item["domain"] in cfg["press_wire_domains"] and not re.search(cfg["press_wire_exempt"], hay, re.I):
@@ -352,11 +359,14 @@ def same_death_place(pairs: dict, pathogen: str, deaths: int, when: dt.datetime,
     return ""
 
 
-def track_outbreak(pairs: dict, key: str, item: dict, deaths: int, death_update: bool) -> None:
-    """Running record of one (pathogen, place): when it was last reported and its highest death count so far."""
+def track_outbreak(pairs: dict, key: str, item: dict, deaths: int, death_update: bool, county: str = "") -> None:
+    """Running record of one (pathogen, place): when it was last reported, the counties its stories named and
+    when, and its highest death count so far."""
     p = pairs.setdefault(key, {"item_id": item["id"], "tier": item["tier"], "max_number": 0})
     if item["published_at"] >= p.get("last_seen", ""):
         p["last_seen"] = item["published_at"]
+    if county and item["published_at"] >= p.setdefault("counties", {}).get(county, ""):
+        p["counties"][county] = item["published_at"]
     if death_update:
         p["max_deaths"] = deaths
         p["deaths_ref"] = {k: item[k] for k in ("title", "url", "outlet", "published_at")}
@@ -556,7 +566,7 @@ def rescore_headline(i: dict, cfg: dict, compiled: dict, st: dict, listed: dict 
     for pen in compiled["penalties"]:
         if pen["name"] in reasons or (policy and pen["name"] == "research_coverage"):
             continue
-        if pen["rx"].search(i["title"]):
+        if pen["rx"].search(i["title"]) and not (pen.get("unless_rx") and pen["unless_rx"].search(i["title"])):
             delta += pen["weight"]
             reasons.append(pen["name"])
     if "aggregator" not in reasons and is_aggregator(i.get("domain", ""), cfg):
@@ -605,7 +615,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     feed_only = {registered_domain(d) for d in cfg.get("feed_only_domains", [])}
     direct_ids = {f["id"] for f in cfg["tier1_direct"]}
     direct_names = {f["domain"]: f["outlet"] for f in cfg["tier1_direct"] if f.get("outlet")}
-    compiled = {k: [{**s, "rx": re.compile(s["pattern"], re.I)} for s in cfg[k]] for k in ("boosts", "penalties")}
+    compiled = compile_scoring(cfg)
     pol = cfg.get("policy", {})
     policy_rx = re.compile(pol["pattern"], re.I) if pol.get("pattern") else None
     anchor_rx = re.compile(pol["anchors"], re.I) if pol.get("anchors") else None
@@ -807,6 +817,13 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         prior_pair = prev if prev and prev.get("item_id") != item["id"] else None
         if pair_key and (not prior_pair or prior_pair["last_seen"] < novelty_cut):
             novel = True
+        # a county the outbreak's earlier stories didn't name: measles reaching King County is news even while
+        # Washington's measles is already a running story
+        m_county = COUNTY.search(r["title"])
+        county = m_county.group(0) if m_county else ""
+        if (pair_key and prior_pair and county and not is_policy
+                and prior_pair.get("counties", {}).get(county, "") < novelty_cut):
+            novel = True
         if novel:
             score += 3.0
             hits.append("novel")
@@ -841,7 +858,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
 
         prev_seen = prev.get("last_seen", "") if prev else ""
         if pair_key:
-            track_outbreak(st["pairs"], pair_key, item, deaths, death_update)
+            track_outbreak(st["pairs"], pair_key, item, deaths, death_update, county)
         # a newer death count also retires the older report of the same outbreak, however old it is
         if prev and prev.get("item_id") in kept and (prev_seen >= cluster_cut or death_update):
             bigger = number > prev.get("max_number", 0) or death_update
@@ -921,6 +938,11 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     # best one fills, instead of being lost once its URL is remembered as seen
     shown = {i["id"] for i in ranked}
     st["items"] = ranked + [i for i in full if i["id"] not in shown][: cfg["max_items"]]
+    stored = {i["id"] for i in st["items"]}
+    for i in full:   # cleared the cutoff but ranked below everything kept: gone, so say so
+        if i["id"] not in stored and i.get("published_at", "") >= (now - dt.timedelta(days=1)).isoformat():
+            drop(i, "ranked_out", f"score {i['score']}, below the {len(stored)} stories kept",
+                 score=i["score"], score_reasons=i.get("score_reasons", []))
     prune_state(st, now, cfg["novelty_days"] + 1)
     return ranked
 
