@@ -636,6 +636,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             if i["published_at"] >= window.isoformat() and registered_domain(i["domain"]) not in paper_domains}
     blocked = {d.lower() for d in cfg.get("blocked_sources", [])}
     blocked_names = {n.lower() for n in cfg.get("blocked_outlet_names", [])}
+    ai_rx = re.compile(cfg["ai_generated"], re.I) if cfg.get("ai_generated") else None   # "Powered by GeneOnline AI"
     listed: dict[str, list[str]] = {}
     for i in kept.values():
         if i.get("pathogens"):
@@ -645,6 +646,10 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         ov = overrides.get(i.get("url", "")) or overrides.get(canonical_url(i.get("url", ""))) or {}
         if ov.get("hide") or blocked_source(i["domain"], i["outlet"], blocked, blocked_names):
             drop(i, "hidden" if ov.get("hide") else "blocked_source", "removed from the list")
+            del kept[k]
+            continue
+        if ai_rx and ai_rx.search(i["title"]):
+            drop(i, "ai_generated", "removed from the list")
             del kept[k]
             continue
         i["title"] = clean_title(i["title"])
@@ -736,6 +741,9 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         r = {**r, "domain": domain}
         if blocked_source(domain, r.get("outlet", ""), blocked, blocked_names):   # social media posts aren't news sources
             drop(r, "blocked_source")
+            continue
+        if ai_rx and ai_rx.search(r["title"] + " " + (r.get("text") or "")):   # AI-written rewrites aren't reporting
+            drop(r, "ai_generated")
             continue
         if registered_domain(domain) in paper_domains:   # journal articles and preprints aren't news
             drop(r, "journal_article")
@@ -979,12 +987,19 @@ HISTORY = PROCESSED / "news_history.json"
 HISTORY_KEEP = 20   # stories kept per disease
 
 
-def update_news_history(items: list[dict], path: Path = HISTORY, keep: int = HISTORY_KEEP) -> bool:
+def update_news_history(items: list[dict], path: Path = HISTORY, keep: int = HISTORY_KEEP, cfg: dict | None = None) -> bool:
     """The newest kept stories (listed or in reserve) for each news pathogen, so a disease page keeps its news after the stories
     leave the 60-story list (Chandipura's coverage was gone within days). Returns whether the file changed."""
     old = load_json(path) if path.exists() else {}
-    hist = {k: {i["id"]: i for i in v} for k, v in old.items()}
+    blocked = {d.lower() for d in (cfg or {}).get("blocked_sources", [])}
+    names = {n.lower() for n in (cfg or {}).get("blocked_outlet_names", [])}
+    ai_rx = re.compile(cfg["ai_generated"], re.I) if cfg and cfg.get("ai_generated") else None
+    ok = lambda i: not blocked_source(i.get("domain", ""), i.get("outlet", ""), blocked, names) and not (
+        ai_rx and ai_rx.search(i.get("title", "")))   # a site blocked later leaves the history too
+    hist = {k: {i["id"]: i for i in v if ok(i)} for k, v in old.items()}
     for i in items:
+        if not ok(i):
+            continue
         rec = {k: i.get(k) for k in WEEK_FIELDS}
         for p in i.get("pathogens") or []:
             hist.setdefault(p, {})[i["id"]] = rec
@@ -1095,7 +1110,7 @@ def run(fetch=http_get, out_dir: Path = PROCESSED, state_path: Path = STATE) -> 
     previous = load_json(out_path) if out_path.exists() else None
     changed = previous != json.loads(json.dumps(items))
     # every story kept, the reserve included: a disease page lists its own stories, not only the top 60
-    update_news_history(st.get("items", items), out_dir / "news_history.json")
+    update_news_history(st.get("items", items), out_dir / "news_history.json", cfg=cfg)
     if changed:
         write_json(out_path, items)
         write_json(state_path, st, compact=True)

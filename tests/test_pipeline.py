@@ -1140,3 +1140,28 @@ def test_story_dropped_for_its_score_is_reconsidered(tmp_path):
     strict = {**cfg, "min_score": 99}
     assert news.process(raw, strict, st, NOW) == []
     assert [i["title"] for i in news.process(raw, cfg, st, NOW)] == ["Measles confirmed in Ohio infant"]
+
+
+def test_ai_rewrites_and_aggregators_are_dropped(tmp_path):
+    U = dt.timezone.utc
+    mk = lambda t, d, o, n, text="": {"title": t, "link": f"https://www.{d}/{n}", "domain": d, "outlet": o,
+                                       "published": NOW - dt.timedelta(hours=n), "text": text, "feed": "t3_gnews_0",
+                                       "tier_hint": 3}
+    raw = [mk("Measles cases climb to 140 in Ohio outbreak", "geneonline.com", "GeneOnline", 1),
+           mk("Measles cases climb to 141 in Ohio outbreak", "newsbreak.com", "NewsBreak", 2),
+           mk("Dengue cases surge in Florida", "example-health.com", "Example Health", 3, "Powered by Example AI."),
+           mk("Measles cases climb to 140 in Ohio", "wkyc.com", "WKYC", 4)]
+    drops = []
+    out = news.process(raw, load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json"), NOW, drops=drops)
+    assert [i["domain"] for i in out] == ["wkyc.com"]
+    assert sorted(d["reason"] for d in drops) == ["ai_generated", "blocked_source", "blocked_source"]
+
+
+def test_history_drops_sites_blocked_later(tmp_path):
+    path = tmp_path / "h.json"
+    rec = lambda n, d: {"id": n, "title": f"Story {n}", "url": f"https://{d}/{n}", "domain": d, "outlet": d,
+                        "tier": "local", "published_at": "2026-12-10", "pathogens": ["Measles"], "location": "",
+                        "score": 5, "related": 0, "topic": ""}
+    news.update_news_history([rec("1", "geneonline.com"), rec("2", "wkyc.com")], path)   # before the block
+    news.update_news_history([], path, cfg=load_json(CONFIG / "news.json"))
+    assert [r["domain"] for r in load_json(path)["Measles"]] == ["wkyc.com"]

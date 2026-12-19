@@ -595,7 +595,9 @@
     "businesswire.com",
     "globenewswire.com"
   ],
-  "_aggregator_domains": "Sites that repost or rewrite other outlets' stories. They still show up, but rank below the original reporting.",
+  "_aggregator_domains": "Sites that repost or rewrite other outlets' stories. All are also in blocked_sources now; the penalty stays for any added here only.",
+  "_ai_generated": "Stories whose headline or summary says they were written by AI are dropped, whatever the site.",
+  "ai_generated": "\\bpowered by [\\w .-]{0,30}\\bAI\\b|\\bAI[- ]generated\\b|\\bgenerated (?:by|with|using) (?:AI|artificial intelligence)\\b|\\bwritten (?:by|with) (?:AI|artificial intelligence)\\b|\\bthis (?:article|story|summary) was (?:created|produced|written|generated) (?:by|with|using) (?:AI|an AI)",
   "aggregator_domains": [
     "newsbreak.com",
     "biztoc.com",
@@ -771,7 +773,7 @@
     "ecdc.europa.eu"
   ],
   "_feed_only_domains": "Agencies with their own feeds above. Search results from these sites are mostly evergreen topic and update pages, so only their feeds are used.",
-  "_blocked_sources": "Not news sources: social media posts, and data/chart sites (Our World in Data). Dropped by domain, or by outlet name when Google News hides the domain.",
+  "_blocked_sources": "Not news sources: social media posts, data/chart sites (Our World in Data), aggregators and syndication feeds, AI-written rewrite sites (GeneOnline, Bioengineer.org), content farms, and outlets that publish misinformation. Dropped by domain, or by outlet name when Google News hides the domain.",
   "blocked_sources": [
     "instagram.com",
     "facebook.com",
@@ -791,7 +793,31 @@
     "snapchat.com",
     "t.me",
     "telegram.org",
-    "ourworldindata.org"
+    "ourworldindata.org",
+    "geneonline.com",
+    "bioengineer.org",
+    "newsbreak.com",
+    "biztoc.com",
+    "headtopics.com",
+    "newsnow.co.uk",
+    "ground.news",
+    "flipboard.com",
+    "inkl.com",
+    "biggo.com",
+    "newswav.com",
+    "tradingview.com",
+    "scanx.trade",
+    "natureworldnews.com",
+    "techtimes.com",
+    "healthandme.com",
+    "thecooldown.com",
+    "wisevoter.com",
+    "secretsreporter.com",
+    "breakingthenews.net",
+    "balleralert.com",
+    "gayety.com",
+    "medium.com",
+    "publichealthpolicyjournal.com"
   ],
   "blocked_outlet_names": [
     "Instagram",
