@@ -1180,3 +1180,17 @@ def test_history_keeps_30_days_and_pages_show_15_then_more(tmp_path):
     from pipeline import disease_pages
     html = disease_pages.news_html(kept)
     assert html.count("<li>") == 18 and "More news (3)" in html
+
+
+def test_bluesky_tag_lines_and_hashtag_links():
+    items = [{"id": "1", "title": "US issues level 2 health alert for Cuba over chikungunya cases",
+              "pathogens": ["Chikungunya"], "location": "Cuba", "domain": "a.com"},
+             {"id": "2", "title": "Senate hearing on vaccine schedule", "pathogens": [], "location": "",
+              "topic": "policy", "domain": "b.com"},
+             {"id": "3", "title": "E. coli outbreak grows to 44", "pathogens": ["E. coli"], "location": "Ohio", "domain": "c.com"}]
+    text = bluesky.post_text(items)
+    assert text.startswith("#Chikungunya · Cuba\nUS issues") and "Health policy\nSenate" in text and "#Ecoli · Ohio" in text
+    facets = bluesky.tag_facets(text, items)
+    raw = text.encode()
+    assert [raw[f["index"]["byteStart"]:f["index"]["byteEnd"]].decode() for f in facets] == ["#Chikungunya", "#Ecoli"]
+    assert bluesky.hashtag("Hepatitis B") == "HepatitisB" and bluesky.hashtag("Unknown illness") == ""

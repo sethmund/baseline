@@ -1,7 +1,8 @@
 """Post the news list's new top stories to Bluesky, once per update.
 
 Every 3 hours (its own workflow) it posts the two highest-ranked stories in news.json that haven't been
-posted before, from two different sources, as one post: their headlines, with a link card to the site's News page (most story links are
+posted before, from two different sources, as one post: each headline under a tag line naming the disease (as a
+hashtag) and the place, with a link card to the site's News page (most story links are
 Google News redirects, which make bad link cards). With nothing left to post, it posts nothing. Needs BSKY_HANDLE and BSKY_APP_PASSWORD; without them it does nothing.
 """
 from __future__ import annotations
@@ -10,6 +11,7 @@ import datetime as dt
 import json
 import logging
 import os
+import re
 import urllib.request
 from pathlib import Path
 
@@ -23,8 +25,41 @@ LIMIT = 300          # Bluesky's limit, in graphemes; headlines are almost all p
 KEEP_DAYS = 14       # how long a posted story is remembered
 
 
+# hashtags for disease labels whose plain form makes a poor tag; others drop spaces and punctuation
+HASHTAGS = {"E. coli": "Ecoli", "Unknown illness": "", "COVID-19": "COVID19", "Rift Valley fever": "RiftValleyFever",
+            "Lyme disease": "LymeDisease", "Yellow fever": "YellowFever", "Lassa fever": "LassaFever"}
+
+
+def hashtag(label: str) -> str:
+    """'Hepatitis B' -> 'HepatitisB'; '' when the disease makes no useful tag."""
+    if label in HASHTAGS:
+        return HASHTAGS[label]
+    return "".join(w[:1].upper() + w[1:] for w in re.split(r"[^A-Za-z0-9]+", label) if w)
+
+
+def tag_line(item: dict) -> str:
+    """'#Chikungunya · Cuba': what the story is about and where, before the headline."""
+    label = (item.get("pathogens") or [""])[0]
+    tag = hashtag(label) if label else ""
+    what = f"#{tag}" if tag else (label or ("Health policy" if item.get("topic") == "policy" else ""))
+    return " · ".join(x for x in (what, item.get("location") or "") if x)
+
+
 def story_line(item: dict) -> str:
-    return item["title"].strip()   # headline only; the outlet would eat into the 300 characters
+    head = tag_line(item)   # no outlet: it would eat into the 300 characters
+    return f"{head}\n{item['title'].strip()}" if head else item["title"].strip()
+
+
+def tag_facets(text: str, items: list[dict]) -> list[dict]:
+    """Bluesky only links a hashtag given its byte range in the post's text."""
+    out, raw = [], text.encode("utf-8")
+    for tag in dict.fromkeys(hashtag(i["pathogens"][0]) for i in items if i.get("pathogens")):
+        if not tag:
+            continue
+        for m in re.finditer(rb"(?<![\w#])#" + re.escape(tag.encode()) + rb"(?![\w])", raw):
+            out.append({"index": {"byteStart": m.start(), "byteEnd": m.end()},
+                        "features": [{"$type": "app.bsky.richtext.facet#tag", "tag": tag}]})
+    return out
 
 
 def shorten(title: str, n: int) -> str:
@@ -99,13 +134,13 @@ class Client:
             {"repo": self.did, "collection": "app.bsky.feed.post", "record": record}).encode())
 
 
-def build_record(text: str, site: dict, thumb: dict | None, now: dt.datetime) -> dict:
+def build_record(text: str, site: dict, thumb: dict | None, now: dt.datetime, facets: list | None = None) -> dict:
     external = {"uri": site["base_url"].rstrip("/") + "/news/", "title": f"News · {site['title']}",
                 "description": "Infectious disease news and health politics, updated throughout the day."}
     if thumb:
         external["thumb"] = thumb
     return {"$type": "app.bsky.feed.post", "text": text, "langs": ["en"],
-            "createdAt": now.isoformat().replace("+00:00", "Z"),
+            "createdAt": now.isoformat().replace("+00:00", "Z"), **({"facets": facets} if facets else {}),
             "embed": {"$type": "app.bsky.embed.external", "external": external}}
 
 
@@ -135,7 +170,8 @@ def run(news_path: Path = PROCESSED / "news.json", state_path: Path = STATE, cli
     except Exception as exc:  # a card without a picture is still a post
         log.warning("bluesky: image upload failed: %s", str(exc)[:200])
         thumb = None
-    record = build_record(post_text(fresh), site, thumb, now)
+    text = post_text(fresh)
+    record = build_record(text, site, thumb, now, tag_facets(text, fresh))
     client.post(record)
     for i in fresh:
         state["posted"][i["id"]] = now.isoformat()
