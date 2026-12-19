@@ -1096,3 +1096,47 @@ def test_news_only_pages_cover_every_tracked_disease():
     assert "Flea-borne typhus cases rise" in body and "Rickettsia typhi" in body
     assert "No stories yet" in disease_pages.news_only_body("Bourbon virus", disease_pages.load_reference("bourbon_virus"), [])
     assert "In the news" in disease_pages.index_body([("Typhus", "typhus", "latest Dec 18", "", "news")])
+
+
+def test_exposure_penalty_spares_case_reports():
+    cfg = load_json(CONFIG / "news.json")
+    hits = lambda t: news.score_item({"title": t, "tier": "local", "domain": "kiro7.com"}, cfg, news.compile_scoring(cfg))[1]
+    assert "exposure_notice" not in hits("Measles confirmed in King County infant, possible exposure reported at Seattle locations")
+    assert "exposure_notice" in hits("Possible measles exposure at Sea-Tac Airport, health officials say")
+
+
+def test_new_county_in_a_running_outbreak_counts_as_new(tmp_path):
+    U = dt.timezone.utc
+    mk = lambda t, d, day: {"title": t, "link": f"https://www.{d}/{day}", "domain": d, "outlet": d,
+                            "published": dt.datetime(2026, 11, day, 12, tzinfo=U), "text": "", "feed": "t3_gnews_0",
+                            "tier_hint": 3}
+    cfg, st = load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json")
+    news.process([mk("Spokane County measles cases climb to 5 in Washington", "krem.com", 20)], cfg, st, NOW)
+    out = news.process([mk("Measles confirmed in King County infant in Washington", "kiro7.com", 27),
+                        mk("Spokane County measles case reported in Washington school", "kxly.com", 27)], cfg, st, NOW)
+    novel = {i["title"][:30]: "novel" in i["score_reasons"] for i in out if "Washington" in i["title"]}
+    assert novel.get("Measles confirmed in King Coun") is True
+    assert novel.get("Spokane County measles case re", False) is False
+
+
+def test_ranked_out_stories_are_logged(tmp_path):
+    U = dt.timezone.utc
+    cfg = load_json(CONFIG / "news.json")
+    cfg["max_items"] = 1
+    raw = [{"title": f"{s} cases climb in {st}", "link": f"https://www.x{n}.com/a", "domain": f"x{n}.com",
+            "outlet": f"X{n}", "published": NOW - dt.timedelta(hours=n), "text": "", "feed": "t3_gnews_0", "tier_hint": 3}
+           for n, (s, st) in enumerate([("Measles", "Ohio"), ("Mumps", "Iowa"), ("Pertussis", "Utah")])]
+    drops = []
+    news.process(raw, cfg, news.load_state(tmp_path / "s.json"), NOW, drops=drops)
+    assert sum(d["reason"] == "ranked_out" for d in drops) == 1   # 1 listed, 1 in reserve, 1 gone
+
+
+def test_story_dropped_for_its_score_is_reconsidered(tmp_path):
+    """A rule change can list a story an earlier run scored too low (KIRO's King County measles case)."""
+    U = dt.timezone.utc
+    raw = [{"title": "Measles confirmed in Ohio infant", "link": "https://www.wkyc.com/m", "domain": "wkyc.com",
+            "outlet": "WKYC", "published": NOW - dt.timedelta(hours=2), "text": "", "feed": "t3_gnews_0", "tier_hint": 3}]
+    cfg, st = load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json")
+    strict = {**cfg, "min_score": 99}
+    assert news.process(raw, strict, st, NOW) == []
+    assert [i["title"] for i in news.process(raw, cfg, st, NOW)] == ["Measles confirmed in Ohio infant"]
