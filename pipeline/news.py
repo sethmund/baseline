@@ -984,11 +984,13 @@ def archive_week_news(items: list[dict], week_dir: Path) -> None:
 
 
 HISTORY = PROCESSED / "news_history.json"
-HISTORY_KEEP = 20   # stories kept per disease
+HISTORY_DAYS = 30   # how far back each disease's stories are kept
+HISTORY_KEEP = 200  # and at most this many per disease, as a safeguard
 
 
-def update_news_history(items: list[dict], path: Path = HISTORY, keep: int = HISTORY_KEEP, cfg: dict | None = None) -> bool:
-    """The newest kept stories (listed or in reserve) for each news pathogen, so a disease page keeps its news after the stories
+def update_news_history(items: list[dict], path: Path = HISTORY, keep: int = HISTORY_KEEP, cfg: dict | None = None,
+                        now: dt.datetime | None = None, days: int = HISTORY_DAYS) -> bool:
+    """The last 30 days of kept stories (listed or in reserve) for each news pathogen, so a disease page keeps its news after the stories
     leave the 60-story list (Chandipura's coverage was gone within days). Returns whether the file changed."""
     old = load_json(path) if path.exists() else {}
     blocked = {d.lower() for d in (cfg or {}).get("blocked_sources", [])}
@@ -1003,8 +1005,10 @@ def update_news_history(items: list[dict], path: Path = HISTORY, keep: int = HIS
         rec = {k: i.get(k) for k in WEEK_FIELDS}
         for p in i.get("pathogens") or []:
             hist.setdefault(p, {})[i["id"]] = rec
-    new = {p: sorted(v.values(), key=lambda r: r.get("published_at") or "", reverse=True)[:keep]
-           for p, v in sorted(hist.items())}
+    cutoff = ((now or now_utc()) - dt.timedelta(days=days)).isoformat()
+    new = {p: rows for p, v in sorted(hist.items())
+           if (rows := sorted((r for r in v.values() if (r.get("published_at") or "") >= cutoff),
+                              key=lambda r: r.get("published_at") or "", reverse=True)[:keep])}
     if new == old and path.exists():
         return False
     write_json(path, new)
