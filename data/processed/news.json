@@ -1,5 +1,29 @@
 [
   {
+    "id": "afc14078be79",
+    "title": "As US measles cases pass 9,000, Indiana reports two more deaths",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcEVfS29lUGlNVHYtSzVPMU85UE5YNWwybE9hSXNJM2lmMXFST3hHMW50SVVMUmRtYkNYbFczb2s0Z29JV0ZCOUpBcjhQRW92UkFDY2dwZ3poXzVDU2pUbHdtMkx2cWZVSmtKOEc3N28zM0NIWm5nWTlxVXJicWVtN1BrVVVGZjhOcXRsQ25JVzA5bUlHbGxoSw?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-18T22:26:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Indiana",
+    "score": 11.5,
+    "is_novel": false,
+    "related": 23,
+    "score_reasons": [
+      "mortality",
+      "us",
+      "milestone"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.5
+  },
+  {
     "id": "dcb13bd9beff",
     "title": "China confirms first MERS cases since 2015, with one death",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRE04VXZScGtCckxiYVRuTjFWbXd3cHdJRWVITWJYb085TzZ4ZEhMQTB5WE5mWGM1U3NuT21tSG9SX2FnRFJicDhCY2FKYmg2UmpHN3pYRVg4eTE2NXI0Sm05NGFYdU8zQ2JoNmprcWlwWkFaOE5hVUoyNzU3VzJNRUJOb09xeVNkXzBkdFZKeGUtZnRxVlYxMWFYdjBMQnY1enUxMHlrdjlyQ2lkNlFaTUcxNW5tSlVrTnZqMXRsTHFVQkVrdGE0cHh6TXlxbnVqZEJUX3N3?oc=5",
@@ -23,28 +47,27 @@
     "base_score": 8.0
   },
   {
-    "id": "0401f6cd46bd",
-    "title": "Indiana reports third measles-related death",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xTlY5SDk2SUl3TTlDckN4TFkzLXUxcmRUczYwcFFmUW1OMkhONVlfWGJvVGlGYUJodVZsOWx2dVVhcG1nUElDenVFTEI1VThxYmo4c3hVT3lMVkRRSnBWUGN1UU00X2d3Qml6NGZmQ1BfZ1dmOUZMZzZEZGI?oc=5",
-    "domain": "812noww.com",
-    "outlet": "The 812",
-    "tier": "local",
-    "published_at": "2026-12-18T15:25:46+00:00",
+    "id": "f0c9e4f700c3",
+    "title": "Mpox clade Ia, Germany",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+    "domain": "who.int",
+    "outlet": "WHO",
+    "tier": "agency",
+    "published_at": "2026-12-18T19:00:00+00:00",
     "pathogens": [
-      "Measles"
+      "Mpox"
     ],
-    "location": "Indiana",
-    "score": 10.0,
+    "location": "Germany",
+    "score": 9.0,
     "is_novel": false,
-    "related": 22,
+    "related": 0,
     "score_reasons": [
-      "mortality",
-      "us",
-      "death_update"
+      "first_local",
+      "policy"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 7.0
+    "base_score": 9.0
   },
   {
     "id": "91e380a03fc2",
@@ -71,6 +94,29 @@
     "base_score": 8.0
   },
   {
+    "id": "baa3e1b7076c",
+    "title": "Yellow fever - WHO African Region",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
+    "domain": "who.int",
+    "outlet": "WHO",
+    "tier": "agency",
+    "published_at": "2026-12-18T19:00:00+00:00",
+    "pathogens": [
+      "Yellow fever"
+    ],
+    "location": "",
+    "score": 8.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.5
+  },
+  {
     "id": "2bed2655bafa",
     "title": "Cholera outbreak in central Mozambique leaves 150 hospitalized",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcVAycDItTU4xdl9EOW9JaHBLYy1CS1JTemthUHlEVV9PbFNRbnhuOU9QVWUyc19WMWVkSTdsTDdvQmxTYXBhVkZ1TGpEMVlybVpSTW1fQnNyd0Y1c0FFOW5IQmtYX2VycGM1bmFkcUV2cUhSUUV2YzZMbEFRM3E1SF9ITkF0RG5Kc2xfQ0NSb0JEMnYtTUNidzZJRXNKeUk?oc=5",
@@ -84,7 +130,7 @@
     "location": "Mozambique",
     "score": 8.5,
     "is_novel": true,
-    "related": 13,
+    "related": 15,
     "score_reasons": [
       "novel"
     ],
@@ -118,6 +164,29 @@
     "base_score": 10.0
   },
   {
+    "id": "144ac731948b",
+    "title": "Eastern Visayas logs nearly 10,000 dengue cases, 21 deaths",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSkljejQwYnlGWl9uVlNOZXJKb05PMEg5Yi0zYnRvc3B2dGhxLWxZdnJMdXNTTHcwZjNkZVRXdElHRDdlS1BDZTd2ZjJQaXJoSEFDRlVXNVFoakJvcVRjR3doNjFVY0xZVVhfQTdDdmw5eVZIZnFqd3F6cWZfa2JDZXlQM2lZT19hU0VoZTExcllzUXNRNHFkbFlB0gGfAUFVX3lxTE5IRHEwSjIzMHdueVZEbGRvZWdkcWFGRlRaZ2RINEhfM05hUElkekJHQXRZREVTcnhBeG0za19HV2ZPeUZGYTJoSXQ5Y3pabW1PbUdzSHQ3OU54QlVPOUNscDNzYWNXeWxMMVJ6MkF6XzVOSmhNY0F4bzdkbDZFdXpvTTBtVFRPdXY1Q3g0Mk41ZlNrdUhpNC0zSGlQZzFJQQ?oc=5",
+    "domain": "inquirer.net",
+    "outlet": "Inquirer.net",
+    "tier": "local",
+    "published_at": "2026-12-19T01:53:00+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "Philippines",
+    "score": 6.0,
+    "is_novel": false,
+    "related": 4,
+    "score_reasons": [
+      "mortality",
+      "milestone"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "084d29cd27f8",
     "title": "Kenya races to trace all contacts after first Ebola death, WHO official says",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanNzMHZsTVRYWVU1eThucDZUcWJhaFE3cG56S0pPaFhBSlRBZnNtalIzdTN2clBfWFhfVDF1WklodXpDU2FJdGdjcDRvejdyZlZpUDY1dVFma0NlTUJpN2ItSWhPNTBPQmRja0ltM3ZaM0dnYUUxMk9fcGxwYWVJRXF2amxxbFNySHVvX0lNZjkyZ1lKS19aOXdneFZxUl9iaU5JNFU3SVR2ZXM?oc=5",
@@ -140,6 +209,29 @@
     "ref": "",
     "topic": "",
     "base_score": 8.5
+  },
+  {
+    "id": "b9abbbf972d4",
+    "title": "Three MERS cases confirmed in Urumqi, one patient dies",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnhmQlc1T3dhZG1ENDBRd1NjRVVFQU4tRzlYRXR4S3JWOW1RRTEzbG9RMFFIbnZ2Uno2NW9jOHdBM3p0Qzc0a0pVN09UMHQyVEpOZ3lUd0cwMFh1cUgxbU1Sb2I0N1hUb1lWbHo5NVotQU9DN245NmFKQ0RxaW43d3JxUzlDY0VORHVrR05Gbi05NU1o?oc=5",
+    "domain": "zaobao.com.sg",
+    "outlet": "联合早报",
+    "tier": "local",
+    "published_at": "2026-12-18T23:29:14+00:00",
+    "pathogens": [
+      "MERS"
+    ],
+    "location": "Singapore",
+    "score": 6.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
   },
   {
     "id": "269d351d3d53",
@@ -188,6 +280,29 @@
     "base_score": 7.5
   },
   {
+    "id": "16b59c8dab60",
+    "title": "Two new rabies cases reported in Dorchester County",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPamxXU1RRazdUb3ozbkdnOUtUYzh4cGhoSzV0WTc4NFp3NXhPaWlIanVwQzRrRHJ3elFOblprbjJPY1g2QUNtTmtNUmlGN0syNzJDN0djV0pOZDhNSHlobGhrSzBDT1BsLXYxcWJHNTNFeWlqSmplYW52SnEwVnNyWmRCTEZmRnFRWWpXelZESGVsZVhLeVgxdjJaY3hCY19zSkRiWG5Rb3BxeVhJMThJWDItWlFpY2JlQzdRMXloOGRUcFpL?oc=5",
+    "domain": "wboc.com",
+    "outlet": "WBOC TV",
+    "tier": "local",
+    "published_at": "2026-12-18T17:55:00+00:00",
+    "pathogens": [
+      "Rabies"
+    ],
+    "location": "Dorchester County",
+    "score": 5.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "d9bd716308af",
     "title": "Gaining access to the heart of Wisconsin’s measles outbreak",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN3Z1eUZSM0EwUHpFR2NhaVJXTzhldGdsQjVVQ0lCVTBIZjJHcl9oOWxTcFNfTGhXQXFIVGNPdHBfcTNfVVVrbHB3azB6cl9oRzhJWVlQTjQtRTloWFhuRk5XRFFBSzl0LWNEcTdHcFdrX3NoY1MwM20yQW5YQkN5M3E1eFRDNnk2NFMweHdyMV83UFhjdW1kdUNwdGg?oc=5",
@@ -201,7 +316,7 @@
     "location": "Wisconsin",
     "score": 9.5,
     "is_novel": true,
-    "related": 78,
+    "related": 79,
     "score_reasons": [
       "us",
       "novel"
@@ -209,29 +324,6 @@
     "ref": "",
     "topic": "",
     "base_score": 6.5
-  },
-  {
-    "id": "16b59c8dab60",
-    "title": "Two new rabies cases reported in Dorchester County",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPamxXU1RRazdUb3ozbkdnOUtUYzh4cGhoSzV0WTc4NFp3NXhPaWlIanVwQzRrRHJ3elFOblprbjJPY1g2QUNtTmtNUmlGN0syNzJDN0djV0pOZDhNSHlobGhrSzBDT1BsLXYxcWJHNTNFeWlqSmplYW52SnEwVnNyWmRCTEZmRnFRWWpXelZESGVsZVhLeVgxdjJaY3hCY19zSkRiWG5Rb3BxeVhJMThJWDItWlFpY2JlQzdRMXloOGRUcFpL?oc=5",
-    "domain": "wboc.com",
-    "outlet": "WBOC TV",
-    "tier": "local",
-    "published_at": "2026-12-18T17:55:00+00:00",
-    "pathogens": [
-      "Rabies"
-    ],
-    "location": "Dorchester County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
   },
   {
     "id": "5c9c12da4b47",
@@ -278,26 +370,48 @@
     "base_score": 5.5
   },
   {
-    "id": "0505e99523ff",
-    "title": "GAO highlights data supporting hepatitis B vaccine birth dose",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYm1LRnI1RXJoU3JKaHpnWWFTOUQ5bjhPMUdvdUJLRE1xRmkzSjR0aFV5NnRWSGFMckJndHh2SGtGbk5NMmdQMWZfZ2haN25Pb1NGa0VPMnFhUW96NE01MldZODhxRUkxWnhaekJIZjMwb1pxbDlGWV81cWVhbkdqdWp1N0NwT2tkTURWVGloOHdNLTJoYzRCQ1FsZWJwQjh5Qk9SckJfV0hXc3c?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-18T20:03:00+00:00",
+    "id": "c04976bf6a6a",
+    "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+    "domain": "who.int",
+    "outlet": "WHO",
+    "tier": "agency",
+    "published_at": "2026-12-18T18:10:06+00:00",
     "pathogens": [
-      "Hepatitis B"
+      "Ebola"
     ],
+    "location": "Congo",
+    "score": 7.25,
+    "is_novel": false,
+    "related": 3,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
+  },
+  {
+    "id": "5acdd4890e57",
+    "title": "Top deputy at US CDC steps down, agency rescinds over 250 layoff notices",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUnpKbEt1eVJ0OWd1bUp5Y1htRlA4bU1uVEhsdnl6bDYwNnhMZk8wT3JGMzFSclZNZEE0Ulo3MldIX2FPNTUwd2NOUUVzNUNTVnFQMndxeHU1Nkl2ZnVZS05vNGxJODJBZ1FyYWM1cjNWNXJzd0JpajNqaURLMDFTMG1RUUw0dXBjMVhLNzVEMm1oT2FvaTJIT1JRMEt5THZWLXpRdk5uWlBMT01ZeTU0Nw?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-17T22:59:23+00:00",
+    "pathogens": [],
     "location": "",
-    "score": 4.5,
+    "score": 7.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "policy_topic"
+      "policy",
+      "policy_topic",
+      "us"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 4.5
+    "base_score": 7.5
   },
   {
     "id": "1aacc81119a4",
@@ -323,28 +437,6 @@
     "base_score": 5.5
   },
   {
-    "id": "5acdd4890e57",
-    "title": "Top deputy at US CDC steps down, agency rescinds over 250 layoff notices",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUnpKbEt1eVJ0OWd1bUp5Y1htRlA4bU1uVEhsdnl6bDYwNnhMZk8wT3JGMzFSclZNZEE0Ulo3MldIX2FPNTUwd2NOUUVzNUNTVnFQMndxeHU1Nkl2ZnVZS05vNGxJODJBZ1FyYWM1cjNWNXJzd0JpajNqaURLMDFTMG1RUUw0dXBjMVhLNzVEMm1oT2FvaTJIT1JRMEt5THZWLXpRdk5uWlBMT01ZeTU0Nw?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-12-17T22:59:23+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 7.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 7.5
-  },
-  {
     "id": "dd62d60062a6",
     "title": "Health officials warn of possible hepatitis A exposure at Winnipeg's Candace House",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkJhSEppdzdHR0hRZEx0aFFnYnhsQlp0TldLQ2VaVVAxQXh3Zm80WXdILUZxMU8xRU5KcWZSNmZxUVVnOHBSV2FLVUc2dllCZkRDLWx6U2dkSG55bnlrMlpuMnR2V09WNnN6eFA0NUFWQWZRUDlEeWRuS2VobmYwUENHR2RFUEFSOUE?oc=5",
@@ -365,6 +457,30 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
+  },
+  {
+    "id": "70818fd358be",
+    "title": "Florida officials report 33 additional autochthonous dengue fever cases, 740 so far in 2026",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdzRIelZid2FpWC1vVVcxOXlCZ2ZtREFmSTdtNGJmOHNyWFFhUG85ZHZOWC1LUjUzbzZMcC1kRGMtbU5SNW05eGhNS2hzd2ROUTZmRUh0RGt4ZzlJMEJza0RrNExaTXkyRUpnQVdyVlljQ3M1eExzcndBXzVFSERHeW53eEVXQQ?oc=5",
+    "domain": "substack.com",
+    "outlet": "Outbreak News Today",
+    "tier": "local",
+    "published_at": "2026-12-17T23:51:39+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "Florida",
+    "score": 7.25,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "first_local",
+      "us",
+      "milestone"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
   },
   {
     "id": "926b76972f97",
@@ -391,27 +507,26 @@
     "base_score": 6.5
   },
   {
-    "id": "a6b15d80c5c8",
-    "title": "WHO chief urges pause in hostilities to curb Ebola outbreak",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTzZpcGk0Q2p2UWtWNlZhbEpVb25BaExrZm1qSUwzRWo1LUk5Z25FMzVuWmFTN2NreThJUVoyY21CbXY3azk5MnZabFp0V3pLRDdEREJxTHhVYUgyWnJqY2tfMWpjb3kxV216QldJUzl2NHpvMDdpN1hTOWlGY2dfdUI3YWE4eDgzM29fOW85ZjlFbEpsV2dpenpvV2JabUct?oc=5",
-    "domain": "aa.com.tr",
-    "outlet": "Anadolu Ajansı",
+    "id": "c7cf61cc43bd",
+    "title": "CDC Closed the Little Wicomico Oyster Salmonella Outbreak at 39 Sick in 17 States and Said, for the First Time, That the Strain Is One It Has Been Watching Since September. The River Is Still Closed, and Nobody Has Said Where the Salmonella Came From.",
+    "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxObkF0LVEzUWdMcFhGcXE0dVo2WThkcDhOdFZXelpKTldpa3VtWjlmUk9KN2xxNWpFcDJaVEFSSDFEMmRjYUxjOGc4bDR1NUFmeHZZZUxLYWN1Q0xkQ3VSOUlVQTBUYXpXZW1Scng4S1FZbnFaYS1oQ1F2d3BDMHN5OUk3YkIwNjJCb3FWR3JaMkZtRkp4X3p2eHVrUy1lcEd2UlhLNE1lR3M2ZkMxTkV6SFAyMGE0TU0ybFRmVTVnMWtWb2FKRkJ3RlBud3B5Q2h4SkRLVUk2RlBGaG43cTk4N18zd0VvcDdCbWFnQWp0MDhrNnVrU1RmTEh6ZEpUT0NnZ0dISnlVTy15MlcwVkgzam9ZV1VlMVVWNzFyVnB3VkJlUW5vYW14Z25SY1dsY090Zk5HMkE0RzFYUmhpSzdzS0tVcFk1U2ljbFpDNE1tVDBpQTlEcXo5X3N3bWxDTnFMODNDNnFucE0?oc=5",
+    "domain": "foodpoisonjournal.com",
+    "outlet": "Food Poison Journal",
     "tier": "local",
-    "published_at": "2026-12-18T08:29:16+00:00",
+    "published_at": "2026-12-17T22:28:00+00:00",
     "pathogens": [
-      "Ebola"
+      "Salmonella"
     ],
-    "location": "Turkey",
-    "score": 6.0,
-    "is_novel": true,
-    "related": 0,
+    "location": "",
+    "score": 5.75,
+    "is_novel": false,
+    "related": 11,
     "score_reasons": [
-      "policy",
-      "novel"
+      "policy"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 6.0
+    "base_score": 3.0
   },
   {
     "id": "f05df01322de",
@@ -437,71 +552,26 @@
     "base_score": 4.0
   },
   {
-    "id": "c7cf61cc43bd",
-    "title": "CDC Closed the Little Wicomico Oyster Salmonella Outbreak at 39 Sick in 17 States and Said, for the First Time, That the Strain Is One It Has Been Watching Since September. The River Is Still Closed, and Nobody Has Said Where the Salmonella Came From.",
-    "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxObkF0LVEzUWdMcFhGcXE0dVo2WThkcDhOdFZXelpKTldpa3VtWjlmUk9KN2xxNWpFcDJaVEFSSDFEMmRjYUxjOGc4bDR1NUFmeHZZZUxLYWN1Q0xkQ3VSOUlVQTBUYXpXZW1Scng4S1FZbnFaYS1oQ1F2d3BDMHN5OUk3YkIwNjJCb3FWR3JaMkZtRkp4X3p2eHVrUy1lcEd2UlhLNE1lR3M2ZkMxTkV6SFAyMGE0TU0ybFRmVTVnMWtWb2FKRkJ3RlBud3B5Q2h4SkRLVUk2RlBGaG43cTk4N18zd0VvcDdCbWFnQWp0MDhrNnVrU1RmTEh6ZEpUT0NnZ0dISnlVTy15MlcwVkgzam9ZV1VlMVVWNzFyVnB3VkJlUW5vYW14Z25SY1dsY090Zk5HMkE0RzFYUmhpSzdzS0tVcFk1U2ljbFpDNE1tVDBpQTlEcXo5X3N3bWxDTnFMODNDNnFucE0?oc=5",
-    "domain": "foodpoisonjournal.com",
-    "outlet": "Food Poison Journal",
-    "tier": "local",
-    "published_at": "2026-12-17T22:28:00+00:00",
-    "pathogens": [
-      "Salmonella"
-    ],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 10,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.0
-  },
-  {
-    "id": "31bb03fe9552",
-    "title": "Brazil Confirms Third Mpox Death in Rio State Ahead of Carnival",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBucFZLNTV0X3hDUG40elNrcEFDY0h3YkFhNWlOTFJNREVBS1BwTW00b1ZsT0g1bXctZlo1WXBNR3BlSmJPcDNya2pWdV9UdjZWaU1VMTRKNzhyamxhR1VXNDFaUQ?oc=5",
-    "domain": "gayety.com",
-    "outlet": "Gayety",
-    "tier": "local",
-    "published_at": "2026-12-16T23:28:19+00:00",
-    "pathogens": [
-      "Mpox"
-    ],
-    "location": "Brazil",
-    "score": 8.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "novel",
-      "death_update"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 8.5
-  },
-  {
-    "id": "70e0d791a2fc",
-    "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVRkR2FUVEg5WGJWYzkwbEZjT0hPUTRsSG42eUg5QkFuYmxfQ3pERXVLb0NWUk1kdmZoSlJWV3N4RTNBenkyVV96M2luVy1qd25uWTlmVjZodmQwVkN0aWdFZEJMTk5ZX2VqV1BydEdsVkVibDVwSnZ3aUVOM2laUFQtQUJvSUFnQm1KUDhYSl9xaXVYZW1PWEZMdXRkZUVzWW1HbG9sOGhJUkJrN2tOelhDQWJYampWODZxTA?oc=5",
+    "id": "0505e99523ff",
+    "title": "GAO highlights data supporting hepatitis B vaccine birth dose",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYm1LRnI1RXJoU3JKaHpnWWFTOUQ5bjhPMUdvdUJLRE1xRmkzSjR0aFV5NnRWSGFMckJndHh2SGtGbk5NMmdQMWZfZ2haN25Pb1NGa0VPMnFhUW96NE01MldZODhxRUkxWnhaekJIZjMwb1pxbDlGWV81cWVhbkdqdWp1N0NwT2tkTURWVGloOHdNLTJoYzRCQ1FsZWJwQjh5Qk9SckJfV0hXc3c?oc=5",
     "domain": "umn.edu",
     "outlet": "CIDRAP",
     "tier": "trade",
-    "published_at": "2026-12-17T21:46:00+00:00",
-    "pathogens": [],
+    "published_at": "2026-12-18T20:03:00+00:00",
+    "pathogens": [
+      "Hepatitis B"
+    ],
     "location": "",
-    "score": 6.75,
+    "score": 4.5,
     "is_novel": false,
-    "related": 1,
+    "related": 0,
     "score_reasons": [
-      "policy",
       "policy_topic"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 6.5
+    "base_score": 4.5
   },
   {
     "id": "31ba0cf90b59",
@@ -571,29 +641,6 @@
     "base_score": 4.0
   },
   {
-    "id": "c4a00d7afb37",
-    "title": "Webster County reports its first measles cases since 1993",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZFFfaWdCTFhmUUI5S0dpbklHOWNjZTZoZDVIcjVfQjR6MlhlUjVZcHdLOENuUDhyOXF4N182VkhoYzRRM3FyR1VlYk9ta1hCdFBBWlQ2UU1TWXRlbHlRbV84NWdaZFl0bndMNl9uaWhzeEVGQVQ4Ymctb1J2Q0VrTFFNOU9ENGpnbGpUd0ItVjN2RGvSAacBQVVfeXFMUHRscDBQSlU5OGdMb1pqZGdhaE9nanJEMmxfcjFLQ3NvaFVtS0hYVlhnZjRLMHYzN3lDb3h3cEFNT0xxd0hLU1VLRW05SmJCYkR5ZW55ckJWa21NbklwRVg1eFBxeDNZazFabzJqVVZlVnpDS05FRElBVXJjdDVOM3ZreDBpWlJVMW4wemJ2dExZNU14em9UdFZMbURkRmIxYUZvQjZlZ1U?oc=5",
-    "domain": "ky3.com",
-    "outlet": "KY3",
-    "tier": "local",
-    "published_at": "2026-12-18T22:23:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Webster County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "ec8d13820cd0",
     "title": "Brenner navigates vaccine, peptide questions in first FDA town hall",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc2NzWm1wSnVabHdkR0NjT0hlanFGdGFWU2NEZ2JaaGE1ZEI2eUVtelhDSm1xRUIySTkySm5uUHBpYlhTR2tYeHRXQ3BmTVpzUEtDa1hhelgtekZOUHJpd3BiY0RuN0lILXdVTkpjeHBQNU9Gc3RsbHRHNHBaOVRPcTl6UFM5WHk5Rlg1TU5SeWs5YWpHOGF2aW1NNHE1WjlVT0RLd3c3Z2RrOTZmLVFrV19talBEUWdYUlkzdGNoeEJDUDE0em1wVnRtWVljb3lyQ0xiWFZzRGlwUQ?oc=5",
@@ -612,6 +659,29 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
+  },
+  {
+    "id": "443aa6393199",
+    "title": "Confirmed measles case identified in Lucas County",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbzAySVlrX0x6d2M4T3IycU16RElLZ05pM3ZqZkVzTTBTUXpfaEljdE5ibWV0eTQ0Q1Z0RGZKUFdtclI4clRfTEluaEVnTkVDS0pERHNwalRiOTUybXpURVYtVnpZeElLWkNYTk5DTnkxOURRcWliZlRkb2pYZjktSWo2Y0lpZFljcWNDNXRmTkl1Xy1vQlktQVJhdkpsR3dOQ002VjJUbXdkUkwwVENOLURNc2NscFd3clo4TVdGdVE1enR5cXc?oc=5",
+    "domain": "wtol.com",
+    "outlet": "WTOL",
+    "tier": "local",
+    "published_at": "2026-12-18T22:53:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Lucas County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "1cbc114c1c22",
@@ -634,26 +704,49 @@
     "base_score": 3.5
   },
   {
-    "id": "48a953ec7eeb",
-    "title": "Three MERS cases confirmed in Urumqi, leaving one dead",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ0hqSXlWb0VwQndQV3J5dUJKcGZKNmZ2Q21JalA0aXhQV19FZV9mYVYzLUFPZ0twZFR0cUEtOXBNRVU3WUNwcDgtTmI2czBKcFhENnZWZDZZZVZwbEw5czRQcHBPQmJVZGR3dG1sVTZ2WlYwUXZMejFKVmZKOU1neDJramNpMzkxMFY4LU9hR3hELXhHZFJJdDREaDZ5Y0FuRXRmdGVzSUw?oc=5",
-    "domain": "thestandard.com.hk",
-    "outlet": "The Standard (HK)",
+    "id": "000bb2ae7ebd",
+    "title": "CDC Layoffs: 250 Workers Return to HIV, Smoking Programs",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWnA2MHd1YlJGM3JCc0hFRG9OMHJxaVIydmpLa1BhSU1CZXV1ZllTdGxMLVpOQnE1a3ZVQVBHUkVwQlNOVkNaSV9FWWJ6X2JJZU0wQ29GblpuSU1RZUNmNXhjT2NlVWdQbG54bkVVTlF4OHBSWmpyOXV3bUZQdkN6SlFoazlUanhrOUpTSw?oc=5",
+    "domain": "balleralert.com",
+    "outlet": "Baller Alert",
     "tier": "local",
-    "published_at": "2026-12-18T20:10:32+00:00",
+    "published_at": "2026-12-18T23:04:28+00:00",
     "pathogens": [
-      "MERS"
+      "HIV"
     ],
-    "location": "Hong Kong",
-    "score": 4.0,
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
+  },
+  {
+    "id": "a6b15d80c5c8",
+    "title": "WHO chief urges pause in hostilities to curb Ebola outbreak",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTzZpcGk0Q2p2UWtWNlZhbEpVb25BaExrZm1qSUwzRWo1LUk5Z25FMzVuWmFTN2NreThJUVoyY21CbXY3azk5MnZabFp0V3pLRDdEREJxTHhVYUgyWnJqY2tfMWpjb3kxV216QldJUzl2NHpvMDdpN1hTOWlGY2dfdUI3YWE4eDgzM29fOW85ZjlFbEpsV2dpenpvV2JabUct?oc=5",
+    "domain": "aa.com.tr",
+    "outlet": "Anadolu Ajansı",
+    "tier": "local",
+    "published_at": "2026-12-18T08:29:16+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Turkey",
+    "score": 6.0,
     "is_novel": true,
     "related": 0,
     "score_reasons": [
+      "policy",
       "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 4.0
+    "base_score": 6.0
   },
   {
     "id": "19f805df3dfd",
@@ -681,51 +774,6 @@
     "base_score": 5.5
   },
   {
-    "id": "000bb2ae7ebd",
-    "title": "CDC Layoffs: 250 Workers Return to HIV, Smoking Programs",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWnA2MHd1YlJGM3JCc0hFRG9OMHJxaVIydmpLa1BhSU1CZXV1ZllTdGxMLVpOQnE1a3ZVQVBHUkVwQlNOVkNaSV9FWWJ6X2JJZU0wQ29GblpuSU1RZUNmNXhjT2NlVWdQbG54bkVVTlF4OHBSWmpyOXV3bUZQdkN6SlFoazlUanhrOUpTSw?oc=5",
-    "domain": "balleralert.com",
-    "outlet": "Baller Alert",
-    "tier": "local",
-    "published_at": "2026-12-18T23:04:28+00:00",
-    "pathogens": [
-      "HIV"
-    ],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
-  },
-  {
-    "id": "0e88bb001cd3",
-    "title": "Iloilo dengue cases rise 16.23%; 28 deaths recorded",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSkJLSmRRY3NKa1lndzI5eklDWHJDMUkwMmVEengwUHk1dFpMRjEzV1BHUWZyNnBFbmVPaDl0MGE0aFlJZ19yUXZodHFMUnViOEZjTWxNd2traEF4cVZRYU0zUjd6Sm1qQjFTYUJYVzVwVWc0RGFrZXI3ci1ERWNQcFY1WENIQQ?oc=5",
-    "domain": "pna.gov.ph",
-    "outlet": "Philippine News Agency",
-    "tier": "local",
-    "published_at": "2026-12-17T07:34:55+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "Philippines",
-    "score": 6.25,
-    "is_novel": false,
-    "related": 3,
-    "score_reasons": [
-      "mortality",
-      "death_update"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "ec3eb0a89d2d",
     "title": "Bexar County confirms first screwworm cases as outbreak grows",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGJVWlhJcjliaFlrakswak53QnNCNzV4Sk56TWg1YWw0c0hucXRNUjBPcDZDQ3BUcHFGaWNfNl9iMkJWUmFrZExWZWJKMmI3dlNkd3ZZN0tqNUtJSU1vaVhZbmVBMVR1UFdfcUh5NXZyMTBBRDZaTTM5Nlk5VmhxSFFOUmZPOVN0eUdZSXJhLXZ1X1d0VVlv?oc=5",
@@ -747,28 +795,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
-  },
-  {
-    "id": "f0ec5fa6c09c",
-    "title": "Tignish Seniors Home looking for volunteers to serve meals amid COVID-19 outbreak",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeUgyeFNWM2RUQ2FQTTlYVEVaZTJvTF9SclFndjdTc2E3ZUhtdHUyY0w1aHV4SXM2OXdLYm8tQ09UNmVmZnN1dWw5eWZvZHZMNzE1YXFKNEJqenNOQmo0b0plM0tmd3diTkdEZVIxcGNTVHZyaFNnbXN3bUF5a2ktUHF4LU5tU3M?oc=5",
-    "domain": "yahoo.com",
-    "outlet": "Yahoo News Canada",
-    "tier": "local",
-    "published_at": "2026-12-18T17:00:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Canada",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
   },
   {
     "id": "4e236cbf1f48",
@@ -809,6 +835,28 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.0
+  },
+  {
+    "id": "f0ec5fa6c09c",
+    "title": "Tignish Seniors Home looking for volunteers to serve meals amid COVID-19 outbreak",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeUgyeFNWM2RUQ2FQTTlYVEVaZTJvTF9SclFndjdTc2E3ZUhtdHUyY0w1aHV4SXM2OXdLYm8tQ09UNmVmZnN1dWw5eWZvZHZMNzE1YXFKNEJqenNOQmo0b0plM0tmd3diTkdEZVIxcGNTVHZyaFNnbXN3bUF5a2ktUHF4LU5tU3M?oc=5",
+    "domain": "yahoo.com",
+    "outlet": "Yahoo News Canada",
+    "tier": "local",
+    "published_at": "2026-12-18T17:00:00+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Canada",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
   },
   {
     "id": "0a834175d582",
@@ -899,6 +947,51 @@
     "ref": "",
     "topic": "",
     "base_score": 8.0
+  },
+  {
+    "id": "31bb03fe9552",
+    "title": "Brazil Confirms Third Mpox Death in Rio State Ahead of Carnival",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBucFZLNTV0X3hDUG40elNrcEFDY0h3YkFhNWlOTFJNREVBS1BwTW00b1ZsT0g1bXctZlo1WXBNR3BlSmJPcDNya2pWdV9UdjZWaU1VMTRKNzhyamxhR1VXNDFaUQ?oc=5",
+    "domain": "gayety.com",
+    "outlet": "Gayety",
+    "tier": "local",
+    "published_at": "2026-12-16T23:28:19+00:00",
+    "pathogens": [
+      "Mpox"
+    ],
+    "location": "Brazil",
+    "score": 8.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "novel",
+      "death_update"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.5
+  },
+  {
+    "id": "70e0d791a2fc",
+    "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVRkR2FUVEg5WGJWYzkwbEZjT0hPUTRsSG42eUg5QkFuYmxfQ3pERXVLb0NWUk1kdmZoSlJWV3N4RTNBenkyVV96M2luVy1qd25uWTlmVjZodmQwVkN0aWdFZEJMTk5ZX2VqV1BydEdsVkVibDVwSnZ3aUVOM2laUFQtQUJvSUFnQm1KUDhYSl9xaXVYZW1PWEZMdXRkZUVzWW1HbG9sOGhJUkJrN2tOelhDQWJYampWODZxTA?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-17T21:46:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 6.75,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "policy",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.5
   },
   {
     "id": "2f63d0b17219",
@@ -1011,29 +1104,6 @@
     "base_score": 4.0
   },
   {
-    "id": "3cb0ded3fc31",
-    "title": "Confirmed case of measles identified in Lenawee County",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdzlIN3BkMlVEYUEwZG1wMXFCeXZBZ25uR0ZHa2FGREp1ZzlpamU1dlRyYjlTNjdNWXpfOGcxbXcyUFZYRXRSODhIUDBPZzdyNXdUVExab1JQUHBvOTZiODdTZ1puTC04bndfU1FrUzNncVFUU2dKQnlyRlpXUDM4S2ExY1hOSmUzaTludFlTeDFzMzc5VG51azF2N0p0ZTM1M2p6Y2xjVGhYM3VtTGl0eTVQd3A5bXR2dFprbG5wSXJNb3BwRGhDdVN4WmR6UDFPeFZpYw?oc=5",
-    "domain": "wtol.com",
-    "outlet": "WTOL",
-    "tier": "local",
-    "published_at": "2026-12-18T22:00:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Lenawee County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "65a50a47d7fe",
     "title": "Deadly anthrax outbreak in coastal area kills 5, sickens 23 after dangerous meal",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVZneGcxeXNrNEVCSmNTMlgxOExYX2VtMEZBUHUtNm1fVURnMGJ3TDc2clhnTktZYzk5anNRS0gteTBEd243a3ZiODk5LURob0hzV20zOV8zR3RmYVdKdFF5eG92TXptWFVGd1BROFJaN0FpUDlWVzh1elBHNnhqbmRpWE9NNmlxa29xVl9KYVc2TW12Q0xUUDJPbklyNUlxbjN1YW5fMm95WmPSAbABQVVfeXFMTVdTYi1ZRDJMb1NFYnlxRFVaZkpfRzNEUXJoSEJfYTdHblQxdy05eVZqaHR0ejFnY2pLWl9fZVpyeUkwa0NDQVNoRy1fT2U4TS14Qy1rRl9Ia0xMNzFzSGRBYnZ4THRpSko2M0ZocTc4MHNfTUgzWnFudG1ETzZPQmRua3FUbkN2U0R4d0ZqY1VXZVZYS21nM25QbWhCM2w1TnpDSnhQQzg0NVpFOUF1WHk?oc=5",
@@ -1054,6 +1124,29 @@
     "ref": "",
     "topic": "",
     "base_score": 3.5
+  },
+  {
+    "id": "c4a00d7afb37",
+    "title": "Webster County reports its first measles cases since 1993",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZFFfaWdCTFhmUUI5S0dpbklHOWNjZTZoZDVIcjVfQjR6MlhlUjVZcHdLOENuUDhyOXF4N182VkhoYzRRM3FyR1VlYk9ta1hCdFBBWlQ2UU1TWXRlbHlRbV84NWdaZFl0bndMNl9uaWhzeEVGQVQ4Ymctb1J2Q0VrTFFNOU9ENGpnbGpUd0ItVjN2RGvSAacBQVVfeXFMUHRscDBQSlU5OGdMb1pqZGdhaE9nanJEMmxfcjFLQ3NvaFVtS0hYVlhnZjRLMHYzN3lDb3h3cEFNT0xxd0hLU1VLRW05SmJCYkR5ZW55ckJWa21NbklwRVg1eFBxeDNZazFabzJqVVZlVnpDS05FRElBVXJjdDVOM3ZreDBpWlJVMW4wemJ2dExZNU14em9UdFZMbURkRmIxYUZvQjZlZ1U?oc=5",
+    "domain": "ky3.com",
+    "outlet": "KY3",
+    "tier": "local",
+    "published_at": "2026-12-18T22:23:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Webster County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "dfb9e5b97df1",
@@ -1078,6 +1171,28 @@
     "base_score": 4.0
   },
   {
+    "id": "48a953ec7eeb",
+    "title": "Three MERS cases confirmed in Urumqi, leaving one dead",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ0hqSXlWb0VwQndQV3J5dUJKcGZKNmZ2Q21JalA0aXhQV19FZV9mYVYzLUFPZ0twZFR0cUEtOXBNRVU3WUNwcDgtTmI2czBKcFhENnZWZDZZZVZwbEw5czRQcHBPQmJVZGR3dG1sVTZ2WlYwUXZMejFKVmZKOU1neDJramNpMzkxMFY4LU9hR3hELXhHZFJJdDREaDZ5Y0FuRXRmdGVzSUw?oc=5",
+    "domain": "thestandard.com.hk",
+    "outlet": "The Standard (HK)",
+    "tier": "local",
+    "published_at": "2026-12-18T20:10:32+00:00",
+    "pathogens": [
+      "MERS"
+    ],
+    "location": "Hong Kong",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
     "id": "a476cb73f4c3",
     "title": "CordenPharma Joins FAR-M100 French Consortium to Advance Lipid Supply for Accelerated mRNA Vaccine Development",
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNa1RqdE5RU1RlZTU5WUxza1FXSWt0OWJiSDFUb2Y0VzU0Q05GMnhFNm55OGJSYWE1bUJycjNUcFhSOW9sTW8ybXdoSjhSaFZwelRoRlVQRU02VW1jWWhoT0dNdk9SR2c2dkotM1FFR2pKOGNKeUpRVnVCYXpkTXBWMDRUNzdsczBYS2hRUWtoU3p6Y0lPdGhuRW8xQW4zUHZUSHFfRzF1NzBSVUFFNjdIbnlQZW1CUzV6cWVJT18zbmNMWVFPQWdsQ1ExTi1HaDBTRmZma1NIWWhZbXVIVU0zQUs3VjI?oc=5",
@@ -1096,28 +1211,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "3de646bdcd8c",
-    "title": "Reports of a major syphilis outbreak in Japan draw attention; Singapore’s incidence rate falls for third straight year",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOS0tNmJfSkM1WUxsV0YxV3dSS0JvTXV1VVFTay1kZ3hDWGk3YU42Y2V3OG5TaXVqaUt0bTBSRThqbzRYMXZ0eXR2OW94S0tPcF9lYzgwXzdtTWVheEYyNElKRnZuVnk4TnFRNEpQbnUxajJiNElUMkZHZ1F5VjNNX0dyODB3aXVtY2ZXXzZRRnNuWmtKNk1ERmlOVVMteEVaUjMtWE5uczZ6NmhBUDAwTENjRTFWY09IYXE2dTA2TkFHWTBKVldPSXRONUpLTlRDLXJ2dlZ6MG5qU1E?oc=5",
-    "domain": "zaobao.com.sg",
-    "outlet": "联合早报",
-    "tier": "local",
-    "published_at": "2026-12-16T06:37:58+00:00",
-    "pathogens": [
-      "Syphilis"
-    ],
-    "location": "Japan",
-    "score": 7.0,
-    "is_novel": true,
-    "related": 12,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
   },
   {
     "id": "f823c839f64d",
@@ -1182,51 +1275,6 @@
     "base_score": 2.5
   },
   {
-    "id": "b19b6b25366e",
-    "title": "S. Sudan seeks support for Ebola preparedness as US diplomat urges increased domestic funding",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMEVGUzZuNG5TeG8tcmFscVBOTzNxWmdnQ05ueThfaXdxaURQUHNTV0JFVXJlRnVfY0tLNERpQ2VOaTFtYy1mY2dwS2NDYzlHTHhDZEN4MFZ3ajJ3WmxTVTdHdDd1Y2xpel9FRXlMaU80Q0Rxai1qVnVlanFtRzNlOEZPUVVWUTJZWjRmSmtDak9Zd2xZbEpDUG5rWjgzWVNwbWU2QndRd1VDX3NIWGR5TTZIV1DSAboBQVVfeXFMT1BRdUJkQXBqV3BEeGdDV012cVlDb2U4VW1fdWU2ZjBDM3NRcEJDeW11b2MwNDBQdTFuZXlBQkJPVlAxRWZWaDQ1aWtqVmJwejZSRWJsYmZJMXplb3lUMGktOEl6OWFwRXQyR1VnRkUzSkZrNk9QazhQQkd4V3UxZk9RZVVQOFRtRmhtV2VraklFalludWZoUGZFYUlZMzRQSWttb2hjcmRMMjJ1dmp6VUItZDBPQlJWUEJB?oc=5",
-    "domain": "eyeradio.org",
-    "outlet": "Eye Radio",
-    "tier": "local",
-    "published_at": "2026-12-18T08:05:33+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Sudan",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "49c5676456ce",
-    "title": "Gov-elect Gina Hinojosa to tour screwworm facility in South Texas",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHJMclVSR01NeFRGSnVxck1pM0M3UjBJbWVkd3JtUTF5enowUVVrNlV6Szl4dnY3Z09xSW16S2dneGt3Mmt5SmpXTW5vTURNRnN4b3h2Mnl1ejNVM3pqT255b0I5ZXo1ckJhWUc5Ymc2RHRCWGl1cUtKd0tFUWNxMURzTjFIM2NFR0hrWGt6WFBaUWFQeU5PSUlPNkRlakZ6X2VZNg?oc=5",
-    "domain": "cbsnews.com",
-    "outlet": "CBS News",
-    "tier": "national",
-    "published_at": "2026-12-17T12:58:00+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "Texas",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 34,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
-  },
-  {
     "id": "67fd8db73c9c",
     "title": "India’s First Zika Vaccine Moves Closer to Phase I Human Clinical Trials",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUjhVUFlWNmx6Y2QzTG4xZTZpdHJsX2x0RmJGZ05Jc2prSFBXMTI2UEhDQnJoZlF1SndSb0RjMWk0WGx2LVR3bGpORExpVnJnX2JPRHBkcnZYWS10d1BWM3VnN1VUWHktVm9wSUFXblFFQkZqeHpxNmVvNnpYcXVPNnFsT1hjS1J1eFVlcmN3bVM1SXlrX3pET9IBngFBVV95cUxNVUhNTC1OLUVycHlWdU1ueTMyazNfckdHenRJdnZzNEZBbUU5Ulh2SjhMbXdwWnREYXFlZmk0NTBaS0pyM0F2SHVGMWVTRTlocTYtdVd6ZG1BYzB0LVlOZGdQT0xXRWFwSk91MGVaLTlQYV9UUklZZHlVM2dCNmE2S2I0MnFkOUVSNEEwUlNnZ3BEZjRtNGNoVVRRRmZaZw?oc=5",
@@ -1269,68 +1317,25 @@
     "base_score": 3.5
   },
   {
-    "id": "09687501e42c",
-    "title": "Virginia Sues Trump Administration Over $240 Million in COVID-19 Public Health Funding",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZGZFdDN2UDZ3bFlLbEQwMl9vb2VyZVNmM3Q2QUQxQUlUWW1yNzFWaTV0aVQwMXpYaGpHRXR4bXczNmdhNkJUcmVON0dzQ0U5ZnNORFlRWldpbUU5Y1g3NE1NXzl4LXBxc3JlaU8tRGJJaEFuUW1rSXVsMnprdHl1Y3l2RlN5VzM1aGw3V1hFRDZtQVJIWTRIdGRPdXNYUkhMSllub0I0U1pzbUFvalNWd1ZZdy1fRmlKSVE?oc=5",
-    "domain": "legacynewspaper.com",
-    "outlet": "The Legacy Newspaper",
-    "tier": "local",
-    "published_at": "2026-12-18T06:29:25+00:00",
+    "id": "49c5676456ce",
+    "title": "Gov-elect Gina Hinojosa to tour screwworm facility in South Texas",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHJMclVSR01NeFRGSnVxck1pM0M3UjBJbWVkd3JtUTF5enowUVVrNlV6Szl4dnY3Z09xSW16S2dneGt3Mmt5SmpXTW5vTURNRnN4b3h2Mnl1ejNVM3pqT255b0I5ZXo1ckJhWUc5Ymc2RHRCWGl1cUtKd0tFUWNxMURzTjFIM2NFR0hrWGt6WFBaUWFQeU5PSUlPNkRlakZ6X2VZNg?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "published_at": "2026-12-17T12:58:00+00:00",
     "pathogens": [
-      "COVID-19"
+      "Screwworm"
     ],
-    "location": "Virginia",
-    "score": 4.5,
+    "location": "Texas",
+    "score": 6.5,
     "is_novel": false,
-    "related": 0,
+    "related": 34,
     "score_reasons": [
-      "policy",
       "us"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "4789a1ade036",
-    "title": "Far North: How Widow Navigated Displacement, Cholera Outbreak",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbXFIdWNwVVpQa01WWm83b3hndmFadEt4bEM4cUdXRGZzWVBOZTNpSVdTbTBJSVZXVTNZYkVrTFplOWlRVGZoc24wd05VdjAwNU9ZQmdwMVN4eEZHNjZ0X3VVMFBfNWFhaWNSQU5maU9xYnh6MmRHUWNxTkN6WkQyQW15QWNIOHNfUkJNLVlvRzV6aWp0RUZocTBxUWJkSHhoTXdjR25BSTRoMU5Yb0doVGN5SmZVcWoz?oc=5",
-    "domain": "cameroon-tribune.cm",
-    "outlet": "Cameroon-Tribune",
-    "tier": "local",
-    "published_at": "2026-12-18T11:35:36+00:00",
-    "pathogens": [
-      "Cholera"
-    ],
-    "location": "Cameroon",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
     "topic": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "6027a6c27bda",
-    "title": "Novavax stock rises 6.2% after FDA approves updated 2026-2027 vaccine",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzROWXVmMmx3bmlWQ25uM0xJeW0xbWV3S2I3SFROTXUtU0ExQkhLX2dCWXFQakpTcDZQTVpXNXdQUlMwWDdDMUFtb2RBc0VhTVVCT3lPQi1YX2dSMmZadm5aVFN0aXBmVEhQeVZ4WGYwRGhRc1gzTTJWd3FDUVV1eW1mdVBtRThiR3hNcXhqMFMzVmZjc0pub0N1WnA5YTVDYjVxOWZORjluVXdVbE81Um9ic2pVWGt3Mnc?oc=5",
-    "domain": "scanx.trade",
-    "outlet": "scanx.trade",
-    "tier": "local",
-    "published_at": "2026-12-16T19:26:56+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 4,
-    "score_reasons": [
-      "clinical_amr"
-    ],
-    "ref": "",
-    "topic": "policy",
     "base_score": 3.5
   }
 ]
