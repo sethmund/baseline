@@ -440,27 +440,26 @@
     "base_score": 7.5
   },
   {
-    "id": "00eaf993a921",
-    "title": "Africa CDC: Ebola cases top 13,400 at 7-month mark",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PTnVnQ3ozZGxpRXRDQ3ZnX0JCNU9TQTQ0NjBOX0pXV1ZhNWZ2NXpmRFo5UGpqNHNhaXRNNG1qUEtQT1V3Qjk3a0dIaHlaam8yTk5rdkU3NG0?oc=5",
-    "domain": "chinadailyasia.com",
-    "outlet": "chinadailyhk",
-    "tier": "local",
-    "published_at": "2026-12-19T07:25:56+00:00",
+    "id": "c04976bf6a6a",
+    "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+    "domain": "who.int",
+    "outlet": "WHO",
+    "tier": "agency",
+    "published_at": "2026-12-18T18:10:06+00:00",
     "pathogens": [
       "Ebola"
     ],
-    "location": "Africa",
-    "score": 4.5,
+    "location": "Congo",
+    "score": 8.0,
     "is_novel": false,
-    "related": 0,
+    "related": 6,
     "score_reasons": [
-      "policy",
-      "milestone"
+      "mortality"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 4.5
+    "base_score": 6.5
   },
   {
     "id": "dd62d60062a6",
@@ -600,28 +599,27 @@
     "base_score": 6.5
   },
   {
-    "id": "4cd0e0f67938",
-    "title": "Quick takes: Ebola raging in DR Congo, top CDC leader exits, new FDA tissue-bank guidance, polio in Africa",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd0w2eUVzS0l0OWZQNjg1QV9TQ2VscHNYZlA0SkdQVzJlVi1MN1dfdThtSUxiWXI2S2U0eHhqemRuUHNKa3JoMzhvVnpacXpLWnY4WnBzOUZBMU5ZQmlMN2FoWmdwZC12Q2hqX182MnJQd2dqUHg2MTUzaUo0X1ZvcGFmeHFOMXdXbktMWXMzV1ZQek9iN2E3eExONmowOWZZTzJWQzdfd0lMakZNTHY5Z0FsMWJTbUJhYnVxdUliUQ?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-18T20:20:00+00:00",
+    "id": "00eaf993a921",
+    "title": "Africa CDC: Ebola cases top 13,400 at 7-month mark",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PTnVnQ3ozZGxpRXRDQ3ZnX0JCNU9TQTQ0NjBOX0pXV1ZhNWZ2NXpmRFo5UGpqNHNhaXRNNG1qUEtQT1V3Qjk3a0dIaHlaam8yTk5rdkU3NG0?oc=5",
+    "domain": "chinadailyasia.com",
+    "outlet": "chinadailyhk",
+    "tier": "local",
+    "published_at": "2026-12-19T07:25:56+00:00",
     "pathogens": [
-      "Ebola",
-      "Polio"
+      "Ebola"
     ],
     "location": "Africa",
-    "score": 6.5,
+    "score": 4.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
       "policy",
-      "policy_topic"
+      "milestone"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 6.5
+    "topic": "",
+    "base_score": 4.5
   },
   {
     "id": "20ce0588ef0f",
@@ -644,6 +642,28 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
+  },
+  {
+    "id": "0505e99523ff",
+    "title": "GAO highlights data supporting hepatitis B vaccine birth dose",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYm1LRnI1RXJoU3JKaHpnWWFTOUQ5bjhPMUdvdUJLRE1xRmkzSjR0aFV5NnRWSGFMckJndHh2SGtGbk5NMmdQMWZfZ2haN25Pb1NGa0VPMnFhUW96NE01MldZODhxRUkxWnhaekJIZjMwb1pxbDlGWV81cWVhbkdqdWp1N0NwT2tkTURWVGloOHdNLTJoYzRCQ1FsZWJwQjh5Qk9SckJfV0hXc3c?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-18T20:03:00+00:00",
+    "pathogens": [
+      "Hepatitis B"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "b6ded00b51d3",
@@ -948,31 +968,6 @@
     "base_score": 3.5
   },
   {
-    "id": "19f805df3dfd",
-    "title": "Flu, COVID-19, RSV cases climb in Cass County",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTllIeG8xSk1TM2NGZFFMSm9VazlONVVVMUs4NERhcEhpTW9NV2JUSFJiXzQ1MkRxbzFiaTdMMUFxSjhzOUtSX3VzUG9SUkJxbUpuUmxmVmxwVEZ1OW53OF92d19OYTJYcDQ5Q0ZWek5JZEI2RU9wV0F3X1NxbDcwTDZhakpkcWxNel9r?oc=5",
-    "domain": "valleynewslive.com",
-    "outlet": "Valley News Live",
-    "tier": "local",
-    "published_at": "2026-12-18T21:00:00+00:00",
-    "pathogens": [
-      "Influenza",
-      "COVID-19",
-      "RSV"
-    ],
-    "location": "Cass County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "31bb03fe9552",
     "title": "Brazil Confirms Third Mpox Death in Rio State Ahead of Carnival",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBucFZLNTV0X3hDUG40elNrcEFDY0h3YkFhNWlOTFJNREVBS1BwTW00b1ZsT0g1bXctZlo1WXBNR3BlSmJPcDNya2pWdV9UdjZWaU1VMTRKNzhyamxhR1VXNDFaUQ?oc=5",
@@ -1013,6 +1008,31 @@
     "related": 0,
     "score_reasons": [
       "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "19f805df3dfd",
+    "title": "Flu, COVID-19, RSV cases climb in Cass County",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTllIeG8xSk1TM2NGZFFMSm9VazlONVVVMUs4NERhcEhpTW9NV2JUSFJiXzQ1MkRxbzFiaTdMMUFxSjhzOUtSX3VzUG9SUkJxbUpuUmxmVmxwVEZ1OW53OF92d19OYTJYcDQ5Q0ZWek5JZEI2RU9wV0F3X1NxbDcwTDZhakpkcWxNel9r?oc=5",
+    "domain": "valleynewslive.com",
+    "outlet": "Valley News Live",
+    "tier": "local",
+    "published_at": "2026-12-18T21:00:00+00:00",
+    "pathogens": [
+      "Influenza",
+      "COVID-19",
+      "RSV"
+    ],
+    "location": "Cass County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
     ],
     "ref": "",
     "topic": "",
@@ -1064,28 +1084,6 @@
     "base_score": 4.0
   },
   {
-    "id": "0505e99523ff",
-    "title": "GAO highlights data supporting hepatitis B vaccine birth dose",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYm1LRnI1RXJoU3JKaHpnWWFTOUQ5bjhPMUdvdUJLRE1xRmkzSjR0aFV5NnRWSGFMckJndHh2SGtGbk5NMmdQMWZfZ2haN25Pb1NGa0VPMnFhUW96NE01MldZODhxRUkxWnhaekJIZjMwb1pxbDlGWV81cWVhbkdqdWp1N0NwT2tkTURWVGloOHdNLTJoYzRCQ1FsZWJwQjh5Qk9SckJfV0hXc3c?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-18T20:03:00+00:00",
-    "pathogens": [
-      "Hepatitis B"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
     "id": "93cee90de1c9",
     "title": "Govt orders intensified health inspections as cholera cases reach 4,913, deaths hit 111",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ05NVDFVbFlIVGE3STltd1NhUGtqYndkcGFqdF9Ic1R0ZHFsYlBFRzZ0RUtVczYwN19XR0dhY210RnVRZnV6ZkFieVZkNnFwWGxRYnZPN0JWRXpOMFFuWDNLbEh4ZkZZWjVyTFBQYWFvQkhPd3FRRW51bU81YUhodUpBbGpYWXBhS0ViUDlXUzctX3ppS0NqdHcwMmZoc3JQckU5OVRUNl9IdVd1NkJ1V05KeHR1NFk?oc=5",
@@ -1129,6 +1127,27 @@
     "ref": "",
     "topic": "",
     "base_score": 3.5
+  },
+  {
+    "id": "70e0d791a2fc",
+    "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVRkR2FUVEg5WGJWYzkwbEZjT0hPUTRsSG42eUg5QkFuYmxfQ3pERXVLb0NWUk1kdmZoSlJWV3N4RTNBenkyVV96M2luVy1qd25uWTlmVjZodmQwVkN0aWdFZEJMTk5ZX2VqV1BydEdsVkVibDVwSnZ3aUVOM2laUFQtQUJvSUFnQm1KUDhYSl9xaXVYZW1PWEZMdXRkZUVzWW1HbG9sOGhJUkJrN2tOelhDQWJYampWODZxTA?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-17T21:46:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 6.75,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "policy",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.5
   },
   {
     "id": "dfb9e5b97df1",
@@ -1193,28 +1212,6 @@
     "ref": "",
     "topic": "",
     "base_score": 3.5
-  },
-  {
-    "id": "c04976bf6a6a",
-    "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
-    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
-    "domain": "who.int",
-    "outlet": "WHO",
-    "tier": "agency",
-    "published_at": "2026-12-18T18:10:06+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 7.5,
-    "is_novel": false,
-    "related": 4,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
   },
   {
     "id": "3de646bdcd8c",
