@@ -226,7 +226,11 @@ def news_for(meta: dict, name: str, news: list, n: int = 8) -> list:
     return hits[:n]
 
 
-def news_html(items: list) -> str:
+NEWS_SHOWN = 15     # stories shown on a disease page; the rest of the kept month opens under "More news"
+NEWS_ALL = 200
+
+
+def news_html(items: list, shown: int = NEWS_SHOWN) -> str:
     if not items:
         return ""
     rows = []
@@ -244,7 +248,12 @@ def news_html(items: list) -> str:
                     f'<span class="dz-src">{esc(it.get("outlet") or it.get("domain", ""))} · {esc(when)}</span></li>')
     if not rows:
         return ""
-    return f'<section class="dz-news"><h2>In the news</h2><ul class="dz-news-list">{"".join(rows)}</ul></section>'
+    more = ""
+    if len(rows) > shown:
+        more = (f'<details class="dz-more"><summary>More news ({len(rows) - shown})</summary>'
+                f'<ul class="dz-news-list">{"".join(rows[shown:])}</ul></details>')
+    return (f'<section class="dz-news"><h2>In the news</h2><ul class="dz-news-list">{"".join(rows[:shown])}</ul>'
+            f'{more}</section>')
 
 
 # ---- pages --------------------------------------------------------------------
@@ -312,7 +321,7 @@ def baseline_body(d: dict, summary: dict, areas: dict, ref: dict, news: list) ->
     </div>
     {where_html(did, areas)}
     {map_html(ref, d["name"])}
-    {news_html(news_for(ref["meta"], d["name"], news))}
+    {news_html(news_for(ref["meta"], d["name"], news, n=NEWS_ALL))}
     {reference_html(ref)}"""
 
 
@@ -415,7 +424,7 @@ def watch_body(w: dict, summary: dict, ref: dict, news: list, extra: str = "", k
     {extra}
     {f'<section class="dz-where"><h2>By state</h2><p>{states}{f" · +{more} more" if more > 0 else ""}</p></section>' if states else ""}
     {map_html(ref, w["name"])}
-    {news_html(news_for(ref["meta"], w["name"], news))}
+    {news_html(news_for(ref["meta"], w["name"], news, n=NEWS_ALL))}
     {reference_html(ref)}"""
 
 
@@ -477,7 +486,7 @@ def resp_body(v: dict, info: dict, ref: dict, news: list) -> str:
       <div class="dz-stats">{stat("Latest week", f"{round(info['last']):,}", sid="dz-last")}{stat("3-week change", resp_label(info).replace(" in 3 weeks", ""), sid="dz-chg")}{stat(peak_k, peak, sid="dz-peak")}</div>
       <p class="dz-note">New admissions with lab-confirmed {esc(v["name"] if v["id"] != "flu" else "influenza")}, reported weekly by hospitals to CDC's NHSN. Forecasts, Rt, wastewater and vaccination coverage are on <a href="/advanced/{esc(v["id"])}/">Advanced</a>.</p>
     </div>
-    {news_html(news_for(ref["meta"], v["name"], news))}
+    {news_html(news_for(ref["meta"], v["name"], news, n=NEWS_ALL))}
     {reference_html(ref)}"""
 
 
@@ -506,7 +515,7 @@ def news_only_id(label: str) -> str:
 
 def news_only_body(name: str, ref: dict, news: list) -> str:
     """A disease CDC doesn't count weekly: the news the pipeline has kept for it, and the reference note."""
-    items = news_for(ref["meta"], name, news, n=15)
+    items = news_for(ref["meta"], name, news, n=NEWS_ALL)
     return f"""    <p class="dz-crumb"><a href="/">Home</a> / <a href="/disease/">Index</a></p>
     <h1>{esc(name)}</h1>
     <p class="week-dek">Tracked in the news · no weekly US counts</p>

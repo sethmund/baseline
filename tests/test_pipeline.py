@@ -1165,3 +1165,18 @@ def test_history_drops_sites_blocked_later(tmp_path):
     news.update_news_history([rec("1", "geneonline.com"), rec("2", "wkyc.com")], path)   # before the block
     news.update_news_history([], path, cfg=load_json(CONFIG / "news.json"))
     assert [r["domain"] for r in load_json(path)["Measles"]] == ["wkyc.com"]
+
+
+def test_history_keeps_30_days_and_pages_show_15_then_more(tmp_path):
+    rec = lambda n, day: {"id": str(n), "title": f"Measles story {n}", "url": f"https://x.com/{n}", "domain": "x.com",
+                          "outlet": "X", "tier": "local", "published_at": f"2026-{day}T12:00:00+00:00",
+                          "pathogens": ["Measles"], "location": "", "score": 5, "related": 0, "topic": ""}
+    path = tmp_path / "h.json"
+    now = dt.datetime(2026, 12, 19, tzinfo=dt.timezone.utc)
+    items = [rec(n, f"12-{n:02d}") for n in range(1, 19)] + [rec(99, "11-01")]   # Nov 1 is past 30 days
+    news.update_news_history(items, path, now=now)
+    kept = load_json(path)["Measles"]
+    assert len(kept) == 18 and kept[0]["id"] == "18"
+    from pipeline import disease_pages
+    html = disease_pages.news_html(kept)
+    assert html.count("<li>") == 18 and "More news (3)" in html
