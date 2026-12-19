@@ -980,7 +980,7 @@ HISTORY_KEEP = 20   # stories kept per disease
 
 
 def update_news_history(items: list[dict], path: Path = HISTORY, keep: int = HISTORY_KEEP) -> bool:
-    """The newest listed stories for each news pathogen, so a disease page keeps its news after the stories
+    """The newest kept stories (listed or in reserve) for each news pathogen, so a disease page keeps its news after the stories
     leave the 60-story list (Chandipura's coverage was gone within days). Returns whether the file changed."""
     old = load_json(path) if path.exists() else {}
     hist = {k: {i["id"]: i for i in v} for k, v in old.items()}
@@ -1094,7 +1094,8 @@ def run(fetch=http_get, out_dir: Path = PROCESSED, state_path: Path = STATE) -> 
     out_path = out_dir / "news.json"
     previous = load_json(out_path) if out_path.exists() else None
     changed = previous != json.loads(json.dumps(items))
-    update_news_history(items, out_dir / "news_history.json")
+    # every story kept, the reserve included: a disease page lists its own stories, not only the top 60
+    update_news_history(st.get("items", items), out_dir / "news_history.json")
     if changed:
         write_json(out_path, items)
         write_json(state_path, st, compact=True)
