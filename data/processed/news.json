@@ -13,7 +13,7 @@
     "location": "China",
     "score": 11.0,
     "is_novel": true,
-    "related": 35,
+    "related": 36,
     "score_reasons": [
       "mortality",
       "milestone",
@@ -60,7 +60,7 @@
     "location": "Indiana",
     "score": 11.5,
     "is_novel": false,
-    "related": 25,
+    "related": 26,
     "score_reasons": [
       "mortality",
       "us",
@@ -382,9 +382,9 @@
       "Measles"
     ],
     "location": "Ohio",
-    "score": 7.25,
+    "score": 7.5,
     "is_novel": false,
-    "related": 1,
+    "related": 2,
     "score_reasons": [
       "mortality",
       "us",
@@ -484,27 +484,28 @@
     "base_score": 5.0
   },
   {
-    "id": "f276955d1281",
-    "title": "Influenza evidence informs vaccine policy in Latin America and the Caribbean",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWVYyRGl0WFljU0o4V0x4cWZBWlZGQzc1WHd5ZnNpN0wtNGRlNmNGTjBDbXowcXBOM0ZxanJCU3RDd0tfQ1VpcUdJZXdtaERYZk03akFXQmwwS29VM0s4bXFBNEttWE5xMnZDeUo5bWtCV0M1cTRpR3ZKUURMVUNLcGs3WThJdHNESzRtSnphWWFwQkpjLVZaQ3RoZVlTSU9udWdFNU1TWTU2LUNyR0E?oc=5",
-    "domain": "paho.org",
-    "outlet": "Pan American Health Organization (PAHO)",
-    "tier": "agency",
-    "published_at": "2026-12-18T14:55:32+00:00",
+    "id": "926b76972f97",
+    "title": "North Carolina Child Dies of Flu in State's First Pediatric Death of Season as 71 Adults Lost and Cases Surge",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVdsX1lnbFFnYk81eFlPcFltejNxWUhlX3pmOV9LUDMyS0xxNm54QlR3RnVxMlphSGtOTnlhVlY4cUJYUHV5YzFNak92Rm5FczFpYWpXdV9Hd0p5WFJRSWN0RVRiVHJIRVF3eHpOVmRvaVhsQWNTSTBsQW9qNzQ0Ukx2RkZoT2RrLVFz?oc=5",
+    "domain": "ibtimes.com.au",
+    "outlet": "International Business Times Australia",
+    "tier": "local",
+    "published_at": "2026-12-17T17:31:13+00:00",
     "pathogens": [
       "Influenza"
     ],
-    "location": "Latin America",
-    "score": 7.5,
+    "location": "North Carolina",
+    "score": 9.5,
     "is_novel": false,
-    "related": 0,
+    "related": 56,
     "score_reasons": [
-      "policy",
-      "policy_topic"
+      "mortality",
+      "us",
+      "milestone"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 7.5
+    "topic": "",
+    "base_score": 6.5
   },
   {
     "id": "00eaf993a921",
@@ -527,6 +528,29 @@
     ],
     "ref": "",
     "topic": "",
+    "base_score": 4.5
+  },
+  {
+    "id": "f1a9424d8ff6",
+    "title": "United States Loses Measles Elimination Status Due to Declining Vaccination Rates",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN25rbnhJUkpmYXFlODZVYnZ5eGtPa05aQ0ZQWlB3dzVrNG9oZ1I4dzF3OWxPanhJY2ZLZEY2YVhtTjVyUHU5R3lCcHlfRDJEWEhydXhTeTI3Q3NERG5scDF3RGZCVUJ1dTJQTTNmTnB4OTRWWEVobUItLVV6a2VENWtWd0k3c2MyaWJnd3lXc3NKazNLazFaWW9xa21zZlZFak5UWmt0b3h2QXVWUXc?oc=5",
+    "domain": "geneonline.com",
+    "outlet": "GeneOnline",
+    "tier": "local",
+    "published_at": "2026-12-19T15:50:22+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
     "base_score": 4.5
   },
   {
@@ -595,27 +619,26 @@
     "base_score": 3.0
   },
   {
-    "id": "443aa6393199",
-    "title": "Confirmed measles case identified in Lucas County",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbzAySVlrX0x6d2M4T3IycU16RElLZ05pM3ZqZkVzTTBTUXpfaEljdE5ibWV0eTQ0Q1Z0RGZKUFdtclI4clRfTEluaEVnTkVDS0pERHNwalRiOTUybXpURVYtVnpZeElLWkNYTk5DTnkxOURRcWliZlRkb2pYZjktSWo2Y0lpZFljcWNDNXRmTkl1Xy1vQlktQVJhdkpsR3dOQ002VjJUbXdkUkwwVENOLURNc2NscFd3clo4TVdGdVE1enR5cXc?oc=5",
-    "domain": "wtol.com",
-    "outlet": "WTOL",
+    "id": "a0ce46ff63dd",
+    "title": "No fresh Nipah cases in Telangana, WHO issues statement",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTWRWQTV2cS03VWVkYTJkc2RtTDA0eW5sWWdQaG1QSkphRVFkeFpiaWl5N25VSkNYOURGTUtqd2Q0QjdPVHVQUTM5bFlnLTZ4UGNZWkpIRUJuc2IxRzJrZ1ZwcGE3eC1uR05jLUIyb1REWlZRNEU2VTNQamdQZnNDN0xkdDdjb3FDQlZoWlc5d9IBlAFBVV95cUxNU1JUSnpEdDhPNmJHaG5FcXE2NERqU1ItUG5tZnh0aTBsSHBQMlZ1VGlnZ2xUS05OZ2d5TlIxUEstRVZpd05IVmlSRE03X09wZ1BEMjRsLXpVcWotZFNSX3VnUEFkYWs2THFxRjBGZndHZ1RXallsX1B1ckl4d0RTWHpjNFNOZ1o1Z1BMSFJZZ0tnd0Qw?oc=5",
+    "domain": "siasat.com",
+    "outlet": "The Siasat Daily",
     "tier": "local",
-    "published_at": "2026-12-18T22:53:00+00:00",
+    "published_at": "2026-12-19T14:50:35+00:00",
     "pathogens": [
-      "Measles"
+      "Nipah"
     ],
-    "location": "Lucas County",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 2,
     "score_reasons": [
-      "us",
-      "novel"
+      "policy"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 5.5
+    "base_score": 3.0
   },
   {
     "id": "c7cf61cc43bd",
@@ -663,30 +686,6 @@
     "base_score": 4.0
   },
   {
-    "id": "926b76972f97",
-    "title": "North Carolina Child Dies of Flu in State's First Pediatric Death of Season as 71 Adults Lost and Cases Surge",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVdsX1lnbFFnYk81eFlPcFltejNxWUhlX3pmOV9LUDMyS0xxNm54QlR3RnVxMlphSGtOTnlhVlY4cUJYUHV5YzFNak92Rm5FczFpYWpXdV9Hd0p5WFJRSWN0RVRiVHJIRVF3eHpOVmRvaVhsQWNTSTBsQW9qNzQ0Ukx2RkZoT2RrLVFz?oc=5",
-    "domain": "ibtimes.com.au",
-    "outlet": "International Business Times Australia",
-    "tier": "local",
-    "published_at": "2026-12-17T17:31:13+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "North Carolina",
-    "score": 9.5,
-    "is_novel": false,
-    "related": 56,
-    "score_reasons": [
-      "mortality",
-      "us",
-      "milestone"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
-  },
-  {
     "id": "20ce0588ef0f",
     "title": "Rift Valley Fever outbreak raises human health concerns",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONFp3RkZ2UnBkakJ3R3hBRXFyOXNsWk1FTjEtdEc0T1U5WE1HRDhQbmRrME9fYktXTU4ydjNPVHdkU0ZGTnFzZ3d2NWI2amZNV2M1Z0h5Sy1JdU15NGhpNERzTEZTam9OZHZzU3ZDVzJBVFhZaTJsVUdsRVZHRUQyX2h6dnZJZUd2QzhCLVAzTXoyRHFJYXRJanh4TEs2X0x2TzY1ZTJDZFNGbmY2SmtVcA?oc=5",
@@ -707,6 +706,29 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
+  },
+  {
+    "id": "f276955d1281",
+    "title": "Influenza evidence informs vaccine policy in Latin America and the Caribbean",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWVYyRGl0WFljU0o4V0x4cWZBWlZGQzc1WHd5ZnNpN0wtNGRlNmNGTjBDbXowcXBOM0ZxanJCU3RDd0tfQ1VpcUdJZXdtaERYZk03akFXQmwwS29VM0s4bXFBNEttWE5xMnZDeUo5bWtCV0M1cTRpR3ZKUURMVUNLcGs3WThJdHNESzRtSnphWWFwQkpjLVZaQ3RoZVlTSU9udWdFNU1TWTU2LUNyR0E?oc=5",
+    "domain": "paho.org",
+    "outlet": "Pan American Health Organization (PAHO)",
+    "tier": "agency",
+    "published_at": "2026-12-18T14:55:32+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "Latin America",
+    "score": 7.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 7.5
   },
   {
     "id": "b6ded00b51d3",
@@ -731,6 +753,26 @@
     "base_score": 4.0
   },
   {
+    "id": "ec8d13820cd0",
+    "title": "Brenner navigates vaccine, peptide questions in first FDA town hall",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc2NzWm1wSnVabHdkR0NjT0hlanFGdGFWU2NEZ2JaaGE1ZEI2eUVtelhDSm1xRUIySTkySm5uUHBpYlhTR2tYeHRXQ3BmTVpzUEtDa1hhelgtekZOUHJpd3BiY0RuN0lILXdVTkpjeHBQNU9Gc3RsbHRHNHBaOVRPcTl6UFM5WHk5Rlg1TU5SeWs5YWpHOGF2aW1NNHE1WjlVT0RLd3c3Z2RrOTZmLVFrV19talBEUWdYUlkzdGNoeEJDUDE0em1wVnRtWVljb3lyQ0xiWFZzRGlwUQ?oc=5",
+    "domain": "politico.com",
+    "outlet": "Politico",
+    "tier": "national",
+    "published_at": "2026-12-18T17:00:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
     "id": "70e0d791a2fc",
     "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVRkR2FUVEg5WGJWYzkwbEZjT0hPUTRsSG42eUg5QkFuYmxfQ3pERXVLb0NWUk1kdmZoSlJWV3N4RTNBenkyVV96M2luVy1qd25uWTlmVjZodmQwVkN0aWdFZEJMTk5ZX2VqV1BydEdsVkVibDVwSnZ3aUVOM2laUFQtQUJvSUFnQm1KUDhYSl9xaXVYZW1PWEZMdXRkZUVzWW1HbG9sOGhJUkJrN2tOelhDQWJYampWODZxTA?oc=5",
@@ -752,26 +794,6 @@
     "base_score": 6.5
   },
   {
-    "id": "ec8d13820cd0",
-    "title": "Brenner navigates vaccine, peptide questions in first FDA town hall",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc2NzWm1wSnVabHdkR0NjT0hlanFGdGFWU2NEZ2JaaGE1ZEI2eUVtelhDSm1xRUIySTkySm5uUHBpYlhTR2tYeHRXQ3BmTVpzUEtDa1hhelgtekZOUHJpd3BiY0RuN0lILXdVTkpjeHBQNU9Gc3RsbHRHNHBaOVRPcTl6UFM5WHk5Rlg1TU5SeWs5YWpHOGF2aW1NNHE1WjlVT0RLd3c3Z2RrOTZmLVFrV19talBEUWdYUlkzdGNoeEJDUDE0em1wVnRtWVljb3lyQ0xiWFZzRGlwUQ?oc=5",
-    "domain": "politico.com",
-    "outlet": "Politico",
-    "tier": "national",
-    "published_at": "2026-12-18T17:00:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
     "id": "1cbc114c1c22",
     "title": "FDA Clears IND for Everest Medicines' Personalized mRNA Vaccine Therapy EVM16",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY0t1a2lydGl0UzE5bHUwYXRjUXlWOTBuUHNqWFJHMFlGdnpXekVULTR6RDFFYmNRUnVtMjR3bHhISEJJRXpmOHplM2xMRHBJbmRMckpNdk15NWFmR0xDOVFmV3hrTGI0VVBFNmR4U3JDTVJpMERraE9fLXZrM3VvWktHQnhQdDlJejBLVzRJZlRZaVluWDRqN25XSmg0RUt3d1Qxamc5Tk45dGlLUmVSYlRYeG9wMzJzWW12TzduRQ?oc=5",
@@ -790,28 +812,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
-  },
-  {
-    "id": "a0ce46ff63dd",
-    "title": "No fresh Nipah cases in Telangana, WHO issues statement",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTWRWQTV2cS03VWVkYTJkc2RtTDA0eW5sWWdQaG1QSkphRVFkeFpiaWl5N25VSkNYOURGTUtqd2Q0QjdPVHVQUTM5bFlnLTZ4UGNZWkpIRUJuc2IxRzJrZ1ZwcGE3eC1uR05jLUIyb1REWlZRNEU2VTNQamdQZnNDN0xkdDdjb3FDQlZoWlc5d9IBlAFBVV95cUxNU1JUSnpEdDhPNmJHaG5FcXE2NERqU1ItUG5tZnh0aTBsSHBQMlZ1VGlnZ2xUS05OZ2d5TlIxUEstRVZpd05IVmlSRE03X09wZ1BEMjRsLXpVcWotZFNSX3VnUEFkYWs2THFxRjBGZndHZ1RXallsX1B1ckl4d0RTWHpjNFNOZ1o1Z1BMSFJZZ0tnd0Qw?oc=5",
-    "domain": "siasat.com",
-    "outlet": "The Siasat Daily",
-    "tier": "local",
-    "published_at": "2026-12-19T14:50:35+00:00",
-    "pathogens": [
-      "Nipah"
-    ],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.0
   },
   {
     "id": "000bb2ae7ebd",
@@ -964,6 +964,29 @@
     "base_score": 4.0
   },
   {
+    "id": "443aa6393199",
+    "title": "Confirmed measles case identified in Lucas County",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbzAySVlrX0x6d2M4T3IycU16RElLZ05pM3ZqZkVzTTBTUXpfaEljdE5ibWV0eTQ0Q1Z0RGZKUFdtclI4clRfTEluaEVnTkVDS0pERHNwalRiOTUybXpURVYtVnpZeElLWkNYTk5DTnkxOURRcWliZlRkb2pYZjktSWo2Y0lpZFljcWNDNXRmTkl1Xy1vQlktQVJhdkpsR3dOQ002VjJUbXdkUkwwVENOLURNc2NscFd3clo4TVdGdVE1enR5cXc?oc=5",
+    "domain": "wtol.com",
+    "outlet": "WTOL",
+    "tier": "local",
+    "published_at": "2026-12-18T22:53:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Lucas County",
+    "score": 5.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "a3a92cfc1b72",
     "title": "United States issues level 2 health alert for Cuba over chikungunya cases",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNejFSaEs0OVM1OGNkZnlzNmRtazBaY2NMV19oY3lYeVJvM2hDYjRta0EzVmNrTTlHRTBpVHFJZmJaY0hkLTc3d19XSzRzQUU2R3E3LVJ4MXNfVHRoUHVkM2lEMk9aRVkwYmJ6YUtkTWw0NF8wdk0zSEgwX3VSREp3TUJueGpHOE80cXhjMS1LaDZwTUJVdEFlOUhraFRmbXpQUzRkbzdtUzQ3cjYyblE?oc=5",
@@ -1070,29 +1093,6 @@
     "related": 0,
     "score_reasons": [
       "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "1aacc81119a4",
-    "title": "Macon County reports several measles cases",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLTVfdU5NNDFOV3dVZE1MMmxIcnF2YUNWQ0VuNTk3YVk5Y2tHMzgxNUZTMm5pRU1MRUN6TmhVV2VqVU1JTV81X2NadWdMYmtKeV9ST2hIcnppM0pkOHo0Smlad05IbkhoLTY3OG1rLXBNX3lPc2U4c1FWM05OdG84d29NdlRGR205Q2M3alNSYTZwYUU?oc=5",
-    "domain": "kirksvilledailyexpress.com",
-    "outlet": "Kirksville Daily Express",
-    "tier": "local",
-    "published_at": "2026-12-18T23:06:19+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Macon County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
     ],
     "ref": "",
     "topic": "",
@@ -1213,6 +1213,26 @@
     "base_score": 5.0
   },
   {
+    "id": "a476cb73f4c3",
+    "title": "CordenPharma Joins FAR-M100 French Consortium to Advance Lipid Supply for Accelerated mRNA Vaccine Development",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNa1RqdE5RU1RlZTU5WUxza1FXSWt0OWJiSDFUb2Y0VzU0Q05GMnhFNm55OGJSYWE1bUJycjNUcFhSOW9sTW8ybXdoSjhSaFZwelRoRlVQRU02VW1jWWhoT0dNdk9SR2c2dkotM1FFR2pKOGNKeUpRVnVCYXpkTXBWMDRUNzdsczBYS2hRUWtoU3p6Y0lPdGhuRW8xQW4zUHZUSHFfRzF1NzBSVUFFNjdIbnlQZW1CUzV6cWVJT18zbmNMWVFPQWdsQ1ExTi1HaDBTRmZma1NIWWhZbXVIVU0zQUs3VjI?oc=5",
+    "domain": "biospace.com",
+    "outlet": "BioSpace",
+    "tier": "trade",
+    "published_at": "2026-12-17T09:35:48+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
     "id": "19f805df3dfd",
     "title": "Flu, COVID-19, RSV cases climb in Cass County",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTllIeG8xSk1TM2NGZFFMSm9VazlONVVVMUs4NERhcEhpTW9NV2JUSFJiXzQ1MkRxbzFiaTdMMUFxSjhzOUtSX3VzUG9SUkJxbUpuUmxmVmxwVEZ1OW53OF92d19OYTJYcDQ5Q0ZWek5JZEI2RU9wV0F3X1NxbDcwTDZhakpkcWxNel9r?oc=5",
@@ -1236,26 +1256,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
-  },
-  {
-    "id": "a476cb73f4c3",
-    "title": "CordenPharma Joins FAR-M100 French Consortium to Advance Lipid Supply for Accelerated mRNA Vaccine Development",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNa1RqdE5RU1RlZTU5WUxza1FXSWt0OWJiSDFUb2Y0VzU0Q05GMnhFNm55OGJSYWE1bUJycjNUcFhSOW9sTW8ybXdoSjhSaFZwelRoRlVQRU02VW1jWWhoT0dNdk9SR2c2dkotM1FFR2pKOGNKeUpRVnVCYXpkTXBWMDRUNzdsczBYS2hRUWtoU3p6Y0lPdGhuRW8xQW4zUHZUSHFfRzF1NzBSVUFFNjdIbnlQZW1CUzV6cWVJT18zbmNMWVFPQWdsQ1ExTi1HaDBTRmZma1NIWWhZbXVIVU0zQUs3VjI?oc=5",
-    "domain": "biospace.com",
-    "outlet": "BioSpace",
-    "tier": "trade",
-    "published_at": "2026-12-17T09:35:48+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
   },
   {
     "id": "4754d19082be",
