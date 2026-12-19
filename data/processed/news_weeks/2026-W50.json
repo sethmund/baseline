@@ -44,7 +44,7 @@
     ],
     "location": "Indiana",
     "score": 11.5,
-    "related": 42,
+    "related": 58,
     "topic": ""
   },
   {
@@ -76,7 +76,7 @@
     ],
     "location": "China",
     "score": 11.0,
-    "related": 50,
+    "related": 64,
     "topic": ""
   },
   {
@@ -298,7 +298,7 @@
     ],
     "location": "United Kingdom",
     "score": 9.5,
-    "related": 33,
+    "related": 36,
     "topic": ""
   },
   {
@@ -314,7 +314,7 @@
     ],
     "location": "North Carolina",
     "score": 9.5,
-    "related": 59,
+    "related": 62,
     "topic": ""
   },
   {
@@ -346,7 +346,23 @@
     ],
     "location": "Congo",
     "score": 9.5,
-    "related": 14,
+    "related": 21,
+    "topic": ""
+  },
+  {
+    "id": "f0c9e4f700c3",
+    "title": "Mpox clade Ia, Germany",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+    "domain": "who.int",
+    "outlet": "WHO",
+    "tier": "agency",
+    "published_at": "2026-12-18T19:00:00+00:00",
+    "pathogens": [
+      "Mpox"
+    ],
+    "location": "Germany",
+    "score": 9.5,
+    "related": 2,
     "topic": ""
   },
   {
@@ -363,22 +379,6 @@
     "location": "Delaware",
     "score": 9.25,
     "related": 9,
-    "topic": ""
-  },
-  {
-    "id": "f0c9e4f700c3",
-    "title": "Mpox clade Ia, Germany",
-    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
-    "domain": "who.int",
-    "outlet": "WHO",
-    "tier": "agency",
-    "published_at": "2026-12-18T19:00:00+00:00",
-    "pathogens": [
-      "Mpox"
-    ],
-    "location": "Germany",
-    "score": 9.25,
-    "related": 1,
     "topic": ""
   },
   {

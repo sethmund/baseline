@@ -11,9 +11,9 @@
       "Nipah"
     ],
     "location": "India",
-    "score": 8.75,
+    "score": 9.0,
     "is_novel": false,
-    "related": 1,
+    "related": 2,
     "score_reasons": [
       "mortality",
       "policy"
@@ -36,7 +36,7 @@
     "location": "Indiana",
     "score": 11.5,
     "is_novel": false,
-    "related": 42,
+    "related": 58,
     "score_reasons": [
       "mortality",
       "us",
@@ -81,7 +81,7 @@
     "location": "China",
     "score": 11.0,
     "is_novel": true,
-    "related": 50,
+    "related": 64,
     "score_reasons": [
       "mortality",
       "novel"
@@ -91,26 +91,27 @@
     "base_score": 8.0
   },
   {
-    "id": "c04976bf6a6a",
-    "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
-    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+    "id": "f0c9e4f700c3",
+    "title": "Mpox clade Ia, Germany",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
     "domain": "who.int",
     "outlet": "WHO",
     "tier": "agency",
-    "published_at": "2026-12-18T18:10:06+00:00",
+    "published_at": "2026-12-18T19:00:00+00:00",
     "pathogens": [
-      "Ebola"
+      "Mpox"
     ],
-    "location": "Congo",
+    "location": "Germany",
     "score": 9.5,
     "is_novel": false,
-    "related": 14,
+    "related": 2,
     "score_reasons": [
-      "mortality"
+      "first_local",
+      "policy"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 6.5
+    "base_score": 9.0
   },
   {
     "id": "a47fde54a27c",
@@ -124,9 +125,9 @@
       "MERS"
     ],
     "location": "Taiwan",
-    "score": 7.0,
+    "score": 7.25,
     "is_novel": true,
-    "related": 2,
+    "related": 3,
     "score_reasons": [
       "mortality",
       "novel"
@@ -160,6 +161,29 @@
     "base_score": 8.0
   },
   {
+    "id": "144ac731948b",
+    "title": "Eastern Visayas logs nearly 10,000 dengue cases, 21 deaths",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSkljejQwYnlGWl9uVlNOZXJKb05PMEg5Yi0zYnRvc3B2dGhxLWxZdnJMdXNTTHcwZjNkZVRXdElHRDdlS1BDZTd2ZjJQaXJoSEFDRlVXNVFoakJvcVRjR3doNjFVY0xZVVhfQTdDdmw5eVZIZnFqd3F6cWZfa2JDZXlQM2lZT19hU0VoZTExcllzUXNRNHFkbFlB0gGfAUFVX3lxTE5IRHEwSjIzMHdueVZEbGRvZWdkcWFGRlRaZ2RINEhfM05hUElkekJHQXRZREVTcnhBeG0za19HV2ZPeUZGYTJoSXQ5Y3pabW1PbUdzSHQ3OU54QlVPOUNscDNzYWNXeWxMMVJ6MkF6XzVOSmhNY0F4bzdkbDZFdXpvTTBtVFRPdXY1Q3g0Mk41ZlNrdUhpNC0zSGlQZzFJQQ?oc=5",
+    "domain": "inquirer.net",
+    "outlet": "Inquirer.net",
+    "tier": "local",
+    "published_at": "2026-12-19T01:53:00+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "Philippines",
+    "score": 6.75,
+    "is_novel": false,
+    "related": 7,
+    "score_reasons": [
+      "mortality",
+      "milestone"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "a0ce46ff63dd",
     "title": "No fresh Nipah cases in Telangana, WHO issues statement",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTWRWQTV2cS03VWVkYTJkc2RtTDA0eW5sWWdQaG1QSkphRVFkeFpiaWl5N25VSkNYOURGTUtqd2Q0QjdPVHVQUTM5bFlnLTZ4UGNZWkpIRUJuc2IxRzJrZ1ZwcGE3eC1uR05jLUIyb1REWlZRNEU2VTNQamdQZnNDN0xkdDdjb3FDQlZoWlc5d9IBlAFBVV95cUxNU1JUSnpEdDhPNmJHaG5FcXE2NERqU1ItUG5tZnh0aTBsSHBQMlZ1VGlnZ2xUS05OZ2d5TlIxUEstRVZpd05IVmlSRE03X09wZ1BEMjRsLXpVcWotZFNSX3VnUEFkYWs2THFxRjBGZndHZ1RXallsX1B1ckl4d0RTWHpjNFNOZ1o1Z1BMSFJZZ0tnd0Qw?oc=5",
@@ -173,7 +197,7 @@
     "location": "",
     "score": 6.0,
     "is_novel": false,
-    "related": 34,
+    "related": 38,
     "score_reasons": [
       "policy"
     ],
@@ -182,27 +206,28 @@
     "base_score": 3.0
   },
   {
-    "id": "144ac731948b",
-    "title": "Eastern Visayas logs nearly 10,000 dengue cases, 21 deaths",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSkljejQwYnlGWl9uVlNOZXJKb05PMEg5Yi0zYnRvc3B2dGhxLWxZdnJMdXNTTHcwZjNkZVRXdElHRDdlS1BDZTd2ZjJQaXJoSEFDRlVXNVFoakJvcVRjR3doNjFVY0xZVVhfQTdDdmw5eVZIZnFqd3F6cWZfa2JDZXlQM2lZT19hU0VoZTExcllzUXNRNHFkbFlB0gGfAUFVX3lxTE5IRHEwSjIzMHdueVZEbGRvZWdkcWFGRlRaZ2RINEhfM05hUElkekJHQXRZREVTcnhBeG0za19HV2ZPeUZGYTJoSXQ5Y3pabW1PbUdzSHQ3OU54QlVPOUNscDNzYWNXeWxMMVJ6MkF6XzVOSmhNY0F4bzdkbDZFdXpvTTBtVFRPdXY1Q3g0Mk41ZlNrdUhpNC0zSGlQZzFJQQ?oc=5",
-    "domain": "inquirer.net",
-    "outlet": "Inquirer.net",
-    "tier": "local",
-    "published_at": "2026-12-19T01:53:00+00:00",
+    "id": "7d0821c9e5a8",
+    "title": "US CDC reports 22 measles-related deaths in 2026",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd2h2M1k2b3I1VGttWGFtdURHUUNZYy1raFVPZWEtaDVRMGM5ZndBb255a3VaamE2ZTJsWFV6Y1RYQ201bFJTbXh1cDhTbTRGcV96ZTc3YnVmM1JiZVJvYk9EMnc5ekl4UERoUTg2V29TM09NRVBDZEIyV2c1dk5zV0hKZDc0Tm5kTjZQLV9YeHFqUVZXUGR6M01aZDVMdVdmVlFDbzRMaExCTnBiS3c?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-18T20:41:05+00:00",
     "pathogens": [
-      "Dengue"
+      "Measles"
     ],
-    "location": "Philippines",
-    "score": 6.5,
+    "location": "",
+    "score": 9.5,
     "is_novel": false,
-    "related": 6,
+    "related": 4,
     "score_reasons": [
       "mortality",
-      "milestone"
+      "policy",
+      "us"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 5.0
+    "base_score": 8.5
   },
   {
     "id": "2bed2655bafa",
@@ -218,13 +243,35 @@
     "location": "Mozambique",
     "score": 8.5,
     "is_novel": true,
-    "related": 21,
+    "related": 26,
     "score_reasons": [
       "novel"
     ],
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "c04976bf6a6a",
+    "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+    "domain": "who.int",
+    "outlet": "WHO",
+    "tier": "agency",
+    "published_at": "2026-12-18T18:10:06+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Congo",
+    "score": 9.5,
+    "is_novel": false,
+    "related": 21,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
   },
   {
     "id": "a6f85c001fcf",
@@ -250,53 +297,6 @@
     "ref": "",
     "topic": "",
     "base_score": 10.0
-  },
-  {
-    "id": "f0c9e4f700c3",
-    "title": "Mpox clade Ia, Germany",
-    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
-    "domain": "who.int",
-    "outlet": "WHO",
-    "tier": "agency",
-    "published_at": "2026-12-18T19:00:00+00:00",
-    "pathogens": [
-      "Mpox"
-    ],
-    "location": "Germany",
-    "score": 9.25,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "first_local",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 9.0
-  },
-  {
-    "id": "7d0821c9e5a8",
-    "title": "US CDC reports 22 measles-related deaths in 2026",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd2h2M1k2b3I1VGttWGFtdURHUUNZYy1raFVPZWEtaDVRMGM5ZndBb255a3VaamE2ZTJsWFV6Y1RYQ201bFJTbXh1cDhTbTRGcV96ZTc3YnVmM1JiZVJvYk9EMnc5ekl4UERoUTg2V29TM09NRVBDZEIyV2c1dk5zV0hKZDc0Tm5kTjZQLV9YeHFqUVZXUGR6M01aZDVMdVdmVlFDbzRMaExCTnBiS3c?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-12-18T20:41:05+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 8.75,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 8.5
   },
   {
     "id": "269d351d3d53",
@@ -345,6 +345,29 @@
     "base_score": 5.5
   },
   {
+    "id": "16b59c8dab60",
+    "title": "Two new rabies cases reported in Dorchester County",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPamxXU1RRazdUb3ozbkdnOUtUYzh4cGhoSzV0WTc4NFp3NXhPaWlIanVwQzRrRHJ3elFOblprbjJPY1g2QUNtTmtNUmlGN0syNzJDN0djV0pOZDhNSHlobGhrSzBDT1BsLXYxcWJHNTNFeWlqSmplYW52SnEwVnNyWmRCTEZmRnFRWWpXelZESGVsZVhLeVgxdjJaY3hCY19zSkRiWG5Rb3BxeVhJMThJWDItWlFpY2JlQzdRMXloOGRUcFpL?oc=5",
+    "domain": "wboc.com",
+    "outlet": "WBOC TV",
+    "tier": "local",
+    "published_at": "2026-12-18T17:55:00+00:00",
+    "pathogens": [
+      "Rabies"
+    ],
+    "location": "Dorchester County",
+    "score": 6.25,
+    "is_novel": true,
+    "related": 3,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "002aae060d40",
     "title": "FDA Official Who Signed Off on COVID Vaccines Admits Agency Didn’t Investigate Deaths",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZjV2OHRFdGRySnp5ck1tbUFlZkZqX3gtQzVwQ0dqRVFNSHVYLUVYWVlSOHV1OEVpaVNfUDkwUTdxaTNsYUtHVk9SbV9mMG9rdlE3UnNua2JCS1JLYUZveV9RajZjcjdxZGZHVTZKVi1MWlk5RXk5N0ZOeUVWR2JqendPeEUyOTZOS2k2UEFQNGRWUktBSlEwVzNEcmxGOGJLODNkYkR6T2NkNk11RFU3cUVxREFjNXBOMjg5Snl6ejc?oc=5",
@@ -365,29 +388,6 @@
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 5.5
-  },
-  {
-    "id": "16b59c8dab60",
-    "title": "Two new rabies cases reported in Dorchester County",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPamxXU1RRazdUb3ozbkdnOUtUYzh4cGhoSzV0WTc4NFp3NXhPaWlIanVwQzRrRHJ3elFOblprbjJPY1g2QUNtTmtNUmlGN0syNzJDN0djV0pOZDhNSHlobGhrSzBDT1BsLXYxcWJHNTNFeWlqSmplYW52SnEwVnNyWmRCTEZmRnFRWWpXelZESGVsZVhLeVgxdjJaY3hCY19zSkRiWG5Rb3BxeVhJMThJWDItWlFpY2JlQzdRMXloOGRUcFpL?oc=5",
-    "domain": "wboc.com",
-    "outlet": "WBOC TV",
-    "tier": "local",
-    "published_at": "2026-12-18T17:55:00+00:00",
-    "pathogens": [
-      "Rabies"
-    ],
-    "location": "Dorchester County",
-    "score": 6.0,
-    "is_novel": true,
-    "related": 2,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
     "base_score": 5.5
   },
   {
@@ -518,7 +518,7 @@
     "location": "North Carolina",
     "score": 9.5,
     "is_novel": false,
-    "related": 59,
+    "related": 62,
     "score_reasons": [
       "mortality",
       "us",
@@ -573,27 +573,27 @@
     "base_score": 4.0
   },
   {
-    "id": "f1a9424d8ff6",
-    "title": "United States Loses Measles Elimination Status Due to Declining Vaccination Rates",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN25rbnhJUkpmYXFlODZVYnZ5eGtPa05aQ0ZQWlB3dzVrNG9oZ1I4dzF3OWxPanhJY2ZLZEY2YVhtTjVyUHU5R3lCcHlfRDJEWEhydXhTeTI3Q3NERG5scDF3RGZCVUJ1dTJQTTNmTnB4OTRWWEVobUItLVV6a2VENWtWd0k3c2MyaWJnd3lXc3NKazNLazFaWW9xa21zZlZFak5UWmt0b3h2QXVWUXc?oc=5",
-    "domain": "geneonline.com",
-    "outlet": "GeneOnline",
+    "id": "443aa6393199",
+    "title": "Confirmed measles case identified in Lucas County",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbzAySVlrX0x6d2M4T3IycU16RElLZ05pM3ZqZkVzTTBTUXpfaEljdE5ibWV0eTQ0Q1Z0RGZKUFdtclI4clRfTEluaEVnTkVDS0pERHNwalRiOTUybXpURVYtVnpZeElLWkNYTk5DTnkxOURRcWliZlRkb2pYZjktSWo2Y0lpZFljcWNDNXRmTkl1Xy1vQlktQVJhdkpsR3dOQ002VjJUbXdkUkwwVENOLURNc2NscFd3clo4TVdGdVE1enR5cXc?oc=5",
+    "domain": "wtol.com",
+    "outlet": "WTOL",
     "tier": "local",
-    "published_at": "2026-12-19T15:50:22+00:00",
+    "published_at": "2026-12-18T22:53:00+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
+    "location": "Lucas County",
+    "score": 6.25,
+    "is_novel": true,
+    "related": 3,
     "score_reasons": [
-      "policy",
-      "us"
+      "us",
+      "novel"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "747d35748669",
@@ -652,7 +652,7 @@
     "location": "",
     "score": 6.0,
     "is_novel": false,
-    "related": 12,
+    "related": 13,
     "score_reasons": [
       "policy"
     ],
@@ -672,9 +672,9 @@
       "Rift Valley fever"
     ],
     "location": "South Africa",
-    "score": 4.5,
+    "score": 4.75,
     "is_novel": true,
-    "related": 2,
+    "related": 3,
     "score_reasons": [
       "novel"
     ],
@@ -706,6 +706,27 @@
     "base_score": 4.0
   },
   {
+    "id": "70e0d791a2fc",
+    "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVRkR2FUVEg5WGJWYzkwbEZjT0hPUTRsSG42eUg5QkFuYmxfQ3pERXVLb0NWUk1kdmZoSlJWV3N4RTNBenkyVV96M2luVy1qd25uWTlmVjZodmQwVkN0aWdFZEJMTk5ZX2VqV1BydEdsVkVibDVwSnZ3aUVOM2laUFQtQUJvSUFnQm1KUDhYSl9xaXVYZW1PWEZMdXRkZUVzWW1HbG9sOGhJUkJrN2tOelhDQWJYampWODZxTA?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-17T21:46:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 7.25,
+    "is_novel": false,
+    "related": 3,
+    "score_reasons": [
+      "policy",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.5
+  },
+  {
     "id": "b6ded00b51d3",
     "title": "Case Review Charts Brucellosis-Associated Guillain-Barré Syndrome in 24 Reports",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOUJvaThRSWhTaXJXemxHSUVCWFljZW9DY2pEbEVyYk0xdFhjQy1Fc0VoTGlCNExsQWpMYnhFbGMycDZDWldvbkIyd2tPWndkMFAwRzhFWG8xUUdpc09NX2NWaXE0SjFiZnAtUWRhUjlPcHlkVDk5MEJFenkxWnNHcWp0WTAzcHFnUUQ3MGVZaHVOWWFnejV4NDdGaW5aNlBrMnlBQlBNcw?oc=5",
@@ -726,27 +747,6 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
-  },
-  {
-    "id": "70e0d791a2fc",
-    "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVRkR2FUVEg5WGJWYzkwbEZjT0hPUTRsSG42eUg5QkFuYmxfQ3pERXVLb0NWUk1kdmZoSlJWV3N4RTNBenkyVV96M2luVy1qd25uWTlmVjZodmQwVkN0aWdFZEJMTk5ZX2VqV1BydEdsVkVibDVwSnZ3aUVOM2laUFQtQUJvSUFnQm1KUDhYSl9xaXVYZW1PWEZMdXRkZUVzWW1HbG9sOGhJUkJrN2tOelhDQWJYampWODZxTA?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-17T21:46:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 2,
-    "score_reasons": [
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.5
   },
   {
     "id": "f276955d1281",
@@ -857,6 +857,29 @@
     "base_score": 3.5
   },
   {
+    "id": "f1a9424d8ff6",
+    "title": "United States Loses Measles Elimination Status Due to Declining Vaccination Rates",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN25rbnhJUkpmYXFlODZVYnZ5eGtPa05aQ0ZQWlB3dzVrNG9oZ1I4dzF3OWxPanhJY2ZLZEY2YVhtTjVyUHU5R3lCcHlfRDJEWEhydXhTeTI3Q3NERG5scDF3RGZCVUJ1dTJQTTNmTnB4OTRWWEVobUItLVV6a2VENWtWd0k3c2MyaWJnd3lXc3NKazNLazFaWW9xa21zZlZFak5UWmt0b3h2QXVWUXc?oc=5",
+    "domain": "geneonline.com",
+    "outlet": "GeneOnline",
+    "tier": "local",
+    "published_at": "2026-12-19T15:50:22+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
     "id": "000bb2ae7ebd",
     "title": "CDC Layoffs: 250 Workers Return to HIV, Smoking Programs",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWnA2MHd1YlJGM3JCc0hFRG9OMHJxaVIydmpLa1BhSU1CZXV1ZllTdGxMLVpOQnE1a3ZVQVBHUkVwQlNOVkNaSV9FWWJ6X2JJZU0wQ29GblpuSU1RZUNmNXhjT2NlVWdQbG54bkVVTlF4OHBSWmpyOXV3bUZQdkN6SlFoazlUanhrOUpTSw?oc=5",
@@ -892,7 +915,7 @@
     "location": "United Kingdom",
     "score": 9.5,
     "is_novel": false,
-    "related": 33,
+    "related": 36,
     "score_reasons": [
       "mortality",
       "death_update"
@@ -900,29 +923,6 @@
     "ref": "",
     "topic": "",
     "base_score": 6.5
-  },
-  {
-    "id": "443aa6393199",
-    "title": "Confirmed measles case identified in Lucas County",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbzAySVlrX0x6d2M4T3IycU16RElLZ05pM3ZqZkVzTTBTUXpfaEljdE5ibWV0eTQ0Q1Z0RGZKUFdtclI4clRfTEluaEVnTkVDS0pERHNwalRiOTUybXpURVYtVnpZeElLWkNYTk5DTnkxOURRcWliZlRkb2pYZjktSWo2Y0lpZFljcWNDNXRmTkl1Xy1vQlktQVJhdkpsR3dOQ002VjJUbXdkUkwwVENOLURNc2NscFd3clo4TVdGdVE1enR5cXc?oc=5",
-    "domain": "wtol.com",
-    "outlet": "WTOL",
-    "tier": "local",
-    "published_at": "2026-12-18T22:53:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Lucas County",
-    "score": 6.0,
-    "is_novel": true,
-    "related": 2,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
   },
   {
     "id": "4e236cbf1f48",
@@ -963,26 +963,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.0
-  },
-  {
-    "id": "2f63d0b17219",
-    "title": "Federal advisory group’s meeting with new members critical of vaccines sparks concern",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU3JPZ1N4blRjczdNeUR6b3RXZjVZRjAwekJFRkxPSjlPYllVVUxvanplelN2VXlRNXhqejVwblh4SGRxY3VYQVZLQVptZkNGS2xKY2ZhMFE2VmR4Sk9HdDJ4ak9vMU45UlZVRWQ1ang3UkZGWERIaDBMYXJHZTRhQXJn?oc=5",
-    "domain": "theguardian.com",
-    "outlet": "The Guardian",
-    "tier": "national",
-    "published_at": "2026-12-17T20:14:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 4,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
   },
   {
     "id": "0a834175d582",
@@ -1126,31 +1106,9 @@
     "published_at": "2026-12-17T20:14:00+00:00",
     "pathogens": [],
     "location": "",
-    "score": 7.5,
+    "score": 4.25,
     "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 7.5
-  },
-  {
-    "id": "9b22853853d8",
-    "title": "Judge temporarily blocks RFK Jr.'s efforts to reshape childhood vaccine policy",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1JKMjBTY2ZVVF9PbnowcWtSQUFWZ1Q5UDRvM19hQW5RYWljZFRCUG5FQk4xT0s3UTBDekl4UGNLUVctcWU0TlNMLXhXa3QzOGlSLThOUFN2QjN5Z19ZSlJmN3pYNGxHTkR2cW9XTkRXQ2tYeHFnQXNiV043czlfSmRJRE1PeE9zYUxOeUozQlR0MEIwWnZUaktmSmdadHBVVlVPSW03TdIBrAFBVV95cUxQVVB4dVoxbFJyMXYwd0daQll4LWd6NkZXTW85czFJVU1kR1dtNWEzc3RVS2xzb3EtUHFQUzkwTjN1V3BCZXpwaUFqMGc2YTF4eWFFWmJuemdZSURfckpncmJYMjdfdHJBdkNVSHBRVWwxSGNUQUdwak9jX2d5VE55ay1qeXg1Q3dZTVB5UjgybFotM0RXblB4eUdpMmRaT21LZjMwQTVWOXJYTmJ3?oc=5",
-    "domain": "abcnews.com",
-    "outlet": "ABC News - Breaking News, Latest News and Videos",
-    "tier": "national",
-    "published_at": "2026-12-18T07:00:11+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
+    "related": 3,
     "score_reasons": [
       "policy_topic"
     ],
@@ -1315,6 +1273,28 @@
     "base_score": 4.5
   },
   {
+    "id": "629a34f85691",
+    "title": "WHO flags Telangana Nipah cluster, points to suspected toddy link",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xbGVTbGNxbG9KRnVjZmlOT2hkb3VDOUM4YVlxZ1hPSDZXQzhnLThibUZWSWcxM3R3cDVJWWhpMzBPV0xJTHo4QWwxRzBfMzdLdGNGZ0tDMGtzbnBDUVZnYm5laWg4T3owSGVzbkJXOHQ?oc=5",
+    "domain": "telanganatoday.com",
+    "outlet": "Telangana Today",
+    "tier": "local",
+    "published_at": "2026-12-19T17:22:02+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.0
+  },
+  {
     "id": "19f805df3dfd",
     "title": "Flu, COVID-19, RSV cases climb in Cass County",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTllIeG8xSk1TM2NGZFFMSm9VazlONVVVMUs4NERhcEhpTW9NV2JUSFJiXzQ1MkRxbzFiaTdMMUFxSjhzOUtSX3VzUG9SUkJxbUpuUmxmVmxwVEZ1OW53OF92d19OYTJYcDQ5Q0ZWek5JZEI2RU9wV0F3X1NxbDcwTDZhakpkcWxNel9r?oc=5",
@@ -1353,34 +1333,12 @@
     "location": "Japan",
     "score": 7.0,
     "is_novel": true,
-    "related": 14,
+    "related": 16,
     "score_reasons": [
       "novel"
     ],
     "ref": "",
     "topic": "",
     "base_score": 4.0
-  },
-  {
-    "id": "65a50a47d7fe",
-    "title": "Deadly anthrax outbreak in coastal area kills 5, sickens 23 after dangerous meal",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVZneGcxeXNrNEVCSmNTMlgxOExYX2VtMEZBUHUtNm1fVURnMGJ3TDc2clhnTktZYzk5anNRS0gteTBEd243a3ZiODk5LURob0hzV20zOV8zR3RmYVdKdFF5eG92TXptWFVGd1BROFJaN0FpUDlWVzh1elBHNnhqbmRpWE9NNmlxa29xVl9KYVc2TW12Q0xUUDJPbklyNUlxbjN1YW5fMm95WmPSAbABQVVfeXFMTVdTYi1ZRDJMb1NFYnlxRFVaZkpfRzNEUXJoSEJfYTdHblQxdy05eVZqaHR0ejFnY2pLWl9fZVpyeUkwa0NDQVNoRy1fT2U4TS14Qy1rRl9Ia0xMNzFzSGRBYnZ4THRpSko2M0ZocTc4MHNfTUgzWnFudG1ETzZPQmRua3FUbkN2U0R4d0ZqY1VXZVZYS21nM25QbWhCM2w1TnpDSnhQQzg0NVpFOUF1WHk?oc=5",
-    "domain": "foxnews.com",
-    "outlet": "Fox News",
-    "tier": "local",
-    "published_at": "2026-12-18T16:22:00+00:00",
-    "pathogens": [
-      "Anthrax"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
   }
 ]
