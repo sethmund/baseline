@@ -49,7 +49,6 @@
       "topic": ""
     }
   ],
-  "Brucellosis": [],
   "COVID-19": [
     {
       "id": "19f805df3dfd",
@@ -148,7 +147,7 @@
       ],
       "location": "United Kingdom",
       "score": 9.5,
-      "related": 39,
+      "related": 42,
       "topic": ""
     },
     {
@@ -283,7 +282,7 @@
       ],
       "location": "Mozambique",
       "score": 8.5,
-      "related": 31,
+      "related": 36,
       "topic": ""
     },
     {
@@ -398,8 +397,8 @@
         "Dengue"
       ],
       "location": "Philippines",
-      "score": 7.0,
-      "related": 8,
+      "score": 7.25,
+      "related": 9,
       "topic": ""
     },
     {
@@ -430,8 +429,8 @@
         "Dengue"
       ],
       "location": "Florida",
-      "score": 4.5,
-      "related": 4,
+      "score": 5.5,
+      "related": 8,
       "topic": ""
     },
     {
@@ -617,7 +616,7 @@
       ],
       "location": "Congo",
       "score": 9.5,
-      "related": 28,
+      "related": 34,
       "topic": ""
     },
     {
@@ -1081,6 +1080,22 @@
   ],
   "Hantavirus": [
     {
+      "id": "c99b37fa5a71",
+      "title": "What to know about Nebraska's National Quarantine Unit as it prepares to bring in hantavirus cruise ship passengers",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaFAzeTVaNUg0V2MxdXVpWGZrTmh2c2d6dXlCZHdLUWhxT09lODNmTXY4Ylo5cmY1SFlRSS1NeGF5ZDRmY1ZVN1Bjc0dEVmZtc055SUlWVEE1X2NVYjQyb3JFd2pDeXpEa0pzOG52Sk5IYjZGVnJtbnFRcGd1Wnh4SG1IVkhKT1VWdjZ3S0pqazAwNXM0UEVVdWJhQThhZjh6ZU9ibTRjYkpiWGxYNEdvS3hvcUY1aTjSAbgBQVVfeXFMTmhkQndVaEdKakpKbVVFbDY5VHQ0WlJFbzd0d3phRzkzSklESC14NkFYajFrRWxuTWdEZnN2UU41T29ySV82dlBIM1d6Z00xZUVhN1pYdV9zVUFYdVpOelQ5ME1iZWM2bjNyS2pPYm5GekRxeHhNcXl6QkRNbUJvc0xLekRXVURsOVdSNGZyc3FrandfQVREbGppSldQNUVKSDNQUTJsSGpUZjRyaVRlMWZCR3l0MzEyaQ?oc=5",
+      "domain": "go.com",
+      "outlet": "ABC News - Breaking News, Latest News and Videos",
+      "tier": "national",
+      "published_at": "2026-12-18T16:21:18+00:00",
+      "pathogens": [
+        "Hantavirus"
+      ],
+      "location": "Nebraska",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "7bf3f706b9a6",
       "title": "Detection and genomic characterization of a novel hantavirus in Australian dolphins",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15SzdQV0ViOU95blRoWkEyV1ZqZ0sxeUhGRmYtMWE3QVVwQUhMeTV3c0Y5XzlfSkt4dGZSUlV0c0dBajYzeDBzN0xVcEtGcmx3VEg1LXZKT3VHdw?oc=5",
@@ -1295,7 +1310,7 @@
       ],
       "location": "North Carolina",
       "score": 9.5,
-      "related": 65,
+      "related": 68,
       "topic": ""
     },
     {
@@ -1550,7 +1565,6 @@
       "topic": ""
     }
   ],
-  "Leprosy": [],
   "Leptospirosis": [
     {
       "id": "82a29e18b75d",
@@ -1636,8 +1650,8 @@
         "MERS"
       ],
       "location": "Taiwan",
-      "score": 7.5,
-      "related": 4,
+      "score": 7.75,
+      "related": 5,
       "topic": ""
     },
     {
@@ -1701,7 +1715,7 @@
       ],
       "location": "China",
       "score": 11.0,
-      "related": 78,
+      "related": 93,
       "topic": ""
     },
     {
@@ -1920,8 +1934,8 @@
         "Measles"
       ],
       "location": "Lucas County",
-      "score": 6.5,
-      "related": 4,
+      "score": 6.75,
+      "related": 5,
       "topic": ""
     },
     {
@@ -1937,7 +1951,7 @@
       ],
       "location": "Indiana",
       "score": 11.5,
-      "related": 74,
+      "related": 90,
       "topic": ""
     },
     {
@@ -1984,8 +1998,8 @@
         "Measles"
       ],
       "location": "",
-      "score": 10.25,
-      "related": 7,
+      "score": 11.0,
+      "related": 10,
       "topic": ""
     },
     {
@@ -2003,6 +2017,22 @@
       "score": 5.0,
       "related": 0,
       "topic": ""
+    },
+    {
+      "id": "4855f7acc03a",
+      "title": "'Real-life consequences': Pennsylvania Gov. Shapiro, RFK Jr. spar over measles-associated deaths",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTJ5Ukw2X0ZnT1VaWVdSaklNd2lEWGl2VmR6NncyeDBMYzhMamwwcHBsWURQYmxBT3hYdjN5Y1FjdUtrRjNxMHQ4R2hfd296amhSVTFta2FsUUJ2TjJLYkE3dW9aWTRVYnVNeHRHM01sY195NEY5MXZxUXZhUEU1UnVHM2NmWjN4eXpiYUMteTFaZGpjN3VtTjRTNjBQY19wN21MNNIBqgFBVV95cUxPRTUwYmhwOUcyV2R1b1RTV0Ytek95RkRyYnUwRjBRMDRkTUw2dXdyRnVNWHpJR0Nvd2hZVWl2V0pVRXJWQjNyY3FITXdBb0JMN0twbXRGYW43ZFR3SmZkb3JXQmw0VGNDVTB5eHFXeE1TMl9tVW85WUFiTk9MOGtVVEZCelphTUdhWDY0YVprem81ZG5BcG5DTVlsT1AxeFZYQ2h3RGxCeGU2dw?oc=5",
+      "domain": "abcnews.com",
+      "outlet": "ABC News - Breaking News, Latest News and Videos",
+      "tier": "national",
+      "published_at": "2026-12-18T17:19:01+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Pennsylvania",
+      "score": 7.5,
+      "related": 0,
+      "topic": "policy"
     },
     {
       "id": "0401f6cd46bd",
@@ -2099,22 +2129,6 @@
       "score": 9.5,
       "related": 79,
       "topic": ""
-    },
-    {
-      "id": "4855f7acc03a",
-      "title": "'Real-life consequences': Pennsylvania Gov. Shapiro, RFK Jr. spar over measles-associated deaths",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTJ5Ukw2X0ZnT1VaWVdSaklNd2lEWGl2VmR6NncyeDBMYzhMamwwcHBsWURQYmxBT3hYdjN5Y1FjdUtrRjNxMHQ4R2hfd296amhSVTFta2FsUUJ2TjJLYkE3dW9aWTRVYnVNeHRHM01sY195NEY5MXZxUXZhUEU1UnVHM2NmWjN4eXpiYUMteTFaZGpjN3VtTjRTNjBQY19wN21MNNIBqgFBVV95cUxPRTUwYmhwOUcyV2R1b1RTV0Ytek95RkRyYnUwRjBRMDRkTUw2dXdyRnVNWHpJR0Nvd2hZVWl2V0pVRXJWQjNyY3FITXdBb0JMN0twbXRGYW43ZFR3SmZkb3JXQmw0VGNDVTB5eHFXeE1TMl9tVW85WUFiTk9MOGtVVEZCelphTUdhWDY0YVprem81ZG5BcG5DTVlsT1AxeFZYQ2h3RGxCeGU2dw?oc=5",
-      "domain": "abcnews.com",
-      "outlet": "ABC News - Breaking News, Latest News and Videos",
-      "tier": "national",
-      "published_at": "2026-12-17T11:16:16+00:00",
-      "pathogens": [
-        "Measles"
-      ],
-      "location": "Pennsylvania",
-      "score": 7.5,
-      "related": 0,
-      "topic": "policy"
     },
     {
       "id": "27e41002d699",
@@ -2229,7 +2243,7 @@
       ],
       "location": "Virginia",
       "score": 5.5,
-      "related": 15,
+      "related": 16,
       "topic": ""
     },
     {
@@ -2267,8 +2281,8 @@
         "Nipah"
       ],
       "location": "India",
-      "score": 9.25,
-      "related": 3,
+      "score": 9.5,
+      "related": 4,
       "topic": ""
     },
     {
@@ -2300,7 +2314,7 @@
       ],
       "location": "",
       "score": 6.0,
-      "related": 42,
+      "related": 47,
       "topic": ""
     },
     {
@@ -2583,11 +2597,10 @@
       ],
       "location": "Afghanistan",
       "score": 7.0,
-      "related": 58,
+      "related": 65,
       "topic": "policy"
     }
   ],
-  "Psittacosis": [],
   "RSV": [
     {
       "id": "19f805df3dfd",
@@ -2704,8 +2717,8 @@
         "Rabies"
       ],
       "location": "Dorchester County",
-      "score": 6.5,
-      "related": 4,
+      "score": 6.75,
+      "related": 5,
       "topic": ""
     },
     {
@@ -2754,8 +2767,8 @@
         "Rift Valley fever"
       ],
       "location": "South Africa",
-      "score": 5.0,
-      "related": 4,
+      "score": 5.25,
+      "related": 5,
       "topic": ""
     },
     {
@@ -2807,7 +2820,7 @@
       ],
       "location": "",
       "score": 6.0,
-      "related": 14,
+      "related": 15,
       "topic": ""
     },
     {
@@ -2989,7 +3002,7 @@
       ],
       "location": "Japan",
       "score": 7.0,
-      "related": 18,
+      "related": 20,
       "topic": ""
     },
     {
