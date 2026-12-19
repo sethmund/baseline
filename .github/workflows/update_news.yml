@@ -2,9 +2,10 @@ name: Update news
 
 on:
   schedule:
-    # Every 6 hours, fixed in UTC: midnight, 6 am, noon and 6 pm Eastern in winter (an hour later in summer).
+    # Every 2 hours from 6 am to 6 pm Eastern in winter (7 am to 7 pm in summer), fixed in UTC. The
+    # endemicity-cron Worker starts these runs; this schedule is only a backup, since GitHub's rarely fires.
     # No Eastern-time gate: GitHub often starts scheduled runs late, and a late start used to fail the gate.
-    - cron: "7 5,11,17,23 * * *"
+    - cron: "7 11,13,15,17,19,21,23 * * *"
   workflow_dispatch:
   push:
     branches: [main]

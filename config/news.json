@@ -456,12 +456,8 @@
     [
       "tuberculosis",
       "\"TB case\"",
-      "\"TB exposure\"",
-      "malaria",
-      "leprosy",
-      "\"hansen's disease\"",
-      "tetanus",
-      "\"hepatitis c\""
+      "\"TB cases\"",
+      "\"TB exposure\""
     ],
     [
       "\"eastern equine\"",
@@ -490,9 +486,16 @@
       "HPV",
       "chagas",
       "\"hepatitis b\""
+    ],
+    [
+      "malaria",
+      "leprosy",
+      "\"hansen's disease\"",
+      "tetanus",
+      "\"hepatitis c\""
     ]
   ],
-  "tier3_triggers": "(outbreak OR cluster OR death OR \"pediatric death\" OR wastewater OR cases OR confirmed OR vaccine OR exemption OR \"elimination status\" OR recall OR \"locally acquired\" OR autochthonous OR variant OR strain OR surge OR hospitalizations)",
+  "tier3_triggers": "(outbreak OR cluster OR death OR \"pediatric death\" OR wastewater OR cases OR confirmed OR vaccine OR exemption OR \"elimination status\" OR recall OR \"locally acquired\" OR autochthonous OR variant OR strain OR surge OR hospitalizations OR case OR diagnosed OR exposure)",
   "epi_terms": [
     "outbreak",
     "cluster",

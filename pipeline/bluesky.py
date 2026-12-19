@@ -18,7 +18,7 @@ from .common import CONFIG, DATA, PROCESSED, USER_AGENT, load_json, now_utc, wri
 log = logging.getLogger(__name__)
 STATE = DATA / "state" / "bsky_posted.json"
 IMAGE = Path(__file__).resolve().parent.parent / "web" / "assets" / "img" / "og-default.png"
-TOP = 2              # stories per post; posts go out every 3 hours, two per 6-hour news update
+TOP = 2              # stories per post; posts go out every 3 hours
 LIMIT = 300          # Bluesky's limit, in graphemes; headlines are almost all plain text, so characters
 KEEP_DAYS = 14       # how long a posted story is remembered
 
@@ -101,7 +101,7 @@ class Client:
 
 def build_record(text: str, site: dict, thumb: dict | None, now: dt.datetime) -> dict:
     external = {"uri": site["base_url"].rstrip("/") + "/news/", "title": f"News · {site['title']}",
-                "description": "Infectious disease news and health politics, updated every six hours."}
+                "description": "Infectious disease news and health politics, updated throughout the day."}
     if thumb:
         external["thumb"] = thumb
     return {"$type": "app.bsky.feed.post", "text": text, "langs": ["en"],
