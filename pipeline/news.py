@@ -915,6 +915,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if weak:
             drop(r, "below_min_score", f"score {item['score']} under {cfg['min_score']}",
                  score=item["score"], score_reasons=hits)
+            st["urls"].pop(canon, None)   # looked at again next run, so a scoring change can still list it
             continue
         if primary:   # only a story that makes the list counts as the pathogen's latest news
             seen = st["pathogens"].setdefault(primary, [])
@@ -943,6 +944,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if i["id"] not in stored and i.get("published_at", "") >= (now - dt.timedelta(days=1)).isoformat():
             drop(i, "ranked_out", f"score {i['score']}, below the {len(stored)} stories kept",
                  score=i["score"], score_reasons=i.get("score_reasons", []))
+            st["urls"].pop(canonical_url(i["url"]), None)   # looked at again next run
     prune_state(st, now, cfg["novelty_days"] + 1)
     return ranked
 
@@ -1080,6 +1082,11 @@ def run(fetch=http_get, out_dir: Path = PROCESSED, state_path: Path = STATE) -> 
     now = now_utc()
     raw, errors = fetch_all(cfg, fetch)
     st = load_state(state_path)
+    # stories an earlier run dropped for their score are looked at again (runs before this rule marked them seen)
+    if DROPPED.exists():
+        for e in load_json(DROPPED).get("stories", []):
+            if e.get("reason") in ("below_min_score", "ranked_out"):
+                st["urls"].pop(canonical_url(e["url"]), None)
     drops: list[dict] = []
     items = process(raw, cfg, st, now, overrides, drops)
     counts = update_dropped_log(drops, items, cfg, now)

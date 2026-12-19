@@ -1129,3 +1129,14 @@ def test_ranked_out_stories_are_logged(tmp_path):
     drops = []
     news.process(raw, cfg, news.load_state(tmp_path / "s.json"), NOW, drops=drops)
     assert sum(d["reason"] == "ranked_out" for d in drops) == 1   # 1 listed, 1 in reserve, 1 gone
+
+
+def test_story_dropped_for_its_score_is_reconsidered(tmp_path):
+    """A rule change can list a story an earlier run scored too low (KIRO's King County measles case)."""
+    U = dt.timezone.utc
+    raw = [{"title": "Measles confirmed in Ohio infant", "link": "https://www.wkyc.com/m", "domain": "wkyc.com",
+            "outlet": "WKYC", "published": NOW - dt.timedelta(hours=2), "text": "", "feed": "t3_gnews_0", "tier_hint": 3}]
+    cfg, st = load_json(CONFIG / "news.json"), news.load_state(tmp_path / "s.json")
+    strict = {**cfg, "min_score": 99}
+    assert news.process(raw, strict, st, NOW) == []
+    assert [i["title"] for i in news.process(raw, cfg, st, NOW)] == ["Measles confirmed in Ohio infant"]
