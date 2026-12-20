@@ -616,7 +616,7 @@
       ],
       "location": "Congo",
       "score": 9.5,
-      "related": 35,
+      "related": 37,
       "topic": ""
     },
     {
@@ -1310,7 +1310,7 @@
       ],
       "location": "North Carolina",
       "score": 9.5,
-      "related": 68,
+      "related": 69,
       "topic": ""
     },
     {
@@ -1967,7 +1967,7 @@
       ],
       "location": "Indiana",
       "score": 11.5,
-      "related": 92,
+      "related": 94,
       "topic": ""
     },
     {
@@ -2313,8 +2313,8 @@
         "Nipah"
       ],
       "location": "India",
-      "score": 8.75,
-      "related": 5,
+      "score": 10.5,
+      "related": 55,
       "topic": ""
     },
     {
@@ -2578,6 +2578,22 @@
       "score": 5.75,
       "related": 7,
       "topic": ""
+    },
+    {
+      "id": "fedb72e39a65",
+      "title": "Delaware County school district, health officials working to contain pertussis outbreak",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNi1ZQmJQMjdSUG9JQ3BiUTdhTmU2MEdUbUZwRTBjeWpfRkU2b0w4bU1jMXZLRGxTZVY3Wmh2elNQazl1a2tCSE4zanNldTlVd09iRmNyTWRZa0RlNGgxUjV1UmRaeEJYekd0QmFCdFBCdm84Z25fUnFBLUJCbWprcW8zaGxtdw?oc=5",
+      "domain": "audacy.com",
+      "outlet": "Audacy",
+      "tier": "local",
+      "published_at": "2026-12-15T20:07:00+00:00",
+      "pathogens": [
+        "Pertussis"
+      ],
+      "location": "Delaware",
+      "score": 2.5,
+      "related": 0,
+      "topic": ""
     }
   ],
   "Pneumococcal": [
@@ -2722,6 +2738,22 @@
   ],
   "Rabies": [
     {
+      "id": "641072629dce",
+      "title": "LSU Vet Med reminds owners of rabies dangers after confirmed case in Louisiana horse",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa2JtY2xKX3pSai1pWmQyYml3WnVsOTdzYm5HRU5rRm5mU0xDMGx0cDVfV3cyX0xSTnFqUDM2NnA1ZmVZVjJ6WWI2RHNoa2JaUmVaYm42emZObGZmZHZ5b3pfZHJwbW9vTFhkR2dLLUdFNHAyT1luZWsyaXlKMzhZZmo5bXhQYUcxQ2VsUWxEMzdGeC1wUW54WDBaQ0ZnODNtZHpJcUNwQ3pFcVljWVNKdQ?oc=5",
+      "domain": "wbrz.com",
+      "outlet": "WBRZ",
+      "tier": "local",
+      "published_at": "2026-12-18T22:55:38+00:00",
+      "pathogens": [
+        "Rabies"
+      ],
+      "location": "Louisiana",
+      "score": 5.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "170f48a3d5e5",
       "title": "Rabies in a pet rabbit shows the need for quick response: new Public Health Alerts report",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPblJhODRRcHd5YlJzSjlINzVrYko5UUlKNElMN2FrSy04MkZ6SkxyMFhmb3hCbnlPcUU2ZFdBY19EaDY1ejgyRXRsV0tnM0p4dE5SUVBKQnlUTThGclVyR0NERmRycGhNVWJBbWl4TlJVbEhxTXZMZGVTVTJzNlZCUTQtalBuWHBRSThhSWplRU5KUDNLckdFeHFlTEZITDFpd21pLTFHamRVbnhxZ2c?oc=5",
@@ -2799,8 +2831,8 @@
         "Rift Valley fever"
       ],
       "location": "South Africa",
-      "score": 5.25,
-      "related": 5,
+      "score": 5.5,
+      "related": 6,
       "topic": ""
     },
     {
