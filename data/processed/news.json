@@ -24,6 +24,30 @@
     "base_score": 7.0
   },
   {
+    "id": "265a9bac29fd",
+    "title": "Peru dengue death toll hits 193 as El Nino fuels outbreak",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWTRBb3VDSUo3Z1BVTGNCMXhjZXFncUliVkZXTVNma2x1cU03OWpORFJ5a1d0NURNb1c1ckhSVnlBQTZCMklqZGhhTHpGa3ZFazhyT1VZR1NIUGo2SnhUSUJQMUNsZzJWQjE5bzhtRW0wR2JWQkFnSjBmUmR6S3FYNjM0WXUxUF8yLWhEMGd2WDRMMW1DWnIxaER1UjM3N0dyMm1WOV9td1J3UQ?oc=5",
+    "domain": "thepeninsulaqatar.com",
+    "outlet": "The Peninsula Qatar",
+    "tier": "local",
+    "published_at": "2026-12-20T15:18:41+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "Peru",
+    "score": 7.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "milestone",
+      "death_update"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
+  },
+  {
     "id": "84d59fabf443",
     "title": "Nipah Virus In Telangana: 7 Confirmed Cases, 5 Deaths In Jagtial And Karimnagar, WHO Says",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZmRMOGFpd2U0QUdmWVlsZXlkZGlvd2VtdmtvMkF0YnFzTXMxRVhSQ2g4amo5a080OFRNUWNxMzlNbURUajVjZEtOb0Q0Q3g1T3pNaEpUREptazZIUUR2OUlFUTZ2ZWY3NUhfN0JOb1RHRkE0QVhrM2s4LXZ2TTB0M1VFRkktQ3FnQ3d4ZVV6ci0xLUx4WUJnbURZd1BRQmc40gGuAUFVX3lxTE9IbU1yTmdxZ3R5UDhndnh6VlJ2Q1NLbEVYcktBbGpIMnFtRVdCeGp5Qmh0VTg0QW1idFl2djRvQnd1YlJSRzNJdEE4RGVNcExoaG80Wjg4OU9NSWY5OFJ3emdzcXVtQjl2bEw1SGV5a3R2ZGM2OEEzRnZIczk0UVNxdnpidnJTSTBpVlBRUG1ZVGdBazBHeXM4YllSb2F1M1JSaVNTR2dzVnVicFJoQQ?oc=5",
@@ -163,29 +187,6 @@
     "base_score": 9.0
   },
   {
-    "id": "144ac731948b",
-    "title": "Eastern Visayas logs nearly 10,000 dengue cases, 21 deaths",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSkljejQwYnlGWl9uVlNOZXJKb05PMEg5Yi0zYnRvc3B2dGhxLWxZdnJMdXNTTHcwZjNkZVRXdElHRDdlS1BDZTd2ZjJQaXJoSEFDRlVXNVFoakJvcVRjR3doNjFVY0xZVVhfQTdDdmw5eVZIZnFqd3F6cWZfa2JDZXlQM2lZT19hU0VoZTExcllzUXNRNHFkbFlB0gGfAUFVX3lxTE5IRHEwSjIzMHdueVZEbGRvZWdkcWFGRlRaZ2RINEhfM05hUElkekJHQXRZREVTcnhBeG0za19HV2ZPeUZGYTJoSXQ5Y3pabW1PbUdzSHQ3OU54QlVPOUNscDNzYWNXeWxMMVJ6MkF6XzVOSmhNY0F4bzdkbDZFdXpvTTBtVFRPdXY1Q3g0Mk41ZlNrdUhpNC0zSGlQZzFJQQ?oc=5",
-    "domain": "inquirer.net",
-    "outlet": "Inquirer.net",
-    "tier": "local",
-    "published_at": "2026-12-19T01:53:00+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "Philippines",
-    "score": 7.5,
-    "is_novel": false,
-    "related": 10,
-    "score_reasons": [
-      "mortality",
-      "milestone"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
     "id": "a47fde54a27c",
     "title": "Taiwan issues travel advisory for Xinjiang after China reports MERS death",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EYWptVm1hbmNKOXdJYzJMWE1LbVBfR2hXRmpPZU5waldac21tVk1paUpEaUc3X0hYUEZPQnNYck5SQXVweWRoM3ZCQnVHOWRibnBkQ2d3?oc=5",
@@ -300,27 +301,27 @@
     "base_score": 3.5
   },
   {
-    "id": "baa3e1b7076c",
-    "title": "Yellow fever - WHO African Region",
-    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
-    "domain": "who.int",
-    "outlet": "WHO",
-    "tier": "agency",
-    "published_at": "2026-12-18T19:00:00+00:00",
+    "id": "144ac731948b",
+    "title": "Eastern Visayas logs nearly 10,000 dengue cases, 21 deaths",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSkljejQwYnlGWl9uVlNOZXJKb05PMEg5Yi0zYnRvc3B2dGhxLWxZdnJMdXNTTHcwZjNkZVRXdElHRDdlS1BDZTd2ZjJQaXJoSEFDRlVXNVFoakJvcVRjR3doNjFVY0xZVVhfQTdDdmw5eVZIZnFqd3F6cWZfa2JDZXlQM2lZT19hU0VoZTExcllzUXNRNHFkbFlB0gGfAUFVX3lxTE5IRHEwSjIzMHdueVZEbGRvZWdkcWFGRlRaZ2RINEhfM05hUElkekJHQXRZREVTcnhBeG0za19HV2ZPeUZGYTJoSXQ5Y3pabW1PbUdzSHQ3OU54QlVPOUNscDNzYWNXeWxMMVJ6MkF6XzVOSmhNY0F4bzdkbDZFdXpvTTBtVFRPdXY1Q3g0Mk41ZlNrdUhpNC0zSGlQZzFJQQ?oc=5",
+    "domain": "inquirer.net",
+    "outlet": "Inquirer.net",
+    "tier": "local",
+    "published_at": "2026-12-19T01:53:00+00:00",
     "pathogens": [
-      "Yellow fever"
+      "Dengue"
     ],
-    "location": "",
-    "score": 8.5,
+    "location": "Philippines",
+    "score": 7.5,
     "is_novel": false,
-    "related": 0,
+    "related": 10,
     "score_reasons": [
       "mortality",
-      "policy"
+      "milestone"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 8.5
+    "base_score": 5.0
   },
   {
     "id": "254d36d174e5",
@@ -343,6 +344,29 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
+  },
+  {
+    "id": "baa3e1b7076c",
+    "title": "Yellow fever - WHO African Region",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
+    "domain": "who.int",
+    "outlet": "WHO",
+    "tier": "agency",
+    "published_at": "2026-12-18T19:00:00+00:00",
+    "pathogens": [
+      "Yellow fever"
+    ],
+    "location": "",
+    "score": 8.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.5
   },
   {
     "id": "16b59c8dab60",
@@ -524,6 +548,26 @@
     "base_score": 6.0
   },
   {
+    "id": "30d035397d7e",
+    "title": "Noguchi Institute Calls for Sustained Funding to Boost Vaccine Research",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jREh6V3RSblNOeVFMRUUxa1JsSElPY2lQRVhfb2hpVWg4WnJwb2VlbWhDM2l5a3lyRnRoSGhsWXJXRkVFWjRiWTd6NVJ2QkNRYU5pUmwySUJKTnYw?oc=5",
+    "domain": "modernghana.com",
+    "outlet": "Modern Ghana",
+    "tier": "local",
+    "published_at": "2026-12-19T19:51:54+00:00",
+    "pathogens": [],
+    "location": "Ghana",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
+  },
+  {
     "id": "084d29cd27f8",
     "title": "Kenya races to trace all contacts after first Ebola death, WHO official says",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanNzMHZsTVRYWVU1eThucDZUcWJhaFE3cG56S0pPaFhBSlRBZnNtalIzdTN2clBfWFhfVDF1WklodXpDU2FJdGdjcDRvejdyZlZpUDY1dVFma0NlTUJpN2ItSWhPNTBPQmRja0ltM3ZaM0dnYUUxMk9fcGxwYWVJRXF2amxxbFNySHVvX0lNZjkyZ1lKS19aOXdneFZxUl9iaU5JNFU3SVR2ZXM?oc=5",
@@ -546,26 +590,6 @@
     "ref": "",
     "topic": "",
     "base_score": 8.5
-  },
-  {
-    "id": "30d035397d7e",
-    "title": "Noguchi Institute Calls for Sustained Funding to Boost Vaccine Research",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jREh6V3RSblNOeVFMRUUxa1JsSElPY2lQRVhfb2hpVWg4WnJwb2VlbWhDM2l5a3lyRnRoSGhsWXJXRkVFWjRiWTd6NVJ2QkNRYU5pUmwySUJKTnYw?oc=5",
-    "domain": "modernghana.com",
-    "outlet": "Modern Ghana",
-    "tier": "local",
-    "published_at": "2026-12-19T19:51:54+00:00",
-    "pathogens": [],
-    "location": "Ghana",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
   },
   {
     "id": "a0ea821c0d23",
@@ -657,29 +681,6 @@
     "base_score": 4.0
   },
   {
-    "id": "dcb13bd9beff",
-    "title": "China confirms first MERS cases since 2015, with one death",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRE04VXZScGtCckxiYVRuTjFWbXd3cHdJRWVITWJYb085TzZ4ZEhMQTB5WE5mWGM1U3NuT21tSG9SX2FnRFJicDhCY2FKYmg2UmpHN3pYRVg4eTE2NXI0Sm05NGFYdU8zQ2JoNmprcWlwWkFaOE5hVUoyNzU3VzJNRUJOb09xeVNkXzBkdFZKeGUtZnRxVlYxMWFYdjBMQnY1enUxMHlrdjlyQ2lkNlFaTUcxNW5tSlVrTnZqMXRsTHFVQkVrdGE0cHh6TXlxbnVqZEJUX3N3?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-12-18T11:56:32+00:00",
-    "pathogens": [
-      "MERS"
-    ],
-    "location": "China",
-    "score": 11.0,
-    "is_novel": true,
-    "related": 100,
-    "score_reasons": [
-      "mortality",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 8.0
-  },
-  {
     "id": "49ef48b31719",
     "title": "Florida proposes removing four vaccines from public, private school requirements",
     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOVmM1TlBQLWdVUFA4VG1VZ2tFRWpOS0ZLWEFhYWNwcE5WRlNrSDF3QjJFSXVQOXlaUV9Fem45cHZNTVdEV2Z2WXQxRlVjVVkxQloyNlJnYTR0ZG5hS2lNcWhlS3M4cmtDTkduNlNmTjA5RE52b2NNUmZQbkNvLVAyS25WU2dJbW9sQm40X0ZiVlB3Y1I1NUJmcXNHOUlNYUdkRnN5YkhQaVk3d0FQdzNqaEFsUUVQcWd5UTVNX1RVZTgwT2ptUmpzR0xFMGtmRlZhQlNRdk1NWTNzOG1DTUFmTUxDWjd5ZmY2ajlOMTBPWV9YM01RUlh5dWhXdXdfLUh5T2M5a3VEWDF5OUN1YXBwdU1DNnJzM3pEc0x6LXF3WHczc3FRVjN2ZkJEU283NW1GbXJ1clVUOGNDUVF4YllnUg?oc=5",
@@ -724,6 +725,49 @@
     "base_score": 4.5
   },
   {
+    "id": "dcb13bd9beff",
+    "title": "China confirms first MERS cases since 2015, with one death",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRE04VXZScGtCckxiYVRuTjFWbXd3cHdJRWVITWJYb085TzZ4ZEhMQTB5WE5mWGM1U3NuT21tSG9SX2FnRFJicDhCY2FKYmg2UmpHN3pYRVg4eTE2NXI0Sm05NGFYdU8zQ2JoNmprcWlwWkFaOE5hVUoyNzU3VzJNRUJOb09xeVNkXzBkdFZKeGUtZnRxVlYxMWFYdjBMQnY1enUxMHlrdjlyQ2lkNlFaTUcxNW5tSlVrTnZqMXRsTHFVQkVrdGE0cHh6TXlxbnVqZEJUX3N3?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-18T11:56:32+00:00",
+    "pathogens": [
+      "MERS"
+    ],
+    "location": "China",
+    "score": 11.0,
+    "is_novel": true,
+    "related": 100,
+    "score_reasons": [
+      "mortality",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.0
+  },
+  {
+    "id": "8dd5e6fd548b",
+    "title": "Pakistan Pledges Sustainable Funding for Gavi 6.0 Vaccine Programme",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN25MX3dqMnVkUU0tZHBVdERYQ1dwQ1ZRNlB3ZWtEUHFRNjFEalJIaTVMNGFseDRPRmx5NlF6Smp6NWFDVmY1N2E3MFNVeWdVXy1sYjJEblFJMTBzSFM5WV9XdVVnQzQtdkpySHkxdkFmMllUX0NoWS11OEdOdTlyNkRsSmxSSlJEcnBwZzFUMTV2OXo5dmc4NnVn?oc=5",
+    "domain": "urdupoint.com",
+    "outlet": "UrduPoint",
+    "tier": "local",
+    "published_at": "2026-12-19T12:00:12+00:00",
+    "pathogens": [],
+    "location": "Pakistan",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
+  },
+  {
     "id": "641072629dce",
     "title": "LSU Vet Med reminds owners of rabies dangers after confirmed case in Louisiana horse",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa2JtY2xKX3pSai1pWmQyYml3WnVsOTdzYm5HRU5rRm5mU0xDMGx0cDVfV3cyX0xSTnFqUDM2NnA1ZmVZVjJ6WWI2RHNoa2JaUmVaYm42emZObGZmZHZ5b3pfZHJwbW9vTFhkR2dLLUdFNHAyT1luZWsyaXlKMzhZZmo5bXhQYUcxQ2VsUWxEMzdGeC1wUW54WDBaQ0ZnODNtZHpJcUNwQ3pFcVljWVNKdQ?oc=5",
@@ -745,26 +789,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
-  },
-  {
-    "id": "8dd5e6fd548b",
-    "title": "Pakistan Pledges Sustainable Funding for Gavi 6.0 Vaccine Programme",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN25MX3dqMnVkUU0tZHBVdERYQ1dwQ1ZRNlB3ZWtEUHFRNjFEalJIaTVMNGFseDRPRmx5NlF6Smp6NWFDVmY1N2E3MFNVeWdVXy1sYjJEblFJMTBzSFM5WV9XdVVnQzQtdkpySHkxdkFmMllUX0NoWS11OEdOdTlyNkRsSmxSSlJEcnBwZzFUMTV2OXo5dmc4NnVn?oc=5",
-    "domain": "urdupoint.com",
-    "outlet": "UrduPoint",
-    "tier": "local",
-    "published_at": "2026-12-19T12:00:12+00:00",
-    "pathogens": [],
-    "location": "Pakistan",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
   },
   {
     "id": "c7cf61cc43bd",
@@ -789,29 +813,6 @@
     "base_score": 3.0
   },
   {
-    "id": "b753bf816a1c",
-    "title": "51st case reported in Penobscot County HIV outbreak",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaFNpMzFnVXRKcVRaNGpfWlFNWmNKa0pMblhvaVRrdWlYOVVpVWh3cWpoQTc5VVNiQ2JPdzhFM2VUb1RQM0NOaFo4N2JTb3FYM0RZb3c2ZHhtcGlMZE1CblQtMXVIUC1tUG50TkNuWFg0Q2dWZWtGb0hWZmtDczdma1dtVjNEZEFQc2hxbTk1blZuYmFCeVVtQS1qMmRBeE1CNUo1UVZrTVdpbDV6LUJN?oc=5",
-    "domain": "bangordailynews.com",
-    "outlet": "Bangor Daily News",
-    "tier": "local",
-    "published_at": "2026-12-18T19:35:00+00:00",
-    "pathogens": [
-      "HIV"
-    ],
-    "location": "Penobscot County",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "f05df01322de",
     "title": "Is the mystery illness RSV? What parents should know about symptoms, prevention, and treatment",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOG1SQzVvZ1hfMVRWc0hueHo1dWwxUFN6UlV3VEV6OGFuU0p4NGVfTFE0Q1VLaGRfa0lLaGNaZ3ZpdHc0TXhNTDYzclZNeW5QQjRwQlpJSHdpemxHekRZRkowdl9uRm00dVhvRDQ5YTZzM3c1d3dUVG9DYWhWaGVQdjlZV0xsY2l0MldRV2JfWWFYdWhqc0ZFQ3dmdmZ4TWRiNUdZb0RINWh0NEkzdUNWS1JQTllIdUVZZlhEakFn?oc=5",
@@ -833,6 +834,29 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.0
+  },
+  {
+    "id": "b753bf816a1c",
+    "title": "51st case reported in Penobscot County HIV outbreak",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaFNpMzFnVXRKcVRaNGpfWlFNWmNKa0pMblhvaVRrdWlYOVVpVWh3cWpoQTc5VVNiQ2JPdzhFM2VUb1RQM0NOaFo4N2JTb3FYM0RZb3c2ZHhtcGlMZE1CblQtMXVIUC1tUG50TkNuWFg0Q2dWZWtGb0hWZmtDczdma1dtVjNEZEFQc2hxbTk1blZuYmFCeVVtQS1qMmRBeE1CNUo1UVZrTVdpbDV6LUJN?oc=5",
+    "domain": "bangordailynews.com",
+    "outlet": "Bangor Daily News",
+    "tier": "local",
+    "published_at": "2026-12-18T19:35:00+00:00",
+    "pathogens": [
+      "HIV"
+    ],
+    "location": "Penobscot County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "dc91b9f45e1e",
@@ -877,6 +901,26 @@
     "base_score": 3.0
   },
   {
+    "id": "ec8d13820cd0",
+    "title": "Brenner navigates vaccine, peptide questions in first FDA town hall",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc2NzWm1wSnVabHdkR0NjT0hlanFGdGFWU2NEZ2JaaGE1ZEI2eUVtelhDSm1xRUIySTkySm5uUHBpYlhTR2tYeHRXQ3BmTVpzUEtDa1hhelgtekZOUHJpd3BiY0RuN0lILXdVTkpjeHBQNU9Gc3RsbHRHNHBaOVRPcTl6UFM5WHk5Rlg1TU5SeWs5YWpHOGF2aW1NNHE1WjlVT0RLd3c3Z2RrOTZmLVFrV19talBEUWdYUlkzdGNoeEJDUDE0em1wVnRtWVljb3lyQ0xiWFZzRGlwUQ?oc=5",
+    "domain": "politico.com",
+    "outlet": "Politico",
+    "tier": "national",
+    "published_at": "2026-12-18T17:00:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
     "id": "70e0d791a2fc",
     "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVRkR2FUVEg5WGJWYzkwbEZjT0hPUTRsSG42eUg5QkFuYmxfQ3pERXVLb0NWUk1kdmZoSlJWV3N4RTNBenkyVV96M2luVy1qd25uWTlmVjZodmQwVkN0aWdFZEJMTk5ZX2VqV1BydEdsVkVibDVwSnZ3aUVOM2laUFQtQUJvSUFnQm1KUDhYSl9xaXVYZW1PWEZMdXRkZUVzWW1HbG9sOGhJUkJrN2tOelhDQWJYampWODZxTA?oc=5",
@@ -896,26 +940,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.5
-  },
-  {
-    "id": "ec8d13820cd0",
-    "title": "Brenner navigates vaccine, peptide questions in first FDA town hall",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc2NzWm1wSnVabHdkR0NjT0hlanFGdGFWU2NEZ2JaaGE1ZEI2eUVtelhDSm1xRUIySTkySm5uUHBpYlhTR2tYeHRXQ3BmTVpzUEtDa1hhelgtekZOUHJpd3BiY0RuN0lILXdVTkpjeHBQNU9Gc3RsbHRHNHBaOVRPcTl6UFM5WHk5Rlg1TU5SeWs5YWpHOGF2aW1NNHE1WjlVT0RLd3c3Z2RrOTZmLVFrV19talBEUWdYUlkzdGNoeEJDUDE0em1wVnRtWVljb3lyQ0xiWFZzRGlwUQ?oc=5",
-    "domain": "politico.com",
-    "outlet": "Politico",
-    "tier": "national",
-    "published_at": "2026-12-18T17:00:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
   },
   {
     "id": "1cbc114c1c22",
@@ -1134,28 +1158,6 @@
     "base_score": 8.0
   },
   {
-    "id": "4754d19082be",
-    "title": "Thai dengue deaths rise but total cases down 28%",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcmd5M0RfcktDclV5V003YmxaTFVPamhyYUR6ZUllbDRHWElYQm15cDkyUUw3QkIwaUpURnhCV0JkQjdrb3U0NXVFTGpkd1VBdmZBZWRMMkZ4blloQk1ucXlpVjQ3aWxkWWVwQmlQcHpHd20yTkdjSE1aTncycnFpQTBadzNWMFg5V3NaQ1dfRVI3SGwwd2N0Y19BeWxGMjFxR2c?oc=5",
-    "domain": "bangkokpost.com",
-    "outlet": "Bangkok Post",
-    "tier": "local",
-    "published_at": "2026-12-19T07:59:00+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
-  },
-  {
     "id": "e2c28d27212c",
     "title": "Legionella bacteria found in Children's Village in Oakland County",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUF5SjdyNDhsZW5VX3JjRzVJWkJvVWlmNER1bHp3VmhzZVl6ODhKS2tHWDE3MXBLWndRM2MwUV9oS0tyZFMyVXVjcS1iZGs2TUl0LTVfR2p4bzhSRjZDSmhIbFBtX3RoN21pTHVEb3B3WEJNN1FtM2RLYmE0MFN0YzE1UnA0dENmeXFJWmUxc0NhV3BqZm5QeWV3TWZqcFMzczlhVDhuV1g1akZjb0Q3eGFRSWJtc0hlS3NZbkpKaFNjdkZSZHd4X1dPbjl2dw?oc=5",
@@ -1243,6 +1245,28 @@
     "base_score": 3.0
   },
   {
+    "id": "dfb9e5b97df1",
+    "title": "New Lyme Disease Vaccine Could Be Approved in Some Markets in 2027, Drug Companies Say",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZS12WkprTVBaTnZmd1Q1ZFBDU2p5WGRwRkFiekMyZnRBWkY0QW02VU05RU1zSHF5SjI2dDcwQU92TXE4eG5KRm9naHlReGdLVS02YmFZc2U3N0FFTkFNN1lDLWxvNm1BSzZUaFY3S01HMWJKV2lxem5GODZkTU1xbmR5NHlJR1BybmlPUklfU3lBWEVZcmNaR0lMWGFyOXRNYjFMZkRwTkUtX29Qcm1tRkVkZlNaRDZtZndUVzdYYzE?oc=5",
+    "domain": "thetrek.co",
+    "outlet": "The Trek",
+    "tier": "local",
+    "published_at": "2026-12-17T17:02:44+00:00",
+    "pathogens": [
+      "Lyme disease"
+    ],
+    "location": "Colombia",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.0
+  },
+  {
     "id": "c3e2c80a1aab",
     "title": "US Measles Cases Reach 9,210 With 22 Associated Deaths",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb2J6NmNURHFFUkNtWFJmdk1PcjdUd0hKdUFoWGRrS2hSZW92Y0JpR1JtSVh6bmtZUUgwRmlnQ2NhQi1EYy1yNUxvTU83QXN6VXdENGJMRlhlbmJELW9ucXhSWEJPMFk3VWwwaDdEbWQtUlQ4Nk8tNkR1UXpkSVI4RHFCMlFuQS02YVBZ?oc=5",
@@ -1264,28 +1288,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.0
-  },
-  {
-    "id": "dfb9e5b97df1",
-    "title": "New Lyme Disease Vaccine Could Be Approved in Some Markets in 2027, Drug Companies Say",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZS12WkprTVBaTnZmd1Q1ZFBDU2p5WGRwRkFiekMyZnRBWkY0QW02VU05RU1zSHF5SjI2dDcwQU92TXE4eG5KRm9naHlReGdLVS02YmFZc2U3N0FFTkFNN1lDLWxvNm1BSzZUaFY3S01HMWJKV2lxem5GODZkTU1xbmR5NHlJR1BybmlPUklfU3lBWEVZcmNaR0lMWGFyOXRNYjFMZkRwTkUtX29Qcm1tRkVkZlNaRDZtZndUVzdYYzE?oc=5",
-    "domain": "thetrek.co",
-    "outlet": "The Trek",
-    "tier": "local",
-    "published_at": "2026-12-17T17:02:44+00:00",
-    "pathogens": [
-      "Lyme disease"
-    ],
-    "location": "Colombia",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.0
   },
   {
     "id": "a476cb73f4c3",
