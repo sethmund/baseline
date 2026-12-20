@@ -365,6 +365,41 @@ def wild_birds_html(wb: dict, tag: str = "h3") -> str:
             'detections, so counts rise with hunting season.</p></div>')
 
 
+def flu_peds_html(fp: dict) -> str:
+    """Pediatric flu deaths this season (data/flu_peds.json, from CDC's weekly FluView report), as the flu
+    Advanced page's own section: the season total and the deaths reported each week, in the count color. By
+    week reported, since that is what FluView gives each week; deaths are often reported weeks after they happen."""
+    weeks = [w for w in (fp or {}).get("weeks", []) if w.get("reported") is not None]
+    if not weeks:
+        return ""
+    last = weeks[-1]
+    total = next((w["total"] for w in reversed(weeks) if w.get("total") is not None), None)
+    vals, n = [w["reported"] for w in weeks], len(weeks)
+    top = nice_max(max(vals + [1]))
+    left, w, h = 84, 636, 200
+    bw = w / n
+    y = lambda v: 16 + h - v / top * h
+    bars = "".join(f'<rect class="dz-bar" x="{left + i * bw + 1:.1f}" y="{y(v):.1f}" width="{max(bw - 2, 1):.1f}" '
+                   f'height="{16 + h - y(v):.1f}"><title>Week {wk["week"]}: {v}</title></rect>'
+                   for i, (v, wk) in enumerate(zip(vals, weeks)) if v)
+    grid = "".join(f'<line class="dz-grid" x1="{left}" x2="{left + w}" y1="{y(t):.1f}" y2="{y(t):.1f}"/>'
+                   f'<text class="dz-tick" x="{left - 8}" y="{y(t) + 4:.1f}" text-anchor="end">{tick(t)}</text>'
+                   for t in ((0, top / 2, top) if (top / 2).is_integer() else (0, top)))   # whole deaths only
+    labels = (f'<text class="dz-tick" x="{left}" y="{h + 40}">Week {weeks[0]["week"]}</text>'
+              f'<text class="dz-tick" x="{left + w}" y="{h + 40}" text-anchor="end">Week {last["week"]}</text>')
+    chart = (f'<svg class="dz-chart" viewBox="0 0 {left + w + 8} {h + 50}" role="img" '
+             f'aria-label="Pediatric flu deaths reported to CDC each week this season">{grid}{bars}{labels}</svg>')
+    season = esc(fp.get("season", "").replace("-", "–"))
+    lede = (f"<b>{total:,}</b> deaths this season ({season}) as of week {last['week']} · " if total is not None else "") + \
+           f"<b>{last['reported']}</b> reported that week"
+    return (f'  <section id="pediatric" data-for="flu" aria-labelledby="peds-title">\n'
+            f'    <div class="section-head share-head"><h2 id="peds-title"><a class="hlink" href="#pediatric">Pediatric deaths</a></h2>'
+            f'{share_btn("/advanced/flu/pediatric/", "Pediatric flu deaths · Endemicity")}</div>\n'
+            f'    <p class="wb-lede">{lede}</p>{chart}\n'
+            f'    <p class="dz-note">Deaths reported to CDC each week, from the <a href="{esc(last["url"])}">FluView weekly '
+            f'report</a>. Deaths are often reported weeks after they happen.</p>\n  </section>')
+
+
 MMR_CUTS = [90, 92.5, 95]
 MMR_COLORS = ["#6e1428", "#b42a45", "#eba9b8", "#f6dde3"]   # lower coverage, deeper rose (as on the maps)
 

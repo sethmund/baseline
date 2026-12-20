@@ -8,7 +8,7 @@ on:
       job:
         description: What to update
         type: choice
-        options: [all, baseline, resp, flu, aphis, content]
+        options: [all, baseline, resp, flu, flupeds, aphis, content]
         default: all
   push:
     branches: [main]
@@ -68,6 +68,15 @@ jobs:
           github.event.schedule == '13 14 * * *' ||
           (github.event_name == 'workflow_dispatch' && (inputs.job == 'all' || inputs.job == 'flu'))
         run: python -m pipeline flu
+
+      # Pediatric flu deaths from CDC's weekly FluView report (NNDSS's weekly table for them lags by weeks).
+      # A report it can't read is skipped, and the rest of the update goes on.
+      - name: Pediatric flu deaths (CDC FluView)
+        if: >-
+          github.event.schedule == '13 14 * * *' ||
+          (github.event_name == 'workflow_dispatch' && (inputs.job == 'all' || inputs.job == 'flupeds'))
+        continue-on-error: true
+        run: python -m pipeline flupeds
 
       # APHIS has no data file for these, so this opens its page in headless Chrome and clicks CSV. If that
       # fails the previous wild_birds.json stays, and the rest of the update goes on.

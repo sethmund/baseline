@@ -30,7 +30,7 @@ TREND = {"declining": "#3a6a96", "likely declining": "#a9c2da", "not changing": 
 VX_COLORS = ["#6e1428", "#b42a45", "#eba9b8", "#f6dde3"]   # lower coverage, hotter
 KEYS = {"covid": ("covid", "COVID-19", "SARS-CoV-2"), "flu": ("flu", "Influenza", "Influenza A virus"),
         "rsv": ("rsv", "RSV", "RSV")}
-SECTION_NAMES = {"forecasts": "Forecast", "flu": "State forecast", "rt": "Rt", "wastewater": "Wastewater",
+SECTION_NAMES = {"forecasts": "Forecast", "flu": "State forecast", "pediatric": "Pediatric deaths", "rt": "Rt", "wastewater": "Wastewater",
                  "h5": "A(H5) in wastewater", "wildbirds": "Wild birds", "vaccines": "Vaccination"}
 
 

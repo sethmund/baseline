@@ -3,6 +3,7 @@
   baseline   fetch CDC NNDSS data and rebuild the baseline JSON
   news       fetch, dedupe and rank infectious disease news (the News section)
   bluesky    post the next two unposted news stories to Bluesky (needs BSKY_HANDLE, BSKY_APP_PASSWORD)
+  flupeds    pediatric flu deaths this season from CDC's weekly FluView report (flu Advanced page)
   dropped    list news stories turned away in the last 3 days and why: python -m pipeline dropped tuberculosis
   resp       forecast hub ensembles, CFA Rt, NWSS wastewater (Forecasts page)
   flu        state flu forecast model (Forecasts page; about 2 minutes)
@@ -20,14 +21,14 @@ import sys
 
 from pathlib import Path
 
-from . import aphis, bluesky, build_site, content, flu, news, nndss, resp, sample
+from . import aphis, bluesky, build_site, flu_peds, content, flu, news, nndss, resp, sample
 from .common import PROCESSED, SAMPLE
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="pipeline", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["baseline", "news", "bluesky", "dropped", "resp", "flu", "aphis", "content", "site", "sample", "all"])
+    ap.add_argument("command", choices=["baseline", "news", "bluesky", "dropped", "resp", "flu", "flupeds", "aphis", "content", "site", "sample", "all"])
     ap.add_argument("term", nargs="?", default="", help="dropped: only stories whose headline, outlet or reason has this")
     ap.add_argument("--csv", type=Path, help="aphis: summarize this downloaded APHIS CSV instead of fetching it")
     ap.add_argument("--prod", action="store_true", help="build for the production domain (analytics, CNAME)")
@@ -59,6 +60,8 @@ def main(argv: list[str] | None = None) -> int:
         resp.run()
     if args.command in ("flu", "all"):
         flu.run()
+    if args.command in ("flupeds", "all"):
+        flu_peds.run()
     if args.command in ("aphis", "all"):
         aphis.run(csv_path=args.csv)
     if args.command in ("content", "all"):
