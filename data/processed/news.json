@@ -1,5 +1,29 @@
 [
   {
+    "id": "9a0974e2730b",
+    "title": "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORVFLa3hNMXNVdDh1R2djd1lOT1oxblZfTEhYYjBPR0ZyMEVTVmdfQnhFbkVXQjJmN2Y2RktGbHM1cTlQcDRlVU1DTE9ZR09sZGdZbG5WWDhCazYyWk5mZm1HcHJrSGNFSVB4LUIyekhrZFA0Qk11bnkyaGFSYWh6aElUby03VXFQQ3I1WjB0eUhZWXlC?oc=5",
+    "domain": "contagionlive.com",
+    "outlet": "Contagion Live",
+    "tier": "local",
+    "published_at": "2026-12-20T12:15:14+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Congo",
+    "score": 10.0,
+    "is_novel": false,
+    "related": 42,
+    "score_reasons": [
+      "mortality",
+      "milestone",
+      "death_update"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
+  },
+  {
     "id": "84d59fabf443",
     "title": "Nipah Virus In Telangana: 7 Confirmed Cases, 5 Deaths In Jagtial And Karimnagar, WHO Says",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZmRMOGFpd2U0QUdmWVlsZXlkZGlvd2VtdmtvMkF0YnFzTXMxRVhSQ2g4amo5a080OFRNUWNxMzlNbURUajVjZEtOb0Q0Q3g1T3pNaEpUREptazZIUUR2OUlFUTZ2ZWY3NUhfN0JOb1RHRkE0QVhrM2s4LXZ2TTB0M1VFRkktQ3FnQ3d4ZVV6ci0xLUx4WUJnbURZd1BRQmc40gGuAUFVX3lxTE9IbU1yTmdxZ3R5UDhndnh6VlJ2Q1NLbEVYcktBbGpIMnFtRVdCeGp5Qmh0VTg0QW1idFl2djRvQnd1YlJSRzNJdEE4RGVNcExoaG80Wjg4OU9NSWY5OFJ3emdzcXVtQjl2bEw1SGV5a3R2ZGM2OEEzRnZIczk0UVNxdnpidnJTSTBpVlBRUG1ZVGdBazBHeXM4YllSb2F1M1JSaVNTR2dzVnVicFJoQQ?oc=5",
@@ -37,7 +61,7 @@
     "location": "Indiana",
     "score": 11.5,
     "is_novel": false,
-    "related": 97,
+    "related": 98,
     "score_reasons": [
       "mortality",
       "us",
@@ -105,7 +129,7 @@
     "location": "",
     "score": 11.5,
     "is_novel": false,
-    "related": 12,
+    "related": 13,
     "score_reasons": [
       "mortality",
       "policy",
@@ -209,28 +233,6 @@
     "base_score": 8.0
   },
   {
-    "id": "c04976bf6a6a",
-    "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
-    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
-    "domain": "who.int",
-    "outlet": "WHO",
-    "tier": "agency",
-    "published_at": "2026-12-18T18:10:06+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 9.5,
-    "is_novel": false,
-    "related": 40,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
-  },
-  {
     "id": "2bed2655bafa",
     "title": "Cholera outbreak in central Mozambique leaves 150 hospitalized",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcVAycDItTU4xdl9EOW9JaHBLYy1CS1JTemthUHlEVV9PbFNRbnhuOU9QVWUyc19WMWVkSTdsTDdvQmxTYXBhVkZ1TGpEMVlybVpSTW1fQnNyd0Y1c0FFOW5IQmtYX2VycGM1bmFkcUV2cUhSUUV2YzZMbEFRM3E1SF9ITkF0RG5Kc2xfQ0NSb0JEMnYtTUNidzZJRXNKeUk?oc=5",
@@ -296,6 +298,29 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
+  },
+  {
+    "id": "baa3e1b7076c",
+    "title": "Yellow fever - WHO African Region",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
+    "domain": "who.int",
+    "outlet": "WHO",
+    "tier": "agency",
+    "published_at": "2026-12-18T19:00:00+00:00",
+    "pathogens": [
+      "Yellow fever"
+    ],
+    "location": "",
+    "score": 8.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.5
   },
   {
     "id": "254d36d174e5",
@@ -476,29 +501,6 @@
     "base_score": 6.0
   },
   {
-    "id": "baa3e1b7076c",
-    "title": "Yellow fever - WHO African Region",
-    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
-    "domain": "who.int",
-    "outlet": "WHO",
-    "tier": "agency",
-    "published_at": "2026-12-18T19:00:00+00:00",
-    "pathogens": [
-      "Yellow fever"
-    ],
-    "location": "",
-    "score": 8.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 8.5
-  },
-  {
     "id": "084d29cd27f8",
     "title": "Kenya races to trace all contacts after first Ebola death, WHO official says",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanNzMHZsTVRYWVU1eThucDZUcWJhaFE3cG56S0pPaFhBSlRBZnNtalIzdTN2clBfWFhfVDF1WklodXpDU2FJdGdjcDRvejdyZlZpUDY1dVFma0NlTUJpN2ItSWhPNTBPQmRja0ltM3ZaM0dnYUUxMk9fcGxwYWVJRXF2amxxbFNySHVvX0lNZjkyZ1lKS19aOXdneFZxUl9iaU5JNFU3SVR2ZXM?oc=5",
@@ -566,29 +568,6 @@
     "base_score": 5.0
   },
   {
-    "id": "dcb13bd9beff",
-    "title": "China confirms first MERS cases since 2015, with one death",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRE04VXZScGtCckxiYVRuTjFWbXd3cHdJRWVITWJYb085TzZ4ZEhMQTB5WE5mWGM1U3NuT21tSG9SX2FnRFJicDhCY2FKYmg2UmpHN3pYRVg4eTE2NXI0Sm05NGFYdU8zQ2JoNmprcWlwWkFaOE5hVUoyNzU3VzJNRUJOb09xeVNkXzBkdFZKeGUtZnRxVlYxMWFYdjBMQnY1enUxMHlrdjlyQ2lkNlFaTUcxNW5tSlVrTnZqMXRsTHFVQkVrdGE0cHh6TXlxbnVqZEJUX3N3?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-12-18T11:56:32+00:00",
-    "pathogens": [
-      "MERS"
-    ],
-    "location": "China",
-    "score": 11.0,
-    "is_novel": true,
-    "related": 100,
-    "score_reasons": [
-      "mortality",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 8.0
-  },
-  {
     "id": "20ce0588ef0f",
     "title": "Rift Valley Fever outbreak raises human health concerns",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONFp3RkZ2UnBkakJ3R3hBRXFyOXNsWk1FTjEtdEc0T1U5WE1HRDhQbmRrME9fYktXTU4ydjNPVHdkU0ZGTnFzZ3d2NWI2amZNV2M1Z0h5Sy1JdU15NGhpNERzTEZTam9OZHZzU3ZDVzJBVFhZaTJsVUdsRVZHRUQyX2h6dnZJZUd2QzhCLVAzTXoyRHFJYXRJanh4TEs2X0x2TzY1ZTJDZFNGbmY2SmtVcA?oc=5",
@@ -611,27 +590,27 @@
     "base_score": 4.0
   },
   {
-    "id": "c3e2c80a1aab",
-    "title": "US Measles Cases Reach 9,210 With 22 Associated Deaths",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb2J6NmNURHFFUkNtWFJmdk1PcjdUd0hKdUFoWGRrS2hSZW92Y0JpR1JtSVh6bmtZUUgwRmlnQ2NhQi1EYy1yNUxvTU83QXN6VXdENGJMRlhlbmJELW9ucXhSWEJPMFk3VWwwaDdEbWQtUlQ4Nk8tNkR1UXpkSVI4RHFCMlFuQS02YVBZ?oc=5",
-    "domain": "streamlinefeed.co.ke",
-    "outlet": "https://streamlinefeed.co.ke/",
-    "tier": "local",
-    "published_at": "2026-12-19T17:55:00+00:00",
+    "id": "dcb13bd9beff",
+    "title": "China confirms first MERS cases since 2015, with one death",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRE04VXZScGtCckxiYVRuTjFWbXd3cHdJRWVITWJYb085TzZ4ZEhMQTB5WE5mWGM1U3NuT21tSG9SX2FnRFJicDhCY2FKYmg2UmpHN3pYRVg4eTE2NXI0Sm05NGFYdU8zQ2JoNmprcWlwWkFaOE5hVUoyNzU3VzJNRUJOb09xeVNkXzBkdFZKeGUtZnRxVlYxMWFYdjBMQnY1enUxMHlrdjlyQ2lkNlFaTUcxNW5tSlVrTnZqMXRsTHFVQkVrdGE0cHh6TXlxbnVqZEJUX3N3?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-18T11:56:32+00:00",
     "pathogens": [
-      "Measles"
+      "MERS"
     ],
-    "location": "",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 0,
+    "location": "China",
+    "score": 11.0,
+    "is_novel": true,
+    "related": 100,
     "score_reasons": [
       "mortality",
-      "us"
+      "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 5.0
+    "base_score": 8.0
   },
   {
     "id": "868467bc1fb5",
@@ -678,6 +657,29 @@
     "base_score": 4.0
   },
   {
+    "id": "c3e2c80a1aab",
+    "title": "US Measles Cases Reach 9,210 With 22 Associated Deaths",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb2J6NmNURHFFUkNtWFJmdk1PcjdUd0hKdUFoWGRrS2hSZW92Y0JpR1JtSVh6bmtZUUgwRmlnQ2NhQi1EYy1yNUxvTU83QXN6VXdENGJMRlhlbmJELW9ucXhSWEJPMFk3VWwwaDdEbWQtUlQ4Nk8tNkR1UXpkSVI4RHFCMlFuQS02YVBZ?oc=5",
+    "domain": "streamlinefeed.co.ke",
+    "outlet": "https://streamlinefeed.co.ke/",
+    "tier": "local",
+    "published_at": "2026-12-19T17:55:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 5.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "49ef48b31719",
     "title": "Florida proposes removing four vaccines from public, private school requirements",
     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOVmM1TlBQLWdVUFA4VG1VZ2tFRWpOS0ZLWEFhYWNwcE5WRlNrSDF3QjJFSXVQOXlaUV9Fem45cHZNTVdEV2Z2WXQxRlVjVVkxQloyNlJnYTR0ZG5hS2lNcWhlS3M4cmtDTkduNlNmTjA5RE52b2NNUmZQbkNvLVAyS25WU2dJbW9sQm40X0ZiVlB3Y1I1NUJmcXNHOUlNYUdkRnN5YkhQaVk3d0FQdzNqaEFsUUVQcWd5UTVNX1RVZTgwT2ptUmpzR0xFMGtmRlZhQlNRdk1NWTNzOG1DTUFmTUxDWjd5ZmY2ajlOMTBPWV9YM01RUlh5dWhXdXdfLUh5T2M5a3VEWDF5OUN1YXBwdU1DNnJzM3pEc0x6LXF3WHczc3FRVjN2ZkJEU283NW1GbXJ1clVUOGNDUVF4YllnUg?oc=5",
@@ -696,29 +698,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 2.5
-  },
-  {
-    "id": "641072629dce",
-    "title": "LSU Vet Med reminds owners of rabies dangers after confirmed case in Louisiana horse",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa2JtY2xKX3pSai1pWmQyYml3WnVsOTdzYm5HRU5rRm5mU0xDMGx0cDVfV3cyX0xSTnFqUDM2NnA1ZmVZVjJ6WWI2RHNoa2JaUmVaYm42emZObGZmZHZ5b3pfZHJwbW9vTFhkR2dLLUdFNHAyT1luZWsyaXlKMzhZZmo5bXhQYUcxQ2VsUWxEMzdGeC1wUW54WDBaQ0ZnODNtZHpJcUNwQ3pFcVljWVNKdQ?oc=5",
-    "domain": "wbrz.com",
-    "outlet": "WBRZ",
-    "tier": "local",
-    "published_at": "2026-12-18T22:55:38+00:00",
-    "pathogens": [
-      "Rabies"
-    ],
-    "location": "Louisiana",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
   },
   {
     "id": "c99b37fa5a71",
@@ -743,6 +722,29 @@
     "ref": "",
     "topic": "",
     "base_score": 4.5
+  },
+  {
+    "id": "641072629dce",
+    "title": "LSU Vet Med reminds owners of rabies dangers after confirmed case in Louisiana horse",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa2JtY2xKX3pSai1pWmQyYml3WnVsOTdzYm5HRU5rRm5mU0xDMGx0cDVfV3cyX0xSTnFqUDM2NnA1ZmVZVjJ6WWI2RHNoa2JaUmVaYm42emZObGZmZHZ5b3pfZHJwbW9vTFhkR2dLLUdFNHAyT1luZWsyaXlKMzhZZmo5bXhQYUcxQ2VsUWxEMzdGeC1wUW54WDBaQ0ZnODNtZHpJcUNwQ3pFcVljWVNKdQ?oc=5",
+    "domain": "wbrz.com",
+    "outlet": "WBRZ",
+    "tier": "local",
+    "published_at": "2026-12-18T22:55:38+00:00",
+    "pathogens": [
+      "Rabies"
+    ],
+    "location": "Louisiana",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "8dd5e6fd548b",
@@ -833,25 +835,26 @@
     "base_score": 4.0
   },
   {
-    "id": "70e0d791a2fc",
-    "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVRkR2FUVEg5WGJWYzkwbEZjT0hPUTRsSG42eUg5QkFuYmxfQ3pERXVLb0NWUk1kdmZoSlJWV3N4RTNBenkyVV96M2luVy1qd25uWTlmVjZodmQwVkN0aWdFZEJMTk5ZX2VqV1BydEdsVkVibDVwSnZ3aUVOM2laUFQtQUJvSUFnQm1KUDhYSl9xaXVYZW1PWEZMdXRkZUVzWW1HbG9sOGhJUkJrN2tOelhDQWJYampWODZxTA?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-17T21:46:00+00:00",
-    "pathogens": [],
+    "id": "dc91b9f45e1e",
+    "title": "Is Your Child Protected From Mumps? Understand The Difference Between MR & MMR Vaccines",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNG42bGRaTG9kaXdYTkxMOVlHeHZGWGFIT0VidkhRR244QXE5RVJjNnpaSXBBbXNsV3NVZ18xQVhUYkUteWhUZmtJWVg5WjNGdFhrS1lRM1BOQmhWaF9wZ2hUNURjNnpXU3hHRUh6a0JXZUJ3bXd4eEVEOXNnTXBOQ0J5V1RSVGx5VkljekNlS2hXMFp2WkNHNGIzS1VkaTVVZHNySHB30gGrAUFVX3lxTE1oR2Z3SVBmWmMwTUVsdDdVMDZVV01UUk8xdjVNVDdfaWR6MjM4dnRxSjlRdG9TWHZRcVB3VHhIX0FOY0lrU096SURyemw0NkNjcUxOeTVrMEhWMkxLVGNXdi1NQlE5MXZJTGxxYVUwQ3pKMy1JN2NldU9vMk15eU5PTUJJX0U5ZHNuZFdOVFRzaGdSUW8wcDJiOTAtbGs1bW5tMGV3UzVMbnpONA?oc=5",
+    "domain": "etvbharat.com",
+    "outlet": "ETV Bharat",
+    "tier": "local",
+    "published_at": "2026-12-18T14:20:16+00:00",
+    "pathogens": [
+      "Mumps"
+    ],
     "location": "",
-    "score": 7.75,
-    "is_novel": false,
-    "related": 5,
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
     "score_reasons": [
-      "policy",
-      "policy_topic"
+      "novel"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 6.5
+    "base_score": 4.0
   },
   {
     "id": "7e0e87dc3147",
@@ -872,6 +875,27 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.0
+  },
+  {
+    "id": "70e0d791a2fc",
+    "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVRkR2FUVEg5WGJWYzkwbEZjT0hPUTRsSG42eUg5QkFuYmxfQ3pERXVLb0NWUk1kdmZoSlJWV3N4RTNBenkyVV96M2luVy1qd25uWTlmVjZodmQwVkN0aWdFZEJMTk5ZX2VqV1BydEdsVkVibDVwSnZ3aUVOM2laUFQtQUJvSUFnQm1KUDhYSl9xaXVYZW1PWEZMdXRkZUVzWW1HbG9sOGhJUkJrN2tOelhDQWJYampWODZxTA?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-17T21:46:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 7.75,
+    "is_novel": false,
+    "related": 5,
+    "score_reasons": [
+      "policy",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.5
   },
   {
     "id": "ec8d13820cd0",
@@ -1019,28 +1043,6 @@
     "base_score": 4.5
   },
   {
-    "id": "4754d19082be",
-    "title": "Thai dengue deaths rise but total cases down 28%",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcmd5M0RfcktDclV5V003YmxaTFVPamhyYUR6ZUllbDRHWElYQm15cDkyUUw3QkIwaUpURnhCV0JkQjdrb3U0NXVFTGpkd1VBdmZBZWRMMkZ4blloQk1ucXlpVjQ3aWxkWWVwQmlQcHpHd20yTkdjSE1aTncycnFpQTBadzNWMFg5V3NaQ1dfRVI3SGwwd2N0Y19BeWxGMjFxR2c?oc=5",
-    "domain": "bangkokpost.com",
-    "outlet": "Bangkok Post",
-    "tier": "local",
-    "published_at": "2026-12-19T07:59:00+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
-  },
-  {
     "id": "f750dd0fe9b0",
     "title": "Bird flu confirmed in single wild bird on subantarctic Campbell Island",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbUV6dDJNR0VQdGVXYUpFa1prLUJVZGU4MU5ScVBia0wzc182SXI2cU5YWE5rOUJCMS10blJHczFjcTVYVktQZDh1RV9yOFY5MkU3aU9YNjQtQThITUplRXBnaFRHem9jYlZZNWMxdjdLM2t2YlQyNjRXU05RUllyQmtDUnlTLWlkQVNOUkctYWlUamI2N0Y2aXNjZ1ZRM29PanVKWlE2Vk1lQQ?oc=5",
@@ -1086,28 +1088,6 @@
     "base_score": 5.5
   },
   {
-    "id": "13dda6c61159",
-    "title": "IMF Provides $755 Million in Funding to DR Congo Amid Major Ebola Outbreak",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUlNZUmhzWU12aFB1UXZWT1F3ZTZXZW41Nm1CTS0xWnpiWXUtSHFLRl93TzFlTHY5aWlqdThJQUJieXJjUHFVcWo3SExxckJnSWhpc05qaFdHQzBpa1NoSWZQOW9nTlpnX0gtbTEwcTlrVzJIWmZaTlF1Q2RNZjVVYVkzbzJQMFY4RHlYeFdSUDZKWW5LamhWck1uM2ZLZTJuc2M3R0t0c2VDUlRIR1FnSFl5WGR2em8?oc=5",
-    "domain": "islamtimes.com",
-    "outlet": "اسلام تايمز",
-    "tier": "local",
-    "published_at": "2026-12-20T07:38:14+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
-  },
-  {
     "id": "78c4b5d2d9ba",
     "title": "Lassa Fever: Nigeria Records 283 Deaths, 1,266 Confirmed Cases In 2026",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMXJRWUNxR0MwbDRkdjVBWE5uZFAwM0htMG40eGs5b09jVHRERlpELW02M25QMFk4OHI0WmhEU2FsY21BTmEtZmVCc2dRaEZ1b0hQem5YWkVmdXhwTXpiaHdUb3luUTBmVTRKZFBBd1V1Nm11N3hEaWtrZWF3ekk0SGpmNjVEbUhfX1VxdHBmUmhtVmJx?oc=5",
@@ -1130,6 +1110,73 @@
     "ref": "",
     "topic": "",
     "base_score": 8.0
+  },
+  {
+    "id": "4754d19082be",
+    "title": "Thai dengue deaths rise but total cases down 28%",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcmd5M0RfcktDclV5V003YmxaTFVPamhyYUR6ZUllbDRHWElYQm15cDkyUUw3QkIwaUpURnhCV0JkQjdrb3U0NXVFTGpkd1VBdmZBZWRMMkZ4blloQk1ucXlpVjQ3aWxkWWVwQmlQcHpHd20yTkdjSE1aTncycnFpQTBadzNWMFg5V3NaQ1dfRVI3SGwwd2N0Y19BeWxGMjFxR2c?oc=5",
+    "domain": "bangkokpost.com",
+    "outlet": "Bangkok Post",
+    "tier": "local",
+    "published_at": "2026-12-19T07:59:00+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
+    "id": "13dda6c61159",
+    "title": "IMF Provides $755 Million in Funding to DR Congo Amid Major Ebola Outbreak",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUlNZUmhzWU12aFB1UXZWT1F3ZTZXZW41Nm1CTS0xWnpiWXUtSHFLRl93TzFlTHY5aWlqdThJQUJieXJjUHFVcWo3SExxckJnSWhpc05qaFdHQzBpa1NoSWZQOW9nTlpnX0gtbTEwcTlrVzJIWmZaTlF1Q2RNZjVVYVkzbzJQMFY4RHlYeFdSUDZKWW5LamhWck1uM2ZLZTJuc2M3R0t0c2VDUlRIR1FnSFl5WGR2em8?oc=5",
+    "domain": "islamtimes.com",
+    "outlet": "اسلام تايمز",
+    "tier": "local",
+    "published_at": "2026-12-20T07:38:14+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Congo",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
+  },
+  {
+    "id": "e2c28d27212c",
+    "title": "Legionella bacteria found in Children's Village in Oakland County",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUF5SjdyNDhsZW5VX3JjRzVJWkJvVWlmNER1bHp3VmhzZVl6ODhKS2tHWDE3MXBLWndRM2MwUV9oS0tyZFMyVXVjcS1iZGs2TUl0LTVfR2p4bzhSRjZDSmhIbFBtX3RoN21pTHVEb3B3WEJNN1FtM2RLYmE0MFN0YzE1UnA0dENmeXFJWmUxc0NhV3BqZm5QeWV3TWZqcFMzczlhVDhuV1g1akZjb0Q3eGFRSWJtc0hlS3NZbkpKaFNjdkZSZHd4X1dPbjl2dw?oc=5",
+    "domain": "usatoday.com",
+    "outlet": "Detroit Free Press",
+    "tier": "national",
+    "published_at": "2026-12-16T17:25:00+00:00",
+    "pathogens": [
+      "Legionella"
+    ],
+    "location": "California",
+    "score": 7.0,
+    "is_novel": true,
+    "related": 2,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
   },
   {
     "id": "808ab973ef69",
@@ -1172,29 +1219,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
-  },
-  {
-    "id": "e2c28d27212c",
-    "title": "Legionella bacteria found in Children's Village in Oakland County",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUF5SjdyNDhsZW5VX3JjRzVJWkJvVWlmNER1bHp3VmhzZVl6ODhKS2tHWDE3MXBLWndRM2MwUV9oS0tyZFMyVXVjcS1iZGs2TUl0LTVfR2p4bzhSRjZDSmhIbFBtX3RoN21pTHVEb3B3WEJNN1FtM2RLYmE0MFN0YzE1UnA0dENmeXFJWmUxc0NhV3BqZm5QeWV3TWZqcFMzczlhVDhuV1g1akZjb0Q3eGFRSWJtc0hlS3NZbkpKaFNjdkZSZHd4X1dPbjl2dw?oc=5",
-    "domain": "usatoday.com",
-    "outlet": "Detroit Free Press",
-    "tier": "national",
-    "published_at": "2026-12-16T17:25:00+00:00",
-    "pathogens": [
-      "Legionella"
-    ],
-    "location": "California",
-    "score": 6.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
   },
   {
     "id": "926b76972f97",
@@ -1243,6 +1267,26 @@
     "base_score": 4.0
   },
   {
+    "id": "a476cb73f4c3",
+    "title": "CordenPharma Joins FAR-M100 French Consortium to Advance Lipid Supply for Accelerated mRNA Vaccine Development",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNa1RqdE5RU1RlZTU5WUxza1FXSWt0OWJiSDFUb2Y0VzU0Q05GMnhFNm55OGJSYWE1bUJycjNUcFhSOW9sTW8ybXdoSjhSaFZwelRoRlVQRU02VW1jWWhoT0dNdk9SR2c2dkotM1FFR2pKOGNKeUpRVnVCYXpkTXBWMDRUNzdsczBYS2hRUWtoU3p6Y0lPdGhuRW8xQW4zUHZUSHFfRzF1NzBSVUFFNjdIbnlQZW1CUzV6cWVJT18zbmNMWVFPQWdsQ1ExTi1HaDBTRmZma1NIWWhZbXVIVU0zQUs3VjI?oc=5",
+    "domain": "biospace.com",
+    "outlet": "BioSpace",
+    "tier": "trade",
+    "published_at": "2026-12-17T09:35:48+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
     "id": "443aa6393199",
     "title": "Confirmed measles case identified in Lucas County",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbzAySVlrX0x6d2M4T3IycU16RElLZ05pM3ZqZkVzTTBTUXpfaEljdE5ibWV0eTQ0Q1Z0RGZKUFdtclI4clRfTEluaEVnTkVDS0pERHNwalRiOTUybXpURVYtVnpZeElLWkNYTk5DTnkxOURRcWliZlRkb2pYZjktSWo2Y0lpZFljcWNDNXRmTkl1Xy1vQlktQVJhdkpsR3dOQ002VjJUbXdkUkwwVENOLURNc2NscFd3clo4TVdGdVE1enR5cXc?oc=5",
@@ -1264,48 +1308,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
-  },
-  {
-    "id": "a476cb73f4c3",
-    "title": "CordenPharma Joins FAR-M100 French Consortium to Advance Lipid Supply for Accelerated mRNA Vaccine Development",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNa1RqdE5RU1RlZTU5WUxza1FXSWt0OWJiSDFUb2Y0VzU0Q05GMnhFNm55OGJSYWE1bUJycjNUcFhSOW9sTW8ybXdoSjhSaFZwelRoRlVQRU02VW1jWWhoT0dNdk9SR2c2dkotM1FFR2pKOGNKeUpRVnVCYXpkTXBWMDRUNzdsczBYS2hRUWtoU3p6Y0lPdGhuRW8xQW4zUHZUSHFfRzF1NzBSVUFFNjdIbnlQZW1CUzV6cWVJT18zbmNMWVFPQWdsQ1ExTi1HaDBTRmZma1NIWWhZbXVIVU0zQUs3VjI?oc=5",
-    "domain": "biospace.com",
-    "outlet": "BioSpace",
-    "tier": "trade",
-    "published_at": "2026-12-17T09:35:48+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "f0ec5fa6c09c",
-    "title": "Tignish Seniors Home looking for volunteers to serve meals amid COVID-19 outbreak",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeUgyeFNWM2RUQ2FQTTlYVEVaZTJvTF9SclFndjdTc2E3ZUhtdHUyY0w1aHV4SXM2OXdLYm8tQ09UNmVmZnN1dWw5eWZvZHZMNzE1YXFKNEJqenNOQmo0b0plM0tmd3diTkdEZVIxcGNTVHZyaFNnbXN3bUF5a2ktUHF4LU5tU3M?oc=5",
-    "domain": "yahoo.com",
-    "outlet": "Yahoo News Canada",
-    "tier": "local",
-    "published_at": "2026-12-18T17:00:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Canada",
-    "score": 4.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
   },
   {
     "id": "3de646bdcd8c",

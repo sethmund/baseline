@@ -587,6 +587,22 @@
   ],
   "Ebola": [
     {
+      "id": "9a0974e2730b",
+      "title": "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORVFLa3hNMXNVdDh1R2djd1lOT1oxblZfTEhYYjBPR0ZyMEVTVmdfQnhFbkVXQjJmN2Y2RktGbHM1cTlQcDRlVU1DTE9ZR09sZGdZbG5WWDhCazYyWk5mZm1HcHJrSGNFSVB4LUIyekhrZFA0Qk11bnkyaGFSYWh6aElUby03VXFQQ3I1WjB0eUhZWXlC?oc=5",
+      "domain": "contagionlive.com",
+      "outlet": "Contagion Live",
+      "tier": "local",
+      "published_at": "2026-12-20T12:15:14+00:00",
+      "pathogens": [
+        "Ebola"
+      ],
+      "location": "Congo",
+      "score": 10.0,
+      "related": 42,
+      "topic": ""
+    },
+    {
       "id": "13dda6c61159",
       "title": "IMF Provides $755 Million in Funding to DR Congo Amid Major Ebola Outbreak",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUlNZUmhzWU12aFB1UXZWT1F3ZTZXZW41Nm1CTS0xWnpiWXUtSHFLRl93TzFlTHY5aWlqdThJQUJieXJjUHFVcWo3SExxckJnSWhpc05qaFdHQzBpa1NoSWZQOW9nTlpnX0gtbTEwcTlrVzJIWmZaTlF1Q2RNZjVVYVkzbzJQMFY4RHlYeFdSUDZKWW5LamhWck1uM2ZLZTJuc2M3R0t0c2VDUlRIR1FnSFl5WGR2em8?oc=5",
@@ -614,8 +630,8 @@
         "Ebola"
       ],
       "location": "Africa",
-      "score": 4.5,
-      "related": 0,
+      "score": 4.75,
+      "related": 1,
       "topic": ""
     },
     {
@@ -1640,8 +1656,8 @@
         "Legionella"
       ],
       "location": "California",
-      "score": 6.75,
-      "related": 1,
+      "score": 7.0,
+      "related": 2,
       "topic": ""
     }
   ],
@@ -2079,7 +2095,7 @@
       ],
       "location": "Indiana",
       "score": 11.5,
-      "related": 97,
+      "related": 98,
       "topic": ""
     },
     {
@@ -2127,7 +2143,7 @@
       ],
       "location": "",
       "score": 11.5,
-      "related": 12,
+      "related": 13,
       "topic": ""
     },
     {
@@ -2371,7 +2387,7 @@
       ],
       "location": "Virginia",
       "score": 5.5,
-      "related": 16,
+      "related": 17,
       "topic": ""
     },
     {
@@ -2394,6 +2410,24 @@
       "score": 6.0,
       "related": 0,
       "topic": ""
+    }
+  ],
+  "Mumps": [
+    {
+      "id": "dc91b9f45e1e",
+      "title": "Is Your Child Protected From Mumps? Understand The Difference Between MR & MMR Vaccines",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNG42bGRaTG9kaXdYTkxMOVlHeHZGWGFIT0VidkhRR244QXE5RVJjNnpaSXBBbXNsV3NVZ18xQVhUYkUteWhUZmtJWVg5WjNGdFhrS1lRM1BOQmhWaF9wZ2hUNURjNnpXU3hHRUh6a0JXZUJ3bXd4eEVEOXNnTXBOQ0J5V1RSVGx5VkljekNlS2hXMFp2WkNHNGIzS1VkaTVVZHNySHB30gGrAUFVX3lxTE1oR2Z3SVBmWmMwTUVsdDdVMDZVV01UUk8xdjVNVDdfaWR6MjM4dnRxSjlRdG9TWHZRcVB3VHhIX0FOY0lrU096SURyemw0NkNjcUxOeTVrMEhWMkxLVGNXdi1NQlE5MXZJTGxxYVUwQ3pKMy1JN2NldU9vMk15eU5PTUJJX0U5ZHNuZFdOVFRzaGdSUW8wcDJiOTAtbGs1bW5tMGV3UzVMbnpONA?oc=5",
+      "domain": "etvbharat.com",
+      "outlet": "ETV Bharat",
+      "tier": "local",
+      "published_at": "2026-12-18T14:20:16+00:00",
+      "pathogens": [
+        "Mumps"
+      ],
+      "location": "",
+      "score": 4.0,
+      "related": 0,
+      "topic": "policy"
     }
   ],
   "Nipah": [
@@ -2587,8 +2621,8 @@
         "Norovirus"
       ],
       "location": "Washington",
-      "score": 2.5,
-      "related": 0,
+      "score": 2.75,
+      "related": 1,
       "topic": "policy"
     },
     {
