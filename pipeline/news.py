@@ -54,12 +54,40 @@ def registered_domain(host_or_url: str) -> str:
     return ".".join(parts[-2:]) if len(parts) >= 2 else host
 
 
-def tier_of(domain: str, cfg: dict) -> str:
+def tier_of(domain: str, cfg: dict, outlet: str = "") -> str:
+    """The outlet's class. A site on none of the lists is "local" only when it looks like local news (a station's
+    call letters, a newspaper's name, a known local site); anything else is "other": SEO and content farms,
+    rewrite sites and the like rank well below real coverage."""
     for tier in ("agency", "trade", "wire", "national"):
         for d in cfg["domains"][tier]:
             if domain == d or domain.endswith("." + d) or registered_domain(d) == domain:
                 return tier
-    return "local"
+    return "local" if local_news(domain, outlet, cfg) else "other"
+
+
+_LOCAL_RX: dict = {}
+
+
+def local_news(domain: str, outlet: str, cfg: dict) -> bool:
+    ln = cfg.get("local_news")
+    if not ln:
+        return True   # no rules configured: every unlisted site counts as local, as before
+    key = id(ln)
+    if key not in _LOCAL_RX:
+        _LOCAL_RX.clear()
+        _LOCAL_RX[key] = (re.compile("|".join(f"(?:{x})" for x in ln["domain_patterns"]), re.I),
+                          re.compile("|".join(f"(?:{x})" for x in ln["outlet_patterns"])),
+                          re.compile(r"\b(?:" + "|".join(map(re.escape, ln["outlet_words"])) + r")\b"),
+                          {d.lower() for d in ln["domains"]}, {d.lower() for d in ln.get("not_local", [])})
+    dom_rx, name_rx, word_rx, known, never = _LOCAL_RX[key]
+    reg = registered_domain(domain or "").lower()
+    if reg in never or (domain or "").lower() in never:
+        return False
+    if re.search(r"\.(?:edu|gov)(?:\.[a-z]{2})?$", (domain or "").lower()):
+        return True   # universities and local governments: primary sources, not content farms
+    label = reg.split(".")[0]
+    return bool(reg in known or (domain or "").lower() in known or dom_rx.fullmatch(label)
+                or name_rx.search(outlet or "") or word_rx.search(outlet or ""))
 
 
 # --- matching ----------------------------------------------------------------------
@@ -315,7 +343,7 @@ def score_item(item: dict, cfg: dict, compiled: dict) -> tuple[float, list[str]]
             score += s["weight"]
             hits.append(s["name"])
     policy = item.get("topic") == "policy"
-    if policy and item["tier"] != "local":
+    if policy and item["tier"] not in ("local", "other"):
         score += cfg.get("policy", {}).get("boost", 0.0)
         hits.append("policy_topic")
     for s in compiled["penalties"]:
@@ -588,6 +616,29 @@ def rules_version(cfg: dict) -> str:
     return h.hexdigest()[:12]
 
 
+def below_min(i: dict, cfg: dict) -> bool:
+    """Too weak to list. Local outlets' extra tier weight (local_favor) ranks them above other coverage of the same
+    news; it doesn't lower the bar a story must clear to be listed at all."""
+    favor = cfg.get("local_favor", 0.0) if i.get("tier") == "local" else 0.0
+    return i["score"] - favor < cfg["min_score"]
+
+
+LEGACY_WEIGHTS = {"local": 1.0}   # tier weights stories were scored with before an item recorded its own
+
+
+def retier(i: dict, cfg: dict) -> None:
+    """Re-class a stored story's outlet under the current rules and move its score by the change in tier weight."""
+    tier = tier_of(i["domain"], cfg, i.get("outlet", ""))
+    weights = cfg["tier_weights"]
+    old = i.get("tier_w", LEGACY_WEIGHTS.get(i.get("tier"), weights.get(i.get("tier"), 1.0)))
+    delta = weights[tier] - old
+    i["tier"], i["tier_w"] = tier, weights[tier]
+    if delta:
+        i["score"] = round(i["score"] + delta, 3)
+        if "base_score" in i:
+            i["base_score"] = round(i["base_score"] + delta, 3)
+
+
 def rescore_headline(i: dict, cfg: dict, compiled: dict, st: dict, listed: dict | None = None) -> None:
     """Apply headline rules a stored story wasn't scored with (only its headline is kept): penalties added
     since, and novelty it was denied when an earlier run found its own listing as the pathogen's last news."""
@@ -661,7 +712,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if pathogens or (anchor_rx and anchor_rx.search(hay)):
             return True
         # agency names and USAID on their own pull in politics; trust them only from established outlets
-        return tier != "local" and bool(outlet_rx and outlet_rx.search(hay))
+        return tier not in ("local", "other") and bool(outlet_rx and outlet_rx.search(hay))
     window = now - dt.timedelta(days=cfg["window_days"])
     kept = {i["id"]: i for i in st["items"]
             if i["published_at"] >= window.isoformat() and registered_domain(i["domain"]) not in paper_domains}
@@ -690,6 +741,11 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             continue
         if i["outlet"] == i["domain"]:   # stored before the direct feeds had outlet names
             i["outlet"] = direct_names.get(i["domain"], i["outlet"])
+        retier(i, cfg)
+        if i["tier"] == "other" and ("novel" not in i.get("score_reasons", []) or i.get("topic") == "policy"):
+            drop(i, "unknown_source", "not the first report; removed from the list")
+            del kept[k]
+            continue
         loc = place(i["title"], i["domain"], i["outlet"], i["tier"], cfg, countries)   # place rules may have changed since it was stored
         if loc != i["location"]:
             i["location"] = loc
@@ -712,14 +768,14 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if was and not now_policy and not i["pathogens"]:   # only got in as policy
             drop(i, "no_pathogen", "no longer a policy story; removed from the list")
             del kept[k]
-        elif i["topic"] and i["tier"] == "local" and any(   # weak local policy stories from before these penalties
+        elif i["topic"] and i["tier"] in ("local", "other") and any(   # weak local policy stories from before these penalties
                 s["name"] in ("question_headline", "political_claim") and s["rx"].search(i["title"])
                 for s in compiled["penalties"]):
             drop(i, "local_policy_take", "removed from the list")
             del kept[k]
         else:
             rescore_headline(i, cfg, compiled, st, listed)
-            if i["score"] < cfg["min_score"]:   # pinned stories carry +100
+            if below_min(i, cfg):   # pinned stories carry +100
                 drop(i, "below_min_score", f"score {i['score']} after a rule change; removed from the list",
                      score=i["score"], score_reasons=i.get("score_reasons", []))
                 del kept[k]
@@ -785,20 +841,20 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         title_key = title_key_of(r["title"])   # same headline from bbc.com and bbc.co.uk, or a syndicated wire story
         same = kept.get(seen_titles.get(title_key, ""))
         if title_key in seen_titles and not (
-                same and cfg["tier_rank"].get(tier_of(domain, cfg), 1) > cfg["tier_rank"].get(same["tier"], 1)):
+                same and cfg["tier_rank"].get(tier_of(domain, cfg, r.get("outlet", "")), 1) > cfg["tier_rank"].get(same["tier"], 1)):
             st["urls"][canon] = now.isoformat()   # a copy from a better source (AP's own site) goes on to replace it
             drop(r, "duplicate_headline", (same or {}).get("outlet", ""))
             continue
         hay = r["title"] + " " + r.get("text", "")
         pathogens = find_pathogens(hay, pats)
-        tier = tier_of(domain, cfg)
+        tier = tier_of(domain, cfg, r.get("outlet", ""))
         epi_hit = bool(find_pathogens(hay, epi))
         if non_id(hay, pathogens):
             drop(r, "non_infectious")
             continue
         # vaccines, policy and clinical: their own section, so they skip the outbreak filters below
         is_policy = policy_topic(r["title"], hay, pathogens, tier)
-        needs_pathogen = tier in ("wire", "national", "local") or domain in cfg["require_match_domains"]
+        needs_pathogen = tier in ("wire", "national", "local", "other") or domain in cfg["require_match_domains"]
         if needs_pathogen and not pathogens and not is_policy:
             drop(r, "no_pathogen", tier)
             continue
@@ -810,7 +866,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if r["tier_hint"] == 1 and r["feed"].startswith("t1_sites") and not (pathogens and epi_hit) and not is_policy:
             drop(r, "agency_page", ", ".join(pathogens))
             continue
-        if tier == "local" and not epi_hit and not is_policy:
+        if tier in ("local", "other") and not epi_hit and not is_policy:
             drop(r, "local_no_outbreak_word", ", ".join(pathogens))
             continue
         location = place(r["title"], domain, r.get("outlet", ""), tier, cfg, countries)
@@ -828,13 +884,13 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if location.endswith(" County") and deaths and pathogens and not national:
             location = same_death_place(st["pairs"], pathogens[0], deaths, r["published"], True) or location
         item = {"id": hashlib.sha1(canon.encode()).hexdigest()[:12], "title": r["title"], "url": r["link"],
-                "domain": domain, "outlet": r.get("outlet") or domain, "tier": tier,
+                "domain": domain, "outlet": r.get("outlet") or domain, "tier": tier, "tier_w": cfg["tier_weights"][tier],
                 "published_at": r["published"].astimezone(dt.timezone.utc).replace(microsecond=0).isoformat(),
                 "pathogens": pathogens, "location": location, "score": 0.0, "is_novel": False,
                 "related": 0, "score_reasons": [], "ref": ov.get("ref", ""),
                 "topic": "policy" if is_policy else ""}
         score, hits = score_item({**item, "text": r.get("text", "")}, cfg, compiled)
-        if is_policy and tier == "local" and {"question_headline", "political_claim"} & set(hits):
+        if is_policy and tier in ("local", "other") and {"question_headline", "political_claim"} & set(hits):
             drop(r, "local_policy_take", ", ".join(hits))
             continue   # small outlets' takes on policy fights: leave those out
         if us_story(location, r["title"], tier, domain, r.get("outlet", "")):   # the site is about the US: a lift
@@ -863,6 +919,12 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if (pair_key and prior_pair and county and not is_policy
                 and prior_pair.get("counties", {}).get(county, "") < novelty_cut):
             novel = True
+        if tier == "other" and (is_policy or not novel):
+            # a site not known as a news outlet is kept only when it has outbreak news no one else had yet; its
+            # takes on a running story (another "US measles cases reach 9,210") or a policy fight are rewrites
+            drop(r, "unknown_source", "policy take" if is_policy else "not the first report")
+            st["urls"].pop(canon, None)   # looked at again next run, in case the site is added to a list
+            continue
         if novel:
             score += 3.0
             hits.append("novel")
@@ -893,7 +955,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         item["score"], item["is_novel"], item["score_reasons"] = round(score, 2), novel, hits
         item["base_score"] = item["score"]
         # a story too weak to list never replaces one that is listed; it only counts as its coverage
-        weak = item["score"] < cfg["min_score"] and not ov.get("pin")
+        weak = below_min(item, cfg) and not ov.get("pin")
 
         prev_seen = prev.get("last_seen", "") if prev else ""
         if pair_key:
