@@ -868,7 +868,7 @@ def test_stored_stories_get_new_penalties_and_hide_overrides(tmp_path):
 
 def test_outlet_country_places_unplaced_foreign_headlines():
     cfg = load_json(CONFIG / "news.json")
-    countries = news.compile_terms(cfg["locations"])
+    countries = news.compile_terms(news.location_terms(cfg))
     place = lambda t, d, o, tier="local": news.place(t, d, o, tier, cfg, countries)
     assert place("Dengue cases surge 80% to 92,562, deaths rise to 84", "themalaysianreserve.com", "The Malaysian Reserve") == "Malaysia"
     assert place("Rubella outbreak at a school", "thestar.com.my", "The Star") == "Malaysia"
@@ -881,7 +881,7 @@ def test_outlet_country_places_unplaced_foreign_headlines():
 
 def test_us_city_headline_from_foreign_outlet_is_us():
     cfg = load_json(CONFIG / "news.json")
-    countries = news.compile_terms(cfg["locations"])
+    countries = news.compile_terms(news.location_terms(cfg))
     place = lambda t, d, o, tier="local": news.place(t, d, o, tier, cfg, countries)
     assert place("Typhus outbreaks in Los Angeles send 10 people to the hospital", "independent.co.uk", "The Independent", "national") == "California"
     assert place("Flu sends hundreds to hospital", "independent.co.uk", "The Independent", "national") == ""
@@ -1266,3 +1266,14 @@ def test_local_outbreak_words_and_saint_counties(tmp_path):
     assert kept("St. Joseph County reports highest number of measles cases in the state", "sturgisjournal.com")
     assert not kept("Is it the flu? Should I go to the ER, urgent care or try to see my doctor?", "statesman.com")
     assert news.COUNTY.search("St. Louis County health leaders urge vaccination").group(0) == "St. Louis County"
+
+
+def test_more_countries_regions_and_outlet_nationalities():
+    cfg = load_json(CONFIG / "news.json")
+    countries = news.compile_terms(news.location_terms(cfg))
+    place = lambda t, d, o: news.place(t, d, o, "local", cfg, countries)
+    assert place("Ten-year-old boy dies after battling dengue and influenza", "dominicantoday.com", "Dominican Today") == "Dominican Republic"
+    assert place("WHO flags Telangana Nipah cluster", "telanganatoday.com", "Telangana Today") == "India"
+    assert place("Iloilo dengue cases rise 16.23%; 28 deaths recorded", "panaynews.net", "Panay News") == "Philippines"
+    assert place("Ireland reports first mpox clade I case", "rte.ie", "RTÉ") == "Ireland"
+    assert place("Tribal health officials report flu surge", "indiancountrytoday.com", "Indian Country Today") == ""

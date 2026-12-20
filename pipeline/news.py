@@ -64,6 +64,12 @@ def tier_of(domain: str, cfg: dict) -> str:
 
 # --- matching ----------------------------------------------------------------------
 
+def location_terms(cfg: dict) -> dict:
+    """Place names to match in headlines: the countries and regions in config, plus regions and cities that stand
+    for their country (Telangana -> India)."""
+    return {**{n: n for n in cfg["locations"]}, **cfg.get("location_aliases", {})}
+
+
 def compile_terms(terms) -> list[tuple[re.Pattern, str]]:
     """Plain terms match as whole words; a term starting "re:" is a pattern, for a disease a headline describes
     without naming ("respiratory virus that causes ... paralysis" is enterovirus D68)."""
@@ -628,7 +634,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         st["rules"] = version
     pats = compile_terms(cfg["pathogens"])
     epi = compile_terms(cfg["epi_terms"])
-    countries = compile_terms(cfg["locations"])
+    countries = compile_terms(location_terms(cfg))
     paper_domains = {registered_domain(d) for d in cfg.get("paper_domains", [])}
     feed_only = {registered_domain(d) for d in cfg.get("feed_only_domains", [])}
     direct_ids = {f["id"] for f in cfg["tier1_direct"]}
