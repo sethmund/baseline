@@ -553,6 +553,12 @@ def place(title: str, domain: str, outlet: str, tier: str, cfg: dict, countries)
     return outlet_country(domain, outlet, cfg, countries)
 
 
+def us_story(location: str, title: str, tier: str, domain: str, outlet: str) -> bool:
+    """US news: a US place or US words in the headline, or a local US outlet's story that names no place it can
+    be pinned to ("Tuberculosis cases confirmed at Appleton immigration prison", MPR)."""
+    return is_us(location, title) or (tier == "local" and not location and not foreign_outlet(domain, outlet))
+
+
 def foreign_outlet(domain: str, outlet: str) -> bool:
     """A country-code domain (asiae.co.kr) or a non-Latin outlet name."""
     tld = domain.rsplit(".", 1)[-1].lower()
@@ -687,7 +693,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         loc = place(i["title"], i["domain"], i["outlet"], i["tier"], cfg, countries)   # place rules may have changed since it was stored
         if loc != i["location"]:
             i["location"] = loc
-            if "us" in i.get("score_reasons", []) and not is_us(loc, i["title"]):
+            if "us" in i.get("score_reasons", []) and not us_story(loc, i["title"], i["tier"], i["domain"], i["outlet"]):
                 boost = cfg.get("us_boost", 0.0)
                 i["score_reasons"] = [x for x in i["score_reasons"] if x != "us"]
                 i["score"] = round(i["score"] - boost, 3)
@@ -831,7 +837,7 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if is_policy and tier == "local" and {"question_headline", "political_claim"} & set(hits):
             drop(r, "local_policy_take", ", ".join(hits))
             continue   # small outlets' takes on policy fights: leave those out
-        if is_us(location, r["title"]):     # the site is about the US, so US stories get a lift
+        if us_story(location, r["title"], tier, domain, r.get("outlet", "")):   # the site is about the US: a lift
             score += cfg.get("us_boost", 0.0)
             hits.append("us")
 

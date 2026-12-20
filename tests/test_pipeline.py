@@ -1278,3 +1278,11 @@ def test_more_countries_regions_and_outlet_nationalities():
     assert place("Ireland reports first mpox clade I case", "rte.ie", "RTÉ") == "Ireland"
     assert place("Tribal health officials report flu surge", "indiancountrytoday.com", "Indian Country Today") == ""
     assert news.find_location("Reports of a major syphilis outbreak in Japan draw attention; Singapore on alert", countries) == "Japan"
+
+
+def test_local_us_story_with_no_place_gets_the_us_lift():
+    """MPR's "Tuberculosis cases confirmed at Appleton immigration prison" names no place the pipeline knows."""
+    assert news.us_story("", "Tuberculosis cases confirmed at Appleton immigration prison", "local", "mprnews.org", "MPR News")
+    assert not news.us_story("", "Dengue cases rise", "local", "thestar.com.my", "The Star")      # foreign outlet
+    assert not news.us_story("", "Dengue cases rise", "national", "bbc.com", "BBC")              # not a local outlet
+    assert not news.us_story("India", "Nipah cluster in Kerala", "local", "kstp.com", "KSTP")    # placed abroad
