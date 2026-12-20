@@ -1277,3 +1277,4 @@ def test_more_countries_regions_and_outlet_nationalities():
     assert place("Iloilo dengue cases rise 16.23%; 28 deaths recorded", "panaynews.net", "Panay News") == "Philippines"
     assert place("Ireland reports first mpox clade I case", "rte.ie", "RTÉ") == "Ireland"
     assert place("Tribal health officials report flu surge", "indiancountrytoday.com", "Indian Country Today") == ""
+    assert news.find_location("Reports of a major syphilis outbreak in Japan draw attention; Singapore on alert", countries) == "Japan"

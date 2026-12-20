@@ -135,9 +135,10 @@ def find_location(title: str, countries) -> str:
     for rx, state in us_city_terms():
         if rx.search(title):
             return state
-    for rx, name in countries:
-        if rx.search(title):
-            return {"DRC": "Congo", "UK": "United Kingdom", "NYC": "New York City"}.get(name, name)
+    hits = [(m.start(), -len(m.group(0)), name) for rx, name in countries if (m := rx.search(title))]
+    if hits:   # the first country the headline names ("outbreak in Japan ...; Singapore on alert" is Japan)
+        name = min(hits)[2]   # and at the same spot, the longer name ("South Sudan", not "Sudan")
+        return {"DRC": "Congo", "UK": "United Kingdom", "NYC": "New York City"}.get(name, name)
     m = COUNTY.search(title)
     return f"{m.group(1)} County" if m else ""
 
