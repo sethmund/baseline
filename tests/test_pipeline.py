@@ -1278,3 +1278,53 @@ def test_more_countries_regions_and_outlet_nationalities():
     assert place("Ireland reports first mpox clade I case", "rte.ie", "RTÉ") == "Ireland"
     assert place("Tribal health officials report flu surge", "indiancountrytoday.com", "Indian Country Today") == ""
     assert news.find_location("Reports of a major syphilis outbreak in Japan draw attention; Singapore on alert", countries) == "Japan"
+
+
+def test_local_us_story_with_no_place_gets_the_us_lift():
+    """MPR's "Tuberculosis cases confirmed at Appleton immigration prison" names no place the pipeline knows."""
+    assert news.us_story("", "Tuberculosis cases confirmed at Appleton immigration prison", "local", "mprnews.org", "MPR News")
+    assert not news.us_story("", "Dengue cases rise", "local", "thestar.com.my", "The Star")      # foreign outlet
+    assert not news.us_story("", "Dengue cases rise", "national", "bbc.com", "BBC")              # not a local outlet
+    assert not news.us_story("India", "Nipah cluster in Kerala", "local", "kstp.com", "KSTP")    # placed abroad
+
+
+def test_unknown_sites_are_other_and_local_news_is_recognized():
+    cfg = load_json(CONFIG / "news.json")
+    t = lambda d, o="": news.tier_of(d, cfg, o or d)
+    assert t("kstp.com", "KSTP") == "local"                     # call letters
+    assert t("ky3.com", "KY3") == "local"
+    assert t("fox59.com", "Fox 59") == "local"                  # network affiliate
+    assert t("hawaiinewsnow.com", "Hawaii News Now") == "local"
+    assert t("greeleytribune.com", "Greeley Tribune") == "local"  # newspaper name
+    assert t("mprnews.org", "MPR News") == "local"              # known local site
+    assert t("rochesternh.gov") == "local"                      # local government
+    assert t("viruswatcher.com", "Virus Watcher") == "other"    # SEO and content sites
+    assert t("ibtimes.com", "International Business Times") == "other"
+    assert t("wa.gov.au", "Gov WA") == "local" and t("wired.com", "WIRED") == "other"
+
+
+def test_unknown_source_listed_only_as_first_report(tmp_path):
+    U = dt.timezone.utc
+    now = dt.datetime(2026, 12, 20, 12, tzinfo=U)
+    mk = lambda t, d, o, n: {"title": t, "link": f"https://www.{d}/{n}", "domain": d, "outlet": o, "text": "",
+                             "feed": "t3_0", "tier_hint": 3, "published": dt.datetime(2026, 12, 20, 9, n, tzinfo=U)}
+    cfg = load_json(CONFIG / "news.json")
+    st = news.load_state(tmp_path / "s.json")
+    out = news.process([mk("Measles outbreak in Ohio grows to 40 cases", "wtol.com", "WTOL", 1),
+                        mk("Ohio measles outbreak reaches 41 cases, officials say", "healthbuzzdaily.net", "HealthBuzz", 2)],
+                       cfg, st, now)
+    assert [i["domain"] for i in out] == ["wtol.com"]
+    assert out[0]["tier"] == "local" and out[0]["tier_w"] == cfg["tier_weights"]["local"]
+
+
+def test_local_favor_ranks_but_does_not_lower_the_bar():
+    cfg = load_json(CONFIG / "news.json")
+    w = cfg["tier_weights"]["local"]
+    assert news.below_min({"tier": "local", "score": cfg["min_score"] + cfg["local_favor"] - 0.5}, cfg)
+    assert not news.below_min({"tier": "local", "score": cfg["min_score"] + cfg["local_favor"]}, cfg)
+    i = {"domain": "viruswatcher.com", "outlet": "Virus Watcher", "tier": "local", "score": 6.0, "base_score": 6.0}
+    news.retier(i, cfg)   # stored as local under the old weight (1.0)
+    assert i["tier"] == "other" and i["score"] == 6.0 - 1.0 + cfg["tier_weights"]["other"]
+    j = {"domain": "kstp.com", "outlet": "KSTP", "tier": "local", "score": 6.0}
+    news.retier(j, cfg)
+    assert j["score"] == 6.0 - 1.0 + w and j["tier_w"] == w

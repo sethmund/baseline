@@ -505,7 +505,7 @@
   }
 
   // ---- news (data/news.json, ranked by the news pipeline) -------------------------
-  const TIER_LABEL = { agency: "Official", trade: "Specialty", wire: "Wire", national: "National", local: "Local" };
+  const TIER_LABEL = { agency: "Official", trade: "Specialty", wire: "Wire", national: "National", local: "Local", other: "Web" };
   const inKind = (s, kind) => (kind === "policy") === (s.topic === "policy");
   // A story placed outside the US gets "Global" instead of its outlet tier, so an Indian
   // paper's story doesn't read as US local news. Official (WHO, CDC) keeps its label.

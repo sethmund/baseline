@@ -22,19 +22,62 @@
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist&format=json&maxrecords=75&sort=datedesc&timespan=2d&query=",
     "_comment": "GDELT rate-limits shared GitHub runner IPs (HTTP 429), so it is off by default. Turn on if you run the pipeline from your own machine."
   },
+  "local_favor": 2.0,
+  "_local_favor_comment": "How much of the local tier weight is a ranking lift only: a local story still has to score min_score without it to be listed.",
   "tier_weights": {
     "agency": 4.0,
     "trade": 3.0,
     "wire": 2.5,
     "national": 2.0,
-    "local": 1.0
+    "local": 3.0,
+    "other": 0.0
+  },
+  "local_news": {
+    "not_local": ["ibtimes.com", "ibtimes.com.au", "ibtimes.sg", "latintimes.com", "mensjournal.com", "wsws.org", "medafricatimes.com"],
+    "_comment": "An outlet on none of the domain lists counts as local news (tier local) only if it matches one of these; anything else is tier other and ranks far below real coverage, which keeps out SEO and content-farm sites without listing each one.",
+    "domain_patterns": [
+      "[kw][a-z]{2,3}(?:tv|am|fm|radio|news|now)?\\d{0,3}", "[kw][a-z]\\d{1,2}",
+      "[a-z]{3,}\\d{1,2}(?:news|tv|online|now)?", "[a-z]+news(?:now|live)", "(?:nbc|abc|cbs|fox|cw)\\d*[a-z]*\\d*",
+      "\\d+(?:news|now|tv|wave)[a-z]*", "news\\d+"
+    ],
+    "outlet_patterns": [
+      "\\b[KW][A-Z]{2,3}(?:-(?:TV|FM|AM|DT))?\\b", "\\b(?:NBC|ABC|CBS|FOX|Fox|CW)\\s?\\d+",
+      "\\b(?:Channel|News)\\s?\\d+\\b", "\\bPublic (?:Radio|Media)\\b", "\\b(?:NPR|PBS)\\b",
+      "\\bPublic Broadcasting\\b", "\\bDaily (?:News|Express|Commercial)\\b", "\\bExpress-News\\b"
+    ],
+    "outlet_words": [
+      "Times", "Herald", "Tribune", "Gazette", "Journal", "Post", "Courier", "Dispatch", "Press", "Record", "Register",
+      "Star", "Sun", "Chronicle", "Observer", "Examiner", "Democrat", "Leader", "Citizen", "Bulletin", "Sentinel",
+      "Globe", "Telegraph", "Inquirer", "Enquirer", "Statesman", "Courant", "Ledger", "Mercury", "Banner", "Telegram",
+      "Blade", "Eagle", "Beacon", "Argus", "Advocate", "Bee", "Tennessean", "Oklahoman", "Plain Dealer", "Free Press",
+      "Echo", "Spec", "Pilot", "Clarion", "Picayune", "Republican", "Union-Tribune",
+      "Republic", "Standard", "Guardian", "Weekly"
+    ],
+    "domains": [
+      "cleveland.com", "nola.com", "mlive.com", "pennlive.com", "al.com", "syracuse.com", "silive.com",
+      "oregonlive.com", "masslive.com", "nj.com", "lehighvalleylive.com", "newyorkupstate.com", "indystar.com",
+      "thestate.com", "ctinsider.com", "mynorthwest.com", "ourquadcities.com", "wiproud.com", "arlnow.com",
+      "mahoningmatters.com", "inkfreenews.com", "griceconnect.com", "812noww.com", "urbanmilwaukee.com",
+      "oceanstatemedia.org", "vpm.org", "thebaynet.com", "theapopkavoice.com", "blufftonicon.com", "comal.news",
+      "mybuckhannon.com", "sdvoice.info", "wyomingnews.com", "1039waynefm.com", "audacy.com", "dailyvoice.com",
+      "patch.com", "essexlive.news", "deeside.com", "wearetyrone.com", "witness.co.za", "discoverwestman.com",
+      "fergusnow.com", "vernonreporter.com", "news12.com", "mprnews.org", "kare11.com", "bringmethenews.com",
+      "courier-journal.com", "14news.com", "eyewitnessnews.com", "tristatehomepage.com", "wevv.com", "cbs4indy.com",
+      "wishtv.com", "wthr.com", "theindychannel.com", "wfyi.org", "ipm.org", "wbiw.com", "heraldtimesonline.com",
+      "daijiworld.com", "udayavani.com", "avenuemail.in", "pragativadi.com", "eastleighvoice.co.ke", "mid-day.com",
+      "brighterkashmir.com",
+      "bangordailynews.com", "buffalonews.com", "dallasnews.com", "deseret.com", "floridatoday.com",
+      "iredellfreenews.com", "johnstoniannews.com", "mirrorindy.org", "spectrumnews1.com", "wvnews.com",
+      "esterobaynews.com", "cabinradio.ca", "dailycal.org", "texasmetronews.com", "inquirer.com"
+    ]
   },
   "tier_rank": {
     "agency": 5,
     "trade": 4,
     "wire": 3,
     "national": 2,
-    "local": 1
+    "local": 1,
+    "other": 0
   },
   "domains": {
     "agency": [
@@ -43,7 +86,7 @@
       "paho.org",
       "ecdc.europa.eu",
       "fda.gov",
-      "usda.gov"
+      "usda.gov", "un.org"
     ],
     "trade": [
       "cidrap.umn.edu",
@@ -56,11 +99,15 @@
       "biospace.com",
       "kffhealthnews.org",
       "fiercebiotech.com",
-      "fiercepharma.com"
+      "fiercepharma.com",
+      "nature.com", "contagionlive.com", "idse.net", "infectiousdiseaseadvisor.com", "globalbiodefense.com",
+      "marlerblog.com", "thehorse.com", "nationalhogfarmer.com", "wattagnet.com", "outbreaknewstoday.com",
+      "endpoints.news", "medpagetoday.com", "mcknights.com"
     ],
     "wire": [
       "reuters.com",
-      "apnews.com"
+      "apnews.com",
+      "aninews.in", "pna.gov.ph", "pressassociation.com"
     ],
     "national": [
       "nbcnews.com",
@@ -80,7 +127,23 @@
       "usatoday.com",
       "axios.com",
       "the-independent.com",
-      "independent.co.uk"
+      "independent.co.uk",
+      "cbc.ca", "ctvnews.ca", "globalnews.ca", "dw.com", "aljazeera.com", "euronews.com", "france24.com", "ndtv.com",
+      "thehindu.com", "hindustantimes.com", "indianexpress.com", "timesofindia.indiatimes.com", "newsweek.com",
+      "bloomberg.com", "channelnewsasia.com", "straitstimes.com", "scmp.com", "itv.com", "skynews.com", "news.sky.com",
+      "swissinfo.ch", "elpais.com", "newsnationnow.com", "vox.com", "marketwatch.com", "foxbusiness.com",
+      "foxnews.com", "c-span.org", "firstpost.com", "news18.com", "livemint.com", "outlookindia.com", "focustaiwan.tw",
+      "aa.com.tr", "trtworld.com", "nst.com.my", "malaymail.com", "thestar.com.my", "thepeninsulaqatar.com",
+      "newvision.co.ug", "nation.africa", "iol.co.za", "news24.com", "abc.net.au", "rnz.co.nz", "stuff.co.nz",
+      "japantimes.co.jp", "koreaherald.com", "koreatimes.co.kr", "lbc.co.uk", "people.com", "popsci.com",
+      "discovermagazine.com", "sciencenews.org", "science.org", "wsj.com", "latimes.com",
+      "telegraph.co.uk", "thetimes.com", "theglobeandmail.com", "nypost.com", "washingtonexaminer.com", "economictimes.com",
+      "globaltimes.cn", "thesun.co.uk",
+      "arabnews.com", "voanews.com", "indiatoday.in", "newindianexpress.com", "nationthailand.com", "tuoitre.vn",
+      "standardmedia.co.ke", "thestandard.com.hk", "mathrubhumi.com", "telanganatoday.com", "siasat.com",
+      "thenews.com.pk", "dailysabah.com", "freemalaysiatoday.com", "khaosodenglish.com", "theportugalnews.com",
+      "leadership.ng", "punchng.com", "premiumtimesng.com", "vanguardngr.com", "guardian.ng", "dominicantoday.com",
+      "bangkokpost.com"
     ]
   },
   "require_match_domains": [
@@ -886,7 +949,17 @@
     "balleralert.com",
     "gayety.com",
     "medium.com",
-    "publichealthpolicyjournal.com"
+    "publichealthpolicyjournal.com",
+    "legal500.com", "globalriskatlas.com", "cwibc.co.id", "beritajejaring.co.id", "vohnetwork.com",
+    "immigration-analytics.com", "visaverge.com", "viruswatcher.com", "t.co", "inshorts.com", "tikr.com",
+    "tradingkey.com", "quiverquant.com", "pluang.com", "flipit.money", "hkmoneyclub.com", "coinpaper.com", "mlq.ai",
+    "agbull.com", "qoo10.co.id", "247wallst.com", "openclassactions.com", "topclassactions.com", "thenerdstash.com",
+    "closerweekly.com", "karlobag.eu", "news24.com.au", "novanews.co.za", "streamlinefeed.co.ke", "ink.com",
+    "balita.com", "irishsun.com", "ad-hoc-news.de", "demokratis.co.id", "peradaban.id", "bsinews.id",
+    "suaralandak.co.id", "cedarnews.net", "newscord.org", "ugdiplomat.com", "hyderabadmail.com",
+    "taiwan-healthcare.org", "medicalpark.com.tr", "goodrx.com", "legis1.com", "mealeys.com", "hlc.com", "eiglaw.com",
+    "tovima.com", "nacionale.com", "dosyahaber.com", "democrata.es", "ssbcrack.com", "urdupoint.com", "jkn.co.kr",
+    "hoodline.com"
   ],
   "blocked_outlet_names": [
     "Instagram",
@@ -913,9 +986,13 @@
     "boost": 1.5,
     "slots": 15,
     "queries": [
+
       "(vaccine OR vaccines OR vaccination OR immunization) (exemption OR exemptions OR mandate OR bill OR law OR policy OR funding OR ACIP OR lawmakers OR senator)",
+
       "(ACIP OR \"vaccine schedule\" OR \"vaccine advisory\" OR \"anti-vaccine\" OR \"vaccination rates\" OR \"vaccine hesitancy\")",
+
       "(USAID OR PEPFAR OR Gavi OR \"global health\") (funding OR cuts OR budget OR aid) (HIV OR malaria OR vaccine OR tuberculosis OR health)",
+
       "(CDC OR \"public health\") (funding OR cuts OR layoffs OR budget OR grant OR \"forecasting center\") (infectious OR flu OR outbreak OR disease)",
       "(FDA OR \"clinical trial\" OR \"phase 3\") (vaccine OR antiviral OR antibiotic OR monoclonal)",
       "(encephalitis OR \"long COVID\" OR complications) (measles OR flu OR COVID OR dengue)"
