@@ -96,8 +96,8 @@
         "RSV"
       ],
       "location": "Cass County",
-      "score": 5.75,
-      "related": 1,
+      "score": 6.0,
+      "related": 2,
       "topic": ""
     },
     {
@@ -179,7 +179,7 @@
       ],
       "location": "United Kingdom",
       "score": 9.5,
-      "related": 45,
+      "related": 48,
       "topic": ""
     },
     {
@@ -314,7 +314,7 @@
       ],
       "location": "Mozambique",
       "score": 8.5,
-      "related": 42,
+      "related": 47,
       "topic": ""
     },
     {
@@ -374,7 +374,7 @@
       "domain": "abcnews.com",
       "outlet": "ABC News - Breaking News, Latest News and Videos",
       "tier": "national",
-      "published_at": "2026-12-18T05:25:39+00:00",
+      "published_at": "2026-12-19T07:13:59+00:00",
       "pathogens": [
         "Cyclospora"
       ],
@@ -398,6 +398,23 @@
       ],
       "location": "Peru",
       "score": 7.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "83912c04de3a",
+      "title": "Ten-year-old boy dies after battling dengue and influenza",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX3J5cmFnN2k5MkJoS0lRYjM4YzUxZTE2ZUk0bHRxYmNEN0JJa21QZzhyNEFWSldfQktLQ0M3TktZbmJ6eWowdWxEUW1ySlJ3NmtTYnI4TE1XajI1bW9WbDNlQjJDMGRjRmd3NEJuVHdoNjY5NDUwZnFBS1lUM0tCX2JxcE01N3B4RENYaUZ3?oc=5",
+      "domain": "dominicantoday.com",
+      "outlet": "Dominican Today",
+      "tier": "local",
+      "published_at": "2026-12-20T13:26:22+00:00",
+      "pathogens": [
+        "Dengue",
+        "Influenza"
+      ],
+      "location": "",
+      "score": 3.5,
       "related": 0,
       "topic": ""
     },
@@ -678,8 +695,8 @@
         "Ebola"
       ],
       "location": "Africa",
-      "score": 5.0,
-      "related": 2,
+      "score": 5.25,
+      "related": 3,
       "topic": ""
     },
     {
@@ -1344,6 +1361,23 @@
   ],
   "Influenza": [
     {
+      "id": "83912c04de3a",
+      "title": "Ten-year-old boy dies after battling dengue and influenza",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX3J5cmFnN2k5MkJoS0lRYjM4YzUxZTE2ZUk0bHRxYmNEN0JJa21QZzhyNEFWSldfQktLQ0M3TktZbmJ6eWowdWxEUW1ySlJ3NmtTYnI4TE1XajI1bW9WbDNlQjJDMGRjRmd3NEJuVHdoNjY5NDUwZnFBS1lUM0tCX2JxcE01N3B4RENYaUZ3?oc=5",
+      "domain": "dominicantoday.com",
+      "outlet": "Dominican Today",
+      "tier": "local",
+      "published_at": "2026-12-20T13:26:22+00:00",
+      "pathogens": [
+        "Dengue",
+        "Influenza"
+      ],
+      "location": "",
+      "score": 3.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "f13c142142fd",
       "title": "Annual Flu Shot Cuts Children’s Risk of Hospitalization by 51%, CDC Study Finds",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVlZtMEIzQ2pvdTkzYUROTURNTlVMem5fQUlZLUhWaFU2VWh6UzRwd0ZxSUxIQ3BmUjY4eExCYkU0cFNta1MtYXBQRk0yWW8xeUZOTlNlOG1xeF9PZFlqejVqNGNpQTlac25VMTdxcktPVUhsa2pkQ1ZiNTB6RHllS2ZqRHRqX1lNemQ2dGJwcC1mYWdjSnBaZ3VIamRNTXVKYWlISldJdw?oc=5",
@@ -1358,6 +1392,22 @@
       "score": 3.0,
       "related": 0,
       "topic": "policy"
+    },
+    {
+      "id": "e00d096bce73",
+      "title": "With the cold weather bringing the number of hospitalized patients to a standstill, there's a warning of severe flu complications and the looming risk of stroke.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkYxakt3bFJQLUlwblNhMUFQaG9lYS1Va29ES2R2MGtkUlBWYzRzUWViOS0tSHF1RGxlWUNCSGFfcUZZLTMzdVVJeGl6bW4yTjAtNkdWb3QweTgtVF9KMFU2XzFiMHBhVjBta2Rnc2VuaTNobml4X2Z0MGlCcktYVEdGSi1YOVpscUFxN0JQNWltN1JoY3ljb1NtY2hiMVFZRTFUQ3NCdzg5dmZGWHc?oc=5",
+      "domain": "vietnam.vn",
+      "outlet": "Vietnam.vn",
+      "tier": "local",
+      "published_at": "2026-12-20T04:44:17+00:00",
+      "pathogens": [
+        "Influenza"
+      ],
+      "location": "Vietnam",
+      "score": 4.0,
+      "related": 0,
+      "topic": ""
     },
     {
       "id": "4f1c34aad360",
@@ -1392,6 +1442,22 @@
       "topic": "policy"
     },
     {
+      "id": "2d3c56b8c757",
+      "title": "The flu came early to Washington state, and it's putting many people in the hospital",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU1ZMTWlkQVUxdGdkazd5ZU1XUDhPWktwYTJudU9BcDB5ZGk0eDlzeGQzelBLSlVxTTFOX212bXV6U3RuRmpKQ29DUEJyMzl1dUR3NG5xNGJmemlQeUlPWDRmYWRRUUlyUWRJYld5WEQ3Mk1tVGcteExiVXppclBkQVVqTEkwcDZTUEdfZnFwc3pyN19VcHNKeXpDZFpJRmlmdVlOQllhd1phb2pwdmU4?oc=5",
+      "domain": "kuow.org",
+      "outlet": "KUOW",
+      "tier": "local",
+      "published_at": "2026-12-18T23:32:00+00:00",
+      "pathogens": [
+        "Influenza"
+      ],
+      "location": "Washington",
+      "score": 5.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "19f805df3dfd",
       "title": "Flu, COVID-19, RSV cases climb in Cass County",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTllIeG8xSk1TM2NGZFFMSm9VazlONVVVMUs4NERhcEhpTW9NV2JUSFJiXzQ1MkRxbzFiaTdMMUFxSjhzOUtSX3VzUG9SUkJxbUpuUmxmVmxwVEZ1OW53OF92d19OYTJYcDQ5Q0ZWek5JZEI2RU9wV0F3X1NxbDcwTDZhakpkcWxNel9r?oc=5",
@@ -1405,8 +1471,8 @@
         "RSV"
       ],
       "location": "Cass County",
-      "score": 5.75,
-      "related": 1,
+      "score": 6.0,
+      "related": 2,
       "topic": ""
     },
     {
@@ -1720,8 +1786,8 @@
         "Legionella"
       ],
       "location": "California",
-      "score": 7.25,
-      "related": 3,
+      "score": 7.5,
+      "related": 4,
       "topic": ""
     }
   ],
@@ -1826,8 +1892,8 @@
         "MERS"
       ],
       "location": "Taiwan",
-      "score": 8.0,
-      "related": 6,
+      "score": 8.25,
+      "related": 7,
       "topic": ""
     },
     {
@@ -1891,7 +1957,7 @@
       ],
       "location": "China",
       "score": 11.0,
-      "related": 122,
+      "related": 144,
       "topic": ""
     },
     {
@@ -2158,8 +2224,8 @@
         "Measles"
       ],
       "location": "Lucas County",
-      "score": 7.25,
-      "related": 7,
+      "score": 7.5,
+      "related": 8,
       "topic": ""
     },
     {
@@ -2175,7 +2241,7 @@
       ],
       "location": "Indiana",
       "score": 11.5,
-      "related": 118,
+      "related": 133,
       "topic": ""
     },
     {
@@ -2223,7 +2289,7 @@
       ],
       "location": "",
       "score": 11.5,
-      "related": 17,
+      "related": 21,
       "topic": ""
     },
     {
@@ -2467,7 +2533,7 @@
       ],
       "location": "Virginia",
       "score": 5.5,
-      "related": 19,
+      "related": 21,
       "topic": ""
     },
     {
@@ -2524,7 +2590,7 @@
       ],
       "location": "India",
       "score": 11.5,
-      "related": 63,
+      "related": 65,
       "topic": ""
     },
     {
@@ -2555,8 +2621,8 @@
         "Nipah"
       ],
       "location": "",
-      "score": 5.75,
-      "related": 11,
+      "score": 6.0,
+      "related": 21,
       "topic": ""
     },
     {
@@ -2701,8 +2767,8 @@
         "Norovirus"
       ],
       "location": "Washington",
-      "score": 3.0,
-      "related": 2,
+      "score": 3.25,
+      "related": 3,
       "topic": "policy"
     },
     {
@@ -2871,7 +2937,7 @@
       ],
       "location": "Afghanistan",
       "score": 7.0,
-      "related": 71,
+      "related": 77,
       "topic": "policy"
     }
   ],
@@ -2890,8 +2956,8 @@
         "RSV"
       ],
       "location": "Cass County",
-      "score": 5.75,
-      "related": 1,
+      "score": 6.0,
+      "related": 2,
       "topic": ""
     },
     {
@@ -3057,8 +3123,8 @@
         "Rift Valley fever"
       ],
       "location": "South Africa",
-      "score": 6.0,
-      "related": 8,
+      "score": 6.5,
+      "related": 10,
       "topic": ""
     },
     {
@@ -3110,7 +3176,7 @@
       ],
       "location": "",
       "score": 6.0,
-      "related": 16,
+      "related": 17,
       "topic": ""
     },
     {
@@ -3292,7 +3358,7 @@
       ],
       "location": "Japan",
       "score": 7.0,
-      "related": 22,
+      "related": 24,
       "topic": ""
     },
     {

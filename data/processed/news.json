@@ -13,7 +13,7 @@
     "location": "India",
     "score": 11.5,
     "is_novel": false,
-    "related": 63,
+    "related": 65,
     "score_reasons": [
       "mortality",
       "policy"
@@ -36,7 +36,7 @@
     "location": "Indiana",
     "score": 11.5,
     "is_novel": false,
-    "related": 118,
+    "related": 133,
     "score_reasons": [
       "mortality",
       "us",
@@ -58,9 +58,9 @@
       "MERS"
     ],
     "location": "Taiwan",
-    "score": 8.0,
+    "score": 8.25,
     "is_novel": true,
-    "related": 6,
+    "related": 7,
     "score_reasons": [
       "mortality",
       "novel"
@@ -104,7 +104,7 @@
     "location": "",
     "score": 11.5,
     "is_novel": false,
-    "related": 17,
+    "related": 21,
     "score_reasons": [
       "mortality",
       "policy",
@@ -185,6 +185,28 @@
     "base_score": 9.0
   },
   {
+    "id": "e00d096bce73",
+    "title": "With the cold weather bringing the number of hospitalized patients to a standstill, there's a warning of severe flu complications and the looming risk of stroke.",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkYxakt3bFJQLUlwblNhMUFQaG9lYS1Va29ES2R2MGtkUlBWYzRzUWViOS0tSHF1RGxlWUNCSGFfcUZZLTMzdVVJeGl6bW4yTjAtNkdWb3QweTgtVF9KMFU2XzFiMHBhVjBta2Rnc2VuaTNobml4X2Z0MGlCcktYVEdGSi1YOVpscUFxN0JQNWltN1JoY3ljb1NtY2hiMVFZRTFUQ3NCdzg5dmZGWHc?oc=5",
+    "domain": "vietnam.vn",
+    "outlet": "Vietnam.vn",
+    "tier": "local",
+    "published_at": "2026-12-20T04:44:17+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "Vietnam",
+    "score": 4.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
     "id": "e5b9ccdb1a24",
     "title": "Moderna begins Phase 1 clinical trial of Ebola vaccine against strain behind DRC outbreak",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUHZVVU52ZV9BME5XeURYMmFnb0ZvWldaTFVwMWw5STBBRmx2MVVBVnpKZHk3WndvbUR5SEEtSkNMaE5naHE0c2pFaVMtdTU4NFo3N2ItR0FHUENZWE51M0RGT1R1QjNvSXBvbWRRWjhXdlBnRzJxZERFMFAyc1FmYlQ5WWxUOHdwNzhULTh4RG42TXpSMklHand2X196QdIBowFBVV95cUxPVXgzVUE1ZndSbTNFTTdHTXJvZkM0QnVHa2xMV1FJUzRsTkwtb0gyeXlyMjM2blVSXzVSaXNNb0x4RUZZWHBmM1ZxaTlFa0JZU0JLbVpJUTVMZ0lnd2NacnpDaDVJeGptTjNJZ3lTb3pzRjdscWw3UkpobHRXLTl0T1ZWaFgxb05HZHlvUDByamxmMEJfeGIzVVMyUzJ6RDkxalpN?oc=5",
@@ -207,6 +229,28 @@
     "base_score": 3.5
   },
   {
+    "id": "629a34f85691",
+    "title": "WHO flags Telangana Nipah cluster, points to suspected toddy link",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xbGVTbGNxbG9KRnVjZmlOT2hkb3VDOUM4YVlxZ1hPSDZXQzhnLThibUZWSWcxM3R3cDVJWWhpMzBPV0xJTHo4QWwxRzBfMzdLdGNGZ0tDMGtzbnBDUVZnYm5laWg4T3owSGVzbkJXOHQ?oc=5",
+    "domain": "telanganatoday.com",
+    "outlet": "Telangana Today",
+    "tier": "local",
+    "published_at": "2026-12-19T17:22:02+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "",
+    "score": 6.0,
+    "is_novel": false,
+    "related": 21,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.0
+  },
+  {
     "id": "2bed2655bafa",
     "title": "Cholera outbreak in central Mozambique leaves 150 hospitalized",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcVAycDItTU4xdl9EOW9JaHBLYy1CS1JTemthUHlEVV9PbFNRbnhuOU9QVWUyc19WMWVkSTdsTDdvQmxTYXBhVkZ1TGpEMVlybVpSTW1fQnNyd0Y1c0FFOW5IQmtYX2VycGM1bmFkcUV2cUhSUUV2YzZMbEFRM3E1SF9ITkF0RG5Kc2xfQ0NSb0JEMnYtTUNidzZJRXNKeUk?oc=5",
@@ -220,60 +264,13 @@
     "location": "Mozambique",
     "score": 8.5,
     "is_novel": true,
-    "related": 42,
+    "related": 47,
     "score_reasons": [
       "novel"
     ],
     "ref": "",
     "topic": "",
     "base_score": 5.5
-  },
-  {
-    "id": "629a34f85691",
-    "title": "WHO flags Telangana Nipah cluster, points to suspected toddy link",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xbGVTbGNxbG9KRnVjZmlOT2hkb3VDOUM4YVlxZ1hPSDZXQzhnLThibUZWSWcxM3R3cDVJWWhpMzBPV0xJTHo4QWwxRzBfMzdLdGNGZ0tDMGtzbnBDUVZnYm5laWg4T3owSGVzbkJXOHQ?oc=5",
-    "domain": "telanganatoday.com",
-    "outlet": "Telangana Today",
-    "tier": "local",
-    "published_at": "2026-12-19T17:22:02+00:00",
-    "pathogens": [
-      "Nipah"
-    ],
-    "location": "",
-    "score": 5.75,
-    "is_novel": false,
-    "related": 11,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.0
-  },
-  {
-    "id": "a6f85c001fcf",
-    "title": "Arkansas flu deaths reach 25 as holiday travel raises concerns for older adults",
-    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPQWNGZUtDYW55dE92Tllva1dvMnBvRm9tZGQ4ZTRaR0huOHJZSkV4UjhBWGdMRWVnSWh0YzV3cmpTS2JyaTU1QncweXVRd1NzWTNwV0I5dXptX1ZHZktVRDRaOTZhRXhYakFJcDFwQ1gxX1JTRnVuMnhEbUVLNG56Z1FfVmRpMnRuSnFwTFRIOHFxVDZ0bGJxUUhCYXoyWFNmSURjay04ZDdSX1ZkeE5ud2RWdW51aTFjQWR4Z254enF1NmJFX0JKTDFtMjRtdENjV3hTcXhvR1hIaThtUW14OFE3QlE4a0tzYkpfNUpFQ01rSVlhWG5JVTd1bFVPSzZ0NjJxdDRVbUVlSWc0Zjd1ZzJycE5MOGZQRHYzeQ?oc=5",
-    "domain": "katv.com",
-    "outlet": "KATV",
-    "tier": "local",
-    "published_at": "2026-12-18T00:34:52+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "Arkansas",
-    "score": 10.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us",
-      "novel",
-      "death_update"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 10.0
   },
   {
     "id": "5af830f32c7c",
@@ -387,6 +384,29 @@
     "base_score": 5.5
   },
   {
+    "id": "83912c04de3a",
+    "title": "Ten-year-old boy dies after battling dengue and influenza",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX3J5cmFnN2k5MkJoS0lRYjM4YzUxZTE2ZUk0bHRxYmNEN0JJa21QZzhyNEFWSldfQktLQ0M3TktZbmJ6eWowdWxEUW1ySlJ3NmtTYnI4TE1XajI1bW9WbDNlQjJDMGRjRmd3NEJuVHdoNjY5NDUwZnFBS1lUM0tCX2JxcE01N3B4RENYaUZ3?oc=5",
+    "domain": "dominicantoday.com",
+    "outlet": "Dominican Today",
+    "tier": "local",
+    "published_at": "2026-12-20T13:26:22+00:00",
+    "pathogens": [
+      "Dengue",
+      "Influenza"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
+  },
+  {
     "id": "a5dc7b9907db",
     "title": "Wells County Health Department confirms 1 measles case at elementary school",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaHVJcWE0dHRGdW5KYXdfVFVvYUhVU1F1X3ZSeS04TlVEb1BkLUNnVTFMRlQwTW5lYm8xUnh1SVZ5NVY3bmJBWDB4cDZNUTVERHNOM2ZQOWd0VmJDNXdpQjlobjczOGt2QnI0ZDFxb2J0MEdtRlFFNnJnS1d5bGk1Z085cndpUmJ2WDhtRDZ6cmNCSXA4aUZYTXlOMV9UQUZ3WDJSS2RJWWdSZFdLWkHSAbMBQVVfeXFMUEJabVJiSzlTNndIUXlOVUJSN3BwM1JMc2FkS3VZQ3M4TW5OajR2a0NOR0I5dmVTc25FQ1ZIZW5YU0U5OWpEMS1ydmF4N3UybWNuQU83ZnVPRGNWdWx6TS1FMXo4VG0wMmd3WmhiSHE5RTRHZXMwaEZSaXZlY3ZGQTc4VHo3eGZhOXNoSm5QU1FQc0p2a3F5d0dDR2NudEx3U0U0MzNXZERBc2hTSGsxZXVSQWc?oc=5",
@@ -423,7 +443,7 @@
     "location": "China",
     "score": 11.0,
     "is_novel": true,
-    "related": 122,
+    "related": 144,
     "score_reasons": [
       "mortality",
       "novel"
@@ -474,6 +494,28 @@
     "base_score": 5.5
   },
   {
+    "id": "20ce0588ef0f",
+    "title": "Rift Valley Fever outbreak raises human health concerns",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONFp3RkZ2UnBkakJ3R3hBRXFyOXNsWk1FTjEtdEc0T1U5WE1HRDhQbmRrME9fYktXTU4ydjNPVHdkU0ZGTnFzZ3d2NWI2amZNV2M1Z0h5Sy1JdU15NGhpNERzTEZTam9OZHZzU3ZDVzJBVFhZaTJsVUdsRVZHRUQyX2h6dnZJZUd2QzhCLVAzTXoyRHFJYXRJanh4TEs2X0x2TzY1ZTJDZFNGbmY2SmtVcA?oc=5",
+    "domain": "farmersweekly.co.za",
+    "outlet": "Farmer's Weekly SA",
+    "tier": "local",
+    "published_at": "2026-12-18T10:25:19+00:00",
+    "pathogens": [
+      "Rift Valley fever"
+    ],
+    "location": "South Africa",
+    "score": 6.5,
+    "is_novel": true,
+    "related": 10,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
     "id": "5c9c12da4b47",
     "title": "Jail and health board fined £460,000 over Covid death prisoner",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GWWVHOUNab2prVVRFeGk5WXdocXhKelhGc1F3YldvYTk3NW9LOVVkcDd5b3hBcXZXQVcyUWh3VVVNMHVUSWZCVXZaaHJycVEwZFFNb0VPaFJFUjg?oc=5",
@@ -487,7 +529,7 @@
     "location": "United Kingdom",
     "score": 9.5,
     "is_novel": false,
-    "related": 45,
+    "related": 48,
     "score_reasons": [
       "mortality",
       "death_update"
@@ -497,48 +539,29 @@
     "base_score": 6.5
   },
   {
-    "id": "20ce0588ef0f",
-    "title": "Rift Valley Fever outbreak raises human health concerns",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONFp3RkZ2UnBkakJ3R3hBRXFyOXNsWk1FTjEtdEc0T1U5WE1HRDhQbmRrME9fYktXTU4ydjNPVHdkU0ZGTnFzZ3d2NWI2amZNV2M1Z0h5Sy1JdU15NGhpNERzTEZTam9OZHZzU3ZDVzJBVFhZaTJsVUdsRVZHRUQyX2h6dnZJZUd2QzhCLVAzTXoyRHFJYXRJanh4TEs2X0x2TzY1ZTJDZFNGbmY2SmtVcA?oc=5",
-    "domain": "farmersweekly.co.za",
-    "outlet": "Farmer's Weekly SA",
+    "id": "a6f85c001fcf",
+    "title": "Arkansas flu deaths reach 25 as holiday travel raises concerns for older adults",
+    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPQWNGZUtDYW55dE92Tllva1dvMnBvRm9tZGQ4ZTRaR0huOHJZSkV4UjhBWGdMRWVnSWh0YzV3cmpTS2JyaTU1QncweXVRd1NzWTNwV0I5dXptX1ZHZktVRDRaOTZhRXhYakFJcDFwQ1gxX1JTRnVuMnhEbUVLNG56Z1FfVmRpMnRuSnFwTFRIOHFxVDZ0bGJxUUhCYXoyWFNmSURjay04ZDdSX1ZkeE5ud2RWdW51aTFjQWR4Z254enF1NmJFX0JKTDFtMjRtdENjV3hTcXhvR1hIaThtUW14OFE3QlE4a0tzYkpfNUpFQ01rSVlhWG5JVTd1bFVPSzZ0NjJxdDRVbUVlSWc0Zjd1ZzJycE5MOGZQRHYzeQ?oc=5",
+    "domain": "katv.com",
+    "outlet": "KATV",
     "tier": "local",
-    "published_at": "2026-12-18T10:25:19+00:00",
-    "pathogens": [
-      "Rift Valley fever"
-    ],
-    "location": "South Africa",
-    "score": 6.0,
-    "is_novel": true,
-    "related": 8,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
-    "id": "f13c142142fd",
-    "title": "Annual Flu Shot Cuts Children’s Risk of Hospitalization by 51%, CDC Study Finds",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVlZtMEIzQ2pvdTkzYUROTURNTlVMem5fQUlZLUhWaFU2VWh6UzRwd0ZxSUxIQ3BmUjY4eExCYkU0cFNta1MtYXBQRk0yWW8xeUZOTlNlOG1xeF9PZFlqejVqNGNpQTlac25VMTdxcktPVUhsa2pkQ1ZiNTB6RHllS2ZqRHRqX1lNemQ2dGJwcC1mYWdjSnBaZ3VIamRNTXVKYWlISldJdw?oc=5",
-    "domain": "yahoo.com",
-    "outlet": "Yahoo Health",
-    "tier": "local",
-    "published_at": "2026-12-20T13:00:00+00:00",
+    "published_at": "2026-12-18T00:34:52+00:00",
     "pathogens": [
       "Influenza"
     ],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
+    "location": "Arkansas",
+    "score": 10.0,
+    "is_novel": true,
     "related": 0,
     "score_reasons": [
-      "policy"
+      "mortality",
+      "us",
+      "novel",
+      "death_update"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
+    "topic": "",
+    "base_score": 10.0
   },
   {
     "id": "baa3e1b7076c",
@@ -562,6 +585,29 @@
     "ref": "",
     "topic": "",
     "base_score": 8.5
+  },
+  {
+    "id": "00eaf993a921",
+    "title": "Africa CDC: Ebola cases top 13,400 at 7-month mark",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PTnVnQ3ozZGxpRXRDQ3ZnX0JCNU9TQTQ0NjBOX0pXV1ZhNWZ2NXpmRFo5UGpqNHNhaXRNNG1qUEtQT1V3Qjk3a0dIaHlaam8yTk5rdkU3NG0?oc=5",
+    "domain": "chinadailyasia.com",
+    "outlet": "chinadailyhk",
+    "tier": "local",
+    "published_at": "2026-12-19T07:25:56+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Africa",
+    "score": 5.25,
+    "is_novel": false,
+    "related": 3,
+    "score_reasons": [
+      "policy",
+      "milestone"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
   },
   {
     "id": "30d035397d7e",
@@ -605,30 +651,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 5.0
-  },
-  {
-    "id": "084d29cd27f8",
-    "title": "Kenya races to trace all contacts after first Ebola death, WHO official says",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanNzMHZsTVRYWVU1eThucDZUcWJhaFE3cG56S0pPaFhBSlRBZnNtalIzdTN2clBfWFhfVDF1WklodXpDU2FJdGdjcDRvejdyZlZpUDY1dVFma0NlTUJpN2ItSWhPNTBPQmRja0ltM3ZaM0dnYUUxMk9fcGxwYWVJRXF2amxxbFNySHVvX0lNZjkyZ1lKS19aOXdneFZxUl9iaU5JNFU3SVR2ZXM?oc=5",
-    "domain": "un.org",
-    "outlet": "Welcome to the United Nations",
-    "tier": "local",
-    "published_at": "2026-12-18T05:52:44+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Kenya",
-    "score": 8.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 8.5
   },
   {
     "id": "868467bc1fb5",
@@ -775,12 +797,32 @@
     "location": "",
     "score": 6.0,
     "is_novel": false,
-    "related": 16,
+    "related": 17,
     "score_reasons": [
       "policy"
     ],
     "ref": "",
     "topic": "",
+    "base_score": 3.0
+  },
+  {
+    "id": "7e0e87dc3147",
+    "title": "Gov. Kathy Hochul signs New York law protecting health care providers who administer vaccines",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMzBUU252Y0tBT1ZIVGJYRUxucDg3TlhhdHdpMkx5Y1hnUFNfbGpBcDUtMVBFZmplSFFBb3l1TF9JejNVdXprdWNLbWFUZXktNzJBNWlZMk55cDFIQW9Db3ZUdm4xNjhNTjBzVmcxdjlyUlByZF9fV3N1d3RuUXdjZUc1a2hLLUNiWHEtSG5kZ09mSTIzeTJOd1pzTkRHTk5EY0hCdnBlMXVWQlh3bHE5N0RFTF9TLUg1U0tEcnNqLTc4V1ZrSVI4TFZRWlUxNW1JWlkyZ25ZQ0x4MW16cVJiNTdic2JGV1M3eEhOcw?oc=5",
+    "domain": "news12.com",
+    "outlet": "News12 | Long Island",
+    "tier": "local",
+    "published_at": "2026-12-18T18:56:15+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.0,
+    "is_novel": false,
+    "related": 4,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
     "base_score": 3.0
   },
   {
@@ -830,24 +872,25 @@
     "base_score": 5.5
   },
   {
-    "id": "7e0e87dc3147",
-    "title": "Gov. Kathy Hochul signs New York law protecting health care providers who administer vaccines",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMzBUU252Y0tBT1ZIVGJYRUxucDg3TlhhdHdpMkx5Y1hnUFNfbGpBcDUtMVBFZmplSFFBb3l1TF9JejNVdXprdWNLbWFUZXktNzJBNWlZMk55cDFIQW9Db3ZUdm4xNjhNTjBzVmcxdjlyUlByZF9fV3N1d3RuUXdjZUc1a2hLLUNiWHEtSG5kZ09mSTIzeTJOd1pzTkRHTk5EY0hCdnBlMXVWQlh3bHE5N0RFTF9TLUg1U0tEcnNqLTc4V1ZrSVI4TFZRWlUxNW1JWlkyZ25ZQ0x4MW16cVJiNTdic2JGV1M3eEhOcw?oc=5",
-    "domain": "news12.com",
-    "outlet": "News12 | Long Island",
-    "tier": "local",
-    "published_at": "2026-12-18T18:56:15+00:00",
+    "id": "70e0d791a2fc",
+    "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVRkR2FUVEg5WGJWYzkwbEZjT0hPUTRsSG42eUg5QkFuYmxfQ3pERXVLb0NWUk1kdmZoSlJWV3N4RTNBenkyVV96M2luVy1qd25uWTlmVjZodmQwVkN0aWdFZEJMTk5ZX2VqV1BydEdsVkVibDVwSnZ3aUVOM2laUFQtQUJvSUFnQm1KUDhYSl9xaXVYZW1PWEZMdXRkZUVzWW1HbG9sOGhJUkJrN2tOelhDQWJYampWODZxTA?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "published_at": "2026-12-17T21:46:00+00:00",
     "pathogens": [],
     "location": "",
-    "score": 3.75,
+    "score": 8.25,
     "is_novel": false,
-    "related": 3,
+    "related": 7,
     "score_reasons": [
-      "policy"
+      "policy",
+      "policy_topic"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 3.0
+    "base_score": 6.5
   },
   {
     "id": "dc91b9f45e1e",
@@ -870,27 +913,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.0
-  },
-  {
-    "id": "70e0d791a2fc",
-    "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVRkR2FUVEg5WGJWYzkwbEZjT0hPUTRsSG42eUg5QkFuYmxfQ3pERXVLb0NWUk1kdmZoSlJWV3N4RTNBenkyVV96M2luVy1qd25uWTlmVjZodmQwVkN0aWdFZEJMTk5ZX2VqV1BydEdsVkVibDVwSnZ3aUVOM2laUFQtQUJvSUFnQm1KUDhYSl9xaXVYZW1PWEZMdXRkZUVzWW1HbG9sOGhJUkJrN2tOelhDQWJYampWODZxTA?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "published_at": "2026-12-17T21:46:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 8.0,
-    "is_novel": false,
-    "related": 6,
-    "score_reasons": [
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.5
   },
   {
     "id": "ec8d13820cd0",
@@ -955,6 +977,52 @@
     "base_score": 3.5
   },
   {
+    "id": "f13c142142fd",
+    "title": "Annual Flu Shot Cuts Children’s Risk of Hospitalization by 51%, CDC Study Finds",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVlZtMEIzQ2pvdTkzYUROTURNTlVMem5fQUlZLUhWaFU2VWh6UzRwd0ZxSUxIQ3BmUjY4eExCYkU0cFNta1MtYXBQRk0yWW8xeUZOTlNlOG1xeF9PZFlqejVqNGNpQTlac25VMTdxcktPVUhsa2pkQ1ZiNTB6RHllS2ZqRHRqX1lNemQ2dGJwcC1mYWdjSnBaZ3VIamRNTXVKYWlISldJdw?oc=5",
+    "domain": "yahoo.com",
+    "outlet": "Yahoo Health",
+    "tier": "local",
+    "published_at": "2026-12-20T13:00:00+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
+  },
+  {
+    "id": "084d29cd27f8",
+    "title": "Kenya races to trace all contacts after first Ebola death, WHO official says",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanNzMHZsTVRYWVU1eThucDZUcWJhaFE3cG56S0pPaFhBSlRBZnNtalIzdTN2clBfWFhfVDF1WklodXpDU2FJdGdjcDRvejdyZlZpUDY1dVFma0NlTUJpN2ItSWhPNTBPQmRja0ltM3ZaM0dnYUUxMk9fcGxwYWVJRXF2amxxbFNySHVvX0lNZjkyZ1lKS19aOXdneFZxUl9iaU5JNFU3SVR2ZXM?oc=5",
+    "domain": "un.org",
+    "outlet": "Welcome to the United Nations",
+    "tier": "local",
+    "published_at": "2026-12-18T05:52:44+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Kenya",
+    "score": 8.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.5
+  },
+  {
     "id": "4e236cbf1f48",
     "title": "What the vaccine system lost when ACIP stopped meeting",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnNTVU93dTNONjBaRUVvNjUzaUc0UUxUV3dsYVI4MGpaVGRWTFl3a1RUbzBoRmlWdFBVQkdjeW92djZjdWlRWV93WGdsWThkUWNFeVdrY01xRlRKcFVyS2JuWThleE45ZEZnQlFQbnczT2V1N0hOc3FkQU1MNDMtT3U4dzJ5X0JkdDdrX2U2SDdrcWw3SWp3SDM2TUZJUVVURkR0SmJLMA?oc=5",
@@ -993,6 +1061,29 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
+  },
+  {
+    "id": "e2c28d27212c",
+    "title": "Legionella bacteria found in Children's Village in Oakland County",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUF5SjdyNDhsZW5VX3JjRzVJWkJvVWlmNER1bHp3VmhzZVl6ODhKS2tHWDE3MXBLWndRM2MwUV9oS0tyZFMyVXVjcS1iZGs2TUl0LTVfR2p4bzhSRjZDSmhIbFBtX3RoN21pTHVEb3B3WEJNN1FtM2RLYmE0MFN0YzE1UnA0dENmeXFJWmUxc0NhV3BqZm5QeWV3TWZqcFMzczlhVDhuV1g1akZjb0Q3eGFRSWJtc0hlS3NZbkpKaFNjdkZSZHd4X1dPbjl2dw?oc=5",
+    "domain": "usatoday.com",
+    "outlet": "Detroit Free Press",
+    "tier": "national",
+    "published_at": "2026-12-16T17:25:00+00:00",
+    "pathogens": [
+      "Legionella"
+    ],
+    "location": "California",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 4,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
   },
   {
     "id": "0a834175d582",
@@ -1085,72 +1176,27 @@
     "base_score": 8.0
   },
   {
-    "id": "e2c28d27212c",
-    "title": "Legionella bacteria found in Children's Village in Oakland County",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUF5SjdyNDhsZW5VX3JjRzVJWkJvVWlmNER1bHp3VmhzZVl6ODhKS2tHWDE3MXBLWndRM2MwUV9oS0tyZFMyVXVjcS1iZGs2TUl0LTVfR2p4bzhSRjZDSmhIbFBtX3RoN21pTHVEb3B3WEJNN1FtM2RLYmE0MFN0YzE1UnA0dENmeXFJWmUxc0NhV3BqZm5QeWV3TWZqcFMzczlhVDhuV1g1akZjb0Q3eGFRSWJtc0hlS3NZbkpKaFNjdkZSZHd4X1dPbjl2dw?oc=5",
-    "domain": "usatoday.com",
-    "outlet": "Detroit Free Press",
-    "tier": "national",
-    "published_at": "2026-12-16T17:25:00+00:00",
+    "id": "443aa6393199",
+    "title": "Confirmed measles case identified in Lucas County",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbzAySVlrX0x6d2M4T3IycU16RElLZ05pM3ZqZkVzTTBTUXpfaEljdE5ibWV0eTQ0Q1Z0RGZKUFdtclI4clRfTEluaEVnTkVDS0pERHNwalRiOTUybXpURVYtVnpZeElLWkNYTk5DTnkxOURRcWliZlRkb2pYZjktSWo2Y0lpZFljcWNDNXRmTkl1Xy1vQlktQVJhdkpsR3dOQ002VjJUbXdkUkwwVENOLURNc2NscFd3clo4TVdGdVE1enR5cXc?oc=5",
+    "domain": "wtol.com",
+    "outlet": "WTOL",
+    "tier": "local",
+    "published_at": "2026-12-18T22:53:00+00:00",
     "pathogens": [
-      "Legionella"
+      "Measles"
     ],
-    "location": "California",
-    "score": 7.25,
+    "location": "Lucas County",
+    "score": 7.5,
     "is_novel": true,
-    "related": 3,
+    "related": 8,
     "score_reasons": [
       "us",
       "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 6.5
-  },
-  {
-    "id": "00eaf993a921",
-    "title": "Africa CDC: Ebola cases top 13,400 at 7-month mark",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PTnVnQ3ozZGxpRXRDQ3ZnX0JCNU9TQTQ0NjBOX0pXV1ZhNWZ2NXpmRFo5UGpqNHNhaXRNNG1qUEtQT1V3Qjk3a0dIaHlaam8yTk5rdkU3NG0?oc=5",
-    "domain": "chinadailyasia.com",
-    "outlet": "chinadailyhk",
-    "tier": "local",
-    "published_at": "2026-12-19T07:25:56+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Africa",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 2,
-    "score_reasons": [
-      "policy",
-      "milestone"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
-    "id": "4754d19082be",
-    "title": "Thai dengue deaths rise but total cases down 28%",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcmd5M0RfcktDclV5V003YmxaTFVPamhyYUR6ZUllbDRHWElYQm15cDkyUUw3QkIwaUpURnhCV0JkQjdrb3U0NXVFTGpkd1VBdmZBZWRMMkZ4blloQk1ucXlpVjQ3aWxkWWVwQmlQcHpHd20yTkdjSE1aTncycnFpQTBadzNWMFg5V3NaQ1dfRVI3SGwwd2N0Y19BeWxGMjFxR2c?oc=5",
-    "domain": "bangkokpost.com",
-    "outlet": "Bangkok Post",
-    "tier": "local",
-    "published_at": "2026-12-19T07:59:00+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.5
+    "base_score": 5.5
   },
   {
     "id": "808ab973ef69",
@@ -1195,29 +1241,6 @@
     "base_score": 5.5
   },
   {
-    "id": "443aa6393199",
-    "title": "Confirmed measles case identified in Lucas County",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbzAySVlrX0x6d2M4T3IycU16RElLZ05pM3ZqZkVzTTBTUXpfaEljdE5ibWV0eTQ0Q1Z0RGZKUFdtclI4clRfTEluaEVnTkVDS0pERHNwalRiOTUybXpURVYtVnpZeElLWkNYTk5DTnkxOURRcWliZlRkb2pYZjktSWo2Y0lpZFljcWNDNXRmTkl1Xy1vQlktQVJhdkpsR3dOQ002VjJUbXdkUkwwVENOLURNc2NscFd3clo4TVdGdVE1enR5cXc?oc=5",
-    "domain": "wtol.com",
-    "outlet": "WTOL",
-    "tier": "local",
-    "published_at": "2026-12-18T22:53:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Lucas County",
-    "score": 7.25,
-    "is_novel": true,
-    "related": 7,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "dfb9e5b97df1",
     "title": "New Lyme Disease Vaccine Could Be Approved in Some Markets in 2027, Drug Companies Say",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZS12WkprTVBaTnZmd1Q1ZFBDU2p5WGRwRkFiekMyZnRBWkY0QW02VU05RU1zSHF5SjI2dDcwQU92TXE4eG5KRm9naHlReGdLVS02YmFZc2U3N0FFTkFNN1lDLWxvNm1BSzZUaFY3S01HMWJKV2lxem5GODZkTU1xbmR5NHlJR1BybmlPUklfU3lBWEVZcmNaR0lMWGFyOXRNYjFMZkRwTkUtX29Qcm1tRkVkZlNaRDZtZndUVzdYYzE?oc=5",
@@ -1238,31 +1261,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.0
-  },
-  {
-    "id": "19f805df3dfd",
-    "title": "Flu, COVID-19, RSV cases climb in Cass County",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTllIeG8xSk1TM2NGZFFMSm9VazlONVVVMUs4NERhcEhpTW9NV2JUSFJiXzQ1MkRxbzFiaTdMMUFxSjhzOUtSX3VzUG9SUkJxbUpuUmxmVmxwVEZ1OW53OF92d19OYTJYcDQ5Q0ZWek5JZEI2RU9wV0F3X1NxbDcwTDZhakpkcWxNel9r?oc=5",
-    "domain": "valleynewslive.com",
-    "outlet": "Valley News Live",
-    "tier": "local",
-    "published_at": "2026-12-18T21:00:00+00:00",
-    "pathogens": [
-      "Influenza",
-      "COVID-19",
-      "RSV"
-    ],
-    "location": "Cass County",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
   },
   {
     "id": "a476cb73f4c3",
@@ -1298,7 +1296,7 @@
     "location": "Japan",
     "score": 7.0,
     "is_novel": true,
-    "related": 22,
+    "related": 24,
     "score_reasons": [
       "novel"
     ],
