@@ -44,7 +44,23 @@
     ],
     "location": "Indiana",
     "score": 11.5,
-    "related": 102,
+    "related": 118,
+    "topic": ""
+  },
+  {
+    "id": "496df189beed",
+    "title": "Nipah virus infection-India",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+    "domain": "who.int",
+    "outlet": "WHO",
+    "tier": "agency",
+    "published_at": "2026-12-19T19:00:00+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "India",
+    "score": 11.5,
+    "related": 63,
     "topic": ""
   },
   {
@@ -76,7 +92,7 @@
     ],
     "location": "China",
     "score": 11.0,
-    "related": 100,
+    "related": 122,
     "topic": ""
   },
   {
@@ -314,7 +330,7 @@
     ],
     "location": "United Kingdom",
     "score": 9.5,
-    "related": 42,
+    "related": 45,
     "topic": ""
   },
   {
@@ -379,22 +395,6 @@
     "location": "Germany",
     "score": 9.5,
     "related": 2,
-    "topic": ""
-  },
-  {
-    "id": "496df189beed",
-    "title": "Nipah virus infection-India",
-    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
-    "domain": "who.int",
-    "outlet": "WHO",
-    "tier": "agency",
-    "published_at": "2026-12-19T19:00:00+00:00",
-    "pathogens": [
-      "Nipah"
-    ],
-    "location": "India",
-    "score": 9.5,
-    "related": 4,
     "topic": ""
   }
 ]
