@@ -1253,3 +1253,16 @@ def test_bluesky_skips_agency_notices():
              {"id": "2", "title": "Measles cases climb in Ohio", "tier": "local", "domain": "wkyc.com"},
              {"id": "3", "title": "Mpox clade I case in Germany", "tier": "national", "domain": "dw.de"}]
     assert [i["id"] for i in bluesky.new_top(items, {})] == ["2", "3"]
+
+def test_local_outbreak_words_and_saint_counties(tmp_path):
+    """Real stories the dropped log showed turned away: deaths as "die", spread, "very high" rates, St. counties."""
+    U = dt.timezone.utc
+    cfg = load_json(CONFIG / "news.json")
+    kept = lambda t, d: bool(news.process(
+        [{"title": t, "link": f"https://www.{d}/x", "domain": d, "outlet": d, "published": NOW - dt.timedelta(hours=3),
+          "text": "", "feed": "t3_gnews_0", "tier_hint": 3}], cfg, news.load_state(tmp_path / f"{d}.json"), NOW))
+    assert kept("2 more people die from measles in Indiana, including infant", "wlky.com")
+    assert kept("Tennessee among few states with 'very high' flu rates: CDC", "wkrn.com")
+    assert kept("St. Joseph County reports highest number of measles cases in the state", "sturgisjournal.com")
+    assert not kept("Is it the flu? Should I go to the ER, urgent care or try to see my doctor?", "statesman.com")
+    assert news.COUNTY.search("St. Louis County health leaders urge vaccination").group(0) == "St. Louis County"
