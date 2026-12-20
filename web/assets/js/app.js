@@ -369,8 +369,8 @@
   function respDeaths(hub) {
     const r = deaths.resp;
     if (!r || !(hub in r) || (hub !== "covid" && hub !== "flu")) return null;
-    const kids = hub === "flu" && deaths.flu_peds ? " · " + fmtNum(deaths.flu_peds.deaths) + " in children" : "";
-    return deathLine(fmtNum(r[hub]) + " deaths since " + shortDate(r.since) + " (provisional)" + kids);
+    const kids = hub === "flu" && deaths.flu_peds ? " · " + fmtNum(deaths.flu_peds.deaths) + " in children (FluView)" : "";
+    return deathLine(fmtNum(r[hub]) + " deaths since " + shortDate(r.since) + " · NCHS provisional" + kids);
   }
   const shortDate = (iso) => fmtDate(iso).replace(/, \d{4}$/, "");
   const RESP = [
@@ -440,7 +440,7 @@
         big && w.ratio ? el("span", { class: "tile-ratio", text: w.ratio + "× last year" }) : null,
         el("span", { class: "tile-vs", text: since(w.prev_ytd) }),
         deaths[w.id] && deaths[w.id].year === summary.current.year
-          ? deathLine(fmtNum(deaths[w.id].deaths) + (deaths[w.id].deaths === 1 ? " death" : " deaths") + " this year") : null,
+          ? deathLine(fmtNum(deaths[w.id].deaths) + (deaths[w.id].deaths === 1 ? " death" : " deaths") + " this year · " + (deaths[w.id].source || "CDC")) : null,
         weekly ? el("span", { class: "tile-vs", text: fmtNum(w.last4) + " in the last 4 weeks" }) : null,
         weekly ? weeklyBars(w.weekly, big ? COUNT_DK : cssVar("--on-dark-2", "#c3d2cd"), big ? 64 : 36) : null,
         weekly && big ? weekAxis(w.weekly.length) : null,
