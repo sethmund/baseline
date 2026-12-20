@@ -44,7 +44,7 @@
     ],
     "location": "Indiana",
     "score": 11.5,
-    "related": 147,
+    "related": 157,
     "topic": ""
   },
   {
@@ -60,7 +60,23 @@
     ],
     "location": "India",
     "score": 11.5,
-    "related": 82,
+    "related": 96,
+    "topic": ""
+  },
+  {
+    "id": "084d29cd27f8",
+    "title": "Kenya races to trace all contacts after first Ebola death, WHO official says",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanNzMHZsTVRYWVU1eThucDZUcWJhaFE3cG56S0pPaFhBSlRBZnNtalIzdTN2clBfWFhfVDF1WklodXpDU2FJdGdjcDRvejdyZlZpUDY1dVFma0NlTUJpN2ItSWhPNTBPQmRja0ltM3ZaM0dnYUUxMk9fcGxwYWVJRXF2amxxbFNySHVvX0lNZjkyZ1lKS19aOXdneFZxUl9iaU5JNFU3SVR2ZXM?oc=5",
+    "domain": "un.org",
+    "outlet": "Welcome to the United Nations",
+    "tier": "agency",
+    "published_at": "2026-12-18T05:52:44+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Kenya",
+    "score": 11.5,
+    "related": 0,
     "topic": ""
   },
   {
@@ -256,6 +272,54 @@
     "topic": ""
   },
   {
+    "id": "91e380a03fc2",
+    "title": "Friends School sophomore Charlotte Salvador died of E. coli infection",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUWFsSlctb2lYQjAxa08yd0hfbkt2VWxzb0Eyb20xOTFEOWJrSzhCMWUtU3czaHhLNGpzSXNvSUJabGdvVDRKTXhkNlFySmMzRG82ajBJX0xpY2tOYVVubVd6dkJYTnlwUXFrYnNhUHEwUkZGMF85a0JJRVZCd24tUmtacFhYandhZC02Ymx2QXR1Q1FtVUZtSTdrVVdaOW02Sm9VcTZXR3F0eWxCWUhCU2N5cXJFa0Q5T2FZemlB?oc=5",
+    "domain": "thebanner.com",
+    "outlet": "The Baltimore Banner",
+    "tier": "local",
+    "published_at": "2026-12-18T17:50:00+00:00",
+    "pathogens": [
+      "E. coli"
+    ],
+    "location": "North Carolina",
+    "score": 10.0,
+    "related": 0,
+    "topic": ""
+  },
+  {
+    "id": "74db0a2802fa",
+    "title": "Three Louisiana children and 38 adults have died from the flu, as surge continues",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRHRaZmhEVjVPQ3RuaDdWaFdicFB5Ml9JUVIxZ3pvTk9HbzlUdGktT3h0VUtXUHNkRHBsTnZFOFNFdWhUREd0NGwzbEhrQjB0RUZMQ2k5TmYwOTlWZ2tlYUJYamZzN05ZdWZVU21ERzlhT0RGVHRXTlRRVFdNdUF2UE1QeXhfaDE4Q2JSY2ZhQ2VJOEkzcHRTa3VnYzhmTlV6RjNQS3haTmRMTEVobmdpX2xuMWNBaFFnNGFCTE5aZlVMSjc50gHKAUFVX3lxTE41SG1rQ19CMmF1UEY3S2FSUVpFZ2JyU21kN1FHdklIdGdUaFNTMUZuYTRQUXlwTzVLR1lSX0VqVXI1RXRGSDM2OTd6bWRzekxTTVhOeVZfRUNlX3VpeEZWWFBXOGIyb3hnS2pFY1M3NWlTS0lUNlFyV0xjTE9VRWlBUzhyZVAzWDhKRVptQm5Ic1dqa3NYd2wxTm9iVW9BdWNIOUV1eVd2S1JlSVlGYmV1LVMxcGJHY1E5RTB0WGtwWmxvT2Y2RFQ3Qmc?oc=5",
+    "domain": "nola.com",
+    "outlet": "NOLA.com",
+    "tier": "local",
+    "published_at": "2026-12-18T20:43:00+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "Louisiana",
+    "score": 10.0,
+    "related": 0,
+    "topic": ""
+  },
+  {
+    "id": "443aa6393199",
+    "title": "Confirmed measles case identified in Lucas County",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbzAySVlrX0x6d2M4T3IycU16RElLZ05pM3ZqZkVzTTBTUXpfaEljdE5ibWV0eTQ0Q1Z0RGZKUFdtclI4clRfTEluaEVnTkVDS0pERHNwalRiOTUybXpURVYtVnpZeElLWkNYTk5DTnkxOURRcWliZlRkb2pYZjktSWo2Y0lpZFljcWNDNXRmTkl1Xy1vQlktQVJhdkpsR3dOQ002VjJUbXdkUkwwVENOLURNc2NscFd3clo4TVdGdVE1enR5cXc?oc=5",
+    "domain": "wtol.com",
+    "outlet": "WTOL",
+    "tier": "local",
+    "published_at": "2026-12-18T22:53:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Lucas County",
+    "score": 10.0,
+    "related": 10,
+    "topic": ""
+  },
+  {
     "id": "94802f47bbf8",
     "title": "Scancell Announces First Patient Dosed for Global Phase 3 Trial of Lead Cancer Vaccine Inzitagene Plasmivec in Advanced Melanoma",
     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPOXBUUnNuRnZQRnRENmxkQlRka0Mtc2ZuM2hLblJiTllmSFhKbjVLYnVKdDZWM01PcDQxaExPRXM4cENhajhBMng1a2FaLW5hNjVYT0ZtblVOeWpOcDcxTWFzQlNtWlQxbW1DalVTREtxczRFWXpKdkt5YUhRcTg3WmFIZXFra2ZxclpnWTRCTDdrUF8tVTNGSm9RZUhGMGJNX0lDWVYyODd5cXNqaG9ZQ3VCRkplTlhKRFlGXzJxMFpJNWE0a2QxQTRjcUk2aERaUUgwV1h2aUczcml5NHVvak10SWdxejFjSGRZdzQ1dW11Q1AwNVpjeDBJWTI?oc=5",
@@ -331,70 +395,6 @@
     "location": "United Kingdom",
     "score": 9.5,
     "related": 51,
-    "topic": ""
-  },
-  {
-    "id": "926b76972f97",
-    "title": "North Carolina Child Dies of Flu in State's First Pediatric Death of Season as 71 Adults Lost and Cases Surge",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVdsX1lnbFFnYk81eFlPcFltejNxWUhlX3pmOV9LUDMyS0xxNm54QlR3RnVxMlphSGtOTnlhVlY4cUJYUHV5YzFNak92Rm5FczFpYWpXdV9Hd0p5WFJRSWN0RVRiVHJIRVF3eHpOVmRvaVhsQWNTSTBsQW9qNzQ0Ukx2RkZoT2RrLVFz?oc=5",
-    "domain": "ibtimes.com.au",
-    "outlet": "International Business Times Australia",
-    "tier": "local",
-    "published_at": "2026-12-17T17:31:13+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "North Carolina",
-    "score": 9.5,
-    "related": 69,
-    "topic": ""
-  },
-  {
-    "id": "d9bd716308af",
-    "title": "Gaining access to the heart of Wisconsin’s measles outbreak",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN3Z1eUZSM0EwUHpFR2NhaVJXTzhldGdsQjVVQ0lCVTBIZjJHcl9oOWxTcFNfTGhXQXFIVGNPdHBfcTNfVVVrbHB3azB6cl9oRzhJWVlQTjQtRTloWFhuRk5XRFFBSzl0LWNEcTdHcFdrX3NoY1MwM20yQW5YQkN5M3E1eFRDNnk2NFMweHdyMV83UFhjdW1kdUNwdGg?oc=5",
-    "domain": "nbcnews.com",
-    "outlet": "NBC News",
-    "tier": "national",
-    "published_at": "2026-12-17T23:00:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Wisconsin",
-    "score": 9.5,
-    "related": 79,
-    "topic": ""
-  },
-  {
-    "id": "c04976bf6a6a",
-    "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
-    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
-    "domain": "who.int",
-    "outlet": "WHO",
-    "tier": "agency",
-    "published_at": "2026-12-18T18:10:06+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 9.5,
-    "related": 40,
-    "topic": ""
-  },
-  {
-    "id": "f0c9e4f700c3",
-    "title": "Mpox clade Ia, Germany",
-    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
-    "domain": "who.int",
-    "outlet": "WHO",
-    "tier": "agency",
-    "published_at": "2026-12-18T19:00:00+00:00",
-    "pathogens": [
-      "Mpox"
-    ],
-    "location": "Germany",
-    "score": 9.5,
-    "related": 2,
     "topic": ""
   }
 ]
