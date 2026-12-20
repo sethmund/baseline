@@ -103,11 +103,22 @@ def top_by_source(items: list[dict], n: int = TOP) -> list[dict]:
     return out
 
 
-def new_top(items: list[dict], posted: dict, n: int = TOP) -> list[dict]:
+MAX_AGE_HOURS = 48   # a story older than this isn't news to post
+
+
+def new_top(items: list[dict], posted: dict, n: int = TOP, stories: dict | None = None,
+            now: dt.datetime | None = None) -> list[dict]:
     """The n highest-ranked stories not posted before, from n different sources. Agency notices (WHO, PAHO, CDC,
     ECDC) are left out: their titles ("Nipah virus infection-India") don't read as posts. So are sites not known as
-    news outlets (tier other)."""
-    return top_by_source([i for i in items if i["id"] not in posted and i.get("tier") not in ("agency", "other")], n)
+    news outlets (tier other), stories older than MAX_AGE_HOURS, and another outlet's headline for news already
+    posted ("Two more Pennsylvanians die from measles" after "Pennsylvania confirms 2 more measles deaths")."""
+    from .news import story_twin
+    done = list((stories or {}).values())
+    cut = ((now or now_utc()) - dt.timedelta(hours=MAX_AGE_HOURS)).isoformat()
+    ok = [i for i in items if i["id"] not in posted and i.get("tier") not in ("agency", "other")
+          and i.get("published_at", cut) >= cut
+          and not (i.get("pathogens") and any(d.get("pathogens") and story_twin(i, d) for d in done))]
+    return top_by_source(ok, n)
 
 
 class Client:
@@ -157,8 +168,19 @@ def run(news_path: Path = PROCESSED / "news.json", state_path: Path = STATE, cli
     state = load_json(state_path) if state_path.exists() else {"posted": {}}
     cutoff = (now - dt.timedelta(days=KEEP_DAYS)).isoformat()
     state["posted"] = {k: v for k, v in state.get("posted", {}).items() if v >= cutoff}
+    # what was posted, so another outlet's take on the same news isn't posted as new
+    state["stories"] = {k: v for k, v in state.get("stories", {}).items() if k in state["posted"]}
     items = load_json(news_path) if news_path.exists() else []
-    fresh = new_top(items, state["posted"])
+    missing = [k for k in state["posted"] if k not in state["stories"]]   # posted before stories were recorded
+    if missing:
+        hist = news_path.parent / "news_history.json"
+        known = {r["id"]: r for v in (load_json(hist) if hist.exists() else {}).values() for r in v if "id" in r}
+        known.update({i["id"]: i for i in items})
+        for k in missing:
+            if k in known:
+                state["stories"][k] = {"title": known[k]["title"], "pathogens": known[k].get("pathogens", []),
+                                       "location": known[k].get("location", "")}
+    fresh = new_top(items, state["posted"], stories=state["stories"], now=now)
     if not fresh:
         log.info("bluesky: no unposted stories left")
         write_json(state_path, state)
@@ -177,6 +199,8 @@ def run(news_path: Path = PROCESSED / "news.json", state_path: Path = STATE, cli
     client.post(record)
     for i in fresh:
         state["posted"][i["id"]] = now.isoformat()
+        state["stories"][i["id"]] = {"title": i["title"], "pathogens": i.get("pathogens", []),
+                                     "location": i.get("location", "")}
     write_json(state_path, state)
     log.info("bluesky: posted %d stories", len(fresh))
     return record

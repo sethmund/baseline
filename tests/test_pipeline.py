@@ -1353,3 +1353,36 @@ def test_deaths_for_in_focus(tmp_path):
     deaths.update(fetch=boom, soql=boom, path=path, peds_path=tmp_path / "none.json", today=dt.date(2026, 12, 21))
     out = load_json(path)
     assert out["measles"]["deaths"] == 22 and out["resp"]["covid"] == 187
+
+
+def test_old_death_count_under_a_new_headline_is_dropped(tmp_path):
+    U = dt.timezone.utc
+    mk = lambda t, d, o, day, h: {"title": t, "link": f"https://www.{d}/{day}", "domain": d, "outlet": o, "text": "",
+                                  "feed": "t2_0_0", "tier_hint": 2, "published": dt.datetime(2026, 12, day, h, tzinfo=U)}
+    cfg = load_json(CONFIG / "news.json")
+    st = news.load_state(tmp_path / "s.json")
+    news.process([mk("Pennsylvania measles-related deaths climb to 11 as cases near 2,000", "nbcphiladelphia.com",
+                     "NBC10 Philadelphia", 16, 20)], cfg, st, dt.datetime(2026, 12, 16, 21, tzinfo=U))
+    assert news.find_location("Two more Pennsylvanians die from measles, death toll now 11", []) == "Pennsylvania"
+    assert news.death_count("Two more Pennsylvanians die from measles, death toll now 11")[0] == 11
+    out = news.process([mk("Two more Pennsylvanians die from measles, death toll now 11", "wesanews.org", "90.5 WESA", 20, 19)],
+                       cfg, st, dt.datetime(2026, 12, 20, 20, tzinfo=U))
+    assert all("WESA" not in i["outlet"] for i in out)
+    # a higher count is still news
+    out = news.process([mk("Pennsylvania measles deaths climb to 12", "wesanews.org", "90.5 WESA", 21, 9)],
+                       cfg, st, dt.datetime(2026, 12, 21, 10, tzinfo=U))
+    assert any(i["title"] == "Pennsylvania measles deaths climb to 12" for i in out)
+
+
+def test_bluesky_skips_old_stories_and_repeats_of_posted_news():
+    now = dt.datetime(2026, 12, 20, 21, tzinfo=dt.timezone.utc)
+    it = lambda i, t, when, dom: {"id": i, "title": t, "pathogens": ["Measles"], "location": "Pennsylvania",
+                                  "tier": "local", "domain": dom, "outlet": dom, "published_at": when, "score": 5}
+    posted = {"a": "2026-12-16T22:00:00+00:00"}
+    stories = {"a": {"title": "Pennsylvania says 2 more people have died from measles, bringing state total to 11 deaths",
+                     "pathogens": ["Measles"], "location": "Pennsylvania"}}
+    items = [it("b", "Pennsylvania: 2 more people have died from measles, state total now 11 deaths",
+                "2026-12-20T19:00:00+00:00", "x.com"),
+             it("c", "Measles reaches Erie County", "2026-12-17T19:00:00+00:00", "y.com"),
+             it("d", "Measles case confirmed at Erie school", "2026-12-20T15:00:00+00:00", "z.com")]
+    assert [i["id"] for i in bluesky.new_top(items, posted, stories=stories, now=now)] == ["d"]
