@@ -4,10 +4,10 @@
     "week": 49,
     "week_ending": "2026-12-12"
   },
-  "generated": "2026-12-17T14:37:53+00:00",
+  "generated": "2026-12-20T16:00:49+00:00",
   "headline": {
-    "total": 31,
-    "normal": 13,
+    "total": 30,
+    "normal": 12,
     "above": 12,
     "below": 6,
     "other": 0,
@@ -117,11 +117,6 @@
     {
       "id": "tuberculosis",
       "name": "Tuberculosis",
-      "group": "respiratory"
-    },
-    {
-      "id": "flu_peds_deaths",
-      "name": "Pediatric flu deaths",
       "group": "respiratory"
     },
     {
@@ -344,14 +339,6 @@
       "current": 290,
       "mean": 229.33,
       "prev_ratio": 1.074,
-      "prev_status": "normal"
-    },
-    "flu_peds_deaths": {
-      "status": "normal",
-      "ratio": null,
-      "current": 0,
-      "mean": 1.78,
-      "prev_ratio": null,
       "prev_status": "normal"
     },
     "strep_tss": {
