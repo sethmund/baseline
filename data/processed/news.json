@@ -14,7 +14,7 @@
     "location": "China",
     "score": 14.5,
     "is_novel": true,
-    "related": 175,
+    "related": 176,
     "score_reasons": [
       "mortality",
       "policy",
@@ -109,7 +109,7 @@
     "location": "India",
     "score": 11.5,
     "is_novel": false,
-    "related": 98,
+    "related": 99,
     "score_reasons": [
       "mortality",
       "policy"
@@ -217,6 +217,29 @@
     "tier_w": 3.0
   },
   {
+    "id": "3008bce0d14d",
+    "title": "WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3hfN2VFWE9XbG1jSEQxaG1HZlJWSF9FWm9ybW4tWUk5dXpVMVR4bS1JVU9ZTkd6a1lxN0tUTlU4eTBNNk1JLTJKX1JrY0pVREdGcC1HNkpGQjA4cUxUcnZxSFRHZDNxcXZONEZYMzNFMUJxN1J6ejFuMGZZYjMxX3dFdE51a3dHN0ROQ0pPREJWYkU0WGNGQkxMczlUWktaeWp6NGU5Xy3SAa4BQVVfeXFMTzgxOVh4WVNkWDRpcF84d3AzWnZTRDQwSVZuYjVET1ZSVmE1Z2Qtd1VWRnJ0d2VNdGFnWWZvSUdHTmFzLTNOVlhHU2YwWDRQMDhhdEJHVWxNMnUwamZTX20yemdkSzlsSl9hYk1SLWsxTkk3bHN4TEhvYkpFQlpKYmYyNTRxVWpMbGZBRmVlMm1iNjRQaTd6YWZKQm1FMC1lLXZtQVd0MnRoeWNMeml3?oc=5",
+    "domain": "abcnews.com",
+    "outlet": "ABC News - Breaking News, Latest News and Videos",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-20T17:25:25+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Congo",
+    "score": 4.25,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
     "id": "aa5e23a8eecd",
     "title": "Vaccine self-sufficiency in developing countries",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BLUNDMHp6QTR3N2dvdkJSamliRm80aTNncGpoOV8yWWZlT2VYRVBkMWFrcmZnZEFuVjFEUUtzeURVZm1YdHlxMm41Q0RmTlZRam45ZkRELV9ndXBMMzJmUU9kT041azZlTVZ6YUdVNm5oUQ?oc=5",
@@ -260,29 +283,6 @@
     "topic": "",
     "base_score": 6.0,
     "tier_w": 3.0
-  },
-  {
-    "id": "3008bce0d14d",
-    "title": "WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3hfN2VFWE9XbG1jSEQxaG1HZlJWSF9FWm9ybW4tWUk5dXpVMVR4bS1JVU9ZTkd6a1lxN0tUTlU4eTBNNk1JLTJKX1JrY0pVREdGcC1HNkpGQjA4cUxUcnZxSFRHZDNxcXZONEZYMzNFMUJxN1J6ejFuMGZZYjMxX3dFdE51a3dHN0ROQ0pPREJWYkU0WGNGQkxMczlUWktaeWp6NGU5Xy3SAa4BQVVfeXFMTzgxOVh4WVNkWDRpcF84d3AzWnZTRDQwSVZuYjVET1ZSVmE1Z2Qtd1VWRnJ0d2VNdGFnWWZvSUdHTmFzLTNOVlhHU2YwWDRQMDhhdEJHVWxNMnUwamZTX20yemdkSzlsSl9hYk1SLWsxTkk3bHN4TEhvYkpFQlpKYmYyNTRxVWpMbGZBRmVlMm1iNjRQaTd6YWZKQm1FMC1lLXZtQVd0MnRoeWNMeml3?oc=5",
-    "domain": "abcnews.com",
-    "outlet": "ABC News - Breaking News, Latest News and Videos",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-20T17:25:25+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 4.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
   },
   {
     "id": "91e380a03fc2",
@@ -428,6 +428,30 @@
     "tier_w": 2.0
   },
   {
+    "id": "ce59fbddf376",
+    "title": "Screwworm reaches Comal County: Garden Ridge calf is first confirmed case",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWGtRbFJqWVZ6WGFuVHl6Q1VrQ0FLd0RreHJsWG9DMkdaN0ZITmkwaTdFWXhjYnZ0VVU1Unp4SXJRQ3ljTlhwb1ZZVnk1X0JUZENGLVMzVlZfa096bW1FTDFyeTNVRWp6ZktJVXh3QVFQbDR0cm1lYWMteDFkNjR1REY2NFpnVlpMRVY5cmJR?oc=5",
+    "domain": "comal.news",
+    "outlet": "comal.news",
+    "tier": "local",
+    "published_at": "2026-12-19T00:51:21+00:00",
+    "pathogens": [
+      "Screwworm"
+    ],
+    "location": "Comal County",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5,
+    "tier_w": 3.0
+  },
+  {
     "id": "afc14078be79",
     "title": "As US measles cases pass 9,000, Indiana reports two more deaths",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcEVfS29lUGlNVHYtSzVPMU85UE5YNWwybE9hSXNJM2lmMXFST3hHMW50SVVMUmRtYkNYbFczb2s0Z29JV0ZCOUpBcjhQRW92UkFDY2dwZ3poXzVDU2pUbHdtMkx2cWZVSmtKOEc3N28zM0NIWm5nWTlxVXJicWVtN1BrVVVGZjhOcXRsQ25JVzA5bUlHbGxoSw?oc=5",
@@ -450,30 +474,6 @@
     "ref": "",
     "topic": "",
     "base_score": 8.5,
-    "tier_w": 3.0
-  },
-  {
-    "id": "ce59fbddf376",
-    "title": "Screwworm reaches Comal County: Garden Ridge calf is first confirmed case",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWGtRbFJqWVZ6WGFuVHl6Q1VrQ0FLd0RreHJsWG9DMkdaN0ZITmkwaTdFWXhjYnZ0VVU1Unp4SXJRQ3ljTlhwb1ZZVnk1X0JUZENGLVMzVlZfa096bW1FTDFyeTNVRWp6ZktJVXh3QVFQbDR0cm1lYWMteDFkNjR1REY2NFpnVlpMRVY5cmJR?oc=5",
-    "domain": "comal.news",
-    "outlet": "comal.news",
-    "tier": "local",
-    "published_at": "2026-12-19T00:51:21+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "Comal County",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5,
     "tier_w": 3.0
   },
   {
@@ -730,30 +730,6 @@
     "tier_w": 3.0
   },
   {
-    "id": "9c47160b7081",
-    "title": "Wisconsin Health Secretary says she believes the state's measles cases are being undercounted",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1VQZlVORVViMmEwR2pYbHczQlpZUWxrMGp5SnJSNGUtRk1qMWk2M1kwWDJuT1M5TEpQWEpOekcxblFBQkFpTUVhN09xckhFSmZIeXA5eXI1azY2N2Q1RmYzZ1dUanQyZWF5Zy1NTlZ0ZzEtQjJ6UVRHaFJiQ1RjRUIyWmdlR3l2eWJVU0pQTXFncVlLUk1VX1F2T1QweUJpX0tZTEtFWUx4RElHdExiZzJ4VmFwSlZINmF0VlBHclY?oc=5",
-    "domain": "cbsnews.com",
-    "outlet": "CBS News",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-20T16:28:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Wisconsin",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.0
-  },
-  {
     "id": "7e0e87dc3147",
     "title": "Gov. Kathy Hochul signs New York law protecting health care providers who administer vaccines",
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMzBUU252Y0tBT1ZIVGJYRUxucDg3TlhhdHdpMkx5Y1hnUFNfbGpBcDUtMVBFZmplSFFBb3l1TF9JejNVdXprdWNLbWFUZXktNzJBNWlZMk55cDFIQW9Db3ZUdm4xNjhNTjBzVmcxdjlyUlByZF9fV3N1d3RuUXdjZUc1a2hLLUNiWHEtSG5kZ09mSTIzeTJOd1pzTkRHTk5EY0hCdnBlMXVWQlh3bHE5N0RFTF9TLUg1U0tEcnNqLTc4V1ZrSVI4TFZRWlUxNW1JWlkyZ25ZQ0x4MW16cVJiNTdic2JGV1M3eEhOcw?oc=5",
@@ -773,6 +749,30 @@
     "topic": "policy",
     "base_score": 5.0,
     "tier_w": 3.0
+  },
+  {
+    "id": "269d351d3d53",
+    "title": "Orange County officials find elevated risk of flea-borne typhus",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUFJEV3Rta0htR0N2QmZXSHFtVkxEU0hMSjY4NG03QVc2V3p1M3h1R0RIWUFyRzVmZDQyVG5oTVJ2VlVGYUdfa3V5RGhrWF96MkdFUWc3VDc4NjQxRG5Tc1Vrb0gwRXgyeUdrQTQwaG1hWTQwV2hDanUzLWJfN1JGZTRqVkItMDVZd3BNMG55SUx1VlV1LUQycEExenlkZUpBcnJPejdROA?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "published_at": "2026-12-18T16:25:35+00:00",
+    "pathogens": [
+      "Typhus"
+    ],
+    "location": "Orange County",
+    "score": 6.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5,
+    "tier_w": 2.0
   },
   {
     "id": "641072629dce",
@@ -799,28 +799,29 @@
     "tier_w": 3.0
   },
   {
-    "id": "f0c9e4f700c3",
-    "title": "Mpox clade Ia, Germany",
-    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
-    "domain": "who.int",
-    "outlet": "WHO",
-    "tier": "agency",
-    "published_at": "2026-12-18T19:00:00+00:00",
+    "id": "7d0821c9e5a8",
+    "title": "US CDC reports 22 measles-related deaths in 2026",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd2h2M1k2b3I1VGttWGFtdURHUUNZYy1raFVPZWEtaDVRMGM5ZndBb255a3VaamE2ZTJsWFV6Y1RYQ201bFJTbXh1cDhTbTRGcV96ZTc3YnVmM1JiZVJvYk9EMnc5ekl4UERoUTg2V29TM09NRVBDZEIyV2c1dk5zV0hKZDc0Tm5kTjZQLV9YeHFqUVZXUGR6M01aZDVMdVdmVlFDbzRMaExCTnBiS3c?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-18T20:41:05+00:00",
     "pathogens": [
-      "Mpox"
+      "Measles"
     ],
-    "location": "Germany",
-    "score": 9.5,
+    "location": "",
+    "score": 11.5,
     "is_novel": false,
-    "related": 2,
+    "related": 28,
     "score_reasons": [
-      "first_local",
-      "policy"
+      "mortality",
+      "policy",
+      "us"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 9.0,
-    "tier_w": 4.0
+    "base_score": 8.5,
+    "tier_w": 2.5
   },
   {
     "id": "f05df01322de",
@@ -869,6 +870,30 @@
     "topic": "",
     "base_score": 7.5,
     "tier_w": 3.0
+  },
+  {
+    "id": "f0c9e4f700c3",
+    "title": "Mpox clade Ia, Germany",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+    "domain": "who.int",
+    "outlet": "WHO",
+    "tier": "agency",
+    "published_at": "2026-12-18T19:00:00+00:00",
+    "pathogens": [
+      "Mpox"
+    ],
+    "location": "Germany",
+    "score": 9.5,
+    "is_novel": false,
+    "related": 2,
+    "score_reasons": [
+      "first_local",
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 9.0,
+    "tier_w": 4.0
   },
   {
     "id": "1e203328f330",
@@ -939,29 +964,6 @@
     "base_score": 4.5
   },
   {
-    "id": "5acdd4890e57",
-    "title": "Top deputy at US CDC steps down, agency rescinds over 250 layoff notices",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUnpKbEt1eVJ0OWd1bUp5Y1htRlA4bU1uVEhsdnl6bDYwNnhMZk8wT3JGMzFSclZNZEE0Ulo3MldIX2FPNTUwd2NOUUVzNUNTVnFQMndxeHU1Nkl2ZnVZS05vNGxJODJBZ1FyYWM1cjNWNXJzd0JpajNqaURLMDFTMG1RUUw0dXBjMVhLNzVEMm1oT2FvaTJIT1JRMEt5THZWLXpRdk5uWlBMT01ZeTU0Nw?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-12-17T22:59:23+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 7.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 7.5,
-    "tier_w": 2.5
-  },
-  {
     "id": "808ab973ef69",
     "title": "Alabama Vaccine Proposal Could Affect Workers and Employers Across the State",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFhBUXRpbGZhc2Z2Qk9UVlVOQy15RDlUVk1KMVdlOEFyVHNlakRLVFp2UTJHV2diZlBYR2RiWXpWYVhwVmFIWU5aaTJ4NFNSRlBuMFJJODJpRE9ZeFl2M19RN19WWGttS0E2aGlnQi1zbXBYd1M4SXowSDgzVnR4bUNzR3dZdkk?oc=5",
@@ -983,17 +985,15 @@
     "tier_w": 3.0
   },
   {
-    "id": "32c65339d243",
-    "title": "Flu cases surge as vaccination rates remain low locally",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPamJnR0xqUXRYUml4RlJKSUZnQkJReDZ3VmZ1dENZakZOR0lzNjRRVDlXZVV4Vm4xMGZCWUNBUFZjV2NGQVpIc1BjMDhJam9CNXVlTHdMbnNmYWNJUWNCeDBjNU1DY1M5YnZVSGJyQkh5SlBFX2QxMThQUWlGRGc0elFYcVdxZlRYeExJYVpIelk5ZzNxYVVJ?oc=5",
-    "domain": "wearetyrone.com",
-    "outlet": "We Are Tyrone",
+    "id": "5b25997f9e04",
+    "title": "State Rep. Duggar drafting bill to ban workplace discrimination based on vaccine status — 'It's anti-liberty'",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQm9hMTVpaC1xOG1JVHhnQXBMWW93UzlrX19sc19jTW5BYU1VcVFod3lCbVp0ckk3dnM5ZWhaMnRUT2xDRmgtS0lQSUViMU5pZnpZaTZSbVk1UWdWTFphLXpQSE1DUjJNVDF6NS1hOW9OVHlpcHdCVVdIYjlTVklzbVRCR1ZTUGQzSnZ2blF2NnZxZkcxc2RfaDRkc0ZlWXUtNjMtQnVQalFGUXVTVFNpclF4c1FHTGNBZzVTZ2FwbVBRcGpEZmMtdHhiVU5HQ00?oc=5",
+    "domain": "1819news.com",
+    "outlet": "1819 News",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-20T14:02:38+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
+    "published_at": "2026-12-18T20:01:50+00:00",
+    "pathogens": [],
     "location": "",
     "score": 4.5,
     "is_novel": false,
@@ -1006,15 +1006,17 @@
     "base_score": 4.5
   },
   {
-    "id": "5b25997f9e04",
-    "title": "State Rep. Duggar drafting bill to ban workplace discrimination based on vaccine status — 'It's anti-liberty'",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQm9hMTVpaC1xOG1JVHhnQXBMWW93UzlrX19sc19jTW5BYU1VcVFod3lCbVp0ckk3dnM5ZWhaMnRUT2xDRmgtS0lQSUViMU5pZnpZaTZSbVk1UWdWTFphLXpQSE1DUjJNVDF6NS1hOW9OVHlpcHdCVVdIYjlTVklzbVRCR1ZTUGQzSnZ2blF2NnZxZkcxc2RfaDRkc0ZlWXUtNjMtQnVQalFGUXVTVFNpclF4c1FHTGNBZzVTZ2FwbVBRcGpEZmMtdHhiVU5HQ00?oc=5",
-    "domain": "1819news.com",
-    "outlet": "1819 News",
+    "id": "32c65339d243",
+    "title": "Flu cases surge as vaccination rates remain low locally",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPamJnR0xqUXRYUml4RlJKSUZnQkJReDZ3VmZ1dENZakZOR0lzNjRRVDlXZVV4Vm4xMGZCWUNBUFZjV2NGQVpIc1BjMDhJam9CNXVlTHdMbnNmYWNJUWNCeDBjNU1DY1M5YnZVSGJyQkh5SlBFX2QxMThQUWlGRGc0elFYcVdxZlRYeExJYVpIelk5ZzNxYVVJ?oc=5",
+    "domain": "wearetyrone.com",
+    "outlet": "We Are Tyrone",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-18T20:01:50+00:00",
-    "pathogens": [],
+    "published_at": "2026-12-20T14:02:38+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
     "location": "",
     "score": 4.5,
     "is_novel": false,
@@ -1074,53 +1076,6 @@
     "tier_w": 2.0
   },
   {
-    "id": "b1a9470aa0e1",
-    "title": "Ebola cases top 13,400 at 7-month mark: Africa CDC",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPczdhY0FwamV5WURHbWhIdnI2d0RrN2o1dWtFS05Kd3BDS0JqMi10a0tFNlJneERHY0NMd0hqV3JyUmlyTFJZLWxQQXljbGJSUEZscGxmakdoRERfRUVaaXBwaXNDblJrZDlucnJwVXZZM1hOOGp2Sks5NXQ0NkFKZTV4ZFJET0M0Y0d6VXRSNjZEYWtJN2MydDQ0S2NPZw?oc=5",
-    "domain": "eastleighvoice.co.ke",
-    "outlet": "The Eastleigh Voice",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-19T20:15:17+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Africa",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
-    "id": "269d351d3d53",
-    "title": "Orange County officials find elevated risk of flea-borne typhus",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUFJEV3Rta0htR0N2QmZXSHFtVkxEU0hMSjY4NG03QVc2V3p1M3h1R0RIWUFyRzVmZDQyVG5oTVJ2VlVGYUdfa3V5RGhrWF96MkdFUWc3VDc4NjQxRG5Tc1Vrb0gwRXgyeUdrQTQwaG1hWTQwV2hDanUzLWJfN1JGZTRqVkItMDVZd3BNMG55SUx1VlV1LUQycEExenlkZUpBcnJPejdROA?oc=5",
-    "domain": "cbsnews.com",
-    "outlet": "CBS News",
-    "tier": "national",
-    "published_at": "2026-12-18T16:25:35+00:00",
-    "pathogens": [
-      "Typhus"
-    ],
-    "location": "Orange County",
-    "score": 6.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5,
-    "tier_w": 2.0
-  },
-  {
     "id": "c99b37fa5a71",
     "title": "What to know about Nebraska's National Quarantine Unit as it prepares to bring in hantavirus cruise ship passengers",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaFAzeTVaNUg0V2MxdXVpWGZrTmh2c2d6dXlCZHdLUWhxT09lODNmTXY4Ylo5cmY1SFlRSS1NeGF5ZDRmY1ZVN1Bjc0dEVmZtc055SUlWVEE1X2NVYjQyb3JFd2pDeXpEa0pzOG52Sk5IYjZGVnJtbnFRcGd1Wnh4SG1IVkhKT1VWdjZ3S0pqazAwNXM0UEVVdWJhQThhZjh6ZU9ibTRjYkpiWGxYNEdvS3hvcUY1aTjSAbgBQVVfeXFMTmhkQndVaEdKakpKbVVFbDY5VHQ0WlJFbzd0d3phRzkzSklESC14NkFYajFrRWxuTWdEZnN2UU41T29ySV82dlBIM1d6Z00xZUVhN1pYdV9zVUFYdVpOelQ5ME1iZWM2bjNyS2pPYm5GekRxeHhNcXl6QkRNbUJvc0xLekRXVURsOVdSNGZyc3FrandfQVREbGppSldQNUVKSDNQUTJsSGpUZjRyaVRlMWZCR3l0MzEyaQ?oc=5",
@@ -1144,6 +1099,29 @@
     "topic": "",
     "base_score": 4.5,
     "tier_w": 2.0
+  },
+  {
+    "id": "b1a9470aa0e1",
+    "title": "Ebola cases top 13,400 at 7-month mark: Africa CDC",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPczdhY0FwamV5WURHbWhIdnI2d0RrN2o1dWtFS05Kd3BDS0JqMi10a0tFNlJneERHY0NMd0hqV3JyUmlyTFJZLWxQQXljbGJSUEZscGxmakdoRERfRUVaaXBwaXNDblJrZDlucnJwVXZZM1hOOGp2Sks5NXQ0NkFKZTV4ZFJET0M0Y0d6VXRSNjZEYWtJN2MydDQ0S2NPZw?oc=5",
+    "domain": "eastleighvoice.co.ke",
+    "outlet": "The Eastleigh Voice",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-19T20:15:17+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Africa",
+    "score": 5.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
   },
   {
     "id": "0a834175d582",
@@ -1232,29 +1210,6 @@
     "tier_w": 3.0
   },
   {
-    "id": "dd62d60062a6",
-    "title": "Health officials warn of possible hepatitis A exposure at Winnipeg's Candace House",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkJhSEppdzdHR0hRZEx0aFFnYnhsQlp0TldLQ2VaVVAxQXh3Zm80WXdILUZxMU8xRU5KcWZSNmZxUVVnOHBSV2FLVUc2dllCZkRDLWx6U2dkSG55bnlrMlpuMnR2V09WNnN6eFA0NUFWQWZRUDlEeWRuS2VobmYwUENHR2RFUEFSOUE?oc=5",
-    "domain": "cbc.ca",
-    "outlet": "CBC",
-    "tier": "national",
-    "published_at": "2026-12-18T21:33:39+00:00",
-    "pathogens": [
-      "Hepatitis A"
-    ],
-    "location": "Canada",
-    "score": 5.25,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0,
-    "tier_w": 2.0
-  },
-  {
     "id": "f750dd0fe9b0",
     "title": "Bird flu confirmed in single wild bird on subantarctic Campbell Island",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbUV6dDJNR0VQdGVXYUpFa1prLUJVZGU4MU5ScVBia0wzc182SXI2cU5YWE5rOUJCMS10blJHczFjcTVYVktQZDh1RV9yOFY5MkU3aU9YNjQtQThITUplRXBnaFRHem9jYlZZNWMxdjdLM2t2YlQyNjRXU05RUllyQmtDUnlTLWlkQVNOUkctYWlUamI2N0Y2aXNjZ1ZRM29PanVKWlE2Vk1lQQ?oc=5",
@@ -1269,6 +1224,29 @@
     "score": 5.0,
     "is_novel": true,
     "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0,
+    "tier_w": 2.0
+  },
+  {
+    "id": "dd62d60062a6",
+    "title": "Health officials warn of possible hepatitis A exposure at Winnipeg's Candace House",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkJhSEppdzdHR0hRZEx0aFFnYnhsQlp0TldLQ2VaVVAxQXh3Zm80WXdILUZxMU8xRU5KcWZSNmZxUVVnOHBSV2FLVUc2dllCZkRDLWx6U2dkSG55bnlrMlpuMnR2V09WNnN6eFA0NUFWQWZRUDlEeWRuS2VobmYwUENHR2RFUEFSOUE?oc=5",
+    "domain": "cbc.ca",
+    "outlet": "CBC",
+    "tier": "national",
+    "published_at": "2026-12-18T21:33:39+00:00",
+    "pathogens": [
+      "Hepatitis A"
+    ],
+    "location": "Canada",
+    "score": 5.25,
+    "is_novel": true,
+    "related": 1,
     "score_reasons": [
       "novel"
     ],
@@ -1387,5 +1365,28 @@
     "topic": "",
     "base_score": 6.0,
     "tier_w": 3.0
+  },
+  {
+    "id": "5acdd4890e57",
+    "title": "Top deputy at US CDC steps down, agency rescinds over 250 layoff notices",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUnpKbEt1eVJ0OWd1bUp5Y1htRlA4bU1uVEhsdnl6bDYwNnhMZk8wT3JGMzFSclZNZEE0Ulo3MldIX2FPNTUwd2NOUUVzNUNTVnFQMndxeHU1Nkl2ZnVZS05vNGxJODJBZ1FyYWM1cjNWNXJzd0JpajNqaURLMDFTMG1RUUw0dXBjMVhLNzVEMm1oT2FvaTJIT1JRMEt5THZWLXpRdk5uWlBMT01ZeTU0Nw?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-17T22:59:23+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 7.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 7.5,
+    "tier_w": 2.5
   }
 ]
