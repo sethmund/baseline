@@ -1237,3 +1237,19 @@ def test_flu_peds_update_fills_gaps_and_skips_unreadable(tmp_path):
     from pipeline import disease_pages
     html = disease_pages.flu_peds_html(load_json(path))
     assert "<b>3</b> deaths this season (2026–27) as of week 43" in html and 'id="pediatric"' in html
+
+
+def test_described_enterovirus_and_named_diseases():
+    pats = news.compile_terms(load_json(CONFIG / "news.json")["pathogens"])
+    f = lambda t: news.find_pathogens(t, pats)
+    assert f("Respiratory virus that causes breathing issues, paralysis in rare cases spreading across West Coast") == ["Enterovirus"]
+    assert f("Polio virus left child paralyzed in Pakistan") == ["Polio"]
+    assert f("EV-D68 detected in Colorado wastewater") == ["Enterovirus"]
+    assert f("Botulism outbreak leaves 3 paralyzed") == ["Botulism"]
+
+
+def test_bluesky_skips_agency_notices():
+    items = [{"id": "1", "title": "Nipah virus infection-India", "tier": "agency", "domain": "who.int"},
+             {"id": "2", "title": "Measles cases climb in Ohio", "tier": "local", "domain": "wkyc.com"},
+             {"id": "3", "title": "Mpox clade I case in Germany", "tier": "national", "domain": "dw.de"}]
+    assert [i["id"] for i in bluesky.new_top(items, {})] == ["2", "3"]

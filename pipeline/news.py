@@ -65,20 +65,35 @@ def tier_of(domain: str, cfg: dict) -> str:
 # --- matching ----------------------------------------------------------------------
 
 def compile_terms(terms) -> list[tuple[re.Pattern, str]]:
+    """Plain terms match as whole words; a term starting "re:" is a pattern, for a disease a headline describes
+    without naming ("respiratory virus that causes ... paralysis" is enterovirus D68)."""
     items = terms.items() if isinstance(terms, dict) else ((t, t) for t in terms)
-    return [(re.compile(rf"(?<![\w]){re.escape(k)}(?![\w])", re.I), v) for k, v in
-            sorted(items, key=lambda kv: -len(kv[0]))]
+    rx = lambda k: k[3:] if k.startswith("re:") else rf"(?<![\w]){re.escape(k)}(?![\w])"
+    out = []
+    for k, v in sorted(items, key=lambda kv: -len(kv[0])):
+        pat = re.compile(rx(k), re.I)
+        if k.startswith("re:"):
+            DESCRIBED.add(pat.pattern)
+        out.append((pat, v))
+    return out
+
+
+DESCRIBED: set[str] = set()   # "re:" patterns: a disease the headline only describes
 
 
 def find_pathogens(text: str, pats) -> list[str]:
     """Longest terms win and claim their text, so "Rift Valley fever" isn't also "valley fever".
     Listed in the order they first appear, so the headline's lead pathogen comes first."""
-    first, taken, generic_only = {}, [], set()
+    first, taken, generic_only, described = {}, [], set(), set()
     for rx, name in pats:  # already sorted longest first
         for m in rx.finditer(text):
             if any(m.start() < b and a < m.end() for a, b in taken):
                 continue
             taken.append(m.span())
+            if rx.pattern in DESCRIBED and name not in first:
+                described.add(name)
+            elif rx.pattern not in DESCRIBED:
+                described.discard(name)
             if name not in first:
                 first[name] = m.start()
                 generic_only.add(name)
@@ -86,6 +101,9 @@ def find_pathogens(text: str, pats) -> list[str]:
             if m.group(0).lower() not in GENERIC_FLU:
                 generic_only.discard(name)
     seen = sorted(first, key=first.get)
+    # a disease only described ("virus ... paralysis") gives way to one the headline names ("polio virus")
+    if described and len(seen) > len(described):
+        seen = [n for n in seen if n not in described]
     # "H5N5 bird flu": a named subtype beats the H5N1 that "bird flu" stands for by default
     if "H5N1" in generic_only and any(re.fullmatch(r"H\d+N\d+v?", n) and n != "H5N1" for n in seen):
         seen.remove("H5N1")
