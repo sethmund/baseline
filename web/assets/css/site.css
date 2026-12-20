@@ -221,6 +221,8 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .tile-num { font-family: var(--mono); font-size: 30px; font-weight: 600; line-height: 1.1; }
 .tile-lead .tile-num { font-size: 44px; color: var(--count-dk); }
 .tile-vs, .tile-where { font-family: var(--mono); font-size: 12px; color: var(--on-dark-3); }
+.tile-deaths { font-family: var(--mono); font-size: 12px; color: var(--on-dark-2); }
+.tile-deaths b { font-weight: 600; color: var(--on-dark); }
 .tile svg { width: 100%; height: 36px; display: block; margin-top: 4px; }
 .tile-lead svg { height: 64px; }
 .news-all { margin-top: 12px; font-family: var(--mono); font-size: 12px; text-transform: uppercase; }

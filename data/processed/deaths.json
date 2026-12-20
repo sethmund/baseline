@@ -1,0 +1,25 @@
+{
+  "generated": "2026-12-20T19:47:45+00:00",
+  "measles": {
+    "year": 2026,
+    "deaths": 22,
+    "source": "CDC",
+    "url": "https://www.cdc.gov/measles/data-research/index.html"
+  },
+  "resp": {
+    "season": "2026-27",
+    "covid": 2277,
+    "flu": 2916,
+    "since": "2026-10-04",
+    "through": "2026-12-12",
+    "weeks": 10,
+    "as_of": "2026-12-17",
+    "source": "NCHS provisional death certificates",
+    "url": "https://data.cdc.gov/d/r8kw-7aab"
+  },
+  "flu_peds": {
+    "season": "2026-27",
+    "deaths": 25,
+    "source": "CDC FluView"
+  }
+}

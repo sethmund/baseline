@@ -1328,3 +1328,28 @@ def test_local_favor_ranks_but_does_not_lower_the_bar():
     j = {"domain": "kstp.com", "outlet": "KSTP", "tier": "local", "score": 6.0}
     news.retier(j, cfg)
     assert j["score"] == 6.0 - 1.0 + w and j["tier_w"] == w
+
+
+def test_deaths_for_in_focus(tmp_path):
+    from pipeline import deaths
+    text = "U.S. Deaths 2026 2025 Total Deaths 22* *Measles-associated deaths are classified"
+    assert deaths.measles_deaths(text, 2026) == 22
+    assert deaths.measles_deaths(text, 2027) is None          # last year's table never counts as this year's
+    assert deaths.measles_deaths("no table here", 2026) is None
+    assert deaths.season_start(dt.date(2026, 12, 20)) == ("2026-27", "2026-10-10")
+    assert deaths.season_start(dt.date(2027, 2, 1))[0] == "2026-27"
+    row = lambda e, c, f: {"group": "By Week", "state": "United States", "start_date": "", "end_date": e + "T00:00:00.000",
+                           "covid_19_deaths": c, "influenza_deaths": f}
+    got = deaths.season_deaths([row("2026-10-03", "182", "79"), row("2026-10-10", "187", "98"),
+                                row("2026-10-17", "193", None)], "2026-10-10")
+    assert (got["covid"], got["flu"], got["through"], got["weeks"]) == (380, 98, "2026-10-17", 2)
+    # a failed source keeps its last value
+    path = tmp_path / "deaths.json"
+    page = b"<h3>U.S. Deaths</h3><table><tr><th></th><th>2026</th><th>2025</th></tr><tr><td>Total Deaths</td><td>22*</td></tr></table>"
+    deaths.update(fetch=lambda u: page, soql=lambda d, p: [row("2026-10-10", "187", "98")], path=path,
+                  peds_path=tmp_path / "none.json", today=dt.date(2026, 12, 20))
+    def boom(*a):
+        raise OSError("down")
+    deaths.update(fetch=boom, soql=boom, path=path, peds_path=tmp_path / "none.json", today=dt.date(2026, 12, 21))
+    out = load_json(path)
+    assert out["measles"]["deaths"] == 22 and out["resp"]["covid"] == 187

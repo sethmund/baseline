@@ -362,6 +362,16 @@
   // shown while that virus is active: national wastewater at Moderate or above, or hospital admissions up
   // more than 10% over 3 weeks.
   let resp = {};
+  let deaths = {};   // deaths.json: measles (CDC), COVID-19 and flu this season (NCHS), children with flu (FluView)
+  // "22 deaths this year" under a card's count, where a source has deaths for it
+  const deathLine = (text) => el("span", { class: "tile-deaths" },
+    el("b", { text: text.split(" ")[0] }), " " + text.split(" ").slice(1).join(" "));
+  function respDeaths(hub) {
+    const r = deaths.resp;
+    if (!r || !(hub in r) || (hub !== "covid" && hub !== "flu")) return null;
+    const kids = hub === "flu" && deaths.flu_peds ? " · " + fmtNum(deaths.flu_peds.deaths) + " in children (FluView)" : "";
+    return deathLine(fmtNum(r[hub]) + " deaths since " + shortDate(r.since) + " · NCHS provisional" + kids);
+  }
   const shortDate = (iso) => fmtDate(iso).replace(/, \d{4}$/, "");
   const RESP = [
     { hub: "covid", name: "COVID-19", ww: "SARS-CoV-2", rt: "COVID-19", href: "/disease/covid/" },
@@ -393,6 +403,7 @@
       chg !== null ? el("span", { class: "tile-ratio" + (chg > 0 ? "" : " calm"), text: (chg >= 0 ? "up " : "down ") + Math.abs(chg) + "% in 3 weeks" }) : null,
       el("span", { class: "tile-vs", text: "hospital admissions, week ending " + shortDate(lastDate) +
         (end && end.q50 ? " · forecast " + fmtNum(Math.round(end.q50)) + " by " + shortDate(end.date) : "") }),
+      respDeaths(v.hub),
       weeklyBars(obs.slice(-26).map((o) => o[1]), COUNT_DK, 36),
       facts ? el("span", { class: "tile-where", text: facts }) : null,
       more());
@@ -428,6 +439,8 @@
         el("span", { class: "tile-num", text: fmtNum(w.ytd) }),
         big && w.ratio ? el("span", { class: "tile-ratio", text: w.ratio + "× last year" }) : null,
         el("span", { class: "tile-vs", text: since(w.prev_ytd) }),
+        deaths[w.id] && deaths[w.id].year === summary.current.year
+          ? deathLine(fmtNum(deaths[w.id].deaths) + (deaths[w.id].deaths === 1 ? " death" : " deaths") + " this year · " + (deaths[w.id].source || "CDC")) : null,
         weekly ? el("span", { class: "tile-vs", text: fmtNum(w.last4) + " in the last 4 weeks" }) : null,
         weekly ? weeklyBars(w.weekly, big ? COUNT_DK : cssVar("--on-dark-2", "#c3d2cd"), big ? 64 : 36) : null,
         weekly && big ? weekAxis(w.weekly.length) : null,
@@ -591,10 +604,11 @@
       setupNews(newsItems);
       return;
     }
-    const [site, base, note, newsItems, usArea, fc, rt, ww] = await Promise.all(
+    const [site, base, note, newsItems, usArea, fc, rt, ww, dead] = await Promise.all(
       ["site.json", "baseline.json", "note.json", "news.json", "areas/US.json",
-       "forecasts.json", "rt.json", "wastewater.json"].map(load));
+       "forecasts.json", "rt.json", "wastewater.json", "deaths.json"].map(load));
     resp = { fc, rt, ww };
+    deaths = dead || {};
     if (usArea) areaCache.US = usArea;
     renderSite(site);
     renderNote(note);

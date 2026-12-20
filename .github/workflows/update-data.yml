@@ -8,7 +8,7 @@ on:
       job:
         description: What to update
         type: choice
-        options: [all, baseline, resp, flu, flupeds, aphis, content]
+        options: [all, baseline, resp, flu, flupeds, deaths, aphis, content]
         default: all
   push:
     branches: [main]
@@ -77,6 +77,15 @@ jobs:
           (github.event_name == 'workflow_dispatch' && (inputs.job == 'all' || inputs.job == 'flupeds'))
         continue-on-error: true
         run: python -m pipeline flupeds
+
+      # Deaths for the In focus cards: measles from CDC's measles page, COVID-19 and flu from NCHS death
+      # certificates, children with flu from FluView. A source it can't read keeps its last value.
+      - name: Deaths (In focus)
+        if: >-
+          github.event.schedule == '13 14 * * *' ||
+          (github.event_name == 'workflow_dispatch' && (inputs.job == 'all' || inputs.job == 'deaths' || inputs.job == 'flupeds'))
+        continue-on-error: true
+        run: python -m pipeline deaths
 
       # APHIS has no data file for these, so this opens its page in headless Chrome and clicks CSV. If that
       # fails the previous wild_birds.json stays, and the rest of the update goes on.
