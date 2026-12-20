@@ -1,0 +1,111 @@
+"""Deaths for the In focus cards, where a source has them. NNDSS's weekly tables carry cases, not deaths, so:
+
+- measles: CDC's measles page, "U.S. Deaths" table (deaths so far this year, updated weekly)
+- COVID-19 and influenza: NCHS provisional death certificate counts by week (data.cdc.gov r8kw-7aab), summed
+  over the respiratory season from MMWR week 40. The latest weeks are incomplete and fill in over the next
+  weeks. RSV has no weekly death count there.
+- influenza in children: the season total from CDC FluView (flu_peds.json)
+
+A source that can't be read keeps its last value, so one failure never blanks a card.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import logging
+import re
+from pathlib import Path
+
+from .common import PROCESSED, http_get, load_json, mmwr_week_of, now_utc, write_if_changed
+from .flu_peds import SEASON_START_WEEK, page_text, season_of
+
+log = logging.getLogger(__name__)
+OUT = PROCESSED / "deaths.json"
+MEASLES_URL = "https://www.cdc.gov/measles/data-research/index.html"
+NCHS_DATASET = "r8kw-7aab"
+NCHS_URL = f"https://data.cdc.gov/d/{NCHS_DATASET}"
+
+
+def measles_deaths(text: str, year: int) -> int | None:
+    """Deaths this year from the measles page's "U.S. Deaths" table: columns this year, last year; row
+    "Total Deaths". None if the table isn't there or its first column isn't this year."""
+    m = re.search(r"U\.S\. Deaths\b(.{0,300}?)Total Deaths\s*([\d,]+)", text, re.S)
+    if not m:
+        return None
+    head = re.findall(r"\b(20\d\d)\b", m.group(1))
+    if not head or int(head[0]) != year:
+        return None
+    return int(m.group(2).replace(",", ""))
+
+
+def season_deaths(rows: list[dict], start: str) -> dict | None:
+    """Sum NCHS weekly rows for the US from the season's first week."""
+    weeks = sorted((r for r in rows if r.get("group") == "By Week" and r.get("state") == "United States"
+                    and (r.get("end_date") or "")[:10] >= start), key=lambda r: r["end_date"])
+    if not weeks:
+        return None
+    num = lambda v: int(float(v)) if v not in (None, "") else 0
+    return {"covid": sum(num(r.get("covid_19_deaths")) for r in weeks),
+            "flu": sum(num(r.get("influenza_deaths")) for r in weeks),
+            "since": weeks[0]["start_date"][:10] if weeks[0].get("start_date") else start,
+            "through": weeks[-1]["end_date"][:10], "weeks": len(weeks),
+            "as_of": (weeks[-1].get("data_as_of") or "")[:10]}
+
+
+def season_start(today: dt.date) -> tuple[str, str]:
+    """The season name and the end date of its MMWR week 40."""
+    year, week = mmwr_week_of(today)
+    season = season_of(year, week)
+    first = int(season[:4])
+    day = dt.date(first, 9, 1)
+    while mmwr_week_of(day) != (first, SEASON_START_WEEK):
+        day += dt.timedelta(days=1)
+    while mmwr_week_of(day + dt.timedelta(days=1)) == (first, SEASON_START_WEEK):
+        day += dt.timedelta(days=1)
+    return season, day.isoformat()
+
+
+def update(fetch=http_get, soql=None, path: Path = OUT, peds_path: Path = PROCESSED / "flu_peds.json",
+           today: dt.date | None = None) -> bool:
+    today = today or now_utc().date()
+    old = load_json(path) if path.exists() else {}
+    out = {"generated": now_utc().isoformat(), "measles": old.get("measles"), "resp": old.get("resp"),
+           "flu_peds": old.get("flu_peds")}
+
+    try:
+        n = measles_deaths(page_text(fetch(MEASLES_URL).decode("utf-8", "replace")), today.year)
+        if n is None:
+            log.warning("deaths: couldn't read the measles deaths table")
+        else:
+            out["measles"] = {"year": today.year, "deaths": n, "source": "CDC", "url": MEASLES_URL}
+    except Exception as exc:
+        log.warning("deaths: measles page: %s", str(exc)[:160])
+
+    season, start = season_start(today)
+    try:
+        if soql is None:
+            from .resp import soql
+        rows = soql(NCHS_DATASET, {"$where": f"state = 'United States' AND group = 'By Week' AND end_date >= '{start}'",
+                                   "$limit": "100"})
+        got = season_deaths(rows, start)
+        if got:
+            out["resp"] = {"season": season, **got, "source": "NCHS provisional death certificates", "url": NCHS_URL}
+    except Exception as exc:
+        log.warning("deaths: NCHS: %s", str(exc)[:160])
+    if out["resp"] and out["resp"].get("season") != season:
+        out["resp"] = None   # last season's totals never stand in for this one's
+
+    if peds_path.exists():
+        peds = load_json(peds_path)
+        totals = [w["total"] for w in peds.get("weeks", []) if w.get("total") is not None]
+        if peds.get("season") == season and totals:
+            out["flu_peds"] = {"season": season, "deaths": totals[-1], "source": "CDC FluView"}
+    if (out["measles"] or {}).get("year") not in (None, today.year):
+        out["measles"] = None
+    changed = write_if_changed(path, out)
+    log.info("deaths: measles %s, resp %s, children (flu) %s", (out["measles"] or {}).get("deaths"),
+             {k: (out["resp"] or {}).get(k) for k in ("covid", "flu")}, (out["flu_peds"] or {}).get("deaths"))
+    return changed
+
+
+def run() -> bool:
+    return update()
