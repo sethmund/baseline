@@ -29,7 +29,7 @@ log = logging.getLogger(__name__)
 STATE = DATA / "state" / "news_state.json"
 TRACKING = re.compile(r"^(utm_|fbclid$|gclid$|mc_|ocid$|cmpid$|smid$|ref$|ref_src$|src$|cid$|_ga$|guccounter$|taid$|ito$)")
 NUMBER = re.compile(r"(?<![\w.])(\d{1,3}(?:,\d{3})+|\d+)(?![\w.]|%)")
-COUNTY = re.compile(r"\b([A-Z][a-z]+(?: [A-Z][a-z]+)?) County\b")
+COUNTY = re.compile(r"(?<![\w.])((?:St\.|Ste\.|Saint) [A-Z][a-z]+|[A-Z][a-z]+(?: [A-Z][a-z]+)?) County\b")   # St. Joseph County
 STATES = sorted((n for c, n in AREA_NAMES.items() if c not in ("US", "NYC")), key=len, reverse=True)
 
 
