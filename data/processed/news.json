@@ -61,7 +61,7 @@
     "location": "Indiana",
     "score": 11.5,
     "is_novel": false,
-    "related": 98,
+    "related": 102,
     "score_reasons": [
       "mortality",
       "us",
@@ -414,6 +414,29 @@
     "base_score": 5.5
   },
   {
+    "id": "a5dc7b9907db",
+    "title": "Wells County Health Department confirms 1 measles case at elementary school",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaHVJcWE0dHRGdW5KYXdfVFVvYUhVU1F1X3ZSeS04TlVEb1BkLUNnVTFMRlQwTW5lYm8xUnh1SVZ5NVY3bmJBWDB4cDZNUTVERHNOM2ZQOWd0VmJDNXdpQjlobjczOGt2QnI0ZDFxb2J0MEdtRlFFNnJnS1d5bGk1Z085cndpUmJ2WDhtRDZ6cmNCSXA4aUZYTXlOMV9UQUZ3WDJSS2RJWWdSZFdLWkHSAbMBQVVfeXFMUEJabVJiSzlTNndIUXlOVUJSN3BwM1JMc2FkS3VZQ3M4TW5OajR2a0NOR0I5dmVTc25FQ1ZIZW5YU0U5OWpEMS1ydmF4N3UybWNuQU83ZnVPRGNWdWx6TS1FMXo4VG0wMmd3WmhiSHE5RTRHZXMwaEZSaXZlY3ZGQTc4VHo3eGZhOXNoSm5QU1FQc0p2a3F5d0dDR2NudEx3U0U0MzNXZERBc2hTSGsxZXVSQWc?oc=5",
+    "domain": "wane.com",
+    "outlet": "WANE 15",
+    "tier": "local",
+    "published_at": "2026-12-20T00:04:18+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Wells County",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "f2653d6888fd",
     "title": "WHO says no proven link between paracetamol, vaccines and autism",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM2VCU2VQblpwRWszN1RJNU5HUmZScWg1d3FNZEc0WmRWbmw0ZmdmZExKR1VZNWdVS0xqR1FmWVEzeUktbm83R0Vtc2JZLU4ydTVoZ3MyT0NRSG44b3Q0Wmo0MktpRDk4U0wzUHNBQjRyU3Z0a2hqZmJ5S25jNUhPd1NQaXRRUEUxOERYY2NOTGFKVlJ1?oc=5",
@@ -590,29 +613,6 @@
     "base_score": 4.0
   },
   {
-    "id": "dcb13bd9beff",
-    "title": "China confirms first MERS cases since 2015, with one death",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRE04VXZScGtCckxiYVRuTjFWbXd3cHdJRWVITWJYb085TzZ4ZEhMQTB5WE5mWGM1U3NuT21tSG9SX2FnRFJicDhCY2FKYmg2UmpHN3pYRVg4eTE2NXI0Sm05NGFYdU8zQ2JoNmprcWlwWkFaOE5hVUoyNzU3VzJNRUJOb09xeVNkXzBkdFZKeGUtZnRxVlYxMWFYdjBMQnY1enUxMHlrdjlyQ2lkNlFaTUcxNW5tSlVrTnZqMXRsTHFVQkVrdGE0cHh6TXlxbnVqZEJUX3N3?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-12-18T11:56:32+00:00",
-    "pathogens": [
-      "MERS"
-    ],
-    "location": "China",
-    "score": 11.0,
-    "is_novel": true,
-    "related": 100,
-    "score_reasons": [
-      "mortality",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 8.0
-  },
-  {
     "id": "868467bc1fb5",
     "title": "Weekend Wrap-Up: CDC Closed the Oyster Outbreak at 39 Sick in 17 States and Said, for the First Time, That the Strain Is One It Has Been Watching Since September. CDC’s Final Cyclospora Count Is 21,642, Eighteen Times Last Year, and 8,584 of Them Ar",
     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNZUtjdUFJTzItS3JMRVJPMFBqRnhXaXB0bEFfbks2QXlyR2paMW1Pd3kzNEwtTC1KSmdrMXVuaFg1UkNqM2lpTFJ5bmdOQmFSRHd3U0c5aHdFWnhTemU1dnM1b1VwQ0ZRbFJDTFVwTVpIc1ZVLVM0aXFhWFFzbDlSUkRJaEx6QzRCUk1hRjBmUXRCZjRRcVVOSE1xTjI1WDljQTJhVndXNHBSbS1FQ3ktS2wybC1RaW9YMUhuRFRERXUwczdiS0tLQjBzUjkyWXZ3bThaVGlCVjN4eV9SU2x4N0JJNXRnczU2a1JRcllaUG5jME14dDNBY2w4SmlOcGxrbEoxMHBzN3RHa0xZd2hzX04yVXNES2FULXo2M2Q0QnB0OERnQTZUNzc0U0Y5aWNjQUZGd3lZbUM2TnNaQ3hJ?oc=5",
@@ -657,27 +657,27 @@
     "base_score": 4.0
   },
   {
-    "id": "c3e2c80a1aab",
-    "title": "US Measles Cases Reach 9,210 With 22 Associated Deaths",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb2J6NmNURHFFUkNtWFJmdk1PcjdUd0hKdUFoWGRrS2hSZW92Y0JpR1JtSVh6bmtZUUgwRmlnQ2NhQi1EYy1yNUxvTU83QXN6VXdENGJMRlhlbmJELW9ucXhSWEJPMFk3VWwwaDdEbWQtUlQ4Nk8tNkR1UXpkSVI4RHFCMlFuQS02YVBZ?oc=5",
-    "domain": "streamlinefeed.co.ke",
-    "outlet": "https://streamlinefeed.co.ke/",
-    "tier": "local",
-    "published_at": "2026-12-19T17:55:00+00:00",
+    "id": "dcb13bd9beff",
+    "title": "China confirms first MERS cases since 2015, with one death",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRE04VXZScGtCckxiYVRuTjFWbXd3cHdJRWVITWJYb085TzZ4ZEhMQTB5WE5mWGM1U3NuT21tSG9SX2FnRFJicDhCY2FKYmg2UmpHN3pYRVg4eTE2NXI0Sm05NGFYdU8zQ2JoNmprcWlwWkFaOE5hVUoyNzU3VzJNRUJOb09xeVNkXzBkdFZKeGUtZnRxVlYxMWFYdjBMQnY1enUxMHlrdjlyQ2lkNlFaTUcxNW5tSlVrTnZqMXRsTHFVQkVrdGE0cHh6TXlxbnVqZEJUX3N3?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-18T11:56:32+00:00",
     "pathogens": [
-      "Measles"
+      "MERS"
     ],
-    "location": "",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 0,
+    "location": "China",
+    "score": 11.0,
+    "is_novel": true,
+    "related": 100,
     "score_reasons": [
       "mortality",
-      "us"
+      "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 5.0
+    "base_score": 8.0
   },
   {
     "id": "49ef48b31719",
@@ -960,6 +960,50 @@
     "base_score": 3.5
   },
   {
+    "id": "629a34f85691",
+    "title": "WHO flags Telangana Nipah cluster, points to suspected toddy link",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xbGVTbGNxbG9KRnVjZmlOT2hkb3VDOUM4YVlxZ1hPSDZXQzhnLThibUZWSWcxM3R3cDVJWWhpMzBPV0xJTHo4QWwxRzBfMzdLdGNGZ0tDMGtzbnBDUVZnYm5laWg4T3owSGVzbkJXOHQ?oc=5",
+    "domain": "telanganatoday.com",
+    "outlet": "Telangana Today",
+    "tier": "local",
+    "published_at": "2026-12-19T17:22:02+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "",
+    "score": 3.25,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.0
+  },
+  {
+    "id": "f13c142142fd",
+    "title": "Annual Flu Shot Cuts Children’s Risk of Hospitalization by 51%, CDC Study Finds",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVlZtMEIzQ2pvdTkzYUROTURNTlVMem5fQUlZLUhWaFU2VWh6UzRwd0ZxSUxIQ3BmUjY4eExCYkU0cFNta1MtYXBQRk0yWW8xeUZOTlNlOG1xeF9PZFlqejVqNGNpQTlac25VMTdxcktPVUhsa2pkQ1ZiNTB6RHllS2ZqRHRqX1lNemQ2dGJwcC1mYWdjSnBaZ3VIamRNTXVKYWlISldJdw?oc=5",
+    "domain": "yahoo.com",
+    "outlet": "Yahoo Health",
+    "tier": "local",
+    "published_at": "2026-12-20T13:00:00+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
+  },
+  {
     "id": "4e236cbf1f48",
     "title": "What the vaccine system lost when ACIP stopped meeting",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnNTVU93dTNONjBaRUVvNjUzaUc0UUxUV3dsYVI4MGpaVGRWTFl3a1RUbzBoRmlWdFBVQkdjeW92djZjdWlRWV93WGdsWThkUWNFeVdrY01xRlRKcFVyS2JuWThleE45ZEZnQlFQbnczT2V1N0hOc3FkQU1MNDMtT3U4dzJ5X0JkdDdrX2U2SDdrcWw3SWp3SDM2TUZJUVVURkR0SmJLMA?oc=5",
@@ -977,28 +1021,6 @@
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 3.0
-  },
-  {
-    "id": "629a34f85691",
-    "title": "WHO flags Telangana Nipah cluster, points to suspected toddy link",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xbGVTbGNxbG9KRnVjZmlOT2hkb3VDOUM4YVlxZ1hPSDZXQzhnLThibUZWSWcxM3R3cDVJWWhpMzBPV0xJTHo4QWwxRzBfMzdLdGNGZ0tDMGtzbnBDUVZnYm5laWg4T3owSGVzbkJXOHQ?oc=5",
-    "domain": "telanganatoday.com",
-    "outlet": "Telangana Today",
-    "tier": "local",
-    "published_at": "2026-12-19T17:22:02+00:00",
-    "pathogens": [
-      "Nipah"
-    ],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
     "base_score": 3.0
   },
   {
@@ -1134,28 +1156,6 @@
     "base_score": 3.5
   },
   {
-    "id": "13dda6c61159",
-    "title": "IMF Provides $755 Million in Funding to DR Congo Amid Major Ebola Outbreak",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUlNZUmhzWU12aFB1UXZWT1F3ZTZXZW41Nm1CTS0xWnpiWXUtSHFLRl93TzFlTHY5aWlqdThJQUJieXJjUHFVcWo3SExxckJnSWhpc05qaFdHQzBpa1NoSWZQOW9nTlpnX0gtbTEwcTlrVzJIWmZaTlF1Q2RNZjVVYVkzbzJQMFY4RHlYeFdSUDZKWW5LamhWck1uM2ZLZTJuc2M3R0t0c2VDUlRIR1FnSFl5WGR2em8?oc=5",
-    "domain": "islamtimes.com",
-    "outlet": "اسلام تايمز",
-    "tier": "local",
-    "published_at": "2026-12-20T07:38:14+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.0
-  },
-  {
     "id": "e2c28d27212c",
     "title": "Legionella bacteria found in Children's Village in Oakland County",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUF5SjdyNDhsZW5VX3JjRzVJWkJvVWlmNER1bHp3VmhzZVl6ODhKS2tHWDE3MXBLWndRM2MwUV9oS0tyZFMyVXVjcS1iZGs2TUl0LTVfR2p4bzhSRjZDSmhIbFBtX3RoN21pTHVEb3B3WEJNN1FtM2RLYmE0MFN0YzE1UnA0dENmeXFJWmUxc0NhV3BqZm5QeWV3TWZqcFMzczlhVDhuV1g1akZjb0Q3eGFRSWJtc0hlS3NZbkpKaFNjdkZSZHd4X1dPbjl2dw?oc=5",
@@ -1221,28 +1221,49 @@
     "base_score": 5.5
   },
   {
-    "id": "926b76972f97",
-    "title": "North Carolina Child Dies of Flu in State's First Pediatric Death of Season as 71 Adults Lost and Cases Surge",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVdsX1lnbFFnYk81eFlPcFltejNxWUhlX3pmOV9LUDMyS0xxNm54QlR3RnVxMlphSGtOTnlhVlY4cUJYUHV5YzFNak92Rm5FczFpYWpXdV9Hd0p5WFJRSWN0RVRiVHJIRVF3eHpOVmRvaVhsQWNTSTBsQW9qNzQ0Ukx2RkZoT2RrLVFz?oc=5",
-    "domain": "ibtimes.com.au",
-    "outlet": "International Business Times Australia",
+    "id": "13dda6c61159",
+    "title": "IMF Provides $755 Million in Funding to DR Congo Amid Major Ebola Outbreak",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUlNZUmhzWU12aFB1UXZWT1F3ZTZXZW41Nm1CTS0xWnpiWXUtSHFLRl93TzFlTHY5aWlqdThJQUJieXJjUHFVcWo3SExxckJnSWhpc05qaFdHQzBpa1NoSWZQOW9nTlpnX0gtbTEwcTlrVzJIWmZaTlF1Q2RNZjVVYVkzbzJQMFY4RHlYeFdSUDZKWW5LamhWck1uM2ZLZTJuc2M3R0t0c2VDUlRIR1FnSFl5WGR2em8?oc=5",
+    "domain": "islamtimes.com",
+    "outlet": "اسلام تايمز",
     "tier": "local",
-    "published_at": "2026-12-17T17:31:13+00:00",
+    "published_at": "2026-12-20T07:38:14+00:00",
     "pathogens": [
-      "Influenza"
+      "Ebola"
     ],
-    "location": "North Carolina",
-    "score": 9.5,
+    "location": "Congo",
+    "score": 3.0,
     "is_novel": false,
-    "related": 69,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.0
+  },
+  {
+    "id": "c3e2c80a1aab",
+    "title": "US Measles Cases Reach 9,210 With 22 Associated Deaths",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb2J6NmNURHFFUkNtWFJmdk1PcjdUd0hKdUFoWGRrS2hSZW92Y0JpR1JtSVh6bmtZUUgwRmlnQ2NhQi1EYy1yNUxvTU83QXN6VXdENGJMRlhlbmJELW9ucXhSWEJPMFk3VWwwaDdEbWQtUlQ4Nk8tNkR1UXpkSVI4RHFCMlFuQS02YVBZ?oc=5",
+    "domain": "streamlinefeed.co.ke",
+    "outlet": "https://streamlinefeed.co.ke/",
+    "tier": "local",
+    "published_at": "2026-12-19T17:55:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 5.0,
+    "is_novel": false,
+    "related": 0,
     "score_reasons": [
       "mortality",
-      "us",
-      "milestone"
+      "us"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 6.5
+    "base_score": 5.0
   },
   {
     "id": "dfb9e5b97df1",
@@ -1285,29 +1306,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "443aa6393199",
-    "title": "Confirmed measles case identified in Lucas County",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbzAySVlrX0x6d2M4T3IycU16RElLZ05pM3ZqZkVzTTBTUXpfaEljdE5ibWV0eTQ0Q1Z0RGZKUFdtclI4clRfTEluaEVnTkVDS0pERHNwalRiOTUybXpURVYtVnpZeElLWkNYTk5DTnkxOURRcWliZlRkb2pYZjktSWo2Y0lpZFljcWNDNXRmTkl1Xy1vQlktQVJhdkpsR3dOQ002VjJUbXdkUkwwVENOLURNc2NscFd3clo4TVdGdVE1enR5cXc?oc=5",
-    "domain": "wtol.com",
-    "outlet": "WTOL",
-    "tier": "local",
-    "published_at": "2026-12-18T22:53:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Lucas County",
-    "score": 6.75,
-    "is_novel": true,
-    "related": 5,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
   },
   {
     "id": "3de646bdcd8c",
