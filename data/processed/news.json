@@ -14,7 +14,7 @@
     "location": "China",
     "score": 14.5,
     "is_novel": true,
-    "related": 178,
+    "related": 180,
     "score_reasons": [
       "mortality",
       "policy",
@@ -145,6 +145,29 @@
     "base_score": 9.5
   },
   {
+    "id": "1bd0a3f5db34",
+    "title": "WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbW4wanZDU0k1N3E4bVFOd0NtWmFoX0ZuTWN4amktaWQ0d0N4ZWxrcmJCOU1GcmxfVU1fTFlYQTNMaEZWY0Z4cndMQzhZYzFIcV9MenRnUzNVOHZDZVNTdDlONWNnT2NUNHZyTk5TREE3ZlBKRjlkNzUyRk50cnhyM09zb1JDd085TDRtempNbTZHYkhqWGwwUHVfNGg4Vm1YdkFSZFNNcWxKRy1IcGc?oc=5",
+    "domain": "apnews.com",
+    "outlet": "AP News",
+    "tier": "wire",
+    "tier_w": 2.5,
+    "published_at": "2026-12-20T16:34:00+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Congo",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 4,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
+  },
+  {
     "id": "93b5298e0e08",
     "title": "Thailand assesses MERS risk as China reports three cases and one death",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tSmtrZzVyTll4cFNCcExES0tIZm5GS1YtSWdMa3p1MW5scEZUVUNpSk5jSE1VTlN0OUZFWlg3eFV2MnNpd3BzbjkwYlV2ajg3TUJkTGVibFIzekh4Rmdvd0V6OS1pZw?oc=5",
@@ -215,29 +238,6 @@
     "topic": "",
     "base_score": 7.0,
     "tier_w": 3.0
-  },
-  {
-    "id": "3008bce0d14d",
-    "title": "WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3hfN2VFWE9XbG1jSEQxaG1HZlJWSF9FWm9ybW4tWUk5dXpVMVR4bS1JVU9ZTkd6a1lxN0tUTlU4eTBNNk1JLTJKX1JrY0pVREdGcC1HNkpGQjA4cUxUcnZxSFRHZDNxcXZONEZYMzNFMUJxN1J6ejFuMGZZYjMxX3dFdE51a3dHN0ROQ0pPREJWYkU0WGNGQkxMczlUWktaeWp6NGU5Xy3SAa4BQVVfeXFMTzgxOVh4WVNkWDRpcF84d3AzWnZTRDQwSVZuYjVET1ZSVmE1Z2Qtd1VWRnJ0d2VNdGFnWWZvSUdHTmFzLTNOVlhHU2YwWDRQMDhhdEJHVWxNMnUwamZTX20yemdkSzlsSl9hYk1SLWsxTkk3bHN4TEhvYkpFQlpKYmYyNTRxVWpMbGZBRmVlMm1iNjRQaTd6YWZKQm1FMC1lLXZtQVd0MnRoeWNMeml3?oc=5",
-    "domain": "abcnews.com",
-    "outlet": "ABC News - Breaking News, Latest News and Videos",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-20T17:25:25+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 4.25,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
   },
   {
     "id": "aa5e23a8eecd",
@@ -380,30 +380,6 @@
     "tier_w": 2.0
   },
   {
-    "id": "9c47160b7081",
-    "title": "Wisconsin Health Secretary says she believes the state's measles cases are being undercounted",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1VQZlVORVViMmEwR2pYbHczQlpZUWxrMGp5SnJSNGUtRk1qMWk2M1kwWDJuT1M5TEpQWEpOekcxblFBQkFpTUVhN09xckhFSmZIeXA5eXI1azY2N2Q1RmYzZ1dUanQyZWF5Zy1NTlZ0ZzEtQjJ6UVRHaFJiQ1RjRUIyWmdlR3l2eWJVU0pQTXFncVlLUk1VX1F2T1QweUJpX0tZTEtFWUx4RElHdExiZzJ4VmFwSlZINmF0VlBHclY?oc=5",
-    "domain": "cbsnews.com",
-    "outlet": "CBS News",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-20T16:28:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Wisconsin",
-    "score": 5.25,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.0
-  },
-  {
     "id": "16b59c8dab60",
     "title": "Two new rabies cases reported in Dorchester County",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPamxXU1RRazdUb3ozbkdnOUtUYzh4cGhoSzV0WTc4NFp3NXhPaWlIanVwQzRrRHJ3elFOblprbjJPY1g2QUNtTmtNUmlGN0syNzJDN0djV0pOZDhNSHlobGhrSzBDT1BsLXYxcWJHNTNFeWlqSmplYW52SnEwVnNyWmRCTEZmRnFRWWpXelZESGVsZVhLeVgxdjJaY3hCY19zSkRiWG5Rb3BxeVhJMThJWDItWlFpY2JlQzdRMXloOGRUcFpL?oc=5",
@@ -426,6 +402,30 @@
     "topic": "",
     "base_score": 7.5,
     "tier_w": 3.0
+  },
+  {
+    "id": "9c47160b7081",
+    "title": "Wisconsin Health Secretary says she believes the state's measles cases are being undercounted",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1VQZlVORVViMmEwR2pYbHczQlpZUWxrMGp5SnJSNGUtRk1qMWk2M1kwWDJuT1M5TEpQWEpOekcxblFBQkFpTUVhN09xckhFSmZIeXA5eXI1azY2N2Q1RmYzZ1dUanQyZWF5Zy1NTlZ0ZzEtQjJ6UVRHaFJiQ1RjRUIyWmdlR3l2eWJVU0pQTXFncVlLUk1VX1F2T1QweUJpX0tZTEtFWUx4RElHdExiZzJ4VmFwSlZINmF0VlBHclY?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-20T16:28:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Wisconsin",
+    "score": 5.25,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 5.0
   },
   {
     "id": "ce59fbddf376",
@@ -542,29 +542,6 @@
     "topic": "",
     "base_score": 5.0,
     "tier_w": 3.0
-  },
-  {
-    "id": "2bed2655bafa",
-    "title": "Cholera outbreak in central Mozambique leaves 150 hospitalized",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcVAycDItTU4xdl9EOW9JaHBLYy1CS1JTemthUHlEVV9PbFNRbnhuOU9QVWUyc19WMWVkSTdsTDdvQmxTYXBhVkZ1TGpEMVlybVpSTW1fQnNyd0Y1c0FFOW5IQmtYX2VycGM1bmFkcUV2cUhSUUV2YzZMbEFRM3E1SF9ITkF0RG5Kc2xfQ0NSb0JEMnYtTUNidzZJRXNKeUk?oc=5",
-    "domain": "apnews.com",
-    "outlet": "AP News",
-    "tier": "wire",
-    "published_at": "2026-12-18T11:50:00+00:00",
-    "pathogens": [
-      "Cholera"
-    ],
-    "location": "Mozambique",
-    "score": 8.5,
-    "is_novel": true,
-    "related": 55,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5,
-    "tier_w": 2.5
   },
   {
     "id": "c563b533f142",
@@ -823,6 +800,28 @@
     "tier_w": 3.0
   },
   {
+    "id": "1e203328f330",
+    "title": "CDC is bringing back 250 employees the Trump administration tried to cut, per internal email",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1EzYlU2bE1PMzhycDdnSUlna1Fpc016RUt1NHhfWW1TbU85Vzk1VURkdW5hV3JaT0tXWFl0dERnS1J2Tk1nN2lSQldISE5tbF8xRTBjV2RScC1wUERIOGY0TTRlc2xtOURuX2NBUDJRcjAzNXJhbmhXRlJEY0ZWRVpFV3gwaXFZZmQydGR1bUFUVFdKRHRybzEydU1lMzZ6M0taZjJhbW53V0E?oc=5",
+    "domain": "nbcnews.com",
+    "outlet": "NBC News",
+    "tier": "national",
+    "published_at": "2026-12-18T19:54:30+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 5.5,
+    "tier_w": 2.0
+  },
+  {
     "id": "b753bf816a1c",
     "title": "51st case reported in Penobscot County HIV outbreak",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaFNpMzFnVXRKcVRaNGpfWlFNWmNKa0pMblhvaVRrdWlYOVVpVWh3cWpoQTc5VVNiQ2JPdzhFM2VUb1RQM0NOaFo4N2JTb3FYM0RZb3c2ZHhtcGlMZE1CblQtMXVIUC1tUG50TkNuWFg0Q2dWZWtGb0hWZmtDczdma1dtVjNEZEFQc2hxbTk1blZuYmFCeVVtQS1qMmRBeE1CNUo1UVZrTVdpbDV6LUJN?oc=5",
@@ -845,28 +844,6 @@
     "topic": "",
     "base_score": 7.5,
     "tier_w": 3.0
-  },
-  {
-    "id": "1e203328f330",
-    "title": "CDC is bringing back 250 employees the Trump administration tried to cut, per internal email",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1EzYlU2bE1PMzhycDdnSUlna1Fpc016RUt1NHhfWW1TbU85Vzk1VURkdW5hV3JaT0tXWFl0dERnS1J2Tk1nN2lSQldISE5tbF8xRTBjV2RScC1wUERIOGY0TTRlc2xtOURuX2NBUDJRcjAzNXJhbmhXRlJEY0ZWRVpFV3gwaXFZZmQydGR1bUFUVFdKRHRybzEydU1lMzZ6M0taZjJhbW53V0E?oc=5",
-    "domain": "nbcnews.com",
-    "outlet": "NBC News",
-    "tier": "national",
-    "published_at": "2026-12-18T19:54:30+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.5,
-    "tier_w": 2.0
   },
   {
     "id": "f0c9e4f700c3",
@@ -914,6 +891,50 @@
     "topic": "",
     "base_score": 5.0,
     "tier_w": 3.0
+  },
+  {
+    "id": "2bed2655bafa",
+    "title": "Cholera outbreak in central Mozambique leaves 150 hospitalized",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcVAycDItTU4xdl9EOW9JaHBLYy1CS1JTemthUHlEVV9PbFNRbnhuOU9QVWUyc19WMWVkSTdsTDdvQmxTYXBhVkZ1TGpEMVlybVpSTW1fQnNyd0Y1c0FFOW5IQmtYX2VycGM1bmFkcUV2cUhSUUV2YzZMbEFRM3E1SF9ITkF0RG5Kc2xfQ0NSb0JEMnYtTUNidzZJRXNKeUk?oc=5",
+    "domain": "apnews.com",
+    "outlet": "AP News",
+    "tier": "wire",
+    "published_at": "2026-12-18T11:50:00+00:00",
+    "pathogens": [
+      "Cholera"
+    ],
+    "location": "Mozambique",
+    "score": 8.5,
+    "is_novel": true,
+    "related": 55,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5,
+    "tier_w": 2.5
+  },
+  {
+    "id": "890f882f73b6",
+    "title": "Doctors push back on Trump executive order to change childhood vaccine schedule",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYm1DZTR5RmduTVZick5kRGdTT1poQVNydmZFU2VMVDNaNnZ5U3RsWGhWYWxTbUN5SUtaWWNVZDF6bHBlZDFvMU1YZGRIVkpUNVQ4NFlmaldNMjluUW53WmQ5YVdQaXJ5a0xNNDdkTkRwUGJiQmxYYU94Z2xfT1hqaV9BUUhqYUdCLXk0TTBVZGsySXl6akgzSmFJTHjSAaIBQVVfeXFMTVFaUFN4aVZkQ3JuYVpTSkFFNUZSa3JPMG5Jdk4xU0haYU5Ta1oxc3RLcDB0OTAyOGFOa1RZNHB2Yng5ZXdxYVJXcE1sQ28tbDF2OUgtWUNmbmZVbC05STJJZFQ5YmxDakM1ZlN3ODZ2WHo2TVlnOXhURHlXY1VHTVdGcU1kMWM1eWQwWWRDdURLVWxxZmRlT054eW4zVHJmR2pB?oc=5",
+    "domain": "abcnews.com",
+    "outlet": "ABC News - Breaking News, Latest News and Videos",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-19T16:41:30+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
   },
   {
     "id": "f6a98eef1771",
@@ -1051,29 +1072,6 @@
     "tier_w": 2.0
   },
   {
-    "id": "32c65339d243",
-    "title": "Flu cases surge as vaccination rates remain low locally",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPamJnR0xqUXRYUml4RlJKSUZnQkJReDZ3VmZ1dENZakZOR0lzNjRRVDlXZVV4Vm4xMGZCWUNBUFZjV2NGQVpIc1BjMDhJam9CNXVlTHdMbnNmYWNJUWNCeDBjNU1DY1M5YnZVSGJyQkh5SlBFX2QxMThQUWlGRGc0elFYcVdxZlRYeExJYVpIelk5ZzNxYVVJ?oc=5",
-    "domain": "wearetyrone.com",
-    "outlet": "We Are Tyrone",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-20T14:02:38+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
     "id": "c99b37fa5a71",
     "title": "What to know about Nebraska's National Quarantine Unit as it prepares to bring in hantavirus cruise ship passengers",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaFAzeTVaNUg0V2MxdXVpWGZrTmh2c2d6dXlCZHdLUWhxT09lODNmTXY4Ylo5cmY1SFlRSS1NeGF5ZDRmY1ZVN1Bjc0dEVmZtc055SUlWVEE1X2NVYjQyb3JFd2pDeXpEa0pzOG52Sk5IYjZGVnJtbnFRcGd1Wnh4SG1IVkhKT1VWdjZ3S0pqazAwNXM0UEVVdWJhQThhZjh6ZU9ibTRjYkpiWGxYNEdvS3hvcUY1aTjSAbgBQVVfeXFMTmhkQndVaEdKakpKbVVFbDY5VHQ0WlJFbzd0d3phRzkzSklESC14NkFYajFrRWxuTWdEZnN2UU41T29ySV82dlBIM1d6Z00xZUVhN1pYdV9zVUFYdVpOelQ5ME1iZWM2bjNyS2pPYm5GekRxeHhNcXl6QkRNbUJvc0xLekRXVURsOVdSNGZyc3FrandfQVREbGppSldQNUVKSDNQUTJsSGpUZjRyaVRlMWZCR3l0MzEyaQ?oc=5",
@@ -1097,6 +1095,51 @@
     "topic": "",
     "base_score": 4.5,
     "tier_w": 2.0
+  },
+  {
+    "id": "32c65339d243",
+    "title": "Flu cases surge as vaccination rates remain low locally",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPamJnR0xqUXRYUml4RlJKSUZnQkJReDZ3VmZ1dENZakZOR0lzNjRRVDlXZVV4Vm4xMGZCWUNBUFZjV2NGQVpIc1BjMDhJam9CNXVlTHdMbnNmYWNJUWNCeDBjNU1DY1M5YnZVSGJyQkh5SlBFX2QxMThQUWlGRGc0elFYcVdxZlRYeExJYVpIelk5ZzNxYVVJ?oc=5",
+    "domain": "wearetyrone.com",
+    "outlet": "We Are Tyrone",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-20T14:02:38+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
+    "id": "0a834175d582",
+    "title": "Alabama bill would protect doctors who refuse vaccines from being fired",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVm12aC00NW0tU3JZUEZydm01Q1FadVFLb3Y2Q1lpdmUtWHdac2o0NG5lNmllSzdjVWRZMmREZ2VqTjRkcTdNZ3NlcTNqWm04UGk1b084WVpLS3lUcnJaSXN2cTd5QXpER3JvYXl4UWFzSi02VmtsdDQ1TS1wQnNTWTNJb1F1ZHVyMW0xMWFTU3QxaGtUUUVBSG1EZkpDeWNfNl9DRGJaMWpXbFBISGZ6Q2tn?oc=5",
+    "domain": "al.com",
+    "outlet": "AL.com",
+    "tier": "local",
+    "published_at": "2026-12-17T19:51:00+00:00",
+    "pathogens": [],
+    "location": "Alabama",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.5,
+    "tier_w": 3.0
   },
   {
     "id": "269d351d3d53",
@@ -1144,28 +1187,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.0
-  },
-  {
-    "id": "0a834175d582",
-    "title": "Alabama bill would protect doctors who refuse vaccines from being fired",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVm12aC00NW0tU3JZUEZydm01Q1FadVFLb3Y2Q1lpdmUtWHdac2o0NG5lNmllSzdjVWRZMmREZ2VqTjRkcTdNZ3NlcTNqWm04UGk1b084WVpLS3lUcnJaSXN2cTd5QXpER3JvYXl4UWFzSi02VmtsdDQ1TS1wQnNTWTNJb1F1ZHVyMW0xMWFTU3QxaGtUUUVBSG1EZkpDeWNfNl9DRGJaMWpXbFBISGZ6Q2tn?oc=5",
-    "domain": "al.com",
-    "outlet": "AL.com",
-    "tier": "local",
-    "published_at": "2026-12-17T19:51:00+00:00",
-    "pathogens": [],
-    "location": "Alabama",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.5,
-    "tier_w": 3.0
   },
   {
     "id": "ebc3bcb9c9a9",
@@ -1337,27 +1358,6 @@
     "score": 3.75,
     "is_novel": false,
     "related": 1,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
-    "id": "890f882f73b6",
-    "title": "Doctors push back on Trump executive order to change childhood vaccine schedule",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYm1DZTR5RmduTVZick5kRGdTT1poQVNydmZFU2VMVDNaNnZ5U3RsWGhWYWxTbUN5SUtaWWNVZDF6bHBlZDFvMU1YZGRIVkpUNVQ4NFlmaldNMjluUW53WmQ5YVdQaXJ5a0xNNDdkTkRwUGJiQmxYYU94Z2xfT1hqaV9BUUhqYUdCLXk0TTBVZGsySXl6akgzSmFJTHjSAaIBQVVfeXFMTVFaUFN4aVZkQ3JuYVpTSkFFNUZSa3JPMG5Jdk4xU0haYU5Ta1oxc3RLcDB0OTAyOGFOa1RZNHB2Yng5ZXdxYVJXcE1sQ28tbDF2OUgtWUNmbmZVbC05STJJZFQ5YmxDakM1ZlN3ODZ2WHo2TVlnOXhURHlXY1VHTVdGcU1kMWM1eWQwWWRDdURLVWxxZmRlT054eW4zVHJmR2pB?oc=5",
-    "domain": "abcnews.com",
-    "outlet": "ABC News - Breaking News, Latest News and Videos",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-19T16:41:30+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
     "score_reasons": [
       "policy_topic"
     ],
