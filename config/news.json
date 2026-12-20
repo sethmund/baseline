@@ -303,7 +303,7 @@
     "trichinellosis": "Trichinellosis",
     "histoplasmosis": "Histoplasmosis",
     "blastomycosis": "Blastomycosis",
-    "enterovirus d68": "Enterovirus",
+    "enterovirus d68": "Enterovirus", "enterovirus": "Enterovirus", "EV-D68": "Enterovirus", "EV-A71": "Enterovirus", "polio-like": "Enterovirus", "re:\\bvirus\\b[^.]{0,60}\\bparaly(?:sis|zed|zes)\\b|\\bparaly(?:sis|zed|zes)\\b[^.]{0,40}\\bvirus\\b": "Enterovirus",
     "acute flaccid myelitis": "Enterovirus",
     "hand, foot and mouth": "Enterovirus",
     "hand, foot, and mouth": "Enterovirus",
@@ -493,6 +493,12 @@
       "\"hansen's disease\"",
       "tetanus",
       "\"hepatitis c\""
+    ],
+    [
+      "enterovirus",
+      "\"EV-D68\"",
+      "\"acute flaccid myelitis\"",
+      "\"polio-like\""
     ]
   ],
   "tier3_triggers": "(outbreak OR cluster OR death OR \"pediatric death\" OR wastewater OR cases OR confirmed OR vaccine OR exemption OR \"elimination status\" OR recall OR \"locally acquired\" OR autochthonous OR variant OR strain OR surge OR hospitalizations OR case OR diagnosed OR exposure)",

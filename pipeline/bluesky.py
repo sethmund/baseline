@@ -104,8 +104,9 @@ def top_by_source(items: list[dict], n: int = TOP) -> list[dict]:
 
 
 def new_top(items: list[dict], posted: dict, n: int = TOP) -> list[dict]:
-    """The n highest-ranked stories not posted before, from n different sources."""
-    return top_by_source([i for i in items if i["id"] not in posted], n)
+    """The n highest-ranked stories not posted before, from n different sources. Agency notices (WHO, PAHO, CDC,
+    ECDC) are left out: their titles ("Nipah virus infection-India") don't read as posts."""
+    return top_by_source([i for i in items if i["id"] not in posted and i.get("tier") != "agency"], n)
 
 
 class Client:
