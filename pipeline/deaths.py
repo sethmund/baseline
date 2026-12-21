@@ -1,6 +1,9 @@
 """Deaths for the In focus cards, where a source has them. NNDSS's weekly tables carry cases, not deaths, so:
 
-- measles: CDC's measles page, "U.S. Deaths" table (deaths so far this year, updated weekly)
+- measles: CDC's measles page, "U.S. Deaths" table (deaths so far this year, updated weekly). The page gives
+  no deaths by week, so each rise in the total is saved under the MMWR week it was seen, in
+  data/processed/measles_deaths.json, for the measles page's deaths chart. That file is also edited by hand:
+  "unplaced" holds deaths not yet put in a week (this year's first 22, which predate the saving).
 - COVID-19 and influenza: NCHS provisional death certificate counts by week (data.cdc.gov r8kw-7aab), summed
   over the respiratory season from MMWR week 40. The latest weeks are incomplete and fill in over the next
   weeks. RSV has no weekly death count there.
@@ -20,6 +23,7 @@ from .flu_peds import SEASON_START_WEEK, page_text, season_of
 
 log = logging.getLogger(__name__)
 OUT = PROCESSED / "deaths.json"
+MEASLES_WEEKS = PROCESSED / "measles_deaths.json"
 MEASLES_URL = "https://www.cdc.gov/measles/data-research/index.html"
 NCHS_DATASET = "r8kw-7aab"
 NCHS_URL = f"https://data.cdc.gov/d/{NCHS_DATASET}"
@@ -35,6 +39,24 @@ def measles_deaths(text: str, year: int) -> int | None:
     if not head or int(head[0]) != year:
         return None
     return int(m.group(2).replace(",", ""))
+
+
+def record_measles_weeks(total: int, year: int, today: dt.date, path: Path = MEASLES_WEEKS) -> dict:
+    """Put any rise in CDC's measles death total into this MMWR week, and return the year's record:
+    {"<week>": deaths reported that week, ..., "unplaced": deaths not yet put in a week}. A total lower than
+    what's recorded (CDC took a death back) changes nothing: fix the file by hand."""
+    data = load_json(path) if path.exists() else {}
+    rec = {k: int(v) for k, v in data.get(str(year), {}).items()}
+    have = sum(rec.values())
+    if total > have:
+        wy, week = mmwr_week_of(today)
+        week = 1 if wy < year else week   # the first days of January can fall in last year's week 52/53
+        rec[str(week)] = rec.get(str(week), 0) + total - have
+        data[str(year)] = dict(sorted(rec.items(), key=lambda kv: (kv[0] == "unplaced", int(kv[0]) if kv[0].isdigit() else 0)))
+        write_if_changed(path, data)
+    elif total < have:
+        log.warning("deaths: CDC's measles total (%s) is below the %s saved by week; fix %s by hand", total, have, path.name)
+    return rec
 
 
 def season_deaths(rows: list[dict], start: str) -> dict | None:
@@ -65,7 +87,7 @@ def season_start(today: dt.date) -> tuple[str, str]:
 
 
 def update(fetch=http_get, soql=None, path: Path = OUT, peds_path: Path = PROCESSED / "flu_peds.json",
-           today: dt.date | None = None) -> bool:
+           today: dt.date | None = None, measles_path: Path = MEASLES_WEEKS) -> bool:
     today = today or now_utc().date()
     old = load_json(path) if path.exists() else {}
     out = {"generated": now_utc().isoformat(), "measles": old.get("measles"), "resp": old.get("resp"),
@@ -77,6 +99,7 @@ def update(fetch=http_get, soql=None, path: Path = OUT, peds_path: Path = PROCES
             log.warning("deaths: couldn't read the measles deaths table")
         else:
             out["measles"] = {"year": today.year, "deaths": n, "source": "CDC", "url": MEASLES_URL}
+            record_measles_weeks(n, today.year, today, measles_path)
     except Exception as exc:
         log.warning("deaths: measles page: %s", str(exc)[:160])
 

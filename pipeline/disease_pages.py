@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import datetime as dt
 import html
+import json
 import math
 import re
 from pathlib import Path
@@ -436,24 +437,50 @@ def mmr_html(m: dict, paths: dict) -> str:
             '<p class="dz-note">CDC SchoolVaxView, reported by states each school year.</p></section>')
 
 
-def watch_body(w: dict, summary: dict, ref: dict, news: list, extra: str = "", kind: str = "Watchlist") -> str:
+def deaths_weekly(rec: dict, n: int) -> list:
+    """A year's record from measles_deaths.json ({"<week>": deaths, "unplaced": k}) as n weekly counts."""
+    out = [0] * n
+    for k, v in rec.items():
+        if k.isdigit() and 1 <= int(k) <= n:
+            out[int(k) - 1] += int(v)
+    return out
+
+
+def watch_body(w: dict, summary: dict, ref: dict, news: list, extra: str = "", kind: str = "Watchlist",
+               deaths: dict | None = None) -> str:
+    """deaths, where a source has them by week: {"weekly", "total", "unplaced", "source"}; adds a cases/deaths
+    switch to the first chart (deaths are US only)."""
     cur = summary["current"]
     states = " · ".join(f'<a href="?area={esc(s["id"])}">{esc(s["name"])}</a> {s["ytd"]:,}' for s in w.get("states", []))
     options = "".join(f'<option value="{esc(a["id"])}">{esc(a["name"])}</option>' for a in summary["areas"])
     late = "1" if w.get("late_weekly") else ""
     more = w.get("n_states", 0) - len(w.get("states", []))
     lag = '<p class="dz-note">Counts for this disease reach CDC weeks late, so recent weeks will fill in.</p>' if w.get("late_weekly") else ""
+    dattr = switch = dstats = ""
+    if deaths:
+        legend = f"Deaths by week reported, {cur['year']} · US · {deaths['source']}"
+        dattr = f' data-deaths="{esc(json.dumps(deaths["weekly"]))}" data-deaths-legend="{esc(legend)}"'
+        switch = ('<div class="filters dz-switch" role="group" aria-label="Chart shows" id="dz-measure">'
+                  '<button type="button" data-m="cases" aria-pressed="true">Cases</button>'
+                  '<button type="button" data-m="deaths" aria-pressed="false">Deaths</button></div>')
+        unplaced = (f'<p class="dz-note">{deaths["unplaced"]:,} of {deaths["total"]:,} not yet placed by week.</p>'
+                    if deaths.get("unplaced") else "")
+        so_far = f"{cur['year']} so far"
+        dstats = (f'<div id="dz-stats-deaths" hidden><div class="dz-stats">{stat(so_far, fmt(deaths["total"]))}'
+                  f'{stat("Last 4 weeks", fmt(deaths["last4"]))}</div>{unplaced}</div>')
     return f"""    <p class="dz-crumb"><a href="/">Home</a> / <a href="/disease/">Index</a></p>
     <h1>{esc(w["name"])}</h1>
     <p class="week-dek">MMWR week {cur["week"]}, {cur["year"]} · {esc(kind)}{' · high priority' if w.get("high_consequence") else ''}</p>
-    <div class="dz-panel" id="dz" data-disease="{esc(w["id"])}" data-kind="watch" data-late="{late}">
+    <div class="dz-panel" id="dz" data-disease="{esc(w["id"])}" data-kind="watch" data-late="{late}"{dattr}>
       <div class="dz-panel-head">
         <label class="dz-pick"><span class="visually-hidden">Area</span><select id="dz-area">{options}</select></label>
-        <span class="dz-legend">Weekly cases, {cur["year"]}</span>
+        {switch}
+        <span class="dz-legend" id="dz-legend">Weekly cases, {cur["year"]}</span>
         {share_btn()}
       </div>
       <div id="dz-chart">{bars_svg(w.get("weekly") or [])}</div>
-      <div class="dz-stats">{stat(f"{cur['year']} so far", fmt(w.get("ytd")), sid="dz-ytd")}{stat(f"By this week of {cur['year'] - 1}", fmt(w.get("prev_ytd")), sid="dz-prev")}{stat("Last 4 weeks", "–" if w.get("late_weekly") else fmt(w.get("last4")), sid="dz-last4")}</div>
+      <div class="dz-stats" id="dz-stats-cases">{stat(f"{cur['year']} so far", fmt(w.get("ytd")), sid="dz-ytd")}{stat(f"By this week of {cur['year'] - 1}", fmt(w.get("prev_ytd")), sid="dz-prev")}{stat("Last 4 weeks", "–" if w.get("late_weekly") else fmt(w.get("last4")), sid="dz-last4")}</div>
+      {dstats}
       {lag}
     </div>
     {extra}

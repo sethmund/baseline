@@ -1386,3 +1386,15 @@ def test_bluesky_skips_old_stories_and_repeats_of_posted_news():
              it("c", "Measles reaches Erie County", "2026-12-17T19:00:00+00:00", "y.com"),
              it("d", "Measles case confirmed at Erie school", "2026-12-20T15:00:00+00:00", "z.com")]
     assert [i["id"] for i in bluesky.new_top(items, posted, stories=stories, now=now)] == ["d"]
+
+
+def test_measles_deaths_by_week(tmp_path):
+    import datetime as dt
+    from pipeline import deaths
+    p = tmp_path / "measles_deaths.json"
+    p.write_text('{"2026": {"unplaced": 22}}')
+    assert deaths.record_measles_weeks(22, 2026, dt.date(2026, 12, 21), p) == {"unplaced": 22}
+    rec = deaths.record_measles_weeks(24, 2026, dt.date(2026, 12, 21), p)   # MMWR week 51 of 2026
+    assert rec == {"51": 2, "unplaced": 22}
+    assert deaths.record_measles_weeks(23, 2026, dt.date(2026, 12, 28), p) == rec   # a lower total changes nothing
+    assert deaths.record_measles_weeks(1, 2027, dt.date(2027, 1, 1), p) == {"1": 1}   # last days of MMWR 2026 week 52

@@ -586,3 +586,4 @@ a.tile-row-n:hover { text-decoration: underline; }
 .tile-news-k { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--on-dark-3); }
 .tile-more { font-family: var(--mono); font-size: 12px; color: var(--hot-dk); margin-top: 8px; }
 @media (max-width: 640px) { .tile-row-more { display: none; } .tile-rows { grid-template-columns: minmax(0, 8em) minmax(40px, 1fr) auto auto; } }
+.dz-pick select:disabled { opacity: 0.5; }

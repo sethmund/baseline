@@ -4,6 +4,8 @@
  * (data-kind="watch") draw weekly bars from the file's "watch" block instead of the baseline band.
  * Respiratory viruses (data-kind="resp") are drawn here for every area: weekly NHSN hospital admissions,
  * from the observed series in the forecast hub files. Forecasts themselves stay on Advanced.
+ * Where the page carries deaths by week (data-deaths, measles), a Cases/Deaths switch redraws the first chart;
+ * deaths are US only, so the area picker is held at the US while deaths show.
  */
 "use strict";
 
@@ -71,11 +73,11 @@
     return svg;
   }
   // Weekly counts as bars, for watchlist diseases (too rare for a baseline); same geometry as bars_svg.
-  function bars(weekly) {
+  function bars(weekly, label) {
     const n = weekly.length, h = 200, bw = W / Math.max(n, 1);
     const top = niceMax(Math.max(1, ...weekly.filter((v) => v)));
     const y = (v) => 16 + h - (v / top) * h;
-    const svg = node("svg", { class: "dz-chart", viewBox: `0 0 ${LEFT + W + 8} ${h + 50}`, role: "img", "aria-label": "Weekly cases this year" });
+    const svg = node("svg", { class: "dz-chart", viewBox: `0 0 ${LEFT + W + 8} ${h + 50}`, role: "img", "aria-label": label || "Weekly cases this year" });
     for (const t of [0, top]) {
       svg.appendChild(node("line", { class: "dz-grid", x1: LEFT, x2: LEFT + W, y1: y(t).toFixed(1), y2: y(t).toFixed(1) }));
       svg.appendChild(node("text", { class: "dz-tick", x: LEFT - 8, y: (y(t) + 4).toFixed(1), "text-anchor": "end" },
@@ -171,12 +173,14 @@
   }
 
   async function show(code, did, panel) {
+    if (panel.dataset.mode === "deaths") return;   // the deaths chart is US only and drawn by the switch
     if (panel.dataset.kind === "resp") return showResp(code, panel);
     const box = document.getElementById("dz-chart");
     try {
       const r = await fetch("/data/areas/" + encodeURIComponent(code) + ".json", { cache: "no-cache" });
       if (!r.ok) throw new Error(r.status);
       const area = await r.json();
+      if (panel.dataset.mode === "deaths") return;   // switched to deaths while this loaded
       if (panel.dataset.kind === "watch") {
         if (!area.watch) throw new Error("no data");
         showWatch(area, did, panel);
@@ -229,6 +233,32 @@
       if (fromUrl !== "US") show(fromUrl, did, panel);
     }
     if (panel.dataset.kind === "resp" && pick.value === "US") show("US", did, panel);   // drawn here, not by the build
+    const sw = document.getElementById("dz-measure");
+    if (sw && panel.dataset.deaths) {
+      const dWeekly = JSON.parse(panel.dataset.deaths);
+      const legend = document.getElementById("dz-legend"), casesLegend = legend.textContent;
+      const setMeasure = (m) => {
+        const dead = m === "deaths";
+        sw.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.m === m)));
+        document.getElementById("dz-stats-cases").hidden = dead;
+        document.getElementById("dz-stats-deaths").hidden = !dead;
+        legend.textContent = dead ? panel.dataset.deathsLegend : casesLegend;
+        pick.disabled = dead;
+        panel.dataset.mode = m;
+        const url = new URL(window.location.href);
+        if (dead) {
+          url.searchParams.set("show", "deaths"); url.searchParams.delete("area");
+          if (pick.value !== "US") pick.value = "US";
+          document.getElementById("dz-chart").replaceChildren(dWeekly.some((v) => v) ? bars(dWeekly, "Weekly deaths this year") : empty("No deaths placed by week yet."));
+        } else {
+          url.searchParams.delete("show");
+          show(pick.value, did, panel);   // redraws the case chart and numbers
+        }
+        history.replaceState(null, "", url);
+      };
+      sw.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => setMeasure(b.dataset.m)));
+      if (new URLSearchParams(window.location.search).get("show") === "deaths") setMeasure("deaths");
+    }
     pick.addEventListener("change", () => {
       const url = new URL(window.location.href);
       if (pick.value === "US") url.searchParams.delete("area"); else url.searchParams.set("area", pick.value);
