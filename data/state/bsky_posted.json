@@ -65,7 +65,9 @@
     "095d0c51b472": "2026-12-20T20:38:02+00:00",
     "51ff076e8c2e": "2026-12-20T20:38:02+00:00",
     "af448c25b90f": "2026-12-21T08:38:01+00:00",
-    "b4678de6bdb2": "2026-12-21T08:38:01+00:00"
+    "b4678de6bdb2": "2026-12-21T08:38:01+00:00",
+    "b6f1de9de735": "2026-12-21T11:37:53+00:00",
+    "b2ba00c487b1": "2026-12-21T11:37:53+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -416,6 +418,20 @@
         "Influenza"
       ],
       "location": "Tennessee"
+    },
+    "b6f1de9de735": {
+      "title": "Bangladesh accounts for nearly half of global Nipah cases, 72% death rate",
+      "pathogens": [
+        "Nipah"
+      ],
+      "location": "Bangladesh"
+    },
+    "b2ba00c487b1": {
+      "title": "Missouri syphilis cases fell dramatically the past 2 years. Health experts aren’t sure why",
+      "pathogens": [
+        "Syphilis"
+      ],
+      "location": "Missouri"
     }
   }
 }
