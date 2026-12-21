@@ -4,6 +4,8 @@
  * (data-kind="watch") draw weekly bars from the file's "watch" block instead of the baseline band.
  * Respiratory viruses (data-kind="resp") are drawn here for every area: weekly NHSN hospital admissions,
  * from the observed series in the forecast hub files. Forecasts themselves stay on Advanced.
+ * Where the page carries deaths by week (data-deaths, measles), a Cases/Deaths switch redraws the first chart;
+ * deaths are US only, so the area picker is held at the US while deaths show.
  */
 "use strict";
 
@@ -71,11 +73,11 @@
     return svg;
   }
   // Weekly counts as bars, for watchlist diseases (too rare for a baseline); same geometry as bars_svg.
-  function bars(weekly) {
+  function bars(weekly, label) {
     const n = weekly.length, h = 200, bw = W / Math.max(n, 1);
     const top = niceMax(Math.max(1, ...weekly.filter((v) => v)));
     const y = (v) => 16 + h - (v / top) * h;
-    const svg = node("svg", { class: "dz-chart", viewBox: `0 0 ${LEFT + W + 8} ${h + 50}`, role: "img", "aria-label": "Weekly cases this year" });
+    const svg = node("svg", { class: "dz-chart", viewBox: `0 0 ${LEFT + W + 8} ${h + 50}`, role: "img", "aria-label": label || "Weekly cases this year" });
     for (const t of [0, top]) {
       svg.appendChild(node("line", { class: "dz-grid", x1: LEFT, x2: LEFT + W, y1: y(t).toFixed(1), y2: y(t).toFixed(1) }));
       svg.appendChild(node("text", { class: "dz-tick", x: LEFT - 8, y: (y(t) + 4).toFixed(1), "text-anchor": "end" },
@@ -160,6 +162,7 @@
       ["dz-last", "dz-chg", "dz-peak"].forEach((id) => set(id, "–"));
       return;
     }
+    if (panel.dataset.mode === "deaths") return;   // switched while this loaded
     box.replaceChildren(respChart(obs));
     const last = obs[obs.length - 1][1], before = obs.length >= 4 ? obs[obs.length - 4][1] : null;
     set("dz-last", fmt(last));
@@ -170,13 +173,66 @@
     if (k) k.textContent = "Highest week, " + shortDay(top[0]);
   }
 
+  // NCHS weekly deaths, last 26 weeks. The latest 3 weeks are drawn lighter: death certificates take weeks to
+  // come in. A null week is one NCHS suppressed (1-9 deaths, states only), marked with a tick on the axis.
+  function deathsChart(series) {
+    const n = series.length, h = 200, LEFT = 84, W = 636, bw = W / Math.max(n, 1);
+    const peak = Math.max(1, ...series.map((o) => o[1] || 0));
+    const top = Math.max(10, niceMax(peak));
+    const x = (i) => LEFT + i * bw, y = (v) => 16 + h - (v / top) * h;
+    const svg = node("svg", { class: "dz-chart", viewBox: `0 0 ${LEFT + W + 8} ${h + 50}`, role: "img",
+      "aria-label": "Weekly deaths, last 26 weeks" });
+    for (const t of [0, top / 2, top]) {
+      svg.appendChild(node("line", { class: "dz-grid", x1: LEFT, x2: LEFT + W, y1: y(t).toFixed(1), y2: y(t).toFixed(1) }));
+      svg.appendChild(node("text", { class: "dz-tick", x: LEFT - 8, y: (y(t) + 4).toFixed(1), "text-anchor": "end" },
+        t >= 1000 ? Math.round(t / 10) / 100 + "k" : String(Math.round(t * 100) / 100)));
+    }
+    series.forEach((o, i) => {
+      const cls = "dz-bar" + (i >= n - 3 ? " dz-inc" : "");
+      if (o[1] === null) svg.appendChild(node("rect", { class: "dz-sup", x: (x(i) + 1).toFixed(1), y: (16 + h - 3).toFixed(1),
+        width: Math.max(bw - 2, 0.5).toFixed(1), height: 3 }));
+      else if (o[1]) svg.appendChild(node("rect", { class: cls, x: (x(i) + 1).toFixed(1), y: y(o[1]).toFixed(1),
+        width: Math.max(bw - 2, 0.5).toFixed(1), height: (16 + h - y(o[1])).toFixed(1) }));
+    });
+    [[0, "start", x(0)], [n - 1, "end", x(n - 1) + bw]].forEach(([i, anchor, tx]) => {
+      if (n) svg.appendChild(node("text", { class: "dz-tick", x: tx.toFixed(1), y: h + 40, "text-anchor": anchor }, shortDay(series[i][0])));
+    });
+    return svg;
+  }
+  async function showRespDeaths(code, panel) {
+    const box = document.getElementById("dz-chart");
+    const set = (id, v) => { const n = document.getElementById(id); if (n) n.textContent = v; };
+    const d = await getJson(panel.dataset.deathsFile);
+    if (panel.dataset.mode !== "deaths") return;
+    const series = (d && d.areas[code] && d.areas[code][panel.dataset.hub]) || [];
+    if (!series.length) {
+      box.replaceChildren(empty("No death data for this area."));
+      set("dz-d-season", "–"); set("dz-d-peak", "–");
+      return;
+    }
+    box.replaceChildren(deathsChart(series));
+    const season = series.filter((o) => o[0] >= d.season_start);
+    const known = season.filter((o) => o[1] !== null);
+    set("dz-d-season", (known.length < season.length ? "≥ " : "") + fmt(known.reduce((a, o) => a + o[1], 0)));
+    const withN = series.filter((o) => o[1] !== null);
+    const top = withN.length ? withN.reduce((a, o) => (o[1] > a[1] ? o : a), withN[0]) : null;
+    set("dz-d-peak", top ? fmt(top[1]) : "–");
+    const k = document.getElementById("dz-d-peak").previousElementSibling;
+    if (k) k.textContent = top ? "Highest week, " + shortDay(top[0]) : "Highest week";
+  }
+
   async function show(code, did, panel) {
+    if (panel.dataset.mode === "deaths") {
+      if (panel.dataset.deathsFile) return showRespDeaths(code, panel);
+      return;   // measles: the deaths chart is US only and drawn by the switch
+    }
     if (panel.dataset.kind === "resp") return showResp(code, panel);
     const box = document.getElementById("dz-chart");
     try {
       const r = await fetch("/data/areas/" + encodeURIComponent(code) + ".json", { cache: "no-cache" });
       if (!r.ok) throw new Error(r.status);
       const area = await r.json();
+      if (panel.dataset.mode === "deaths") return;   // switched to deaths while this loaded
       if (panel.dataset.kind === "watch") {
         if (!area.watch) throw new Error("no data");
         showWatch(area, did, panel);
@@ -229,6 +285,35 @@
       if (fromUrl !== "US") show(fromUrl, did, panel);
     }
     if (panel.dataset.kind === "resp" && pick.value === "US") show("US", did, panel);   // drawn here, not by the build
+    const sw = document.getElementById("dz-measure");
+    if (sw) {
+      const inline = panel.dataset.deaths ? JSON.parse(panel.dataset.deaths) : null;   // measles: US only, in the page
+      const legend = document.getElementById("dz-legend"), casesLegend = legend.textContent;
+      const setMeasure = (m) => {
+        const dead = m === "deaths";
+        sw.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.m === m)));
+        document.getElementById("dz-stats-cases").hidden = dead;
+        document.getElementById("dz-stats-deaths").hidden = !dead;
+        const note = document.getElementById("dz-note-cases");
+        if (note) note.hidden = dead;
+        legend.textContent = dead ? panel.dataset.deathsLegend : casesLegend;
+        panel.dataset.mode = m;
+        const url = new URL(window.location.href);
+        if (dead) url.searchParams.set("show", "deaths"); else url.searchParams.delete("show");
+        if (inline) {
+          pick.disabled = dead;
+          if (dead && pick.value !== "US") { pick.value = "US"; url.searchParams.delete("area"); }
+        }
+        history.replaceState(null, "", url);
+        if (dead && inline) {
+          document.getElementById("dz-chart").replaceChildren(inline.some((v) => v) ? bars(inline, "Weekly deaths this year") : empty("No deaths placed by week yet."));
+        } else {
+          show(pick.value, did, panel);
+        }
+      };
+      sw.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => setMeasure(b.dataset.m)));
+      if (new URLSearchParams(window.location.search).get("show") === "deaths") setMeasure("deaths");
+    }
     pick.addEventListener("change", () => {
       const url = new URL(window.location.href);
       if (pick.value === "US") url.searchParams.delete("area"); else url.searchParams.set("area", pick.value);

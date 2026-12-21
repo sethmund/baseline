@@ -439,11 +439,12 @@
         el("span", { class: "tile-num", text: fmtNum(w.ytd) }),
         big && w.ratio ? el("span", { class: "tile-ratio", text: w.ratio + "× last year" }) : null,
         el("span", { class: "tile-vs", text: since(w.prev_ytd) }),
-        deaths[w.id] && deaths[w.id].year === summary.current.year
-          ? deathLine(fmtNum(deaths[w.id].deaths) + (deaths[w.id].deaths === 1 ? " death" : " deaths") + " this year · " + (deaths[w.id].source || "CDC")) : null,
         weekly ? el("span", { class: "tile-vs", text: fmtNum(w.last4) + " in the last 4 weeks" }) : null,
         weekly ? weeklyBars(w.weekly, big ? COUNT_DK : cssVar("--on-dark-2", "#c3d2cd"), big ? 64 : 36) : null,
         weekly && big ? weekAxis(w.weekly.length) : null,
+        // under the case lines and their chart, so the 4-week line doesn't read as a count of deaths
+        deaths[w.id] && deaths[w.id].year === summary.current.year
+          ? deathLine(fmtNum(deaths[w.id].deaths) + (deaths[w.id].deaths === 1 ? " death" : " deaths") + " this year · " + (deaths[w.id].source || "CDC")) : null,
         big ? leadStates(w) : where ? el("span", { class: "tile-where", text: where + (more > 0 ? " · +" + more + " more" : "") }) : null,
         big ? el("span", { class: "tile-more", text: "Details →" }) : null);
     };

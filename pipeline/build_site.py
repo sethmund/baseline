@@ -13,7 +13,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
 from . import disease_pages, news, og_image, share_cards
-from .common import CONFIG, CONTENT, PROCESSED, SITE, WEB, is_safe_url, load_json, now_utc, write_json
+from .common import CONFIG, CONTENT, PROCESSED, SITE, WEB, is_safe_url, load_json, mmwr_week_of, now_utc, write_json
 
 log = logging.getLogger(__name__)
 DATA_FILES = ["baseline.json", "news.json", "note.json", "flu.json",
@@ -440,7 +440,17 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
             if did == "measles" and (data_dir / "vaccines.json").exists():
                 extra = disease_pages.mmr_html(load_json(data_dir / "vaccines.json").get("measles"), share_cards.state_paths())
             kind = "Notifiable condition" if did in other_ids else "Watchlist"
-            body = disease_pages.watch_body(dict(w, name=name), summary, ref, news, extra, kind=kind)
+            dz_deaths = None
+            if did == "measles" and (data_dir / "measles_deaths.json").exists() and (data_dir / "deaths.json").exists():
+                m = load_json(data_dir / "deaths.json").get("measles") or {}
+                rec = load_json(data_dir / "measles_deaths.json").get(str(cur["year"]))
+                if rec is not None and m.get("year") == cur["year"]:
+                    weekly = disease_pages.deaths_weekly(rec, len(w.get("weekly") or []) or 52)
+                    wy, wk = mmwr_week_of(now_utc().date())
+                    now_week = wk if wy == cur["year"] else len(weekly)   # the 4 weeks up to this week, as reported
+                    dz_deaths = {"weekly": weekly, "total": m["deaths"], "unplaced": int(rec.get("unplaced", 0)),
+                                 "last4": sum(weekly[max(now_week - 4, 0):now_week]), "source": m.get("source", "CDC")}
+            body = disease_pages.watch_body(dict(w, name=name), summary, ref, news, extra, kind=kind, deaths=dz_deaths)
             label, cls = f"{w.get('ytd') or 0:,} this year", ""
             line = f"{w.get('ytd') or 0:,} US cases in {cur['year']} · {w.get('prev_ytd') or 0:,} by now last year"
             card = og_image.disease_card_html(cfg["title"], cfg["base_url"], name, line, "", weekly=w.get("weekly") or [])
@@ -475,7 +485,8 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
         did = v["id"]
         ref = disease_pages.load_reference(did)
         covered |= set(ref["meta"].get("news") or [v["name"]])
-        body = disease_pages.resp_body(v, info, ref, news)
+        body = disease_pages.resp_body(v, info, ref, news,
+                                       deaths=v["id"] in ("covid", "flu") and (data_dir / "resp_deaths.json").exists())
         line = f"{round(info['last']):,} hospital admissions, week ending {disease_pages.fmt_day(info['last_date'])}"
         if info["change"] is not None:
             line += f" · {disease_pages.resp_label(info).lower()}"
@@ -612,7 +623,7 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
             shutil.copy2(src, out / "data" / name)
         else:
             missing.append(name)
-    for name in ("forecasts_states.json",):   # loaded only when a state is picked; fine if absent
+    for name in ("forecasts_states.json", "resp_deaths.json"):   # loaded only on demand; fine if absent
         if (data_dir / name).exists():
             shutil.copy2(data_dir / name, out / "data" / name)
     for f in sorted((data_dir / "areas").glob("*.json")):

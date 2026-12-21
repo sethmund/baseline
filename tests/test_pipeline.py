@@ -1346,13 +1346,16 @@ def test_deaths_for_in_focus(tmp_path):
     # a failed source keeps its last value
     path = tmp_path / "deaths.json"
     page = b"<h3>U.S. Deaths</h3><table><tr><th></th><th>2026</th><th>2025</th></tr><tr><td>Total Deaths</td><td>22*</td></tr></table>"
+    side = dict(measles_path=tmp_path / "m.json", resp_path=tmp_path / "r.json")   # never the real data files
     deaths.update(fetch=lambda u: page, soql=lambda d, p: [row("2026-10-10", "187", "98")], path=path,
-                  peds_path=tmp_path / "none.json", today=dt.date(2026, 12, 20))
+                  peds_path=tmp_path / "none.json", today=dt.date(2026, 12, 20), **side)
     def boom(*a):
         raise OSError("down")
-    deaths.update(fetch=boom, soql=boom, path=path, peds_path=tmp_path / "none.json", today=dt.date(2026, 12, 21))
+    deaths.update(fetch=boom, soql=boom, path=path, peds_path=tmp_path / "none.json", today=dt.date(2026, 12, 21), **side)
     out = load_json(path)
     assert out["measles"]["deaths"] == 22 and out["resp"]["covid"] == 187
+    assert load_json(tmp_path / "m.json") == {"2026": {"51": 22}}
+    assert load_json(tmp_path / "r.json")["areas"]["US"]["flu"] == [["2026-10-10", 98]]
 
 
 def test_old_death_count_under_a_new_headline_is_dropped(tmp_path):
@@ -1386,3 +1389,32 @@ def test_bluesky_skips_old_stories_and_repeats_of_posted_news():
              it("c", "Measles reaches Erie County", "2026-12-17T19:00:00+00:00", "y.com"),
              it("d", "Measles case confirmed at Erie school", "2026-12-20T15:00:00+00:00", "z.com")]
     assert [i["id"] for i in bluesky.new_top(items, posted, stories=stories, now=now)] == ["d"]
+
+
+def test_measles_deaths_by_week(tmp_path):
+    import datetime as dt
+    from pipeline import deaths
+    p = tmp_path / "measles_deaths.json"
+    p.write_text('{"2026": {"unplaced": 22}}')
+    assert deaths.record_measles_weeks(22, 2026, dt.date(2026, 12, 21), p) == {"unplaced": 22}
+    rec = deaths.record_measles_weeks(24, 2026, dt.date(2026, 12, 21), p)   # MMWR week 51 of 2026
+    assert rec == {"51": 2, "unplaced": 22}
+    assert deaths.record_measles_weeks(23, 2026, dt.date(2026, 12, 28), p) == rec   # a lower total changes nothing
+    assert deaths.record_measles_weeks(1, 2027, dt.date(2027, 1, 1), p) == {"1": 1}   # last days of MMWR 2026 week 52
+
+
+def test_resp_deaths_series():
+    from pipeline import deaths
+    row = lambda st, end, c, f: {"group": "By Week", "state": st, "end_date": end + "T00:00:00.000",   # noqa: E731
+                                 **({"covid_19_deaths": str(c)} if c is not None else {}),
+                                 **({"influenza_deaths": str(f)} if f is not None else {})}
+    rows = [row("United States", "2026-12-05", 300, 400), row("United States", "2026-12-12", 250, 380),
+            row("Alaska", "2026-12-12", None, 12), row("New York", "2026-12-12", 20, 30),
+            row("New York City", "2026-12-12", 10, None), row("United States", "2026-01-03", 1, 1),
+            {"group": "By Month", "state": "United States", "end_date": "2026-12-31"}]
+    got = deaths.resp_series(rows, "2026-06-01", "2026-10-04")
+    assert got["season_start"] == "2026-10-04"
+    assert got["areas"]["US"]["covid"] == [["2026-12-05", 300], ["2026-12-12", 250]]
+    assert got["areas"]["AK"] == {"covid": [["2026-12-12", None]], "flu": [["2026-12-12", 12]]}
+    assert got["areas"]["NY"] == {"covid": [["2026-12-12", 30]], "flu": [["2026-12-12", None]]}
+    assert "NYC" not in got["areas"]
