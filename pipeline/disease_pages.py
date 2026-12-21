@@ -460,9 +460,7 @@ def watch_body(w: dict, summary: dict, ref: dict, news: list, extra: str = "", k
     if deaths:
         legend = f"Deaths by week reported, {cur['year']} · US · {deaths['source']}"
         dattr = f' data-deaths="{esc(json.dumps(deaths["weekly"]))}" data-deaths-legend="{esc(legend)}"'
-        switch = ('<div class="filters dz-switch" role="group" aria-label="Chart shows" id="dz-measure">'
-                  '<button type="button" data-m="cases" aria-pressed="true">Cases</button>'
-                  '<button type="button" data-m="deaths" aria-pressed="false">Deaths</button></div>')
+        switch = deaths_switch().replace("{cases}", "Cases")
         unplaced = (f'<p class="dz-note">{deaths["unplaced"]:,} of {deaths["total"]:,} not yet placed by week.</p>'
                     if deaths.get("unplaced") else "")
         so_far = f"{cur['year']} so far"
@@ -528,25 +526,42 @@ def resp_label(info: dict) -> str:
     return "–" if c is None else ("Up " if c > 0 else "Down ") + f"{abs(c)}% in 3 weeks"
 
 
-def resp_body(v: dict, info: dict, ref: dict, news: list) -> str:
+def deaths_switch() -> str:
+    return ('<div class="filters dz-switch" role="group" aria-label="Chart shows" id="dz-measure">'
+            '<button type="button" data-m="cases" aria-pressed="true">{cases}</button>'
+            '<button type="button" data-m="deaths" aria-pressed="false">Deaths</button></div>')
+
+
+def resp_body(v: dict, info: dict, ref: dict, news: list, deaths: bool = False) -> str:
+    """deaths: add a hospital admissions/deaths switch (NCHS weekly deaths, data/resp_deaths.json)."""
     states = sorted(FIPS_POSTAL.values(), key=lambda c: STATE_NAMES.get(c, c))
     options = '<option value="US">United States</option>' + "".join(
         f'<option value="{esc(c)}">{esc(STATE_NAMES.get(c, c))}</option>' for c in states)
     peak_i = max(range(len(info["weekly"])), key=lambda i: info["weekly"][i])
     peak = f"{round(info['weekly'][peak_i]):,}"
     peak_k = f"Highest week, {fmt_day(info['dates'][peak_i])}"
+    dattr = switch = dstats = ""
+    if deaths:
+        dattr = (' data-deaths-file="resp_deaths.json" data-deaths-legend="Weekly deaths · NCHS provisional"')
+        switch = deaths_switch().replace("{cases}", "Admissions")
+        dstats = ('<div id="dz-stats-deaths" hidden><div class="dz-stats">'
+                  f'{stat("This season", "–", sid="dz-d-season")}{stat("Highest week", "–", sid="dz-d-peak")}</div>'
+                  '<p class="dz-note">Latest weeks are incomplete (lighter bars). NCHS hides state weeks with 1–9 deaths '
+                  '(marked on the axis).</p></div>')
     return f"""    <p class="dz-crumb"><a href="/">Home</a> / <a href="/disease/">Index</a></p>
     <h1>{esc(v["name"])}</h1>
     <p class="week-dek">Week ending {fmt_day(info["last_date"])} · Respiratory</p>
-    <div class="dz-panel" id="dz" data-disease="{esc(v["id"])}" data-kind="resp" data-hub="{esc(v["hub"])}">
+    <div class="dz-panel" id="dz" data-disease="{esc(v["id"])}" data-kind="resp" data-hub="{esc(v["hub"])}"{dattr}>
       <div class="dz-panel-head">
         <label class="dz-pick"><span class="visually-hidden">Area</span><select id="dz-area">{options}</select></label>
-        <span class="dz-legend">Weekly hospital admissions, last 26 weeks</span>
+        {switch}
+        <span class="dz-legend" id="dz-legend">Weekly hospital admissions, last 26 weeks</span>
         {share_btn()}
       </div>
       <div id="dz-chart"><noscript><p class="empty">The chart needs JavaScript.</p></noscript></div>
-      <div class="dz-stats">{stat("Latest week", f"{round(info['last']):,}", sid="dz-last")}{stat("3-week change", resp_label(info).replace(" in 3 weeks", ""), sid="dz-chg")}{stat(peak_k, peak, sid="dz-peak")}</div>
-      <p class="dz-note">New admissions with lab-confirmed {esc(v["name"] if v["id"] != "flu" else "influenza")}, reported weekly by hospitals to CDC's NHSN. Forecasts, Rt, wastewater and vaccination coverage are on <a href="/advanced/{esc(v["id"])}/">Advanced</a>.</p>
+      <div class="dz-stats" id="dz-stats-cases">{stat("Latest week", f"{round(info['last']):,}", sid="dz-last")}{stat("3-week change", resp_label(info).replace(" in 3 weeks", ""), sid="dz-chg")}{stat(peak_k, peak, sid="dz-peak")}</div>
+      {dstats}
+      <p class="dz-note" id="dz-note-cases">New admissions with lab-confirmed {esc(v["name"] if v["id"] != "flu" else "influenza")}, reported weekly by hospitals to CDC's NHSN. Forecasts, Rt, wastewater and vaccination coverage are on <a href="/advanced/{esc(v["id"])}/">Advanced</a>.</p>
     </div>
     {news_html(news_for(ref["meta"], v["name"], news, n=NEWS_ALL))}
     {reference_html(ref)}"""

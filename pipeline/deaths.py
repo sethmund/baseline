@@ -9,6 +9,9 @@
   weeks. RSV has no weekly death count there.
 - influenza in children: the season total from CDC FluView (flu_peds.json)
 
+The NCHS weeks also go, for the US and each state, to resp_deaths.json: the COVID-19 and flu pages' deaths
+chart (last 26 weeks). NCHS suppresses state weeks with 1-9 deaths (the field is missing); those are kept as null.
+
 A source that can't be read keeps its last value, so one failure never blanks a card.
 """
 from __future__ import annotations
@@ -24,6 +27,8 @@ from .flu_peds import SEASON_START_WEEK, page_text, season_of
 log = logging.getLogger(__name__)
 OUT = PROCESSED / "deaths.json"
 MEASLES_WEEKS = PROCESSED / "measles_deaths.json"
+RESP_OUT = PROCESSED / "resp_deaths.json"
+RESP_WEEKS = 26
 MEASLES_URL = "https://www.cdc.gov/measles/data-research/index.html"
 NCHS_DATASET = "r8kw-7aab"
 NCHS_URL = f"https://data.cdc.gov/d/{NCHS_DATASET}"
@@ -73,6 +78,31 @@ def season_deaths(rows: list[dict], start: str) -> dict | None:
             "as_of": (weeks[-1].get("data_as_of") or "")[:10]}
 
 
+def resp_series(rows: list[dict], start: str, season_start_date: str) -> dict:
+    """NCHS weekly rows (all areas) as {"areas": {code: {"covid": [[end_date, n|None], ...], "flu": [...]}}}.
+    New York City is added into New York; a week where either is suppressed is suppressed."""
+    from .resp import STATE_NAMES
+    by_name = {v: k for k, v in STATE_NAMES.items() if k != "NYC"}
+    by_name.update({"United States": "US", "New York City": "NYC"})
+    num = lambda v: int(float(v)) if v not in (None, "") else None   # noqa: E731
+    got: dict = {}
+    for r in rows:
+        code, end = by_name.get(r.get("state", "")), (r.get("end_date") or "")[:10]
+        if r.get("group") != "By Week" or not code or end < start:
+            continue
+        got.setdefault(code, {})[end] = (num(r.get("covid_19_deaths")), num(r.get("influenza_deaths")))
+    if "NYC" in got and "NY" in got:
+        nyc = got.pop("NYC")
+        add = lambda a, b: None if a is None or b is None else a + b   # noqa: E731
+        got["NY"] = {d: tuple(add(a, b) for a, b in zip(v, nyc.get(d, (0, 0)))) for d, v in got["NY"].items()}
+    got.pop("NYC", None)
+    areas = {}
+    for code, weeks in got.items():
+        days = sorted(weeks)[-RESP_WEEKS:]
+        areas[code] = {"covid": [[d, weeks[d][0]] for d in days], "flu": [[d, weeks[d][1]] for d in days]}
+    return {"season_start": season_start_date, "areas": areas}
+
+
 def season_start(today: dt.date) -> tuple[str, str]:
     """The season name and the end date of its MMWR week 40."""
     year, week = mmwr_week_of(today)
@@ -87,7 +117,8 @@ def season_start(today: dt.date) -> tuple[str, str]:
 
 
 def update(fetch=http_get, soql=None, path: Path = OUT, peds_path: Path = PROCESSED / "flu_peds.json",
-           today: dt.date | None = None, measles_path: Path = MEASLES_WEEKS) -> bool:
+           today: dt.date | None = None, measles_path: Path = MEASLES_WEEKS,
+           resp_path: Path = RESP_OUT) -> bool:
     today = today or now_utc().date()
     old = load_json(path) if path.exists() else {}
     out = {"generated": now_utc().isoformat(), "measles": old.get("measles"), "resp": old.get("resp"),
@@ -107,9 +138,14 @@ def update(fetch=http_get, soql=None, path: Path = OUT, peds_path: Path = PROCES
     try:
         if soql is None:
             from .resp import soql
-        rows = soql(NCHS_DATASET, {"$where": f"state = 'United States' AND group = 'By Week' AND end_date >= '{start}'",
-                                   "$limit": "100"})
+        first = min(start, (today - dt.timedelta(weeks=RESP_WEEKS + 2)).isoformat())
+        rows = soql(NCHS_DATASET, {"$where": f"group = 'By Week' AND end_date >= '{first}'", "$limit": "10000"})
         got = season_deaths(rows, start)
+        series = resp_series(rows, first, start)
+        if series["areas"].get("US"):
+            as_of = max((r.get("data_as_of") or "")[:10] for r in rows)
+            write_if_changed(resp_path, {"generated": now_utc().isoformat(), "as_of": as_of, **series,
+                                         "source": "NCHS provisional death certificates", "url": NCHS_URL})
         if got:
             out["resp"] = {"season": season, **got, "source": "NCHS provisional death certificates", "url": NCHS_URL}
     except Exception as exc:
