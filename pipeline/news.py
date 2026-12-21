@@ -155,11 +155,32 @@ NAMED_FOR_PLACE = re.compile(
     r"|(?i:\bColorado tick fever|\bCrimean[- ]Congo|\bSt\.? Louis encephalitis)")
 
 
+# what a state's people are called ("Two more Pennsylvanians die from measles"); left out where the word is
+# also a newspaper or something else (Oregonian, Tennessean, Oklahoman, New Yorker, Hawaiian, Georgian)
+STATE_DEMONYMS = {
+    "Pennsylvanian": "Pennsylvania", "Hoosier": "Indiana", "Texan": "Texas", "Ohioan": "Ohio", "Floridian": "Florida",
+    "Californian": "California", "Coloradan": "Colorado", "Minnesotan": "Minnesota", "Michigander": "Michigan",
+    "Wisconsinite": "Wisconsin", "Utahn": "Utah", "Arizonan": "Arizona", "Kentuckian": "Kentucky", "Iowan": "Iowa",
+    "Kansan": "Kansas", "Nebraskan": "Nebraska", "Alabamian": "Alabama", "Louisianan": "Louisiana",
+    "Mississippian": "Mississippi", "Nevadan": "Nevada", "Idahoan": "Idaho", "Montanan": "Montana",
+    "Alaskan": "Alaska", "Marylander": "Maryland", "Vermonter": "Vermont", "Mainer": "Maine",
+    "New Mexican": "New Mexico", "Arkansan": "Arkansas", "Illinoisan": "Illinois", "Delawarean": "Delaware",
+    "South Carolinian": "South Carolina", "North Carolinian": "North Carolina", "Virginian": "Virginia",
+    "West Virginian": "West Virginia", "Missourian": "Missouri", "Connecticuter": "Connecticut",
+    "New Jerseyan": "New Jersey", "Rhode Islander": "Rhode Island", "North Dakotan": "North Dakota",
+    "South Dakotan": "South Dakota", "Wyomingite": "Wyoming", "Washingtonian": "Washington",
+}
+_DEMONYM_RX = [(re.compile(rf"\b{re.escape(k)}s?\b"), v) for k, v in sorted(STATE_DEMONYMS.items(), key=lambda kv: -len(kv[0]))]
+
+
 def find_location(title: str, countries) -> str:
     title = NAMED_FOR_PLACE.sub(" ", title)
     for s in STATES:
         if re.search(rf"\b{re.escape(s)}\b", title):
             return s
+    for rx, state in _DEMONYM_RX:
+        if rx.search(title):
+            return state
     for rx, state in us_city_terms():
         if rx.search(title):
             return state
@@ -199,7 +220,7 @@ DEATH_RX = [
     re.compile(r"\bdeaths?\s+(?:in\s+[A-Z][\w.]*(?:\s+[A-Z][\w.]*)?\s+|have\s+|now\s+)?"
                r"(?:tops?|exceeds?|surpass(?:es)?|reach(?:es)?|rises? to|climbs? to|hits?|pass(?:es)?)\s+"
                + _N + r"(?!\d|,\d)(?!\s*(?:cases|infections|people|patients))", re.I),                  # deaths top 6,000
-    re.compile(r"\bdeath toll\b[\w\s]{0,12}?\b(?:to|at|reaches|hits|of)\s+" + _N, re.I),      # death toll reaches 535
+    re.compile(r"\bdeath toll\b[\w\s]{0,12}?\b(?:to|at|reaches|hits|of|now|is)\s+" + _N + r"(?!\s*(?:cases|infections))", re.I),  # death toll reaches 535, death toll now 11
     re.compile(r"(?<![\w.,-])" + _N + r"\s+(?!(?:more|new|additional|further|other)\b)(?:[A-Za-z]+\s){0,2}?deaths?\b", re.I),    # 83 deaths, 1 death
 ]
 
@@ -623,6 +644,23 @@ def below_min(i: dict, cfg: dict) -> bool:
     return i["score"] - favor < cfg["min_score"]
 
 
+def old_death_report(i: dict, pairs: dict, cfg: dict) -> str:
+    """For a stored story: the death count its headline gives (exactly; a smaller count from another province isn't
+    a repeat) was first reported by another story at least repeat_hours earlier. "First death" stories aren't
+    checked: those are usually about what came after it. Returns a note saying when, or "" when the story is news (or is that first report)."""
+    deaths, national = death_count(i["title"])
+    if not deaths or national or not i.get("pathogens") or not i.get("location"):
+        return ""
+    p = pairs.get(f"{i['pathogens'][0]}|{i['location']}") or {}
+    ref = p.get("deaths_ref") or {}
+    if deaths < 2 or p.get("max_deaths", 0) != deaths or not ref.get("url") or ref["url"] == i.get("url"):
+        return ""
+    cut = (dt.datetime.fromisoformat(i["published_at"]) - dt.timedelta(hours=cfg.get("repeat_hours", 24))).isoformat()
+    if ref.get("published_at", i["published_at"]) > cut:
+        return ""
+    return f"{deaths} deaths first reported {ref['published_at'][:10]} ({ref.get('outlet', '')})"
+
+
 LEGACY_WEIGHTS = {"local": 1.0}   # tier weights stories were scored with before an item recorded its own
 
 
@@ -757,6 +795,11 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
                     i["base_score"] = round(i["base_score"] - boost, 3)
         if unplaceable_county(i["location"], i["domain"], i["outlet"]):
             drop(i, "unplaceable_county", f"{i['location']}; removed from the list")
+            del kept[k]
+            continue
+        stale = old_death_report(i, st["pairs"], cfg)
+        if stale and not ov.get("pin"):
+            drop(i, "old_news", stale + "; removed from the list")
             del kept[k]
             continue
         was = i.get("topic") == "policy"
@@ -950,6 +993,15 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if death_update:
             score += cfg.get("death_update_boost", 0.0)
             hits.append("death_update")
+        # the same death count an earlier report already gave, days later: old news under a new headline (a
+        # station posting Wednesday's "death toll now 11" on Sunday), unless it's the same story rescored
+        ref = (prev or {}).get("deaths_ref") or {}
+        if (pair_key and deaths >= 2 and deaths == (prev or {}).get("max_deaths") and not ov.get("pin")
+                and ref.get("url") not in (None, r["link"])
+                and ref.get("published_at", own) <= (r["published"] - dt.timedelta(hours=cfg.get("repeat_hours", 24))).isoformat()):
+            drop(r, "old_news", f"{deaths} deaths first reported {ref['published_at'][:10]} ({ref.get('outlet', '')})",
+                 score=round(score, 2), score_reasons=hits)
+            continue
         if ov.get("pin"):
             score += 100
         item["score"], item["is_novel"], item["score_reasons"] = round(score, 2), novel, hits
