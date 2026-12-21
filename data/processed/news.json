@@ -14,7 +14,7 @@
     "location": "China",
     "score": 14.5,
     "is_novel": true,
-    "related": 180,
+    "related": 181,
     "score_reasons": [
       "mortality",
       "policy",
@@ -23,6 +23,30 @@
     "ref": "",
     "topic": "",
     "base_score": 11.5
+  },
+  {
+    "id": "af448c25b90f",
+    "title": "DRC Ebola outbreak death toll reaches 6,800 as armed violence hinders response",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQVJXWmNOSW1OQzRqb3RZNlFvMVdjdTlYa2JvUERvOG9TRmhTZVJXdXF1MGVRQ3AtWkd3MUtlTjdjOFM4a2hqTUxHQTBDeXlrMUN5V2JqUWxqRVRYVE1EU00tNGl4UFQ1Nm02bUZpQkV5Vkx5azZzY3h2Q2V1ZmdMWGlZUm9vek1EM0llNERFU3o1cUlVeFU4ZlZjZzVLOXI4YjlqcFFCMzI5dVN0UHlreXlmTk5PUGZaUm5PYVFTRTM5RDla?oc=5",
+    "domain": "thepeninsulaqatar.com",
+    "outlet": "The Peninsula Qatar",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-20T19:40:35+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Congo",
+    "score": 7.75,
+    "is_novel": false,
+    "related": 5,
+    "score_reasons": [
+      "mortality",
+      "death_update"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
   },
   {
     "id": "095d0c51b472",
@@ -143,29 +167,6 @@
     "ref": "",
     "topic": "",
     "base_score": 9.5
-  },
-  {
-    "id": "1bd0a3f5db34",
-    "title": "WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbW4wanZDU0k1N3E4bVFOd0NtWmFoX0ZuTWN4amktaWQ0d0N4ZWxrcmJCOU1GcmxfVU1fTFlYQTNMaEZWY0Z4cndMQzhZYzFIcV9MenRnUzNVOHZDZVNTdDlONWNnT2NUNHZyTk5TREE3ZlBKRjlkNzUyRk50cnhyM09zb1JDd085TDRtempNbTZHYkhqWGwwUHVfNGg4Vm1YdkFSZFNNcWxKRy1IcGc?oc=5",
-    "domain": "apnews.com",
-    "outlet": "AP News",
-    "tier": "wire",
-    "tier_w": 2.5,
-    "published_at": "2026-12-20T16:34:00+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 4,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
   },
   {
     "id": "93b5298e0e08",
@@ -544,6 +545,29 @@
     "tier_w": 3.0
   },
   {
+    "id": "2bed2655bafa",
+    "title": "Cholera outbreak in central Mozambique leaves 150 hospitalized",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcVAycDItTU4xdl9EOW9JaHBLYy1CS1JTemthUHlEVV9PbFNRbnhuOU9QVWUyc19WMWVkSTdsTDdvQmxTYXBhVkZ1TGpEMVlybVpSTW1fQnNyd0Y1c0FFOW5IQmtYX2VycGM1bmFkcUV2cUhSUUV2YzZMbEFRM3E1SF9ITkF0RG5Kc2xfQ0NSb0JEMnYtTUNidzZJRXNKeUk?oc=5",
+    "domain": "apnews.com",
+    "outlet": "AP News",
+    "tier": "wire",
+    "published_at": "2026-12-18T11:50:00+00:00",
+    "pathogens": [
+      "Cholera"
+    ],
+    "location": "Mozambique",
+    "score": 8.5,
+    "is_novel": true,
+    "related": 55,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5,
+    "tier_w": 2.5
+  },
+  {
     "id": "c563b533f142",
     "title": "Global health funding cuts raise concerns over Europe's security, report warns",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ2VVUlNBRUFvSXRXSTdXSG9SX25GVE5maHJEMXVTanFYZ2ZnSnJlT2ttN3dTNnVxMkc2cVBQNW9vYlk3QnRfNWFxenF1MXExUFBiOUtNaWVVdXd6MU1aemJjNHFBcjlZWnRwNDRENmRNLTVuWFRDdUYza1NhQWhYbXdKWDE0bTBhM1hBT3AxeU83VjY2R1RKdGZTWnhqaU1TN2RXM2pQcER6MkF1ZEd0SlVn?oc=5",
@@ -612,6 +636,27 @@
     "base_score": 4.5
   },
   {
+    "id": "5af830f32c7c",
+    "title": "Alarming warning on spread of tropical diseases exposes folly of UK global health cuts",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSEZvaG5IdkJkVVBEZFFFWjdMRGx6aDlXNUFQVDlvZkt2NjFrRE9ENklobFlmdGgyVlJtbWI2SUU3M3QwampTenhRSjJhN3phaU5mUmxydnhpby1XbUtmSGtVVDVhNEJ1VHNqMTdHdjU1ckRkRF9EWVBBenJab2tSZ3YtNThRXzVsUVVDWl9hdHVNVXAz?oc=5",
+    "domain": "independent.co.uk",
+    "outlet": "The Independent",
+    "tier": "national",
+    "published_at": "2026-12-20T06:00:00+00:00",
+    "pathogens": [],
+    "location": "United Kingdom",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5,
+    "tier_w": 2.0
+  },
+  {
     "id": "084d29cd27f8",
     "title": "Kenya races to trace all contacts after first Ebola death, WHO official says",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanNzMHZsTVRYWVU1eThucDZUcWJhaFE3cG56S0pPaFhBSlRBZnNtalIzdTN2clBfWFhfVDF1WklodXpDU2FJdGdjcDRvejdyZlZpUDY1dVFma0NlTUJpN2ItSWhPNTBPQmRja0ltM3ZaM0dnYUUxMk9fcGxwYWVJRXF2amxxbFNySHVvX0lNZjkyZ1lKS19aOXdneFZxUl9iaU5JNFU3SVR2ZXM?oc=5",
@@ -635,27 +680,6 @@
     "topic": "",
     "base_score": 11.5,
     "tier_w": 4.0
-  },
-  {
-    "id": "5af830f32c7c",
-    "title": "Alarming warning on spread of tropical diseases exposes folly of UK global health cuts",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSEZvaG5IdkJkVVBEZFFFWjdMRGx6aDlXNUFQVDlvZkt2NjFrRE9ENklobFlmdGgyVlJtbWI2SUU3M3QwampTenhRSjJhN3phaU5mUmxydnhpby1XbUtmSGtVVDVhNEJ1VHNqMTdHdjU1ckRkRF9EWVBBenJab2tSZ3YtNThRXzVsUVVDWl9hdHVNVXAz?oc=5",
-    "domain": "independent.co.uk",
-    "outlet": "The Independent",
-    "tier": "national",
-    "published_at": "2026-12-20T06:00:00+00:00",
-    "pathogens": [],
-    "location": "United Kingdom",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5,
-    "tier_w": 2.0
   },
   {
     "id": "cfa0b2079a77",
@@ -740,7 +764,7 @@
     "location": "Indiana",
     "score": 11.5,
     "is_novel": false,
-    "related": 157,
+    "related": 159,
     "score_reasons": [
       "mortality",
       "us",
@@ -846,30 +870,6 @@
     "tier_w": 3.0
   },
   {
-    "id": "f0c9e4f700c3",
-    "title": "Mpox clade Ia, Germany",
-    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
-    "domain": "who.int",
-    "outlet": "WHO",
-    "tier": "agency",
-    "published_at": "2026-12-18T19:00:00+00:00",
-    "pathogens": [
-      "Mpox"
-    ],
-    "location": "Germany",
-    "score": 9.5,
-    "is_novel": false,
-    "related": 2,
-    "score_reasons": [
-      "first_local",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 9.0,
-    "tier_w": 4.0
-  },
-  {
     "id": "c7cf61cc43bd",
     "title": "CDC Closed the Little Wicomico Oyster Salmonella Outbreak at 39 Sick in 17 States and Said, for the First Time, That the Strain Is One It Has Been Watching Since September. The River Is Still Closed, and Nobody Has Said Where the Salmonella Came From.",
     "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxObkF0LVEzUWdMcFhGcXE0dVo2WThkcDhOdFZXelpKTldpa3VtWjlmUk9KN2xxNWpFcDJaVEFSSDFEMmRjYUxjOGc4bDR1NUFmeHZZZUxLYWN1Q0xkQ3VSOUlVQTBUYXpXZW1Scng4S1FZbnFaYS1oQ1F2d3BDMHN5OUk3YkIwNjJCb3FWR3JaMkZtRkp4X3p2eHVrUy1lcEd2UlhLNE1lR3M2ZkMxTkV6SFAyMGE0TU0ybFRmVTVnMWtWb2FKRkJ3RlBud3B5Q2h4SkRLVUk2RlBGaG43cTk4N18zd0VvcDdCbWFnQWp0MDhrNnVrU1RmTEh6ZEpUT0NnZ0dISnlVTy15MlcwVkgzam9ZV1VlMVVWNzFyVnB3VkJlUW5vYW14Z25SY1dsY090Zk5HMkE0RzFYUmhpSzdzS0tVcFk1U2ljbFpDNE1tVDBpQTlEcXo5X3N3bWxDTnFMODNDNnFucE0?oc=5",
@@ -893,29 +893,6 @@
     "tier_w": 3.0
   },
   {
-    "id": "2bed2655bafa",
-    "title": "Cholera outbreak in central Mozambique leaves 150 hospitalized",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcVAycDItTU4xdl9EOW9JaHBLYy1CS1JTemthUHlEVV9PbFNRbnhuOU9QVWUyc19WMWVkSTdsTDdvQmxTYXBhVkZ1TGpEMVlybVpSTW1fQnNyd0Y1c0FFOW5IQmtYX2VycGM1bmFkcUV2cUhSUUV2YzZMbEFRM3E1SF9ITkF0RG5Kc2xfQ0NSb0JEMnYtTUNidzZJRXNKeUk?oc=5",
-    "domain": "apnews.com",
-    "outlet": "AP News",
-    "tier": "wire",
-    "published_at": "2026-12-18T11:50:00+00:00",
-    "pathogens": [
-      "Cholera"
-    ],
-    "location": "Mozambique",
-    "score": 8.5,
-    "is_novel": true,
-    "related": 55,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5,
-    "tier_w": 2.5
-  },
-  {
     "id": "890f882f73b6",
     "title": "Doctors push back on Trump executive order to change childhood vaccine schedule",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYm1DZTR5RmduTVZick5kRGdTT1poQVNydmZFU2VMVDNaNnZ5U3RsWGhWYWxTbUN5SUtaWWNVZDF6bHBlZDFvMU1YZGRIVkpUNVQ4NFlmaldNMjluUW53WmQ5YVdQaXJ5a0xNNDdkTkRwUGJiQmxYYU94Z2xfT1hqaV9BUUhqYUdCLXk0TTBVZGsySXl6akgzSmFJTHjSAaIBQVVfeXFMTVFaUFN4aVZkQ3JuYVpTSkFFNUZSa3JPMG5Jdk4xU0haYU5Ta1oxc3RLcDB0OTAyOGFOa1RZNHB2Yng5ZXdxYVJXcE1sQ28tbDF2OUgtWUNmbmZVbC05STJJZFQ5YmxDakM1ZlN3ODZ2WHo2TVlnOXhURHlXY1VHTVdGcU1kMWM1eWQwWWRDdURLVWxxZmRlT054eW4zVHJmR2pB?oc=5",
@@ -935,6 +912,30 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
+  },
+  {
+    "id": "f0c9e4f700c3",
+    "title": "Mpox clade Ia, Germany",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+    "domain": "who.int",
+    "outlet": "WHO",
+    "tier": "agency",
+    "published_at": "2026-12-18T19:00:00+00:00",
+    "pathogens": [
+      "Mpox"
+    ],
+    "location": "Germany",
+    "score": 9.5,
+    "is_novel": false,
+    "related": 2,
+    "score_reasons": [
+      "first_local",
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 9.0,
+    "tier_w": 4.0
   },
   {
     "id": "f6a98eef1771",
@@ -1097,29 +1098,6 @@
     "tier_w": 2.0
   },
   {
-    "id": "32c65339d243",
-    "title": "Flu cases surge as vaccination rates remain low locally",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPamJnR0xqUXRYUml4RlJKSUZnQkJReDZ3VmZ1dENZakZOR0lzNjRRVDlXZVV4Vm4xMGZCWUNBUFZjV2NGQVpIc1BjMDhJam9CNXVlTHdMbnNmYWNJUWNCeDBjNU1DY1M5YnZVSGJyQkh5SlBFX2QxMThQUWlGRGc0elFYcVdxZlRYeExJYVpIelk5ZzNxYVVJ?oc=5",
-    "domain": "wearetyrone.com",
-    "outlet": "We Are Tyrone",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-20T14:02:38+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
     "id": "0a834175d582",
     "title": "Alabama bill would protect doctors who refuse vaccines from being fired",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVm12aC00NW0tU3JZUEZydm01Q1FadVFLb3Y2Q1lpdmUtWHdac2o0NG5lNmllSzdjVWRZMmREZ2VqTjRkcTdNZ3NlcTNqWm04UGk1b084WVpLS3lUcnJaSXN2cTd5QXpER3JvYXl4UWFzSi02VmtsdDQ1TS1wQnNTWTNJb1F1ZHVyMW0xMWFTU3QxaGtUUUVBSG1EZkpDeWNfNl9DRGJaMWpXbFBISGZ6Q2tn?oc=5",
@@ -1166,27 +1144,27 @@
     "tier_w": 2.0
   },
   {
-    "id": "b1a9470aa0e1",
-    "title": "Ebola cases top 13,400 at 7-month mark: Africa CDC",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPczdhY0FwamV5WURHbWhIdnI2d0RrN2o1dWtFS05Kd3BDS0JqMi10a0tFNlJneERHY0NMd0hqV3JyUmlyTFJZLWxQQXljbGJSUEZscGxmakdoRERfRUVaaXBwaXNDblJrZDlucnJwVXZZM1hOOGp2Sks5NXQ0NkFKZTV4ZFJET0M0Y0d6VXRSNjZEYWtJN2MydDQ0S2NPZw?oc=5",
-    "domain": "eastleighvoice.co.ke",
-    "outlet": "The Eastleigh Voice",
+    "id": "32c65339d243",
+    "title": "Flu cases surge as vaccination rates remain low locally",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPamJnR0xqUXRYUml4RlJKSUZnQkJReDZ3VmZ1dENZakZOR0lzNjRRVDlXZVV4Vm4xMGZCWUNBUFZjV2NGQVpIc1BjMDhJam9CNXVlTHdMbnNmYWNJUWNCeDBjNU1DY1M5YnZVSGJyQkh5SlBFX2QxMThQUWlGRGc0elFYcVdxZlRYeExJYVpIelk5ZzNxYVVJ?oc=5",
+    "domain": "wearetyrone.com",
+    "outlet": "We Are Tyrone",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-19T20:15:17+00:00",
+    "published_at": "2026-12-20T14:02:38+00:00",
     "pathogens": [
-      "Ebola"
+      "Influenza"
     ],
-    "location": "Africa",
-    "score": 5.0,
+    "location": "",
+    "score": 4.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "policy"
+      "us"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 5.0
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "ebc3bcb9c9a9",
@@ -1208,6 +1186,29 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
+  },
+  {
+    "id": "b1a9470aa0e1",
+    "title": "Ebola cases top 13,400 at 7-month mark: Africa CDC",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPczdhY0FwamV5WURHbWhIdnI2d0RrN2o1dWtFS05Kd3BDS0JqMi10a0tFNlJneERHY0NMd0hqV3JyUmlyTFJZLWxQQXljbGJSUEZscGxmakdoRERfRUVaaXBwaXNDblJrZDlucnJwVXZZM1hOOGp2Sks5NXQ0NkFKZTV4ZFJET0M0Y0d6VXRSNjZEYWtJN2MydDQ0S2NPZw?oc=5",
+    "domain": "eastleighvoice.co.ke",
+    "outlet": "The Eastleigh Voice",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-19T20:15:17+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Africa",
+    "score": 5.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
   },
   {
     "id": "f823c839f64d",
@@ -1320,6 +1321,29 @@
     "tier_w": 2.0
   },
   {
+    "id": "d0ef6423724e",
+    "title": "High levels of norovirus detected in Washington Court House wastewater",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTzBkU1dnVmNrUkdWUGw4Z3hMbVlHcjJ6NWJnUjhqVWZhakhnYWw3a1BtbE5ydzRlWEtDb1dONGoxWHYxNHFXdHBxemh5alRRQ0hKSHl5elRMclY4dmxJd29lR19kN25JTEhTVzB4UzN2RlBkR3RLX2MyUGJjN0hZaU5PX1BCMjZvSlQ1YW9WMl9EMFEx?oc=5",
+    "domain": "spectrumnews1.com",
+    "outlet": "Spectrum News 13",
+    "tier": "local",
+    "published_at": "2026-12-17T11:47:00+00:00",
+    "pathogens": [
+      "Norovirus"
+    ],
+    "location": "Washington",
+    "score": 5.75,
+    "is_novel": false,
+    "related": 5,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5,
+    "tier_w": 3.0
+  },
+  {
     "id": "5222f95000cf",
     "title": "India Positions Itself As Global Hub For Next-Generation Tuberculosis Vaccine Development",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTHl3dWgxcVN5WEtvOGh0WjN3MHlUa3JuM0MzM290NXNRTXZTVU1hVzJjQjJVZ0VBNmdLSy1UZmpoaEhqOHlqQlpHSG02a3ZTTzZBTFhkREplYk9OLVNHM0dJTk04Si1lbFV6aGNSOUlDV0lYMW93VW1Cc2hUbGI4dVl1Wm5TSHVrQ2dMQUpDekp5LW5rOXE4STNxbE40M24tTnhKTkJScEl3WWxpOXFpb1UwV1FIdS1BMU5sRmtuUkozSE9a?oc=5",
@@ -1343,49 +1367,28 @@
     "base_score": 3.5
   },
   {
-    "id": "d1fd65fb1ac3",
-    "title": "Nipah outbreak, new TB vaccine candidate, children’s digital safety and more | Ep.64 | Health Wrap",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMGlvb3VzNm9LdWU5b3MyQkxnd3R4aUFFckRvdldGWXdPdGFiTkdhM1AtSWxwd2RiNDNidm95OVpZMVZJRDhtYS0yTEREekliS3NhRGpZQk10UmpWdjV0REtoTmdMdURIamllaFZjczhoVzZBendNOWVLakh4N3ZnWlhFcFJ4VW42Z3pETVZVd3Zmb3pJYTA1eFJJWm5qZ3p4MW5XUk5hRjVJX3hycnlOQlFkVjZfbF91MG1odS1SdVBjbGM1RTlnSUtMUE9BanRvb0o1QzFfY0JGVHB2dXBRdW5IeXltX2k2QnfSAfABQVVfeXFMUGt0MUJESHhLcTFTN3EydE1NTFc2a2l6YlJOWVNsbWdFSm1CRENxN1ZQT1cwRWZ4WXlIbmdjODB3bGxDY2Y2cWR5ZFZXRWFLa011V1RiLUdOeE9KVTA3RzV4RTF3Si1Lb2VmS1g0NFdYcFBPQ1ZnZW0ya0VyZGR6WWdGcXZRU3F3NGFFd0tNNG1Welc1c1JwRkJ6VUtDRmJ0SGNOWjlGMzZXNkwxT2Q0cjItS0xxcE1SdTJEZ18wTFo0bllGMzJua28xM3RZVl8yMlllMVJlWEhibHJIY01zRjRjRjVnZEdrUGV3ZUI0aXVX?oc=5",
-    "domain": "thehindu.com",
-    "outlet": "The Hindu",
+    "id": "78c4b5d2d9ba",
+    "title": "Lassa Fever: Nigeria Records 283 Deaths, 1,266 Confirmed Cases In 2026",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMXJRWUNxR0MwbDRkdjVBWE5uZFAwM0htMG40eGs5b09jVHRERlpELW02M25QMFk4OHI0WmhEU2FsY21BTmEtZmVCc2dRaEZ1b0hQem5YWkVmdXhwTXpiaHdUb3luUTBmVTRKZFBBd1V1Nm11N3hEaWtrZWF3ekk0SGpmNjVEbUhfX1VxdHBmUmhtVmJx?oc=5",
+    "domain": "leadership.ng",
+    "outlet": "LEADERSHIP Newspapers",
     "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-20T05:30:00+00:00",
+    "published_at": "2026-12-16T02:34:40+00:00",
     "pathogens": [
-      "Nipah"
+      "Lassa fever"
     ],
-    "location": "",
-    "score": 3.75,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
-    "id": "4789a1ade036",
-    "title": "Far North: How Widow Navigated Displacement, Cholera Outbreak",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbXFIdWNwVVpQa01WWm83b3hndmFadEt4bEM4cUdXRGZzWVBOZTNpSVdTbTBJSVZXVTNZYkVrTFplOWlRVGZoc24wd05VdjAwNU9ZQmdwMVN4eEZHNjZ0X3VVMFBfNWFhaWNSQU5maU9xYnh6MmRHUWNxTkN6WkQyQW15QWNIOHNfUkJNLVlvRzV6aWp0RUZocTBxUWJkSHhoTXdjR25BSTRoMU5Yb0doVGN5SmZVcWoz?oc=5",
-    "domain": "cameroon-tribune.cm",
-    "outlet": "Cameroon-Tribune",
-    "tier": "local",
-    "published_at": "2026-12-18T11:35:36+00:00",
-    "pathogens": [
-      "Cholera"
-    ],
-    "location": "Cameroon",
-    "score": 6.0,
+    "location": "Nigeria",
+    "score": 10.75,
     "is_novel": true,
-    "related": 0,
+    "related": 7,
     "score_reasons": [
+      "mortality",
+      "milestone",
       "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 6.0,
-    "tier_w": 3.0
+    "base_score": 9.0,
+    "tier_w": 2.0
   }
 ]
