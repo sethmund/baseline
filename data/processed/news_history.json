@@ -83,6 +83,22 @@
   ],
   "COVID-19": [
     {
+      "id": "470287a84c93",
+      "title": "Erie surgeon, early COVID-19 survivor, dies at 57",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRWo3WFVua01wdGNxaWUtMEFmazVvMVNzUnVabjF1VDdON3BTZ0paT2pmdjhZSGJ0ODBSMzN4dWRraG1MNWZkZ293VU02RnFGYUtuTXRTbURxV1ZUcmVtZkpCNzBmU0lzS1JnamNrMnlKX0ZOOFNKZ0N4YWN2SDhmOThBRDNlUU8wNy1QQ1BTc3FTN2pocmtRVzNIYm10eU4x?oc=5",
+      "domain": "goerie.com",
+      "outlet": "Erie Times-News",
+      "tier": "local",
+      "published_at": "2026-12-21T20:30:52+00:00",
+      "pathogens": [
+        "COVID-19"
+      ],
+      "location": "",
+      "score": 7.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "0737b24556ae",
       "title": "RFK Jr.’s HHS Launches New Covid Treatment Trial on Children",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNXczWlhjQXpSalJxN1hwd2YzTkRrcERnVWVmbUR6RmZYMmhQaHdObDhzdUo4dGRQX0pPb1VSRjd1NHgwQ1cweGVIZmhpXzMtYlZ6eEZoNjdHaERkUWRsN1dfbERFVzM0LWt6Q1R6eUdZVmNaMDlxWUJMYm56RFdjVXpCY1dDZmEwX29hTDAxYloxdktiU3FHSg?oc=5",
@@ -110,8 +126,8 @@
         "COVID-19"
       ],
       "location": "",
-      "score": 4.5,
-      "related": 0,
+      "score": 4.75,
+      "related": 1,
       "topic": "policy"
     },
     {
@@ -1009,6 +1025,22 @@
     }
   ],
   "Ebola": [
+    {
+      "id": "b86cff57617c",
+      "title": "WHO director-general pleads for peace as Ebola cases rise",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2hyUFBsR2xCeF9MSkRPTlVNbFcyRDFTVUZ5d29Gd21kb1lLRHkyNUNhREtDRExwNU9iV21yM2xuS3E3Yy1HMU0zUXVtNU41OTgybnNWVW9UZGgyVXJNN1ZUbUppTlYtaEtKZnhOM1lhTFQzbHZDa19hU1EtYllHblhJSVk0dFh2Y05KT3hWQVlHek9Hc2Z5dFpydw?oc=5",
+      "domain": "globalnews.ca",
+      "outlet": "Global News",
+      "tier": "national",
+      "published_at": "2026-12-21T20:41:11+00:00",
+      "pathogens": [
+        "Ebola"
+      ],
+      "location": "Canada",
+      "score": 7.0,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "fdb557406d6f",
       "title": "WHO chief tells AP violence means Congo’s Ebola outbreak could last at least until vaccine is ready",
@@ -2025,6 +2057,23 @@
   ],
   "Influenza": [
     {
+      "id": "b855f4b83f9f",
+      "title": "Grand Traverse County issues health advisory as influenza and measles cases rise",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV1dGTUhjYWNVYnk5VzExQ0FyWUZ2M0lMOWxkcUtMYkFCSEdpQVRlTzJvSFMzMUlfTWdRaHQ1aktveFVFRFF6UFlxUUtPRlRDWU5RdUpMUlRrLWJ3MGk0OHdTcTJuYjM2QnFaOUxrMG1HVF80NXlpS1FNNnIwY2Z1YnJtWHdkVjdjX3RmWlBlZFNGVklvbzM3bFRadEVYMThVZzhoaEd2QkMtTjBrRW9ieWFFTXdlVXVZeFlB?oc=5",
+      "domain": "9and10news.com",
+      "outlet": "9and10News.com",
+      "tier": "other",
+      "published_at": "2026-12-21T20:50:38+00:00",
+      "pathogens": [
+        "Influenza",
+        "Measles"
+      ],
+      "location": "Grand Traverse County",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "be0a5bbca1cf",
       "title": "Flu deaths on the rise in Buncombe County, health officials urge vaccination",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTDlGQ1lCVnFIZ0lZaGVaeDA0R3c5QlZpR2VKZklMNGVuUW4yZ1lLcF96aElUejdaSi1XeE5nSDN3S3FsZDd4NWNTeGhBWWp2STlCdjQ1SjA4RGRTb0Q5RnZFd1ZXN09KSElPcUFCU21oeWFiRl9IUTFlZXpLdEE1U0MtMkdtZk1TblRvSHpwM181UTkwWHE3c2dsZEs0dXhGY1ozZkl4N245TE82Q25raW16Skx3QU5qajFycnpTUTdqbDVOb0RtZXk5RkFRTldwb0hXckpXOHN5NVZKeHA3bDBIUFVXUQ?oc=5",
@@ -2821,7 +2870,7 @@
       ],
       "location": "China",
       "score": 14.5,
-      "related": 235,
+      "related": 236,
       "topic": ""
     },
     {
@@ -3061,6 +3110,39 @@
   ],
   "Measles": [
     {
+      "id": "b855f4b83f9f",
+      "title": "Grand Traverse County issues health advisory as influenza and measles cases rise",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV1dGTUhjYWNVYnk5VzExQ0FyWUZ2M0lMOWxkcUtMYkFCSEdpQVRlTzJvSFMzMUlfTWdRaHQ1aktveFVFRFF6UFlxUUtPRlRDWU5RdUpMUlRrLWJ3MGk0OHdTcTJuYjM2QnFaOUxrMG1HVF80NXlpS1FNNnIwY2Z1YnJtWHdkVjdjX3RmWlBlZFNGVklvbzM3bFRadEVYMThVZzhoaEd2QkMtTjBrRW9ieWFFTXdlVXVZeFlB?oc=5",
+      "domain": "9and10news.com",
+      "outlet": "9and10News.com",
+      "tier": "other",
+      "published_at": "2026-12-21T20:50:38+00:00",
+      "pathogens": [
+        "Influenza",
+        "Measles"
+      ],
+      "location": "Grand Traverse County",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "f54f4e413e38",
+      "title": "Elkhart County Measles Cases Reach 15",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNEZjYWtncEd6ZDdQM3NQbnZ5S21famI2aWl4d250YVlZSXRiQnM1VXJ2U0pfdVNpclBfbVRETG95c05CWEFqaENXWElrUU9jamM2X2RHZ0pyY1ladXYtSE1NdElqWGotQ09FQW4wUjBKZWFZMU9YcDlhZVdRa0dEcHUyTQ?oc=5",
+      "domain": "inkfreenews.com",
+      "outlet": "InkFreeNews.com",
+      "tier": "local",
+      "published_at": "2026-12-21T20:30:00+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Elkhart County",
+      "score": 7.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "30b2306b47b0",
       "title": "Aspirus Wausau Hospital limiting visitors to birthing center, NICU amid measles outbreak",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPeUdCaF9UZkN4TGhJeDhoa21xRHRwTHVCUEY2d1ZwZExzaVFDX2NTWV9aSFpweE1ReDRPWjlUU2dtOTR3Q25LN2oxX1h3ZVV1SC1RelZRUDkwY2xuYUVFaTQ5eEJsQk1HZjljaGtyNjRrYXp2YUNxN3VrMDcyRUZWT3hoWkZFLVhDX1BMSEdSRzJ5cXhNZ3NaaFpRNmFhV3ZTa1JqNDN4Ynl2SUR6cjFtdmNRaWVraHczVkl3OXBTX0JHZXJZYnBXMW02LV9JUnpKZGpib01fckRQYW5qQVpJdWZsTVRqckRlekprZTdIY2RQYk5WRUQ5RlY0ZGR6b3M?oc=5",
@@ -3073,6 +3155,22 @@
       ],
       "location": "",
       "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "ee02b6d6bf7d",
+      "title": "Utah measles outbreak declared over following hundreds of cases",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbElDbllqbGV0Q2F5czltODltdEFsT0N0dXNDQ1daQ2xuR1oxdTZtaW52SERfOFlnaW84enM5TkVKM1NmMmxVRTRTTVpRNDJqNE03ZmhjbG5mY0c4MjlITmdCTDVURjAyX3NENUdmSW1EcF9iazc2SFVwRDVLeS1LMDF3d3NrenluSDh0aEtWakFrRU56X3ZhdDdudExlcHlrYXI1VTVUbw?oc=5",
+      "domain": "fox13now.com",
+      "outlet": "FOX 13 News Utah",
+      "tier": "local",
+      "published_at": "2026-12-21T19:12:52+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Utah",
+      "score": 7.5,
       "related": 0,
       "topic": ""
     },
@@ -3121,6 +3219,22 @@
       ],
       "location": "",
       "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "610624130de6",
+      "title": "Vernon County Health officials report to county board on local measles outbreak and response",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeFVaQTJlTzhwZjR4bkIzSkJ5OFJLVnpHR3FXODU3YjB4UXpVV3IyWkx6QWUtM2JDbDROV2liMVhocEpOSEJEclBzMG5NSTFmNGZ3WHkyRTdvYU01T0YyMnpkZmdzVUxHQ2RiNlRVRW04aEFKbXp2Q2JQekE2eGlOZzNrcnNwNDBnUTk1aHViNXRmWVQ4aUNhcXVMUTRiTDdoajFYa013OUNYYU02S2ZWc2pPcmwxTXgyZzVNdQ?oc=5",
+      "domain": "vernonreporter.com",
+      "outlet": "VernonReporter",
+      "tier": "local",
+      "published_at": "2026-12-21T17:06:08+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Vernon County",
+      "score": 7.5,
       "related": 0,
       "topic": ""
     },
