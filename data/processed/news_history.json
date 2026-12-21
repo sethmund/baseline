@@ -83,6 +83,22 @@
   ],
   "COVID-19": [
     {
+      "id": "885ca34f8b57",
+      "title": "Colorado businessman sentenced for failed hand sanitizer production during COVID",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2lkcVdOenQ3TUdSR3o3TDZIdlNWQmNoeG83WkNNTk13c3ZEb0E5aU9PVEtQY2oxb2tnV09RM2NZVVo0cGJLbmIyUjg0RVB4azNQZ1hyR3c2S0V4MUxRQXByd3JTWDF0R0ZlVWs1MEk5QVQ1Zk5aZmVxQWswU0V3dkJNVGtMQU9md1NwSzI1eWZValNjTmRnRElvcWRXa0tIQ2ww?oc=5",
+      "domain": "cbsnews.com",
+      "outlet": "CBS News",
+      "tier": "national",
+      "published_at": "2026-12-20T20:48:21+00:00",
+      "pathogens": [
+        "COVID-19"
+      ],
+      "location": "Colorado",
+      "score": 6.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "5d0492c455a3",
       "title": "Survey: 1 in 10 U.S. adults said COVID vaccine mandates affected their employment",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObHZLZXBhUjBmblVjT0dueDkxNC0wcTl3ZFotMTMtLTFPaWo4WUVheXY2WTJCNTVab1lUbmRVdGhoUG9WNXFyeXFWLVU3T0RQX09Wb2FHdXNRYUltUnFCQm85QUhvZmVoV25NUzlad202VzdqVUJfM2NXQmlRTTdHSkdR?oc=5",
@@ -191,7 +207,7 @@
         "COVID-19"
       ],
       "location": "California",
-      "score": 6.5,
+      "score": 9.5,
       "related": 0,
       "topic": ""
     },
@@ -443,7 +459,7 @@
       ],
       "location": "Mozambique",
       "score": 8.5,
-      "related": 55,
+      "related": 58,
       "topic": ""
     },
     {
@@ -607,8 +623,8 @@
         "Dengue"
       ],
       "location": "Philippines",
-      "score": 9.5,
-      "related": 10,
+      "score": 9.75,
+      "related": 11,
       "topic": ""
     },
     {
@@ -830,6 +846,22 @@
     }
   ],
   "Ebola": [
+    {
+      "id": "20f5caaaf544",
+      "title": "WHO chief says violence could prolong Congo's Ebola outbreak until vaccines, treatments are ready",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ3JlMWRibXFFTl8xMzRPaDhqcVVLYTRySW1ta2JZSDNxTnFVUGZqekh3cmk1UkxOWEFMTkdjdGg4SGJBQ1dnbzJ0dUFad2V0aEJndjZzeV9oeGNQZEVwWG9Nck1fekVTRHJaUC1fM0NXTmtDQVI5anlrWVJlV1NJNDE4eHI?oc=5",
+      "domain": "independent.co.uk",
+      "outlet": "The Independent",
+      "tier": "national",
+      "published_at": "2026-12-21T07:07:00+00:00",
+      "pathogens": [
+        "Ebola"
+      ],
+      "location": "Congo",
+      "score": 7.5,
+      "related": 8,
+      "topic": "policy"
+    },
     {
       "id": "af448c25b90f",
       "title": "DRC Ebola outbreak death toll reaches 6,800 as armed violence hinders response",
@@ -1238,7 +1270,57 @@
       "topic": null
     }
   ],
+  "Enterovirus": [
+    {
+      "id": "4918ca9c1ddd",
+      "title": "Researchers Detect Enterovirus D68 in California Wastewater",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWEg5U1BTejVlWm9BXzRwaEV4eURsUVRTZm5aS3NGc0hOVEJpY1QyRUxQUUxYOE1mUTRjenRvRTRJcUZsdk9mNUxUdV9vaURJSEFMdnVvbXJ4MUx1NlowTzE4Ui12UDRkZmVEVDVqMk05dEQtTEt4cV9KUUJ5YWtYX29SWGhUem9PcndF?oc=5",
+      "domain": "gktoday.in",
+      "outlet": "GK Today",
+      "tier": "other",
+      "published_at": "2026-12-21T06:37:23+00:00",
+      "pathogens": [
+        "Enterovirus"
+      ],
+      "location": "California",
+      "score": 3.0,
+      "related": 0,
+      "topic": ""
+    }
+  ],
   "H5N1": [
+    {
+      "id": "22560a95ba20",
+      "title": "H5N1 bird flu outbreak in Assam: What are the symptoms, how dangerous is it for humans",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZHBiVWRfX21nTzA0OVhna19xSVlPSDNRQkdYWlVxNXIzZjZNNDVvZW1wUDNOWUF2RlMxZ1drZ3RsRXMwSEp3OXg3cXA0ZEtoWmlMQ040T3RPMUJpOS1HRlVndFIzWTJkODVFZXRfTElubWVyc2VWNWVlSklseTVvcGFmeUxta3dSZ3diZ2wxMHduRUtwb1pqb3AzTzZDMnJvX1lBVEFVaThHR1BVVTlfYXJFU1RTYXBCN19wX0ZYQzdBN1ZfTWJj0gHMAUFVX3lxTE00OG03bW5TYXJxZVNsM1lKMHNlV1dPRkJNSW9qaHY4bEduRkRXQlQ5QnJhWkpHZndocUlJUnN1Z2lIOUEzRXQ1Ukh3bnJEMjdIYnQ2cjhMMGhvYmFCZVJ0ZGFzZV9XU1BsV05iRTJQcFFFN2wzdXBid1B2eC1rXzNDMGxFZFQtT0pQRXN4ZkJlYm04Z0NUQVpTN3BURjVaNndNZkZmLTF1YXJQSWc5emthX2p5WUpnQzV4amdzTk1hbThnazh3S0pUcXNzUg?oc=5",
+      "domain": "cnbctv18.com",
+      "outlet": "CNBC TV18",
+      "tier": "local",
+      "published_at": "2026-12-21T09:10:36+00:00",
+      "pathogens": [
+        "H5N1"
+      ],
+      "location": "India",
+      "score": 6.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "7a3d4b3c1ee1",
+      "title": "Detections of Highly Pathogenic Avian Influenza in Wild Birds | Animal and Plant Health Inspection Service",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaEg0WVFLTi1wU2RNaThjT3d6UXl1NnNIX0lFZUFXSl9jSU5Cb2g2dEpBdEFjbV9EQm5JcVdBMDEtblQ1TktUWjFzbHNwM2xyMnR1MS14RGlBeERRYU9vc1R0YU1BSlJUcE1HNlVIN3hUX1BEU3hYMC1oMjV5ai1NX1Z0cHN4dGFuREVzU0phQ1g4ZkdUYTdWQkM4eXJIQ1BtaTQ0?oc=5",
+      "domain": "usda.gov",
+      "outlet": "Animal and Plant Health Inspection Service (.gov)",
+      "tier": "agency",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "pathogens": [
+        "H5N1"
+      ],
+      "location": "",
+      "score": 4.0,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "f750dd0fe9b0",
       "title": "Bird flu confirmed in single wild bird on subantarctic Campbell Island",
@@ -1482,6 +1564,38 @@
   ],
   "HPV": [
     {
+      "id": "967849814e3e",
+      "title": "2026 studies cite Nigerian doctor’s HPV vaccine survey",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNam1ReWhTa2duSUpSYm9IVVNPaE5UODlTeG96X2Nubk9IejFtTE9ITUJFTS1vZm9LV2Vtb3RGM3JoeVEtVUpweEh3NFpaY3Y1V01vSnJDcFphX2xjM2ZzdDZTZ2trRWpEcld1dUVlWVJoQ3NFckx3SUhPQ29oTk9DUTJVeVM4UHA5Qm0tR0tVRFlNMmJ00gGaAUFVX3lxTFBZVmdVaFRpRFY1TmlKN1lmSTA1M2FMeGFyUGFKNVFEc0ROaGtQVTc2NS1SdG01bnJUeXI2X0taMXhjXzlkLXNMZ29wZDFJSmhnaTNmblhaa0pDa1NjSDBYZVZ0VmlmUHEwN2ZNeEJicEtwcUdhOWJqQW1OZUlpREd3aGZqRWhWc3g4R3JyZlRhTW1PSU12LVVRMXc?oc=5",
+      "domain": "vanguardngr.com",
+      "outlet": "Vanguard News",
+      "tier": "national",
+      "published_at": "2026-12-21T07:14:19+00:00",
+      "pathogens": [
+        "HPV"
+      ],
+      "location": "",
+      "score": 3.5,
+      "related": 0,
+      "topic": "policy"
+    },
+    {
+      "id": "58b5b273e161",
+      "title": "Northampton radiographer calls for increased HPV vaccine in schools",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mWkJxN2VUamczMzhQQUNMVDdkalJheVExaW5VUGRQd3l6enlid01UVl9WZHJGX3RuZ3YtdXNJTGhXMUd6YjdTdEU3NzJwbjZNS3ZhWUJNSHdfT2M?oc=5",
+      "domain": "bbc.com",
+      "outlet": "BBC",
+      "tier": "national",
+      "published_at": "2026-12-21T05:48:49+00:00",
+      "pathogens": [
+        "HPV"
+      ],
+      "location": "United Kingdom",
+      "score": 3.5,
+      "related": 0,
+      "topic": "policy"
+    },
+    {
       "id": "feae79b73f37",
       "title": "Starting the HPV vaccine at age 9 or 10 could help more kids finish the series earlier",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVjlBM1BjTlRydF9keFRZNWEtYjAzTlgzZWNnT1pqVUI0ajhqbExnZXp5TnBfQklUTW0zS2Vyc0xBYm1NaHlpMzNOaTRuWXB3U09qUjREeE4wTUR4MWxVUF9lSHB5MURfbm9IeEhoQnZUcWVJZ3djVGsyLXdWczJMUVU3a1F1YTZa?oc=5",
@@ -1652,6 +1766,22 @@
   ],
   "Influenza": [
     {
+      "id": "399a22611bbf",
+      "title": "Only 56.6% of surveyed seniors have received flu shot since turning 60",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcU5aS3FRVzEyRUJhT2VPRmNEOFpqZ0trbllaRkFna1dJUHd4a2llU20tcF9NRHlXSTFJUjdVOXRKNXNjM0ZaMlpJZEZrMkZfbFJzZWpKbFdXWTgzRV9JTlZxN2hNOERoSC1jV0JqSWZlN1Q4TWVmWk5wRUV5a3ViTzFCU2Y4dDBYdFJQY2pBT3FlUnZvYVo1V2RjdWpocVha?oc=5",
+      "domain": "pna.gov.ph",
+      "outlet": "Philippine News Agency",
+      "tier": "wire",
+      "published_at": "2026-12-21T07:15:46+00:00",
+      "pathogens": [
+        "Influenza"
+      ],
+      "location": "Philippines",
+      "score": 5.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "32c65339d243",
       "title": "Flu cases surge as vaccination rates remain low locally",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPamJnR0xqUXRYUml4RlJKSUZnQkJReDZ3VmZ1dENZakZOR0lzNjRRVDlXZVV4Vm4xMGZCWUNBUFZjV2NGQVpIc1BjMDhJam9CNXVlTHdMbnNmYWNJUWNCeDBjNU1DY1M5YnZVSGJyQkh5SlBFX2QxMThQUWlGRGc0elFYcVdxZlRYeExJYVpIelk5ZzNxYVVJ?oc=5",
@@ -1761,7 +1891,7 @@
         "COVID-19"
       ],
       "location": "California",
-      "score": 6.5,
+      "score": 9.5,
       "related": 0,
       "topic": ""
     },
@@ -2185,6 +2315,22 @@
   ],
   "Listeria": [
     {
+      "id": "d1ef40b39e43",
+      "title": "Listeria rise prompts Australian warning",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN3U4dkdpa0hmQXB6c0NMMFBWRjZnTVlVQzJLVXVab0pDdDJqSk9FTDh0TmV2eUQ3OGlaenhiQjFqNXpyMVdVSHFzZXRrS1NDVGVQWFZfOXpPZlBONGhjVmF2QjVxLWZodnRQLVlKUWpCLVROZ3ZJMV9OZWVYbFdSSXVaemo2ODg?oc=5",
+      "domain": "foodsafetynews.com",
+      "outlet": "foodsafetynews.com",
+      "tier": "trade",
+      "published_at": "2026-12-21T05:03:35+00:00",
+      "pathogens": [
+        "Listeria"
+      ],
+      "location": "",
+      "score": 3.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "0f111dcee482",
       "title": "FDA Added Three Outbreaks to Its Table on December 16: Salmonella Bareilly With USDA Also Investigating, and Two Listeria Files, One of Them Numbered Before the O145 Outbreak It Sat Behind. The E. coli O145:H28 Count Is 48. Nine Open Files, 257 Sic",
       "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOQmlhdVhvTDh5U01VUmx1ZGQ2UlBPTktYU2t5bG50QTFzQ1FsNGRZbl9sSTlxOEtINzVYOVY5enJCV24xT2lwNHlpM1VCNEJYNXhJTXZZTlFnYUNCaHc3UzZWNzhUTnVFcEM5RDBaS3hvaDRfREw0aExRS2NZc3dmUHI1YTNjU0FpSWR2OHRqSVdaeEVKXy04WTQ4S3NjeUswOV9rOGFyaVpNYmNFeVZsSnpEdjRNb3ZVVGJhbWpkSVA0dG1vaHV1WFg4QTlnMnplQTZpU2ltMkdPeXNqU3J0Z01yNkdBd0JEZWE3Vm9wQ2h1bVhMZGlBZHlHbVJYNldGaG9Nc1RjV2djMzhxdUxxTHBVdk44ZUI3Vnc4VF9jX3NkaVVkUjNWZXZ4X01KV2Fkb1JFYS1zN2JRdk0?oc=5",
@@ -2267,7 +2413,7 @@
       ],
       "location": "China",
       "score": 14.5,
-      "related": 181,
+      "related": 219,
       "topic": ""
     },
     {
@@ -2507,6 +2653,22 @@
   ],
   "Measles": [
     {
+      "id": "0ee5bcd12ed3",
+      "title": "Bolivia, Mexico, and US Lose Measles Elimination Status",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0hMTFhYdjV4Zzc4SkZvMnlzR2JtTWNPTWxYWVotMzVMS2dkTFk4a05pbENtbG5SLVhQdVRSYnRXaG9qQ1RrV3l4b1BWSjlNU3lGZFhmbFN5Ukh0V2N6Nk9vVTZ3WHVzMzkyTVo4eU1pOXU3WU41SU5QMnFZdnBBZFlnRzlBSGtYS0pvRGtqYWVicHc?oc=5",
+      "domain": "ehnewspaper.ca",
+      "outlet": "The Griffins’ Nest",
+      "tier": "other",
+      "published_at": "2026-12-21T06:59:38+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Bolivia",
+      "score": 6.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "51ff076e8c2e",
       "title": "Two more Pennsylvanians die from measles, death toll now 11",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXVaOXg5U0xOa2FUMFBEY3pITGxzOHhwY1BvUjJSd3YtTDFhZmlBX2hudjI3X1JxaHlpbHpvdUZwQl9MNS02ZkR1THNkcWR1aHdBOFFXZWdyVXpqd2laRDlCaUxtZDRNcTN1RENnSW1sWkZVUEVCVDJyUGp6ZVE4VzVxWHFaVjRKOHk0VlVkaGZqckZSSG5LOThwdURacEU?oc=5",
@@ -2662,8 +2824,8 @@
         "Measles"
       ],
       "location": "Lucas County",
-      "score": 10.0,
-      "related": 10,
+      "score": 10.25,
+      "related": 11,
       "topic": ""
     },
     {
@@ -2679,7 +2841,7 @@
       ],
       "location": "Indiana",
       "score": 11.5,
-      "related": 159,
+      "related": 163,
       "topic": ""
     },
     {
@@ -2943,6 +3105,22 @@
   ],
   "Mpox": [
     {
+      "id": "c80dcda22c8f",
+      "title": "Mpox cases detected in Europe as WHO issues update on deadly rash virus",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUWk1dU5CcFJjNFBEZ3RKbWZ5T19nVUY1Uk1uMWtLWlJydFMyYzFrUllkMHpXSTNhS2pSZnhVOC05SHl1M2xqbWxRdmw2UDcwcFZuWnl4ZmdPNWVKNFhtd3AxTzNFenpWVlpNWlBCQ2xlbHk5VUxEOFAwcTN1b0F6QzR0ZEg?oc=5",
+      "domain": "mirror.co.uk",
+      "outlet": "The Mirror",
+      "tier": "other",
+      "published_at": "2026-12-20T16:36:00+00:00",
+      "pathogens": [
+        "Mpox"
+      ],
+      "location": "Europe",
+      "score": 5.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "f0c9e4f700c3",
       "title": "Mpox clade Ia, Germany",
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
@@ -2987,7 +3165,7 @@
       ],
       "location": "Virginia",
       "score": 7.5,
-      "related": 25,
+      "related": 26,
       "topic": ""
     },
     {
@@ -3032,6 +3210,22 @@
   ],
   "Nipah": [
     {
+      "id": "b6f1de9de735",
+      "title": "Bangladesh accounts for nearly half of global Nipah cases, 72% death rate",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUkdvUTBleThmSF9jTmprekt4bG52RFh2ZnQ4WVUzR3ZTWDVSbUF1Ty0tVjEtM2dnc0RkSmhVcmtucENNb29XUFFOSGpVM1ZlSzFBeUlWaGw1MFNqenNNbjRLVDFKOEFMRUtXOHRvS2N4bDRMVHd4R3ExNHI3VndaVWMtRzJnQzNtVHNTTEFvb0VUUlJQWnhkVnpiRjd4T05L0gGmAUFVX3lxTE92d3pxeDRrUW5JSDFTb0xIeFZZeWd4a1QwTUk4dHZjMDhYOElIcE9KSVpsdnI3TkV6ckZZRlhEaXpmXzVZTHg2NnJXRGJScVVJb3dvRm0yWWI3RF9pbVpkcXpJTUdZTENhcHg1dk5NYjVEZEpQa2VPbmhHdzdwSFlOT2xOZWE4cjgyUmZVVlJvSmR2NHdVMHNLTDFDUDU3Rzkwa2t2QUE?oc=5",
+      "domain": "dhakatribune.com",
+      "outlet": "Dhaka Tribune",
+      "tier": "local",
+      "published_at": "2026-12-21T07:48:38+00:00",
+      "pathogens": [
+        "Nipah"
+      ],
+      "location": "Bangladesh",
+      "score": 8.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "d1fd65fb1ac3",
       "title": "Nipah outbreak, new TB vaccine candidate, children’s digital safety and more | Ep.64 | Health Wrap",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMGlvb3VzNm9LdWU5b3MyQkxnd3R4aUFFckRvdldGWXdPdGFiTkdhM1AtSWxwd2RiNDNidm95OVpZMVZJRDhtYS0yTEREekliS3NhRGpZQk10UmpWdjV0REtoTmdMdURIamllaFZjczhoVzZBendNOWVLakh4N3ZnWlhFcFJ4VW42Z3pETVZVd3Zmb3pJYTA1eFJJWm5qZ3p4MW5XUk5hRjVJX3hycnlOQlFkVjZfbF91MG1odS1SdVBjbGM1RTlnSUtMUE9BanRvb0o1QzFfY0JGVHB2dXBRdW5IeXltX2k2QnfSAfABQVVfeXFMUGt0MUJESHhLcTFTN3EydE1NTFc2a2l6YlJOWVNsbWdFSm1CRENxN1ZQT1cwRWZ4WXlIbmdjODB3bGxDY2Y2cWR5ZFZXRWFLa011V1RiLUdOeE9KVTA3RzV4RTF3Si1Lb2VmS1g0NFdYcFBPQ1ZnZW0ya0VyZGR6WWdGcXZRU3F3NGFFd0tNNG1Welc1c1JwRkJ6VUtDRmJ0SGNOWjlGMzZXNkwxT2Q0cjItS0xxcE1SdTJEZ18wTFo0bllGMzJua28xM3RZVl8yMlllMVJlWEhibHJIY01zRjRjRjVnZEdrUGV3ZUI0aXVX?oc=5",
@@ -3043,8 +3237,8 @@
         "Nipah"
       ],
       "location": "",
-      "score": 3.75,
-      "related": 1,
+      "score": 4.0,
+      "related": 2,
       "topic": "policy"
     },
     {
@@ -3060,7 +3254,7 @@
       ],
       "location": "India",
       "score": 11.5,
-      "related": 99,
+      "related": 106,
       "topic": ""
     },
     {
@@ -3378,6 +3572,22 @@
   ],
   "Polio": [
     {
+      "id": "1cc25479c74b",
+      "title": "Africa celebrates the eradication of wild polio",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QVi1uUGY1MFNiS2hxdXRIN3V2czFISF81blNSZFNQcmlGaTR1RVRXY09iV1VjNTBSZTRpck55QnN0eWtKcHZ2dGJwVURKRVFUUDY5XzRjZVVQM0hK?oc=5",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "tier": "wire",
+      "published_at": "2026-12-21T08:59:13+00:00",
+      "pathogens": [
+        "Polio"
+      ],
+      "location": "Africa",
+      "score": 5.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "cfa0b2079a77",
       "title": "Taliban prohibits Afghan women from administering polio vaccine",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSnU2VTlFdUJNMWJ5eTVkcDR1N1JGajhQa2ZBYURfRjlBTGl1MjBGME8zQWhuOXpKaGVOOW9tV3JwYTV3STA1QUF5LUp3VldhTFJCNmNpUGxsN2I1UVVON1Bmd3BGSC1pYVFJZURza3lFVEhoY1Y5c0VSUHM0VmFvcUZCQmdYRmZuRVJrUTNHMXI1ZlZSY1RnYU5nX2dnUml4ZjJTX3pyZHhQNXp5ajJQSm9vQU5HOWI2WExRT9IB0AFBVV95cUxPSzNoVUhWS2tpY2UwOUtmOVhQa1ZDTFFwaHZDX091NE9CSTR5TXdVZ1BLc3RjaGNUNWtLTTdVZ2J5TF8tNTlfbjlTOFJnWGFsaVBrc2Y1UVpId1VlTllmQmllcU14NkdYSHhkMENaNmZBR0FsM213U3lILXNLMGxtQWZFeUdDR2tYYmtTczFXODVOSVdGa0V6eHNwZ05Kc3JKZG9ES3kwQmNLMXphY0ctbkdFNWE4ZmVjaXRzekNNcF96el9OSEk2aVhwQ19wdEJM?oc=5",
@@ -3441,6 +3651,22 @@
       "score": 3.5,
       "related": 0,
       "topic": "policy"
+    },
+    {
+      "id": "c6ad89fd9b0b",
+      "title": "'Serious implications': Taliban bar women from polio drives as Afghan cases nearly double",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRFpRRFNQTjRsV2k4UnA4aUl1bUl2bndxN0lEbkwtY3llYWc4VWRXcHdGWkk5U1Y3bFc5b25PUVJUcGlTekVLOVVrZGFsMHZwcFZmYm02S01wLUFuVVlkT2NxQ08xM0I5MFBBakNnS2JYamdWVXpjVkVNM2NVNC0xOXZYbWxSalcza3JrNDFHR1ZEek9HdE1rckJKblZCaWdsZjNpTXI3VjZ5ZjRLR09JNjZudkEtWFlHUG5mOU54dmJJVU5BTG1abFZ2VnlmMTdyZTNRRFAxYU5ORGRVYU1ZOFhxUlNva2NTWmNNcGF1QV9RM1NlNEdzZC1R0gH_AUFVX3lxTE9WaFdVei1GT3VhT1BDWWMwOE03SWdodHFvM0hJS2J2RGstTGJCaGd3OWdCOGRpaDc2RWY1MFhaWElhNXp6dFFNMXZHTjJmRkpCVU5jbHVuLVZ3YkJJZXJFUHFMVkRPQlhEbXdMNE0tUUlLNEhzclJKYWMxUEdkOXBVazUtZW1MeWpCWmxIaXA2X2JNbThfNUhtdlhpZVJxWHlVLUREWlN4TGRPVXplZlJyWWxXOUF0bENPV1B3UGpLaFJRMGZvMWZQbHlFNHFhUUZlZTlndnhQUjFXQVBfZTF1M0FMWGJtMHVma2EzcVdxalJja3ZzaEFtSEhrdWVGQQ?oc=5",
+      "domain": "indiatimes.com",
+      "outlet": "The Times of India",
+      "tier": "national",
+      "published_at": "2026-12-14T15:59:00+00:00",
+      "pathogens": [
+        "Polio"
+      ],
+      "location": "India",
+      "score": 5.0,
+      "related": 0,
+      "topic": ""
     }
   ],
   "RSV": [
@@ -3531,6 +3757,22 @@
     }
   ],
   "Rabies": [
+    {
+      "id": "123eb8f6abc5",
+      "title": "Marinduque records only four rabies cases in 2026",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZDNBd1ozc1pveGJ5WEFHakNaQ2IxbGVmT25WbVVmU0NjYV9LS1RZZnNUVmhnVURoc2Fxd3pxZEh4RHZ0OTlnNWFGVVhMcjI4QjFqMVc5NkFaQ2k4SVBsNEd1SnhCTmJteWNqNUJNTXhmdDEzTjhJUW13NVd5SmYta29FWDZFS3BsVkVF?oc=5",
+      "domain": "tribune.net.ph",
+      "outlet": "Daily Tribune",
+      "tier": "local",
+      "published_at": "2026-12-21T06:32:18+00:00",
+      "pathogens": [
+        "Rabies"
+      ],
+      "location": "Philippines",
+      "score": 6.0,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "2f5cd8a161d4",
       "title": "News Flash Archive - Rabies Vaccine Clinic",
@@ -3642,7 +3884,7 @@
       ],
       "location": "South Africa",
       "score": 8.0,
-      "related": 13,
+      "related": 14,
       "topic": ""
     },
     {
@@ -3726,7 +3968,7 @@
       ],
       "location": "",
       "score": 8.0,
-      "related": 19,
+      "related": 20,
       "topic": ""
     },
     {
@@ -3842,8 +4084,8 @@
         "Screwworm"
       ],
       "location": "Texas",
-      "score": 4.75,
-      "related": 1,
+      "score": 5.0,
+      "related": 2,
       "topic": "policy"
     },
     {
@@ -3930,6 +4172,22 @@
   ],
   "Syphilis": [
     {
+      "id": "b2ba00c487b1",
+      "title": "Missouri syphilis cases fell dramatically the past 2 years. Health experts aren’t sure why",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcWJaVzY5Q1NPNnhZUklSYTNaQ0VXU2xQTzA4RkthSTBXWlZQVERJNDlCUlN2NHB6QXVxcUFSbmd3a1BqbVM2b21kOUtnVldHX0pxM1ZucWJEc2l4U3RsTWVBLVBkUTJ4ZTEwamRjem1qaUpfcWNWZ0RnNTRxWUFMV0xMbFNNTUxtclRn?oc=5",
+      "domain": "kcur.org",
+      "outlet": "KCUR",
+      "tier": "local",
+      "published_at": "2026-12-21T10:05:25+00:00",
+      "pathogens": [
+        "Syphilis"
+      ],
+      "location": "Missouri",
+      "score": 7.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "3de646bdcd8c",
       "title": "Reports of a major syphilis outbreak in Japan draw attention; Singapore’s incidence rate falls for third straight year",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOS0tNmJfSkM1WUxsV0YxV3dSS0JvTXV1VVFTay1kZ3hDWGk3YU42Y2V3OG5TaXVqaUt0bTBSRThqbzRYMXZ0eXR2OW94S0tPcF9lYzgwXzdtTWVheEYyNElKRnZuVnk4TnFRNEpQbnUxajJiNElUMkZHZ1F5VjNNX0dyODB3aXVtY2ZXXzZRRnNuWmtKNk1ERmlOVVMteEVaUjMtWE5uczZ6NmhBUDAwTENjRTFWY09IYXE2dTA2TkFHWTBKVldPSXRONUpLTlRDLXJ2dlZ6MG5qU1E?oc=5",
@@ -3975,8 +4233,8 @@
         "Tuberculosis"
       ],
       "location": "Minnesota",
-      "score": 7.5,
-      "related": 0,
+      "score": 10.0,
+      "related": 10,
       "topic": ""
     },
     {
@@ -4046,6 +4304,22 @@
     }
   ],
   "Typhus": [
+    {
+      "id": "4bc2d027f177",
+      "title": "Orange County flea-borne typhus cases jumped 150% in 2025 as officials warn of elevated risk",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZGhRN2paQWRNTTNMb2dORlQ0dHBpQmN4SlA2VDdJNTlrZTg2RUNSWjRVVkhRR2JnNEJoZDlCVTJ0ekpfY2hNLTloTEE3elE0eUlobHVFSzQ3TV9ycE9YaXJTaW5tTUZjZ2FSZ01ieC1lSGRjTWtQcENaaTFvbkJ5TVBJdXp4LXRfM1JhVG43N0RKdjNuZVF0V3RzYzBsOTAyQXRsSWpOUzhGY1VEcGR1YkMxOTR4Vlk?oc=5",
+      "domain": "newsantaana.com",
+      "outlet": "New Santa Ana",
+      "tier": "other",
+      "published_at": "2026-12-20T19:12:37+00:00",
+      "pathogens": [
+        "Typhus"
+      ],
+      "location": "Orange County",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "269d351d3d53",
       "title": "Orange County officials find elevated risk of flea-borne typhus",
