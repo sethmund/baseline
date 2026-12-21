@@ -71,7 +71,9 @@
     "20f5caaaf544": "2026-12-21T14:38:02+00:00",
     "27ed8f619c62": "2026-12-21T14:38:02+00:00",
     "13d7a3bc5e7a": "2026-12-21T17:38:03+00:00",
-    "22560a95ba20": "2026-12-21T17:38:03+00:00"
+    "22560a95ba20": "2026-12-21T17:38:03+00:00",
+    "be0a5bbca1cf": "2026-12-21T20:37:54+00:00",
+    "dd4dd78f8df1": "2026-12-21T20:37:54+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -464,6 +466,20 @@
         "H5N1"
       ],
       "location": "India"
+    },
+    "be0a5bbca1cf": {
+      "title": "Flu deaths on the rise in Buncombe County, health officials urge vaccination",
+      "pathogens": [
+        "Influenza"
+      ],
+      "location": "Buncombe County"
+    },
+    "dd4dd78f8df1": {
+      "title": "Kentucky reaches 324 confirmed measles cases in 2026",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Kentucky"
     }
   }
 }
