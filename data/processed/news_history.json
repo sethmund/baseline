@@ -1901,8 +1901,8 @@
         "H5N1"
       ],
       "location": "Waupaca County",
-      "score": 8.5,
-      "related": 4,
+      "score": 8.75,
+      "related": 5,
       "topic": ""
     },
     {
@@ -1933,8 +1933,8 @@
         "H5N1"
       ],
       "location": "",
-      "score": 4.75,
-      "related": 1,
+      "score": 4.5,
+      "related": 0,
       "topic": ""
     },
     {
@@ -3256,8 +3256,8 @@
         "Listeria"
       ],
       "location": "",
-      "score": 2.0,
-      "related": 0,
+      "score": 2.25,
+      "related": 1,
       "topic": ""
     },
     {
@@ -3473,7 +3473,7 @@
       ],
       "location": "China",
       "score": 14.5,
-      "related": 261,
+      "related": 262,
       "topic": ""
     },
     {
@@ -3724,8 +3724,8 @@
         "Measles"
       ],
       "location": "King County",
-      "score": 7.5,
-      "related": 0,
+      "score": 8.25,
+      "related": 3,
       "topic": ""
     },
     {
@@ -3757,7 +3757,7 @@
       ],
       "location": "",
       "score": 8.0,
-      "related": 19,
+      "related": 29,
       "topic": ""
     },
     {
@@ -3772,8 +3772,8 @@
         "Measles"
       ],
       "location": "Indiana",
-      "score": 7.75,
-      "related": 1,
+      "score": 8.0,
+      "related": 2,
       "topic": ""
     },
     {
@@ -3797,15 +3797,15 @@
       "title": "Utah declares measles outbreak over after 18 months",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTnVQbVNLS0tqRHlxY2RrcEZqcTVtdlZleGsyMU1STE5Vd2l4cHlWd3E0YTdTQVA1LWt1dXlTOHNKUVA2dDB6a01XSEp3UkpDcjNQMGhhYkZJcmgtYUpqdVdKaDhFeWR0di1XdEI4N2xuMFpHU1ZrOGJva21QZVlLNWg1ZmZPLWpVUlgxTWo4RFFUdw?oc=5",
       "domain": "ksl.com",
-      "outlet": "KSL",
+      "outlet": "KSL News",
       "tier": "local",
       "published_at": "2026-12-22T05:02:00+00:00",
       "pathogens": [
         "Measles"
       ],
       "location": "Utah",
-      "score": 8.0,
-      "related": 2,
+      "score": 7.5,
+      "related": 0,
       "topic": ""
     },
     {
@@ -4664,6 +4664,22 @@
     }
   ],
   "Mpox": [
+    {
+      "id": "f3ae55fb5a29",
+      "title": "CDC warns of rise in different type of mpox across U.S.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMmJSNVZLaU9QUFBhM1BqeTJfWTlZN0NUZVAtdGhnWFRDdmlLTk4zMlFSalBTcHozSmxnQ1BoTUZYZ3FaSDVVMktZemx0cHZfSXp0WGhBSzVxUDM4WThHWTZEbXV1Z3lsYU1KdzBVUGw5clJ4MC15aXpoLTNYbWVUS29ZUVZMaF9JUlpBci1rMEt6bXljSzQ2NG1n?oc=5",
+      "domain": "washingtonpost.com",
+      "outlet": "The Washington Post",
+      "tier": "national",
+      "published_at": "2026-12-22T17:01:02+00:00",
+      "pathogens": [
+        "Mpox"
+      ],
+      "location": "",
+      "score": 5.5,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "91d00d12802e",
       "title": "Pakistan’s mpox crisis worsens as Sindh records 33-fold surge in infections",
@@ -5975,6 +5991,22 @@
   ],
   "Screwworm": [
     {
+      "id": "aa1cab65b63c",
+      "title": "New World Screwworm Confirmed in Texas Horse",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUUxyamNYbHJzazY1NmZVN2ctQmxqb1d1QTBfelFSYWRMcmdQOHJtV3hDS0REYk40X2RDN2o0YUlIb1BoenBIQmtJN1dGT2U0ai1GdW5mSmxIVlc1M09WZTBvQnQ5N2ptd3Vydnd3SXRMSFdxelQxNkRWSjdNM2VxSUV3?oc=5",
+      "domain": "thehorse.com",
+      "outlet": "The Horse – Your Guide to Equine Health Care",
+      "tier": "trade",
+      "published_at": "2026-12-22T20:04:06+00:00",
+      "pathogens": [
+        "Screwworm"
+      ],
+      "location": "Texas",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "c188d8dbac6b",
       "title": "Officials urge pet owners to watch for screwworm after dog case confirmed in Bexar County",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLWRzemhsd3hDMHhpMllXQWpSdC15M0xfb081Zk5rdnZuaENKWEVUVUFReGtJQnBxSTJBd0NBc2kxeVdtc1dXT2drVkh3TnN4RjAwOXgtek1Zc0NjNk5pdlRxSFBLcmZvOEZkeS1ibURxMWRJWk1KWTFEZXlDSGxHdk1DNUczVG5oSUNaLS1Ha2tnNkVwUDNtYkhyaW1OOWxUZ18wNnBjbkYtUnhNZmtjQnpDbmQ5aUVZX1pGRTEtdGtnbXBT?oc=5",
@@ -6018,8 +6050,8 @@
         "Screwworm"
       ],
       "location": "Comal County",
-      "score": 10.5,
-      "related": 0,
+      "score": 10.75,
+      "related": 1,
       "topic": ""
     },
     {
@@ -6399,8 +6431,8 @@
         "Varicella"
       ],
       "location": "Florida",
-      "score": 5.25,
-      "related": 1,
+      "score": 5.5,
+      "related": 2,
       "topic": "policy"
     },
     {
