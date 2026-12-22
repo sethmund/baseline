@@ -1418,3 +1418,19 @@ def test_resp_deaths_series():
     assert got["areas"]["AK"] == {"covid": [["2026-12-12", None]], "flu": [["2026-12-12", 12]]}
     assert got["areas"]["NY"] == {"covid": [["2026-12-12", 30]], "flu": [["2026-12-12", None]]}
     assert "NYC" not in got["areas"]
+
+
+def test_wastewater_detections_for_disease_pages():
+    from pipeline import disease_pages, resp, share_cards
+    weeks = ["2026-11-07", "2026-11-14"]
+    rows = [{"site": "a", "state_territory": "wi", "sample_collect_date": "2026-11-04", "pcr_target_detect": "yes"},
+            {"site": "b", "state_territory": "wi", "sample_collect_date": "2026-11-10", "pcr_target_detect": "no"},
+            {"site": "c", "state_territory": "ny", "sample_collect_date": "2026-11-12", "pcr_target_detect": "no"}]
+    e = dict(resp.summarize_h5(rows, weeks), latest_week="2026-11-14")
+    assert e["national"]["detected_recent"] == 1 and e["national"]["sites_recent"] == 3
+    paths = {"Wisconsin": "M0 0", "New York": "M1 1", "Ohio": "M2 2"}
+    page = disease_pages.ww_detect_html(e, "Measles", paths, "wastewater", "/disease/measles/wastewater/")
+    assert "Found at <b>1</b> of 3 sites" in page and "Wisconsin 1" in page and "New York 1" not in page
+    assert disease_pages.ww_detect_html({"national": {"sites_recent": 0}}, "Measles", paths, "x", "") == ""
+    card = share_cards.ww_detect_card(e, "Mpox clade I", paths)
+    assert card["big"] == "1 of 3" and card["title"] == "Mpox clade I in wastewater"

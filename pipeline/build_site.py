@@ -388,6 +388,39 @@ def mmr_share(m: dict, out: Path, values: dict, fallback_og: str) -> None:
                                                                  card["desc"], og, rel), encoding="utf-8")
 
 
+WW_SECTIONS = {   # disease page -> wastewater detection sections (ww_detect.json key, label, anchor)
+    "measles": [("measles", "Measles", "wastewater")],
+    "mpox": [("mpox_i", "Mpox clade I", "wastewater-clade-i"), ("mpox_ii", "Mpox clade II", "wastewater-clade-ii")],
+}
+
+
+def ww_sections(did: str, data_dir: Path) -> str:
+    path = data_dir / "ww_detect.json"
+    if did not in WW_SECTIONS or not path.exists():
+        return ""
+    ww = load_json(path)
+    return "".join(disease_pages.ww_detect_html(ww.get(key), label, share_cards.state_paths(), anchor,
+                                                f"/disease/{did}/{anchor}/") for key, label, anchor in WW_SECTIONS[did])
+
+
+def ww_share(did: str, data_dir: Path, out: Path, values: dict, fallback_og: str) -> None:
+    """disease/<id>/<anchor>/: the short pages the wastewater sections' Share buttons hand out."""
+    path = data_dir / "ww_detect.json"
+    if did not in WW_SECTIONS or not path.exists():
+        return
+    ww = load_json(path)
+    for key, label, anchor in WW_SECTIONS[did]:
+        card = share_cards.ww_detect_card(ww.get(key), label, share_cards.state_paths())
+        if not card:
+            continue
+        og = share_cards.render(card, label.split(" clade")[0], "wastewater", html.unescape(values["TITLE"]),
+                                values["BASE_URL"], out, f"{did}-{anchor}") or fallback_og
+        rel = f"disease/{did}/{anchor}/"
+        (out / rel).mkdir(parents=True, exist_ok=True)
+        (out / rel / "index.html").write_text(share_cards.stub_html(values, f"/disease/{did}/#{anchor}", card["title"],
+                                                                     card["desc"], og, rel), encoding="utf-8")
+
+
 def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict, base: str) -> list[str]:
     """disease/<id>/ for every baseline and watchlist disease, each with its own link-preview image, plus
     disease/index.html."""
@@ -430,7 +463,7 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
         covered |= set(ref["meta"].get("news") or [name])
         r = us["results"].get(did) if d else None
         if d:
-            body = disease_pages.baseline_body(dict(d, name=name), summary, areas, ref, news)
+            body = disease_pages.baseline_body(dict(d, name=name), summary, areas, ref, news, ww_sections(did, data_dir))
             label, cls = disease_pages.STATUS.get(r.get("status"), ("Can't compare", ""))
             line = f"{label} · {r['ratio']:.1f}×" if r.get("ratio") else label
             card = og_image.disease_card_html(cfg["title"], cfg["base_url"], name, line, r.get("status", ""),
@@ -439,6 +472,7 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
             extra = ""
             if did == "measles" and (data_dir / "vaccines.json").exists():
                 extra = disease_pages.mmr_html(load_json(data_dir / "vaccines.json").get("measles"), share_cards.state_paths())
+            extra += ww_sections(did, data_dir)
             kind = "Notifiable condition" if did in other_ids else "Watchlist"
             dz_deaths = None
             if did == "measles" and (data_dir / "measles_deaths.json").exists() and (data_dir / "deaths.json").exists():
@@ -474,6 +508,7 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
         (folder / "index.html").write_text(render(template, page), encoding="utf-8")
         if did == "measles" and (data_dir / "vaccines.json").exists():
             mmr_share(load_json(data_dir / "vaccines.json").get("measles"), out, values, og_rel)
+        ww_share(did, data_dir, out, values, og_rel)
         pages.append(rel)
         entries.append((name, did, label, cls, "baseline" if d else "other" if did in other_ids else "watch"))
     # COVID-19, flu and RSV, from the respiratory data
