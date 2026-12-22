@@ -75,7 +75,9 @@
     "be0a5bbca1cf": "2026-12-21T20:37:54+00:00",
     "dd4dd78f8df1": "2026-12-21T20:37:54+00:00",
     "f96a966dd9c0": "2026-12-22T08:38:20+00:00",
-    "202487efe1d0": "2026-12-22T08:38:20+00:00"
+    "202487efe1d0": "2026-12-22T08:38:20+00:00",
+    "a5846a2f0e65": "2026-12-22T11:38:06+00:00",
+    "dddae5b0e1a5": "2026-12-22T11:38:06+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -496,6 +498,20 @@
         "Tuberculosis"
       ],
       "location": "Minnesota"
+    },
+    "a5846a2f0e65": {
+      "title": "Russia seeks information from China on 3 reported MERS cases, including 1 death",
+      "pathogens": [
+        "MERS"
+      ],
+      "location": "Russia"
+    },
+    "dddae5b0e1a5": {
+      "title": "Nearly 20,000 living with HIV in Bangladesh, 285 die this year",
+      "pathogens": [
+        "HIV"
+      ],
+      "location": "Bangladesh"
     }
   }
 }
