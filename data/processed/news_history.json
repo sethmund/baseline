@@ -1332,6 +1332,22 @@
       "topic": "policy"
     },
     {
+      "id": "abd391625116",
+      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yREQ5a3hjMUtRRER6MTN0OXVBLXZxbXByTHlhY0JUQm0xRkdma3BfcDFhMjVSUVlWRkNmLXZwVFJzejVlRkkyVmFvdG0yMXlVak43b21CVQ?oc=5",
+      "domain": "un.org",
+      "outlet": "UN News",
+      "tier": "agency",
+      "published_at": "2026-12-21T03:25:10+00:00",
+      "pathogens": [
+        "Ebola"
+      ],
+      "location": "Congo",
+      "score": 9.25,
+      "related": 1,
+      "topic": ""
+    },
+    {
       "id": "40cdd9a98a38",
       "title": "DRC opens Ebola vaccine trial site in Ituri province: WHO chief",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HNXd2N0kyeW82QlloamJWRS1Hb3RVRFlZeUc0N3dlazV6aWdWV2RFdDYyOGl2MWxxOFBXekwtdWFSOEZqVGYxLXp5SVZPQ2tNVUR3U3NXOXk?oc=5",
@@ -1818,8 +1834,8 @@
         "H5N1"
       ],
       "location": "Waupaca County",
-      "score": 7.5,
-      "related": 0,
+      "score": 8.5,
+      "related": 4,
       "topic": ""
     },
     {
@@ -3245,6 +3261,22 @@
   ],
   "MERS": [
     {
+      "id": "6d933556f7b3",
+      "title": "New Public Health Alerts report highlights 2 MERS cases in France",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWFhalRvTXlxRVZveTZfbkl3THhnRE4xRmhtZkg1cXkxT2dzRzB3RjVZMWlTQnNHYlVUbkVWZDhWRVRjWjhhX1djQ2lqeXB3SWlENDYzeFBWYTQzMHRMUVVTeTN0LUU0N0pfMi1URHlWWkRNSHE4NjlIS09SM0ZpT3ZKVktfUFhZSlpSMTRJV2JMLV9RNjV6NWFWYmM0Zjg?oc=5",
+      "domain": "umn.edu",
+      "outlet": "CIDRAP",
+      "tier": "trade",
+      "published_at": "2026-12-22T15:02:00+00:00",
+      "pathogens": [
+        "MERS"
+      ],
+      "location": "France",
+      "score": 6.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "ef5ec44b5d1a",
       "title": "Taiwan steps up MERS precautions after cases reported in China",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PczRKU2l0dXZPdkFDdHlxU3YtRDVnZjRrQmxtZHIxY2lOaTRxUVJlajkyUzE1cEU2VnZuS2lFYXBEdHRqYW51VE9TaGxTMzg3ZEhQYkZB?oc=5",
@@ -3339,7 +3371,7 @@
       ],
       "location": "China",
       "score": 14.5,
-      "related": 254,
+      "related": 256,
       "topic": ""
     },
     {
@@ -3579,6 +3611,22 @@
   ],
   "Measles": [
     {
+      "id": "f57d6b92b171",
+      "title": "CDC releases plan to eliminate measles again — but says it will take years",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0N6dEFvbXYzU3pDOGJpUGJERHAtd05HNDFNeEZsaVB3S3hwN1Z3QTlrWU0wd08wRWVMNVJpMlJQbjlydmd1ejRVaDd4ZGtVRlRMR096SmEtZ21aMlhPLV9kWGRGY1QwLWp4UmtoUVZrR3B2SGREVjF2LWJrUU9QSmQ1a1l3RVhTNFZvOVBUbkQ?oc=5",
+      "domain": "statnews.com",
+      "outlet": "STAT",
+      "tier": "trade",
+      "published_at": "2026-12-22T17:04:48+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "",
+      "score": 6.5,
+      "related": 6,
+      "topic": ""
+    },
+    {
       "id": "e75d47014942",
       "title": "Central Ohio hospitals screening for measles as cases surge",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaDkyT1h5WHFvZ1UzRDBFT3JxM08yVXhNTGFfX1hUNUZkUVduWWU1cDFkOGFTVXdRTFFaSFFUZGE0a2x3SGdvQnh0cWJUVjRKRmtWZUdRNEVKVE1KVmR3eUNTdE9QSDdrZlV3QzR6dERVS25ZeFJzYk92SFFsSDQ2Z1Zzd0VxckV0eHJTWWN0cXZmeHV3QXhkT2FYRnBLTlNmaHJUWXNGaVNVcm1BdDh6clI5YUVkb3VEQXhYVTdWRTktMDhxeHJLdFcyOWEzR3NhVjl2d0Fn?oc=5",
@@ -3622,8 +3670,8 @@
         "Measles"
       ],
       "location": "Kentucky",
-      "score": 9.5,
-      "related": 2,
+      "score": 9.75,
+      "related": 3,
       "topic": ""
     },
     {
@@ -5578,6 +5626,22 @@
   ],
   "Salmonella": [
     {
+      "id": "5a5f1e7e81f8",
+      "title": "FDA’s Outbreak Table Now Prints USDA 2027-03 on the Salmonella Bareilly Row. That Makes Three Active USDA Investigations for Fiscal 2027, and None of the Three Has a Food, a State or, on USDA’s Side, a Count.",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOUmZLTV8yTHNuTU5CYmJidV9rdzZvaDdINGhXWE1vVXZURmk1R1NBZzFRS0ZPLWVDWlQ2YTI4Sm1xRjY4SW84UHAwY0o1R3ZxZXJoY3RzakV3Ny1sZndLV2tnZ2k4dEZtZGkzSi1acDhoSjFSYnhrZlkxRmpqbzFFb25LNGk3SmV2WkhOclU4NW5sS1FVWnJad3ZmOEUzTzlnanFBVEg4TnRTV0ZpMDBGbGx0VW0xdFBkNnhrV3hlRlVGTEMtal9sOEljdlBNS1dtWFpHZ0pkMUNVY0p0cUtUenU2QURNR0d4c09GYk5qOFhvYjBrbm5qalFIblM2UHQwMGVHR2p3NXBGaUkzckpHeXVsaV85N1NvYVhVejZXeFZ6QTc5czNfck1sMDRkVWlLREFEUzFRMmJ5NXJuTnRlNUtJaEpMemZKSldRTHduVXRMOFltNTJZdlNPb20?oc=5",
+      "domain": "foodpoisonjournal.com",
+      "outlet": "Food Poison Journal",
+      "tier": "local",
+      "published_at": "2026-12-22T15:22:38+00:00",
+      "pathogens": [
+        "Salmonella"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": "policy"
+    },
+    {
       "id": "050639544ded",
       "title": "Alert as UK salmonella outbreak is linked to ‘contaminated’ fruit sold in supermarkets with 43 cases confirmed",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ0JNQ0FnMEkyUTNvVC1xdkNVYU5uMWEyR3BhZzM4U0NqcHg4bFF3cm9iUkhkNDJxMTNDaV82MlE2eTF1UnJDeTRaektBMVVoZ2dJdkREYlZ1UDV6ZEM5d3V4M245NXZ6TGRDTnFZOVE3SVhic0FfeFRENWhQRF9mcWNiNA?oc=5",
@@ -5589,8 +5653,8 @@
         "Salmonella"
       ],
       "location": "United Kingdom",
-      "score": 5.0,
-      "related": 0,
+      "score": 5.5,
+      "related": 2,
       "topic": ""
     },
     {
