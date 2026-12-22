@@ -7,7 +7,7 @@ draft: yes
 source: [WHO](https://immunizationdata.who.int/global/wiise-detail-page/measles-reported-cases-and-incidence?CODE=BGD&DISEASE=MEASLES), DGHS
 chart_note: Reported cases by year. 2026 is lab-confirmed only, through Dec 21.
 ---
-Bangladesh had 132 measles cases in all of 2025, now it's at 28,024 lab confirmed and 288,285 suspected. The worst year going back to 2000 was 2005 with 25,934, and those weren't all lab tests. A vaccination campaign was due in 2024 and got postponed.
+Could they just be counting better now? I doubt it, arguably it's worse with this case load. The case definition looks the same as it was in 2016, when 99% of suspected cases were getting tested. This year it's 288,285 suspected and 28,024 confirmed and the labs were already behind in April. Prior years likely had better surveillance.
 
 Most of the 1,480 deaths are suspected too, 107 had been confirmed as of Dec 8.
 
