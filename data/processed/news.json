@@ -247,31 +247,6 @@
     "base_score": 7.5
   },
   {
-    "id": "ee67f244fdbc",
-    "title": "Middle East respiratory syndrome (MERS) - China",
-    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
-    "domain": "who.int",
-    "outlet": "WHO",
-    "tier": "agency",
-    "tier_w": 4.0,
-    "published_at": "2026-12-20T16:27:18+00:00",
-    "pathogens": [
-      "MERS"
-    ],
-    "location": "China",
-    "score": 14.5,
-    "is_novel": true,
-    "related": 247,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 11.5
-  },
-  {
     "id": "f5bcd8b6abc2",
     "title": "200 cases of norovirus in Norway linked to imported frozen lingonberries",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaGZURE12NXBBd0h3YXJQaktmNHBWblp3MlV6STBZbmw0UFVhS0l3enh0bTRrcGxjd2czY3ZMQ3ZseHBveDFfdS10WHJfcUQ0S3ZTLTZ0V29qMkxFVmxDWERBZXhFUm1vWkZNTXhnTzRveWZYT1pXMHg1NFVMaW5WaU5CdEQ3dlZsdTZuZDhhT3V0WWVxRGZNR1phS05RNW9ON2w4Rk93?oc=5",
@@ -293,6 +268,55 @@
     "ref": "",
     "topic": "",
     "base_score": 6.0
+  },
+  {
+    "id": "ee67f244fdbc",
+    "title": "Middle East respiratory syndrome (MERS) - China",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+    "domain": "who.int",
+    "outlet": "WHO",
+    "tier": "agency",
+    "tier_w": 4.0,
+    "published_at": "2026-12-20T16:27:18+00:00",
+    "pathogens": [
+      "MERS"
+    ],
+    "location": "China",
+    "score": 14.5,
+    "is_novel": true,
+    "related": 251,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 11.5
+  },
+  {
+    "id": "2ff859791fa7",
+    "title": "NCC recalls Brenell Death by Chocolate and Bar-1 desserts over E. coli",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGJGMUlJejRkZTZUTUI5M1FmSmtCWGZMM2ZnWmRSd1dmOHh2Z0dwM1oydXVMdjF5ZTV2MHJrSzBkdGNMY0NfWnJvV2tfdVpPX05PMjF0eENzZzhiM0FSRnpVQ1RLTzBEdzRrbWZ3SF9fUlgzSmdkQ1A3TXREWjFCLTNHOEszVjNmbXhDYldDZWxtdDJuc2IxQkNNT0VES2l6LW9XczNHLUNaMmNSYkpiZ1RXb2thSW9E?oc=5",
+    "domain": "thenational.co.za",
+    "outlet": "thenational.co.za",
+    "tier": "other",
+    "tier_w": 0.0,
+    "published_at": "2026-12-22T11:45:00+00:00",
+    "pathogens": [
+      "E. coli"
+    ],
+    "location": "South Africa",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "b0d5a034742f",
@@ -481,6 +505,29 @@
     "base_score": 7.5
   },
   {
+    "id": "eec6c6e7812e",
+    "title": "Dogs face losing eyes amid mystery illness",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLTFloVVBzdUtkbnpWNTJrUjV3d1lwS1NWWXg0ZWZqcEhTX2VwLW1LbWVoR1hRcHN6dXlZNFVFOGdfOXRGeENXd0hZWXlMbU8yWkRRNHhPU1VheTQ?oc=5",
+    "domain": "bbc.com",
+    "outlet": "BBC",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-22T06:06:19+00:00",
+    "pathogens": [
+      "Unknown illness"
+    ],
+    "location": "United Kingdom",
+    "score": 5.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "b86cff57617c",
     "title": "WHO director-general pleads for peace as Ebola cases rise",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2hyUFBsR2xCeF9MSkRPTlVNbFcyRDFTVUZ5d29Gd21kb1lLRHkyNUNhREtDRExwNU9iV21yM2xuS3E3Yy1HMU0zUXVtNU41OTgybnNWVW9UZGgyVXJNN1ZUbUppTlYtaEtKZnhOM1lhTFQzbHZDa19hU1EtYllHblhJSVk0dFh2Y05KT3hWQVlHek9Hc2Z5dFpydw?oc=5",
@@ -503,29 +550,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.0
-  },
-  {
-    "id": "eec6c6e7812e",
-    "title": "Dogs face losing eyes amid mystery illness",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLTFloVVBzdUtkbnpWNTJrUjV3d1lwS1NWWXg0ZWZqcEhTX2VwLW1LbWVoR1hRcHN6dXlZNFVFOGdfOXRGeENXd0hZWXlMbU8yWkRRNHhPU1VheTQ?oc=5",
-    "domain": "bbc.com",
-    "outlet": "BBC",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-22T06:06:19+00:00",
-    "pathogens": [
-      "Unknown illness"
-    ],
-    "location": "United Kingdom",
-    "score": 5.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   },
   {
     "id": "4988f7c53881",
@@ -644,6 +668,29 @@
     "base_score": 4.5
   },
   {
+    "id": "095d0c51b472",
+    "title": "Rift Valley fever alert: Farmers warned as virus detected in Free State sheep",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWjM3a2tTeG1weU1nNHROZkc4c3pSdno4c3MtSFdNTkEyVTc1MUpUOEQwLUdScTBsMTRaTHBjTHlEVGstbVdGdU8yeUJRNm8zRWxHNTFKYlpZUjVzZC1NLTNvdWQ0MnlWNk01NHN5Ty00S01KOHpwa05WWmdhX0RaSkdZMUlBSEJzRy03SlB3al81UlhJYVJ2ckQzRW9mcDcyN3hrSlR4RGtVUHdHY1dBN1JRX0F1UEZCN3JZMjM3dm1DenRx?oc=5",
+    "domain": "iol.co.za",
+    "outlet": "IOL",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-20T16:31:39+00:00",
+    "pathogens": [
+      "Rift Valley fever"
+    ],
+    "location": "South Africa",
+    "score": 8.0,
+    "is_novel": true,
+    "related": 15,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "bea59275e296",
     "title": "WHO director warns huge Ebola outbreak won’t stop until a targeted vaccine is available",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHpabEc5VmR1M3I4OFAybElEM0hMODZTQ0x0aGNWd0k5UnZyWEZ0T2EwNV96SXJQWG5qTTA0Wldyby1mZzRxbm9McE9PQV9wSy1SUm9NeVhyQjF4UUIxc2Jra1VVYU1kNlRCeklUc1F1Z0UtUlVDMXJ0d0lWRjB4WWtxYWVjcDItbGRzRld0dFR1QlRrS294LUV2WFlUUm1sYmJ6UHJnMlBxcURGLVV0VElpZ0NXQQ?oc=5",
@@ -666,29 +713,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.5
-  },
-  {
-    "id": "095d0c51b472",
-    "title": "Rift Valley fever alert: Farmers warned as virus detected in Free State sheep",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWjM3a2tTeG1weU1nNHROZkc4c3pSdno4c3MtSFdNTkEyVTc1MUpUOEQwLUdScTBsMTRaTHBjTHlEVGstbVdGdU8yeUJRNm8zRWxHNTFKYlpZUjVzZC1NLTNvdWQ0MnlWNk01NHN5Ty00S01KOHpwa05WWmdhX0RaSkdZMUlBSEJzRy03SlB3al81UlhJYVJ2ckQzRW9mcDcyN3hrSlR4RGtVUHdHY1dBN1JRX0F1UEZCN3JZMjM3dm1DenRx?oc=5",
-    "domain": "iol.co.za",
-    "outlet": "IOL",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-20T16:31:39+00:00",
-    "pathogens": [
-      "Rift Valley fever"
-    ],
-    "location": "South Africa",
-    "score": 8.0,
-    "is_novel": true,
-    "related": 15,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   },
   {
     "id": "150f2dc50d72",
@@ -714,31 +738,6 @@
     "base_score": 5.0
   },
   {
-    "id": "d4653db7796a",
-    "title": "Flu hospitalizations climb past 1,700 in San Diego County ahead of holidays",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa3NBTE5sQjRrTTA0Q2YxM1NIU21MbDlUOFQxeENiZ3l4bUQzSk5XcTJzaG05N3gyUDg1TGlXVURNSk5HQm9DSTVWc0tzemlhaGhuSm9GVWRJLVBfOUlNYl8wTFNXR2tKUGktU0o1NndXa0J6TlRsMTU2cGFvcld5b0lSZ3BZRkw1ZDhKQzJnWmlKSHJmZTE3TGJmdWRIZmwtcHJKNHVXbnhxbDBkbDh3?oc=5",
-    "domain": "bajanews.mx",
-    "outlet": "Baja News",
-    "tier": "other",
-    "tier_w": 0.0,
-    "published_at": "2026-12-21T23:14:47+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "California",
-    "score": 6.25,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel",
-      "milestone"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.0
-  },
-  {
     "id": "123eb8f6abc5",
     "title": "Marinduque records only four rabies cases in 2026",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZDNBd1ozc1pveGJ5WEFHakNaQ2IxbGVmT25WbVVmU0NjYV9LS1RZZnNUVmhnVURoc2Fxd3pxZEh4RHZ0OTlnNWFGVVhMcjI4QjFqMVc5NkFaQ2k4SVBsNEd1SnhCTmJteWNqNUJNTXhmdDEzTjhJUW13NVd5SmYta29FWDZFS3BsVkVF?oc=5",
@@ -762,27 +761,29 @@
     "base_score": 6.0
   },
   {
-    "id": "b5513fbcb932",
-    "title": "Eureka Springs testing Leatherwood Creek for E. Coli after wastewater overflow",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaklhVThVdVBnZkl6R24zaTM2MHpTWWRlcjB1RjdOczZyNzUzMlo3ZFFCdDQ2Z1F0cE1FRlFEVlZWekEySWd4YWtDQlFZT25rYklHZ3JDYjNuVWdhMXBuSXRMdlZKSUpsbXJ3dkU5ak92ZVZjSXR0OWlWVV9vX09NWG5xNjFIQ2hsSEVKYXVOWHhsNlhudG9YNWlnVVZBSk8yMjlLMWJQM0V3MFpON1VPWkNiaVFQX1BfSFo3bDlyQ2tHNUFEZkFOZzZ1c0s3N1VrdDdzSEw3Y0NITXdGb3otZmNBWHk4bGZDb1l0bUFRZ0swZw?oc=5",
-    "domain": "5newsonline.com",
-    "outlet": "5newsonline.com",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-21T21:18:28+00:00",
+    "id": "d4653db7796a",
+    "title": "Flu hospitalizations climb past 1,700 in San Diego County ahead of holidays",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa3NBTE5sQjRrTTA0Q2YxM1NIU21MbDlUOFQxeENiZ3l4bUQzSk5XcTJzaG05N3gyUDg1TGlXVURNSk5HQm9DSTVWc0tzemlhaGhuSm9GVWRJLVBfOUlNYl8wTFNXR2tKUGktU0o1NndXa0J6TlRsMTU2cGFvcld5b0lSZ3BZRkw1ZDhKQzJnWmlKSHJmZTE3TGJmdWRIZmwtcHJKNHVXbnhxbDBkbDh3?oc=5",
+    "domain": "bajanews.mx",
+    "outlet": "Baja News",
+    "tier": "other",
+    "tier_w": 0.0,
+    "published_at": "2026-12-21T23:14:47+00:00",
     "pathogens": [
-      "E. coli"
+      "Influenza"
     ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
+    "location": "California",
+    "score": 6.25,
+    "is_novel": true,
+    "related": 1,
     "score_reasons": [
-      "us"
+      "us",
+      "novel",
+      "milestone"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 4.5
+    "base_score": 6.0
   },
   {
     "id": "1cc25479c74b",
@@ -855,6 +856,29 @@
     "base_score": 4.5
   },
   {
+    "id": "79fefb1bee93",
+    "title": "Emergent BioSolutions Receives Saudi Food and Drug Authority Approval for ANTHRASIL™ (Anthrax Immune Globulin Intravenous [Human])",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcGJtVFpMa3N1R2cxOGxDeVZPcXZJeGZrdEt3UzM1MmVrZEpwOXhMWE1uV0piZ2pXZzV6b0VsQUlyeU5tR0lDVk1MTXNQUS04WWNZbmhvSGs5dVVJWEx5bTVud1B0OFZEVkpUdzFoVVY0SkZsdlNVWVZ6UmRRZEg1eGxGU2ItdG9WRkxjRzFpeUR3RFNQSzBtTXFTZ1AyRG1tSHVCWkJNTzgxTXdDS2E3cVRnNThvc1g1OGg1WXVqM2hOb09iUTZORVhLWkYwU3lZUXhKZzJqRE1QZk5oek5NM0hsSlpsZFUwZEI3UHpPQXh2SU1kdk9nYw?oc=5",
+    "domain": "biospace.com",
+    "outlet": "BioSpace",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-21T15:25:12+00:00",
+    "pathogens": [
+      "Anthrax"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
     "id": "a5c177968ec5",
     "title": "Nurses make house calls to Amish families as Wisconsin measles outbreak continues",
     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTnVjQktiVzBDVXZTVUtSbmp5eEtDOVZPT2hoVUFpVDg5WUItMUFRRHdWWUhwamh5RmJTUnBRc01ISlNLWXBreFpvcHlxdG9Zc3FvMnJSTnN0YXBrYVRkTGJjbnh5M1hla0J3c1k0TUVZSWRqV2w5ZE45YS11QzA1b2lvbFVEUmdIOHlVd2ljMjB6dmJMc3oxMzhEN25mek9pU3E3NzZOTHRUdnFkT0ZWY05JS2J6Tnk3WXRZeGlQZlEzbUIwZ0VIWWV0S1NHa2tvUmtpcXlOcXEtbDh6b3FUQnpFSGNvMGgyNUVZQnhnRExueWJmMEhSdEdWNzVVVENETEdV?oc=5",
@@ -877,52 +901,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
-  },
-  {
-    "id": "780530b9bf74",
-    "title": "SK bioscience Secures Approval to Initiate a Phase 1b Clinical Trial for RSV Preventive Antibody",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUzRia3U3bDhfSTRHVUZjRXF4RlVHc1h1cUphUHFrdGxTRHkzOEYxOE9mRFJ3RnM3dlJXODFyRTF0ZGoxaldVZ1BuMkhySEp6aFNDNVJwUVpORWVEcTZDbnRXaDRMMktGRW5oNU1oNVRwSUJpb3FSN1o3LUxncEsyQ2VTcEpSMlczYU1NVHdaUUxpZFB3a3M1RG9KS1dWUFdEOWFKOXFtOHUzNEVEbjdxRnhZaWV6Rk5ia0lyWTk4dFJWMFRHcWpoYnFsRDh4V1Zrc0E?oc=5",
-    "domain": "biospace.com",
-    "outlet": "BioSpace",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-22T01:47:07+00:00",
-    "pathogens": [
-      "RSV"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "55bb4d5ce756",
-    "title": "NIH announces youth Long COVID trial ahead of planned January start",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMjdnVFY4VFRzbmFYWmRaWGtINk1HX25tR0NZTGtEM1I1a05rdVo0SUU0X2RwYXBEd2hNZzJ0OFBGcnpXYnVYdHhoeG9MVkRFOHUtMWZtc3lja1NjdjFRNWxwX1NJaUd0eUlvTTIwXzlzd1VDSWRJRk1rQXlvalJzNnhlbjdheVhDRE5WV0NzTGNnLTVOemtqQlh0QlJPQQ?oc=5",
-    "domain": "londondaily.news",
-    "outlet": "London Daily News",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-22T09:58:41+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
   },
   {
     "id": "22560a95ba20",
@@ -948,6 +926,27 @@
     "base_score": 6.0
   },
   {
+    "id": "c4859548c30b",
+    "title": "King Charles backs louping ill vaccine appeal for upland sheep",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZElUdkxsVkMxTkVad2wwZWtJX1pLUThJeWhJYm5rc1JvVnJvaVFKNVlSb0lNVWR5RHFVLXhiOWRFMmpaaE1BbGw4cTBJRGhZOF8td19BZU5Xa25YMlYydVpSTG5iZU1zZmJLUl9nOG1NU3JXMkdYeDY1LW1iME1RQ01peEY5a2xiTUNqU1FwUW1OQXRoczdXODJveVRRUkc0dENlNXJn?oc=5",
+    "domain": "farmersguardian.com",
+    "outlet": "Farmers Guardian",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-21T11:28:45+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
     "id": "0de63c3f8ed0",
     "title": "Health Ministry distributes dengue clinical guides to public hospitals",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMmNxRldXZmhxS1NpdDNGSWVIeUgzQlRpeS0tLUdIWDU5aXZSeFBuZzJzeU5SRzV5UlF6eGZwbzhhTDFwbHJXSDlfal9sUGoyQzVxVFZBcDhPTnRWYVB6TmwwQ0p4bGFaczRzd2gzbUhuOEZtYTVLSTd2LVQ4Rm9IR3ZvWGxlck1IWHNnczZhRlVPaFI1WTB4VzhRQm9JQzQ?oc=5",
@@ -971,15 +970,17 @@
     "base_score": 5.0
   },
   {
-    "id": "c4859548c30b",
-    "title": "King Charles backs louping ill vaccine appeal for upland sheep",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZElUdkxsVkMxTkVad2wwZWtJX1pLUThJeWhJYm5rc1JvVnJvaVFKNVlSb0lNVWR5RHFVLXhiOWRFMmpaaE1BbGw4cTBJRGhZOF8td19BZU5Xa25YMlYydVpSTG5iZU1zZmJLUl9nOG1NU3JXMkdYeDY1LW1iME1RQ01peEY5a2xiTUNqU1FwUW1OQXRoczdXODJveVRRUkc0dENlNXJn?oc=5",
-    "domain": "farmersguardian.com",
-    "outlet": "Farmers Guardian",
+    "id": "55bb4d5ce756",
+    "title": "NIH announces youth Long COVID trial ahead of planned January start",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMjdnVFY4VFRzbmFYWmRaWGtINk1HX25tR0NZTGtEM1I1a05rdVo0SUU0X2RwYXBEd2hNZzJ0OFBGcnpXYnVYdHhoeG9MVkRFOHUtMWZtc3lja1NjdjFRNWxwX1NJaUd0eUlvTTIwXzlzd1VDSWRJRk1rQXlvalJzNnhlbjdheVhDRE5WV0NzTGNnLTVOemtqQlh0QlJPQQ?oc=5",
+    "domain": "londondaily.news",
+    "outlet": "London Daily News",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-21T11:28:45+00:00",
-    "pathogens": [],
+    "published_at": "2026-12-22T09:58:41+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
     "location": "",
     "score": 4.5,
     "is_novel": false,
@@ -990,6 +991,29 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
+  },
+  {
+    "id": "3d3cb58b9145",
+    "title": "What are the symptoms of norovirus? Key warning signs to watch for as the winter vomiting bug hits the US",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQem1LU09SQkwwcEtRMFFqRVlvR21YWFVEU2pjMXdDODRMQWRrZmZ3OFpHRnFNS2RJR0tuYUh1OUs3bVpjQUlwVzJXRDRaSEJGR09vUmJCb2ZXaTRSSmNpUGlubFh5VUdQcm9oZU9yOVBMcVBvZ2stSV9UOHI0dm1HdVVDTXE2S2pvT09iWVhTNkZ0X0hmTmZz?oc=5",
+    "domain": "independent.co.uk",
+    "outlet": "The Independent",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-22T12:52:00+00:00",
+    "pathogens": [
+      "Norovirus"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.5
   },
   {
     "id": "3fc843ba5f01",
@@ -1007,6 +1031,29 @@
     "related": 0,
     "score_reasons": [
       "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
+    "id": "29d33015da1f",
+    "title": "GSK and Zhifei end Shingrix China pact, scrap RSV vaccine plans",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNam1fZkRucDFWTjdyLUZteWR6QkxuMHFqLVl6U1ZsUmNuNkVILUJXcTF6dzdrQkp5RmZFLXhZWTU0bG92SWZGMlVlaHhiT095MzJzZ3RfaHZNT1lZMHBFY05Ma2JLSnZTTUxJbHRjYTBXRjlJYUJITVFkX0thYm1HUjZqaDhMTWNSQWg5ekZ3NkxDbWZkRU9vMlNqLWZ5VFk?oc=5",
+    "domain": "fiercepharma.com",
+    "outlet": "Fierce Pharma",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-21T22:38:28+00:00",
+    "pathogens": [
+      "RSV"
+    ],
+    "location": "China",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
     ],
     "ref": "",
     "topic": "policy",
@@ -1031,6 +1078,29 @@
     ],
     "ref": "",
     "topic": "policy",
+    "base_score": 4.5
+  },
+  {
+    "id": "b5513fbcb932",
+    "title": "Eureka Springs testing Leatherwood Creek for E. Coli after wastewater overflow",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaklhVThVdVBnZkl6R24zaTM2MHpTWWRlcjB1RjdOczZyNzUzMlo3ZFFCdDQ2Z1F0cE1FRlFEVlZWekEySWd4YWtDQlFZT25rYklHZ3JDYjNuVWdhMXBuSXRMdlZKSUpsbXJ3dkU5ak92ZVZjSXR0OWlWVV9vX09NWG5xNjFIQ2hsSEVKYXVOWHhsNlhudG9YNWlnVVZBSk8yMjlLMWJQM0V3MFpON1VPWkNiaVFQX1BfSFo3bDlyQ2tHNUFEZkFOZzZ1c0s3N1VrdDdzSEw3Y0NITXdGb3otZmNBWHk4bGZDb1l0bUFRZ0swZw?oc=5",
+    "domain": "5newsonline.com",
+    "outlet": "5newsonline.com",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-21T21:18:28+00:00",
+    "pathogens": [
+      "E. coli"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
     "base_score": 4.5
   },
   {
@@ -1105,53 +1175,6 @@
     "base_score": 4.5
   },
   {
-    "id": "21ebb6d7364f",
-    "title": "Norovirus Surge Closes Schools as Winter Season Peaks",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWTIxYXFXUVVGS1FpaWlIUUtyZGg1bFk3d2RPX0thLTQ2LVFJWVVmUUZOaVZWLTJqaEhmU09zcXhUYzlTWGd6TU1kNERLMm44eW1qSWo4YzhReFdtM2tfLXdLS0t6T0x6M1hsOUM4STFrYnJzSndTUEJUN0pSQ1hsYjFNYlFuRDhoeEo0MWgxalA1MzIyUnpvdTNVZzFuNXdhSEhfYXZwYUZ3ZC1adlg4c2RVVmZ1NlVoUzJ4a29zY2RBRGczLW9v?oc=5",
-    "domain": "kxly.com",
-    "outlet": "KXLY.com",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-21T14:20:20+00:00",
-    "pathogens": [
-      "Norovirus"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
-    "id": "70d8a1b5054a",
-    "title": "Iowa hospitals prepare for measles as state reports 89 cases",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSlVTT0pnbnktTkc1N1hQc1NFaWswVElFTDZrbEhGeU5mNkZ2cWs2eEhTS1c4S0tTTC1scjJTbTFBbkVNTEFrUV9DUkpodmxLZ1lYV2FuRWdwdFdPWGhieXpvYVh3T285dUxHQjJhd3J2blUzdGhBSDVLTlhxZzFrbnBZR1Mxa1M4Vm9EdUFYUdIBowFBVV95cUxOQUJsUFhxckNBd3FsYlFDeWxPSVQyWTlzZm03VmM1YlZaMmd6Sm5rZ20wR1YxYkpXaUtIUXJ0Q0Jna2FEcTd5NFd3UGEzbmUyRE9KR1M5UEZKNWRVeWpJdzhWV2lkaDBxQmpXclN6a0tjX1VGeG5QWnFMTk9Pb2JPU3BXbTVWZG9PNWwtR1pWaHdmVGl5bkZMMHRlc1JiWWE0WVhB?oc=5",
-    "domain": "ktiv.com",
-    "outlet": "KTIV",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-21T23:30:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Iowa",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
     "id": "3ad0eee463d3",
     "title": "Evaxion enters new research collaboration with MSD to leverage AI-Immunology™ platform for novel bacterial vaccine antigen designs",
     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaXNvTy1Za2tmTWZGNzlVRm10MEs3bXhRcHJjZGRxek90ZGg0QnFpRmtkY3plTnA3azFLRXBYTUM2SWR4YldFajNlYzlmaVJsM2g5cVNhbk10VWYxQWZJTVg5bWNYaTE4ODVWYjFQT2hoVjZFWGVlQVI4SG95cWhCTGZ0WnZ1eDI0M0JicGdfdFRHYUtiVHd0ak52MnhaNjlRdmNZWVlMMGVCWVNMZzdqdGxTRExTN1J0SUNtUWF6SnF4aDdXT28yWThPZ05ueG9fOEtVZmQ2VlhjR3ZzZDhYYjVHWGxIY0JGdUtzTVF6cVBKTmJSVkJraE1JTklhQQ?oc=5",
@@ -1192,6 +1215,30 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
+  },
+  {
+    "id": "70d8a1b5054a",
+    "title": "Iowa hospitals prepare for measles as state reports 89 cases",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSlVTT0pnbnktTkc1N1hQc1NFaWswVElFTDZrbEhGeU5mNkZ2cWs2eEhTS1c4S0tTTC1scjJTbTFBbkVNTEFrUV9DUkpodmxLZ1lYV2FuRWdwdFdPWGhieXpvYVh3T285dUxHQjJhd3J2blUzdGhBSDVLTlhxZzFrbnBZR1Mxa1M4Vm9EdUFYUdIBowFBVV95cUxOQUJsUFhxckNBd3FsYlFDeWxPSVQyWTlzZm03VmM1YlZaMmd6Sm5rZ20wR1YxYkpXaUtIUXJ0Q0Jna2FEcTd5NFd3UGEzbmUyRE9KR1M5UEZKNWRVeWpJdzhWV2lkaDBxQmpXclN6a0tjX1VGeG5QWnFMTk9Pb2JPU3BXbTVWZG9PNWwtR1pWaHdmVGl5bkZMMHRlc1JiWWE0WVhB?oc=5",
+    "domain": "ktiv.com",
+    "outlet": "KTIV",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-21T23:30:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Iowa",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
   },
   {
     "id": "4bc2d027f177",
@@ -1241,18 +1288,18 @@
     "base_score": 3.5
   },
   {
-    "id": "29d33015da1f",
-    "title": "GSK and Zhifei end Shingrix China pact, scrap RSV vaccine plans",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNam1fZkRucDFWTjdyLUZteWR6QkxuMHFqLVl6U1ZsUmNuNkVILUJXcTF6dzdrQkp5RmZFLXhZWTU0bG92SWZGMlVlaHhiT095MzJzZ3RfaHZNT1lZMHBFY05Ma2JLSnZTTUxJbHRjYTBXRjlJYUJITVFkX0thYm1HUjZqaDhMTWNSQWg5ekZ3NkxDbWZkRU9vMlNqLWZ5VFk?oc=5",
-    "domain": "fiercepharma.com",
-    "outlet": "Fierce Pharma",
+    "id": "5a652dcbccb6",
+    "title": "RSV Vaccine Effective in Seniors Beyond a Year but Wanes Over Time",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SeEZxcURiakRabElDRUc3R1hWR2NySGxDd3ZGczlPSEhoci1Ub2RoTFhrVVBKdDk1ZDJ6X3NkUHQtb3FEcGNqcHhyeHFkNnBpZ3NRSVN1R2hJeS1mWnlNMnJYTG42eFNQ?oc=5",
+    "domain": "medpagetoday.com",
+    "outlet": "MedPage Today",
     "tier": "trade",
     "tier_w": 3.0,
-    "published_at": "2026-12-21T22:38:28+00:00",
+    "published_at": "2026-12-21T22:00:15+00:00",
     "pathogens": [
       "RSV"
     ],
-    "location": "China",
+    "location": "",
     "score": 4.5,
     "is_novel": false,
     "related": 0,
@@ -1308,6 +1355,27 @@
     "base_score": 4.0
   },
   {
+    "id": "20a84559b3cc",
+    "title": "William Shatner refutes 'new friend' Joe Rogan's vaccine claims after interview",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT2RJU242R0x4Y3ZMTnNaS0drTEp6cmhzMm1ScXVETG1GeGVRRzRoVkN4TmtkYmNZLVBUNHVYdC1YNzJQcVgxN0llb3hUZXotYUtUQlp5cjNWWl9pZW51QXg5c1VMSk9rU1pPMWc1SkhsTHlWMUZaX3NDakpiWDVBc2VfNkNKTGpPTlVXcmk3SHN2TWZ1Z0tCQjJ4amV0aDBUSlFYc0NzLVpwdXpNT0UxMA?oc=5",
+    "domain": "usatoday.com",
+    "outlet": "USA Today",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-21T01:39:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
     "id": "496df189beed",
     "title": "Nipah virus infection-India",
     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
@@ -1330,72 +1398,5 @@
     "topic": "",
     "base_score": 8.5,
     "tier_w": 4.0
-  },
-  {
-    "id": "20a84559b3cc",
-    "title": "William Shatner refutes 'new friend' Joe Rogan's vaccine claims after interview",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT2RJU242R0x4Y3ZMTnNaS0drTEp6cmhzMm1ScXVETG1GeGVRRzRoVkN4TmtkYmNZLVBUNHVYdC1YNzJQcVgxN0llb3hUZXotYUtUQlp5cjNWWl9pZW51QXg5c1VMSk9rU1pPMWc1SkhsTHlWMUZaX3NDakpiWDVBc2VfNkNKTGpPTlVXcmk3SHN2TWZ1Z0tCQjJ4amV0aDBUSlFYc0NzLVpwdXpNT0UxMA?oc=5",
-    "domain": "usatoday.com",
-    "outlet": "USA Today",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-21T01:39:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
-    "id": "4918ca9c1ddd",
-    "title": "Researchers Detect Enterovirus D68 in California Wastewater",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWEg5U1BTejVlWm9BXzRwaEV4eURsUVRTZm5aS3NGc0hOVEJpY1QyRUxQUUxYOE1mUTRjenRvRTRJcUZsdk9mNUxUdV9vaURJSEFMdnVvbXJ4MUx1NlowTzE4Ui12UDRkZmVEVDVqMk05dEQtTEt4cV9KUUJ5YWtYX29SWGhUem9PcndF?oc=5",
-    "domain": "gktoday.in",
-    "outlet": "GK Today",
-    "tier": "other",
-    "tier_w": 0.0,
-    "published_at": "2026-12-21T06:37:23+00:00",
-    "pathogens": [
-      "Enterovirus"
-    ],
-    "location": "California",
-    "score": 3.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "research_coverage",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.0
-  },
-  {
-    "id": "d1ef40b39e43",
-    "title": "Listeria rise prompts Australian warning",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN3U4dkdpa0hmQXB6c0NMMFBWRjZnTVlVQzJLVXVab0pDdDJqSk9FTDh0TmV2eUQ3OGlaenhiQjFqNXpyMVdVSHFzZXRrS1NDVGVQWFZfOXpPZlBONGhjVmF2QjVxLWZodnRQLVlKUWpCLVROZ3ZJMV9OZWVYbFdSSXVaemo2ODg?oc=5",
-    "domain": "foodsafetynews.com",
-    "outlet": "foodsafetynews.com",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-21T05:03:35+00:00",
-    "pathogens": [
-      "Listeria"
-    ],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.0
   }
 ]
