@@ -79,7 +79,9 @@
     "a5846a2f0e65": "2026-12-22T11:38:06+00:00",
     "dddae5b0e1a5": "2026-12-22T11:38:06+00:00",
     "5dc47cc08d88": "2026-12-22T14:37:55+00:00",
-    "e73d854550e3": "2026-12-22T14:37:55+00:00"
+    "e73d854550e3": "2026-12-22T14:37:55+00:00",
+    "0171632ec58d": "2026-12-22T17:38:03+00:00",
+    "d1a52989d3d3": "2026-12-22T17:38:03+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -529,6 +531,20 @@
         "Measles"
       ],
       "location": "Michigan"
+    },
+    "0171632ec58d": {
+      "title": "Highly Pathogenic Avian Influenza Confirmed in Waupaca County",
+      "pathogens": [
+        "H5N1"
+      ],
+      "location": "Waupaca County"
+    },
+    "d1a52989d3d3": {
+      "title": "‘Death by chocolate’ desserts recalled after E. coli contamination",
+      "pathogens": [
+        "E. coli"
+      ],
+      "location": "South Africa"
     }
   }
 }
