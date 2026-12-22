@@ -221,29 +221,6 @@
     "base_score": 7.5
   },
   {
-    "id": "f57d6b92b171",
-    "title": "CDC releases plan to eliminate measles again — but says it will take years",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0N6dEFvbXYzU3pDOGJpUGJERHAtd05HNDFNeEZsaVB3S3hwN1Z3QTlrWU0wd08wRWVMNVJpMlJQbjlydmd1ejRVaDd4ZGtVRlRMR096SmEtZ21aMlhPLV9kWGRGY1QwLWp4UmtoUVZrR3B2SGREVjF2LWJrUU9QSmQ1a1l3RVhTNFZvOVBUbkQ?oc=5",
-    "domain": "statnews.com",
-    "outlet": "STAT",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-22T17:04:48+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 8.0,
-    "is_novel": false,
-    "related": 29,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
     "id": "6463ed71cdbd",
     "title": "Bird flu confirmed in Waupaca County flock, Wisconsin's 11th case this year",
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbTk3WTZtR1NYaTRFdzFIQnBMOHZ2RlpIakpuNjYxYVljODdFVTZtYUR1cDZSNDBLS21PUE5xWndyM0tDUXh3bTQ1bVh2Uml0MWZWVDgyTVZGWDRLRlV2LUdWNXEzM2s3eWZVdWFTdURuUzFHaERNRzFUVjN1UzVRMmpSR0M4RTlwUHdTd0ZUUzB0aTBYZ2pJWWxBMlRlemNyRDFvVFpILU9Zd1BPUmdMRXQ3SmlmSjZwUkh4YXJRQVh5VXNlR3RxVkhWV0NHTFRJNWZiTHFDVXpQV3F5WlFtdnlZWWF4OThpVTVvNw?oc=5",
@@ -268,6 +245,53 @@
     "base_score": 7.5
   },
   {
+    "id": "f57d6b92b171",
+    "title": "CDC releases plan to eliminate measles again — but says it will take years",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0N6dEFvbXYzU3pDOGJpUGJERHAtd05HNDFNeEZsaVB3S3hwN1Z3QTlrWU0wd08wRWVMNVJpMlJQbjlydmd1ejRVaDd4ZGtVRlRMR096SmEtZ21aMlhPLV9kWGRGY1QwLWp4UmtoUVZrR3B2SGREVjF2LWJrUU9QSmQ1a1l3RVhTNFZvOVBUbkQ?oc=5",
+    "domain": "statnews.com",
+    "outlet": "STAT",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-22T17:04:48+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 8.0,
+    "is_novel": false,
+    "related": 32,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
+    "id": "a43a2f9d6d07",
+    "title": "Miami chickenpox cases surge 50% as Florida pushes to repeal school vaccine requirement",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTluMXI5aHAtTklHQnNFajB6RG85amthSzF2Zk9xaC12WTAwenVsRW9ZbFdlVElXSFJ3UEtyOW1uSkJUM2NHbGlSWFkwbE9CZGhfOExNMU9UNlN2aFJLTU1keGFLTHpLbmVoaUktQ0VmaXJMYjdmN0lac0tuMjh0eks3Skd4aXV1MHRtajV4TDFMZnV0X1pZ?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-22T19:06:32+00:00",
+    "pathogens": [
+      "Varicella"
+    ],
+    "location": "Florida",
+    "score": 6.0,
+    "is_novel": false,
+    "related": 4,
+    "score_reasons": [
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 5.0
+  },
+  {
     "id": "d983d23d5061",
     "title": "New York expands vaccine requirements for children who go to summer camps",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnp4RF9QSENPaUdoTzVGQ0wyUzludWxPYWxlaFdjZ2dGb0p1RFpFc0lmWEFTOGZNc1BFR3IyQlBidTBXNDlleF83dWh1dGhLN3puQV82XzNtM2oxSEN6SWJIRDFGMERsMEdhS2tVOTUzZjkyb2pnVVlNNVhLT1EyeEp0Y0VHUlgwb2szR3dFa3NzNkR3Y0tPcnBZQUY5Q3FZWUllUGx1ckZqWG1rbXZjbXdZRlA?oc=5",
@@ -288,30 +312,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.5
-  },
-  {
-    "id": "a43a2f9d6d07",
-    "title": "Miami chickenpox cases surge 50% as Florida pushes to repeal school vaccine requirement",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTluMXI5aHAtTklHQnNFajB6RG85amthSzF2Zk9xaC12WTAwenVsRW9ZbFdlVElXSFJ3UEtyOW1uSkJUM2NHbGlSWFkwbE9CZGhfOExNMU9UNlN2aFJLTU1keGFLTHpLbmVoaUktQ0VmaXJMYjdmN0lac0tuMjh0eks3Skd4aXV1MHRtajV4TDFMZnV0X1pZ?oc=5",
-    "domain": "cbsnews.com",
-    "outlet": "CBS News",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-22T19:06:32+00:00",
-    "pathogens": [
-      "Varicella"
-    ],
-    "location": "Florida",
-    "score": 5.75,
-    "is_novel": false,
-    "related": 3,
-    "score_reasons": [
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.0
   },
   {
     "id": "9cb102b4dd9f",
@@ -665,29 +665,6 @@
     "base_score": 5.0
   },
   {
-    "id": "f5bcd8b6abc2",
-    "title": "200 cases of norovirus in Norway linked to imported frozen lingonberries",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaGZURE12NXBBd0h3YXJQaktmNHBWblp3MlV6STBZbmw0UFVhS0l3enh0bTRrcGxjd2czY3ZMQ3ZseHBveDFfdS10WHJfcUQ0S3ZTLTZ0V29qMkxFVmxDWERBZXhFUm1vWkZNTXhnTzRveWZYT1pXMHg1NFVMaW5WaU5CdEQ3dlZsdTZuZDhhT3V0WWVxRGZNR1phS05RNW9ON2w4Rk93?oc=5",
-    "domain": "icenews.is",
-    "outlet": "IceNews - Daily News",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-22T07:38:48+00:00",
-    "pathogens": [
-      "Norovirus"
-    ],
-    "location": "Norway",
-    "score": 6.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.0
-  },
-  {
     "id": "125ae245f69e",
     "title": "Hepatitis B: Silent infection Zimbabwe must not overlook",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaE85XzNrbkloZktyTXB0cVVkTUVUazFUZzdwVkcxSEpXR0hxQko0OFg4OFdkR0VzbF9CemVvZVB5c0JUWWc3aFlsb3ptajNGOWFBdUc3UW9lMFhLWlV0bC1YQUdGMDVPVmttc1pUQkhJcGt0TS04LXVDcXU1YmNnT3JzemVCeU9vTkU0cm5oWnE?oc=5",
@@ -700,6 +677,29 @@
       "Hepatitis B"
     ],
     "location": "Zimbabwe",
+    "score": 6.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
+  },
+  {
+    "id": "f5bcd8b6abc2",
+    "title": "200 cases of norovirus in Norway linked to imported frozen lingonberries",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaGZURE12NXBBd0h3YXJQaktmNHBWblp3MlV6STBZbmw0UFVhS0l3enh0bTRrcGxjd2czY3ZMQ3ZseHBveDFfdS10WHJfcUQ0S3ZTLTZ0V29qMkxFVmxDWERBZXhFUm1vWkZNTXhnTzRveWZYT1pXMHg1NFVMaW5WaU5CdEQ3dlZsdTZuZDhhT3V0WWVxRGZNR1phS05RNW9ON2w4Rk93?oc=5",
+    "domain": "icenews.is",
+    "outlet": "IceNews - Daily News",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-22T07:38:48+00:00",
+    "pathogens": [
+      "Norovirus"
+    ],
+    "location": "Norway",
     "score": 6.0,
     "is_novel": true,
     "related": 0,
@@ -783,6 +783,27 @@
     "base_score": 11.5
   },
   {
+    "id": "e692b6854046",
+    "title": "Vaccine committee reshaped by RFK Jr. to restart in 2027 after legal disputes",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRTRJQjk2LXYxeF9xbEF3WWtUMDFsczlDWS1vd01OTTlLUjhOSWMxaTZKWHJDcGZ3OVVLdmJLRjc0SkNFNEROT0o4WWgtNDdidnBuWnhTZVhmRmltbmJwclhnRzljd2VjaC1OeDNMZTJnMUpIVHAwN2k3LXVDZjhubGF4MzNyUXpXdmhHbldROTJGZzYxLU1UZEJnMmRXeFNB?oc=5",
+    "domain": "washingtonexaminer.com",
+    "outlet": "Washington Examiner",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-22T22:56:38+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
     "id": "aa1cab65b63c",
     "title": "New World Screwworm Confirmed in Texas Horse",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUUxyamNYbHJzazY1NmZVN2ctQmxqb1d1QTBfelFSYWRMcmdQOHJtV3hDS0REYk40X2RDN2o0YUlIb1BoenBIQmtJN1dGT2U0ai1GdW5mSmxIVlc1M09WZTBvQnQ5N2ptd3Vydnd3SXRMSFdxelQxNkRWSjdNM2VxSUV3?oc=5",
@@ -806,25 +827,26 @@
     "base_score": 4.5
   },
   {
-    "id": "e692b6854046",
-    "title": "Vaccine committee reshaped by RFK Jr. to restart in 2027 after legal disputes",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRTRJQjk2LXYxeF9xbEF3WWtUMDFsczlDWS1vd01OTTlLUjhOSWMxaTZKWHJDcGZ3OVVLdmJLRjc0SkNFNEROT0o4WWgtNDdidnBuWnhTZVhmRmltbmJwclhnRzljd2VjaC1OeDNMZTJnMUpIVHAwN2k3LXVDZjhubGF4MzNyUXpXdmhHbldROTJGZzYxLU1UZEJnMmRXeFNB?oc=5",
-    "domain": "washingtonexaminer.com",
-    "outlet": "Washington Examiner",
+    "id": "7fb6cddc51bf",
+    "title": "Health: WHO backs Uganda's drive to manufacture vaccines, me",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHJwUUJHcU9pTzVYMnF3MVZpRThfZC1uMXZjWnlDb3Jjd3dlTGJHVkFkR0ZRYnpQemJITUEwZjlQWFh6SGh0SFhaSnJTQlNVanloa2tGQW5YX1NPeE96Um93dGJtU2psd3ZvaHRWamRSNW5qSUtveFdWT3AtMFQ5N2doSllQellYNGxFSXl2dS1CVld1b1NxT00tam1oTDhmN01Wekg2aGZLQQ?oc=5",
+    "domain": "newvision.co.ug",
+    "outlet": "NewVision.co.ug",
     "tier": "national",
     "tier_w": 2.0,
-    "published_at": "2026-12-22T22:56:38+00:00",
+    "published_at": "2026-12-21T23:00:05+00:00",
     "pathogens": [],
-    "location": "",
-    "score": 3.5,
+    "location": "Uganda",
+    "score": 5.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
+      "policy",
       "policy_topic"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 3.5
+    "base_score": 5.5
   },
   {
     "id": "b86cff57617c",
@@ -849,28 +871,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.0
-  },
-  {
-    "id": "7fb6cddc51bf",
-    "title": "Health: WHO backs Uganda's drive to manufacture vaccines, me",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHJwUUJHcU9pTzVYMnF3MVZpRThfZC1uMXZjWnlDb3Jjd3dlTGJHVkFkR0ZRYnpQemJITUEwZjlQWFh6SGh0SFhaSnJTQlNVanloa2tGQW5YX1NPeE96Um93dGJtU2psd3ZvaHRWamRSNW5qSUtveFdWT3AtMFQ5N2doSllQellYNGxFSXl2dS1CVld1b1NxT00tam1oTDhmN01Wekg2aGZLQQ?oc=5",
-    "domain": "newvision.co.ug",
-    "outlet": "NewVision.co.ug",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-21T23:00:05+00:00",
-    "pathogens": [],
-    "location": "Uganda",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.5
   },
   {
     "id": "4988f7c53881",
@@ -1059,29 +1059,6 @@
     "base_score": 5.0
   },
   {
-    "id": "91d00d12802e",
-    "title": "Pakistan’s mpox crisis worsens as Sindh records 33-fold surge in infections",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWWo3MDVueVlsSnVLV1VPa3VVNTkzaWJVeGVhRmFjVTViWUNYWG9WbGtCdE1DdTB2UVhXRGZHX3RBU0FvS0NSeUEyUmxCWkZzWG5zd2t3a2l0M3lGTloxQjhnZEUyMW1JRXAyZ0stb25nd082VERWb3UwV2hsTzAxYVgtRnBIWW95cHpfVG1PMzNOMHh6QkFUcW9iM0g4OHROSG9YVXpXV3VjV3ppZm56ZlpwTEV1YTBReEtUQzJfWEJBb183OEZHQzJZb0Y?oc=5",
-    "domain": "aninews.in",
-    "outlet": "ANI News",
-    "tier": "wire",
-    "tier_w": 2.5,
-    "published_at": "2026-12-22T07:33:00+00:00",
-    "pathogens": [
-      "Mpox"
-    ],
-    "location": "Pakistan",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "123eb8f6abc5",
     "title": "Marinduque records only four rabies cases in 2026",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZDNBd1ozc1pveGJ5WEFHakNaQ2IxbGVmT25WbVVmU0NjYV9LS1RZZnNUVmhnVURoc2Fxd3pxZEh4RHZ0OTlnNWFGVVhMcjI4QjFqMVc5NkFaQ2k4SVBsNEd1SnhCTmJteWNqNUJNTXhmdDEzTjhJUW13NVd5SmYta29FWDZFS3BsVkVF?oc=5",
@@ -1103,6 +1080,29 @@
     "ref": "",
     "topic": "",
     "base_score": 6.0
+  },
+  {
+    "id": "91d00d12802e",
+    "title": "Pakistan’s mpox crisis worsens as Sindh records 33-fold surge in infections",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWWo3MDVueVlsSnVLV1VPa3VVNTkzaWJVeGVhRmFjVTViWUNYWG9WbGtCdE1DdTB2UVhXRGZHX3RBU0FvS0NSeUEyUmxCWkZzWG5zd2t3a2l0M3lGTloxQjhnZEUyMW1JRXAyZ0stb25nd082VERWb3UwV2hsTzAxYVgtRnBIWW95cHpfVG1PMzNOMHh6QkFUcW9iM0g4OHROSG9YVXpXV3VjV3ppZm56ZlpwTEV1YTBReEtUQzJfWEJBb183OEZHQzJZb0Y?oc=5",
+    "domain": "aninews.in",
+    "outlet": "ANI News",
+    "tier": "wire",
+    "tier_w": 2.5,
+    "published_at": "2026-12-22T07:33:00+00:00",
+    "pathogens": [
+      "Mpox"
+    ],
+    "location": "Pakistan",
+    "score": 5.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
   },
   {
     "id": "1cc25479c74b",
@@ -1261,6 +1261,29 @@
     "base_score": 4.5
   },
   {
+    "id": "0de63c3f8ed0",
+    "title": "Health Ministry distributes dengue clinical guides to public hospitals",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMmNxRldXZmhxS1NpdDNGSWVIeUgzQlRpeS0tLUdIWDU5aXZSeFBuZzJzeU5SRzV5UlF6eGZwbzhhTDFwbHJXSDlfal9sUGoyQzVxVFZBcDhPTnRWYVB6TmwwQ0p4bGFaczRzd2gzbUhuOEZtYTVLSTd2LVQ4Rm9IR3ZvWGxlck1IWHNnczZhRlVPaFI1WTB4VzhRQm9JQzQ?oc=5",
+    "domain": "dominicantoday.com",
+    "outlet": "Dominican Today",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-21T18:29:16+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "Dominican Republic",
+    "score": 5.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "e73d854550e3",
     "title": "Measles case in Newaygo County, at least 80 cases across Michigan in 2026",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaHgyaHR5QXpkNkRlWmRkSDZiRzRXWWItU1hvUEJCb3FVVlZBQm8xZnVLcTBtQVVDbjFRMHJ4YVNkUnppMkt2aGhjdXZNRjM1b2RIc2tGUkR2YWs3VTJRRXB3TTlGcHE5Z0JUVV82NmxTREtLS21YNmZ3bEJrLWFGWkhiRl81aC1qdURuZzZSRW1UNW1kSEZFNm1zNVpUQndlUmc3R21qbUI3TmstOGp0OGlVMU84aW8wdzZaTXFFdHI4MGNsR1VXRVF6ZUU3OENWVFpaMm41b0Z6N2hYRndQVkU3WlhTMUFCT25F?oc=5",
@@ -1284,29 +1307,6 @@
     "ref": "",
     "topic": "",
     "base_score": 9.0
-  },
-  {
-    "id": "0de63c3f8ed0",
-    "title": "Health Ministry distributes dengue clinical guides to public hospitals",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMmNxRldXZmhxS1NpdDNGSWVIeUgzQlRpeS0tLUdIWDU5aXZSeFBuZzJzeU5SRzV5UlF6eGZwbzhhTDFwbHJXSDlfal9sUGoyQzVxVFZBcDhPTnRWYVB6TmwwQ0p4bGFaczRzd2gzbUhuOEZtYTVLSTd2LVQ4Rm9IR3ZvWGxlck1IWHNnczZhRlVPaFI1WTB4VzhRQm9JQzQ?oc=5",
-    "domain": "dominicantoday.com",
-    "outlet": "Dominican Today",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-21T18:29:16+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "Dominican Republic",
-    "score": 5.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   },
   {
     "id": "29d33015da1f",
