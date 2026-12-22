@@ -53,3 +53,12 @@ def test_disease_page_lists_its_stories_above_the_news():
     body = build_site.with_stories('<h1>M</h1><section class="dz-news">n</section>', "measles", [s])
     assert body.index("/normal/x/") < body.index("dz-news\">n")
     assert build_site.with_stories("<h1>M</h1>", "mumps", [s]) == "<h1>M</h1>"
+
+
+def test_home_block_order_and_fallback(tmp_path):
+    for name, order in (("a", 2), ("b", 1)):
+        (tmp_path / f"{name}.md").write_text(GOOD.format(extra=f"order: {order}\n"))
+    written = stories.load(tmp_path)
+    assert [s["slug"] for s in written] == ["b", "a"]
+    assert "/normal/b/" in stories.home_html(written, "Me")
+    assert stories.home_html([], "Me") == "" and 'id="note-body"' in build_site.NOTE_BLOCK

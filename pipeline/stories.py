@@ -59,13 +59,14 @@ def parse(text: str, slug: str = "") -> dict:
     return {"slug": slug, "title": meta["title"], "date": meta["date"], "answer": meta["answer"],
             "diseases": [d.strip() for d in meta.get("disease", "").split(",") if d.strip()],
             "places": [p.strip() for p in meta.get("place", "").split(",") if p.strip()],
+            "order": int(meta["order"]) if meta.get("order", "").isdigit() else 99,
             "draft": meta.get("draft", "").lower() in ("yes", "true"), "source": meta.get("source", ""),
             "chart_note": meta.get("chart_note", ""), "bluesky": meta.get("bluesky", ""),
             "paragraphs": paragraphs, "chart": chart, "updates": sorted(updates, reverse=True)}
 
 
 def load(folder: Path = STORY_DIR, drafts: bool = False) -> list[dict]:
-    """Every write-up, newest first. Drafts only when asked. A file that can't be read is skipped with a warning,
+    """Every write-up, newest first, same-day ones by `order`. Drafts only when asked. A file that can't be read is skipped with a warning,
     so a typo never stops the site from building."""
     out = []
     for f in sorted(folder.glob("*.md")):
@@ -79,6 +80,7 @@ def load(folder: Path = STORY_DIR, drafts: bool = False) -> list[dict]:
             continue
         if drafts or not s["draft"]:
             out.append(s)
+    out.sort(key=lambda s: s["order"])   # same-day write-ups go by their order line
     return sorted(out, key=lambda s: s["date"], reverse=True)
 
 
@@ -145,9 +147,26 @@ def index_body(stories: list) -> str:
 
 
 def list_html(stories: list, heading: str = HEADING) -> str:
-    """The short list on the home page and on disease pages."""
+    """The short list on disease pages."""
     if not stories:
         return ""
     rows = "".join(f'<li><a href="/normal/{s["slug"]}/">{esc(s["title"])}</a> <span class="st-short">{esc(s["answer"])}</span>'
                    f'<span class="dz-src">{day(s["date"])}</span></li>' for s in stories)
     return f'<section class="st-list"><h2><a class="hlink" href="/normal/">{heading}</a></h2><ul class="dz-news-list">{rows}</ul></section>'
+
+
+def first_sentence(s: dict, limit: int = 160) -> str:
+    first = re.split(r"(?<=[.!?])\s+", " ".join(s["paragraphs"][:1]), maxsplit=1)[0]
+    return first if len(first) <= limit else first[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
+def home_html(stories: list, author: str, shown: int = 3) -> str:
+    """The write-ups under In the news on the home page. Empty when none are published, and the weekly note shows."""
+    if not stories:
+        return ""
+    rows = "".join(f'<li><a href="/normal/{s["slug"]}/">{esc(s["title"])}</a><span class="st-short">{esc(s["answer"])}</span>'
+                   f'<p>{esc(first_sentence(s))}</p></li>' for s in stories[:shown])
+    more = f'<a class="note-more" href="/normal/">All write-ups ({len(stories)}) →</a>' if len(stories) > shown else ""
+    return ('<div class="st-home">'
+            f'<h3><a class="hlink" href="/normal/">{HEADING}</a></h3>'
+            f'<ul>{rows}</ul><p class="note-byline">{esc(author)}</p>{more}</div>')

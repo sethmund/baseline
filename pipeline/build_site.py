@@ -106,6 +106,15 @@ def trackers_html(cfg: dict) -> str:
             f'    <div class="grid3">{cards}</div>\n  </section>')
 
 
+# shown in the write-ups' place until one is published
+NOTE_BLOCK = """<aside class="note" aria-label="This week's note">
+        <div class="kicker">This week's note</div>
+        <div id="note-body"></div>
+        <p class="note-byline">{{AUTHOR}}</p>
+        <a class="note-more" href="archive.html">Past weeks</a>
+      </aside>"""
+
+
 def footer(cfg: dict) -> str:
     """One footer for every page, built from config/site.json. Root-relative links so it works on 404.html too."""
     pub = public_config(cfg)
@@ -458,8 +467,8 @@ def build_stories(written: list[dict], data_dir: Path, out: Path, values: dict[s
             digest = hashlib.sha256(png.read_bytes()).hexdigest()[:8]
             og_rel = f"og/normal-{s['slug']}-{digest}.png"
             png.rename(out / og_rel)
-        page = dict(values, PAGE_TITLE=html.escape(s["title"]), PAGE_URL=rel,
-                    PAGE_DESC=html.escape(f"{stories.HEADING} {s['answer']}"),
+        page = dict(values, PAGE_TITLE=html.escape(f"{s['title']}: is this normal?"), PAGE_URL=rel,
+                    PAGE_DESC=html.escape(f"{s['answer']}. {stories.first_sentence(s)}"),
                     OG_IMAGE=html.escape(f"{base}/{og_rel}"), PAGE_BODY=stories.body(s, names, items, meta))
         (out / rel / "index.html").write_text(render(template, page), encoding="utf-8")
         pages.append(rel)
@@ -522,7 +531,6 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
             if did == "measles" and (data_dir / "vaccines.json").exists():
                 extra = disease_pages.mmr_html(load_json(data_dir / "vaccines.json").get("measles"), share_cards.state_paths())
             extra += ww_sections(did, data_dir)
-            kind = "Notifiable condition" if did in other_ids else "Watchlist"
             dz_deaths = None
             if did == "measles" and (data_dir / "measles_deaths.json").exists() and (data_dir / "deaths.json").exists():
                 m = load_json(data_dir / "deaths.json").get("measles") or {}
@@ -533,7 +541,7 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
                     now_week = wk if wy == cur["year"] else len(weekly)   # the 4 weeks up to this week, as reported
                     dz_deaths = {"weekly": weekly, "total": m["deaths"], "unplaced": int(rec.get("unplaced", 0)),
                                  "last4": sum(weekly[max(now_week - 4, 0):now_week]), "source": m.get("source", "CDC")}
-            body = disease_pages.watch_body(dict(w, name=name), summary, ref, news, extra, kind=kind, deaths=dz_deaths)
+            body = disease_pages.watch_body(dict(w, name=name), summary, ref, news, extra, deaths=dz_deaths)
             label, cls = f"{w.get('ytd') or 0:,} this year", ""
             line = f"{w.get('ytd') or 0:,} US cases in {cur['year']} · {w.get('prev_ytd') or 0:,} by now last year"
             card = og_image.disease_card_html(cfg["title"], cfg["base_url"], name, line, "", weekly=w.get("weekly") or [])
@@ -748,7 +756,9 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
         "FOOTER": footer(cfg), "TRACKERS": trackers_html(cfg),
     }
     written = stories.load(drafts=not prod)   # drafts show in local builds only
-    values["STORIES"] = stories.list_html(written[:2])
+    values["TOP_BLOCK"] = stories.home_html(written, cfg["author"]) or render(NOTE_BLOCK, values)
+    if written:
+        values["NOTE_PREVIEW"] = html.escape(f"{written[0]['title']}. {stories.HEADING} {written[0]['answer']}")
     adv = build_advanced(out, values, data_dir)
     for page in ("index.html", "forecasts.html", "respiratory.html", "reading.html", "papers.html", "methods.html", "about.html", "privacy.html", "404.html"):
         text = (WEB / page).read_text(encoding="utf-8")

@@ -2,6 +2,7 @@ title: Measles in the US
 date: 2026-12-22
 disease: measles
 answer: Not since 1991
+order: 5
 draft: yes
 source: CDC NNDSS, deaths from [CDC](https://www.cdc.gov/measles/data-research/index.html)
 chart_note: Reported cases by year. 2024 and 2025 are CDC's totals. 2026 is NNDSS through Dec 12.

@@ -3,11 +3,12 @@ date: 2026-12-22
 disease: measles
 place: Bangladesh
 answer: No
+order: 4
 draft: yes
 source: [WHO](https://immunizationdata.who.int/global/wiise-detail-page/measles-reported-cases-and-incidence?CODE=BGD&DISEASE=MEASLES), DGHS
 chart_note: Reported cases by year. 2026 is lab-confirmed only, through Dec 21.
 ---
-Could they just be counting better now? I doubt it, arguably it's worse with this case load. The case definition looks the same as it was in 2016, when 99% of suspected cases were getting tested. This year it's 288,285 suspected and 28,024 confirmed and the labs were already behind in April. Prior years likely had better surveillance.
+Bangladesh went from 132 measles cases last year to 28,024 this year. Could they just be counting better now? I doubt it, arguably it's worse with this case load. The case definition looks the same as it was in 2016, when 99% of suspected cases were getting tested. This year it's 288,285 suspected and 28,024 confirmed and the labs were already behind in April. Prior years likely had better surveillance.
 
 Most of the 1,480 deaths are suspected too, 107 had been confirmed as of Dec 8.
 

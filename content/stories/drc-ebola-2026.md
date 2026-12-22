@@ -3,6 +3,7 @@ date: 2026-12-22
 disease: ebola
 place: Congo
 answer: No, it's the second largest on record
+order: 3
 draft: yes
 source: [CDC](https://www.cdc.gov/vhf/ebola/outbreaks/2014-west-africa/case-counts-remove_02-2018.html), WHO
 chart_note: Lab-confirmed cases only. 2026 is through Dec 15.

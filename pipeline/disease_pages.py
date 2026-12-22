@@ -502,7 +502,7 @@ def deaths_weekly(rec: dict, n: int) -> list:
     return out
 
 
-def watch_body(w: dict, summary: dict, ref: dict, news: list, extra: str = "", kind: str = "Watchlist",
+def watch_body(w: dict, summary: dict, ref: dict, news: list, extra: str = "", kind: str = "Notifiable condition",
                deaths: dict | None = None) -> str:
     """deaths, where a source has them by week: {"weekly", "total", "unplaced", "source"}; adds a cases/deaths
     switch to the first chart (deaths are US only)."""
@@ -524,7 +524,7 @@ def watch_body(w: dict, summary: dict, ref: dict, news: list, extra: str = "", k
                   f'{stat("Last 4 weeks", fmt(deaths["last4"]))}</div>{unplaced}</div>')
     return f"""    <p class="dz-crumb"><a href="/">Home</a> / <a href="/disease/">Index</a></p>
     <h1>{esc(w["name"])}</h1>
-    <p class="week-dek">MMWR week {cur["week"]}, {cur["year"]} · {esc(kind)}{' · high priority' if w.get("high_consequence") else ''}</p>
+    <p class="week-dek">MMWR week {cur["week"]}, {cur["year"]} · {esc(kind)}</p>
     <div class="dz-panel" id="dz" data-disease="{esc(w["id"])}" data-kind="watch" data-late="{late}"{dattr}>
       <div class="dz-panel-head">
         <label class="dz-pick"><span class="visually-hidden">Area</span><select id="dz-area">{options}</select></label>

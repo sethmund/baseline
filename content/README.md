@@ -58,6 +58,7 @@ date: 2026-12-22
 disease: measles
 place: Ohio, Utah
 answer: Not since 1991
+order: 1
 draft: yes
 source: CDC NNDSS
 chart_note: Reported cases by year. 2026 is through Dec 12.
@@ -73,6 +74,9 @@ The write-up. A blank line starts a new paragraph.
 ## Updates
 2027-01-05: The year closed at ...
 ```
+
+The newest three lead In the news on the home page; with none published, the weekly note shows there instead. `order`
+sorts write-ups with the same date.
 
 Only `title`, `date` and `answer` are required. `draft: yes` keeps it off the live site (`make site` still shows it);
 delete the line to publish. `disease` is the name in the disease page's address and lists the write-up there. `place`
