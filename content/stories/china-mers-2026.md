@@ -6,4 +6,6 @@ answer: Not for China
 draft: yes
 source: [WHO](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638)
 ---
-China had one MERS case before this, a traveler in 2015. These three hadn't traveled and there's no known camel contact or link between them, so where they got it is still open. 281 of 367 contacts have finished 14 days of monitoring with no new cases. WHO has 2,649 cases total since 2012.
+MERS is endemic around Saudi Arabia, where most cases have been, and camels are the reservoir. The virus from one of the three in Urumqi is closest to camel sequences from Kazakhstan next door and groups with ones from Saudi Arabia, so camels would make sense even though none of the three had known contact.
+
+It does spread person to person, mostly in hospitals, South Korea had 186 cases in 2015 off one traveler. It hasn't kept going in the community anywhere though, and 281 of 367 contacts here have finished 14 days with no new cases.
