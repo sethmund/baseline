@@ -73,30 +73,27 @@
     "base_score": 9.5
   },
   {
-    "id": "64f9e8038a6d",
-    "title": "Measles outbreak: Death toll reaches 1,480 as six more die in 24 hours",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNU5aR0UzRmtzTnRWYjRObVdhcjZGdHNKdUM0SGdTbjBSeVBRbHIybVdGaG1kYmNJQU5CeG9uQUtqMnByeEh3cmd4OTV6Q3M0b2ZZVmh2c3hXb2dKSml2SzkzZU9UbUh2cnFrMmxaNEVpQjdBTUlkMEdqRmM0RmhnT3RtcDdwRm84OEVoTXhTdUpLaVN3UnBjQWxISkNidGFHMVJVcNIBqgFBVV95cUxPeXJ5aFdKY3JPQzB4U05meVlscGJVSXZIanFxdUlEb2hPYUtJQ19tOUk0ZzR2c3lUdjJoVXI1LXZTVUFKcXE1cTNNcDB4UExBMDlmSUJfMEl3OEZhbE9UejNKVmdFdExsUWNaWjNIQkFYa3B6OTQ5ckJLQUhxVzFrWE5aTmt0bWZNc1BVMjRlc3p6VnhxMlB1amZkVFVoRFpVNjl3UFR5Ujgwdw?oc=5",
-    "domain": "dhakatribune.com",
-    "outlet": "Dhaka Tribune",
-    "tier": "local",
+    "id": "f57d6b92b171",
+    "title": "CDC releases plan to eliminate measles again — but says it will take years",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0N6dEFvbXYzU3pDOGJpUGJERHAtd05HNDFNeEZsaVB3S3hwN1Z3QTlrWU0wd08wRWVMNVJpMlJQbjlydmd1ejRVaDd4ZGtVRlRMR096SmEtZ21aMlhPLV9kWGRGY1QwLWp4UmtoUVZrR3B2SGREVjF2LWJrUU9QSmQ1a1l3RVhTNFZvOVBUbkQ?oc=5",
+    "domain": "statnews.com",
+    "outlet": "STAT",
+    "tier": "trade",
     "tier_w": 3.0,
-    "published_at": "2026-12-21T13:09:26+00:00",
+    "published_at": "2026-12-22T17:04:48+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "Bangladesh",
-    "score": 12.25,
-    "is_novel": true,
-    "related": 1,
+    "location": "",
+    "score": 7.75,
+    "is_novel": false,
+    "related": 11,
     "score_reasons": [
-      "mortality",
-      "milestone",
-      "death_update",
-      "novel"
+      "policy"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 12.0
+    "base_score": 5.0
   },
   {
     "id": "c4cd64a39bdc",
@@ -122,6 +119,30 @@
     "ref": "",
     "topic": "",
     "base_score": 10.5
+  },
+  {
+    "id": "1f52807a50bb",
+    "title": "Indiana reports more than 500 total measles cases this year",
+    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPb0xIQ05naTZseE1EWVFtMUNsT29VcGtDd0gxMFJyQWxXcjdTeHNXSlZhU2ViN1ZwQmxOdFBMeUhySWFQd1d6WXEzLWMwWjhsckJ1SmhFaUtLakhac1NlQlFxZjFaZF9RVnh2OVFSUU1BRmRPR3p1TzExekNDVmZzSUZiNjRQcXhrb3dzOW9SSDA0YWw0Q2Z1M2pWVFduSm1XXzRpeHZiODhaZS1fWl9feF9kbVlwZG5QQWliaTJQWUxIQ0FGRTBWeFE0blZrRE9RNDhWUVZXWm5TYUdFUEZIUzFLb0QwWFNPSy1rR01vZkdBLWpxNDRxWE9VdTlTTTBER1F3VWJQQ3Z3MDVpT0ZjYVBGTUxWaDlwU3lOUU5fa2M?oc=5",
+    "domain": "wsbt.com",
+    "outlet": "WSBT",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-22T13:09:25+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Indiana",
+    "score": 7.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
   },
   {
     "id": "dddae5b0e1a5",
@@ -172,31 +193,6 @@
     "base_score": 7.5
   },
   {
-    "id": "f96a966dd9c0",
-    "title": "Measles cases in Indiana rise past 500, while Kentucky sees slight uptick",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYjdsLUxVUy12YVBaRHd6NmVGRDM3SFJIU2FOUDFWZ09OZjFqVXh4UW91QlhlSDdjMjJLMDdQZDN1VWw2TjNiVzY3eGFOX1BVNDc4UWdhUV9CTy0xSzJsakFMZnFraTA3cHJXbkZ0SjVHNVZWbTIzSlB1dlgzcE1VTzZhQ3EyS1JFQUVkb1FpSDh3UQ?oc=5",
-    "domain": "wlky.com",
-    "outlet": "WLKY",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-22T00:14:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Kentucky",
-    "score": 9.75,
-    "is_novel": true,
-    "related": 3,
-    "score_reasons": [
-      "us",
-      "milestone",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 9.0
-  },
-  {
     "id": "d983d23d5061",
     "title": "New York expands vaccine requirements for children who go to summer camps",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnp4RF9QSENPaUdoTzVGQ0wyUzludWxPYWxlaFdjZ2dGb0p1RFpFc0lmWEFTOGZNc1BFR3IyQlBidTBXNDlleF83dWh1dGhLN3puQV82XzNtM2oxSEN6SWJIRDFGMERsMEdhS2tVOTUzZjkyb2pnVVlNNVhLT1EyeEp0Y0VHUlgwb2szR3dFa3NzNkR3Y0tPcnBZQUY5Q3FZWUllUGx1ckZqWG1rbXZjbXdZRlA?oc=5",
@@ -217,6 +213,32 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.5
+  },
+  {
+    "id": "64f9e8038a6d",
+    "title": "Measles outbreak: Death toll reaches 1,480 as six more die in 24 hours",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNU5aR0UzRmtzTnRWYjRObVdhcjZGdHNKdUM0SGdTbjBSeVBRbHIybVdGaG1kYmNJQU5CeG9uQUtqMnByeEh3cmd4OTV6Q3M0b2ZZVmh2c3hXb2dKSml2SzkzZU9UbUh2cnFrMmxaNEVpQjdBTUlkMEdqRmM0RmhnT3RtcDdwRm84OEVoTXhTdUpLaVN3UnBjQWxISkNidGFHMVJVcNIBqgFBVV95cUxPeXJ5aFdKY3JPQzB4U05meVlscGJVSXZIanFxdUlEb2hPYUtJQ19tOUk0ZzR2c3lUdjJoVXI1LXZTVUFKcXE1cTNNcDB4UExBMDlmSUJfMEl3OEZhbE9UejNKVmdFdExsUWNaWjNIQkFYa3B6OTQ5ckJLQUhxVzFrWE5aTmt0bWZNc1BVMjRlc3p6VnhxMlB1amZkVFVoRFpVNjl3UFR5Ujgwdw?oc=5",
+    "domain": "dhakatribune.com",
+    "outlet": "Dhaka Tribune",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-21T13:09:26+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Bangladesh",
+    "score": 12.25,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "mortality",
+      "milestone",
+      "death_update",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 12.0
   },
   {
     "id": "202487efe1d0",
@@ -290,31 +312,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.0
-  },
-  {
-    "id": "e73d854550e3",
-    "title": "Measles case in Newaygo County, at least 80 cases across Michigan in 2026",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaHgyaHR5QXpkNkRlWmRkSDZiRzRXWWItU1hvUEJCb3FVVlZBQm8xZnVLcTBtQVVDbjFRMHJ4YVNkUnppMkt2aGhjdXZNRjM1b2RIc2tGUkR2YWs3VTJRRXB3TTlGcHE5Z0JUVV82NmxTREtLS21YNmZ3bEJrLWFGWkhiRl81aC1qdURuZzZSRW1UNW1kSEZFNm1zNVpUQndlUmc3R21qbUI3TmstOGp0OGlVMU84aW8wdzZaTXFFdHI4MGNsR1VXRVF6ZUU3OENWVFpaMm41b0Z6N2hYRndQVkU3WlhTMUFCT25F?oc=5",
-    "domain": "wzzm13.com",
-    "outlet": "WZZM13.com",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-21T21:00:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Michigan",
-    "score": 9.75,
-    "is_novel": true,
-    "related": 3,
-    "score_reasons": [
-      "us",
-      "novel",
-      "milestone"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 9.0
   },
   {
     "id": "6d933556f7b3",
@@ -431,6 +428,31 @@
     "base_score": 7.5
   },
   {
+    "id": "f96a966dd9c0",
+    "title": "Measles cases in Indiana rise past 500, while Kentucky sees slight uptick",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYjdsLUxVUy12YVBaRHd6NmVGRDM3SFJIU2FOUDFWZ09OZjFqVXh4UW91QlhlSDdjMjJLMDdQZDN1VWw2TjNiVzY3eGFOX1BVNDc4UWdhUV9CTy0xSzJsakFMZnFraTA3cHJXbkZ0SjVHNVZWbTIzSlB1dlgzcE1VTzZhQ3EyS1JFQUVkb1FpSDh3UQ?oc=5",
+    "domain": "wlky.com",
+    "outlet": "WLKY",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-22T00:14:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Kentucky",
+    "score": 9.75,
+    "is_novel": true,
+    "related": 3,
+    "score_reasons": [
+      "us",
+      "milestone",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 9.0
+  },
+  {
     "id": "470287a84c93",
     "title": "Erie surgeon, early COVID-19 survivor, dies at 57",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRWo3WFVua01wdGNxaWUtMEFmazVvMVNzUnVabjF1VDdON3BTZ0paT2pmdjhZSGJ0ODBSMzN4dWRraG1MNWZkZ293VU02RnFGYUtuTXRTbURxV1ZUcmVtZkpCNzBmU0lzS1JnamNrMnlKX0ZOOFNKZ0N4YWN2SDhmOThBRDNlUU8wNy1QQ1BTc3FTN2pocmtRVzNIYm10eU4x?oc=5",
@@ -453,30 +475,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.0
-  },
-  {
-    "id": "e75d47014942",
-    "title": "Central Ohio hospitals screening for measles as cases surge",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaDkyT1h5WHFvZ1UzRDBFT3JxM08yVXhNTGFfX1hUNUZkUVduWWU1cDFkOGFTVXdRTFFaSFFUZGE0a2x3SGdvQnh0cWJUVjRKRmtWZUdRNEVKVE1KVmR3eUNTdE9QSDdrZlV3QzR6dERVS25ZeFJzYk92SFFsSDQ2Z1Zzd0VxckV0eHJTWWN0cXZmeHV3QXhkT2FYRnBLTlNmaHJUWXNGaVNVcm1BdDh6clI5YUVkb3VEQXhYVTdWRTktMDhxeHJLdFcyOWEzR3NhVjl2d0Fn?oc=5",
-    "domain": "dispatch.com",
-    "outlet": "The Columbus Dispatch",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-22T10:03:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Ohio",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
   },
   {
     "id": "eec6c6e7812e",
@@ -516,7 +514,7 @@
     "location": "China",
     "score": 14.5,
     "is_novel": true,
-    "related": 256,
+    "related": 257,
     "score_reasons": [
       "mortality",
       "policy",
@@ -784,27 +782,29 @@
     "base_score": 4.5
   },
   {
-    "id": "f57d6b92b171",
-    "title": "CDC releases plan to eliminate measles again — but says it will take years",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0N6dEFvbXYzU3pDOGJpUGJERHAtd05HNDFNeEZsaVB3S3hwN1Z3QTlrWU0wd08wRWVMNVJpMlJQbjlydmd1ejRVaDd4ZGtVRlRMR096SmEtZ21aMlhPLV9kWGRGY1QwLWp4UmtoUVZrR3B2SGREVjF2LWJrUU9QSmQ1a1l3RVhTNFZvOVBUbkQ?oc=5",
-    "domain": "statnews.com",
-    "outlet": "STAT",
-    "tier": "trade",
+    "id": "e73d854550e3",
+    "title": "Measles case in Newaygo County, at least 80 cases across Michigan in 2026",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaHgyaHR5QXpkNkRlWmRkSDZiRzRXWWItU1hvUEJCb3FVVlZBQm8xZnVLcTBtQVVDbjFRMHJ4YVNkUnppMkt2aGhjdXZNRjM1b2RIc2tGUkR2YWs3VTJRRXB3TTlGcHE5Z0JUVV82NmxTREtLS21YNmZ3bEJrLWFGWkhiRl81aC1qdURuZzZSRW1UNW1kSEZFNm1zNVpUQndlUmc3R21qbUI3TmstOGp0OGlVMU84aW8wdzZaTXFFdHI4MGNsR1VXRVF6ZUU3OENWVFpaMm41b0Z6N2hYRndQVkU3WlhTMUFCT25F?oc=5",
+    "domain": "wzzm13.com",
+    "outlet": "WZZM13.com",
+    "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-22T17:04:48+00:00",
+    "published_at": "2026-12-21T21:00:00+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 6,
+    "location": "Michigan",
+    "score": 9.75,
+    "is_novel": true,
+    "related": 3,
     "score_reasons": [
-      "policy"
+      "us",
+      "novel",
+      "milestone"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 5.0
+    "base_score": 9.0
   },
   {
     "id": "a0d097124d09",
@@ -875,6 +875,29 @@
     "base_score": 5.0
   },
   {
+    "id": "123eb8f6abc5",
+    "title": "Marinduque records only four rabies cases in 2026",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZDNBd1ozc1pveGJ5WEFHakNaQ2IxbGVmT25WbVVmU0NjYV9LS1RZZnNUVmhnVURoc2Fxd3pxZEh4RHZ0OTlnNWFGVVhMcjI4QjFqMVc5NkFaQ2k4SVBsNEd1SnhCTmJteWNqNUJNTXhmdDEzTjhJUW13NVd5SmYta29FWDZFS3BsVkVF?oc=5",
+    "domain": "tribune.net.ph",
+    "outlet": "Daily Tribune",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-21T06:32:18+00:00",
+    "pathogens": [
+      "Rabies"
+    ],
+    "location": "Philippines",
+    "score": 6.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
+  },
+  {
     "id": "14af11761ddb",
     "title": "DC reports 53 mpox cases in 2026, health officials say",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYnlONzBwemxXUHUtT3JDbkR5blFYM1d2QnR2WVNlWTlNcERyYVlfUGxtNFBPUjJaSE85cFQwUldiQy1VM1BlSW9aSURNZ2syM1NUY0RKZ1Rabmg4QWJUbVRZNk5FczdSLWN1SDN3RDBUQ1pzSlBMUkZJMmZPU3Zhb1RVSE9VdDFoeEhZejAzY0dLWm5VTmJPbHA1SVlmMUlza21fYkVxaFRlZTlTTUtqU2I1cTUyV1JQV2tvei1QWDJ0YUpkQ2s0VjFOUDk?oc=5",
@@ -898,19 +921,42 @@
     "base_score": 4.5
   },
   {
-    "id": "123eb8f6abc5",
-    "title": "Marinduque records only four rabies cases in 2026",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZDNBd1ozc1pveGJ5WEFHakNaQ2IxbGVmT25WbVVmU0NjYV9LS1RZZnNUVmhnVURoc2Fxd3pxZEh4RHZ0OTlnNWFGVVhMcjI4QjFqMVc5NkFaQ2k4SVBsNEd1SnhCTmJteWNqNUJNTXhmdDEzTjhJUW13NVd5SmYta29FWDZFS3BsVkVF?oc=5",
-    "domain": "tribune.net.ph",
-    "outlet": "Daily Tribune",
+    "id": "a8e553a660be",
+    "title": "Johan Van Weyenbergh on the progress and challenges of finding Long COVID biomarkers",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVEVSR2VhUmhBZGdmaVNBSmdqV1JHcW9PTmoySVI0enpGZ3ItX0o0R183ZkYwcXA2dzZYQzJ1ekxsUXVodHpZTXltRjNpNk9tbUxEbWxOOUV6dC01d3c1ZUVicG8zcEhrVElWSFRfN0hKMG5vaDNrTksxdFpSQ0J2WjZlbF9iQTV6T2ExRDZEMnZVdE9feE16TEJ6aE50eklfbmp5U0JKTDRreHk2NmNQNUExMlRmdXk3b0l2aGlR?oc=5",
+    "domain": "thesicktimes.org",
+    "outlet": "The Sick Times",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-21T06:32:18+00:00",
+    "published_at": "2026-12-22T17:22:43+00:00",
     "pathogens": [
-      "Rabies"
+      "COVID-19"
     ],
-    "location": "Philippines",
-    "score": 6.0,
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
+    "id": "1cc25479c74b",
+    "title": "Africa celebrates the eradication of wild polio",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QVi1uUGY1MFNiS2hxdXRIN3V2czFISF81blNSZFNQcmlGaTR1RVRXY09iV1VjNTBSZTRpck55QnN0eWtKcHZ2dGJwVURKRVFUUDY5XzRjZVVQM0hK?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "tier_w": 2.5,
+    "published_at": "2026-12-21T08:59:13+00:00",
+    "pathogens": [
+      "Polio"
+    ],
+    "location": "Africa",
+    "score": 5.5,
     "is_novel": true,
     "related": 0,
     "score_reasons": [
@@ -918,7 +964,7 @@
     ],
     "ref": "",
     "topic": "",
-    "base_score": 6.0
+    "base_score": 5.5
   },
   {
     "id": "abd391625116",
@@ -943,29 +989,6 @@
     "ref": "",
     "topic": "",
     "base_score": 9.0
-  },
-  {
-    "id": "1cc25479c74b",
-    "title": "Africa celebrates the eradication of wild polio",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QVi1uUGY1MFNiS2hxdXRIN3V2czFISF81blNSZFNQcmlGaTR1RVRXY09iV1VjNTBSZTRpck55QnN0eWtKcHZ2dGJwVURKRVFUUDY5XzRjZVVQM0hK?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "tier_w": 2.5,
-    "published_at": "2026-12-21T08:59:13+00:00",
-    "pathogens": [
-      "Polio"
-    ],
-    "location": "Africa",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
   },
   {
     "id": "d4653db7796a",
@@ -1040,21 +1063,21 @@
     "base_score": 4.5
   },
   {
-    "id": "d84846916e93",
-    "title": "Utah declares measles outbreak over after 18 months",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTnVQbVNLS0tqRHlxY2RrcEZqcTVtdlZleGsyMU1STE5Vd2l4cHlWd3E0YTdTQVA1LWt1dXlTOHNKUVA2dDB6a01XSEp3UkpDcjNQMGhhYkZJcmgtYUpqdVdKaDhFeWR0di1XdEI4N2xuMFpHU1ZrOGJva21QZVlLNWg1ZmZPLWpVUlgxTWo4RFFUdw?oc=5",
-    "domain": "ksl.com",
-    "outlet": "KSL",
+    "id": "e75d47014942",
+    "title": "Central Ohio hospitals screening for measles as cases surge",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaDkyT1h5WHFvZ1UzRDBFT3JxM08yVXhNTGFfX1hUNUZkUVduWWU1cDFkOGFTVXdRTFFaSFFUZGE0a2x3SGdvQnh0cWJUVjRKRmtWZUdRNEVKVE1KVmR3eUNTdE9QSDdrZlV3QzR6dERVS25ZeFJzYk92SFFsSDQ2Z1Zzd0VxckV0eHJTWWN0cXZmeHV3QXhkT2FYRnBLTlNmaHJUWXNGaVNVcm1BdDh6clI5YUVkb3VEQXhYVTdWRTktMDhxeHJLdFcyOWEzR3NhVjl2d0Fn?oc=5",
+    "domain": "dispatch.com",
+    "outlet": "The Columbus Dispatch",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-22T05:02:00+00:00",
+    "published_at": "2026-12-22T10:03:00+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "Utah",
-    "score": 8.0,
+    "location": "Ohio",
+    "score": 7.5,
     "is_novel": true,
-    "related": 2,
+    "related": 0,
     "score_reasons": [
       "us",
       "novel"
@@ -1108,6 +1131,27 @@
     "base_score": 5.0
   },
   {
+    "id": "3fc843ba5f01",
+    "title": "A surgeon general is supposed to encourage vaccines for kids. Florida’s did the opposite",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbkhSMEUxVG9XYWpNdUgzcWxTeUJGaGlCcUp0NXFENndTOHNCdjVHWDVESnVfZmRvaExyeVZ6NHNPTHZIVi0ydzhCU1BwUWNMbjg4UGRtZVBzYndaRy1FUnlfdEZyS0tfZTFvcnJ1cWZwRjRGRUprajhERk9tdWZ1V09jS1JYSUtmMFhZMlJnQjB5T0pFMm41Umk1UlJibFVVV2d0SnJWNzUzTFplX21HYUEzSzJqYUVkXzNqTTdyYlhmaTJHbkFvYzJB?oc=5",
+    "domain": "wusf.org",
+    "outlet": "WUSF",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-21T10:00:00+00:00",
+    "pathogens": [],
+    "location": "Florida",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
     "id": "3d3cb58b9145",
     "title": "What are the symptoms of norovirus? Key warning signs to watch for as the winter vomiting bug hits the US",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQem1LU09SQkwwcEtRMFFqRVlvR21YWFVEU2pjMXdDODRMQWRrZmZ3OFpHRnFNS2RJR0tuYUh1OUs3bVpjQUlwVzJXRDRaSEJGR09vUmJCb2ZXaTRSSmNpUGlubFh5VUdQcm9oZU9yOVBMcVBvZ2stSV9UOHI0dm1HdVVDTXE2S2pvT09iWVhTNkZ0X0hmTmZz?oc=5",
@@ -1131,27 +1175,6 @@
     "base_score": 3.5
   },
   {
-    "id": "3fc843ba5f01",
-    "title": "A surgeon general is supposed to encourage vaccines for kids. Florida’s did the opposite",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbkhSMEUxVG9XYWpNdUgzcWxTeUJGaGlCcUp0NXFENndTOHNCdjVHWDVESnVfZmRvaExyeVZ6NHNPTHZIVi0ydzhCU1BwUWNMbjg4UGRtZVBzYndaRy1FUnlfdEZyS0tfZTFvcnJ1cWZwRjRGRUprajhERk9tdWZ1V09jS1JYSUtmMFhZMlJnQjB5T0pFMm41Umk1UlJibFVVV2d0SnJWNzUzTFplX21HYUEzSzJqYUVkXzNqTTdyYlhmaTJHbkFvYzJB?oc=5",
-    "domain": "wusf.org",
-    "outlet": "WUSF",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-21T10:00:00+00:00",
-    "pathogens": [],
-    "location": "Florida",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
     "id": "7f9dec8c8d98",
     "title": "Today in History: December 21, Joe Biden receives coronavirus vaccine on TV",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOTVPM09yVWtYaE5hQmtHeW90S2g2dTFsR1dmaEpWbVZvcmJQZEkyMV95ZTBPUzJ6M2NQM29XOXNzQVRSNTVNcEdYUkFYWkJ2MXVuQWNINGFOdExZYnJZMTBLQlNzeTFIZDZoUWVmQ01fbDU4ZGwyTVI2TkQ5bFJ1MUtjbVQyTVV2V3MxcFV0U0IxUDByM3RGcExrTWxtNGNFUnp3MGhXNzBjeExBOTVzY2hkTQ?oc=5",
@@ -1161,29 +1184,6 @@
     "tier_w": 3.0,
     "published_at": "2026-12-21T09:00:47+00:00",
     "pathogens": [],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "55bb4d5ce756",
-    "title": "NIH announces youth Long COVID trial ahead of planned January start",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMjdnVFY4VFRzbmFYWmRaWGtINk1HX25tR0NZTGtEM1I1a05rdVo0SUU0X2RwYXBEd2hNZzJ0OFBGcnpXYnVYdHhoeG9MVkRFOHUtMWZtc3lja1NjdjFRNWxwX1NJaUd0eUlvTTIwXzlzd1VDSWRJRk1rQXlvalJzNnhlbjdheVhDRE5WV0NzTGNnLTVOemtqQlh0QlJPQQ?oc=5",
-    "domain": "londondaily.news",
-    "outlet": "London Daily News",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-22T09:58:41+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
     "location": "",
     "score": 4.5,
     "is_novel": false,
@@ -1288,6 +1288,53 @@
     "base_score": 3.0
   },
   {
+    "id": "a91a1f215c38",
+    "title": "Deadly salmonella outbreak ‘most likely’ caused by pre-cut mango",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWnlWSENKVC05Uks3RWtNYVlwT3BLX0Q3WEpuaktYMEhPQ0JyUVFrRXBIRTdrTjdQYWprTzVUX2ktdE5RMjdnMnloN085bHZXd05KbVVxUFM0VndTRm45ZjVfMTV1VTJnNlhLN1JHNXRBN2FsNU1OZ3ktbklaZE12Ty1yQjF5VjJocTF3VTBodkY2Q2hHTG54eUdaNFJ2UEpFMmxDaQ?oc=5",
+    "domain": "telegraph.co.uk",
+    "outlet": "The Telegraph",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-22T17:53:00+00:00",
+    "pathogens": [
+      "Salmonella"
+    ],
+    "location": "United Kingdom",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
+    "id": "0226dafc0769",
+    "title": "With Measles Cases At A 35 Year High Cdc Maps Out New Outbreak Strategy",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORS10WWpVV3ZaTDF3ZnpEZHpsRUxJTl80ZjJ1d2gwbG1Pc0VaTzZYanU3NG9rbTBDczhPalRyYTZNb3lBTDM4ZkFZT05mMTJpdHZycmtPQnM5WG95WURDOVBrNTFQTXQ1UHZ2WThCNUFXMmM0NjdjYVA4U2RkcnRjM3hxc3haV1UxTFFQbGVaRlVWRW9nOEhIY1RJT2dzU2pyUVVhWFhhanUzbmhxeFJ0eGtaTEpjd1loeTk4bnF4VlZ3MTZEMlF6UTVxcm01Z29F?oc=5",
+    "domain": "news12.com",
+    "outlet": "News12 | Long Island",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-22T17:21:31+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
+  },
+  {
     "id": "194d561a824a",
     "title": "ACP Endorses 2026-2027 Flu, COVID-19, and RSV Vaccine Guidance",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZGs2VUhPUnptbWh3N1dtazZnQmxIem4zRUFYY3VYRXZnS3JHTnJrN3dlMWQ5anRNdXR1WGhBTkU4UF95QVRGRkZuYm03SURSTHZGOWJsbFNHcGlONWozU0hDcTd4VG01V0VhZ21ONFpzQ2s5eFVaVU01bm9wNGdMNEY3V29qbnpmU0JnQjFMVQ?oc=5",
@@ -1355,47 +1402,5 @@
     "ref": "",
     "topic": "",
     "base_score": 2.0
-  },
-  {
-    "id": "7d9ad0f98013",
-    "title": "High Court sets case management for RM70mil vaccination suit for Feb 23",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWHJLWlJiUEhPZS03VTk4Sm9kWTRZYmFuZ2hMdC1vSDAxN2w2THRiQm80bXFiQS11N05BV3B2RGNRTk1KVDhlVklsUWVzV1AtNXVNQm9WTGppOTVMYTdWNHFUNmxTeTBzSTh6bE82X0ZJdDhsLU5MUEdnaXFZNEdLdmNvZWkyUnRoTUxMTjhZUjRnVW5QRUNfT0hLV0lvYmFCZGlUNUFIVmJsbDNla2ZFeFBwREFJSm9NVnk5RzZB?oc=5",
-    "domain": "thestar.com.my",
-    "outlet": "The Star",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-21T08:55:00+00:00",
-    "pathogens": [],
-    "location": "Malaysia",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
-    "id": "3ad0eee463d3",
-    "title": "Evaxion enters new research collaboration with MSD to leverage AI-Immunology™ platform for novel bacterial vaccine antigen designs",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaXNvTy1Za2tmTWZGNzlVRm10MEs3bXhRcHJjZGRxek90ZGg0QnFpRmtkY3plTnA3azFLRXBYTUM2SWR4YldFajNlYzlmaVJsM2g5cVNhbk10VWYxQWZJTVg5bWNYaTE4ODVWYjFQT2hoVjZFWGVlQVI4SG95cWhCTGZ0WnZ1eDI0M0JicGdfdFRHYUtiVHd0ak52MnhaNjlRdmNZWVlMMGVCWVNMZzdqdGxTRExTN1J0SUNtUWF6SnF4aDdXT28yWThPZ05ueG9fOEtVZmQ2VlhjR3ZzZDhYYjVHWGxIY0JGdUtzTVF6cVBKTmJSVkJraE1JTklhQQ?oc=5",
-    "domain": "biospace.com",
-    "outlet": "BioSpace",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-21T13:10:54+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
   }
 ]
