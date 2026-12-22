@@ -3,6 +3,7 @@ name: Update data
 on:
   schedule:
     - cron: "13 14 * * *"   # daily: picks up CDC's weekly NNDSS release whenever it lands
+    - cron: "13 23 * * 3,4" # Wednesday and Thursday evening, baseline only: CDC usually posts Wednesday afternoon
   workflow_dispatch:
     inputs:
       job:
@@ -16,6 +17,7 @@ on:
 
 permissions:
   contents: write
+  issues: write   # the new-week message
 
 concurrency:
   group: update-data
@@ -48,7 +50,7 @@ jobs:
 
       - name: Baseline (CDC NNDSS)
         if: >-
-          github.event.schedule == '13 14 * * *' || steps.changed.outputs.baseline == 'true' ||
+          github.event_name == 'schedule' || steps.changed.outputs.baseline == 'true' ||
           (github.event_name == 'workflow_dispatch' && (inputs.job == 'all' || inputs.job == 'baseline'))
         env:
           SOCRATA_APP_TOKEN: ${{ secrets.SOCRATA_APP_TOKEN }}
@@ -114,3 +116,18 @@ jobs:
             sleep 5
           done
           exit 1
+
+      # A comment on the "New CDC weeks" issue, once per new week. GitHub emails it to whoever follows the issue.
+      - name: Email about a new CDC week
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          git show "$GITHUB_SHA:data/processed/baseline.json" > /tmp/old.json
+          python scripts/new_week.py /tmp/old.json data/processed/baseline.json > /tmp/week.md
+          if ! grep -q . /tmp/week.md; then echo "No new week."; exit 0; fi
+          printf '\n@%s\n' "$GITHUB_REPOSITORY_OWNER" >> /tmp/week.md
+          n=$(gh issue list --state open --search 'in:title "New CDC weeks"' --json number,title --jq 'map(select(.title == "New CDC weeks"))[0].number // empty')
+          if [ -n "$n" ]; then gh issue comment "$n" --body-file /tmp/week.md
+          else gh issue create --title "New CDC weeks" --body-file /tmp/week.md; fi
