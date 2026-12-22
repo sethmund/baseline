@@ -46,3 +46,35 @@ The News section fills itself. Use this file to correct it, keyed by the item's 
   }
 }
 ```
+
+## `stories/<name>.md`: Is this normal?
+
+One file per write-up. The file name is the address: `stories/us-measles-2026.md` is `/normal/us-measles-2026/`,
+so don't rename it once it's shared.
+
+```
+title: Measles in the US
+date: 2026-12-22
+disease: measles
+place: Ohio, Utah
+answer: Not since 1991
+draft: yes
+source: CDC NNDSS
+chart_note: Reported cases by year. 2026 is through Dec 12.
+bluesky: https://bsky.app/profile/endemicity.org/post/...
+---
+The write-up. A blank line starts a new paragraph.
+
+## Chart
+2024: 285
+2025: 2289
+2026: 7496*
+
+## Updates
+2027-01-05: The year closed at ...
+```
+
+Only `title`, `date` and `answer` are required. `draft: yes` keeps it off the live site (`make site` still shows it);
+delete the line to publish. `disease` is the name in the disease page's address and lists the write-up there. `place`
+pulls in kept news from that place. Six or more years draw as columns, anything else as labeled bars, and `*` marks the
+one the write-up is about. The numbers never update themselves; add a dated line under `## Updates` instead.

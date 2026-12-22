@@ -12,7 +12,7 @@ import urllib.parse
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
-from . import disease_pages, news, og_image, share_cards
+from . import disease_pages, news, og_image, share_cards, stories
 from .common import CONFIG, CONTENT, PROCESSED, SITE, WEB, is_safe_url, load_json, mmwr_week_of, now_utc, write_json
 
 log = logging.getLogger(__name__)
@@ -421,7 +421,56 @@ def ww_share(did: str, data_dir: Path, out: Path, values: dict, fallback_og: str
                                                                      card["desc"], og, rel), encoding="utf-8")
 
 
-def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict, base: str) -> list[str]:
+def with_stories(body: str, did: str, written: list[dict]) -> str:
+    """A disease page's body with its write-ups listed above the news (or the reference notes, if it has no news)."""
+    block = stories.list_html([s for s in written if did in s["diseases"]])
+    for mark in ('<section class="dz-news">', '<section class="dz-ref">'):
+        if mark in body:
+            return body.replace(mark, block + mark, 1)
+    return body + block
+
+
+def build_stories(written: list[dict], data_dir: Path, out: Path, values: dict[str, str], cfg: dict, base: str) -> list[str]:
+    """normal/<slug>/ for each write-up and normal/ with all of them. No write-ups, no pages."""
+    if not written:
+        return []
+    history = load_json(data_dir / "news_history.json") if (data_dir / "news_history.json").exists() else {}
+    pool = {i["id"]: i for kept in history.values() for i in kept}
+    items = sorted(pool.values(), key=lambda i: i.get("published_at") or "", reverse=True)
+    template = (WEB / "disease.html").read_text(encoding="utf-8")
+    pages = ["normal/"]
+    for s in written:
+        names, meta = {}, {}
+        for did in s["diseases"]:
+            page = out / "disease" / did / "index.html"
+            if SAFE_CODE.match(did) and page.exists():
+                m = re.search(r"<h1>(.*?)</h1>", page.read_text(encoding="utf-8"))
+                names[did] = html.unescape(m.group(1)) if m else did
+        if s["diseases"] and SAFE_CODE.match(s["diseases"][0]):
+            meta = disease_pages.load_reference(s["diseases"][0])["meta"]
+        rel = f"normal/{s['slug']}/"
+        (out / rel).mkdir(parents=True)
+        og_rel = "assets/img/og-default.png"
+        card = og_image.disease_card_html(cfg["title"], cfg["base_url"], s["title"], f"{stories.HEADING} {s['answer']}", "",
+                                          weekly=[v for _, v, _ in s["chart"]])
+        png = og_image.screenshot(card, out / "og" / f"normal-{s['slug']}.png", 1200, 630)
+        if png:
+            digest = hashlib.sha256(png.read_bytes()).hexdigest()[:8]
+            og_rel = f"og/normal-{s['slug']}-{digest}.png"
+            png.rename(out / og_rel)
+        page = dict(values, PAGE_TITLE=html.escape(s["title"]), PAGE_URL=rel,
+                    PAGE_DESC=html.escape(f"{stories.HEADING} {s['answer']}"),
+                    OG_IMAGE=html.escape(f"{base}/{og_rel}"), PAGE_BODY=stories.body(s, names, items, meta))
+        (out / rel / "index.html").write_text(render(template, page), encoding="utf-8")
+        pages.append(rel)
+    page = dict(values, PAGE_TITLE=stories.HEADING, PAGE_URL="normal/",
+                PAGE_DESC=html.escape(f"{written[0]['title']}: {written[0]['answer']}"), PAGE_BODY=stories.index_body(written))
+    (out / "normal" / "index.html").write_text(render(template, page), encoding="utf-8")
+    return pages
+
+
+def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict, base: str,
+                   written: list[dict] | None = None) -> list[str]:
     """disease/<id>/ for every baseline and watchlist disease, each with its own link-preview image, plus
     disease/index.html."""
     if not (data_dir / "baseline.json").exists():
@@ -504,7 +553,7 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
         rel = f"disease/{did}/"
         page = dict(values, PAGE_TITLE=html.escape(name), PAGE_URL=rel,
                     PAGE_DESC=html.escape(disease_pages.description(name, r, w, cur)),
-                    OG_IMAGE=html.escape(f"{base}/{og_rel}"), PAGE_BODY=body)
+                    OG_IMAGE=html.escape(f"{base}/{og_rel}"), PAGE_BODY=with_stories(body, did, written or []))
         (folder / "index.html").write_text(render(template, page), encoding="utf-8")
         if did == "measles" and (data_dir / "vaccines.json").exists():
             mmr_share(load_json(data_dir / "vaccines.json").get("measles"), out, values, og_rel)
@@ -537,7 +586,7 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
         rel = f"disease/{did}/"
         desc = f"{v['name']} in the US: {line}. Weekly hospital admissions by state, symptoms and how it spreads."
         page = dict(values, PAGE_TITLE=html.escape(v["name"]), PAGE_URL=rel, PAGE_DESC=html.escape(desc),
-                    OG_IMAGE=html.escape(f"{base}/{og_rel}"), PAGE_BODY=body)
+                    OG_IMAGE=html.escape(f"{base}/{og_rel}"), PAGE_BODY=with_stories(body, did, written or []))
         (folder / "index.html").write_text(render(template, page), encoding="utf-8")
         pages.append(rel)
         entries.append((v["name"], did, disease_pages.resp_label(info), "st-above" if (info["change"] or 0) > 10 else "", "resp"))
@@ -559,7 +608,7 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
         desc = f"{name}: the latest news{', symptoms and how it spreads' if ref['sections'] else ''}."
         page = dict(values, PAGE_TITLE=html.escape(name), PAGE_URL=rel, PAGE_DESC=html.escape(desc),
                     OG_IMAGE=html.escape(f"{base}/assets/img/og-default.png"),
-                    PAGE_BODY=disease_pages.news_only_body(name, ref, news))
+                    PAGE_BODY=with_stories(disease_pages.news_only_body(name, ref, news), did, written or []))
         (folder / "index.html").write_text(render(template, page), encoding="utf-8")
         pages.append(rel)
         newest = (hits[0].get("published_at") or "")[:10] if hits else ""
@@ -698,6 +747,8 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
         "ANALYTICS": tag, "YEAR": str(now_utc().year), "ASSET_V": asset_version(),
         "FOOTER": footer(cfg), "TRACKERS": trackers_html(cfg),
     }
+    written = stories.load(drafts=not prod)   # drafts show in local builds only
+    values["STORIES"] = stories.list_html(written[:2])
     adv = build_advanced(out, values, data_dir)
     for page in ("index.html", "forecasts.html", "respiratory.html", "reading.html", "papers.html", "methods.html", "about.html", "privacy.html", "404.html"):
         text = (WEB / page).read_text(encoding="utf-8")
@@ -709,12 +760,13 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
     (out / "baseline" / "index.html").write_text(render((WEB / "baseline.html").read_text(encoding="utf-8"), values), encoding="utf-8")
 
     week_pages = build_weeks(data_dir, out, values)
-    disease_urls = build_diseases(data_dir, out, values, cfg, base)
+    disease_urls = build_diseases(data_dir, out, values, cfg, base, written)
+    story_urls = build_stories(written, data_dir, out, values, cfg, base)
     build_csv(data_dir, out)
 
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
     today = dt.date.today().isoformat()
-    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "news/", "baseline/", *adv, "methods.html", "about.html", "archive.html", *disease_urls, *week_pages))
+    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "news/", "baseline/", *adv, "methods.html", "about.html", "archive.html", *story_urls, *disease_urls, *week_pages))
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                      f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n',
                                      encoding="utf-8")
