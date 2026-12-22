@@ -73,7 +73,9 @@
     "13d7a3bc5e7a": "2026-12-21T17:38:03+00:00",
     "22560a95ba20": "2026-12-21T17:38:03+00:00",
     "be0a5bbca1cf": "2026-12-21T20:37:54+00:00",
-    "dd4dd78f8df1": "2026-12-21T20:37:54+00:00"
+    "dd4dd78f8df1": "2026-12-21T20:37:54+00:00",
+    "f96a966dd9c0": "2026-12-22T08:38:20+00:00",
+    "202487efe1d0": "2026-12-22T08:38:20+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -480,6 +482,20 @@
         "Measles"
       ],
       "location": "Kentucky"
+    },
+    "f96a966dd9c0": {
+      "title": "Measles cases in Indiana rise past 500, while Kentucky sees slight uptick",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Kentucky"
+    },
+    "202487efe1d0": {
+      "title": "Two detainees at new ICE facility in Appleton are suspected of contracting tuberculosis : Minnesota Today",
+      "pathogens": [
+        "Tuberculosis"
+      ],
+      "location": "Minnesota"
     }
   }
 }
