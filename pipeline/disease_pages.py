@@ -299,7 +299,7 @@ def where_html(did: str, areas: dict) -> str:
     return f'<section class="dz-where"><h2>By state</h2>{"".join(parts)}</section>'
 
 
-def baseline_body(d: dict, summary: dict, areas: dict, ref: dict, news: list) -> str:
+def baseline_body(d: dict, summary: dict, areas: dict, ref: dict, news: list, extra: str = "") -> str:
     did = d["id"]
     us = areas["US"]
     r, season = us["results"][did], us["season"][did]
@@ -322,6 +322,7 @@ def baseline_body(d: dict, summary: dict, areas: dict, ref: dict, news: list) ->
     </div>
     {where_html(did, areas)}
     {map_html(ref, d["name"])}
+    {extra}
     {news_html(news_for(ref["meta"], d["name"], news, n=NEWS_ALL))}
     {reference_html(ref)}"""
 
@@ -435,6 +436,61 @@ def mmr_html(m: dict, paths: dict) -> str:
             f'<ul class="legend map-legend">{legend}</ul>'
             f'<p class="dz-where-p"><span class="dz-where-k">Lowest</span> {lows}</p>'
             '<p class="dz-note">CDC SchoolVaxView, reported by states each school year.</p></section>')
+
+
+WW_HOT, WW_TESTED = "#b42a45", "#c9d4d0"   # detected (the site's above-baseline rose) / tested, nothing found
+
+
+def ww_detect_html(e: dict, label: str, paths: dict, anchor: str, share_url: str) -> str:
+    """Measles or mpox in wastewater (data/ww_detect.json, CDC NWSS): sites with a detection over the past six
+    weeks, a state map, the weekly count of sites with a detection (in the count color), and where it was found."""
+    n = (e or {}).get("national")
+    if not n or not n.get("sites_recent"):
+        return ""
+    day = lambda iso: f"{dt.date.fromisoformat(iso):%b} {dt.date.fromisoformat(iso).day}"
+    by = {x["name"]: x for x in e["states"]}
+    shapes = "".join(
+        f'<path d="{d}" fill="{(WW_HOT if by[name]["detected_recent"] else WW_TESTED) if name in by else "none"}" '
+        f'class="st{"" if name in by else " nd"}"><title>{esc(name)}: '
+        + (f'found at {by[name]["detected_recent"]} of {by[name]["sites_recent"]} sites' if name in by and by[name]["detected_recent"]
+           else f'{by[name]["sites_recent"]} sites tested, not found' if name in by else "no testing reported")
+        + '</title></path>' for name, d in paths.items())
+    legend = "".join(f'<li><svg width="14" height="14" aria-hidden="true"><rect width="14" height="14" fill="{c}"/></svg>{t}</li>'
+                     for t, c in (("Detected", WW_HOT), ("Tested, not detected", WW_TESTED)))
+    legend += '<li><svg width="14" height="14" aria-hidden="true"><rect class="nd-key" width="14" height="14"/></svg>No testing reported</li>'
+    weekly, nw = n["detected"], len(n["detected"])
+    top = nice_max(max(weekly + [1]))
+    left, w, h = 84, 636, 160
+    bw = w / nw
+    y = lambda v: 16 + h - v / top * h
+    bars = "".join(f'<rect class="dz-bar" x="{left + i * bw + 1:.1f}" y="{y(v):.1f}" width="{max(bw - 2, 1):.1f}" '
+                   f'height="{16 + h - y(v):.1f}"><title>Week ending {day(e["weeks"][i])}: {v} of {n["tested"][i]} sites</title></rect>'
+                   for i, v in enumerate(weekly) if v)
+    grid = "".join(f'<line class="dz-grid" x1="{left}" x2="{left + w}" y1="{y(t):.1f}" y2="{y(t):.1f}"/>'
+                   f'<text class="dz-tick" x="{left - 8}" y="{y(t) + 4:.1f}" text-anchor="end">{tick(t)}</text>'
+                   for t in ((0, top / 2, top) if (top / 2).is_integer() else (0, top)))
+    dates = (f'<text class="dz-tick" x="{left}" y="{h + 40}">{day(e["weeks"][0])}</text>'
+             f'<text class="dz-tick" x="{left + w}" y="{h + 40}" text-anchor="end">{day(e["weeks"][-1])}</text>')
+    chart = (f'<svg class="dz-chart" viewBox="0 0 {left + w + 8} {h + 50}" role="img" '
+             f'aria-label="{esc(label)} wastewater sites with a detection, by week">{grid}{bars}{dates}</svg>')
+    found = sorted((x for x in e["states"] if x["detected_recent"]), key=lambda x: (-x["detected_recent"], x["name"]))
+    where = " · ".join(f'{esc(x["name"])} {x["detected_recent"]}' for x in found)
+    states = len(found)
+    lede = (f'Found at <b>{n["detected_recent"]}</b> of {n["sites_recent"]:,} sites tested in the past six weeks, '
+            f'in {states} {"state" if states == 1 else "states"}' if n["detected_recent"]
+            else f'Not found at any of the {n["sites_recent"]:,} sites tested in the past six weeks')
+    last = (f'<p class="dz-where-p"><span class="dz-where-k">Last found</span> {day(n["last_detection"])}, '
+            f'{dt.date.fromisoformat(n["last_detection"]).year}</p>' if not n["detected_recent"] and n.get("last_detection") else "")
+    return (f'<section class="dz-vx" id="{anchor}"><div class="share-head"><h2><a class="hlink" href="#{anchor}">'
+            f'{esc(label)} in wastewater</a></h2>{share_btn(share_url, f"{label} in wastewater · Endemicity")}</div>'
+            f'<p class="wb-lede">{lede}</p>'
+            f'<div class="map-wrap"><svg class="us-map" viewBox="20 0 920 520" role="img" '
+            f'aria-label="Map of {esc(label)} wastewater detections by state, past six weeks">{shapes}</svg></div>'
+            f'<ul class="legend map-legend">{legend}</ul>'
+            + (f'<p class="dz-where-p"><span class="dz-where-k">Sites with a detection</span> {where}</p>' if where else last)
+            + f'<p class="dz-lede">Sites with a detection each week</p>{chart}'
+            f'<p class="dz-note">CDC NWSS, samples through the week ending {day(e["latest_week"])}. A detection means '
+            f'the virus was found at a site, not how much.</p></section>')
 
 
 def deaths_weekly(rec: dict, n: int) -> list:

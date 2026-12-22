@@ -119,6 +119,20 @@ def mmr_card(m: dict, paths: dict) -> dict | None:
                        ("95%+", VX_COLORS[3])]}
 
 
+def ww_detect_card(e: dict, label: str, paths: dict) -> dict | None:
+    """Measles or mpox in wastewater (CDC NWSS): sites with a detection in the past six weeks, mapped by state."""
+    if not (e or {}).get("national", {}).get("sites_recent"):
+        return None
+    n = e["national"]
+    found = [x for x in e["states"] if x["detected_recent"]]
+    fills = {x["name"]: (SIGNAL if x["detected_recent"] else "#3a4744") for x in e["states"]}
+    line = (f"wastewater sites with {label.lower().replace('mpox', 'mpox')} in the past six weeks, in {len(found)} "
+            f"{'state' if len(found) == 1 else 'states'} · week ending {day(e['latest_week'])}")
+    return {"title": f"{label} in wastewater", "desc": f"{n['detected_recent']} of {n['sites_recent']} {line}.",
+            "big": f"{n['detected_recent']} of {n['sites_recent']}", "line": line,
+            "visual": map_svg(paths, fills, 690, 390), "legend": [("detected", SIGNAL), ("tested, not detected", "#3a4744")]}
+
+
 def quartiles(vals: list) -> list:
     v = sorted(x for x in vals if x is not None)
     if not v:

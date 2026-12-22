@@ -413,21 +413,65 @@ def summarize_h5(rows: list[dict], weeks: list[str]) -> dict:
     return {"weeks": weeks, "national": entry("US"), "states": states}
 
 
-def h5() -> dict:
-    latest = soql(H5_DATASET, {"$select": "max(sample_collect_date) as d"})[0]["d"][:10]
-    end = week_ending(latest)
-    weeks = [(dt.date.fromisoformat(end) - dt.timedelta(weeks=k)).isoformat() for k in range(H5_WEEKS - 1, -1, -1)]
-    start = (dt.date.fromisoformat(weeks[0]) - dt.timedelta(days=6)).isoformat()
+def detection_rows(dataset: str, start: str, targets: list[str] | None = None) -> list[dict]:
+    """Site, state, collection date and detection result for samples collected on or after start; targets limits
+    them to those PCR targets (the measles and mpox datasets hold several)."""
+    where = f"sample_collect_date >= '{start}'"
+    if targets:
+        where += " AND pcr_target in (" + ", ".join(f"'{t}'" for t in targets) + ")"
     rows, offset = [], 0
     while True:
-        page = soql(H5_DATASET, {"$select": "site,state_territory,sample_collect_date,pcr_target_detect",
-                                 "$where": f"sample_collect_date >= '{start}'", "$limit": "50000",
-                                 "$offset": str(offset), "$order": "sample_collect_date,site"})
+        page = soql(dataset, {"$select": "site,state_territory,sample_collect_date,pcr_target_detect",
+                              "$where": where, "$limit": "50000", "$offset": str(offset),
+                              "$order": "sample_collect_date,site"})
         rows.extend(page)
         if len(page) < 50000:
             break
         offset += 50000
+    return rows
+
+
+def detection_weeks(dataset: str, targets: list[str] | None = None) -> tuple[str, list[str], str]:
+    where = {"$select": "max(sample_collect_date) as d"}
+    if targets:
+        where["$where"] = "pcr_target in (" + ", ".join(f"'{t}'" for t in targets) + ")"
+    latest = soql(dataset, where)[0]["d"][:10]
+    end = week_ending(latest)
+    weeks = [(dt.date.fromisoformat(end) - dt.timedelta(weeks=k)).isoformat() for k in range(H5_WEEKS - 1, -1, -1)]
+    return end, weeks, (dt.date.fromisoformat(weeks[0]) - dt.timedelta(days=6)).isoformat()
+
+
+def h5() -> dict:
+    end, weeks, start = detection_weeks(H5_DATASET)
+    rows = detection_rows(H5_DATASET, start)
     return {"generated": now_utc().isoformat(), "source": H5_DATASET, "latest_week": end, **summarize_h5(rows, weeks)}
+
+
+# --- Wastewater detections: measles and mpox ---------------------------------------------
+# The same site-level detect/non-detect counts as H5, for the disease pages. Measles is the wild-type assay
+# (vaccine virus isn't counted); mpox by clade. Older targets in these datasets (generic hMPXV, norovirus from
+# ended contracts) are left out.
+
+WW_DETECT = {
+    "measles": {"dataset": "akvg-8vrb", "targets": ["mev_wt"], "label": "Measles"},
+    "mpox_i": {"dataset": "xpxn-rzgz", "targets": ["hmpxv clade i"], "label": "Mpox clade I"},
+    "mpox_ii": {"dataset": "xpxn-rzgz", "targets": ["hmpxv clade ii"], "label": "Mpox clade II"},
+}
+
+
+def ww_detect() -> dict:
+    out = {"generated": now_utc().isoformat()}
+    for key, t in WW_DETECT.items():
+        end, weeks, start = detection_weeks(t["dataset"], t["targets"])
+        rows = detection_rows(t["dataset"], start, t["targets"])
+        out[key] = {"source": t["dataset"], "label": t["label"], "latest_week": end, **summarize_h5(rows, weeks)}
+    return out
+
+
+def validate_ww_detect(obj: dict) -> None:
+    for key in WW_DETECT:
+        check(key in obj, f"{key} missing")
+        validate_h5(obj[key])
 
 
 def validate_h5(obj: dict) -> None:
@@ -583,5 +627,6 @@ def run(out_dir: Path = PROCESSED) -> dict:
         ("rt", rt, validate_rt),
         ("wastewater", wastewater, validate_wastewater),
         ("h5", h5, validate_h5),
+        ("ww_detect", ww_detect, validate_ww_detect),
         ("vaccines", vaccines, validate_vaccines),
     )}
