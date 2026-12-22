@@ -6,7 +6,7 @@ draft: yes
 source: CDC NNDSS, deaths from [CDC](https://www.cdc.gov/measles/data-research/index.html)
 chart_note: Reported cases by year. 2024 and 2025 are CDC's totals. 2026 is NNDSS through Dec 12.
 ---
-We haven't seen this many cases or deaths since the early 90s. There was a resurgence from 1989 to 1991 with 55,622 cases and 123 deaths, and in 1989 ACIP recommended a second dose. About 10 years later we had elimination status, and this November we lost it. It's at 7,496 cases through Dec 12 and 22 deaths this year. Something needs to be done.
+We haven't seen this many cases or deaths since the early 90s. There was a resurgence from 1989 to 1991 with 55,622 cases and 123 deaths, and in 1989 ACIP recommended a second dose. About 10 years later we had elimination status, and this November we lost it. It's at 7,496 cases through Dec 12 and 22 deaths this year.
 
 ## Chart
 1985: 2822
