@@ -77,3 +77,11 @@ def test_average_line_leaves_out_the_marked_year():
 def test_home_section_links_follow_what_is_published():
     assert build_site.home_toc(True).index("#normal") < build_site.home_toc(True).index("#daily")
     assert "#normal" not in build_site.home_toc(False)   # the weekly note has the spot
+
+
+def test_share_card_marks_the_year_and_the_average():
+    rows = [(str(y), 100, False) for y in range(2016, 2026)] + [("2026", 95, True)]
+    s = {"title": "A <b>", "answer": "Yes", "chart": rows, "average": True}
+    card = build_site.og_image.story_card_html("E", "https://e.org", stories.HEADING, s, "First.")
+    assert "average 100" in card and card.count(f'fill="{build_site.og_image.COUNT}"/>') == 1 and "A &lt;b&gt;" in card
+    assert "First." in build_site.og_image.story_card_html("E", "https://e.org", "Q", dict(s, chart=[]), "First.")

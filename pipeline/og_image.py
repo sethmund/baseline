@@ -292,6 +292,83 @@ def render_matplotlib(summary: dict, title: str, path: Path) -> Path:
     return path
 
 
+PAST_DK = "#59645f"   # past years on a write-up's card
+
+
+def _story_chart(rows: list, average: bool) -> str:
+    """The write-up's chart for its card: past years gray, the one in question in color. rows: (label, value, marked)."""
+    w, h = 1056, 270
+    top = max(v for _, v, _ in rows) or 1
+    text = lambda x, y, s, fill=PAPER, anchor="middle", size=26: (
+        f'<text x="{x:.1f}" y="{y:.1f}" fill="{fill}" font-family="Mono, monospace" font-size="{size}" text-anchor="{anchor}">{html.escape(s)}</text>')
+    if len(rows) < 6 or not all(r[0].isdigit() and len(r[0]) == 4 for r in rows):   # one labeled bar per row
+        step, out = h / len(rows), ""
+        for i, (k, v, marked) in enumerate(rows):
+            y = i * step
+            out += (text(0, y + 24, k, PAPER if marked else MUTED, "start", 24) + text(w, y + 24, f"{v:,}", PAPER if marked else MUTED, "end", 24)
+                    + f'<rect x="0" y="{y + 34:.1f}" width="{max(v / top * w, 3):.1f}" height="{min(step - 46, 26):.1f}" fill="{COUNT if marked else PAST_DK}"/>')
+        return f'<svg width="{w}" height="{h}">{out}</svg>'
+    n, base, head = len(rows), h - 34, 30
+    bw = w / n
+    y = lambda v: base - v / top * (base - head)
+    out = "".join(f'<rect x="{i * bw + 2:.1f}" y="{y(v):.1f}" width="{bw - 4:.1f}" height="{base - y(v):.1f}" fill="{COUNT if m else PAST_DK}"/>'
+                  for i, (_, v, m) in enumerate(rows))
+    out += f'<line x1="0" x2="{w}" y1="{base}" y2="{base}" stroke="{RULE_DK}" stroke-width="2"/>'
+    marked = [i for i, r in enumerate(rows) if r[2]]
+    past = [(i, r[1]) for i, r in enumerate(rows) if not r[2]]
+    mean = round(sum(v for _, v in past) / len(past)) if average and past else 0
+    named = set(marked) | ({max(past, key=lambda t: t[1])[0]} if past else set())
+    # the first year too, and every value and year when there is room
+    years = set(range(n)) if n <= 12 else named | {0}
+    for i in sorted(years):
+        if i not in named and any(abs(i - j) * bw < 90 for j in named) and n > 12:
+            continue
+        x, a = (0, "start") if i * bw + bw / 2 < 40 else (w, "end") if i * bw + bw / 2 > w - 40 else (i * bw + bw / 2, "middle")
+        if n <= 12:
+            x, a = i * bw + bw / 2, "middle"
+        out += text(x, h - 6, rows[i][0], PAPER if i in marked else MUTED, a, 24)
+        if i in named:
+            ty = y(rows[i][1]) - 9
+            if mean and ty - 26 < y(mean) < ty + 8:   # the average line would run through it, so it goes in the bar
+                out += text(x, ty + 40, f"{rows[i][1]:,}", INK if i in marked else PAPER, a)
+            else:
+                out += text(x, ty, f"{rows[i][1]:,}", PAPER if i in marked else MUTED, a)
+    if mean:
+        # its label goes over the run of bars that stay under the line, where there is empty space
+        low = [i for i, v in past if y(v) > y(mean) + 34]
+        x = (sum(low) / len(low) + .5) * bw if low else w / 2
+        out += (f'<line x1="0" x2="{w}" y1="{y(mean):.1f}" y2="{y(mean):.1f}" stroke="{PAPER}" stroke-width="3" stroke-dasharray="11 8"/>'
+                + text(x, y(mean) - 13, f"average {mean:,}"))
+    return f'<svg width="{w}" height="{h}">{out}</svg>'
+
+
+def story_card_html(title: str, url: str, heading: str, s: dict, first: str) -> str:
+    """Link preview for an Is this normal? write-up: the question, the place, the answer, then its chart, or its
+    first sentence when it has none."""
+    e = html.escape
+    host = url.split("//", 1)[-1].rstrip("/")
+    low = _story_chart(s["chart"], s["average"]) if s["chart"] else f'<p class="first">{e(first)}</p>'
+    size = 58 if len(s["answer"]) <= 24 else 46
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>
+{_fonts_css()}* {{ margin: 0; padding: 0; box-sizing: border-box; }}
+html, body {{ width: 1200px; height: 630px; overflow: hidden; background: {INK}; color: {PAPER}; }}
+body {{ padding: 40px 72px; position: relative; }}
+.top {{ display: flex; justify-content: space-between; align-items: baseline; font-family: Mono, monospace; font-size: 22px; }}
+.brand, .name, .answer, .first {{ font-family: Cond, Arial, sans-serif; font-weight: 700; letter-spacing: -0.02em; }}
+.brand {{ font-size: 34px; }}
+.url {{ color: {MUTED}; }}
+.name {{ font-size: 60px; line-height: 1.15; margin-top: 20px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
+.q {{ font-family: Mono, monospace; font-size: 28px; color: {MUTED}; margin-top: 4px; }}
+.answer {{ font-size: {size}px; line-height: 1.15; color: {COUNT}; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
+.low {{ position: absolute; left: 72px; right: 72px; bottom: 34px; }}
+.first {{ font-size: {64 if len(first) <= 90 else 50}px; line-height: 1.15; border-top: 2px solid {RULE_DK}; padding-top: 34px; height: 288px; }}
+</style></head><body>
+<div class="top"><span class="brand">{e(title)}</span><span class="url">{e(host)}</span></div>
+<div class="name">{e(s["title"])}</div><div class="q">{e(heading)}</div><div class="answer">{e(s["answer"])}</div>
+<div class="low">{low}</div>
+</body></html>"""
+
+
 def disease_card_html(title: str, url: str, name: str, line: str, status: str, season: dict | None = None,
                       weekly: list | None = None) -> str:
     """Link preview for a disease page, in the same dark style as the brand card: wordmark, the disease, where it

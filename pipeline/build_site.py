@@ -467,8 +467,7 @@ def build_stories(written: list[dict], data_dir: Path, out: Path, values: dict[s
         rel = f"normal/{s['slug']}/"
         (out / rel).mkdir(parents=True)
         og_rel = "assets/img/og-default.png"
-        card = og_image.disease_card_html(cfg["title"], cfg["base_url"], s["title"], f"{stories.HEADING} {s['answer']}", "",
-                                          weekly=[v for _, v, _ in s["chart"]])
+        card = og_image.story_card_html(cfg["title"], cfg["base_url"], stories.HEADING, s, stories.first_sentence(s))
         png = og_image.screenshot(card, out / "og" / f"normal-{s['slug']}.png", 1200, 630)
         if png:
             digest = hashlib.sha256(png.read_bytes()).hexdigest()[:8]

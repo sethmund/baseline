@@ -562,15 +562,13 @@ a.tile-row-n:hover { text-decoration: underline; }
 .dz-bar.dz-inc { opacity: 0.45; }
 .dz-sup { fill: var(--muted); }
 
-/* Is this normal? write-ups: past years gray, the one in question rose */
-.st-answer { font-family: var(--cond); font-weight: 700; font-size: 24px; line-height: 1.25; color: var(--above); margin-top: 14px; }
+/* Is this normal? write-ups: past years gray, the one in question yellow; every answer in the text color */
+.st-answer { font-family: var(--cond); font-weight: 700; font-size: 24px; line-height: 1.25; margin-top: 14px; }
 .st-fig { margin: 22px 0 0; max-width: 620px; }
 .st-chart { display: block; width: 100%; height: auto; }
 .st-tick { font-family: var(--mono); font-size: 11px; fill: var(--muted); }
 .st-past { fill: var(--within); }
-.st-now { fill: var(--above-fill); }
-.st-ok .st-now { fill: var(--count); }
-.st-answer.st-ok, .st-short.st-ok { color: var(--ink); }
+.st-now { fill: var(--count); }
 .st-in { fill: var(--ink); }
 .st-in-now { fill: var(--paper); }
 .st-avg { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 5 4; }
@@ -583,7 +581,7 @@ a.tile-row-n:hover { text-decoration: underline; }
 .st-more .share { font-family: var(--mono); font-size: 13px; }
 .st-item { border-top: 1px solid var(--ink); margin-top: 30px; padding-top: 4px; }
 .st-item h2 a { text-decoration: none; }
-.st-short { font-family: var(--cond); font-weight: 700; color: var(--above); }
+.st-short { font-family: var(--cond); font-weight: 700; }
 .st-list { margin-top: 36px; }
 .st-home { margin-top: 22px; }
 .st-home h3, .news-sub h3 { font-size: 26px; line-height: 1.1; }
