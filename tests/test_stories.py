@@ -85,3 +85,12 @@ def test_share_card_marks_the_year_and_the_average():
     card = build_site.og_image.story_card_html("E", "https://e.org", stories.HEADING, s, "First.")
     assert "average 100" in card and card.count(f'fill="{build_site.og_image.COUNT}"/>') == 1 and "A &lt;b&gt;" in card
     assert "First." in build_site.og_image.story_card_html("E", "https://e.org", "Q", dict(s, chart=[]), "First.")
+
+
+def test_share_sits_with_the_chart():
+    s = stories.parse(GOOD.format(extra=""), "x")
+    page = stories.body(s, {}, [], {})
+    assert page.count('class="linkish share"') == 1 and page.index("st-bar") < page.index("st-share") < page.index("<figcaption>")
+    assert 'data-share-url="/normal/x/"' in page
+    assert stories.body(dict(s, chart=[]), {}, [], {}).count('class="linkish share"') == 1
+    assert "share" not in stories.home_html([s], "Me")

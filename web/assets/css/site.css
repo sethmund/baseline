@@ -228,7 +228,6 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .tile-deaths b { font-weight: 600; color: var(--on-dark); }
 .tile svg { width: 100%; height: 36px; display: block; margin-top: 4px; }
 .tile-lead svg { height: 64px; }
-.news-all { margin-top: 12px; font-family: var(--mono); font-size: 12px; text-transform: uppercase; }
 @media (max-width: 640px) { .tile-lead { grid-column: auto; } }
 
 
@@ -385,7 +384,7 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .scroll-list::-webkit-scrollbar-thumb { background: var(--grey); }
 
 /* phones: most readers are here */
-.more-btn { display: block; width: 100%; margin-top: 12px; min-height: 44px; border: 1px solid var(--ink); background: transparent;
+.more-btn { display: flex; align-items: center; justify-content: center; text-decoration: none; width: 100%; margin-top: 12px; min-height: 44px; border: 1px solid var(--ink); background: transparent;
   font-family: var(--mono); font-size: 12px; font-weight: 600; text-transform: uppercase; cursor: pointer; color: var(--ink); }
 @media (max-width: 640px) {
   /* header: one row of links, Support beside the wordmark */
@@ -583,7 +582,10 @@ a.tile-row-n:hover { text-decoration: underline; }
 .st-item h2 a { text-decoration: none; }
 .st-short { font-family: var(--cond); font-weight: 700; }
 .st-list { margin-top: 36px; }
-.st-home { margin-top: 22px; }
+.st-home { margin-top: 26px; }
+.st-share { margin: 6px 0 0; }
+.st-share .share { font-family: var(--mono); font-size: 13px; padding-left: 0; }
+.news-head h2 { font-size: clamp(40px, 6vw, 64px); line-height: 0.98; letter-spacing: -0.025em; }
 .st-home h3, .news-sub h3 { font-size: 26px; line-height: 1.1; }
 .st-home ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0 32px; }
 .st-home li { border-top: 1px solid var(--rule); padding: 12px 0 14px; }

@@ -4,7 +4,7 @@ disease: ebola
 place: Congo
 answer: No, it's the second largest on record
 order: 3
-source: [CDC](https://www.cdc.gov/vhf/ebola/outbreaks/2014-west-africa/case-counts-remove_02-2018.html), WHO
+source: [CDC](https://www.cdc.gov/ebola/situation-summary/index.html), WHO, West Africa total from [this paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC9202458/), [AP](https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says)
 chart_note: Lab-confirmed cases only. 2026 is through Dec 19.
 ---
 The worry now is Kinshasa, 17 million people downriver from Kisangani, where it's already showing up. West Africa blew up once it got into Monrovia, Freetown and Conakry. The current outbreak in DRC is at 13,668 confirmed since May, West Africa had 15,227 over about two years. So far Kisangani's province only has about 120 cases, this could be because of better awareness and safer burials, or cases are getting missed.

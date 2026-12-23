@@ -117,7 +117,7 @@ NOTE_BLOCK = """<aside class="note" aria-label="This week's note">
 
 def home_toc(write_ups: bool) -> str:
     """The home page's section links, under the header. app.js hides a link whose section isn't showing."""
-    links = ([("normal", stories.HEADING)] if write_ups else []) + [("daily", "Daily news"), ("offchart", "In focus")]
+    links = ([("normal", stories.HEADING)] if write_ups else []) + [("daily", "Daily News"), ("offchart", "In focus")]
     return ('<nav class="home-toc" id="home-toc" aria-label="On this page"><div class="wrap">'
             + "".join(f'<a href="#{i}">{label}</a>' for i, label in links) + "</div></nav>")
 
@@ -191,7 +191,9 @@ def week_body(snap: dict, note: dict | None, prev: str | None, nxt: str | None, 
         label, cls = STATUS_LABEL.get(r.get("status"), ("Can't compare", ""))
         cur_n = r.get("current")
         mean = r.get("mean")
-        trs.append(f'<tr><td><a href="/disease/{esc(did)}/">{esc(names.get(did, did))}</a></td>'
+        # older snapshots count children's flu deaths, which have no disease page
+        href = "/advanced/flu/#pediatric" if did == "flu_peds_deaths" else f"/disease/{esc(did)}/"
+        trs.append(f'<tr><td><a href="{href}">{esc(names.get(did, did))}</a></td>'
                    f'<td class="num">{"–" if cur_n is None else f"{cur_n:,}"}</td>'
                    f'<td class="num hide-phone">{"–" if mean is None else f"{mean:,.0f}"}</td>'
                    f'<td class="num">{fmt_ratio(r.get("ratio"))}</td>'

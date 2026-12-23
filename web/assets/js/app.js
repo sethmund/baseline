@@ -438,11 +438,10 @@
         big && w.ratio ? el("span", { class: "tile-ratio", text: w.ratio + "× last year" }) : null,
         el("span", { class: "tile-vs", text: since(w.prev_ytd) }),
         weekly ? el("span", { class: "tile-vs", text: fmtNum(w.last4) + " in the last 4 weeks" }) : null,
-        weekly ? weeklyBars(w.weekly, big ? COUNT_DK : cssVar("--on-dark-2", "#c3d2cd"), big ? 64 : 36) : null,
-        weekly && big ? weekAxis(w.weekly.length) : null,
-        // under the case lines and their chart, so the 4-week line doesn't read as a count of deaths
         deaths[w.id] && deaths[w.id].year === summary.current.year
           ? deathLine(fmtNum(deaths[w.id].deaths) + (deaths[w.id].deaths === 1 ? " death" : " deaths") + " this year · " + (deaths[w.id].source || "CDC")) : null,
+        weekly ? weeklyBars(w.weekly, big ? COUNT_DK : cssVar("--on-dark-2", "#c3d2cd"), big ? 64 : 36) : null,
+        weekly && big ? weekAxis(w.weekly.length) : null,
         big ? leadStates(w) : where ? el("span", { class: "tile-where", text: where + (more > 0 ? " · +" + more + " more" : "") }) : null,
         big ? el("span", { class: "tile-more", text: "Details →" }) : null);
     };
@@ -501,22 +500,18 @@
     if (s.tier !== "agency" && isAbroad(s.location)) return el("span", { class: "tag tag-global", text: "Global" });
     return el("span", { class: "tag tag-" + (s.tier === "agency" ? "official" : "news"), text: TIER_LABEL[s.tier] || s.tier });
   }
-  const NEWS_SHOWN = 14;
-  const NEWS_FIRST = 6;   // before "More news", so In focus stays within reach
+  const NEWS_FIRST = 6;   // then "More news", which opens the news page
   const NEWS_FIRST_PHONE = 4;
   const isPhone = () => window.matchMedia("(max-width: 640px)").matches;
   const isNewsPage = () => document.body.dataset.page === "news";
 
-  function renderNews(data, kind, all) {
+  function renderNews(data, kind) {
     const box = $("news-list");
     clear(box);
     const matching = (Array.isArray(data) ? data : []).filter((s) => inKind(s, kind));
-    const items = isNewsPage() ? matching : matching.slice(0, all ? NEWS_SHOWN : isPhone() ? NEWS_FIRST_PHONE : NEWS_FIRST);
-    const more = $("news-more");
-    if (more) {
-      more.hidden = items.length >= Math.min(matching.length, NEWS_SHOWN);
-      more.onclick = () => renderNews(data, kind, true);
-    }
+    const items = isNewsPage() ? matching : matching.slice(0, isPhone() ? NEWS_FIRST_PHONE : NEWS_FIRST);
+    const more = $("news-more");   // opens the news page on the tab being read
+    if (more) more.href = "/news/" + (kind === "policy" ? "?topic=politics" : "");
     if (!items.length) { box.appendChild(empty("No news right now.")); return; }
     for (const s of items) {
       const meta = [s.pathogens.join(", "), s.location, fmtDate(s.published_at)].filter(Boolean).join(" · ");
