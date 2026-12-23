@@ -560,7 +560,7 @@ a.tile-row-n:hover { text-decoration: underline; }
 .st-past { fill: var(--within); }
 .st-now { fill: var(--above-fill); }
 .st-ok .st-now { fill: var(--count); }
-.st-answer.st-ok { color: var(--ink); }
+.st-answer.st-ok, .st-short.st-ok { color: var(--ink); }
 .st-in { fill: var(--ink); }
 .st-in-now { fill: var(--paper); }
 .st-avg { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 5 4; }

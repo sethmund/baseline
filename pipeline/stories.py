@@ -131,17 +131,21 @@ def chart_html(rows: list, average: bool = False) -> str:
             f'<line class="dz-grid" x1="0" x2="{w}" y1="{base}" y2="{base}"/>{text}</svg>')
 
 
+def ok(s: dict) -> str:
+    """Rose means above baseline, so a yes doesn't get it."""
+    return " st-ok" if re.match(r"yes\b", s["answer"], re.I) else ""
+
+
 def write_up(s: dict, tag: str = "h1", link: bool = False) -> str:
     title = f'<a href="/normal/{s["slug"]}/">{esc(s["title"])}</a>' if link else esc(s["title"])
     draft = '<p class="st-draft">Draft, not on the live site</p>' if s["draft"] else ""
     ups = "".join(f'<p class="st-update"><strong>Update, {day(d)}:</strong> {links(t)}</p>' for d, t in s["updates"])
-    ok = " st-ok" if re.match(r"yes\b", s["answer"], re.I) else ""   # rose means above baseline, so not for a yes
     note = " ".join(x for x in (s["chart_note"], f'Source: {s["source"]}' if s["source"] else "") if x)
     chart = chart_html(s["chart"], s["average"])
     return (f'{draft}<{tag}>{title}</{tag}><p class="week-dek">{day(s["date"])}</p>'
-            f'<p class="st-answer{ok}">{esc(s["answer"])}</p>{ups}'
+            f'<p class="st-answer{ok(s)}">{esc(s["answer"])}</p>{ups}'
             + "".join(f"<p>{links(p)}</p>" for p in s["paragraphs"])
-            + (f'<figure class="st-fig{ok}">{chart}<figcaption>{links(note)}</figcaption></figure>' if chart else
+            + (f'<figure class="st-fig{ok(s)}">{chart}<figcaption>{links(note)}</figcaption></figure>' if chart else
                f'<p class="dz-sources">{links(note)}</p>' if note else ""))
 
 
@@ -166,7 +170,7 @@ def list_html(stories: list, heading: str = HEADING) -> str:
     """The short list on disease pages."""
     if not stories:
         return ""
-    rows = "".join(f'<li><a href="/normal/{s["slug"]}/">{esc(s["title"])}</a> <span class="st-short">{esc(s["answer"])}</span>'
+    rows = "".join(f'<li><a href="/normal/{s["slug"]}/">{esc(s["title"])}</a> <span class="st-short{ok(s)}">{esc(s["answer"])}</span>'
                    f'<span class="dz-src">{day(s["date"])}</span></li>' for s in stories)
     return f'<section class="st-list"><h2><a class="hlink" href="/normal/">{heading}</a></h2><ul class="dz-news-list">{rows}</ul></section>'
 
@@ -180,7 +184,7 @@ def home_html(stories: list, author: str, shown: int = 3) -> str:
     """The write-ups under In the news on the home page. Empty when none are published, and the weekly note shows."""
     if not stories:
         return ""
-    rows = "".join(f'<li><a href="/normal/{s["slug"]}/">{esc(s["title"])}</a><span class="st-short">{esc(s["answer"])}</span>'
+    rows = "".join(f'<li><a href="/normal/{s["slug"]}/">{esc(s["title"])}</a><span class="st-short{ok(s)}">{esc(s["answer"])}</span>'
                    f'<p>{esc(first_sentence(s))}</p></li>' for s in stories[:shown])
     more = f'<a class="note-more" href="/normal/">All write-ups ({len(stories)}) →</a>' if len(stories) > shown else ""
     return ('<div class="st-home">'

@@ -4,7 +4,6 @@ disease: varicella
 place: Florida
 answer: Yes, about average
 order: 1
-draft: yes
 average: yes
 source: [Florida Department of Health](https://www.flhealthcharts.gov/ChartsDashboards/rdPage.aspx?rdReport=NonVitalIndNoGrp.Dataviewer&cid=8633), 2025 and 2026 from its frequency report via [News4Jax](https://www.news4jax.com/health/2026/12/22/chickenpox-cases-rise-as-state-pushes-vaccine-requirement-removal/), vaccination from [CDC](https://data.cdc.gov/d/ijqb-a7ye)
 chart_note: Confirmed and probable cases by year. 2025 and 2026 are preliminary, 2026 is through Dec 12.
