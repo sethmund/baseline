@@ -38,8 +38,9 @@ def fetch_rows(cfg: dict, years: list[int]) -> list[dict]:
     src = cfg["source"]
     labels = sorted({norm_label(lab) for d in cfg["diseases"] + cfg.get("watchlist", []) + cfg.get("other", [])
                      for y in years for lab in labels_for(d, y)})
+    # some CDC labels hold a double space ("La Crosse  virus disease"), so collapse it before matching
     where = (f"year in({','.join(soql_quote(str(y)) for y in years)}) "
-             f"AND upper(label) in({','.join(soql_quote(lab) for lab in labels)})")
+             f"AND upper(replace(label,'  ',' ')) in({','.join(soql_quote(lab) for lab in labels)})")
     headers = {"Accept": "application/json"}
     token = os.environ.get("SOCRATA_APP_TOKEN")
     if token:

@@ -1,6 +1,7 @@
 import datetime as dt
 import json
 import re
+from urllib.parse import parse_qs, urlsplit
 
 import pytest
 
@@ -35,6 +36,30 @@ def test_area_names_across_years():
     assert area_code("NEW YORK CITY") == "NYC"
     assert area_code("New York") == "NY"
     assert area_code("East North Central") is None
+
+
+# --- NNDSS labels ----------------------------------------------------------------
+
+@pytest.mark.parametrize("did,old,new", [
+    ("varicella", "Varicella morbidity", "Varicella disease"),
+    ("hepatitis_a", "Hepatitis, A, acute", "Hepatitis A, Confirmed"),
+    ("hepatitis_b_acute", "Hepatitis, B, acute", "Hepatitis B, acute"),
+])
+def test_2023_relabeled_conditions_are_counted_once(did, old, new):
+    # CDC published weeks 45-49 of 2023 under both labels, with the same counts
+    cfg = load_json(CONFIG / "baseline.json")
+    rows = [{"states": "US RESIDENTS", "year": "2023", "week": "46", "label": lab, "m1": "30"} for lab in (old, new)]
+    assert nndss.build_series(rows, cfg)[did]["US"][(2023, 46)] == 30
+
+
+def test_fetch_matches_labels_with_double_spaces(monkeypatch):
+    urls = []
+    monkeypatch.setattr(nndss, "http_get", lambda url, **kw: urls.append(url) or "[]")
+    nndss.fetch_rows(load_json(CONFIG / "baseline.json"), [2026])
+    where = parse_qs(urlsplit(urls[0]).query)["$where"][0]
+    assert "upper(replace(label,'  ',' ')) in(" in where
+    assert "'ARBOVIRAL DISEASES, LA CROSSE VIRUS DISEASE'" in where
+    assert nndss.norm_label("Arboviral diseases, La Crosse  virus disease") == "ARBOVIRAL DISEASES, LA CROSSE VIRUS DISEASE"
 
 
 # --- Figure 1 --------------------------------------------------------------------
