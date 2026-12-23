@@ -36,6 +36,7 @@
       <span class="tagline">{{TAGLINE}}</span>
     </a>
     <nav aria-label="Main" class="nav">
+      <a href="/" aria-current="page">Home</a>
       <a href="/news/">News</a>
       <a href="/baseline/">Baseline</a>
       <a href="/advanced/covid/">Advanced</a>
@@ -44,6 +45,7 @@
     </nav>
   </div>
 </header>
+{{HOME_TOC}}
 <section id="follow" class="signup-bar" aria-labelledby="follow-title">
   <div class="wrap signup-inner">
     <h2 id="follow-title">{{TITLE}} {{PRODUCT}}: the week in US infectious disease</h2>
@@ -74,7 +76,7 @@
   <section id="news" aria-labelledby="news-title">
     <div class="section-head"><h2 id="news-title">In the news</h2></div>
     {{TOP_BLOCK}}
-    <div class="news-sub">
+    <div class="news-sub" id="daily">
       <h3>Daily news</h3>
       <div class="filters" role="group" aria-label="Filter news" id="news-filters">
         <button type="button" data-kind="outbreaks" aria-pressed="true">Outbreaks</button>

@@ -124,6 +124,16 @@ p { margin: 0; }
 .adv-toc a:hover, .adv-toc a[aria-current] { color: var(--ink); }
 .adv-toc a[aria-current] { box-shadow: inset 0 -2px 0 var(--ink); }
 body[data-adv] main section[id], #wildbirds { scroll-margin-top: 56px; }
+/* home page: section links under the header, in the jump list's style */
+.home-toc { position: sticky; top: 0; z-index: 5; background: var(--paper); border-bottom: 1px solid var(--rule); }
+.home-toc .wrap { display: flex; gap: 8px; overflow-x: auto; white-space: nowrap; scrollbar-width: none; padding-top: 8px; padding-bottom: 8px;
+  font-family: var(--mono); font-size: 13px; text-transform: uppercase; letter-spacing: 0.03em; }
+.home-toc .wrap::-webkit-scrollbar { display: none; }
+.home-toc a { color: var(--ink); text-decoration: none; border: 1px solid var(--ink); padding: 9px 14px; }
+.home-toc a:hover { color: var(--ink); text-decoration: none; background: var(--band); }
+.home-toc a[aria-current] { background: var(--ink); color: var(--paper); }
+@media (max-width: 640px) { .home-toc .wrap { font-size: 12px; letter-spacing: 0; } .home-toc a { padding: 10px 9px; } }
+#normal, #daily, #offchart { scroll-margin-top: 64px; }
 .hlink { color: inherit; text-decoration: none; }
 .hlink:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 body[data-adv="covid"] section[data-for]:not([data-for~="covid"]),

@@ -115,6 +115,13 @@ NOTE_BLOCK = """<aside class="note" aria-label="This week's note">
       </aside>"""
 
 
+def home_toc(write_ups: bool) -> str:
+    """The home page's section links, under the header. app.js hides a link whose section isn't showing."""
+    links = ([("normal", stories.HEADING)] if write_ups else []) + [("daily", "Daily news"), ("offchart", "In focus")]
+    return ('<nav class="home-toc" id="home-toc" aria-label="On this page"><div class="wrap">'
+            + "".join(f'<a href="#{i}">{label}</a>' for i, label in links) + "</div></nav>")
+
+
 def footer(cfg: dict) -> str:
     """One footer for every page, built from config/site.json. Root-relative links so it works on 404.html too."""
     pub = public_config(cfg)
@@ -759,6 +766,7 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
     }
     written = stories.load(drafts=not prod)   # drafts show in local builds only
     values["TOP_BLOCK"] = stories.home_html(written, cfg["author"]) or render(NOTE_BLOCK, values)
+    values["HOME_TOC"] = home_toc(bool(written))
     if written:
         values["NOTE_PREVIEW"] = html.escape(f"{written[0]['title']}. {stories.HEADING} {written[0]['answer']}")
     adv = build_advanced(out, values, data_dir)

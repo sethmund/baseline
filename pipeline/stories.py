@@ -187,6 +187,6 @@ def home_html(stories: list, author: str, shown: int = 3) -> str:
     rows = "".join(f'<li><a href="/normal/{s["slug"]}/">{esc(s["title"])}</a><span class="st-short{ok(s)}">{esc(s["answer"])}</span>'
                    f'<p>{esc(first_sentence(s))}</p></li>' for s in stories[:shown])
     more = f'<a class="note-more" href="/normal/">All write-ups ({len(stories)}) →</a>' if len(stories) > shown else ""
-    return ('<div class="st-home">'
+    return ('<div class="st-home" id="normal">'
             f'<h3><a class="hlink" href="/normal/">{HEADING}</a></h3>'
             f'<ul>{rows}</ul><p class="note-byline">{esc(author)}</p>{more}</div>')

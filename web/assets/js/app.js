@@ -567,6 +567,22 @@
   }
 
   // ---- boot --------------------------------------------------------------------
+  // Home page section links: hide any whose section isn't showing, and underline the one being read.
+  function setupToc() {
+    const toc = $("home-toc");
+    if (!toc) return;
+    const pairs = [...toc.querySelectorAll("a")].map((a) => [a, document.getElementById(a.hash.slice(1))]);
+    for (const [a, sec] of pairs) a.hidden = !sec || !!sec.closest("[hidden]");
+    const shown = pairs.filter(([a]) => !a.hidden);
+    const update = () => {
+      let cur = null;
+      for (const [a, sec] of shown) if (sec.getBoundingClientRect().top <= 90) cur = a;
+      for (const [a] of shown) if (a === cur) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+    };
+    window.addEventListener("scroll", update, { passive: true });
+    update();
+  }
+
   async function main() {
     if (isNewsPage()) {   // the news-only page: no baseline panels, just the ranked list
       const [site, base, newsItems] = await Promise.all(["site.json", "baseline.json", "news.json"].map(load));
@@ -593,6 +609,7 @@
       $("headline").textContent = "No baseline data yet.";
       $("strip-week").textContent = "Run the pipeline to load CDC data.";
     }
+    setupToc();
   }
 
   document.addEventListener("DOMContentLoaded", main);

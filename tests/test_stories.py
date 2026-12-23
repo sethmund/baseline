@@ -72,3 +72,8 @@ def test_average_line_leaves_out_the_marked_year():
     chart = stories.chart_html(rows, True)
     assert 'class="st-avg"' in chart and "2016 to 2025 average, 104" in chart
     assert "st-avg" not in stories.chart_html(rows)
+
+
+def test_home_section_links_follow_what_is_published():
+    assert build_site.home_toc(True).index("#normal") < build_site.home_toc(True).index("#daily")
+    assert "#normal" not in build_site.home_toc(False)   # the weekly note has the spot
