@@ -139,7 +139,8 @@ def update(fetch=http_get, soql=None, path: Path = OUT, peds_path: Path = PROCES
         if soql is None:
             from .resp import soql
         first = min(start, (today - dt.timedelta(weeks=RESP_WEEKS + 2)).isoformat())
-        rows = soql(NCHS_DATASET, {"$where": f"group = 'By Week' AND end_date >= '{first}'", "$limit": "10000"})
+        # group is a reserved word in SoQL: without the backticks the query is refused (HTTP 400)
+        rows = soql(NCHS_DATASET, {"$where": f"`group` = 'By Week' AND end_date >= '{first}'", "$limit": "10000"})
         got = season_deaths(rows, start)
         series = resp_series(rows, first, start)
         if series["areas"].get("US"):

@@ -1434,3 +1434,12 @@ def test_wastewater_detections_for_disease_pages():
     assert disease_pages.ww_detect_html({"national": {"sites_recent": 0}}, "Measles", paths, "x", "") == ""
     card = share_cards.ww_detect_card(e, "Mpox clade I", paths)
     assert card["big"] == "1 of 3" and card["title"] == "Mpox clade I in wastewater"
+
+
+def test_deaths_query_quotes_the_reserved_word(tmp_path):
+    from pipeline import deaths
+    asked = []
+    deaths.update(fetch=lambda url: b"", soql=lambda ds, params: asked.append(params["$where"]) or [],
+                  path=tmp_path / "deaths.json", peds_path=tmp_path / "none.json", today=dt.date(2026, 12, 22),
+                  measles_path=tmp_path / "m.json", resp_path=tmp_path / "resp.json")
+    assert asked and asked[0].startswith("`group` = 'By Week'")
