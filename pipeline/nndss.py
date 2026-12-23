@@ -280,7 +280,7 @@ SNAPSHOT_FIELDS = ("status", "ratio", "current", "mean", "prev_ratio", "prev_sta
 
 
 def week_snapshot(summary: dict) -> dict:
-    """The national numbers for one week, kept for the weekly archive pages."""
+    """The national numbers for one week, kept as a record in the repo."""
     us = summary["results"].get("US", {})
     return {"current": summary["current"], "generated": summary["generated"], "headline": summary["headline"],
             "baseline_years": summary["baseline_years"], "diseases": summary["diseases"],

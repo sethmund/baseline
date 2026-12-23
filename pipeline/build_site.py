@@ -12,8 +12,8 @@ import urllib.parse
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
-from . import disease_pages, news, og_image, share_cards, stories
-from .common import CONFIG, CONTENT, PROCESSED, SITE, WEB, is_safe_url, load_json, mmwr_week_of, now_utc, write_json
+from . import disease_pages, og_image, share_cards, stories
+from .common import CONFIG, PROCESSED, SITE, WEB, is_safe_url, load_json, mmwr_week_of, now_utc, write_json
 
 log = logging.getLogger(__name__)
 DATA_FILES = ["baseline.json", "news.json", "note.json", "flu.json",
@@ -111,7 +111,6 @@ NOTE_BLOCK = """<aside class="note" aria-label="This week's note">
         <div class="kicker">This week's note</div>
         <div id="note-body"></div>
         <p class="note-byline">{{AUTHOR}}</p>
-        <a class="note-more" href="archive.html">Past weeks</a>
       </aside>"""
 
 
@@ -128,7 +127,7 @@ def footer(cfg: dict) -> str:
     links, email = pub["links"], pub["email"]
     esc = html.escape
     ext = lambda url, text: f'<a href="{esc(url)}" rel="noopener noreferrer" target="_blank">{esc(text)}</a>'
-    nav = ['<a href="/about.html">About</a>', '<a href="/disease/">Index</a>', '<a href="/archive.html">Archive</a>', '<a href="/methods.html">Methods</a>', '<a href="/privacy.html">Privacy</a>']
+    nav = ['<a href="/about.html">About</a>', '<a href="/disease/">Index</a>', '<a href="/methods.html">Methods</a>', '<a href="/privacy.html">Privacy</a>']
     if email:
         nav.append(f'<a href="mailto:{esc(email)}">Email</a>')
     names = {"bluesky": "Bluesky", "github": "GitHub"}
@@ -143,104 +142,6 @@ def footer(cfg: dict) -> str:
             f'    {contact}\n    {kofi}\n'
             f'    <p class="fine">© {now_utc().year} {esc(cfg["author"])}</p>\n  </div>\n'
             f'  <nav class="footer-links" aria-label="Elsewhere">{"".join(nav)}</nav>\n</footer>')
-
-
-STATUS_LABEL = {"above": ("Above baseline", "st-above"), "below": ("Below baseline", "st-below"),
-                "normal": ("At baseline", ""), "sparse": ("Too few to compare", ""),
-                "untracked": ("Too few for a baseline", "")}
-STATUS_ORDER = {"above": 0, "below": 1, "normal": 2, "sparse": 3, "untracked": 4}
-
-
-def week_slug(cur: dict) -> str:
-    return f"week-{cur['year']}-{cur['week']:02d}.html"
-
-
-def fmt_day(iso: str) -> str:
-    d = dt.date.fromisoformat(iso[:10])
-    return f"{d:%b} {d.day}, {d.year}"
-
-
-def fmt_ratio(r) -> str:
-    return f"{r:.1f}×" if isinstance(r, (int, float)) else "–"
-
-
-def week_news_html(stories: list[dict]) -> str:
-    if not stories:
-        return ""
-    esc = html.escape
-    lis = []
-    for s in stories:
-        meta = " · ".join(x for x in [", ".join(s.get("pathogens") or []), s.get("location") or "",
-                                      s.get("outlet") or "", fmt_day(s["published_at"])] if x)
-        lis.append(f'<li><a href="{esc(s["url"])}" rel="noopener">{esc(s["title"])}</a>'
-                   f'<span class="week-news-meta">{esc(meta)}</span></li>')
-    return ('    <h2>Top news</h2>\n'
-            f'    <ol class="week-news">{"".join(lis)}</ol>')
-
-
-def week_body(snap: dict, note: dict | None, prev: str | None, nxt: str | None, author: str,
-              stories: list[dict] | None = None) -> str:
-    esc = html.escape
-    cur, head = snap["current"], snap["headline"]
-    assessable = head["normal"] + head["above"] + head["below"]
-    names = {d["id"]: d["name"] for d in snap["diseases"]}
-    rows = sorted(snap["results"].items(),
-                  key=lambda kv: (STATUS_ORDER.get(kv[1].get("status"), 9), -(kv[1].get("ratio") or 0)))
-    trs = []
-    for did, r in rows:
-        label, cls = STATUS_LABEL.get(r.get("status"), ("Can't compare", ""))
-        cur_n = r.get("current")
-        mean = r.get("mean")
-        # older snapshots count children's flu deaths, which have no disease page
-        href = "/advanced/flu/#pediatric" if did == "flu_peds_deaths" else f"/disease/{esc(did)}/"
-        trs.append(f'<tr><td><a href="{href}">{esc(names.get(did, did))}</a></td>'
-                   f'<td class="num">{"–" if cur_n is None else f"{cur_n:,}"}</td>'
-                   f'<td class="num hide-phone">{"–" if mean is None else f"{mean:,.0f}"}</td>'
-                   f'<td class="num">{fmt_ratio(r.get("ratio"))}</td>'
-                   f'<td class="st {cls}">{esc(label)}</td></tr>')
-    yrs = snap.get("baseline_years") or []
-    span = f"{yrs[0]}–{yrs[-1]}" if len(yrs) > 1 else (str(yrs[0]) if yrs else "")
-    parts = [f'    <h1>Week {cur["week"]}, {cur["year"]}</h1>',
-             f'    <p class="week-dek">MMWR week ending {esc(fmt_day(cur["week_ending"]))} · '
-             f'{head["above"]} of {assessable} above baseline · {head["below"]} below</p>']
-    if note and note.get("paragraphs"):
-        parts.append('    <aside class="note"><div class="kicker">This week\'s note</div>'
-                     + "".join(f"<p>{esc(t)}</p>" for t in note["paragraphs"])
-                     + f'<p class="note-byline">{esc(author)}</p></aside>')
-    if trs:
-        parts.append('    <h2>United States</h2>')
-        parts.append('    <table class="week-table"><thead><tr><th>Disease</th><th class="num">Last 4 wks</th>'
-                     f'<th class="num hide-phone">Baseline mean</th><th class="num">Ratio</th><th>Status</th></tr></thead>'
-                     f'<tbody>{"".join(trs)}</tbody></table>')
-        parts.append(f'    <p>Baseline years {esc(span)}. Counts are CDC NNDSS provisional data as published that week; '
-                     'see <a href="/methods.html">Methods</a>.</p>')
-    else:
-        parts.append('    <p>The full disease table wasn\'t archived for this week, only the headline counts. '
-                     'See <a href="/methods.html">Methods</a>.</p>')
-    if stories:
-        parts.append(week_news_html(stories))
-    nav_prev = f'<a href="/{prev}">← Previous week</a>' if prev else "<span></span>"
-    nav_next = f'<a href="/{nxt}">Next week →</a>' if nxt else '<a href="/">This week →</a>'
-    parts.append(f'    <nav class="week-nav" aria-label="Weeks">{nav_prev}<a href="/archive.html">All weeks</a>{nav_next}</nav>')
-    return "\n".join(parts)
-
-
-def note_for(cur: dict, notes: list[dict], issues: list[dict]) -> dict | None:
-    """The note written while this week's data was the newest on the site: an explicit `week:` in the note wins,
-    otherwise its date falls on or after this week's publication day and before the next week's."""
-    key = f"{cur['year']}-W{cur['week']:02d}"
-    tagged = [n for n in notes if n.get("week") == key]
-    if tagged:
-        return tagged[-1]
-    pubs = sorted((i["year"], i["week"], i["published"][:10]) for i in issues if i.get("published"))
-    mine = [p for p in pubs if (p[0], p[1]) == (cur["year"], cur["week"])]
-    if not mine:
-        return None
-    start = mine[0][2]
-    later = [p[2] for p in pubs if (p[0], p[1]) > (cur["year"], cur["week"])]
-    end = later[0] if later else "9999-12-31"
-    hits = [n for n in notes if n.get("date") and not n.get("week") and start <= n["date"] < end]
-    return hits[-1] if hits else None
 
 
 # Advanced, one page per disease: /advanced/<id>/, with tabs across the top. advanced.html stays as a stub whose
@@ -344,53 +245,6 @@ def build_advanced(out: Path, values: dict, data_dir: Path) -> list[str]:
         f'<link rel="canonical" href="{values["BASE_URL"]}/advanced/{first}/"><title>Advanced</title></head>'
         f'<body><p><a href="/advanced/{first}/">Advanced</a></p></body></html>\n', encoding="utf-8")
     return urls
-
-
-def build_weeks(data_dir: Path, out: Path, values: dict[str, str]) -> list[str]:
-    """One static page per archived week, plus archive.html listing every published week."""
-    template = (WEB / "week.html").read_text(encoding="utf-8")
-    notes = load_json(data_dir / "notes.json") if (data_dir / "notes.json").exists() else []
-    issues = load_json(data_dir / "issues.json") if (data_dir / "issues.json").exists() else []
-    by_week = {(i["year"], i["week"]): {"current": {"year": i["year"], "week": i["week"], "week_ending": i["week_ending"]},
-                                        "headline": i["headline"], "results": {}, "diseases": []} for i in issues}
-    for f in sorted((data_dir / "weeks").glob("*-W[0-9][0-9].json")):
-        snap = load_json(f)
-        by_week[(snap["current"]["year"], snap["current"]["week"])] = snap   # a full snapshot beats headline-only
-    snaps = [by_week[k] for k in sorted(by_week)]
-    # a headline-only week gets a page only when it has a note to show
-    snaps = [s for s in snaps if s["results"] or note_for(s["current"], notes, issues)]
-    slugs = [week_slug(s["current"]) for s in snaps]
-    author = html.unescape(values["AUTHOR"])
-    news_cfg = load_json(CONFIG / "news.json")
-    for i, snap in enumerate(snaps):
-        cur = snap["current"]
-        wk_note = note_for(cur, notes, issues)
-        wk_news = data_dir / "news_weeks" / f"{cur['year']}-W{cur['week']:02d}.json"
-        stories = news.top_week_news(load_json(wk_news), news_cfg) if wk_news.exists() else []
-        stories = [x for x in stories if str(x.get("url", "")).startswith("https://")]
-        page = dict(values, PAGE_TITLE=f"Week {cur['week']}, {cur['year']}",
-                    PAGE_DESC=html.escape(preview_text((wk_note or {}).get("paragraphs") or [])
-                                          or f"US infectious disease baseline for MMWR week {cur['week']}, {cur['year']}."),
-                    PAGE_URL=slugs[i],
-                    PAGE_BODY=week_body(snap, note_for(cur, notes, issues), slugs[i - 1] if i else None,
-                                        slugs[i + 1] if i + 1 < len(snaps) else None, author, stories))
-        (out / slugs[i]).write_text(render(template, page), encoding="utf-8")
-
-    have = set(slugs)
-    items = []
-    for iss in sorted(issues, key=lambda x: (x["year"], x["week"]), reverse=True):
-        h = iss["headline"]
-        label = f"Week {iss['week']}, {iss['year']}"
-        slug = week_slug(iss)
-        link = f'<a href="/{slug}">{label}</a>' if slug in have else label
-        items.append(f'<li><span>{link} · ending {html.escape(fmt_day(iss["week_ending"]))}</span>'
-                     f'<span class="archive-counts">{h["above"]} above · {h["below"]} below · {h["normal"]} at baseline</span></li>')
-    body = ('    <h1>Archive</h1>\n    <p>Every week of the baseline as it was published.</p>\n'
-            f'    <ul class="archive-list">{"".join(items) or "<li>No weeks published yet.</li>"}</ul>')
-    page = dict(values, PAGE_TITLE="Archive", PAGE_DESC="Every week of the US infectious disease baseline.",
-                PAGE_URL="archive.html", PAGE_BODY=body)
-    (out / "archive.html").write_text(render(template, page), encoding="utf-8")
-    return slugs
 
 
 def mmr_share(m: dict, out: Path, values: dict, fallback_og: str) -> None:
@@ -780,14 +634,13 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
     (out / "baseline").mkdir()
     (out / "baseline" / "index.html").write_text(render((WEB / "baseline.html").read_text(encoding="utf-8"), values), encoding="utf-8")
 
-    week_pages = build_weeks(data_dir, out, values)
     disease_urls = build_diseases(data_dir, out, values, cfg, base, written)
     story_urls = build_stories(written, data_dir, out, values, cfg, base)
     build_csv(data_dir, out)
 
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
     today = dt.date.today().isoformat()
-    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "news/", "baseline/", *adv, "methods.html", "about.html", "archive.html", *story_urls, *disease_urls, *week_pages))
+    urls = "".join(f"<url><loc>{xml_escape(base)}/{p}</loc><lastmod>{today}</lastmod></url>" for p in ("", "news/", "baseline/", *adv, "methods.html", "about.html", *story_urls, *disease_urls))
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                      f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n',
                                      encoding="utf-8")

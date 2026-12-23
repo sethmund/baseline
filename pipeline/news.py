@@ -1102,13 +1102,13 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
     return ranked
 
 
-WEEK_KEEP = 25   # stories kept per week in the archive; week pages show the top 10
+WEEK_KEEP = 25   # stories kept per week
 WEEK_FIELDS = ("id", "title", "url", "domain", "outlet", "tier", "published_at", "pathogens", "location",
                "score", "related", "topic")
 
 
 def archive_week_news(items: list[dict], week_dir: Path) -> None:
-    """Keep each MMWR week's top stories (by the week they were published) for the archived week pages.
+    """Keep each MMWR week's top stories (by the week they were published), as a record in the repo.
     A story seen across runs keeps its highest score and coverage count."""
     by_week: dict[str, list[dict]] = {}
     for i in items:
@@ -1158,34 +1158,6 @@ def update_news_history(items: list[dict], path: Path = HISTORY, keep: int = HIS
         return False
     write_json(path, new)
     return True
-
-
-TRAVEL_NOTICE = re.compile(r"\bLevel [1-4]\b|Travel Health Notice|\bAreas at Risk\b|Practice (?:Enhanced|Usual) Precautions", re.I)
-
-
-def top_week_news(stories: list[dict], cfg: dict | None = None, n: int = 10, per_pathogen: int = 3) -> list[dict]:
-    """A week's top stories: one per event, judged across the whole week, so a story told from one place
-    (the Wisconsin congenital death, Nipah in India) appears once under its best-scored headline.
-    Stories the current rules would drop (journal articles, social posts) and CDC travel notices are left out,
-    since the archive also holds stories listed before those rules existed. At most `per_pathogen` per disease."""
-    cfg = cfg or {}
-    papers = {registered_domain(d) for d in cfg.get("paper_domains", [])}
-    blocked = {d.lower() for d in cfg.get("blocked_sources", [])}
-    names = {o.lower() for o in cfg.get("blocked_outlet_names", [])}
-    out: list[dict] = []
-    for s in sorted(stories, key=lambda r: -(r.get("score") or 0)):
-        if not s.get("title") or TRAVEL_NOTICE.search(s["title"]):
-            continue
-        if registered_domain(s.get("domain") or "") in papers or blocked_source(s.get("domain"), s.get("outlet"), blocked, names):
-            continue
-        lead = ((s.get("pathogens") or [""])[0], s.get("location") or "")
-        if lead[0] and sum((o.get("pathogens") or [""])[0] == lead[0] for o in out) >= per_pathogen:
-            continue   # a heavy measles week shouldn't crowd out everything else
-        if any((lead[0] and lead[1] and lead == ((o.get("pathogens") or [""])[0], o.get("location") or ""))
-               or story_twin(s, o) for o in out):
-            continue
-        out.append(s)
-    return out[:n]
 
 
 DROPPED = DATA / "state" / "news_dropped.json"

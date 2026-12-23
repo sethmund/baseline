@@ -34,7 +34,7 @@ def run(out_dir: Path = PROCESSED, content_dir: Path = CONTENT, fetch=None) -> N
     note_path = content_dir / "note.md"
     note = parse_note(note_path.read_text(encoding="utf-8")) if note_path.exists() else {"paragraphs": []}
     write_if_changed(out_dir / "note.json", note)
-    if note.get("issue") and note.get("paragraphs"):   # every issue's note, for the weekly archive
+    if note.get("issue") and note.get("paragraphs"):   # every issue's note
         notes_path = out_dir / "notes.json"
         notes = [n for n in (load_json(notes_path) if notes_path.exists() else []) if n.get("issue") != note["issue"]]
         notes.append(note)
