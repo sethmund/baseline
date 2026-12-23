@@ -91,7 +91,9 @@
     "2b4215c7d16a": "2026-12-23T14:38:00+00:00",
     "6699b1a22e80": "2026-12-23T14:38:00+00:00",
     "14b73dc291ac": "2026-12-23T17:38:03+00:00",
-    "c1c6af58c603": "2026-12-23T17:38:03+00:00"
+    "c1c6af58c603": "2026-12-23T17:38:03+00:00",
+    "0a62fb477718": "2026-12-23T20:38:01+00:00",
+    "21522962e0c2": "2026-12-23T20:38:01+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -628,6 +630,20 @@
         "Rabies"
       ],
       "location": "Maine"
+    },
+    "0a62fb477718": {
+      "title": "Michigan reports 79 measles cases as CDC reports nationwide record",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Michigan"
+    },
+    "21522962e0c2": {
+      "title": "Dengue claims one more life, death toll reaches 565",
+      "pathogens": [
+        "Dengue"
+      ],
+      "location": "Bangladesh"
     }
   }
 }
