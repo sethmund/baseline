@@ -1,0 +1,441 @@
+{
+  "current": {
+    "year": 2026,
+    "week": 50,
+    "week_ending": "2026-12-19"
+  },
+  "generated": "2026-12-23T20:08:51+00:00",
+  "headline": {
+    "total": 30,
+    "normal": 11,
+    "above": 13,
+    "below": 6,
+    "other": 0,
+    "untracked": 2
+  },
+  "baseline_years": [
+    2023,
+    2024,
+    2025
+  ],
+  "diseases": [
+    {
+      "id": "pertussis",
+      "name": "Pertussis",
+      "group": "vaccine"
+    },
+    {
+      "id": "mumps",
+      "name": "Mumps",
+      "group": "vaccine"
+    },
+    {
+      "id": "varicella",
+      "name": "Varicella",
+      "group": "vaccine"
+    },
+    {
+      "id": "hepatitis_a",
+      "name": "Hepatitis A",
+      "group": "vaccine"
+    },
+    {
+      "id": "ipd",
+      "name": "Pneumococcal (IPD)",
+      "group": "vaccine"
+    },
+    {
+      "id": "hib",
+      "name": "H. influenzae",
+      "group": "vaccine"
+    },
+    {
+      "id": "meningococcal",
+      "name": "Meningococcal",
+      "group": "vaccine"
+    },
+    {
+      "id": "salmonellosis",
+      "name": "Salmonellosis",
+      "group": "enteric"
+    },
+    {
+      "id": "campylobacteriosis",
+      "name": "Campylobacteriosis",
+      "group": "enteric"
+    },
+    {
+      "id": "stec",
+      "name": "STEC",
+      "group": "enteric"
+    },
+    {
+      "id": "hus",
+      "name": "HUS",
+      "group": "enteric"
+    },
+    {
+      "id": "shigellosis",
+      "name": "Shigellosis",
+      "group": "enteric"
+    },
+    {
+      "id": "cryptosporidiosis",
+      "name": "Cryptosporidiosis",
+      "group": "enteric"
+    },
+    {
+      "id": "giardiasis",
+      "name": "Giardiasis",
+      "group": "enteric"
+    },
+    {
+      "id": "cyclosporiasis",
+      "name": "Cyclosporiasis",
+      "group": "enteric"
+    },
+    {
+      "id": "listeriosis",
+      "name": "Listeriosis",
+      "group": "enteric"
+    },
+    {
+      "id": "vibriosis",
+      "name": "Vibriosis",
+      "group": "enteric"
+    },
+    {
+      "id": "typhoid",
+      "name": "Typhoid",
+      "group": "enteric"
+    },
+    {
+      "id": "legionellosis",
+      "name": "Legionellosis",
+      "group": "respiratory"
+    },
+    {
+      "id": "tuberculosis",
+      "name": "Tuberculosis",
+      "group": "respiratory"
+    },
+    {
+      "id": "strep_tss",
+      "name": "Strep TSS",
+      "group": "respiratory"
+    },
+    {
+      "id": "cocci",
+      "name": "Valley fever",
+      "group": "respiratory"
+    },
+    {
+      "id": "west_nile",
+      "name": "West Nile virus",
+      "group": "vector"
+    },
+    {
+      "id": "malaria",
+      "name": "Malaria",
+      "group": "vector"
+    },
+    {
+      "id": "tularemia",
+      "name": "Tularemia",
+      "group": "vector"
+    },
+    {
+      "id": "q_fever",
+      "name": "Q fever",
+      "group": "vector"
+    },
+    {
+      "id": "gonorrhea",
+      "name": "Gonorrhea",
+      "group": "sti"
+    },
+    {
+      "id": "chlamydia",
+      "name": "Chlamydia",
+      "group": "sti"
+    },
+    {
+      "id": "mpox",
+      "name": "Mpox",
+      "group": "sti"
+    },
+    {
+      "id": "hepatitis_b_acute",
+      "name": "Hepatitis B, acute",
+      "group": "sti"
+    },
+    {
+      "id": "hepatitis_c_acute",
+      "name": "Hepatitis C, acute",
+      "group": "sti"
+    },
+    {
+      "id": "candida_auris",
+      "name": "C. auris",
+      "group": "amr"
+    }
+  ],
+  "results": {
+    "pertussis": {
+      "status": "below",
+      "ratio": 0.756,
+      "current": 611,
+      "mean": 808.33,
+      "prev_ratio": 0.667,
+      "prev_status": "below"
+    },
+    "mumps": {
+      "status": "normal",
+      "ratio": 0.926,
+      "current": 7,
+      "mean": 7.56,
+      "prev_ratio": 1.478,
+      "prev_status": "above"
+    },
+    "varicella": {
+      "status": "above",
+      "ratio": 1.495,
+      "current": 214,
+      "mean": 143.11,
+      "prev_ratio": 1.541,
+      "prev_status": "above"
+    },
+    "hepatitis_a": {
+      "status": "normal",
+      "ratio": 0.885,
+      "current": 30,
+      "mean": 33.89,
+      "prev_ratio": 0.882,
+      "prev_status": "normal"
+    },
+    "ipd": {
+      "status": "above",
+      "ratio": 1.215,
+      "current": 932,
+      "mean": 767.22,
+      "prev_ratio": 1.182,
+      "prev_status": "above"
+    },
+    "hib": {
+      "status": "above",
+      "ratio": 1.519,
+      "current": 312,
+      "mean": 205.44,
+      "prev_ratio": 1.445,
+      "prev_status": "above"
+    },
+    "meningococcal": {
+      "status": "below",
+      "ratio": 0.825,
+      "current": 11,
+      "mean": 13.33,
+      "prev_ratio": 1.125,
+      "prev_status": "normal"
+    },
+    "salmonellosis": {
+      "status": "above",
+      "ratio": 1.301,
+      "current": 2074,
+      "mean": 1593.67,
+      "prev_ratio": 1.246,
+      "prev_status": "above"
+    },
+    "campylobacteriosis": {
+      "status": "above",
+      "ratio": 1.168,
+      "current": 3183,
+      "mean": 2724.67,
+      "prev_ratio": 1.163,
+      "prev_status": "above"
+    },
+    "stec": {
+      "status": "above",
+      "ratio": 1.287,
+      "current": 538,
+      "mean": 418.0,
+      "prev_ratio": 1.417,
+      "prev_status": "above"
+    },
+    "hus": {
+      "status": "below",
+      "ratio": 0.776,
+      "current": 5,
+      "mean": 6.44,
+      "prev_ratio": 0.776,
+      "prev_status": "below"
+    },
+    "shigellosis": {
+      "status": "normal",
+      "ratio": 1.031,
+      "current": 638,
+      "mean": 618.67,
+      "prev_ratio": 1.028,
+      "prev_status": "normal"
+    },
+    "cryptosporidiosis": {
+      "status": "normal",
+      "ratio": 0.925,
+      "current": 258,
+      "mean": 279.0,
+      "prev_ratio": 1.029,
+      "prev_status": "normal"
+    },
+    "giardiasis": {
+      "status": "normal",
+      "ratio": 1.118,
+      "current": 556,
+      "mean": 497.33,
+      "prev_ratio": 1.06,
+      "prev_status": "normal"
+    },
+    "cyclosporiasis": {
+      "status": "normal",
+      "ratio": 0.875,
+      "current": 21,
+      "mean": 24.0,
+      "prev_ratio": 1.03,
+      "prev_status": "normal"
+    },
+    "listeriosis": {
+      "status": "normal",
+      "ratio": 0.966,
+      "current": 19,
+      "mean": 19.67,
+      "prev_ratio": 0.931,
+      "prev_status": "normal"
+    },
+    "vibriosis": {
+      "status": "above",
+      "ratio": 1.358,
+      "current": 27,
+      "mean": 19.89,
+      "prev_ratio": 1.092,
+      "prev_status": "normal"
+    },
+    "typhoid": {
+      "status": "normal",
+      "ratio": null,
+      "current": 1,
+      "mean": 2.89,
+      "prev_ratio": null,
+      "prev_status": "normal"
+    },
+    "legionellosis": {
+      "status": "above",
+      "ratio": 1.339,
+      "current": 264,
+      "mean": 197.22,
+      "prev_ratio": 1.379,
+      "prev_status": "above"
+    },
+    "tuberculosis": {
+      "status": "above",
+      "ratio": 1.43,
+      "current": 319,
+      "mean": 223.11,
+      "prev_ratio": 1.265,
+      "prev_status": "above"
+    },
+    "strep_tss": {
+      "status": "normal",
+      "ratio": 0.853,
+      "current": 9,
+      "mean": 10.56,
+      "prev_ratio": 0.429,
+      "prev_status": "below"
+    },
+    "cocci": {
+      "status": "below",
+      "ratio": 0.662,
+      "current": 808,
+      "mean": 1220.11,
+      "prev_ratio": 0.726,
+      "prev_status": "below"
+    },
+    "west_nile": {
+      "status": "normal",
+      "ratio": null,
+      "current": 1,
+      "mean": 3.89,
+      "prev_ratio": null,
+      "prev_status": "normal"
+    },
+    "malaria": {
+      "status": "below",
+      "ratio": 0.669,
+      "current": 20,
+      "mean": 29.89,
+      "prev_ratio": 0.758,
+      "prev_status": "below"
+    },
+    "tularemia": {
+      "status": "untracked",
+      "ratio": 2.864,
+      "current": 7,
+      "mean": 2.44,
+      "prev_ratio": 3.24,
+      "prev_status": "untracked"
+    },
+    "q_fever": {
+      "status": "untracked",
+      "ratio": null,
+      "current": 4,
+      "mean": 2.22,
+      "prev_ratio": null,
+      "prev_status": "untracked"
+    },
+    "gonorrhea": {
+      "status": "above",
+      "ratio": 1.311,
+      "current": 20656,
+      "mean": 15753.89,
+      "prev_ratio": 1.298,
+      "prev_status": "above"
+    },
+    "chlamydia": {
+      "status": "above",
+      "ratio": 1.216,
+      "current": 57200,
+      "mean": 47020.22,
+      "prev_ratio": 1.212,
+      "prev_status": "above"
+    },
+    "mpox": {
+      "status": "below",
+      "ratio": 0.531,
+      "current": 20,
+      "mean": 37.67,
+      "prev_ratio": 0.897,
+      "prev_status": "normal"
+    },
+    "hepatitis_b_acute": {
+      "status": "above",
+      "ratio": 1.277,
+      "current": 61,
+      "mean": 47.78,
+      "prev_ratio": 1.207,
+      "prev_status": "above"
+    },
+    "hepatitis_c_acute": {
+      "status": "normal",
+      "ratio": 1.085,
+      "current": 103,
+      "mean": 94.89,
+      "prev_ratio": 1.115,
+      "prev_status": "normal"
+    },
+    "candida_auris": {
+      "status": "above",
+      "ratio": 1.703,
+      "current": 235,
+      "mean": 138.0,
+      "prev_ratio": 1.862,
+      "prev_status": "above"
+    }
+  }
+}
