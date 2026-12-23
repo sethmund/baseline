@@ -181,7 +181,7 @@ def first_sentence(s: dict, limit: int = 160) -> str:
 
 
 def home_html(stories: list, author: str, shown: int = 3) -> str:
-    """The write-ups under In the news on the home page. Empty when none are published, and the weekly note shows."""
+    """The write-ups under In the news on the home page. Empty when none are published."""
     if not stories:
         return ""
     rows = "".join(f'<li><a href="/normal/{s["slug"]}/">{esc(s["title"])}</a><span class="st-short">{esc(s["answer"])}</span>'

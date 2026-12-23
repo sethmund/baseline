@@ -2,19 +2,6 @@
 
 Everything in this folder is written by you. The pipeline reads it, checks it, and copies it into the site.
 
-## `note.md`: the weekly note
-
-Two header lines, a `---`, then the note:
-
-```
-issue: 12
-date: 2027-02-23
----
-Pertussis is still above its range in the Midwest...
-```
-
-Plain text. A blank line starts a new paragraph.
-
 ## `papers.md`: selected papers
 
 One block per paper, blank line between blocks:
@@ -76,7 +63,7 @@ The write-up. A blank line starts a new paragraph.
 2027-01-05: The year closed at ...
 ```
 
-The newest three lead In the news on the home page; with none published, the weekly note shows there instead. `order`
+The newest three lead In the news on the home page. `order`
 sorts write-ups with the same date.
 
 Only `title`, `date` and `answer` are required. `draft: yes` keeps it off the live site (`make site` still shows it);

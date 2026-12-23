@@ -6,7 +6,7 @@ from urllib.parse import parse_qs, urlsplit
 import pytest
 
 from pipeline import baseline_stats as bs
-from pipeline import build_site, content, feeds, news, nndss, sample
+from pipeline import build_site, feeds, news, nndss, sample
 from pipeline.common import (CONFIG, area_code, is_safe_url, load_json, mmwr_week_end, mmwr_week_of,
                              mmwr_weeks_in_year)
 
@@ -324,13 +324,6 @@ def test_dead_feed_does_not_stop_run():
         return b'{"value": []}' if "diseaseoutbreaknews" in url else b"<rss><channel></channel></rss>"
     raw, errors = news.fetch_all(cfg, flaky, pause=0)
     assert [e["feed"] for e in errors] == ["cidrap"]
-
-
-# --- content ------------------------------------------------------------------------
-
-def test_note_parsing():
-    n = content.parse_note("issue: 4\ndate: 2026-12-01\n---\nFirst para.\n\nSecond   para.\n")
-    assert n["issue"] == 4 and n["paragraphs"] == ["First para.", "Second para."]
 
 
 def test_rank_spreads_outlets():
@@ -662,13 +655,6 @@ def test_nndss_pull_skipped_only_when_data_and_inputs_unchanged(tmp_path):
     assert not nndss.up_to_date(None, stamp)                          # metadata unavailable: pull
     stamp.write_text(json.dumps({"rows_updated_at": 1764800000, "inputs": "something-else"}))
     assert not nndss.up_to_date(1764800000, stamp)                    # config or code changed
-
-
-def test_link_preview_is_the_first_sentence_of_the_note():
-    out = build_site.preview_text(["Measles deaths are up to 16. Cyclosporiasis is back to baseline.", "More."])
-    assert out == "Measles deaths are up to 16."
-    assert build_site.preview_text(["x" * 50 + " " + "y" * 400 + "."], limit=100).endswith("…")
-    assert build_site.preview_text([]) == ""
 
 
 def test_map_source_links_escape_text():

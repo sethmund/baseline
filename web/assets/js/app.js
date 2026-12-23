@@ -252,17 +252,6 @@
     renderArea(start);
   }
 
-  // ---- note ------------------------------------------------------------------
-  function renderNote(note) {
-    const box = $("note-body");
-    if (!box) return;   // write-ups have the spot
-    if (!box) return;
-    clear(box);
-    const paras = (note && note.paragraphs) || [];
-    if (!paras.length) { box.appendChild(el("p", { text: "No note this week." })); return; }
-    paras.forEach((p) => box.appendChild(el("p", { text: p })));
-  }
-
   // ---- rare in the US (from the NNDSS summary) -------------------------------------
   function weeklyBars(values, color, height) {
     const vals = values.map((v) => (v === null || v === undefined ? 0 : v));
@@ -586,14 +575,13 @@
       setupNews(newsItems);
       return;
     }
-    const [site, base, note, newsItems, usArea, fc, rt, ww, dead] = await Promise.all(
-      ["site.json", "baseline.json", "note.json", "news.json", "areas/US.json",
+    const [site, base, newsItems, usArea, fc, rt, ww, dead] = await Promise.all(
+      ["site.json", "baseline.json", "news.json", "areas/US.json",
        "forecasts.json", "rt.json", "wastewater.json", "deaths.json"].map(load));
     resp = { fc, rt, ww };
     deaths = dead || {};
     if (usArea) areaCache.US = usArea;
     renderSite(site);
-    renderNote(note);
     if (base) summary = base;   // news uses the area names to tell US from abroad
     if ($("news-list")) setupNews(newsItems);
     if (base) {

@@ -16,7 +16,7 @@ from . import disease_pages, og_image, share_cards, stories
 from .common import CONFIG, PROCESSED, SITE, WEB, is_safe_url, load_json, mmwr_week_of, now_utc, write_json
 
 log = logging.getLogger(__name__)
-DATA_FILES = ["baseline.json", "news.json", "note.json", "flu.json",
+DATA_FILES = ["baseline.json", "news.json", "flu.json",
               "forecasts.json", "rt.json", "wastewater.json", "h5.json", "vaccines.json", "deaths.json"]
 TOKEN = re.compile(r"\{\{([A-Z_]+)\}\}")
 SAFE_CODE = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
@@ -104,14 +104,6 @@ def trackers_html(cfg: dict) -> str:
     return ('<section id="trackers" aria-labelledby="trackers-title">\n'
             '    <div class="kicker" id="trackers-title">Trackers</div>\n'
             f'    <div class="grid3">{cards}</div>\n  </section>')
-
-
-# shown in the write-ups' place until one is published
-NOTE_BLOCK = """<aside class="note" aria-label="This week's note">
-        <div class="kicker">This week's note</div>
-        <div id="note-body"></div>
-        <p class="note-byline">{{AUTHOR}}</p>
-      </aside>"""
 
 
 def home_toc(write_ups: bool) -> str:
@@ -537,19 +529,6 @@ def render(template: str, values: dict[str, str]) -> str:
     return TOKEN.sub(sub, template)
 
 
-def preview_text(paragraphs: list[str], limit: int = 200) -> str:
-    """The note's first sentence for a link preview. Bluesky and most apps show about two lines of the
-    description, so one sentence reads complete where two would be cut off. A first sentence too long to
-    fit is cut at a word, with an ellipsis."""
-    text = " ".join(" ".join(p.split()) for p in paragraphs).strip()
-    if not text:
-        return ""
-    first = re.split(r"(?<=[.!?])\s+", text, maxsplit=1)[0]
-    if len(first) <= limit:
-        return first
-    return first[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
-
-
 def with_current_flags(summary: dict) -> dict:
     """Watchlist flags (high_consequence, late_weekly) come from config/baseline.json at build time, so a config
     change shows on the next deploy instead of waiting for CDC's next data release."""
@@ -609,9 +588,8 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
 
     tag, extra = analytics(cfg, prod)
     extra = dict(extra, frame=disease_pages.map_origins())
-    note = load_json(data_dir / "note.json") if (data_dir / "note.json").exists() else {}
     values = {
-        "NOTE_PREVIEW": html.escape(preview_text(note.get("paragraphs") or []) or cfg["tagline"]),
+        "HOME_PREVIEW": html.escape(cfg["tagline"]),
         "TITLE": html.escape(cfg["title"]), "TAGLINE": html.escape(cfg["tagline"]),
         "PRODUCT": html.escape(cfg["product"]), "DESCRIPTION": html.escape(cfg["description"]),
         "AUTHOR": html.escape(cfg["author"]), "BASE_URL": html.escape(base),
@@ -620,10 +598,10 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
         "FOOTER": footer(cfg), "TRACKERS": trackers_html(cfg),
     }
     written = stories.load(drafts=not prod)   # drafts show in local builds only
-    values["TOP_BLOCK"] = stories.home_html(written, cfg["author"]) or render(NOTE_BLOCK, values)
+    values["TOP_BLOCK"] = stories.home_html(written, cfg["author"])
     values["HOME_TOC"] = home_toc(bool(written))
     if written:
-        values["NOTE_PREVIEW"] = html.escape(f"{written[0]['title']}. {stories.HEADING} {written[0]['answer']}")
+        values["HOME_PREVIEW"] = html.escape(f"{written[0]['title']}. {stories.HEADING} {written[0]['answer']}")
     adv = build_advanced(out, values, data_dir)
     for page in ("index.html", "forecasts.html", "respiratory.html", "reading.html", "papers.html", "methods.html", "about.html", "privacy.html", "404.html"):
         text = (WEB / page).read_text(encoding="utf-8")

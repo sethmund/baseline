@@ -61,7 +61,7 @@ def test_home_block_order_and_fallback(tmp_path):
     written = stories.load(tmp_path)
     assert [s["slug"] for s in written] == ["b", "a"]
     assert "/normal/b/" in stories.home_html(written, "Me")
-    assert stories.home_html([], "Me") == "" and 'id="note-body"' in build_site.NOTE_BLOCK
+    assert stories.home_html([], "Me") == ""
 
 
 def test_average_line_leaves_out_the_marked_year():
@@ -76,7 +76,7 @@ def test_average_line_leaves_out_the_marked_year():
 
 def test_home_section_links_follow_what_is_published():
     assert build_site.home_toc(True).index("#normal") < build_site.home_toc(True).index("#daily")
-    assert "#normal" not in build_site.home_toc(False)   # the weekly note has the spot
+    assert "#normal" not in build_site.home_toc(False)
 
 
 def test_share_card_marks_the_year_and_the_average():

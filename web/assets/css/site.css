@@ -161,8 +161,6 @@ section { margin-top: 64px; }
 /* hero */
 .home-h1 { font-size: clamp(40px, 6vw, 64px); line-height: 0.98; letter-spacing: -0.025em; }
 .home-full { margin-top: 12px; }
-.note { border-left: 3px solid var(--hot); padding-left: 18px; }
-.note p { margin-top: 6px; }
 .note-byline { font-size: 14px; font-style: italic; color: var(--muted); margin-top: 8px; }
 
 /* controls + legend */

@@ -5,7 +5,7 @@ import datetime as dt
 import math
 import random
 
-from . import content, nndss
+from . import nndss
 from .common import AREAS, CONFIG, SAMPLE, load_json, mmwr_week_of, mmwr_weeks_in_year, now_utc, write_json
 
 # (peak week, seasonal amplitude, national weekly baseline, 2026 multiplier)
@@ -75,20 +75,6 @@ def synthetic_rows(cfg: dict, current: tuple[int, int], seed: int = 7) -> list[d
     return rows
 
 
-NOTE = """issue: 0
-date: {date}
----
-SAMPLE DATA. Every number on this page is synthetic and exists only to preview the layout.
-
-Run `make data` to pull real CDC NNDSS data, then `make site` to rebuild.
-"""
-
-
-def sample_content(folder):
-    folder.mkdir(parents=True, exist_ok=True)
-    (folder / "note.md").write_text(NOTE.format(date=dt.date.today().isoformat()), encoding="utf-8")
-
-
 def sample_news(out_dir):
     now = now_utc()
     kinds = [("official", "WHO Disease Outbreak News"), ("news", "CIDRAP"), ("official", "CDC Emergency Preparedness"),
@@ -111,7 +97,4 @@ def run() -> None:
     summary, area_files = nndss.compute(series, cfg, sample=True, rows=rows)
     out_dir = SAMPLE / "processed"
     nndss.write_outputs(summary, area_files, out_dir)
-    content_dir = SAMPLE / "content"
-    sample_content(content_dir)
-    content.run(out_dir=out_dir, content_dir=content_dir)
     sample_news(out_dir)

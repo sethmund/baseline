@@ -9,10 +9,9 @@
   resp       forecast hub ensembles, CFA Rt, NWSS wastewater (Forecasts page)
   flu        state flu forecast model (Forecasts page; about 2 minutes)
   aphis      USDA APHIS H5N1 detections in wild birds (H5 section; --csv FILE to use a downloaded table)
-  content    rebuild the weekly note from content/
   site       build site/ for local preview      (--prod for the real domain)
   sample     build synthetic data in data/sample/ for layout work
-  all        baseline + resp + flu + aphis + news + content + site
+  all        baseline + resp + flu + aphis + news + site
 """
 from __future__ import annotations
 
@@ -22,14 +21,14 @@ import sys
 
 from pathlib import Path
 
-from . import aphis, bluesky, build_site, deaths, flu_peds, content, flu, news, nndss, resp, sample
+from . import aphis, bluesky, build_site, deaths, flu_peds, flu, news, nndss, resp, sample
 from .common import PROCESSED, SAMPLE
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="pipeline", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["baseline", "news", "bluesky", "dropped", "resp", "flu", "flupeds", "deaths", "aphis", "content", "site", "sample", "all"])
+    ap.add_argument("command", choices=["baseline", "news", "bluesky", "dropped", "resp", "flu", "flupeds", "deaths", "aphis", "site", "sample", "all"])
     ap.add_argument("term", nargs="?", default="", help="dropped: only stories whose headline, outlet or reason has this")
     ap.add_argument("--csv", type=Path, help="aphis: summarize this downloaded APHIS CSV instead of fetching it")
     ap.add_argument("--prod", action="store_true", help="build for the production domain (analytics, CNAME)")
@@ -67,8 +66,6 @@ def main(argv: list[str] | None = None) -> int:
         deaths.run()
     if args.command in ("aphis", "all"):
         aphis.run(csv_path=args.csv)
-    if args.command in ("content", "all"):
-        content.run()
     if args.command in ("site", "all"):
         build_site.build(data_dir, prod=args.prod)
     return 0
