@@ -1,0 +1,65 @@
+import pytest
+
+from pipeline import build_site, stories
+
+GOOD = """title: Measles in Testland
+date: 2026-12-22
+disease: measles
+answer: No
+{extra}---
+First <b>paragraph</b>.
+
+Second one.
+
+## Chart
+2025: 1,200
+2026: 3400*
+
+## Updates
+2026-12-30: Now 4,000.
+"""
+
+
+def test_parse_reads_text_chart_and_updates():
+    s = stories.parse(GOOD.format(extra=""), "x")
+    assert s["paragraphs"] == ["First <b>paragraph</b>.", "Second one."]
+    assert s["chart"] == [("2025", 1200, False), ("2026", 3400, True)]
+    assert s["updates"] == [("2026-12-30", "Now 4,000.")]
+    page = stories.write_up(s)
+    assert "<b>" not in page and "&lt;b&gt;" in page
+
+
+@pytest.mark.parametrize("bad", ["title: x\n", "title: x\ndate: 2026-13-01\nanswer: No\n---\nhi", "title: x\ndate: 2026-12-01\n---\nhi",
+                                 "title: x\ndate: 2026-12-01\nanswer: No\n---\nhi\n## Chart\n2026: lots"])
+def test_bad_files_are_skipped_not_fatal(tmp_path, bad):
+    (tmp_path / "bad.md").write_text(bad)
+    (tmp_path / "good.md").write_text(GOOD.format(extra=""))
+    assert [s["slug"] for s in stories.load(tmp_path)] == ["good"]
+
+
+def test_drafts_stay_off_the_live_site(tmp_path):
+    (tmp_path / "a.md").write_text(GOOD.format(extra="draft: yes\n"))
+    assert stories.load(tmp_path) == []
+    assert len(stories.load(tmp_path, drafts=True)) == 1
+
+
+def test_every_story_in_the_repo_parses():
+    files = list(stories.STORY_DIR.glob("*.md"))
+    assert len(stories.load(drafts=True)) == len(files)
+
+
+def test_disease_page_lists_its_stories_above_the_news():
+    s = stories.parse(GOOD.format(extra=""), "x")
+    body = build_site.with_stories('<h1>M</h1><section class="dz-news">n</section>', "measles", [s])
+    assert body.index("/normal/x/") < body.index("dz-news\">n")
+    assert build_site.with_stories("<h1>M</h1>", "mumps", [s]) == "<h1>M</h1>"
+
+
+def test_average_line_leaves_out_the_marked_year():
+    text = GOOD.format(extra="average: yes\n").replace("2025: 1,200", "2024: 1,000\n2025: 1,201")
+    page = stories.write_up(stories.parse(text, "x"))
+    assert "st-avg" not in page   # fewer than six years draw as rows, which have no average line
+    rows = [(str(y), 100 + y - 2016, False) for y in range(2016, 2026)] + [("2026", 900, True)]
+    chart = stories.chart_html(rows, True)
+    assert 'class="st-avg"' in chart and "2016 to 2025 average, 104" in chart
+    assert "st-avg" not in stories.chart_html(rows)
