@@ -87,7 +87,9 @@
     "63535157d087": "2026-12-23T08:38:05+00:00",
     "618960d1ab8f": "2026-12-23T08:38:05+00:00",
     "45cab55f1b3b": "2026-12-23T11:38:06+00:00",
-    "9413e50039e3": "2026-12-23T11:38:06+00:00"
+    "9413e50039e3": "2026-12-23T11:38:06+00:00",
+    "2b4215c7d16a": "2026-12-23T14:38:00+00:00",
+    "6699b1a22e80": "2026-12-23T14:38:00+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -594,6 +596,20 @@
       "title": "CDC Warns That Clade Ib Mpox Cases Are Rising in US",
       "pathogens": [
         "Mpox"
+      ],
+      "location": ""
+    },
+    "2b4215c7d16a": {
+      "title": "Yates County Reports State’s Most New Measles Cases in Latest Week",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Yates County"
+    },
+    "6699b1a22e80": {
+      "title": "FDA, CDC and state officials won't answer questions about E. coli outbreak",
+      "pathogens": [
+        "E. coli"
       ],
       "location": ""
     }
