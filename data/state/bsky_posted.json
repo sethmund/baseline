@@ -85,7 +85,9 @@
     "f57d6b92b171": "2026-12-22T20:37:57+00:00",
     "6d2dcb59ffc3": "2026-12-22T20:37:57+00:00",
     "63535157d087": "2026-12-23T08:38:05+00:00",
-    "618960d1ab8f": "2026-12-23T08:38:05+00:00"
+    "618960d1ab8f": "2026-12-23T08:38:05+00:00",
+    "45cab55f1b3b": "2026-12-23T11:38:06+00:00",
+    "9413e50039e3": "2026-12-23T11:38:06+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -579,6 +581,21 @@
         "COVID-19"
       ],
       "location": "Arizona"
+    },
+    "45cab55f1b3b": {
+      "title": "St. Louis County sees more flu and COVID cases than last year",
+      "pathogens": [
+        "Influenza",
+        "COVID-19"
+      ],
+      "location": "St. Louis County"
+    },
+    "9413e50039e3": {
+      "title": "CDC Warns That Clade Ib Mpox Cases Are Rising in US",
+      "pathogens": [
+        "Mpox"
+      ],
+      "location": ""
     }
   }
 }
