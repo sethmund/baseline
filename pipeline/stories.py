@@ -61,7 +61,8 @@ def parse(text: str, slug: str = "") -> dict:
             "places": [p.strip() for p in meta.get("place", "").split(",") if p.strip()],
             "order": int(meta["order"]) if meta.get("order", "").isdigit() else 99,
             "draft": meta.get("draft", "").lower() in ("yes", "true"), "source": meta.get("source", ""),
-            "chart_note": meta.get("chart_note", ""), "bluesky": meta.get("bluesky", ""),
+            "chart_note": meta.get("chart_note", ""),
+            "average": meta.get("average", "").lower() in ("yes", "true"), "bluesky": meta.get("bluesky", ""),
             "paragraphs": paragraphs, "chart": chart, "updates": sorted(updates, reverse=True)}
 
 
@@ -84,8 +85,9 @@ def load(folder: Path = STORY_DIR, drafts: bool = False) -> list[dict]:
     return sorted(out, key=lambda s: s["date"], reverse=True)
 
 
-def chart_html(rows: list) -> str:
-    """Columns when every label is a year, otherwise one labeled bar per row."""
+def chart_html(rows: list, average: bool = False) -> str:
+    """Columns when every label is a year, otherwise one labeled bar per row. average: a dashed line at the mean of
+    the unmarked years."""
     if not rows:
         return ""
     top = max(v for _, v, _ in rows) or 1
@@ -111,8 +113,21 @@ def chart_html(rows: list) -> str:
         anchor, x = ("start", 0) if x < 24 else ("end", w) if x > w - 24 else ("middle", x)
         text += (f'<text class="st-tick" x="{x:.1f}" y="{y(rows[i][1]) - 5:.1f}" text-anchor="{anchor}">{rows[i][1]:,}</text>'
                  f'<text class="st-tick" x="{x:.1f}" y="{h - 4}" text-anchor="{anchor}">{rows[i][0]}</text>')
+    if n <= 12 and min(v for _, v, _ in rows) / top * (base - head) > 20:   # room to put every number in its bar
+        named = range(n)
+        text = "".join(f'<text class="st-tick {"st-in-now" if now else "st-in"}" x="{(i + .5) * step:.1f}" y="{base - 6}" text-anchor="middle">{v:,}</text>'
+                       f'<text class="st-tick" x="{(i + .5) * step:.1f}" y="{h - 4}" text-anchor="middle">{k}</text>'
+                       for i, (k, v, now) in enumerate(rows))
     label = f"{rows[0][0]} to {rows[-1][0]}: " + ", ".join(f"{rows[i][1]:,} in {rows[i][0]}" for i in sorted(named))
-    return (f'<svg class="st-chart" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(label)}">{bars}'
+    key = ""
+    past = [r for r in rows if not r[2]]
+    if average and past:
+        mean = round(sum(v for _, v, _ in past) / len(past))
+        text += f'<line class="st-avg" x1="0" x2="{w}" y1="{y(mean):.1f}" y2="{y(mean):.1f}"/>'
+        name = f"{past[0][0]} to {past[-1][0]} average, {mean:,}"
+        label += f"; {name}"
+        key = f'<p class="st-key"><span class="lg-med"></span>{name}</p>'
+    return (f'{key}<svg class="st-chart" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(label)}">{bars}'
             f'<line class="dz-grid" x1="0" x2="{w}" y1="{base}" y2="{base}"/>{text}</svg>')
 
 
@@ -120,12 +135,13 @@ def write_up(s: dict, tag: str = "h1", link: bool = False) -> str:
     title = f'<a href="/normal/{s["slug"]}/">{esc(s["title"])}</a>' if link else esc(s["title"])
     draft = '<p class="st-draft">Draft, not on the live site</p>' if s["draft"] else ""
     ups = "".join(f'<p class="st-update"><strong>Update, {day(d)}:</strong> {links(t)}</p>' for d, t in s["updates"])
+    ok = " st-ok" if re.match(r"yes\b", s["answer"], re.I) else ""   # rose means above baseline, so not for a yes
     note = " ".join(x for x in (s["chart_note"], f'Source: {s["source"]}' if s["source"] else "") if x)
-    chart = chart_html(s["chart"])
+    chart = chart_html(s["chart"], s["average"])
     return (f'{draft}<{tag}>{title}</{tag}><p class="week-dek">{day(s["date"])}</p>'
-            f'<p class="st-answer">{esc(s["answer"])}</p>{ups}'
+            f'<p class="st-answer{ok}">{esc(s["answer"])}</p>{ups}'
             + "".join(f"<p>{links(p)}</p>" for p in s["paragraphs"])
-            + (f'<figure class="st-fig">{chart}<figcaption>{links(note)}</figcaption></figure>' if chart else
+            + (f'<figure class="st-fig{ok}">{chart}<figcaption>{links(note)}</figcaption></figure>' if chart else
                f'<p class="dz-sources">{links(note)}</p>' if note else ""))
 
 

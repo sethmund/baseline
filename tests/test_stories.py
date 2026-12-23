@@ -62,3 +62,13 @@ def test_home_block_order_and_fallback(tmp_path):
     assert [s["slug"] for s in written] == ["b", "a"]
     assert "/normal/b/" in stories.home_html(written, "Me")
     assert stories.home_html([], "Me") == "" and 'id="note-body"' in build_site.NOTE_BLOCK
+
+
+def test_average_line_leaves_out_the_marked_year():
+    text = GOOD.format(extra="average: yes\n").replace("2025: 1,200", "2024: 1,000\n2025: 1,201")
+    page = stories.write_up(stories.parse(text, "x"))
+    assert "st-avg" not in page   # fewer than six years draw as rows, which have no average line
+    rows = [(str(y), 100 + y - 2016, False) for y in range(2016, 2026)] + [("2026", 900, True)]
+    chart = stories.chart_html(rows, True)
+    assert 'class="st-avg"' in chart and "2016 to 2025 average, 104" in chart
+    assert "st-avg" not in stories.chart_html(rows)

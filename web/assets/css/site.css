@@ -559,6 +559,13 @@ a.tile-row-n:hover { text-decoration: underline; }
 .st-tick { font-family: var(--mono); font-size: 11px; fill: var(--muted); }
 .st-past { fill: var(--within); }
 .st-now { fill: var(--above-fill); }
+.st-ok .st-now { fill: var(--count); }
+.st-answer.st-ok { color: var(--ink); }
+.st-in { fill: var(--ink); }
+.st-in-now { fill: var(--paper); }
+.st-avg { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.st-key { font-family: var(--mono); font-size: 12px; color: var(--muted); display: flex; align-items: center; gap: 6px; margin: 0 0 8px; }
+.st-key .lg-med { display: inline-block; width: 18px; margin: 0; border-color: var(--ink); }
 .st-row { display: flex; justify-content: space-between; gap: 16px; font-family: var(--mono); font-size: 13px; }
 .st-bar { display: block; width: 100%; height: 14px; margin: 3px 0 12px; }
 .st-fig figcaption { font-family: var(--mono); font-size: 12px; line-height: 1.5; color: var(--muted); margin-top: 8px; }

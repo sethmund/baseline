@@ -61,6 +61,7 @@ answer: Not since 1991
 order: 1
 draft: yes
 source: CDC NNDSS
+average: yes
 chart_note: Reported cases by year. 2026 is through Dec 12.
 bluesky: https://bsky.app/profile/endemicity.org/post/...
 ---
@@ -81,4 +82,4 @@ sorts write-ups with the same date.
 Only `title`, `date` and `answer` are required. `draft: yes` keeps it off the live site (`make site` still shows it);
 delete the line to publish. `disease` is the name in the disease page's address and lists the write-up there. `place`
 pulls in kept news from that place. Six or more years draw as columns, anything else as labeled bars, and `*` marks the
-one the write-up is about. The numbers never update themselves; add a dated line under `## Updates` instead.
+one the write-up is about. `average: yes` adds a dashed line at the average of the unmarked years, on column charts. The numbers never update themselves; add a dated line under `## Updates` instead.
