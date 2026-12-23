@@ -570,6 +570,7 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
         entries.append((name, did, label, cls, "baseline" if d else "other" if did in other_ids else "watch"))
     # COVID-19, flu and RSV, from the respiratory data
     hubs = load_json(data_dir / "forecasts.json") if (data_dir / "forecasts.json").exists() else {}
+    seasons = load_json(data_dir / "resp_seasons.json") if (data_dir / "resp_seasons.json").exists() else None
     for v in disease_pages.RESP_PAGES:
         info = disease_pages.resp_summary(v, hubs)
         if not info:
@@ -578,7 +579,8 @@ def build_diseases(data_dir: Path, out: Path, values: dict[str, str], cfg: dict,
         ref = disease_pages.load_reference(did)
         covered |= set(ref["meta"].get("news") or [v["name"]])
         body = disease_pages.resp_body(v, info, ref, news,
-                                       deaths=v["id"] in ("covid", "flu") and (data_dir / "resp_deaths.json").exists())
+                                       deaths=v["id"] in ("covid", "flu") and (data_dir / "resp_deaths.json").exists(),
+                                       seasons=seasons)
         line = f"{round(info['last']):,} hospital admissions, week ending {disease_pages.fmt_day(info['last_date'])}"
         if info["change"] is not None:
             line += f" · {disease_pages.resp_label(info).lower()}"
@@ -715,7 +717,7 @@ def build(data_dir: Path = PROCESSED, out: Path = SITE, prod: bool = False) -> P
             shutil.copy2(src, out / "data" / name)
         else:
             missing.append(name)
-    for name in ("forecasts_states.json", "resp_deaths.json"):   # loaded only on demand; fine if absent
+    for name in ("forecasts_states.json", "resp_deaths.json", "resp_seasons.json"):   # loaded only on demand; fine if absent
         if (data_dir / name).exists():
             shutil.copy2(data_dir / name, out / "data" / name)
     for f in sorted((data_dir / "areas").glob("*.json")):

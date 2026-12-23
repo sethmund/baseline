@@ -18,7 +18,8 @@ import urllib.parse
 from collections import defaultdict
 from pathlib import Path
 
-from .common import AREA_BY_KEY, AREA_NAMES, AREAS, PROCESSED, http_get, normalize_area, now_utc, write_if_changed
+from .common import (AREA_BY_KEY, AREA_NAMES, AREAS, PROCESSED, http_get, mmwr_week_end, mmwr_week_of, mmwr_weeks_in_year,
+                     normalize_area, now_utc, write_if_changed)
 
 log = logging.getLogger(__name__)
 # state names as the maps know them: NNDSS splits New York into NYC and the rest, but these sources report the state
@@ -589,6 +590,126 @@ def validate_vaccines(obj: dict) -> None:
     check(len([s for s in m.get("states", []) if s.get("mmr")]) >= 40, "kindergarten MMR: too few states")
 
 
+# --- past seasons (NSSP emergency department visits) ---------------------------------
+# For the COVID-19, flu and RSV disease pages: each week's share of ED visits this season against the average and
+# range of the same MMWR week in past seasons. A season runs from week 40 to week 39.
+
+ED_DATASET = "rdmq-nq56"
+ED_COLUMNS = {"covid": "percent_visits_covid", "flu": "percent_visits_influenza", "rsv": "percent_visits_rsv"}
+SEASON_START = 40
+WINTER_WEEKS = 33   # week 40 to about week 20: what the flu and RSV charts show until the season passes it
+
+
+def season_of(day: str) -> tuple[int, int]:
+    """(season's first year, MMWR week) for a week-ending date."""
+    year, week = mmwr_week_of(dt.date.fromisoformat(day))
+    return (year if week >= SEASON_START else year - 1), week
+
+
+def season_label(year: int) -> str:
+    return f"{year}–{(year + 1) % 100:02d}"
+
+
+def season_weeks(year: int) -> list[tuple[int, int]]:
+    """Every (MMWR year, week) of the season that starts in `year`."""
+    return ([(year, w) for w in range(SEASON_START, mmwr_weeks_in_year(year) + 1)]
+            + [(year + 1, w) for w in range(1, SEASON_START)])
+
+
+def season_read(vid: str, a: dict) -> str:
+    """The chart's one-line reading. COVID-19's waves don't keep to a calendar, so it is also held to last
+    winter's peak."""
+    if a["latest"] is None:
+        return "Not reported this week."
+    if not a["ratio"]:
+        return ""
+    avg = "At the average for this week" if a["ratio"] == 1 else f"{a['ratio']:.1f}× the average for this week"
+    if vid == "covid" and a.get("winter_peak"):
+        share = round(100 * a["latest"] / a["winter_peak"])
+        peak = "above last winter's peak" if share > 100 else "level with last winter's peak" if share == 100 else f"{share}% of last winter's peak"
+        return f"{avg}, {peak}."
+    return avg + "."
+
+
+def season_area(vid: str, values: dict, current: int, past: list[int], n: int, latest: str) -> dict | None:
+    """One area's season: values is {(MMWR year, week): percent}."""
+    weeks = season_weeks(current)[:n]
+    here = mmwr_week_of(dt.date.fromisoformat(latest))
+    hist = []
+    for _, w in weeks:   # the same week number in each past season (week 53 is held to week 52 where there is none)
+        vals = []
+        for y in past:
+            wy = y if w >= SEASON_START else y + 1
+            v = values.get((wy, min(w, mmwr_weeks_in_year(wy))))
+            if v is not None:
+                vals.append(v)
+        hist.append(vals if len(vals) >= 2 else [])
+    if not any(hist):
+        return None
+    now = [values.get(k) if k <= here else None for k in weeks]
+    i = weeks.index(here)
+    seen = [(v, k) for v, k in zip(now, weeks) if v is not None]
+    high = max(seen, key=lambda t: t[0]) if seen else None
+    peaks = [max(vals) for y in past if (vals := [values[k] for k in season_weeks(y) if k in values])]
+    winter = [values[k] for k in season_weeks(current - 1)[:WINTER_WEEKS] if k in values]
+    avg = statistics.fmean(hist[i]) if hist[i] else None
+    out = {"now": now, "avg": [round(statistics.fmean(h), 2) if h else None for h in hist],
+           "lo": [min(h) if h else None for h in hist], "hi": [max(h) if h else None for h in hist],
+           "latest": now[i], "ratio": round(now[i] / avg, 1) if avg and now[i] is not None else None,
+           "high": [high[0], mmwr_week_end(*high[1]).isoformat()] if high else None,
+           "peaks": [min(peaks), max(peaks)] if peaks else None, "winter_peak": max(winter) if winter else None}
+    out["read"] = season_read(vid, out)
+    return out
+
+
+def seasons_from(rows: list[dict]) -> dict:
+    """rows: {week_end, geography, percent_visits_*}, one per area and week."""
+    codes = {name: code for code, name in STATE_NAMES.items() if code != "NYC"}
+    series: dict = defaultdict(lambda: defaultdict(dict))
+    for r in rows:
+        code = codes.get(r.get("geography", ""))
+        if code is None:
+            continue
+        key = mmwr_week_of(dt.date.fromisoformat(r["week_end"][:10]))
+        for vid, col in ED_COLUMNS.items():
+            try:
+                v = float(r[col])
+            except (KeyError, TypeError, ValueError):
+                continue
+            if math.isfinite(v):
+                series[vid][code][key] = round(v, 2)
+    latest = max(r["week_end"][:10] for r in rows)
+    current, _ = season_of(latest)
+    first = min(r["week_end"][:10] for r in rows)
+    past = [y for y in range(season_of(first)[0], current)
+            if mmwr_week_end(y, SEASON_START).isoformat() >= first]
+    weeks = season_weeks(current)
+    at = weeks.index(mmwr_week_of(dt.date.fromisoformat(latest)))
+    out = {"source": ED_DATASET, "latest_week": latest, "season": season_label(current),
+           "past": [season_label(y) for y in past], "ends": [mmwr_week_end(*k).isoformat() for k in weeks],
+           "weeks": [w for _, w in weeks], "viruses": {}}
+    for vid in ED_COLUMNS:
+        n = len(weeks) if vid == "covid" or at >= WINTER_WEEKS else WINTER_WEEKS
+        areas = {code: season_area(vid, vals, current, past, n, latest) for code, vals in sorted(series[vid].items())}
+        out["viruses"][vid] = {c: a for c, a in areas.items() if a}
+    return out
+
+
+def seasons() -> dict:
+    cols = ",".join(ED_COLUMNS.values())
+    return seasons_from(soql(ED_DATASET, {"$select": f"week_end,geography,{cols}", "$where": "county='All'",
+                                          "$order": "week_end,geography", "$limit": "50000"}))
+
+
+def validate_seasons(obj: dict) -> None:
+    check(len(obj["past"]) >= 2, "fewer than two past seasons")
+    for vid, areas in obj["viruses"].items():
+        check("US" in areas and len(areas) >= 40, f"{vid}: too few areas")
+        us = areas["US"]
+        check(us["latest"] is not None, f"{vid}: no US value for the latest week")
+        check(all(0 <= v <= 100 for v in us["now"] + us["hi"] if v is not None), f"{vid}: percent out of range")
+
+
 # --- runner -------------------------------------------------------------------------
 
 def build_one(name: str, fn, validate, out_dir: Path) -> bool:
@@ -629,4 +750,5 @@ def run(out_dir: Path = PROCESSED) -> dict:
         ("h5", h5, validate_h5),
         ("ww_detect", ww_detect, validate_ww_detect),
         ("vaccines", vaccines, validate_vaccines),
+        ("resp_seasons", seasons, validate_seasons),
     )}

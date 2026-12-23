@@ -458,8 +458,10 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .dz h1 { margin-top: 10px; }
 .dz-panel { margin-top: 26px; border-top: 3px solid var(--ink); padding-top: 14px; }
 .dz-panel-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 18px; margin-bottom: 8px; }
-.dz-legend { font-family: var(--mono); font-size: 12px; color: var(--muted); display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.dz-legend { font-family: var(--mono); font-size: 12px; color: var(--muted); display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
 .dz-legend span { display: inline-block; width: 18px; }
+.dz-legend b { font-weight: inherit; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.dz-legend b span { margin-left: 0; }
 .lg-line { height: 3px; background: var(--ink); }
 .lg-band { height: 10px; background: var(--band); margin-left: 8px; }
 .lg-med { border-top: 2px dashed var(--median); margin-left: 8px; }
@@ -575,3 +577,22 @@ a.tile-row-n:hover { text-decoration: underline; }
 .st-home .st-short { display: block; font-size: 16px; margin-top: 2px; }
 .st-home li p { font-size: 15px; line-height: 1.45; margin-top: 4px; }
 .st-draft { display: inline-block; font-family: var(--mono); font-size: 12px; text-transform: uppercase; border: 1px dashed var(--muted); padding: 2px 8px; }
+
+/* interactive line on the disease page charts: drag or tap to read a week */
+.dz-chart.dz-live { touch-action: pan-y; cursor: crosshair; }
+.dz-chart.dz-live:focus-visible { outline: 3px solid var(--hot); outline-offset: 2px; }
+.dz-scrub { stroke: var(--ink); stroke-width: 1.4; pointer-events: none; }
+.dz-tip { font-family: var(--mono); font-size: 13px; line-height: 1.5; color: var(--soft); min-height: 1.5em; margin-top: 6px; }
+.dz-tip:empty { display: none; }
+/* COVID-19, flu and RSV: this season against past seasons */
+.dz-line.now { stroke: var(--count); stroke-width: 4; stroke-linecap: round; }
+.dz-legend .lg-now { background: var(--count); }
+.dz-read { font-family: var(--cond); font-weight: 700; font-size: 24px; line-height: 1.2; letter-spacing: -0.01em; margin: 6px 0; }
+.dz-stats4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 640px) {
+  .dz-tip { min-height: 3em; }
+  .dz-read { font-size: 20px; }
+  .dz-stats4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dz-line.now { stroke-width: 6; }
+  .dz-scrub { stroke-width: 2; }
+}
