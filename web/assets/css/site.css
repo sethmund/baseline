@@ -161,8 +161,6 @@ section { margin-top: 64px; }
 /* hero */
 .home-h1 { font-size: clamp(40px, 6vw, 64px); line-height: 0.98; letter-spacing: -0.025em; }
 .home-full { margin-top: 12px; }
-.note { border-left: 3px solid var(--hot); padding-left: 18px; }
-.note p { margin-top: 6px; }
 .note-byline { font-size: 14px; font-style: italic; color: var(--muted); margin-top: 8px; }
 
 /* controls + legend */
@@ -228,7 +226,6 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .tile-deaths b { font-weight: 600; color: var(--on-dark); }
 .tile svg { width: 100%; height: 36px; display: block; margin-top: 4px; }
 .tile-lead svg { height: 64px; }
-.news-all { margin-top: 12px; font-family: var(--mono); font-size: 12px; text-transform: uppercase; }
 @media (max-width: 640px) { .tile-lead { grid-column: auto; } }
 
 
@@ -385,7 +382,7 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .scroll-list::-webkit-scrollbar-thumb { background: var(--grey); }
 
 /* phones: most readers are here */
-.more-btn { display: block; width: 100%; margin-top: 12px; min-height: 44px; border: 1px solid var(--ink); background: transparent;
+.more-btn { display: flex; align-items: center; justify-content: center; text-decoration: none; width: 100%; margin-top: 12px; min-height: 44px; border: 1px solid var(--ink); background: transparent;
   font-family: var(--mono); font-size: 12px; font-weight: 600; text-transform: uppercase; cursor: pointer; color: var(--ink); }
 @media (max-width: 640px) {
   /* header: one row of links, Support beside the wordmark */
@@ -428,22 +425,8 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .rt-row.sel { background: var(--band2); }
 .rt-rows.scroll-list { max-height: min(60vh, 560px); }
 
-/* weekly archive */
+/* date line under a page title */
 .week-dek { font-family: var(--mono); font-size: 13px; color: var(--muted); text-transform: uppercase; margin-top: 10px; }
-.week .note { margin-top: 28px; }
-.week-table { width: 100%; border-collapse: collapse; margin-top: 18px; font-size: 15px; }
-.week-table th { font-family: var(--mono); font-size: 12px; font-weight: 600; text-transform: uppercase; text-align: left; color: var(--muted); border-bottom: 2px solid var(--ink); padding: 6px 8px 6px 0; }
-.week-table td { border-bottom: 1px solid var(--rule); padding: 8px 8px 8px 0; vertical-align: top; }
-.week-table .num { font-family: var(--mono); text-align: right; white-space: nowrap; }
-.week-table .st { font-family: var(--mono); font-size: 12px; font-weight: 600; text-transform: uppercase; white-space: nowrap; }
-.week-news { margin: 14px 0 0; padding-left: 22px; }
-.week-news li { margin: 0 0 12px; padding-left: 4px; }
-.week-news a { font-weight: 600; overflow-wrap: anywhere; }
-.week-news-meta { display: block; font-family: var(--mono); font-size: 12px; color: var(--muted); text-transform: uppercase; margin-top: 3px; }
-.week-nav { display: flex; justify-content: space-between; gap: 16px; margin-top: 36px; font-family: var(--mono); font-size: 13px; }
-.archive-list { list-style: none; padding: 0; }
-.archive-list li { display: flex; flex-wrap: wrap; gap: 4px 16px; justify-content: space-between; border-bottom: 1px solid var(--rule); padding: 12px 0; }
-.archive-list .archive-counts { font-family: var(--mono); font-size: 13px; color: var(--muted); }
 .note-more { display: inline-block; margin-top: 6px; font-family: var(--mono); font-size: 12px; text-transform: uppercase; text-decoration: underline; }
 /* biggest moves */
 .movers { margin-top: 28px; }
@@ -455,9 +438,6 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .csv-link { font-family: var(--mono); font-size: 12px; text-decoration: underline; }
 .baseline-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 22px; margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--rule); font-family: var(--mono); font-size: 12px; color: var(--muted); }
 @media (max-width: 640px) {
-  .week-table { font-size: 14px; }
-  .week-table .hide-phone { display: none; }
-  .week-table .st { white-space: normal; }
 }
 
 /* disease pages */
@@ -583,7 +563,10 @@ a.tile-row-n:hover { text-decoration: underline; }
 .st-item h2 a { text-decoration: none; }
 .st-short { font-family: var(--cond); font-weight: 700; }
 .st-list { margin-top: 36px; }
-.st-home { margin-top: 22px; }
+.st-home { margin-top: 26px; }
+.st-share { margin: 6px 0 0; }
+.st-share .share { font-family: var(--mono); font-size: 13px; padding-left: 0; }
+.news-head h2 { font-size: clamp(40px, 6vw, 64px); line-height: 0.98; letter-spacing: -0.025em; }
 .st-home h3, .news-sub h3 { font-size: 26px; line-height: 1.1; }
 .st-home ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0 32px; }
 .st-home li { border-top: 1px solid var(--rule); padding: 12px 0 14px; }

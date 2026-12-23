@@ -29,7 +29,7 @@ make site      # build site/ from data/processed
 make serve
 ```
 
-No `make` (e.g. Windows)? Use the commands directly: `python -m pipeline baseline`, `python -m pipeline news`, `python -m pipeline content`, `python -m pipeline site`, `python scripts/serve.py`.
+No `make` (e.g. Windows)? Use the commands directly: `python -m pipeline baseline`, `python -m pipeline news`, `python -m pipeline site`, `python scripts/serve.py`.
 
 `make sample` writes to `data/sample/` and shows a yellow "Sample data" banner, so synthetic numbers never end up in the real files.
 
@@ -39,7 +39,7 @@ Everything you edit is in `content/` (format notes in [content/README.md](conten
 
 | File | What it is |
 |---|---|
-| `content/note.md` | This week's note, in your words |
+| `content/stories/` | Is this normal? write-ups, one file each |
 | `content/news_overrides.json` | Hide, pin, or add a reference point to a news item (keyed by its link) |
 
 Commit and push. Once deployment is on, GitHub rebuilds the site by itself.
@@ -48,7 +48,7 @@ Commit and push. Once deployment is on, GitHub rebuilds the site by itself.
 
 | Workflow | When | What |
 |---|---|---|
-| `update-data.yml` | daily, and when `content/` changes | CDC NNDSS (commits only when CDC publishes a new week), forecasts, Rt, wastewater, content |
+| `update-data.yml` | daily, and when `config/` changes | CDC NNDSS (commits only when CDC publishes a new week), forecasts, Rt, wastewater |
 | `update_news.yml` | every 6 hours (midnight, 6 am, noon, 6 pm Eastern in winter) | news ingestion, dedup and ranking; commits only when the ranked list changes |
 | `deploy.yml` | after each data update, or when code changes | builds and publishes the site. **Off** until you set `DEPLOY_ENABLED` |
 | `ci.yml` | every push and pull request | tests + sample build |
@@ -67,7 +67,7 @@ Each newly published CDC week is archived as first published in `data/raw/nndss/
 config/        settings you edit
 content/       writing you edit each week
 pipeline/      Python: nndss.py (CDC), baseline_stats.py (Figure 1 math), news.py, feeds.py, resp.py,
-               content.py (weekly note), og_image.py, build_site.py
+               stories.py (write-ups), og_image.py, build_site.py
 web/           page templates, CSS, JS
 data/processed JSON the site reads (committed; updated by Actions)
 data/raw/      weekly CDC archive

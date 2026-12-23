@@ -6,7 +6,7 @@ from urllib.parse import parse_qs, urlsplit
 import pytest
 
 from pipeline import baseline_stats as bs
-from pipeline import build_site, content, feeds, news, nndss, sample
+from pipeline import build_site, feeds, news, nndss, sample
 from pipeline.common import (CONFIG, area_code, is_safe_url, load_json, mmwr_week_end, mmwr_week_of,
                              mmwr_weeks_in_year)
 
@@ -326,13 +326,6 @@ def test_dead_feed_does_not_stop_run():
     assert [e["feed"] for e in errors] == ["cidrap"]
 
 
-# --- content ------------------------------------------------------------------------
-
-def test_note_parsing():
-    n = content.parse_note("issue: 4\ndate: 2026-12-01\n---\nFirst para.\n\nSecond   para.\n")
-    assert n["issue"] == 4 and n["paragraphs"] == ["First para.", "Second para."]
-
-
 def test_rank_spreads_outlets():
     items = [{"domain": d, "score": sc, "published_at": "2026-11-30"} for d, sc in
              [("cidrap.umn.edu", 8), ("cidrap.umn.edu", 7.9), ("cidrap.umn.edu", 7.8), ("wlky.com", 7.5)]]
@@ -622,17 +615,6 @@ def test_county_only_headlines_need_a_real_us_county():
     assert not news.unplaceable_county("Ohio", "sudanspost.com", "Sudans Post")          # not a county headline
 
 
-def test_note_goes_to_the_week_that_was_current_when_written():
-    issues = [{"year": 2026, "week": 46, "week_ending": "2026-11-21", "published": "2026-12-01T17:45:36+00:00"},
-              {"year": 2026, "week": 47, "week_ending": "2026-11-28", "published": "2026-12-02T19:51:12+00:00"}]
-    notes = [{"issue": 1, "date": "2026-12-01"}, {"issue": 2, "date": "2026-12-04"}]
-    w46 = {"year": 2026, "week": 46, "week_ending": "2026-11-21"}
-    w47 = {"year": 2026, "week": 47, "week_ending": "2026-11-28"}
-    assert build_site.note_for(w46, notes, issues)["issue"] == 1
-    assert build_site.note_for(w47, notes, issues)["issue"] == 2
-    assert build_site.note_for(w46, notes + [{"issue": 3, "date": "2026-12-09", "week": "2026-W46"}], issues)["issue"] == 3
-
-
 def test_place_in_a_pathogen_name_is_not_the_story_location():
     countries = news.compile_terms(load_json(CONFIG / "news.json")["locations"])
     t = ("Genomic Landscape of Antimicrobial Resistance in Salmonella Kentucky and High-Resolution Delineation "
@@ -673,13 +655,6 @@ def test_nndss_pull_skipped_only_when_data_and_inputs_unchanged(tmp_path):
     assert not nndss.up_to_date(None, stamp)                          # metadata unavailable: pull
     stamp.write_text(json.dumps({"rows_updated_at": 1764800000, "inputs": "something-else"}))
     assert not nndss.up_to_date(1764800000, stamp)                    # config or code changed
-
-
-def test_link_preview_is_the_first_sentence_of_the_note():
-    out = build_site.preview_text(["Measles deaths are up to 16. Cyclosporiasis is back to baseline.", "More."])
-    assert out == "Measles deaths are up to 16."
-    assert build_site.preview_text(["x" * 50 + " " + "y" * 400 + "."], limit=100).endswith("…")
-    assert build_site.preview_text([]) == ""
 
 
 def test_map_source_links_escape_text():
@@ -812,21 +787,15 @@ def test_more_diseases_and_mystery_illness_recognized():
         assert news.find_pathogens(title, pats) == want, title
 
 
-def test_week_news_archive_keeps_best_and_top_list_is_one_per_event(tmp_path):
+def test_week_news_keeps_a_storys_best_score(tmp_path):
     item = lambda i, t, p, loc, score, dom="nbcnews.com": {
         "id": i, "title": t, "url": f"https://{dom}/{i}", "domain": dom, "outlet": dom, "tier": "national",
         "published_at": "2026-12-01T10:00:00+00:00", "pathogens": [p], "location": loc, "score": score,
         "related": 0, "topic": ""}
     news.archive_week_news([item("a", "Wisconsin baby dies of congenital measles", "Measles", "Wisconsin", 9)], tmp_path)
-    news.archive_week_news([item("a", "Wisconsin baby dies of congenital measles", "Measles", "Wisconsin", 7),
-                            item("b", "Baby dies of measles, fourth death in Wisconsin", "Measles", "Wisconsin", 8),
-                            item("c", "Chikungunya in Honduras - Level 2 - Practice Enhanced Precautions", "Chikungunya", "Honduras", 12),
-                            item("d", "Genomic landscape of Salmonella resistance", "Salmonella", "China", 13, "chinacdc.cn"),
-                            item("e", "Ebola deaths top 6,000 in DR Congo", "Ebola", "Congo", 6)], tmp_path)
+    news.archive_week_news([item("a", "Wisconsin baby dies of congenital measles", "Measles", "Wisconsin", 7)], tmp_path)
     week = load_json(tmp_path / "2026-W48.json")
     assert next(i for i in week if i["id"] == "a")["score"] == 9          # a story keeps its best score
-    top = news.top_week_news(week, load_json(CONFIG / "news.json"))
-    assert [i["id"] for i in top] == ["a", "e"]   # one Wisconsin death story; no travel notice or journal paper
 
 
 def test_one_busy_outbreak_does_not_fill_the_ranking():

@@ -1,4 +1,0 @@
-issue: 4
-date: 2026-12-16
----
-Measles set another weekly high with 303 cases, and the 2026 total jumped to 7,496 after Wisconsin added 316 cases in one update. An unvaccinated 17-year-old in Wayne County, Ohio died, the first measles death of an Ohio resident in decades and at least the 18th in the US this year. Ohio is near 500 cases, the most since 1990. Flu hospitalizations dropped to 19,727 from 23,715, but last week's number was revised up by about 2,000 so this may not be the peak. COVID wastewater jumped again and is high nationally as PJ.2.1 spreads. Tuberculosis, pneumococcal disease, campylobacteriosis and chlamydia moved above baseline, cyclosporiasis, meningococcal disease and acute hepatitis B and C fell back within it. Candida auris and H. influenzae are still outside their expected ranges. The Ebola outbreak in DRC has passed 13,000 confirmed cases and 6,600 deaths, and fighting has reached a large refugee camp in the outbreak zone.

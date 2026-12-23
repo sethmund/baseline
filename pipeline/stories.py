@@ -131,6 +131,10 @@ def chart_html(rows: list, average: bool = False) -> str:
             f'<line class="dz-grid" x1="0" x2="{w}" y1="{base}" y2="{base}"/>{text}</svg>')
 
 
+def share_story(s: dict) -> str:
+    return share_btn(f'/normal/{s["slug"]}/', f'{s["title"]}: {HEADING}')
+
+
 def write_up(s: dict, tag: str = "h1", link: bool = False) -> str:
     title = f'<a href="/normal/{s["slug"]}/">{esc(s["title"])}</a>' if link else esc(s["title"])
     draft = '<p class="st-draft">Draft, not on the live site</p>' if s["draft"] else ""
@@ -140,7 +144,7 @@ def write_up(s: dict, tag: str = "h1", link: bool = False) -> str:
     return (f'{draft}<{tag}>{title}</{tag}><p class="week-dek">{day(s["date"])}</p>'
             f'<p class="st-answer">{esc(s["answer"])}</p>{ups}'
             + "".join(f"<p>{links(p)}</p>" for p in s["paragraphs"])
-            + (f'<figure class="st-fig">{chart}<figcaption>{links(note)}</figcaption></figure>' if chart else
+            + (f'<figure class="st-fig">{chart}<p class="st-share">{share_story(s)}</p><figcaption>{links(note)}</figcaption></figure>' if chart else
                f'<p class="dz-sources">{links(note)}</p>' if note else ""))
 
 
@@ -149,12 +153,13 @@ def body(s: dict, names: dict, news: list, meta: dict) -> str:
     more = [f'<a href="/disease/{esc(d)}/">{esc(names[d])} page</a>' for d in s["diseases"] if d in names]
     if re.fullmatch(r"https://bsky\.app/[^\s\"'<>]+", s["bluesky"]):
         more.append(f'<a href="{esc(s["bluesky"])}" rel="noopener noreferrer" target="_blank">Discuss on Bluesky</a>')
-    more.append(share_btn())
+    if not s["chart"]:   # with a chart, Share sits under it: the chart is what the link preview shows
+        more.append(share_story(s))
     items = [i for i in news if i.get("location") in s["places"]]
     first = s["diseases"][0] if s["diseases"] else ""
     coverage = news_html(news_for(meta, names.get(first, first), items, n=8)) if items and first else ""
-    return (f'<p class="dz-crumb"><a href="/normal/">{HEADING}</a></p>{write_up(s)}'
-            f'<p class="st-more">{" · ".join(more)}</p>{coverage}')
+    row = f'<p class="st-more">{" · ".join(more)}</p>' if more else ""
+    return f'<p class="dz-crumb"><a href="/normal/">{HEADING}</a></p>{write_up(s)}{row}{coverage}'
 
 
 def index_body(stories: list) -> str:
@@ -176,7 +181,7 @@ def first_sentence(s: dict, limit: int = 160) -> str:
 
 
 def home_html(stories: list, author: str, shown: int = 3) -> str:
-    """The write-ups under In the news on the home page. Empty when none are published, and the weekly note shows."""
+    """The write-ups under In the news on the home page. Empty when none are published."""
     if not stories:
         return ""
     rows = "".join(f'<li><a href="/normal/{s["slug"]}/">{esc(s["title"])}</a><span class="st-short">{esc(s["answer"])}</span>'
