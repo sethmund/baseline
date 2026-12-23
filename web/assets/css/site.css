@@ -46,8 +46,8 @@
   color-scheme: light;
 }
 
-/* Dark mode follows the phone or computer setting. In focus and the Watchlist sit on a panel a shade
-   lighter than the page so they still stand apart. */
+/* Dark mode follows the phone or computer setting. In focus sits on a panel a shade
+   lighter than the page so it still stands apart. */
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
@@ -124,6 +124,16 @@ p { margin: 0; }
 .adv-toc a:hover, .adv-toc a[aria-current] { color: var(--ink); }
 .adv-toc a[aria-current] { box-shadow: inset 0 -2px 0 var(--ink); }
 body[data-adv] main section[id], #wildbirds { scroll-margin-top: 56px; }
+/* home page: section links under the header, in the jump list's style */
+.home-toc { position: sticky; top: 0; z-index: 5; background: var(--paper); border-bottom: 1px solid var(--rule); }
+.home-toc .wrap { display: flex; gap: 8px; overflow-x: auto; white-space: nowrap; scrollbar-width: none; padding-top: 8px; padding-bottom: 8px;
+  font-family: var(--mono); font-size: 13px; text-transform: uppercase; letter-spacing: 0.03em; }
+.home-toc .wrap::-webkit-scrollbar { display: none; }
+.home-toc a { color: var(--ink); text-decoration: none; border: 1px solid var(--ink); padding: 9px 14px; }
+.home-toc a:hover { color: var(--ink); text-decoration: none; background: var(--band); }
+.home-toc a[aria-current] { background: var(--ink); color: var(--paper); }
+@media (max-width: 640px) { .home-toc .wrap { font-size: 12px; letter-spacing: 0; } .home-toc a { padding: 10px 9px; } }
+#normal, #daily, #offchart { scroll-margin-top: 64px; }
 .hlink { color: inherit; text-decoration: none; }
 .hlink:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 body[data-adv="covid"] section[data-for]:not([data-for~="covid"]),
@@ -149,16 +159,9 @@ section { margin-top: 64px; }
 .empty { font-family: var(--mono); font-size: 13px; color: var(--muted); padding: 16px 0; }
 
 /* hero */
-/* Headline and movers stack on the left; the note runs down the right beside both. */
-.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 340px); grid-template-rows: auto 1fr;
-        grid-template-areas: "head note" "movers note"; gap: 28px 48px; align-items: start; }
-.hero h1 { grid-area: head; font-size: clamp(40px, 6vw, 64px); line-height: 0.98; letter-spacing: -0.025em; }
-.note { grid-area: note; border-left: 3px solid var(--hot); padding-left: 18px; }
-.hero .movers-wrap { grid-area: movers; }
-.hero .movers { margin-top: 0; }
-@media (max-width: 800px) {
-  .hero { grid-template-columns: 1fr; grid-template-rows: none; grid-template-areas: "head" "note" "movers"; gap: 24px; }
-}
+.home-h1 { font-size: clamp(40px, 6vw, 64px); line-height: 0.98; letter-spacing: -0.025em; }
+.home-full { margin-top: 12px; }
+.note { border-left: 3px solid var(--hot); padding-left: 18px; }
 .note p { margin-top: 6px; }
 .note-byline { font-size: 14px; font-style: italic; color: var(--muted); margin-top: 8px; }
 
@@ -226,9 +229,6 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .tile svg { width: 100%; height: 36px; display: block; margin-top: 4px; }
 .tile-lead svg { height: 64px; }
 .news-all { margin-top: 12px; font-family: var(--mono); font-size: 12px; text-transform: uppercase; }
-.wl-more { margin-top: 10px; font-family: var(--mono); font-size: 12px; text-transform: uppercase; }
-.wl-more a { color: var(--on-dark); }
-.watch-zero { margin-top: 14px; font-family: var(--mono); font-size: 12px; color: var(--on-dark-3); line-height: 1.6; }
 @media (max-width: 640px) { .tile-lead { grid-column: auto; } }
 
 
@@ -328,36 +328,6 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .tile-ratio.calm { color: var(--on-dark-2); }
 .bar-axis { position: relative; height: 16px; margin-top: 2px; font-family: var(--mono); font-size: 11px; color: var(--on-dark-3); }
 .bar-axis span { position: absolute; top: 0; }
-/* in focus: watchlist table (high priority first) */
-.watchlist { margin-top: 48px; }
-.watchlist > .wl-head .kicker { font-size: 13px; margin: 0; }
-.wl { width: 100%; border-collapse: collapse; margin-top: 10px; font-family: var(--mono); font-size: 13px; }
-.wl thead th { font-size: 11px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; text-align: left;
-  color: var(--on-dark-3); padding: 0 14px 8px 0; border-bottom: 1px solid var(--on-dark-3); white-space: nowrap; }
-.wl td, .wl tbody th { padding: 9px 14px 9px 0; border-bottom: 1px solid var(--dark-rule); vertical-align: middle; text-align: left; font-weight: 400; }
-.wl .num { text-align: right; white-space: nowrap; }
-.wl-name { font-family: var(--cond); font-size: 18px; font-weight: 700 !important; line-height: 1.15; }
-.wl-mark { display: inline-block; width: 8px; height: 8px; margin: 0 8px 2px 0; background: var(--count-dk); vertical-align: middle; }
-.wl-ytd { font-size: 18px; font-weight: 600; color: var(--on-dark); }
-.wl-prev, .wl-4w { color: var(--on-dark-2); }
-.wl-spark { width: 150px; }
-.wl-spark svg { width: 150px; height: 22px; display: block; }
-.wl-where { font-size: 12px; color: var(--on-dark-3); }
-.wl tr.wl-hc + tr:not(.wl-hc) > * { border-top: 1px solid var(--on-dark-3); }
-@media (max-width: 860px) { .wl-spark, .wl-spark-h { display: none; } }
-@media (max-width: 640px) {
-  .wl thead { display: none; }
-  .wl, .wl tbody { display: block; }
-  .wl tr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; padding: 10px 0; border-bottom: 1px solid var(--dark-rule); }
-  .wl td, .wl tbody th { padding: 0; border: 0 !important; }
-  .wl-name { flex: 1 1 calc(100% - 90px); font-size: 17px; }
-  .wl-prev, .wl-4w { font-size: 12px; text-align: left !important; }
-  .wl-prev::before, .wl-4w::before { content: attr(data-label) " "; color: var(--on-dark-3); }
-  .wl-where { flex-basis: 100%; }
-  .wl-na { display: none; }
-}
-.wl-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; }
-.wl-key { font-family: var(--mono); font-size: 11px; text-transform: uppercase; color: var(--on-dark-3); }
 
 /* support */
 .support { margin-top: 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
@@ -498,8 +468,10 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
 .dz h1 { margin-top: 10px; }
 .dz-panel { margin-top: 26px; border-top: 3px solid var(--ink); padding-top: 14px; }
 .dz-panel-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 18px; margin-bottom: 8px; }
-.dz-legend { font-family: var(--mono); font-size: 12px; color: var(--muted); display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.dz-legend { font-family: var(--mono); font-size: 12px; color: var(--muted); display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
 .dz-legend span { display: inline-block; width: 18px; }
+.dz-legend b { font-weight: inherit; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.dz-legend b span { margin-left: 0; }
 .lg-line { height: 3px; background: var(--ink); }
 .lg-band { height: 10px; background: var(--band); margin-left: 8px; }
 .lg-med { border-top: 2px dashed var(--median); margin-left: 8px; }
@@ -562,13 +534,13 @@ select { font-family: var(--mono); font-size: 13px; padding: 10px 8px; border: 1
   .dz-tick { font-size: 24px; }   /* the chart scales down about half on a phone */
 }
 /* cards link to their disease page; the name's link covers the whole card */
-a.panel-name, a.tile-name, a.wl-link, a.mover-name { color: inherit; text-decoration: none; }
-a.panel-name:hover, a.tile-name:hover, a.wl-link:hover, a.mover-name:hover { text-decoration: underline; }
+a.panel-name, a.tile-name, a.mover-name { color: inherit; text-decoration: none; }
+a.panel-name:hover, a.tile-name:hover, a.mover-name:hover { text-decoration: underline; }
 .panel, .tile, .mover { position: relative; }
 a.panel-name::after, a.tile-name::after, a.mover-name::after { content: ""; position: absolute; inset: 0; }
 a.panel-name { overflow: visible; }   /* the ellipsis moves to the inner span so it doesn't clip the overlay */
 .panel-name-t { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-a.panel-name:focus-visible, a.tile-name:focus-visible, a.wl-link:focus-visible, a.mover-name:focus-visible { outline: 2px solid var(--hot-dk); outline-offset: 2px; }
+a.panel-name:focus-visible, a.tile-name:focus-visible, a.mover-name:focus-visible { outline: 2px solid var(--hot-dk); outline-offset: 2px; }
 .dz-index span { white-space: nowrap; }
 
 /* In focus: richer cards */
@@ -589,3 +561,53 @@ a.tile-row-n:hover { text-decoration: underline; }
 .dz-pick select:disabled { opacity: 0.5; }
 .dz-bar.dz-inc { opacity: 0.45; }
 .dz-sup { fill: var(--muted); }
+
+/* Is this normal? write-ups: past years gray, the one in question yellow; every answer in the text color */
+.st-answer { font-family: var(--cond); font-weight: 700; font-size: 24px; line-height: 1.25; margin-top: 14px; }
+.st-fig { margin: 22px 0 0; max-width: 620px; }
+.st-chart { display: block; width: 100%; height: auto; }
+.st-tick { font-family: var(--mono); font-size: 11px; fill: var(--muted); }
+.st-past { fill: var(--within); }
+.st-now { fill: var(--count); }
+.st-in { fill: var(--ink); }
+.st-in-now { fill: var(--paper); }
+.st-avg { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.st-key { font-family: var(--mono); font-size: 12px; color: var(--muted); display: flex; align-items: center; gap: 6px; margin: 0 0 8px; }
+.st-key .lg-med { display: inline-block; width: 18px; margin: 0; border-color: var(--ink); }
+.st-row { display: flex; justify-content: space-between; gap: 16px; font-family: var(--mono); font-size: 13px; }
+.st-bar { display: block; width: 100%; height: 14px; margin: 3px 0 12px; }
+.st-fig figcaption { font-family: var(--mono); font-size: 12px; line-height: 1.5; color: var(--muted); margin-top: 8px; }
+.st-more { font-family: var(--mono); font-size: 13px; }
+.st-more .share { font-family: var(--mono); font-size: 13px; }
+.st-item { border-top: 1px solid var(--ink); margin-top: 30px; padding-top: 4px; }
+.st-item h2 a { text-decoration: none; }
+.st-short { font-family: var(--cond); font-weight: 700; }
+.st-list { margin-top: 36px; }
+.st-home { margin-top: 22px; }
+.st-home h3, .news-sub h3 { font-size: 26px; line-height: 1.1; }
+.st-home ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0 32px; }
+.st-home li { border-top: 1px solid var(--rule); padding: 12px 0 14px; }
+.news-sub { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin: 40px 0 14px; }
+.st-home li a { font-family: var(--cond); font-weight: 700; font-size: 20px; line-height: 1.25; }
+.st-home .st-short { display: block; font-size: 16px; margin-top: 2px; }
+.st-home li p { font-size: 15px; line-height: 1.45; margin-top: 4px; }
+.st-draft { display: inline-block; font-family: var(--mono); font-size: 12px; text-transform: uppercase; border: 1px dashed var(--muted); padding: 2px 8px; }
+
+/* interactive line on the disease page charts: drag or tap to read a week */
+.dz-chart.dz-live { touch-action: pan-y; cursor: crosshair; }
+.dz-chart.dz-live:focus-visible { outline: 3px solid var(--hot); outline-offset: 2px; }
+.dz-scrub { stroke: var(--ink); stroke-width: 1.4; pointer-events: none; }
+.dz-tip { font-family: var(--mono); font-size: 13px; line-height: 1.5; color: var(--soft); min-height: 1.5em; margin-top: 6px; }
+.dz-tip:empty { display: none; }
+/* COVID-19, flu and RSV: this season against past seasons */
+.dz-line.now { stroke: var(--count); stroke-width: 4; stroke-linecap: round; }
+.dz-legend .lg-now { background: var(--count); }
+.dz-read { font-family: var(--cond); font-weight: 700; font-size: 24px; line-height: 1.2; letter-spacing: -0.01em; margin: 6px 0; }
+.dz-stats4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 640px) {
+  .dz-tip { min-height: 3em; }
+  .dz-read { font-size: 20px; }
+  .dz-stats4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dz-line.now { stroke-width: 6; }
+  .dz-scrub { stroke-width: 2; }
+}

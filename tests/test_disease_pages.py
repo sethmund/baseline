@@ -1,4 +1,7 @@
+import datetime as dt
+
 from pipeline import disease_pages as dp
+from pipeline import resp
 from pipeline.common import CONFIG, load_json
 
 
@@ -54,3 +57,58 @@ def test_map_setting_embeds_https_only():
 
 def test_map_origins_cover_measles():
     assert "https://sethmund.github.io" in dp.map_origins()
+
+
+# ---- COVID-19, flu and RSV against past seasons ----
+
+def ed_rows(value, last="2026-12-12", areas=("United States", "Indiana")):
+    """Weekly rows from 2022-10-01; value(week_end) -> percent for all three viruses."""
+    day, out = dt.date(2022, 10, 1), []
+    while day <= dt.date.fromisoformat(last):
+        v = value(day)
+        out += [{"week_end": f"{day}T00:00:00.000", "geography": a, **{c: v for c in resp.ED_COLUMNS.values()}} for a in areas]
+        day += dt.timedelta(days=7)
+    return out
+
+
+def test_seasons_average_matches_mmwr_weeks_across_a_53_week_year():
+    # each past season holds its own level, so any week's average and range are known; week 53 of 2025 must not
+    # push the weeks after it out of line
+    level = {2021: 1, 2022: 1, 2023: 2, 2024: 3, 2025: 6, 2026: 6}
+    obj = resp.seasons_from(ed_rows(lambda d: level[resp.season_of(d.isoformat())[0]] + resp.season_of(d.isoformat())[1] / 100))
+    assert obj["past"] == ["2022–23", "2023–24", "2024–25", "2025–26"] and obj["season"] == "2026–27"
+    us = obj["viruses"]["flu"]["US"]
+    at = {w: i for i, w in enumerate(obj["weeks"])}
+    for week in (40, 49, 1, 10):
+        assert us["avg"][at[week]] == round(3 + week / 100, 2)
+        assert (us["lo"][at[week]], us["hi"][at[week]]) == (round(1 + week / 100, 2), round(6 + week / 100, 2))
+    assert us["latest"] == 6.49 and us["ratio"] == 1.9 and us["read"] == "1.9× the average for this week."
+    assert us["now"][at[49]] == 6.49 and us["now"][at[50]] is None
+    assert len(us["avg"]) == resp.WINTER_WEEKS and len(obj["viruses"]["covid"]["US"]["avg"]) == 52
+
+
+def test_seasons_missing_latest_week_says_so():
+    rows = ed_rows(lambda d: 2.0)
+    for r in rows[-2:]:
+        if r["geography"] == "Indiana":
+            for c in resp.ED_COLUMNS.values():
+                r.pop(c)
+    a = resp.seasons_from(rows)["viruses"]["flu"]["IN"]
+    assert a["latest"] is None and a["ratio"] is None and a["read"] == "Not reported this week."
+
+
+def test_covid_reading_also_names_last_winters_peak():
+    read = lambda latest: resp.season_read("covid", {"latest": latest, "ratio": 0.7, "winter_peak": 2.0})
+    assert read(1.0) == "0.7× the average for this week, 50% of last winter's peak."
+    assert read(2.1) == "0.7× the average for this week, above last winter's peak."
+
+
+def test_resp_page_opens_on_past_seasons_and_falls_back_without_them():
+    v = {"id": "flu", "name": "Influenza", "hub": "flu"}
+    info = {"last": 5, "last_date": "2026-12-12", "weekly": [1, 2, 3, 5], "dates": ["2026-11-21", "2026-11-28", "2026-12-05", "2026-12-12"], "change": 400}
+    ref = {"meta": {"news": []}, "sections": []}
+    page = dp.resp_body(v, info, ref, [], deaths=True, seasons=resp.seasons_from(ed_rows(lambda d: 2.0)))
+    assert page.index('data-m="seasons" aria-pressed="true"') < page.index('data-m="cases" aria-pressed="false"') < page.index('data-m="deaths"')
+    assert "At the average for this week." in page and 'data-show="cases" hidden' in page
+    plain = dp.resp_body(v, info, ref, [], deaths=False)
+    assert "dz-measure" not in plain and 'data-show="cases">' in plain

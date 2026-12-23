@@ -255,6 +255,7 @@
   // ---- note ------------------------------------------------------------------
   function renderNote(note) {
     const box = $("note-body");
+    if (!box) return;   // write-ups have the spot
     if (!box) return;
     clear(box);
     const paras = (note && note.paragraphs) || [];
@@ -332,7 +333,7 @@
   const more = () => el("span", { class: "tile-more", text: "Details →" });
 
   // Baseline diseases kept in In focus whatever their status, with the states running above their own baseline.
-  const PINNED = [];   // baseline diseases to show as In focus cards (hepatitis B now sits in the Watchlist table)
+  const PINNED = [];   // baseline diseases to show as In focus cards (none)
   function pinnedTile(id) {
     const us = (summary.results.US || {})[id];
     const d = summary.diseases.find((x) => x.id === id);
@@ -418,13 +419,10 @@
     return a <= b ? m >= a && m <= b : m >= a || m <= b;
   }
 
-  // Watchlist diseases. The In focus cards get diseases running far above last year nationally and states
-  // running far above their own last year. The Watchlist table under the baseline panels holds the other
-  // high-consequence diseases (and hepatitis B, marked table_only), high-consequence first; the rest are on the disease index.
-  function renderWatch() {
-    const body = $("wl-body"), zero = $("watch-zero"), cards = $("offchart-cards");
-    clear(body);
-    for (const old of cards.querySelectorAll(".tile-off")) old.remove();
+  // The In focus cards: rare diseases running far above last year nationally, and states running far above
+  // their own last year. Every other rare disease has its page on the disease index.
+  function renderInFocus() {
+    const cards = $("offchart-cards");
     const list = (summary && summary.watchlist) || [];
     const prevYear = summary ? summary.current.year - 1 : "";
     const since = (n) => fmtNum(n) + " by this week of " + prevYear;
@@ -473,6 +471,7 @@
 
     const off = list.filter((w) => w.ytd && w.off_chart);
     const surging = list.filter((w) => w.ytd && !w.off_chart && (w.state_surges || []).length && inSeason(w));
+    for (const old of cards.querySelectorAll(".tile-off")) old.remove();
     for (const w of off) cards.appendChild(tile(w, "big"));
     // state surges sit in a column beside the lead tile; the respiratory cards follow, then pinned diseases last
     const side = el("div", { class: "tile-stack" });
@@ -485,37 +484,7 @@
     for (const id of PINNED) { const t = pinnedTile(id); if (t) respRow.appendChild(t); }
     respRow.hidden = !respRow.children.length;
     cards.hidden = !(off.length || side.children.length);
-
-    // the table keeps high-priority diseases (and any marked table_only); every other one is on the disease index
-    const leads = new Set([...off, ...surging].map((w) => w.id));
-    const kept = list.filter((w) => w.high_consequence || w.table_only);
-    const rows = kept.filter((w) => w.ytd && !leads.has(w.id))
-      .sort((a, b) => (b.high_consequence ? 1 : 0) - (a.high_consequence ? 1 : 0) || b.ytd - a.ytd);
-    for (const w of rows) body.appendChild(watchRow(w));
-    const none = kept.filter((w) => !w.ytd);
-    zero.textContent = none.length ? "No US cases this year: " + none.map((w) => w.name).join(", ") + "." : "";
-    $("wl-year").textContent = summary.current.year;
-    $("wl-prev").textContent = prevYear;
-    $("watchlist").hidden = !(rows.length || none.length);
     $("offchart").hidden = !(off.length || side.children.length || respRow.children.length);
-  }
-
-  // One watchlist table row. Mosquito-borne counts arrive weeks late, so they get no recent-weeks figures.
-  function watchRow(w) {
-    const weekly = !w.late_weekly;
-    const where = w.states.slice(0, 3).map((s) => s.name + " " + fmtNum(s.ytd)).join(" · ");
-    const more = w.n_states - Math.min(w.states.length, 3);
-    const up = w.prev_ytd ? w.ytd > w.prev_ytd : w.ytd > 0;
-    return el("tr", { class: w.high_consequence ? "wl-hc" : null },
-      el("th", { scope: "row", class: "wl-name" },
-        w.high_consequence ? el("span", { class: "wl-mark", title: "High priority" },
-          el("span", { class: "visually-hidden", text: "High priority: " })) : null,
-        el("a", { class: "wl-link", href: diseaseHref(w.id), text: w.name })),
-      el("td", { class: "num wl-ytd" + (up ? " wl-up" : "") }, fmtNum(w.ytd)),
-      el("td", { class: "num wl-prev", "data-label": "last year" }, fmtNum(w.prev_ytd)),
-      el("td", { class: "num wl-4w" + (weekly ? "" : " wl-na"), "data-label": "last 4 wks" }, weekly ? fmtNum(w.last4) : "–"),
-      el("td", { class: "wl-spark" }, weekly ? weeklyBars(w.weekly, w.high_consequence ? COUNT_DK : cssVar("--on-dark-2", "#c3d2cd"), 22) : null),
-      el("td", { class: "wl-where" }, where + (more > 0 ? " · +" + more : "")));
   }
 
   // ---- news (data/news.json, ranked by the news pipeline) -------------------------
@@ -533,7 +502,8 @@
     return el("span", { class: "tag tag-" + (s.tier === "agency" ? "official" : "news"), text: TIER_LABEL[s.tier] || s.tier });
   }
   const NEWS_SHOWN = 14;
-  const NEWS_SHOWN_PHONE = 8;
+  const NEWS_FIRST = 6;   // before "More news", so In focus stays within reach
+  const NEWS_FIRST_PHONE = 4;
   const isPhone = () => window.matchMedia("(max-width: 640px)").matches;
   const isNewsPage = () => document.body.dataset.page === "news";
 
@@ -541,7 +511,7 @@
     const box = $("news-list");
     clear(box);
     const matching = (Array.isArray(data) ? data : []).filter((s) => inKind(s, kind));
-    const items = isNewsPage() ? matching : matching.slice(0, all || !isPhone() ? NEWS_SHOWN : NEWS_SHOWN_PHONE);
+    const items = isNewsPage() ? matching : matching.slice(0, all ? NEWS_SHOWN : isPhone() ? NEWS_FIRST_PHONE : NEWS_FIRST);
     const more = $("news-more");
     if (more) {
       more.hidden = items.length >= Math.min(matching.length, NEWS_SHOWN);
@@ -597,6 +567,22 @@
   }
 
   // ---- boot --------------------------------------------------------------------
+  // Home page section links: hide any whose section isn't showing, and underline the one being read.
+  function setupToc() {
+    const toc = $("home-toc");
+    if (!toc) return;
+    const pairs = [...toc.querySelectorAll("a")].map((a) => [a, document.getElementById(a.hash.slice(1))]);
+    for (const [a, sec] of pairs) a.hidden = !sec || !!sec.closest("[hidden]");
+    const shown = pairs.filter(([a]) => !a.hidden);
+    const update = () => {
+      let cur = null;
+      for (const [a, sec] of shown) if (sec.getBoundingClientRect().top <= 90) cur = a;
+      for (const [a] of shown) if (a === cur) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+    };
+    window.addEventListener("scroll", update, { passive: true });
+    update();
+  }
+
   async function main() {
     if (isNewsPage()) {   // the news-only page: no baseline panels, just the ranked list
       const [site, base, newsItems] = await Promise.all(["site.json", "baseline.json", "news.json"].map(load));
@@ -618,11 +604,12 @@
     if (base) {
       summary = base;
       setupBaseline();
-      if ($("watchlist")) renderWatch();
+      if ($("offchart")) renderInFocus();
     } else {
       $("headline").textContent = "No baseline data yet.";
       $("strip-week").textContent = "Run the pipeline to load CDC data.";
     }
+    setupToc();
   }
 
   document.addEventListener("DOMContentLoaded", main);
