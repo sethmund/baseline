@@ -4,7 +4,6 @@ disease: measles
 place: Bangladesh
 answer: No
 order: 4
-draft: yes
 source: [WHO](https://immunizationdata.who.int/global/wiise-detail-page/measles-reported-cases-and-incidence?CODE=BGD&DISEASE=MEASLES), DGHS
 chart_note: Reported cases by year. 2026 is lab-confirmed only, through Dec 21.
 ---

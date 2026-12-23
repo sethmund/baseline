@@ -3,7 +3,6 @@ date: 2026-12-22
 disease: mpox
 answer: Sort of
 order: 1
-draft: yes
 source: [CDC HAN](https://www.cdc.gov/han/php/notices/han00535.html)
 chart_note: US mpox cases per week, all clades, approximate.
 ---
