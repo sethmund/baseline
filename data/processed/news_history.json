@@ -116,6 +116,40 @@
   ],
   "COVID-19": [
     {
+      "id": "b8971ff6b9a4",
+      "title": "Flu, COVID-19 cases rise in Switzerland",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVEh4azNpWkJTbEs0TGdzbmY2ekRWMVVSQTFjV29VVFF1SjY5N05JZi1fZ2xaN3pyUnVTVlJvLWgtZ0FPX3JtcHpINVdpLThOQ3NFbGRTZWJGTVB3Wjh6TlctUk5ZOUp3TkQxQ1ltS01LWXRDUkpCcllJbHY0bGU2ZldLaGY?oc=5",
+      "domain": "aa.com.tr",
+      "outlet": "Anadolu Ajansı",
+      "tier": "national",
+      "published_at": "2026-12-23T16:16:53+00:00",
+      "pathogens": [
+        "Influenza",
+        "COVID-19"
+      ],
+      "location": "Switzerland",
+      "score": 5.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "3b9a9db642c4",
+      "title": "COVID-19 and flu cases rise ahead of Christmas",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY0l0UXJUY3l1a3BKemh6dVg5LXc5bVlTbTRpTDYtRzdMOTNCMkNwZ19Xb3JkMDFBYzVqOExJY05BSVpWTHBjRFhvVV81QjFjeExjOG5iXzB3WVhDT2I2a05OVGMxTmxKUzhBTmFEcW9lYzVmc3oxWHhHSjBOSGpoQklXQW12cHgtUnV5Ug?oc=5",
+      "domain": "calgaryherald.com",
+      "outlet": "Calgary Herald",
+      "tier": "local",
+      "published_at": "2026-12-23T15:45:18+00:00",
+      "pathogens": [
+        "COVID-19",
+        "Influenza"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "52bd29e11898",
       "title": "Camel COVID in China: How one MERS patient triggered South Korea's 2015 outbreak that rampaged through 17 hospitals, killing 38",
       "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNbmZSM2ZUbWc4cVNJdjBvZXdoaFdEOVg5eGRpS3NDVWRXWHIwV2xsRVIyam5pUWRSaXB6ang4anE1MVVJSVZiWHBud3V6amlsSGFlTTRBRnhlQWh4Rk10QlFYc01RN1FSbmMxWFg5clJsd0hPWlZNbEhQTXppbUd3OUNRMlRWeHVWbVNyd2pjRW5oUnFBNkFpMHZuUTdLUEJvN1p6WTAtektvVVJHMUM5cWVwY1RyWkpxcHVwWGM0MG93UEVWRzRCbHV3Y1pQdzJwV0VmOHVZa1JPSkFuT09lSy1iUEpydXJXVUxyNTJuUWpWU1Z4MFVDakZfa1ZpdHlpRm9SV2N4NmZXR05iMlNPcW5LRlB6SVFmOG9hVFdFcnh6N1hIa3c?oc=5",
@@ -926,6 +960,24 @@
       "topic": ""
     }
   ],
+  "Coccidioidomycosis": [
+    {
+      "id": "14b73dc291ac",
+      "title": "Deadly Valley fever outbreak at California solar farm exposes gaps in worker protections",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVkt3ck1TQWJ1NmZaWlRpLUN4dk5ZclVkWmtLVG1HSkxBQ2llMTNUUndFSk1UMS1BT2hhT2haOFRXeWlnUnRPYTJPU3JHN0oxWjlWNmlFdlEwSkRPd2lnZWxaNEx2VUt3dkc1N1NNYzBqeWZJU0hFR3JNTHlzWjNDbkxxOHppNXVweFFldEF4N3hCRUpHTGhlSWZwOFp3VHAtVy1QdEpjWXdfelA4RFhjekNKLTdSRHJ6WUVRVG1rQQ?oc=5",
+      "domain": "umn.edu",
+      "outlet": "CIDRAP",
+      "tier": "trade",
+      "published_at": "2026-12-23T15:33:00+00:00",
+      "pathogens": [
+        "Coccidioidomycosis"
+      ],
+      "location": "California",
+      "score": 7.5,
+      "related": 0,
+      "topic": ""
+    }
+  ],
   "Cyclospora": [
     {
       "id": "868467bc1fb5",
@@ -1450,8 +1502,8 @@
         "Ebola"
       ],
       "location": "Kenya",
-      "score": 5.0,
-      "related": 10,
+      "score": 5.25,
+      "related": 11,
       "topic": ""
     },
     {
@@ -2053,8 +2105,8 @@
         "H5N1"
       ],
       "location": "Waupaca County",
-      "score": 9.5,
-      "related": 8,
+      "score": 9.75,
+      "related": 9,
       "topic": ""
     },
     {
@@ -2693,6 +2745,56 @@
     }
   ],
   "Influenza": [
+    {
+      "id": "b8971ff6b9a4",
+      "title": "Flu, COVID-19 cases rise in Switzerland",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVEh4azNpWkJTbEs0TGdzbmY2ekRWMVVSQTFjV29VVFF1SjY5N05JZi1fZ2xaN3pyUnVTVlJvLWgtZ0FPX3JtcHpINVdpLThOQ3NFbGRTZWJGTVB3Wjh6TlctUk5ZOUp3TkQxQ1ltS01LWXRDUkpCcllJbHY0bGU2ZldLaGY?oc=5",
+      "domain": "aa.com.tr",
+      "outlet": "Anadolu Ajansı",
+      "tier": "national",
+      "published_at": "2026-12-23T16:16:53+00:00",
+      "pathogens": [
+        "Influenza",
+        "COVID-19"
+      ],
+      "location": "Switzerland",
+      "score": 5.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "3b9a9db642c4",
+      "title": "COVID-19 and flu cases rise ahead of Christmas",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY0l0UXJUY3l1a3BKemh6dVg5LXc5bVlTbTRpTDYtRzdMOTNCMkNwZ19Xb3JkMDFBYzVqOExJY05BSVpWTHBjRFhvVV81QjFjeExjOG5iXzB3WVhDT2I2a05OVGMxTmxKUzhBTmFEcW9lYzVmc3oxWHhHSjBOSGpoQklXQW12cHgtUnV5Ug?oc=5",
+      "domain": "calgaryherald.com",
+      "outlet": "Calgary Herald",
+      "tier": "local",
+      "published_at": "2026-12-23T15:45:18+00:00",
+      "pathogens": [
+        "COVID-19",
+        "Influenza"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "fc8135a4f8c0",
+      "title": "National Influenza Vaccination Week Is Here",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFloVmJzZDVpYlM1YUFrWXlydlFsOEhiaHRfSVQzcnVNOTZoaDI5X2xxOU5FR21nc0kteVp3SjFWdHVNVWFaVkR6VGQ0OXU0cHdYQ2h1X1hYeFlVNW9samtCOGZtNTViaUJaREZmZl9NMEp5cmxxNjM0UmRQM0oyZm9ma2o?oc=5",
+      "domain": "pharmacytimes.com",
+      "outlet": "Pharmacy Times",
+      "tier": "local",
+      "published_at": "2026-12-23T14:35:12+00:00",
+      "pathogens": [
+        "Influenza"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": "policy"
+    },
     {
       "id": "45cab55f1b3b",
       "title": "St. Louis County sees more flu and COVID cases than last year",
@@ -3512,6 +3614,23 @@
   ],
   "Listeria": [
     {
+      "id": "a8f29bf33421",
+      "title": "FDA Added a Salmonella Muenster Outbreak to Its Table on December 22: Four Sick, No Food Named, Traceback, Inspection and Sampling Already Under Way. The Bareilly File Is Up to 10, Two Enteritidis Outbreaks and the 52-Person Listeria Outbreak Have",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOY29VeVpCWWVud0NxYjdPWW1TNzljOVdaS01YT3BhUTlBR1NFTGNySFVlRU9aTXFUa0FNUENXMWxPeHRFeFk2S3UtYWZULWl5ZDFrRFBCMTh4aE05YkZJdjdGTGN1Z1F5Sm1WcEp1MjA1NXRpRndXbHZQeHdpNFZSR0dhdThJYmg1LThKeXNWQXZqamNpUVZGc1NJR1JYdWgzX3JWSV9ZbGVnZ0Y4MW56RUVEWW0xUE15QlJJMjAwMWhLN0JWRkVnRXJoak9oVU1MemFmWHpITnpZT1M1US1FOVJ5Rm5PblBuSmpoR3E4OFVfSjJtazZoUDEyZWJpNEEzZExCZU5EaF9BR2lUeHo5RDRRUC1EOFYzZFhzcHdCRkdueHpkenpEZzV2dmxUV0NETXpwOUJVNmZEakx4dTAtTXdHNUFKUWhKbkhTS2RzNHR4cnBlNVB5M1B4MXRydkdUcmJacQ?oc=5",
+      "domain": "foodpoisonjournal.com",
+      "outlet": "Food Poison Journal",
+      "tier": "local",
+      "published_at": "2026-12-23T16:40:58+00:00",
+      "pathogens": [
+        "Salmonella",
+        "Listeria"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": "policy"
+    },
+    {
       "id": "fb2cacb1c19b",
       "title": "400 Cases of Lettuce Mix Recalled for Potential Listeria Contamination",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR0p6bXZGbzlnZC1SY3dXcE1MT091WldoQ2N6TDc0NEF1NkNUay1GSzNabzRSY01aQTNoYmIwWW5EV1psWFpoWHk4dW9aRUI4QWZwSVRsS0RYNXFFa09jM0Vtb256anRMTVFQZEloaTI0QkMyZWxETXh2U3RsUmhRWE9CZ2tfUXFITWQ4Z05FZmF2elh1UWtONHJkVHdkd3c?oc=5",
@@ -3629,6 +3748,22 @@
     }
   ],
   "MERS": [
+    {
+      "id": "c3067c7379d1",
+      "title": "How the Last Major MERS Outbreak Spread Across Asia",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb0lGYzhta0Jnc3RyY0w0SExqZTBuMkFQWlplVTEzbE8wR3VyU0RveG9fdnBQYl9vNWMtUjIxcU55alZMWHV2T0wwWl9tSG9tWG1yS3hMRzFUSzdDX2o3SWZjYlFueEtOeHZ0S2xKYmJKbWNKNC1FN0dyWWl1U3BqRURkc3ViSDBORXVRTnVB?oc=5",
+      "domain": "newsweek.com",
+      "outlet": "Newsweek",
+      "tier": "national",
+      "published_at": "2026-12-23T16:35:00+00:00",
+      "pathogens": [
+        "MERS"
+      ],
+      "location": "Asia",
+      "score": 5.0,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "3cc0dee9187d",
       "title": "MERS without a camel trail: Urumqi's three cases pose a puzzle",
@@ -4028,6 +4163,38 @@
     }
   ],
   "Measles": [
+    {
+      "id": "936237535a44",
+      "title": "Two measles cases confirmed in Franklin County, 12 reported in St. Lawrence County",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS2xfNC1NUGdIN1g3YlpLX0IxWldCLUdTSDRreUhpTUM3U0MyQ0VCeERNeFVfd05JVGxYTVBwdlhaZmYwR0Vjd3N0TVFrY3hCSWZGd2tDa1NmR0h3VFRHemJHWTlEM0x6alBYbWREZGxFYzdBbktsWjJJLVJFcThtNkcwYjhPdC1hNU9NQ1g5Sk5nSHY2dHYwZGRNMDR6UG1tMm1qS2Npd0ZmV1cxb3VBRDZld0kxV1NrZzEyNQ?oc=5",
+      "domain": "mynbc5.com",
+      "outlet": "WPTZ",
+      "tier": "local",
+      "published_at": "2026-12-23T16:16:00+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Franklin County",
+      "score": 7.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "0451a4e2d65e",
+      "title": "12 measles cases reported in St. Lawrence County, just days before Christmas",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc3NWdE1ZdVZhelBVSV9zeVRaTGNDSW1ZOHlPZ1ZGR0RJb1Rhb2VlRkFwc0VWZGJlNS1zaU93MGF5SGh6QUFOM0VLOGw3dWg5cG94dWxIREJybmVkU2VtaDROcFUxQUFGaWJZN0laWG1uUklCTkFmSkNxUUpaQUt3bWw3NA?oc=5",
+      "domain": "mynbc5.com",
+      "outlet": "WPTZ",
+      "tier": "local",
+      "published_at": "2026-12-23T13:44:00+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "St. Lawrence County",
+      "score": 7.5,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "2b4215c7d16a",
       "title": "Yates County Reports State’s Most New Measles Cases in Latest Week",
@@ -5125,6 +5292,22 @@
   ],
   "Mpox": [
     {
+      "id": "869088807be8",
+      "title": "CDC issues warning as mpox cases rise nationwide",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTzJ2X0lOc2FtUGI3eVZveGlPNW9Nc3lxR3p4Y0gwT2RKN0ZRTnl0WlU5NFZacWQ1QVB0RElXQlJHVWN6Sm9qWWFjQm12TlFuWTlOYVRnc0dTSWRvZUFJUzFmbGpwWmxiajlsd0JoZWdBR2xRa3FSb24td0ZkZmZ2VEs0T0VkclVScmxTX281TmljSUp2TlQtMkJlTjVQSkVFUklzX1I3d2tKaDFVaWfSAcIBQVVfeXFMTV9semtqN0pEeGtnZUdtVkF4bUdIakU4UnFBc18xaHotYi1hd01UVVUzMXpWZzZ4eVJnNlVOSFl6dkE5TW1wNXh6YzhtbmtES0VLSkQ4RGhpejFWVE03dXpFUy13MmxkZlBqcjdzUkV4TlJuR0dwVWRwclBaQjFaUy1iOWVpRXNZemkxOE9EeTdEcmVlcnQtS0ZjdHZKTGg3dUN2Um1rdXVtUDI4b3k4RTlveHk3RjdpbGZ0QmpTblg3MUE?oc=5",
+      "domain": "wsbradio.com",
+      "outlet": "95.5 WSB",
+      "tier": "local",
+      "published_at": "2026-12-23T16:15:52+00:00",
+      "pathogens": [
+        "Mpox"
+      ],
+      "location": "",
+      "score": 6.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "f7264356f44e",
       "title": "Different type of mpox on the rise in US, warns CDC",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTm1jUVk5WnBiaFBhcHR1dVg4bkFJV2txNVFEbzBzLXNta0dzTGw2U3ZmaFBmRUhKeHcxUmVyMHJzeWtFYU1SVUZhdndiN2lGOU5nX0pBUUt1Wjh4THMweFExcW92STdzWG9QSVoyb2pBdlUxV2FrT0ZQSWNiS1h2OFk1NA?oc=5",
@@ -5568,6 +5751,22 @@
       "topic": ""
     },
     {
+      "id": "a07d5165f9e2",
+      "title": "Watch Dr. Marc Siegel warns of surging norovirus and 'triple-demic' cases - America's Newsroom",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb1BPUE1GbFlpOHVoYTB1ZHBINFVVb1BweUszX1pRb2NKMTk0Ymcwa2x5UkFEMU5vNzRiSm8wS2VzRGVVbXVRekE0OEFqR05ScHZCd1VCeVhEc2RsSDdseUZUU0c0ZG5iNmo1ck1OT3VROWVEamh6dUY0YkN0LXB0YWRPTzFZckN1ZnNFdFJuc1IxRFFFVW03bGtXVU5rWDZIWElyZ3pvUEpkYXA2QUJqRUpOa3dQY00?oc=5",
+      "domain": "fox.com",
+      "outlet": "FOX One",
+      "tier": "local",
+      "published_at": "2026-12-22T16:10:06+00:00",
+      "pathogens": [
+        "Norovirus"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "3d3cb58b9145",
       "title": "What are the symptoms of norovirus? Key warning signs to watch for as the winter vomiting bug hits the US",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQem1LU09SQkwwcEtRMFFqRVlvR21YWFVEU2pjMXdDODRMQWRrZmZ3OFpHRnFNS2RJR0tuYUh1OUs3bVpjQUlwVzJXRDRaSEJGR09vUmJCb2ZXaTRSSmNpUGlubFh5VUdQcm9oZU9yOVBMcVBvZ2stSV9UOHI0dm1HdVVDTXE2S2pvT09iWVhTNkZ0X0hmTmZz?oc=5",
@@ -5814,6 +6013,22 @@
   ],
   "Pneumococcal": [
     {
+      "id": "a1c4e496244a",
+      "title": "Pneumococcal Vaccine Status: Tools Pharmacists Can Use",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSURsREs3bFVQclJDbkw1WWt3eVlleVloelB4ZmY5SDctbE0yQ1VyeDB0ajBRODhFeHBUVEN6d21XQXRxTDd2U3luaTRHVjRrUjAtZEh0ZTZVM3N5VXhiRFM4N0ZoTGhvZ3JUbXJYVnVKaVdOcHNLOGxjbmZocTJpUl90QURva2FIZ0J5dkstWXdyZw?oc=5",
+      "domain": "pharmacytimes.com",
+      "outlet": "Pharmacy Times",
+      "tier": "local",
+      "published_at": "2026-12-23T15:10:12+00:00",
+      "pathogens": [
+        "Pneumococcal"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": "policy"
+    },
+    {
       "id": "0ffb39babaeb",
       "title": "Experts urge LGUs to boost pneumococcal vaccination",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOWxqcXNaSUFha1d1RmpadEVHUHQwN0U0VW1EWTh6NDd1X0dEZnNUOFdla2QyM3ZqUGpqb2pQRVdpekxaeExkUzh2OU5WWlFmV0ppWjhCRC1td0ljTkxBamsyWUZESHU5NkNKV2Fzc2wxR19mMlZZbWdIWkptSG9DdnU4dHp4SzlqYlp2RkR1YXV2T09NSEE3VdIBngFBVV95cUxPbWtYMldqN29YNzlybFhldk9icHpzNkhVb3hKbWgzSHFRYXB0VGhIMFVhUkNpMjRuWXN2MFdQYnkwTWQ3aXJJRU9sOWsxSFhxYVUyQXRQczVieWIyQTNZZ2FrbVIxdk5LNy15V2Rld0pITERVbDlzTEhpbHdjVTBWdU8tWE4yUnVSb1ZrWnZsR3R5T1lpM0gwanVwZGwzZw?oc=5",
@@ -5996,8 +6211,8 @@
         "RSV"
       ],
       "location": "",
-      "score": 4.5,
-      "related": 0,
+      "score": 4.75,
+      "related": 1,
       "topic": "policy"
     },
     {
@@ -6399,6 +6614,39 @@
     }
   ],
   "Salmonella": [
+    {
+      "id": "50847d617c92",
+      "title": "Virginia Found Salmonella in Eight of Ten Little Wicomico River Water Samples, and the Seventh and Eighth Rounds of Oysters Came Back Positive Too. CDC Closed the Outbreak Nine Days Later. The River Is Still Closed, and Nobody Has Said What Seroty",
+      "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQbTQyVkNZaFM4V3RYelZJVzRHVnlJQ2tVb1BqSExWYmlqcmFzQU9KUE1hanp2eFhtc1NCTjRldUlwSk84U2x5LTBpaWd3VmQ4WHhYSXlDS01VdVBEQmVPSkNqcmx2UjluNzMzVHlJcFdZX1Z3UXBKbGRieDVyNktKQ014MkVKdVZSWEFLdHh6aEtyeDcxaFlSQm85bzcyWTd1WlFjdWl3RjhySUhXV1ktbTZfUTN1cGhEal9HLVIyMnFRQ2V4QWFnSVFMdkpyaFBock45QWRMaFRXa1MxZmxnblhGVll0WTVqeTI4WER4OG9TdTJOcnRfWUlBQ19Gbm02ckJndFdtVmZsQ2NTYXlSZzFWWk9LeFdQcjQwNF9TbEFkTy1GZmZxMTlwbGJBTzRWZGFlWk9PU0pQc052VmRJeXFtSlZPclU5bEZxZTZUQmtMQlc1UENNVHlPdEtVaEtKNTRiVGNReEU?oc=5",
+      "domain": "foodpoisonjournal.com",
+      "outlet": "Food Poison Journal",
+      "tier": "local",
+      "published_at": "2026-12-23T16:40:58+00:00",
+      "pathogens": [
+        "Salmonella"
+      ],
+      "location": "Virginia",
+      "score": 6.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "a8f29bf33421",
+      "title": "FDA Added a Salmonella Muenster Outbreak to Its Table on December 22: Four Sick, No Food Named, Traceback, Inspection and Sampling Already Under Way. The Bareilly File Is Up to 10, Two Enteritidis Outbreaks and the 52-Person Listeria Outbreak Have",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOY29VeVpCWWVud0NxYjdPWW1TNzljOVdaS01YT3BhUTlBR1NFTGNySFVlRU9aTXFUa0FNUENXMWxPeHRFeFk2S3UtYWZULWl5ZDFrRFBCMTh4aE05YkZJdjdGTGN1Z1F5Sm1WcEp1MjA1NXRpRndXbHZQeHdpNFZSR0dhdThJYmg1LThKeXNWQXZqamNpUVZGc1NJR1JYdWgzX3JWSV9ZbGVnZ0Y4MW56RUVEWW0xUE15QlJJMjAwMWhLN0JWRkVnRXJoak9oVU1MemFmWHpITnpZT1M1US1FOVJ5Rm5PblBuSmpoR3E4OFVfSjJtazZoUDEyZWJpNEEzZExCZU5EaF9BR2lUeHo5RDRRUC1EOFYzZFhzcHdCRkdueHpkenpEZzV2dmxUV0NETXpwOUJVNmZEakx4dTAtTXdHNUFKUWhKbkhTS2RzNHR4cnBlNVB5M1B4MXRydkdUcmJacQ?oc=5",
+      "domain": "foodpoisonjournal.com",
+      "outlet": "Food Poison Journal",
+      "tier": "local",
+      "published_at": "2026-12-23T16:40:58+00:00",
+      "pathogens": [
+        "Salmonella",
+        "Listeria"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": "policy"
+    },
     {
       "id": "a91a1f215c38",
       "title": "Deadly salmonella outbreak ‘most likely’ caused by pre-cut mango",
