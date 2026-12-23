@@ -4,12 +4,12 @@
     "week": 49,
     "week_ending": "2026-12-12"
   },
-  "generated": "2026-12-20T16:00:49+00:00",
+  "generated": "2026-12-23T00:11:27+00:00",
   "headline": {
     "total": 30,
     "normal": 12,
-    "above": 12,
-    "below": 6,
+    "above": 13,
+    "below": 5,
     "other": 0,
     "untracked": 2
   },
@@ -199,18 +199,18 @@
     },
     "varicella": {
       "status": "above",
-      "ratio": 1.331,
+      "ratio": 1.541,
       "current": 218,
-      "mean": 163.78,
-      "prev_ratio": 1.232,
+      "mean": 141.44,
+      "prev_ratio": 1.418,
       "prev_status": "above"
     },
     "hepatitis_a": {
-      "status": "below",
-      "ratio": 0.761,
+      "status": "normal",
+      "ratio": 0.882,
       "current": 29,
-      "mean": 38.11,
-      "prev_ratio": 0.577,
+      "mean": 32.89,
+      "prev_ratio": 0.663,
       "prev_status": "below"
     },
     "ipd": {
@@ -414,11 +414,11 @@
       "prev_status": "normal"
     },
     "hepatitis_b_acute": {
-      "status": "normal",
-      "ratio": 1.123,
+      "status": "above",
+      "ratio": 1.207,
       "current": 57,
-      "mean": 50.78,
-      "prev_ratio": 1.154,
+      "mean": 47.22,
+      "prev_ratio": 1.239,
       "prev_status": "above"
     },
     "hepatitis_c_acute": {
