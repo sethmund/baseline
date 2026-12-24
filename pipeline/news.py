@@ -207,6 +207,9 @@ def us_city_terms() -> list:
 US_RX = re.compile(r"\bU\.S\.|\bUS\b|\bUnited States\b|\bAmericans?\b")
 
 
+WORLD_BODY = re.compile(r"\bWHO\b|\bW\.H\.O\.|\bUNICEF\b|\bU\.?N\.? |\bUnited Nations\b|\bAfrica CDC\b")   # their news isn't the outlet's country
+
+
 def is_us(location: str, title: str) -> bool:
     return location in STATES or location.endswith(" County") or bool(US_RX.search(NAMED_FOR_PLACE.sub(" ", title)))
 
@@ -597,7 +600,7 @@ CONTINENTS = {"Africa", "Asia", "Europe", "Latin America"}
 def place(title: str, domain: str, outlet: str, tier: str, cfg: dict, countries) -> str:
     """The headline's place; failing that, a foreign outlet's country. Agencies (WHO, PAHO) stay unplaced."""
     loc = find_location(title, countries)
-    if loc or tier == "agency" or US_RX.search(NAMED_FOR_PLACE.sub(" ", title.replace("US$", " "))):   # "US cuts to HIV funds": not the outlet's country
+    if loc or tier == "agency" or WORLD_BODY.search(title) or US_RX.search(NAMED_FOR_PLACE.sub(" ", title.replace("US$", " "))):   # "US cuts to HIV funds": not the outlet's country
         return loc
     return outlet_country(domain, outlet, cfg, countries)
 
@@ -1236,11 +1239,20 @@ def show_dropped(term: str = "", path: Path = DROPPED) -> list[dict]:
     return hits
 
 
+def old_articles(path: Path = STATE.parent / "bsky_posted.json", days: int = 30) -> dict:
+    """Stories the Bluesky check opened and found to be a month old or more: hidden here too. A shorter gap can be an
+    outlet updating a running story, which is fine on the news page."""
+    held = load_json(path).get("held", {}) if path.exists() else {}
+    return {v["url"]: {"hide": True} for v in held.values() if v.get("url") and v.get("dated")
+            and (dt.datetime.fromisoformat(v["at"]).date() - dt.date.fromisoformat(v["dated"])).days >= days}
+
+
 def run(fetch=http_get, out_dir: Path = PROCESSED, state_path: Path = STATE) -> list[dict]:
     cfg = load_json(CONFIG / "news.json")
     ov_path = CONTENT / "news_overrides.json"
     overrides = load_json(ov_path).get("overrides", {}) if ov_path.exists() else {}
     now = now_utc()
+    overrides = {**old_articles(), **overrides}
     raw, errors = fetch_all(cfg, fetch)
     st = load_state(state_path)
     # stories an earlier run dropped for their score are looked at again (runs before this rule marked them seen)

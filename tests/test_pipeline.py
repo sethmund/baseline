@@ -945,16 +945,17 @@ class FakeBsky:
 
 
 def test_bluesky_posts_the_next_two_unposted(tmp_path):
-    items = [{"id": str(n), "title": f"Measles story number {n} in Ohio", "outlet": f"Outlet {n}", "domain": f"o{n}.com"}
+    words = ["Measles in Ohio", "Cholera in Zambia", "Dengue in Peru", "Plague in Madagascar", "Mumps in Iowa"]
+    items = [{"id": str(n), "title": words[n], "outlet": f"Outlet {n}", "domain": f"o{n}.com"}
              for n in range(5)]
     write_json(tmp_path / "news.json", items)
     fake = FakeBsky()
     run = lambda: bluesky.run(tmp_path / "news.json", tmp_path / "posted.json", client=fake, env={})
     rec = run()
-    assert rec["text"] == "Measles story number 0 in Ohio\n\nMeasles story number 1 in Ohio" and "Outlet" not in rec["text"]
+    assert rec["text"] == "Measles in Ohio\n\nCholera in Zambia" and "Outlet" not in rec["text"]
     assert rec["embed"]["external"]["uri"].endswith("/news/") and rec["embed"]["external"]["thumb"]
-    assert run()["text"] == "Measles story number 2 in Ohio\n\nMeasles story number 3 in Ohio"   # same list, next two
-    assert run()["text"] == "Measles story number 4 in Ohio"
+    assert run()["text"] == "Dengue in Peru\n\nPlague in Madagascar"   # same list, next two
+    assert run()["text"] == "Mumps in Iowa"
     assert run() is None and len(fake.posts) == 3   # nothing left
 
 
@@ -987,7 +988,7 @@ def test_non_infectious_vaccine_trials_left_out(tmp_path):
 def test_bluesky_top_three_come_from_three_sources():
     mk = lambda n, d: {"id": str(n), "title": f"Story {n}", "domain": d}
     items = [mk(0, "cidrap.umn.edu"), mk(1, "cidrap.umn.edu"), mk(2, "apnews.com"), mk(3, "apnews.com"), mk(4, "wkow.com")]
-    assert [i["id"] for i in bluesky.top_by_source(items, 3)] == ["0", "2", "4"]
+    assert [i["id"] for i in bluesky.new_top(items, {}, 3)] == ["0", "2", "4"]
     assert [i["id"] for i in bluesky.new_top(items, {"0": "x"})] == ["1", "2"]   # posted ones skipped, then sources
 
 
@@ -1374,7 +1375,7 @@ def test_old_death_count_under_a_new_headline_is_dropped(tmp_path):
 def test_bluesky_skips_old_stories_and_repeats_of_posted_news():
     now = dt.datetime(2026, 12, 20, 21, tzinfo=dt.timezone.utc)
     it = lambda i, t, when, dom: {"id": i, "title": t, "pathogens": ["Measles"], "location": "Pennsylvania",
-                                  "tier": "local", "domain": dom, "outlet": dom, "published_at": when, "score": 5}
+                                  "tier": "local", "domain": dom, "outlet": dom, "published_at": when, "score": 8}
     posted = {"a": "2026-12-16T22:00:00+00:00"}
     stories = {"a": {"title": "Pennsylvania says 2 more people have died from measles, bringing state total to 11 deaths",
                      "pathogens": ["Measles"], "location": "Pennsylvania"}}
@@ -1457,3 +1458,61 @@ def test_cdc_action_only_one_local_paper_has_is_held(tmp_path):
     # a national outlet alone is enough, and a headline that names a place is local reporting
     for t, d in ((jj, "nbcnews.com"), ("CDC recommends measles vaccine for infants in Kentucky", "cleveland.com")):
         assert len(news.process([mk(t, d, 3)], cfg, news.load_state(tmp_path / "x.json"), now)) == 1, t
+
+
+def test_bluesky_holds_repeats_legal_news_and_explainers():
+    now = dt.datetime(2026, 12, 20, 20, tzinfo=dt.timezone.utc)
+    mk = lambda t, p="", loc="", **k: {"id": t[:9], "title": t, "pathogens": [p] if p else [], "location": loc, "tier": "local", **k}
+    at = "2026-12-19T08:00:00+00:00"
+    done = [dict(mk("Indiana reports 2 measles-related deaths as US death toll rises to 22", "Measles", "Indiana"), at=at),
+            dict(mk("Pennsylvania says 2 more people have died from measles, bringing state total to 11 deaths", "Measles", "Pennsylvania"),
+                 at="2026-12-10T08:00:00+00:00"),
+            dict(mk("Kentucky reaches 324 confirmed measles cases in 2026", "Measles", "Kentucky"), at=at)]
+    why = lambda *a, **k: bluesky.why_not(mk(*a, **k), done, now)
+    assert why("As US measles cases pass 9,000, Indiana reports two more deaths", "Measles", "Indiana")   # the 9,000 is national
+    assert why("Two more Pennsylvanians die from measles, death toll now 11", "Measles", "Pennsylvania")
+    assert why("Kentucky measles cases reach 351", "Measles", "Kentucky") == ""                           # a higher count is news
+    assert why("Kentucky measles outbreak slows", "Measles", "Kentucky")
+    assert why("Settlement reached in fatal Magrudis Listeria case", "Listeria")
+    assert why("Pediatricians sue over vaccine schedule", topic="policy", related=2) == ""                # health policy, not a side story
+    assert why("Flu sends ER visits to a five-year high in Ohio", "Influenza", "Ohio") == ""
+    assert why("Why are COVID cases surging in Italy?", "COVID-19", "Italy")
+    held = {}
+    out = bluesky.new_top([mk("Settlement reached in fatal Listeria case", "Listeria", domain="a.com"),
+                           mk("Cholera outbreak in Mozambique", "Cholera", "Mozambique", domain="b.com")], {}, now=now, held=held)
+    assert bluesky.new_top([mk("Salad recall roundup", "Listeria", score=4.5)], {}, now=now) == []   # too weak to post
+    assert [i["location"] for i in out] == ["Mozambique"] and [h["reason"] for h in held.values()] == ["legal or ceremonial news"]
+
+
+def test_who_news_is_not_the_outlets_country():
+    cfg = load_json(CONFIG / "news.json")
+    c = news.compile_terms(news.location_terms(cfg))
+    assert news.place("WHO chief urges pause in hostilities to curb Ebola outbreak", "aa.com.tr", "Anadolu Ajansı", "wire", cfg, c) == ""
+    assert news.find_pathogens("Avian flu strikes turkey operations", news.compile_terms(cfg["pathogens"])) == ["H5N1"]
+
+
+def test_article_date_reads_the_pages_own_date():
+    from pipeline import article_date as ad
+    ld = '{"@graph":[{"@type":"WebPage","datePublished":"2026-12-24"},{"@type":["NewsArticle"],"datePublished":"2021-04-13T12:00:00-04:00"}]}'
+    assert ad.date_in({"ld": ["not json", ld], "meta": []}) == dt.date(2021, 4, 13)
+    assert ad.date_in({"meta": [["townnews.content.published_time", "2021-04-13T16:00:00Z"]]}) == dt.date(2021, 4, 13)
+    assert ad.date_in({"url": "https://x.com/2021/4/13/pause"}) == dt.date(2021, 4, 13)
+    assert ad.date_in({"meta": [["article:published_time", "Apr 13, 2021"]]}) == dt.date(2021, 4, 13)
+    assert ad.date_in({"url": "https://x.com/news", "meta": [["date", "yesterday"]]}) is None
+
+
+def test_bluesky_opens_the_article_before_posting(tmp_path):
+    now = dt.datetime(2026, 12, 24, 15, tzinfo=dt.timezone.utc)
+    mk = lambda n, t, p, loc, tier="local": {"id": n, "title": t, "pathogens": [p], "location": loc, "tier": tier, "score": 9,
+                                             "url": f"https://{n}.com/a", "domain": f"{n}.com", "published_at": "2026-12-24T06:00:00+00:00"}
+    items = [mk("old", "Mumps outbreak in Iowa", "Mumps", "Iowa"), mk("shut", "Cholera in Zambia", "Cholera", "Zambia"),
+             mk("ap", "Dengue in Peru", "Dengue", "Peru", "wire"), mk("ok", "Plague in Madagascar", "Plague", "Madagascar")]
+    dates = {"https://old.com/a": dt.date(2021, 4, 13), "https://ok.com/a": dt.date(2026, 12, 23)}
+    held = {}
+    out = bluesky.new_top(items, {}, now=now, held=held, date_of=dates.get)
+    assert [i["id"] for i in out] == ["ap", "ok"]   # AP's page wouldn't open, but a wire story can go without
+    assert held["old"]["reason"] == "old article" and held["shut"]["reason"].startswith("couldn't check")
+    state = {"posted": {}}
+    bluesky.log_held(state, held, now, "2026-12-10")
+    write_json(tmp_path / "b.json", state)
+    assert news.old_articles(tmp_path / "b.json") == {"https://old.com/a": {"hide": True}}   # off the news page too
