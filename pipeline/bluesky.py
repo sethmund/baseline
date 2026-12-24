@@ -15,6 +15,7 @@ import re
 import urllib.request
 from pathlib import Path
 
+from . import article_date, news
 from .common import CONFIG, DATA, PROCESSED, USER_AGENT, load_json, now_utc, write_json
 
 log = logging.getLogger(__name__)
@@ -90,35 +91,119 @@ def source_of(item: dict) -> str:
     return (item.get("domain") or item.get("outlet") or "").lower()
 
 
-def top_by_source(items: list[dict], n: int = TOP) -> list[dict]:
-    """The n highest-ranked stories from n different sources: a second CIDRAP story gives way to the next outlet's."""
-    out, used = [], set()
-    for i in items:
-        if source_of(i) in used:
+MAX_AGE_HOURS = 48   # a story older than this isn't news to post
+MIN_SCORE = 5.5      # the news list goes down to 2; with nothing this strong left, nothing is posted
+OLD_DAYS = 3         # the article's own page may be this much older than the date Google News gave it
+MAX_LINKS = 10       # pages opened in one run, at most
+SAME_PLACE_HOURS = 72   # one post per disease and place in this long, unless a count went up
+
+# A post can't be taken back, so its rules are stricter than the news page's: a story these turn away can still be listed there.
+OFF_TOPIC = re.compile(
+    r"\bsettle(?:s|d|ment)\b|\blawsuits?\b|\bsu(?:es|ed|ing)\b|\bverdict\b|\bfined\b|\bsentenced\b|\bpleads?\b|\bconvicted\b|"
+    r"\b(?:to )?tours?\b (?!operator)|\bribbon.cutting\b|\bhonou?red\b|\bobituary\b|\bfundraiser\b", re.I)
+EVERGREEN = re.compile(
+    r"^(?:why|what|how|is|are|can|should|could|do|does|will)\b[^?]*\?|\bexplained\b|\bwhat (?:are|is) the (?:symptoms|signs)\b|"
+    r"\binside look\b|\bgaining access\b|\?\s*$", re.I)
+
+
+def new_count(item: dict, earlier: list[dict]) -> bool:
+    """The headline gives a higher death or case count for its own place than the ones already posted."""
+    def counts(i: dict) -> tuple[int, int]:
+        deaths, national = news.death_count(i["title"])
+        cases = 0
+        for m in news.NUMBER.finditer(i["title"]):
+            n = int(m.group(1).replace(",", ""))
+            if (1900 <= n <= 2100 and "," not in m.group(1)) or news.NATIONAL_RX.search(i["title"][max(0, m.start() - 25):m.start()]):
+                continue
+            cases = max(cases, n)
+        return (0 if national else deaths), cases
+    d, c = counts(item)
+    was = [counts(i) for i in earlier]
+    return d > max(w[0] for w in was) if d else c > max(w[1] for w in was)
+
+
+def date_problem(item: dict, date_of) -> tuple[str, str]:
+    """(why the article's own page rules it out, its date): it's old, or a local story's page wouldn't say. National,
+    wire and trade outlets block robots more often and are rarely misdated, so theirs can go without."""
+    found = date_of(item["url"])
+    if found is None:
+        return ("couldn't check the article's date", "") if item.get("tier") == "local" else ("", "")
+    listed = dt.datetime.fromisoformat(item["published_at"]).date()
+    return ("old article", found.isoformat()) if (listed - found).days > OLD_DAYS else ("", found.isoformat())
+
+
+def why_not(item: dict, done: list[dict], now: dt.datetime) -> str:
+    """Why a story shouldn't be posted, or "" when it can be. `done` holds posted stories: title, pathogens, location, at."""
+    if item.get("score", MIN_SCORE) < MIN_SCORE:
+        return "low score"
+    title, pathogen, loc = item["title"], (item.get("pathogens") or [""])[0], item.get("location") or ""
+    if item.get("topic") != "policy" and OFF_TOPIC.search(title):   # a suit over the vaccine schedule is health policy news
+        return "legal or ceremonial news"
+    if EVERGREEN.search(title):
+        return "explainer or question"
+    if item.get("topic") == "policy" and item.get("tier") == "local" and not pathogen and not loc and not item.get("related"):
+        return "only one local outlet has it"
+    if not pathogen:
+        return "same story already posted" if any(news.same_story(title, d["title"]) for d in done) else ""
+    same = [d for d in done if (d.get("pathogens") or [""])[0] == pathogen]
+    if any(news.story_twin(item, d) for d in same):
+        return "same story already posted"
+    deaths, _ = news.death_count(title)
+    here = [d for d in same if loc and d.get("location") == loc]
+    if deaths > 1 and any(news.death_count(d["title"])[0] == deaths for d in here):
+        return "death count already posted"
+    cut = (now - dt.timedelta(hours=SAME_PLACE_HOURS)).isoformat()
+    recent = [d for d in here if d.get("at", "") >= cut]
+    if recent and not new_count(item, recent):
+        return "disease and place posted recently, no higher count"
+    return ""
+
+
+def new_top(items: list[dict], posted: dict, n: int = TOP, stories: dict | None = None,
+            now: dt.datetime | None = None, held: dict | None = None, date_of=None) -> list[dict]:
+    """The n highest-ranked stories not posted before, from n different sources. Agency notices (WHO, PAHO, CDC,
+    ECDC) are left out: their titles ("Nipah virus infection-India") don't read as posts. So are sites not known as
+    news outlets (tier other), stories older than MAX_AGE_HOURS, and anything why_not() turns away, which goes in
+    `held` with the reason. date_of(url) reads the date on the article's own page, the last check."""
+    now = now or now_utc()
+    done = [{**s, "at": posted.get(k, "")} for k, s in (stories or {}).items()]
+    cut = (now - dt.timedelta(hours=MAX_AGE_HOURS)).isoformat()
+    ok = [i for i in items if i["id"] not in posted and i.get("tier") not in ("agency", "other")
+          and i.get("published_at", cut) >= cut]
+    out: list[dict] = []
+    opened = 0
+    for i in ok:
+        if source_of(i) in {source_of(o) for o in out}:   # a second CIDRAP story gives way to the next outlet's
             continue
+        reason = why_not(i, done + [{**o, "at": now.isoformat()} for o in out], now)
+        if reason:
+            if held is not None and reason != "low score":   # low scores are most of the list, not worth logging
+                held[i["id"]] = {"title": i["title"], "outlet": i.get("outlet", ""), "reason": reason}
+            continue
+        if date_of:
+            if opened == MAX_LINKS:
+                break
+            opened += 1
+            reason, found = date_problem(i, date_of)
+            if reason:
+                if held is not None:
+                    held[i["id"]] = {"title": i["title"], "outlet": i.get("outlet", ""), "reason": reason,
+                                     **({"dated": found, "url": i["url"]} if found else {})}
+                continue
         out.append(i)
-        used.add(source_of(i))
         if len(out) == n:
             break
     return out
 
 
-MAX_AGE_HOURS = 48   # a story older than this isn't news to post
-
-
-def new_top(items: list[dict], posted: dict, n: int = TOP, stories: dict | None = None,
-            now: dt.datetime | None = None) -> list[dict]:
-    """The n highest-ranked stories not posted before, from n different sources. Agency notices (WHO, PAHO, CDC,
-    ECDC) are left out: their titles ("Nipah virus infection-India") don't read as posts. So are sites not known as
-    news outlets (tier other), stories older than MAX_AGE_HOURS, and another outlet's headline for news already
-    posted ("Two more Pennsylvanians die from measles" after "Pennsylvania confirms 2 more measles deaths")."""
-    from .news import story_twin
-    done = list((stories or {}).values())
-    cut = ((now or now_utc()) - dt.timedelta(hours=MAX_AGE_HOURS)).isoformat()
-    ok = [i for i in items if i["id"] not in posted and i.get("tier") not in ("agency", "other")
-          and i.get("published_at", cut) >= cut
-          and not (i.get("pathogens") and any(d.get("pathogens") and story_twin(i, d) for d in done))]
-    return top_by_source(ok, n)
+def log_held(state: dict, held: dict, now: dt.datetime, cutoff: str) -> None:
+    """Keep what was turned away and why, next to what was posted, so the rules can be checked."""
+    old = {k: v for k, v in state.get("held", {}).items() if v.get("at", "") >= cutoff}
+    for k, v in held.items():
+        if k not in old or v["reason"] == "old article":
+            old[k] = {**v, "at": now.isoformat()}
+        log.info("bluesky: held %s: %s", v["reason"], v["title"])
+    state["held"] = {k: v for k, v in old.items() if k not in state["posted"]}
 
 
 class Client:
@@ -158,7 +243,7 @@ def build_record(text: str, site: dict, thumb: dict | None, now: dt.datetime, fa
 
 
 def run(news_path: Path = PROCESSED / "news.json", state_path: Path = STATE, client: Client | None = None,
-        env: dict | None = None) -> dict | None:
+        env: dict | None = None, date_of=None) -> dict | None:
     env = os.environ if env is None else env
     handle, password = env.get("BSKY_HANDLE", ""), env.get("BSKY_APP_PASSWORD", "")
     if client is None and not (handle and password):
@@ -180,7 +265,16 @@ def run(news_path: Path = PROCESSED / "news.json", state_path: Path = STATE, cli
             if k in known:
                 state["stories"][k] = {"title": known[k]["title"], "pathogens": known[k].get("pathogens", []),
                                        "location": known[k].get("location", "")}
-    fresh = new_top(items, state["posted"], stories=state["stories"], now=now)
+    held: dict[str, dict] = {}
+    old = {k for k, v in state.get("held", {}).items() if v.get("reason") == "old article"}   # checked once is enough
+    items = [i for i in items if i["id"] not in old]
+    pick = lambda check: new_top(items, state["posted"], stories=state["stories"], now=now, held=held, date_of=check)
+    if date_of or not (handle and password):
+        fresh = pick(date_of)
+    else:
+        with article_date.Reader() as reader:
+            fresh = pick(reader)
+    log_held(state, held, now, cutoff)
     if not fresh:
         log.info("bluesky: no unposted stories left")
         write_json(state_path, state)

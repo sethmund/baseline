@@ -207,6 +207,9 @@ def us_city_terms() -> list:
 US_RX = re.compile(r"\bU\.S\.|\bUS\b|\bUnited States\b|\bAmericans?\b")
 
 
+WORLD_BODY = re.compile(r"\bWHO\b|\bW\.H\.O\.|\bUNICEF\b|\bU\.?N\.? |\bUnited Nations\b|\bAfrica CDC\b")   # their news isn't the outlet's country
+
+
 def is_us(location: str, title: str) -> bool:
     return location in STATES or location.endswith(" County") or bool(US_RX.search(NAMED_FOR_PLACE.sub(" ", title)))
 
@@ -597,7 +600,7 @@ CONTINENTS = {"Africa", "Asia", "Europe", "Latin America"}
 def place(title: str, domain: str, outlet: str, tier: str, cfg: dict, countries) -> str:
     """The headline's place; failing that, a foreign outlet's country. Agencies (WHO, PAHO) stay unplaced."""
     loc = find_location(title, countries)
-    if loc or tier == "agency" or US_RX.search(NAMED_FOR_PLACE.sub(" ", title.replace("US$", " "))):   # "US cuts to HIV funds": not the outlet's country
+    if loc or tier == "agency" or WORLD_BODY.search(title) or US_RX.search(NAMED_FOR_PLACE.sub(" ", title.replace("US$", " "))):   # "US cuts to HIV funds": not the outlet's country
         return loc
     return outlet_country(domain, outlet, cfg, countries)
 
@@ -642,6 +645,21 @@ def below_min(i: dict, cfg: dict) -> bool:
     news; it doesn't lower the bar a story must clear to be listed at all."""
     favor = cfg.get("local_favor", 0.0) if i.get("tier") == "local" else 0.0
     return i["score"] - favor < cfg["min_score"]
+
+
+_AGENCY = r"(?:u\.?s\.? )?(?:cdc|fda|acip|hhs|nih)"
+AGENCY_ACTION = re.compile(
+    rf"^(?:the )?{_AGENCY}(?:(?:, | and |, and | & |/){_AGENCY})*(?:'s)?(?: (?:vaccine )?(?:advis(?:ers|ors|ory \w+)|panel|committee|officials))? "
+    r"(?:recommend|paus|approv|authori[sz]|recall|warn|revok|withdr[ae]w|end|drop|chang|updat|vot|urg|advis|call|halt|suspend|"
+    r"limit|restrict|lift|add|remov|issu|announc|clear|grant|reject|den(?:y|ies)|back|endors|delay|shorten|expand|say|to )", re.I)
+
+
+def lone_agency_story(i: dict) -> bool:
+    """A national CDC or FDA action that only one local outlet has. Real ones are everywhere within hours; a lone one is
+    usually an old article Google News gave today's date (a 2021 Johnson & Johnson vaccine pause, listed in Dec 2026).
+    A headline that names a place is that outlet's own local story."""
+    return (i.get("topic") == "policy" and i.get("tier") == "local" and not i.get("related") and not i.get("location")
+            and bool(AGENCY_ACTION.search(i["title"])))
 
 
 def old_death_report(i: dict, pairs: dict, cfg: dict) -> str:
@@ -886,6 +904,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if title_key in seen_titles and not (
                 same and cfg["tier_rank"].get(tier_of(domain, cfg, r.get("outlet", "")), 1) > cfg["tier_rank"].get(same["tier"], 1)):
             st["urls"][canon] = now.isoformat()   # a copy from a better source (AP's own site) goes on to replace it
+            if same and domain != same["domain"] and lone_agency_story(same):
+                same["related"] += 1   # a second outlet has it, so it isn't held back below
             drop(r, "duplicate_headline", (same or {}).get("outlet", ""))
             continue
         hay = r["title"] + " " + r.get("text", "")
@@ -1081,6 +1101,14 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         kept[item["id"]] = item
         seen_titles[title_key] = item["id"]
 
+    for k in [k for k, i in kept.items() if lone_agency_story(i)]:
+        i = kept[k]
+        ov = overrides.get(i["url"]) or overrides.get(canonical_url(i["url"])) or {}
+        if not ov.get("pin"):
+            drop(i, "one_local_outlet", "a CDC or FDA action no other outlet has yet", score=i["score"])
+            st["urls"].pop(canonical_url(i["url"]), None)   # looked at again next run, when others may have it
+            del kept[k]
+
     # coverage: a story many outlets are reporting ranks a little higher (capped)
     for i in kept.values():
         base = i.setdefault("base_score", i["score"])
@@ -1211,11 +1239,20 @@ def show_dropped(term: str = "", path: Path = DROPPED) -> list[dict]:
     return hits
 
 
+def old_articles(path: Path = STATE.parent / "bsky_posted.json", days: int = 30) -> dict:
+    """Stories the Bluesky check opened and found to be a month old or more: hidden here too. A shorter gap can be an
+    outlet updating a running story, which is fine on the news page."""
+    held = load_json(path).get("held", {}) if path.exists() else {}
+    return {v["url"]: {"hide": True} for v in held.values() if v.get("url") and v.get("dated")
+            and (dt.datetime.fromisoformat(v["at"]).date() - dt.date.fromisoformat(v["dated"])).days >= days}
+
+
 def run(fetch=http_get, out_dir: Path = PROCESSED, state_path: Path = STATE) -> list[dict]:
     cfg = load_json(CONFIG / "news.json")
     ov_path = CONTENT / "news_overrides.json"
     overrides = load_json(ov_path).get("overrides", {}) if ov_path.exists() else {}
     now = now_utc()
+    overrides = {**old_articles(), **overrides}
     raw, errors = fetch_all(cfg, fetch)
     st = load_state(state_path)
     # stories an earlier run dropped for their score are looked at again (runs before this rule marked them seen)
