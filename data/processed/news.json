@@ -311,6 +311,30 @@
     "base_score": 6.0
   },
   {
+    "id": "58eb0aa7e59f",
+    "title": "Measles cases in Michigan hit 100",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UbzQyR0JwbVB4MFpWaEcxblRvRThjOGJrc0EzdVBoeHdqRUFDR0dKdUlrRDZkZFJMcy1HQXJyU0dTT2I0cDV3c0hGWFpHUmV5UWRHQzhsZnFxV21VdkVmM1dLdF81dnJqYlVJVDZXcDdwVDAweE5VVG5BdlI?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-24T17:07:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Michigan",
+    "score": 6.0,
+    "is_novel": false,
+    "related": 4,
+    "score_reasons": [
+      "us",
+      "milestone"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "c1c6af58c603",
     "title": "Number of rabies cases is up in Maine compared to recent years, still below average",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEVyenZjMDBOSGtxSVlFbXNqQ1BCMF95blFTSXBDSlI3T3otQXBfN0N1cDdCYmYzR2ZzREFYQTlVdW56M2JWVTVLaTlXQkFSSEtteTVNN2I0b2Q3UE1pT0hXRjA0azdRN0YwWnQwek1MeXcyR0dwZHloZS1GeVozeklJVE1Eb2hEYVZmbzRsYTJwOVFkdG45NjFwVFBPSVpFWENV?oc=5",
@@ -333,30 +357,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
-  },
-  {
-    "id": "58eb0aa7e59f",
-    "title": "Measles cases in Michigan hit 100",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UbzQyR0JwbVB4MFpWaEcxblRvRThjOGJrc0EzdVBoeHdqRUFDR0dKdUlrRDZkZFJMcy1HQXJyU0dTT2I0cDV3c0hGWFpHUmV5UWRHQzhsZnFxV21VdkVmM1dLdF81dnJqYlVJVDZXcDdwVDAweE5VVG5BdlI?oc=5",
-    "domain": "cbsnews.com",
-    "outlet": "CBS News",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-24T17:07:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Michigan",
-    "score": 5.75,
-    "is_novel": false,
-    "related": 3,
-    "score_reasons": [
-      "us",
-      "milestone"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   },
   {
     "id": "b9abdbc047bc",
@@ -603,6 +603,30 @@
       "Salmonella"
     ],
     "location": "Virginia",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
+  },
+  {
+    "id": "869088807be8",
+    "title": "CDC issues warning as mpox cases rise nationwide",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTzJ2X0lOc2FtUGI3eVZveGlPNW9Nc3lxR3p4Y0gwT2RKN0ZRTnl0WlU5NFZacWQ1QVB0RElXQlJHVWN6Sm9qWWFjQm12TlFuWTlOYVRnc0dTSWRvZUFJUzFmbGpwWmxiajlsd0JoZWdBR2xRa3FSb24td0ZkZmZ2VEs0T0VkclVScmxTX281TmljSUp2TlQtMkJlTjVQSkVFUklzX1I3d2tKaDFVaWfSAcIBQVVfeXFMTV9semtqN0pEeGtnZUdtVkF4bUdIakU4UnFBc18xaHotYi1hd01UVVUzMXpWZzZ4eVJnNlVOSFl6dkE5TW1wNXh6YzhtbmtES0VLSkQ4RGhpejFWVE03dXpFUy13MmxkZlBqcjdzUkV4TlJuR0dwVWRwclBaQjFaUy1iOWVpRXNZemkxOE9EeTdEcmVlcnQtS0ZjdHZKTGg3dUN2Um1rdXVtUDI4b3k4RTlveHk3RjdpbGZ0QmpTblg3MUE?oc=5",
+    "domain": "wsbradio.com",
+    "outlet": "95.5 WSB",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-23T16:15:52+00:00",
+    "pathogens": [
+      "Mpox"
+    ],
+    "location": "",
     "score": 6.5,
     "is_novel": false,
     "related": 0,
@@ -1035,6 +1059,28 @@
     "base_score": 4.5
   },
   {
+    "id": "d983d23d5061",
+    "title": "New York expands vaccine requirements for children who go to summer camps",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnp4RF9QSENPaUdoTzVGQ0wyUzludWxPYWxlaFdjZ2dGb0p1RFpFc0lmWEFTOGZNc1BFR3IyQlBidTBXNDlleF83dWh1dGhLN3puQV82XzNtM2oxSEN6SWJIRDFGMERsMEdhS2tVOTUzZjkyb2pnVVlNNVhLT1EyeEp0Y0VHUlgwb2szR3dFa3NzNkR3Y0tPcnBZQUY5Q3FZWUllUGx1ckZqWG1rbXZjbXdZRlA?oc=5",
+    "domain": "baltimoresun.com",
+    "outlet": "Baltimore Sun",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-22T12:59:27+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.5
+  },
+  {
     "id": "7507b534a272",
     "title": "Study finds just two doses of HPV vaccine offer sufficient protection for women",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYllfY3NxaS11TXpvY0IyTjdhMlVZQzZQTmZZNGhGRHdJUHVoMVl5cF9VWTlBRVZ5b052Y0pmemRSTHNzdllMZmU0MVVmNjNQcFVveGhYZF85aHVZeVZzbGxXb2ZSaFpHSFV3TGZsMklISFhqeVdvWm45RHY0a0R3cXpIVFdfdmg2SWhBYkl4RQ?oc=5",
@@ -1056,28 +1102,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
-  },
-  {
-    "id": "d983d23d5061",
-    "title": "New York expands vaccine requirements for children who go to summer camps",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnp4RF9QSENPaUdoTzVGQ0wyUzludWxPYWxlaFdjZ2dGb0p1RFpFc0lmWEFTOGZNc1BFR3IyQlBidTBXNDlleF83dWh1dGhLN3puQV82XzNtM2oxSEN6SWJIRDFGMERsMEdhS2tVOTUzZjkyb2pnVVlNNVhLT1EyeEp0Y0VHUlgwb2szR3dFa3NzNkR3Y0tPcnBZQUY5Q3FZWUllUGx1ckZqWG1rbXZjbXdZRlA?oc=5",
-    "domain": "baltimoresun.com",
-    "outlet": "Baltimore Sun",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-22T12:59:27+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.5
   },
   {
     "id": "bc6f02c9c855",
@@ -1371,28 +1395,5 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.5
-  },
-  {
-    "id": "78412ce553d2",
-    "title": "An Giang proactively prevents the risk of HIV infection.",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5",
-    "domain": "vietnam.vn",
-    "outlet": "Vietnam.vn",
-    "tier": "other",
-    "tier_w": 0.0,
-    "published_at": "2026-12-24T06:56:44+00:00",
-    "pathogens": [
-      "HIV"
-    ],
-    "location": "Vietnam",
-    "score": 3.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.0
   }
 ]
