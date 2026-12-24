@@ -101,7 +101,9 @@
     "e0b2bc1a3cd4": "2026-12-24T14:38:05+00:00",
     "c3b8f89c3d24": "2026-12-24T14:38:05+00:00",
     "5e8a6c4bac16": "2026-12-24T17:38:01+00:00",
-    "64809fd05687": "2026-12-24T17:38:01+00:00"
+    "64809fd05687": "2026-12-24T17:38:01+00:00",
+    "0039ecb748d2": "2026-12-24T20:38:10+00:00",
+    "4bd236add175": "2026-12-24T20:38:10+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -706,7 +708,29 @@
         "COVID-19"
       ],
       "location": "Australia"
+    },
+    "0039ecb748d2": {
+      "title": "Quick Takes: Fighting in DR Congo complicates Ebola containment, Wisconsin reports RSV death, 50 new NWS cases",
+      "pathogens": [
+        "Ebola",
+        "RSV"
+      ],
+      "location": "Wisconsin"
+    },
+    "4bd236add175": {
+      "title": "France free of bird flu, minister says",
+      "pathogens": [
+        "H5N1"
+      ],
+      "location": "France"
     }
   },
-  "held": {}
+  "held": {
+    "76b20adeb723": {
+      "title": "Parents say Three Village schools rejected vaccine exemption for 5-year-old after brain surgery",
+      "outlet": "News12 | Long Island",
+      "reason": "only one local outlet has it",
+      "at": "2026-12-24T20:38:10+00:00"
+    }
+  }
 }
