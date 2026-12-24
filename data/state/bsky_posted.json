@@ -99,7 +99,9 @@
     "084db79ee155": "2026-12-24T11:37:54+00:00",
     "41b196ccd6d5": "2026-12-24T11:37:54+00:00",
     "e0b2bc1a3cd4": "2026-12-24T14:38:05+00:00",
-    "c3b8f89c3d24": "2026-12-24T14:38:05+00:00"
+    "c3b8f89c3d24": "2026-12-24T14:38:05+00:00",
+    "5e8a6c4bac16": "2026-12-24T17:38:01+00:00",
+    "64809fd05687": "2026-12-24T17:38:01+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -690,6 +692,21 @@
       "title": "CDC, FDA recommend pause of Johnson and Johnson vaccine after six people develop blood clots",
       "pathogens": [],
       "location": ""
+    },
+    "5e8a6c4bac16": {
+      "title": "More live-market avian flu detections in Los Angeles; cases mount in Florida, South Dakota, Utah",
+      "pathogens": [
+        "Influenza"
+      ],
+      "location": "South Dakota"
+    },
+    "64809fd05687": {
+      "title": "New COVID variant 'a little more transmissable'",
+      "pathogens": [
+        "COVID-19"
+      ],
+      "location": "Australia"
     }
-  }
+  },
+  "held": {}
 }
