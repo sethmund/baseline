@@ -95,7 +95,9 @@
     "0a62fb477718": "2026-12-23T20:38:01+00:00",
     "21522962e0c2": "2026-12-23T20:38:01+00:00",
     "e19b72ad1bb4": "2026-12-24T08:38:00+00:00",
-    "c843ed83861d": "2026-12-24T08:38:00+00:00"
+    "c843ed83861d": "2026-12-24T08:38:00+00:00",
+    "084db79ee155": "2026-12-24T11:37:54+00:00",
+    "41b196ccd6d5": "2026-12-24T11:37:54+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -660,6 +662,20 @@
         "Measles"
       ],
       "location": "Van Buren County"
+    },
+    "084db79ee155": {
+      "title": "UK records one death in mango Salmonella outbreak",
+      "pathogens": [
+        "Salmonella"
+      ],
+      "location": "United Kingdom"
+    },
+    "41b196ccd6d5": {
+      "title": "Oregon health officials aim at regaining elimination status as measles outbreak spreads",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Oregon"
     }
   }
 }
