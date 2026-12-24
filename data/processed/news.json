@@ -146,6 +146,32 @@
     "base_score": 9.5
   },
   {
+    "id": "0039ecb748d2",
+    "title": "Quick Takes: Fighting in DR Congo complicates Ebola containment, Wisconsin reports RSV death, 50 new NWS cases",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNzNwU1JTLWpUa1pfeDBDRUFiLTBGcXNmTWtqa2FuamhVamxFMXloM2RuRy04LTVPMlZ5X3drZE1QM1BPaXpFNTRZOFBVWDF3WGJEb21FUUZfaDhoV3VKd09mZGJVeHg4cng0MElVZFhqM3BaaTBFaWpBczRsNWtQWE93blFTZEtRcnJZTUZ1OXNMb0RLZUFUbS1iQUdvN213NW45dnZTU3ZRalgycXRGcHl1N29nLXM2T0d6bDZDVHo?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-23T17:02:58+00:00",
+    "pathogens": [
+      "Ebola",
+      "RSV"
+    ],
+    "location": "Wisconsin",
+    "score": 10.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 10.0
+  },
+  {
     "id": "4bd4311e9435",
     "title": "DRC: Over 400 suspected cholera cases and five deaths were recorded within a single week in South Kivu",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YMlA1ZDk5Skp1SDVMN3otSy1FdUN2WFR1UWNaQ3RiekMxeEZwSDA1UGtTSmRhZ3BRNUYyRTJBS1A3ZEotMTM0OW9Temk1Vkw3VF96Sm1JaW9RTTZEd2pzRUVkamxKMFp4NndnMy1fdnhwYWtjNXJwOEE3RVZuUQ?oc=5",
@@ -168,29 +194,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
-  },
-  {
-    "id": "4e5086d5885a",
-    "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzeDJaQ2pTdmlPcHM2MzVlNDNyb2dlYzE1TkJ4VU9Tb2doc1Q5S2NuYTdhMnpWcEhuSno2VEw3TkRldEw2X2RSS1VOeUd5WHBPOHBNbVczQQ?oc=5",
-    "domain": "un.org",
-    "outlet": "UN News",
-    "tier": "agency",
-    "tier_w": 4.0,
-    "published_at": "2026-12-23T10:43:21+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Kenya",
-    "score": 9.0,
-    "is_novel": false,
-    "related": 36,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.0
   },
   {
     "id": "76b20adeb723",
@@ -237,6 +240,29 @@
     "ref": "",
     "topic": "",
     "base_score": 6.5
+  },
+  {
+    "id": "b9abdbc047bc",
+    "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15ejltdjlIZ3FiRER5THhLX1hPYkpNc19uWWZfT0FzNEFoWlgyVndOV2RTN0hDV2NFeHJ5TFNsUnFVRXNheVlCNlo2T2pXdFA4bHRibFZNQQ?oc=5",
+    "domain": "un.org",
+    "outlet": "UN News",
+    "tier": "agency",
+    "tier_w": 4.0,
+    "published_at": "2026-12-24T10:55:49+00:00",
+    "pathogens": [
+      "Polio"
+    ],
+    "location": "Sudan",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 5.5
   },
   {
     "id": "4bd236add175",
@@ -323,9 +349,9 @@
       "Measles"
     ],
     "location": "Michigan",
-    "score": 6.0,
+    "score": 6.25,
     "is_novel": false,
-    "related": 4,
+    "related": 5,
     "score_reasons": [
       "us",
       "milestone"
@@ -357,29 +383,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
-  },
-  {
-    "id": "b9abdbc047bc",
-    "title": "War-torn Sudan launches polio vaccine drive in 12 states",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15ejltdjlIZ3FiRER5THhLX1hPYkpNc19uWWZfT0FzNEFoWlgyVndOV2RTN0hDV2NFeHJ5TFNsUnFVRXNheVlCNlo2T2pXdFA4bHRibFZNQQ?oc=5",
-    "domain": "un.org",
-    "outlet": "UN News",
-    "tier": "agency",
-    "tier_w": 4.0,
-    "published_at": "2026-12-24T10:55:49+00:00",
-    "pathogens": [
-      "Polio"
-    ],
-    "location": "Sudan",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.5
   },
   {
     "id": "21522962e0c2",
@@ -474,30 +477,6 @@
     "base_score": 6.5
   },
   {
-    "id": "14b73dc291ac",
-    "title": "Deadly Valley fever outbreak at California solar farm exposes gaps in worker protections",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVkt3ck1TQWJ1NmZaWlRpLUN4dk5ZclVkWmtLVG1HSkxBQ2llMTNUUndFSk1UMS1BT2hhT2haOFRXeWlnUnRPYTJPU3JHN0oxWjlWNmlFdlEwSkRPd2lnZWxaNEx2VUt3dkc1N1NNYzBqeWZJU0hFR3JNTHlzWjNDbkxxOHppNXVweFFldEF4N3hCRUpHTGhlSWZwOFp3VHAtVy1QdEpjWXdfelA4RFhjekNKLTdSRHJ6WUVRVG1rQQ?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-23T15:33:00+00:00",
-    "pathogens": [
-      "Coccidioidomycosis"
-    ],
-    "location": "California",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
     "id": "76d55c02e009",
     "title": "Rising flu, Covid and RSV cases prompt Tennessee doctors to warn of holiday 'triple-demic'",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMXhaakJwNzdJSnpUZmRsSXBTdnZabTNXMTV2QTNWdUVnYzFNNFY0SDlXS0FjTHZVVUpQSzZURU5LZmNlaHhPLXVqdnpfdW5mTVluVFNqS2NaMWNZR043bVhhZVdYWllKV24wdWUwNHh0emJnd0VfUGFmYktzUlUxWWlKMV9iNmRDSHp5VFMyRUlMT0FldkZMdU1BNHhGRnR5a3UzUWVqQmQ3RXdZTC1mODhYVmxmTDhnNzNXbDhZSmE?oc=5",
@@ -547,6 +526,27 @@
     "base_score": 4.5
   },
   {
+    "id": "d7d2f6bb0dff",
+    "title": "USAID under fire! Trump's biggest foreign aid shake-up and the fallout of 2026",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNR050VEF0TWZvSnN4VWh3NFFFVW1KeU9KcTR5bGdDQ1gzVGNtUjBHRUlkMXpNSEdIQjlrNjFhWUtXZDZ3a1h0ajRmZDNXU0RSeGlUQnQ0M0J1T1JhRmhVRDFnbnJWZkVLc3VOSThLV09XWDJtaHhiUXY1M2ZpUnJfcmRtMGxNWHNEdnJzeGdnaWhqdlQwakhhNXZScnUwZmtybXdPSXM3aVNWdFF2UjdvVzdfRXVjcEJZdGN0STY1UWxyeUNtSWZEU0NVNlh4OEhxd0tTTXhnSjc2enZJS2VyM3FLVjBWaWlkVm9YeU5KUdIB9AFBVV95cUxNd0pzcW9QUXQ5dXF3V1lqcUluNm1hajZGTEtzX3ZqY01IWlVYYjB0bmwzRVVXMG1UNGFRbmR3TGNOUXNuWDlyVm9SMzczZDdnemRwbGFnTkJ2RXctR21NVEg1aW5sVl9aN1BMWVNSZDJ0S3FXWkNFczFMcmI0RUVzanQ0bi0yVV9COFJNN0k3c3pkRV94TGluU0dRNVJxYlFKcFpvdG1kZ2ZPV3drUkdsc3NSYk1hQkFEN0F6c09CQ0s2My1HUldzQWdmUGFvYzVfUlVYdzJnM3RaZzEzTDkyVWNHVGhfRXBwR1FhOWJiOGhsSlpX?oc=5",
+    "domain": "economictimes.com",
+    "outlet": "The Economic Times",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-24T15:17:49+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
     "id": "d2bd6832b300",
     "title": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOHF0RXJ3ZDdtQTg3ZXVPMVFaczF5ZXJIMDNoMnR5cUg1Y1FiWC1vTExhS0xldzFWZHBlNm8tbWlEazRydHM0Tkw0aTI2aWdiMlBKeDd4Uy1yY0lYalVhZG1GSmhrLTI2Z1Nia2RVaVp1NFhsSEg1LXNYSTljRGRoVGh4U0xOS3lGMFItMXBmV2J5Q2JPeWpuSS1CaGpFSEk2bXZNQWtzZ25ld2ZqclNRWTdnX292dmFGX0dnN1BUU2NlaVVJV2xNTHB5YTNRaUxiWUFfdUh4cXZubHdIZ2pESA?oc=5",
@@ -568,27 +568,6 @@
     "ref": "",
     "topic": "",
     "base_score": 4.5
-  },
-  {
-    "id": "d7d2f6bb0dff",
-    "title": "USAID under fire! Trump's biggest foreign aid shake-up and the fallout of 2026",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNR050VEF0TWZvSnN4VWh3NFFFVW1KeU9KcTR5bGdDQ1gzVGNtUjBHRUlkMXpNSEdIQjlrNjFhWUtXZDZ3a1h0ajRmZDNXU0RSeGlUQnQ0M0J1T1JhRmhVRDFnbnJWZkVLc3VOSThLV09XWDJtaHhiUXY1M2ZpUnJfcmRtMGxNWHNEdnJzeGdnaWhqdlQwakhhNXZScnUwZmtybXdPSXM3aVNWdFF2UjdvVzdfRXVjcEJZdGN0STY1UWxyeUNtSWZEU0NVNlh4OEhxd0tTTXhnSjc2enZJS2VyM3FLVjBWaWlkVm9YeU5KUdIB9AFBVV95cUxNd0pzcW9QUXQ5dXF3V1lqcUluNm1hajZGTEtzX3ZqY01IWlVYYjB0bmwzRVVXMG1UNGFRbmR3TGNOUXNuWDlyVm9SMzczZDdnemRwbGFnTkJ2RXctR21NVEg1aW5sVl9aN1BMWVNSZDJ0S3FXWkNFczFMcmI0RUVzanQ0bi0yVV9COFJNN0k3c3pkRV94TGluU0dRNVJxYlFKcFpvdG1kZ2ZPV3drUkdsc3NSYk1hQkFEN0F6c09CQ0s2My1HUldzQWdmUGFvYzVfUlVYdzJnM3RaZzEzTDkyVWNHVGhfRXBwR1FhOWJiOGhsSlpX?oc=5",
-    "domain": "economictimes.com",
-    "outlet": "The Economic Times",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-24T15:17:49+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
   },
   {
     "id": "50847d617c92",
@@ -639,30 +618,6 @@
     "base_score": 6.5
   },
   {
-    "id": "c17abe5ea4ed",
-    "title": "2 cases of measles confirmed in Big Horn County",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQklkdFQ3cGkwNTg1WFV4V09GM2szdFVlVXdjVlBPMlN5TTAzZ0VITm8zZGlfaFdTNEZtYnZ4QTFFVUJZdGU5SURlb3FqcXhndzhIWjR6ZnJOWE1OclprdTFVUFBSeWc1VzNsYzI3Ynh1M2Nac19kVDMwYzBaN3pXZzBzQ0hDdnc?oc=5",
-    "domain": "county17.com",
-    "outlet": "County 17",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-23T21:46:58+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Big Horn County",
-    "score": 8.0,
-    "is_novel": true,
-    "related": 2,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
     "id": "00ca13600f39",
     "title": "Listeria Concerns Cap A Troubling Year For Salad Greens: Recall Roundup",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZUR6QTQ2UGdQbldRWWtIQWlnaXNROUl6bEFfQ0p6bktSWHlBQjdxdmkzWWUzNG16aHZjd1ExVXBtYlNWVlpQUDV1NUgwTXN4U1BKbUN6ZHlXaUp5OGtJUXdFWjJibEdTZW9HenlXTFJqckVvTktRcEo4OFN0M3poeXJhZWp1Y2FkeUpLajAyNkNjYUFKd0tfb3owQU1WbFFreGfSAbsBQVVfeXFMT3RadWtpa19EV2I2RGRFMV9jS01JVGdYWnF5amJ3U3FGRnB1Mm5UdFdrQ2JZM1ZKZFo2RmV5b3VDYlFVdmdsbGJiRjdMQzdZTGNHejZRbENvYVAxaFVYRXl3amVXOVZqY0ZOVE9lNEpWTlI1Z1dtZHBPS1ViTlFSdk9QUXJ2ZkpkNTBwLUFlUVdJeXBLVndfWlBuQWJQakZTUGlBQnRZR0NwSTB5X282Ym1EZGlUcjlXRmxqYw?oc=5",
@@ -708,6 +663,30 @@
     "ref": "",
     "topic": "",
     "base_score": 8.5
+  },
+  {
+    "id": "c17abe5ea4ed",
+    "title": "2 cases of measles confirmed in Big Horn County",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQklkdFQ3cGkwNTg1WFV4V09GM2szdFVlVXdjVlBPMlN5TTAzZ0VITm8zZGlfaFdTNEZtYnZ4QTFFVUJZdGU5SURlb3FqcXhndzhIWjR6ZnJOWE1OclprdTFVUFBSeWc1VzNsYzI3Ynh1M2Nac19kVDMwYzBaN3pXZzBzQ0hDdnc?oc=5",
+    "domain": "county17.com",
+    "outlet": "County 17",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-23T21:46:58+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Big Horn County",
+    "score": 8.0,
+    "is_novel": true,
+    "related": 2,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
   },
   {
     "id": "c8d1b3765b35",
@@ -778,6 +757,30 @@
     "base_score": 7.5
   },
   {
+    "id": "14b73dc291ac",
+    "title": "Deadly Valley fever outbreak at California solar farm exposes gaps in worker protections",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVkt3ck1TQWJ1NmZaWlRpLUN4dk5ZclVkWmtLVG1HSkxBQ2llMTNUUndFSk1UMS1BT2hhT2haOFRXeWlnUnRPYTJPU3JHN0oxWjlWNmlFdlEwSkRPd2lnZWxaNEx2VUt3dkc1N1NNYzBqeWZJU0hFR3JNTHlzWjNDbkxxOHppNXVweFFldEF4N3hCRUpHTGhlSWZwOFp3VHAtVy1QdEpjWXdfelA4RFhjekNKLTdSRHJ6WUVRVG1rQQ?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-23T15:33:00+00:00",
+    "pathogens": [
+      "Coccidioidomycosis"
+    ],
+    "location": "California",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "3fa8e336953f",
     "title": "Catholic Bishops Clash With Texas Over School Vaccine Rules",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZF94T0F4MmROaXIzTElWN1E1TDhhZE9EZWFMTEY3dDhEaS00YXB1SGh4OXQ2UnRJUTlyaVJNX3dxZlR1QllvQmFXTzR4QkltYTRfeWdONTRSTUsxWGQ3TkZDa2JTZ09oM3lISnBDdmVOa1hrcVBxbU9JX3pQbC12bFIwLUVwNGFHQlBfemQ4OEppeUZGM3cyRA?oc=5",
@@ -800,26 +803,27 @@
     "base_score": 5.0
   },
   {
-    "id": "2330a66989a1",
-    "title": "Eliminating religious vaccine exemptions can boost kindergarten immunization rates, analysis finds",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZWhhRWhnSmhBazBYcEV0bHh1TnF4ZUZqWVVkMmtKZG9MYlIxYnItUFZwd1Y0aXVPa1M3ZjRmNmh2X1A0SFFkWVFOeHpPdFc4LVcwaktnd2xSbHNsTmxzYjZLV0VOMDI3UHQ2S3k0S3pkTmR3dW9mQVZzWm5KM0czRm1wS0NicTVqX0o3UHBveTE1M3ZmenJHXzdYRHZOVUk2V0NtT194TUlVNGItYkpHOC1fS3VLR0xYbFR4Q2tYX2FFdw?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
+    "id": "a1c4e496244a",
+    "title": "Pneumococcal Vaccine Status: Tools Pharmacists Can Use",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSURsREs3bFVQclJDbkw1WWt3eVlleVloelB4ZmY5SDctbE0yQ1VyeDB0ajBRODhFeHBUVEN6d21XQXRxTDd2U3luaTRHVjRrUjAtZEh0ZTZVM3N5VXhiRFM4N0ZoTGhvZ3JUbXJYVnVKaVdOcHNLOGxjbmZocTJpUl90QURva2FIZ0J5dkstWXdyZw?oc=5",
+    "domain": "pharmacytimes.com",
+    "outlet": "Pharmacy Times",
+    "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-23T19:59:00+00:00",
-    "pathogens": [],
+    "published_at": "2026-12-23T15:10:12+00:00",
+    "pathogens": [
+      "Pneumococcal"
+    ],
     "location": "",
-    "score": 6.5,
+    "score": 4.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "policy",
-      "policy_topic"
+      "us"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 6.5
+    "base_score": 4.5
   },
   {
     "id": "010d32bcab4f",
@@ -844,29 +848,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
-  },
-  {
-    "id": "a1c4e496244a",
-    "title": "Pneumococcal Vaccine Status: Tools Pharmacists Can Use",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSURsREs3bFVQclJDbkw1WWt3eVlleVloelB4ZmY5SDctbE0yQ1VyeDB0ajBRODhFeHBUVEN6d21XQXRxTDd2U3luaTRHVjRrUjAtZEh0ZTZVM3N5VXhiRFM4N0ZoTGhvZ3JUbXJYVnVKaVdOcHNLOGxjbmZocTJpUl90QURva2FIZ0J5dkstWXdyZw?oc=5",
-    "domain": "pharmacytimes.com",
-    "outlet": "Pharmacy Times",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-23T15:10:12+00:00",
-    "pathogens": [
-      "Pneumococcal"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
   },
   {
     "id": "d2d7b6379910",
@@ -916,28 +897,27 @@
     "base_score": 5.0
   },
   {
-    "id": "0ccb9af0c788",
-    "title": "Flu and COVID rates falling but much higher than Christmas last year",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmgwN1Z6RkpQaEo0SkxVaXJKamxIbjdIVl8wOTZXUl9pQUdKRzN1X2hRa1VNRHZ0R1dzNlFQNzdmS0UwVTVsZzNNSDItNDJyRWpQT3FVTXVZRE03ZWs0VGZUMzR3YmxrLU1NY2s4MC13bE94Z0FBeEpWdHJWSE41VlJ2X3hUOURRRmVXQWkya3hVZjRqOVY3R1dmRzlDRWEzQ0tYemE4cw?oc=5",
-    "domain": "sky.com",
-    "outlet": "Sky News",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-24T13:47:58+00:00",
+    "id": "4e5086d5885a",
+    "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzeDJaQ2pTdmlPcHM2MzVlNDNyb2dlYzE1TkJ4VU9Tb2doc1Q5S2NuYTdhMnpWcEhuSno2VEw3TkRldEw2X2RSS1VOeUd5WHBPOHBNbVczQQ?oc=5",
+    "domain": "un.org",
+    "outlet": "UN News",
+    "tier": "agency",
+    "tier_w": 4.0,
+    "published_at": "2026-12-23T10:43:21+00:00",
     "pathogens": [
-      "Influenza",
-      "COVID-19"
+      "Ebola"
     ],
-    "location": "",
-    "score": 5.25,
-    "is_novel": true,
-    "related": 1,
+    "location": "Kenya",
+    "score": 9.0,
+    "is_novel": false,
+    "related": 36,
     "score_reasons": [
-      "novel"
+      "policy"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 5.0
+    "base_score": 6.0
   },
   {
     "id": "dddae5b0e1a5",
@@ -984,6 +964,30 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.5
+  },
+  {
+    "id": "0ccb9af0c788",
+    "title": "Flu and COVID rates falling but much higher than Christmas last year",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmgwN1Z6RkpQaEo0SkxVaXJKamxIbjdIVl8wOTZXUl9pQUdKRzN1X2hRa1VNRHZ0R1dzNlFQNzdmS0UwVTVsZzNNSDItNDJyRWpQT3FVTXVZRE03ZWs0VGZUMzR3YmxrLU1NY2s4MC13bE94Z0FBeEpWdHJWSE41VlJ2X3hUOURRRmVXQWkya3hVZjRqOVY3R1dmRzlDRWEzQ0tYemE4cw?oc=5",
+    "domain": "sky.com",
+    "outlet": "Sky News",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-24T13:47:58+00:00",
+    "pathogens": [
+      "Influenza",
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 5.25,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
   },
   {
     "id": "a43a2f9d6d07",
@@ -1035,6 +1039,28 @@
     "base_score": 9.5
   },
   {
+    "id": "d983d23d5061",
+    "title": "New York expands vaccine requirements for children who go to summer camps",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnp4RF9QSENPaUdoTzVGQ0wyUzludWxPYWxlaFdjZ2dGb0p1RFpFc0lmWEFTOGZNc1BFR3IyQlBidTBXNDlleF83dWh1dGhLN3puQV82XzNtM2oxSEN6SWJIRDFGMERsMEdhS2tVOTUzZjkyb2pnVVlNNVhLT1EyeEp0Y0VHUlgwb2szR3dFa3NzNkR3Y0tPcnBZQUY5Q3FZWUllUGx1ckZqWG1rbXZjbXdZRlA?oc=5",
+    "domain": "baltimoresun.com",
+    "outlet": "Baltimore Sun",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-22T12:59:27+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.5
+  },
+  {
     "id": "165d942a3602",
     "title": "WI DHS on RSV, Measles outbreak",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hR0pGdVhnSmtRaDl6Wnc4WXQxMDZ4M2FodVNIZHlRMm5CdGlSamZCTHE4SXFkVnhPaEgwUlJsWTNCdkJVY3RLMnpCdjFlbU13MEhuM0dKeUw3RXE1V3YtdGRnc2NPR3hENWg1MFhlSkZUelN2?oc=5",
@@ -1057,28 +1083,6 @@
     "ref": "",
     "topic": "",
     "base_score": 4.5
-  },
-  {
-    "id": "d983d23d5061",
-    "title": "New York expands vaccine requirements for children who go to summer camps",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnp4RF9QSENPaUdoTzVGQ0wyUzludWxPYWxlaFdjZ2dGb0p1RFpFc0lmWEFTOGZNc1BFR3IyQlBidTBXNDlleF83dWh1dGhLN3puQV82XzNtM2oxSEN6SWJIRDFGMERsMEdhS2tVOTUzZjkyb2pnVVlNNVhLT1EyeEp0Y0VHUlgwb2szR3dFa3NzNkR3Y0tPcnBZQUY5Q3FZWUllUGx1ckZqWG1rbXZjbXdZRlA?oc=5",
-    "domain": "baltimoresun.com",
-    "outlet": "Baltimore Sun",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-22T12:59:27+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.5
   },
   {
     "id": "7507b534a272",
@@ -1150,28 +1154,29 @@
     "base_score": 3.5
   },
   {
-    "id": "936237535a44",
-    "title": "Two measles cases confirmed in Franklin County, 12 reported in St. Lawrence County",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS2xfNC1NUGdIN1g3YlpLX0IxWldCLUdTSDRreUhpTUM3U0MyQ0VCeERNeFVfd05JVGxYTVBwdlhaZmYwR0Vjd3N0TVFrY3hCSWZGd2tDa1NmR0h3VFRHemJHWTlEM0x6alBYbWREZGxFYzdBbktsWjJJLVJFcThtNkcwYjhPdC1hNU9NQ1g5Sk5nSHY2dHYwZGRNMDR6UG1tMm1qS2Npd0ZmV1cxb3VBRDZld0kxV1NrZzEyNQ?oc=5",
-    "domain": "mynbc5.com",
-    "outlet": "WPTZ",
+    "id": "63535157d087",
+    "title": "2 new King County measles cases in kids; CDC targets US high",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wWC1KOGwzVS1PcFc3QU5sZnhWdURWRmtMb2g2VmJDNXdrSGF1MWhPYXRGbl96a3Z6ZEZfZDhYcEk4RTZYVk9haDFSdVdQaEZDSGNIZGFIV0RxdjloTXpKVmlDdnBEbzV6VExTbEdTY1Q1ckpTZUxfVDZB0gF_QVVfeXFMT1FLRXVyamwwQkd4SEg4el8zaHplZllUZjhaM01yMFlYZWFIRk5sSG9ua3hIdC02SVhBLTNPMWMwZS16WWVGMmhyTDJ2UTBHSzFHQkozS29LQUR4TTZWX3NkaGpZazRxNEdiRzR4NGFmOTRyaU9XRng3U1NlZmE5QQ?oc=5",
+    "domain": "fox13seattle.com",
+    "outlet": "FOX 13 Seattle",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-23T22:44:00+00:00",
+    "published_at": "2026-12-22T20:39:37+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "Franklin County",
-    "score": 7.5,
+    "location": "King County",
+    "score": 12.5,
     "is_novel": true,
-    "related": 0,
+    "related": 12,
     "score_reasons": [
+      "policy",
       "us",
       "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 7.5
+    "base_score": 9.5
   },
   {
     "id": "dddbbf90dd25",
@@ -1304,6 +1309,28 @@
     "base_score": 7.5
   },
   {
+    "id": "2330a66989a1",
+    "title": "Eliminating religious vaccine exemptions can boost kindergarten immunization rates, analysis finds",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZWhhRWhnSmhBazBYcEV0bHh1TnF4ZUZqWVVkMmtKZG9MYlIxYnItUFZwd1Y0aXVPa1M3ZjRmNmh2X1A0SFFkWVFOeHpPdFc4LVcwaktnd2xSbHNsTmxzYjZLV0VOMDI3UHQ2S3k0S3pkTmR3dW9mQVZzWm5KM0czRm1wS0NicTVqX0o3UHBveTE1M3ZmenJHXzdYRHZOVUk2V0NtT194TUlVNGItYkpHOC1fS3VLR0xYbFR4Q2tYX2FFdw?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-23T19:59:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.5
+  },
+  {
     "id": "c4cd64a39bdc",
     "title": "First case of New World Screwworm confirmed in Comal County",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbllxbGV3eXB0dmxKX3RfUVNOczhBdjc4ZDVreHk5ZVRZRXQzOUJoRUFFUmVZWTNMMVAtMFBmVGJHcXBvbkJCX3FSd2VfYmtQdHBBaUNkQ0NUTEo3dGQxOERlbzRYbEUxRFlfZEFOdVd0UDV0RDZpYzE3M2xWY2JFckdlczgwVGhFUHNXVkhMNHltZ2lBTjBUb201VWJpWUVQcTVSVFFwNEZWTHRwZmM3eTh1Rmt4OHVPVmllZEJkdjVfdlpiZ29jbENoeVctZ0hkbk04eTV4LU4?oc=5",
@@ -1371,29 +1398,5 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "6699b1a22e80",
-    "title": "FDA, CDC and state officials won't answer questions about E. coli outbreak",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2lhTlB0cDUyYUh2V1lQYkdLUS1Wdl9Ya3Baal9tQnk3T3RaWjRNMV9lNVFSLTJMOVFJcVRxNnZEMjdvS1ZSblZUVWdOVnBaLTFQWHoxQ3Jmb0xDZ2xiUmxPaExMdWNPZWtiaDFMc0ozVThqcmJRWVl4R0RNN2NBZU9NNFpIZ2oweF90V1lwQkxxMmxiZjBVaTFieVZERm1ndWxIX3l3QWtLNlo1THRQUA?oc=5",
-    "domain": "foodsafetynews.com",
-    "outlet": "Food Safety News",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-23T05:09:39+00:00",
-    "pathogens": [
-      "E. coli"
-    ],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.5
   }
 ]
