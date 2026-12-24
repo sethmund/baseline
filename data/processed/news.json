@@ -14,7 +14,7 @@
     "location": "Wisconsin",
     "score": 13.0,
     "is_novel": true,
-    "related": 24,
+    "related": 39,
     "score_reasons": [
       "mortality",
       "us",
@@ -37,9 +37,9 @@
       "Salmonella"
     ],
     "location": "United Kingdom",
-    "score": 11.25,
+    "score": 11.5,
     "is_novel": true,
-    "related": 11,
+    "related": 12,
     "score_reasons": [
       "mortality",
       "novel"
@@ -47,31 +47,6 @@
     "ref": "",
     "topic": "",
     "base_score": 8.5
-  },
-  {
-    "id": "c88060d79e7f",
-    "title": "CDC unveils measles prevention plan as cases rise in southern Kentucky",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNEk2Q1d5aHZJalh0aUE0RHVuOFNVbXNFWUVJd2J6Zi1PTXBoOGpXeUtWS0NrVE1RZWFoS21MdnEyUnFLeEhCVjlyc2JseFBudmFncTBjVGRxckpOcTQ5MVU5WlQ5Y1FmTWJ3czVYc2RVVTVvNjBpMldLNHVTQVFBNXIxejQxYWNaUTRZWGQ2NW9OcTlrNVFEMGppMEZ0eWtyY0txS0JLWlhMYlHSAbABQVVfeXFMTnZscmpHclZHdEN1cmEzbXp3WERYa0dZbjJHYVN2RjcxSWFYY3BLT2Q2RFJXNGQxYXd4VE5qVXo5YTVHdnEtTGNZdkxhZEJxVVlrQWJETXJfdVZRTEt2bk84b0ZoblozTXc4amRGSjluRlQ4LTNJWHJGTlEzbjBqUWd0bkdhQVB3cDlqVzhZVkxyZTNQSTVka0psMVhudUxqRXE0QVcxREtWZ0hMUUhhX0s?oc=5",
-    "domain": "fox56news.com",
-    "outlet": "FOX 56 News",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-24T03:09:21+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Kentucky",
-    "score": 9.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 9.5
   },
   {
     "id": "5e8a6c4bac16",
@@ -98,6 +73,54 @@
     "base_score": 7.5
   },
   {
+    "id": "c843ed83861d",
+    "title": "6 confirmed measles cases in Van Buren County, more suspected, marking outbreak",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbWFpckg1eUdETGtuck1ZUno2MzA3cktKYjZCeVRGeG9PMTZNWHBFSEJ5eUhobDNnU2sxUVpNaDM5RXB6YklSd2R6WHl4UFdwN29rSXV6eVVtRG05bGlmSUdPZXRablNOUEo3NEkxbDJPNTlsZ1BHWnhlc1hibUFkR19fUzVnM3hmTHhQbnpNNWlMTGhYZHd5MjhRV3ZxQ2I3M18yMUlrOHoyQk9paG9ldGNKVXNoTGhIQ2RDVzBTRXYzMXVmWFd6SXhkQ2w4QlFZTkxLUURXd3U5S3VuUXZJYzJFNkpJa2Y2STlibm1rUng?oc=5",
+    "domain": "wzzm13.com",
+    "outlet": "WZZM13.com",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-23T19:45:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Van Buren County",
+    "score": 10.5,
+    "is_novel": true,
+    "related": 12,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
+    "id": "64809fd05687",
+    "title": "New COVID variant 'a little more transmissable'",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEVYUHJKSjF5NzlVbzJYMjhxOW1EOWNmX1RuWU5sN3RyUEJoNEcxYUN3VVY5TmgwNW84RHF5RmxFVl90U08tRzVMSF9ubkVLOWtKeWNjczdfTE5RRmlwNXpTR2IwRnpRcGtHSnlrVVZIM3FBcUJOcDNTWGdQc0RlejEwYVEwc1BHLUthYXZwcDBHTVU?oc=5",
+    "domain": "abc.net.au",
+    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-24T06:07:58+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Australia",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 2,
+    "score_reasons": [
+      "new_variant",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
+  },
+  {
     "id": "41b196ccd6d5",
     "title": "Oregon health officials aim at regaining elimination status as measles outbreak spreads",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTENNUU9LR25DTjV6SWRlU25IcmJIc0dwY3NzZGNHT185WWtCQXlxUF84c01xM0xmZk9FblhBSVdRc0hERmgyZ3EzVzQ5cVBKeFV6VFhLXzBXZnd3SFlERkxvMkJQT210eEZYUHpCTjRocTVvNUwwUzZVVXZUanRGRlMwQ3VHV1BBazBDTFNvM053enVBdzBBeG1FcTloeVIxUjdZZjZYVVpjOVl5cmN4c08xZjMyR1U?oc=5",
@@ -121,76 +144,6 @@
     "ref": "",
     "topic": "",
     "base_score": 9.5
-  },
-  {
-    "id": "aadbd5400411",
-    "title": "WHO says Covid jabs still effective",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMmdLNW04bXdWTWtMUzRRRUZvSlNySnowYXpnSURtNGNIVlV1SkVRQjhKVjhvaVEyZ1V0VlBlSk5XX2tScVgxaGpjVnpxbXlJcVpiY3dablZFT29xQy1hQmJkRUpMX2p0MFRneGtLNU5Xa0hYSGtUNnNWcC1PZTdzLVJVRlhzU1FCcG1ueEFudW1NRWx6SmpLX005Vk1wYVZn?oc=5",
-    "domain": "freemalaysiatoday.com",
-    "outlet": "Free Malaysia Today",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-24T05:17:28+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Malaysia",
-    "score": 7.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.0
-  },
-  {
-    "id": "c1558650f679",
-    "title": "WI DHS Reports RSV Death",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIdkJmRnRBazdfa0FoZ1dKd0dVRmptQ3k4UGVrSm8tLUFxaEtyWDVDOEJhYzBaUFVGRjZUTll4cHpVSDlRbGcwRlctYlRVTV8wQml3Ujh5XzAxbnJoT2xpNkh5b0p5a0NQQ3U2Sw?oc=5",
-    "domain": "715newsroom.com",
-    "outlet": "715Newsroom.com",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-24T11:25:20+00:00",
-    "pathogens": [
-      "RSV"
-    ],
-    "location": "",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.0
-  },
-  {
-    "id": "c3b8f89c3d24",
-    "title": "CDC, FDA recommend pause of Johnson and Johnson vaccine after six people develop blood clots",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNODZpRUNzdndwbFY0aVl3cU8zUDFMeU5mQ2l6dWdlN2J1T0x1dDZHV2E2QlRRcmlERXcxY0NfOFVMV0RFclFfLTIzbVRlNm53Y285dEw3X3JFU2NydEM3R2xtbV93NERTVmdZWjZ3Ry0wNC0zMjNaUXhpVnV6UFhoWUc0ZGFtZ2NfR2tYRTlkRldYMnFSZVllTFc5UW1LMDZFQnNNclVhU1Ixd0pNc1dMRVFGbVNGSjhpY3NZY2NYN1JWVjRsUzZfcGw0eFNrYlBZTEI0a0dNSXJCOG1rdzVZeVhwQzdkNUtHQkVWeE1RU2RVamNKclpkcUFKd3RJUk5tZy1XTjdwODJKdw?oc=5",
-    "domain": "wataugademocrat.com",
-    "outlet": "Watauga Democrat",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-24T06:00:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.5
   },
   {
     "id": "4bd4311e9435",
@@ -231,7 +184,7 @@
     "location": "Kenya",
     "score": 9.0,
     "is_novel": false,
-    "related": 28,
+    "related": 36,
     "score_reasons": [
       "policy"
     ],
@@ -262,28 +215,28 @@
     "base_score": 6.5
   },
   {
-    "id": "c843ed83861d",
-    "title": "6 confirmed measles cases in Van Buren County, more suspected, marking outbreak",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbWFpckg1eUdETGtuck1ZUno2MzA3cktKYjZCeVRGeG9PMTZNWHBFSEJ5eUhobDNnU2sxUVpNaDM5RXB6YklSd2R6WHl4UFdwN29rSXV6eVVtRG05bGlmSUdPZXRablNOUEo3NEkxbDJPNTlsZ1BHWnhlc1hibUFkR19fUzVnM3hmTHhQbnpNNWlMTGhYZHd5MjhRV3ZxQ2I3M18yMUlrOHoyQk9paG9ldGNKVXNoTGhIQ2RDVzBTRXYzMXVmWFd6SXhkQ2w4QlFZTkxLUURXd3U5S3VuUXZJYzJFNkpJa2Y2STlibm1rUng?oc=5",
-    "domain": "wzzm13.com",
-    "outlet": "WZZM13.com",
-    "tier": "local",
+    "id": "9413e50039e3",
+    "title": "CDC Warns That Clade Ib Mpox Cases Are Rising in US",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR3ZiNFJkUjAzZUluanYwOUh2dk1jZnJTYWNhNFozZ2JKVnc5UTBYNGlwXzZad0YtM1dtTTUzNThZMlhIVHh5dHpmUkxEQUx1eEo4ZjZPdUI3bkRvNXF3TTlCa2NPemJHR3BUQmNYRDN5MHluYUItelp0bmlmS01UTzdiS295WDR2b1JVV3ZBVFpGN2NlcmdhdQ?oc=5",
+    "domain": "medscape.com",
+    "outlet": "Medscape",
+    "tier": "trade",
     "tier_w": 3.0,
-    "published_at": "2026-12-23T19:45:00+00:00",
+    "published_at": "2026-12-23T07:29:09+00:00",
     "pathogens": [
-      "Measles"
+      "Mpox"
     ],
-    "location": "Van Buren County",
-    "score": 9.75,
-    "is_novel": true,
-    "related": 9,
+    "location": "",
+    "score": 9.5,
+    "is_novel": false,
+    "related": 17,
     "score_reasons": [
-      "us",
-      "novel"
+      "policy",
+      "us"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 7.5
+    "base_score": 6.5
   },
   {
     "id": "4bd236add175",
@@ -307,6 +260,30 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "aadbd5400411",
+    "title": "WHO says Covid jabs still effective",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMmdLNW04bXdWTWtMUzRRRUZvSlNySnowYXpnSURtNGNIVlV1SkVRQjhKVjhvaVEyZ1V0VlBlSk5XX2tScVgxaGpjVnpxbXlJcVpiY3dablZFT29xQy1hQmJkRUpMX2p0MFRneGtLNU5Xa0hYSGtUNnNWcC1PZTdzLVJVRlhzU1FCcG1ueEFudW1NRWx6SmpLX005Vk1wYVZn?oc=5",
+    "domain": "freemalaysiatoday.com",
+    "outlet": "Free Malaysia Today",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-24T05:17:28+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 7.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
   },
   {
     "id": "fe57e177fdf2",
@@ -334,54 +311,6 @@
     "base_score": 6.0
   },
   {
-    "id": "9413e50039e3",
-    "title": "CDC Warns That Clade Ib Mpox Cases Are Rising in US",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR3ZiNFJkUjAzZUluanYwOUh2dk1jZnJTYWNhNFozZ2JKVnc5UTBYNGlwXzZad0YtM1dtTTUzNThZMlhIVHh5dHpmUkxEQUx1eEo4ZjZPdUI3bkRvNXF3TTlCa2NPemJHR3BUQmNYRDN5MHluYUItelp0bmlmS01UTzdiS295WDR2b1JVV3ZBVFpGN2NlcmdhdQ?oc=5",
-    "domain": "medscape.com",
-    "outlet": "Medscape",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-23T07:29:09+00:00",
-    "pathogens": [
-      "Mpox"
-    ],
-    "location": "",
-    "score": 9.0,
-    "is_novel": false,
-    "related": 10,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
-  },
-  {
-    "id": "e0b2bc1a3cd4",
-    "title": "Why Are Covid Cases Surging In Italy And The US? The Perijove Variant Explained",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSTdiTlNPN3JZd0p0WDIxVU1xSERnazFfMnF0MEhHY2kwbHBNYUplcHU0Y2E3U2pPam9QeGktZkFXcERKUnd1V0xCVWZXc1NQLXZHYjJNSTVtc1M1ejQtNC15QjdFMFVSaVBHNGlhdDlhdHZBRnl6ajEtQXRZd1pKclI0MnNseWJiX2xRcW5SblRlRnhqTmhxSXRNWmd6TTJSVldDMmFUa3NtQ1dYdERhTU5EdnpLUQ?oc=5",
-    "domain": "ndtv.com",
-    "outlet": "NDTV",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-24T07:04:10+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Italy",
-    "score": 6.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
-  },
-  {
     "id": "c1c6af58c603",
     "title": "Number of rabies cases is up in Maine compared to recent years, still below average",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEVyenZjMDBOSGtxSVlFbXNqQ1BCMF95blFTSXBDSlI3T3otQXBfN0N1cDdCYmYzR2ZzREFYQTlVdW56M2JWVTVLaTlXQkFSSEtteTVNN2I0b2Q3UE1pT0hXRjA0azdRN0YwWnQwek1MeXcyR0dwZHloZS1GeVozeklJVE1Eb2hEYVZmbzRsYTJwOVFkdG45NjFwVFBPSVpFWENV?oc=5",
@@ -404,6 +333,30 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
+  },
+  {
+    "id": "58eb0aa7e59f",
+    "title": "Measles cases in Michigan hit 100",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UbzQyR0JwbVB4MFpWaEcxblRvRThjOGJrc0EzdVBoeHdqRUFDR0dKdUlrRDZkZFJMcy1HQXJyU0dTT2I0cDV3c0hGWFpHUmV5UWRHQzhsZnFxV21VdkVmM1dLdF81dnJqYlVJVDZXcDdwVDAweE5VVG5BdlI?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-24T17:07:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Michigan",
+    "score": 5.75,
+    "is_novel": false,
+    "related": 3,
+    "score_reasons": [
+      "us",
+      "milestone"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
   },
   {
     "id": "b9abdbc047bc",
@@ -497,6 +450,30 @@
     "base_score": 4.5
   },
   {
+    "id": "e0b2bc1a3cd4",
+    "title": "Why Are Covid Cases Surging In Italy And The US? The Perijove Variant Explained",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSTdiTlNPN3JZd0p0WDIxVU1xSERnazFfMnF0MEhHY2kwbHBNYUplcHU0Y2E3U2pPam9QeGktZkFXcERKUnd1V0xCVWZXc1NQLXZHYjJNSTVtc1M1ejQtNC15QjdFMFVSaVBHNGlhdDlhdHZBRnl6ajEtQXRZd1pKclI0MnNseWJiX2xRcW5SblRlRnhqTmhxSXRNWmd6TTJSVldDMmFUa3NtQ1dYdERhTU5EdnpLUQ?oc=5",
+    "domain": "ndtv.com",
+    "outlet": "NDTV",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-24T07:04:10+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Italy",
+    "score": 6.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
+  },
+  {
     "id": "14b73dc291ac",
     "title": "Deadly Valley fever outbreak at California solar farm exposes gaps in worker protections",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVkt3ck1TQWJ1NmZaWlRpLUN4dk5ZclVkWmtLVG1HSkxBQ2llMTNUUndFSk1UMS1BT2hhT2haOFRXeWlnUnRPYTJPU3JHN0oxWjlWNmlFdlEwSkRPd2lnZWxaNEx2VUt3dkc1N1NNYzBqeWZJU0hFR3JNTHlzWjNDbkxxOHppNXVweFFldEF4N3hCRUpHTGhlSWZwOFp3VHAtVy1QdEpjWXdfelA4RFhjekNKLTdSRHJ6WUVRVG1rQQ?oc=5",
@@ -547,28 +524,27 @@
     "base_score": 7.5
   },
   {
-    "id": "010d32bcab4f",
-    "title": "Some Michigan hospitals see rise in COVID-19 cases ahead of holiday gatherings",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM19WOWpyVlpmcnBCR2FsMTJuUi1JUnNGMWEydF8wZE5aX2hGNWFzTHA4RUNlc202ZHd4U2t6WGg3bXFuWGdKcThTVUhhYmxac3Y1WDExZHFSRjVWbjljTlJPaXBpcWF2NXo2Um1iTUVPTV8za0phX19IcmZHUkJvMTg2V3ZRUm1XN2lXNl91SHVqX0tINGhVcGdyYjVkVDlnVXhEQnN5TjA0dEVZZjhOakFmc3pLMkJFejFXRTVsWlpMWlZZUUE5RmdjNG0?oc=5",
-    "domain": "clickondetroit.com",
-    "outlet": "ClickOnDetroit | WDIV Local 4",
+    "id": "a2d1fdc55b21",
+    "title": "African country declares Ebola outbreak over after 42 days. But the danger isn’t gone",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdmpWY0JZTmVaT1lNNF9rRHB4aFBnU2FSSGtPYXJRZTZXMkthOTNqczdxTmFzcWJzNlRGTzlkb0NGQ0tHU3FNWG1UNlBRazNTSzB4OVZ1VzdLeUhmcUJNc1VmLUllWFBQcVFtRm5Ob0tLWm8wWFhPUXR5OU1iS2tEUkVYQ1c5QnM4Z3duOE0wMjNUdnYyekN5QWV6emRnZGtNYmlyV2lMMm1ZVE44MS1xWWFYeXJ2MlYzbHc1ZnlkSWJfU1pBYUE?oc=5",
+    "domain": "cleveland.com",
+    "outlet": "Cleveland.com",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-23T20:31:02+00:00",
+    "published_at": "2026-12-24T10:00:00+00:00",
     "pathogens": [
-      "COVID-19"
+      "Ebola"
     ],
-    "location": "Michigan",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
+    "location": "",
+    "score": 5.0,
+    "is_novel": false,
+    "related": 2,
     "score_reasons": [
-      "us",
-      "novel"
+      "us"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 7.5
+    "base_score": 4.5
   },
   {
     "id": "d2bd6832b300",
@@ -588,29 +564,6 @@
     "related": 0,
     "score_reasons": [
       "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
-    "id": "a2d1fdc55b21",
-    "title": "African country declares Ebola outbreak over after 42 days. But the danger isn’t gone",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdmpWY0JZTmVaT1lNNF9rRHB4aFBnU2FSSGtPYXJRZTZXMkthOTNqczdxTmFzcWJzNlRGTzlkb0NGQ0tHU3FNWG1UNlBRazNTSzB4OVZ1VzdLeUhmcUJNc1VmLUllWFBQcVFtRm5Ob0tLWm8wWFhPUXR5OU1iS2tEUkVYQ1c5QnM4Z3duOE0wMjNUdnYyekN5QWV6emRnZGtNYmlyV2lMMm1ZVE44MS1xWWFYeXJ2MlYzbHc1ZnlkSWJfU1pBYUE?oc=5",
-    "domain": "cleveland.com",
-    "outlet": "Cleveland.com",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-24T10:00:00+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "",
-    "score": 4.75,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "us"
     ],
     "ref": "",
     "topic": "",
@@ -662,52 +615,28 @@
     "base_score": 6.5
   },
   {
-    "id": "a43a2f9d6d07",
-    "title": "Miami chickenpox cases surge 50% as Florida pushes to repeal school vaccine requirement",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTluMXI5aHAtTklHQnNFajB6RG85amthSzF2Zk9xaC12WTAwenVsRW9ZbFdlVElXSFJ3UEtyOW1uSkJUM2NHbGlSWFkwbE9CZGhfOExNMU9UNlN2aFJLTU1keGFLTHpLbmVoaUktQ0VmaXJMYjdmN0lac0tuMjh0eks3Skd4aXV1MHRtajV4TDFMZnV0X1pZ?oc=5",
-    "domain": "cbsnews.com",
-    "outlet": "CBS News",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-22T19:06:32+00:00",
-    "pathogens": [
-      "Varicella"
-    ],
-    "location": "Florida",
-    "score": 8.0,
-    "is_novel": false,
-    "related": 18,
-    "score_reasons": [
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.0
-  },
-  {
-    "id": "95478f62bf31",
-    "title": "CDC issues warning as mpox cases rise nationwide",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYWh4VEl4S0xBN01oMGcxTHAzTklGa2RjaURiUkRMejYtMmdISmpTSW5lb0hxS0l3SG9WWjBsQkZDa29pM3RLQmZYUHpoZ1d4anE2NkZJTEZrLTFNdzloZVZqTmJQRlhGWUtDcDJmaDctNnJHZWNuV2NmOW1tNGhob2lrNEFLN0RpR0FMaWMtTnZLYnlsZDliNUJRUVM1bFE1eW9JMFhtcjhRMHFHaXFF0gHDAUFVX3lxTFBxTkQ4RFR6QXZPSEUyTElFam1ibmxZR3ppM0FpQjM1aFBrTDk4a2VLRWJ4ZnRFVXNKUlNuWTY2bmViUUVWX0IzNkdWOGgtOURscGZLMHNXU3ZEX3ZCRXB0Qm1ZdWlWN2RjLW8tN1R5eEgtVm1DZnNvQk1xQVh6eWpSUnlYcHl5TzAwVS1pR3N6YzB4d3VyY29kVDd6QTBvMi14MmdVd3ZMRVRnQTVmQm5XLWN0eURVVW1rRkhXd0RNenRDSQ?oc=5",
-    "domain": "wgauradio.com",
-    "outlet": "WGAU Radio | Athens, GA",
+    "id": "c17abe5ea4ed",
+    "title": "2 cases of measles confirmed in Big Horn County",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQklkdFQ3cGkwNTg1WFV4V09GM2szdFVlVXdjVlBPMlN5TTAzZ0VITm8zZGlfaFdTNEZtYnZ4QTFFVUJZdGU5SURlb3FqcXhndzhIWjR6ZnJOWE1OclprdTFVUFBSeWc1VzNsYzI3Ynh1M2Nac19kVDMwYzBaN3pXZzBzQ0hDdnc?oc=5",
+    "domain": "county17.com",
+    "outlet": "County 17",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-23T16:15:52+00:00",
+    "published_at": "2026-12-23T21:46:58+00:00",
     "pathogens": [
-      "Mpox"
+      "Measles"
     ],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
+    "location": "Big Horn County",
+    "score": 8.0,
+    "is_novel": true,
+    "related": 2,
     "score_reasons": [
-      "policy",
-      "us"
+      "us",
+      "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 6.5
+    "base_score": 7.5
   },
   {
     "id": "00ca13600f39",
@@ -801,30 +730,6 @@
     "base_score": 6.0
   },
   {
-    "id": "c17abe5ea4ed",
-    "title": "2 cases of measles confirmed in Big Horn County",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQklkdFQ3cGkwNTg1WFV4V09GM2szdFVlVXdjVlBPMlN5TTAzZ0VITm8zZGlfaFdTNEZtYnZ4QTFFVUJZdGU5SURlb3FqcXhndzhIWjR6ZnJOWE1OclprdTFVUFBSeWc1VzNsYzI3Ynh1M2Nac19kVDMwYzBaN3pXZzBzQ0hDdnc?oc=5",
-    "domain": "county17.com",
-    "outlet": "County 17",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-23T21:46:58+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Big Horn County",
-    "score": 7.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
     "id": "6d2dcb59ffc3",
     "title": "Norovirus cases surge as Texans prepare for holiday gatherings",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR2YwSGExTjd5YWpXWm5sTnBBem1hQkZvUWt5clRLa2cyMmFydFVaNUhiRERrSUFndUtybmRONk9Ybl9BNlBmZDlZSUhFLVZyUnQ4aTBfY21xd0dsUXZJbDVRM1BqSGVxRnZBWDlYUFRjQjE4OU9tTG9pNlh3QXdZV3ZFZnQ5dzdyai1zZ3VpZWU4T01HdldSZ3RqdUdjeXltVG5oR3Y5MUtIYlhqQmZXeEtIa0pGdWJCdExV?oc=5",
@@ -891,6 +796,30 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.5
+  },
+  {
+    "id": "010d32bcab4f",
+    "title": "Some Michigan hospitals see rise in COVID-19 cases ahead of holiday gatherings",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM19WOWpyVlpmcnBCR2FsMTJuUi1JUnNGMWEydF8wZE5aX2hGNWFzTHA4RUNlc202ZHd4U2t6WGg3bXFuWGdKcThTVUhhYmxac3Y1WDExZHFSRjVWbjljTlJPaXBpcWF2NXo2Um1iTUVPTV8za0phX19IcmZHUkJvMTg2V3ZRUm1XN2lXNl91SHVqX0tINGhVcGdyYjVkVDlnVXhEQnN5TjA0dEVZZjhOakFmc3pLMkJFejFXRTVsWlpMWlZZUUE5RmdjNG0?oc=5",
+    "domain": "clickondetroit.com",
+    "outlet": "ClickOnDetroit | WDIV Local 4",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-23T20:31:02+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Michigan",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
   },
   {
     "id": "a1c4e496244a",
@@ -1033,6 +962,30 @@
     "base_score": 6.5
   },
   {
+    "id": "a43a2f9d6d07",
+    "title": "Miami chickenpox cases surge 50% as Florida pushes to repeal school vaccine requirement",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTluMXI5aHAtTklHQnNFajB6RG85amthSzF2Zk9xaC12WTAwenVsRW9ZbFdlVElXSFJ3UEtyOW1uSkJUM2NHbGlSWFkwbE9CZGhfOExNMU9UNlN2aFJLTU1keGFLTHpLbmVoaUktQ0VmaXJMYjdmN0lac0tuMjh0eks3Skd4aXV1MHRtajV4TDFMZnV0X1pZ?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-22T19:06:32+00:00",
+    "pathogens": [
+      "Varicella"
+    ],
+    "location": "Florida",
+    "score": 8.0,
+    "is_novel": false,
+    "related": 26,
+    "score_reasons": [
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 5.0
+  },
+  {
     "id": "a5846a2f0e65",
     "title": "Russia seeks information from China on 3 reported MERS cases, including 1 death",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdldQZ2ktSS13X05iZjdLMzJqMjNIQzFMRUtuWTRCanFSV1EzRktMTWx4U0lrT1d6X0lCTkVnSERUTUlEcGlwNXQ5eEdTM19SbkpXWDNKZlBLSWd1MmF3amo1MkpuekJWcTY2OG1aNmZCNW10RWFNdXo5NERXbzZzTHBFSnM4NG9tTk1jVFJBc1RyX2Nhc3lYdnJJWkRPajFFTTduNmN2enlUMGV2dlVkaUxlZXFyVlRkNDNV?oc=5",
@@ -1056,6 +1009,53 @@
     "ref": "",
     "topic": "",
     "base_score": 9.5
+  },
+  {
+    "id": "165d942a3602",
+    "title": "WI DHS on RSV, Measles outbreak",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hR0pGdVhnSmtRaDl6Wnc4WXQxMDZ4M2FodVNIZHlRMm5CdGlSamZCTHE4SXFkVnhPaEgwUlJsWTNCdkJVY3RLMnpCdjFlbU13MEhuM0dKeUw3RXE1V3YtdGRnc2NPR3hENWg1MFhlSkZUelN2?oc=5",
+    "domain": "wbay.com",
+    "outlet": "WBAY",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-23T22:36:00+00:00",
+    "pathogens": [
+      "RSV",
+      "Measles"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
+  },
+  {
+    "id": "7507b534a272",
+    "title": "Study finds just two doses of HPV vaccine offer sufficient protection for women",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYllfY3NxaS11TXpvY0IyTjdhMlVZQzZQTmZZNGhGRHdJUHVoMVl5cF9VWTlBRVZ5b052Y0pmemRSTHNzdllMZmU0MVVmNjNQcFVveGhYZF85aHVZeVZzbGxXb2ZSaFpHSFV3TGZsMklISFhqeVdvWm45RHY0a0R3cXpIVFdfdmg2SWhBYkl4RQ?oc=5",
+    "domain": "independent.co.uk",
+    "outlet": "The Independent",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-24T04:31:00+00:00",
+    "pathogens": [
+      "HPV"
+    ],
+    "location": "",
+    "score": 4.0,
+    "is_novel": false,
+    "related": 2,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
   },
   {
     "id": "d983d23d5061",
@@ -1101,30 +1101,6 @@
     "ref": "",
     "topic": "",
     "base_score": 4.5
-  },
-  {
-    "id": "823b7e74a6d5",
-    "title": "COVID’s ‘Perijove’ Variant Detected In 30 Countries, WHO Issues Vaccine Advisory",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTkx1OUNpZXIxZzZpZzdMM0NQT3ZNWkhobWp6VEw1dWMwRDU1UDloaFBNWXgtR3B4R1E2aEVPeV9uTV83YkNGWTF5RDNqSXRPdmRaamxtbjNxY1NNUDdpQXh2Z3ZaRTI3Szc2N0hIejYtdE5Tb1ZBX05pVk9ySGY3LUhNa1dLa2k0UnFVbUw0MVhJMWlOTm1jam82VkpGbHZlQURJNmtSaUh3ckZ1SmpNQTU1VnUzRk9lajVj0gHIAUFVX3lxTFBraFd6X3Ztb3c3d0Q2MFhoRHc5UVJrSGxWczJEb1BXdlM2RlBmbVZ4S0FCNVNsSFJwNm9kbGtkVkZqV1JjakJmMkllWHc5aG81b0RaT3l6Sml3eHdlamQtY3JEYXllTExDZFYxZlJUS25HVWFYR3lVQ19aeTd6SE1PbVJtOXRTWTJILW8tVHBPSFEtcG52N2J2Z1pmNFNsajFMbGo1QmFoNTBXaGRlcGs5WVZHUFZlRmVBdnhLeDh2bzdVWUxhUXZG?oc=5",
-    "domain": "outlookindia.com",
-    "outlet": "Outlook India",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-24T07:25:06+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "India",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.5
   },
   {
     "id": "766c0dbd7104",
@@ -1195,29 +1171,6 @@
     "base_score": 4.5
   },
   {
-    "id": "7507b534a272",
-    "title": "Study finds just two doses of HPV vaccine offer sufficient protection for women",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYllfY3NxaS11TXpvY0IyTjdhMlVZQzZQTmZZNGhGRHdJUHVoMVl5cF9VWTlBRVZ5b052Y0pmemRSTHNzdllMZmU0MVVmNjNQcFVveGhYZF85aHVZeVZzbGxXb2ZSaFpHSFV3TGZsMklISFhqeVdvWm45RHY0a0R3cXpIVFdfdmg2SWhBYkl4RQ?oc=5",
-    "domain": "independent.co.uk",
-    "outlet": "The Independent",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-24T04:31:00+00:00",
-    "pathogens": [
-      "HPV"
-    ],
-    "location": "",
-    "score": 3.75,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
     "id": "6463ed71cdbd",
     "title": "Bird flu confirmed in Waupaca County flock, Wisconsin's 11th case this year",
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbTk3WTZtR1NYaTRFdzFIQnBMOHZ2RlpIakpuNjYxYVljODdFVTZtYUR1cDZSNDBLS21PUE5xWndyM0tDUXh3bTQ1bVh2Uml0MWZWVDgyTVZGWDRLRlV2LUdWNXEzM2s3eWZVdWFTdURuUzFHaERNRzFUVjN1UzVRMmpSR0M4RTlwUHdTd0ZUUzB0aTBYZ2pJWWxBMlRlemNyRDFvVFpILU9Zd1BPUmdMRXQ3SmlmSjZwUkh4YXJRQVh5VXNlR3RxVkhWV0NHTFRJNWZiTHFDVXpQV3F5WlFtdnlZWWF4OThpVTVvNw?oc=5",
@@ -1284,25 +1237,25 @@
     "base_score": 3.5
   },
   {
-    "id": "5008f787b73a",
-    "title": "Telangana reports no fresh Nipah cases as all eight samples test negative",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdm1GUmFKTDdybW9SWlQxdFdYbmRUdzZIRjFIWlVCd3J2YWFMQkxQRXBnQmp1U3pJZC1UeG9zVGFtRlVqX0trNjNDUzB3N0RXbUJVWFBsNkhLZVFBZmJxOFNQRVdqMm5EbTBINWpKY1hMSFRtUkVOMFBzQjhwMjlSVUFjR0M3dVpVYVNqZDcyQkQ5SVBBSEtzSWwzWUlob0RFbEE?oc=5",
-    "domain": "telanganatoday.com",
-    "outlet": "Telangana Today",
+    "id": "2947103b0ade",
+    "title": "Health: Gavi, Uganda discuss move to boost child vaccination",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcmZlZ2pHOEhoT0NaOEJXRXYtWW5YN2VKdENRdGs4QXhSUnNyNUdEQlNHdXdQRWRzZlVsOURyS1d0ZTFNMU1iaTlVTkEtRjhuTXNWTmVEdnZidjQ2UGN3Uk9QS1FCTEU2VzV5ZERMQjVMZ19VRmlpUUF1dVZKRUN6bjJKelF1VVRyM2stdUNsa1FlSEtNZHF2WWozT2dad2FtV1dvZUhYeXFydw?oc=5",
+    "domain": "newvision.co.ug",
+    "outlet": "NewVision.co.ug",
     "tier": "national",
     "tier_w": 2.0,
-    "published_at": "2026-12-24T13:44:13+00:00",
-    "pathogens": [
-      "Nipah"
-    ],
-    "location": "India",
-    "score": 2.25,
+    "published_at": "2026-12-23T13:00:05+00:00",
+    "pathogens": [],
+    "location": "Uganda",
+    "score": 3.5,
     "is_novel": false,
-    "related": 1,
-    "score_reasons": [],
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
     "ref": "",
-    "topic": "",
-    "base_score": 2.0
+    "topic": "policy",
+    "base_score": 3.5
   },
   {
     "id": "b0d5a034742f",
@@ -1315,9 +1268,9 @@
     "published_at": "2026-12-21T15:55:32+00:00",
     "pathogens": [],
     "location": "",
-    "score": 8.0,
+    "score": 8.25,
     "is_novel": false,
-    "related": 2,
+    "related": 3,
     "score_reasons": [
       "policy",
       "policy_topic"
@@ -1352,6 +1305,29 @@
     "base_score": 10.5
   },
   {
+    "id": "eec6c6e7812e",
+    "title": "Dogs face losing eyes amid mystery illness",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLTFloVVBzdUtkbnpWNTJrUjV3d1lwS1NWWXg0ZWZqcEhTX2VwLW1LbWVoR1hRcHN6dXlZNFVFOGdfOXRGeENXd0hZWXlMbU8yWkRRNHhPU1VheTQ?oc=5",
+    "domain": "bbc.com",
+    "outlet": "BBC",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-22T06:06:19+00:00",
+    "pathogens": [
+      "Unknown illness"
+    ],
+    "location": "United Kingdom",
+    "score": 5.75,
+    "is_novel": true,
+    "related": 3,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "01e635c5be93",
     "title": "Research article identifies obstacles to nursing home resident immunization",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS1hZTVBFRVZRQUN3MnhWZGlHdXVJVkRWRzRsRTliMzBuR3ZPemhsVUp1dVVMdGJuRzQtWUpRQTdyTkg4bFR2TWVCc1p0MUJXZktvY0o5ZmlvOVVoNVJQWFJONUYyY3JKS01hX3NmOGlzTGU4NmExNkdyNWhBZVZUTUNvU2YyNGFTeGdBMmtIc0VLY1pSQkp4aml6MnNYbndRNDU2NFV4Z0lfVzg?oc=5",
@@ -1373,26 +1349,50 @@
     "base_score": 4.5
   },
   {
-    "id": "eec6c6e7812e",
-    "title": "Dogs face losing eyes amid mystery illness",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLTFloVVBzdUtkbnpWNTJrUjV3d1lwS1NWWXg0ZWZqcEhTX2VwLW1LbWVoR1hRcHN6dXlZNFVFOGdfOXRGeENXd0hZWXlMbU8yWkRRNHhPU1VheTQ?oc=5",
-    "domain": "bbc.com",
-    "outlet": "BBC",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-22T06:06:19+00:00",
+    "id": "6699b1a22e80",
+    "title": "FDA, CDC and state officials won't answer questions about E. coli outbreak",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2lhTlB0cDUyYUh2V1lQYkdLUS1Wdl9Ya3Baal9tQnk3T3RaWjRNMV9lNVFSLTJMOVFJcVRxNnZEMjdvS1ZSblZUVWdOVnBaLTFQWHoxQ3Jmb0xDZ2xiUmxPaExMdWNPZWtiaDFMc0ozVThqcmJRWVl4R0RNN2NBZU9NNFpIZ2oweF90V1lwQkxxMmxiZjBVaTFieVZERm1ndWxIX3l3QWtLNlo1THRQUA?oc=5",
+    "domain": "foodsafetynews.com",
+    "outlet": "Food Safety News",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-23T05:09:39+00:00",
     "pathogens": [
-      "Unknown illness"
+      "E. coli"
     ],
-    "location": "United Kingdom",
-    "score": 5.5,
+    "location": "",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.5
+  },
+  {
+    "id": "78412ce553d2",
+    "title": "An Giang proactively prevents the risk of HIV infection.",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5",
+    "domain": "vietnam.vn",
+    "outlet": "Vietnam.vn",
+    "tier": "other",
+    "tier_w": 0.0,
+    "published_at": "2026-12-24T06:56:44+00:00",
+    "pathogens": [
+      "HIV"
+    ],
+    "location": "Vietnam",
+    "score": 3.0,
     "is_novel": true,
-    "related": 2,
+    "related": 0,
     "score_reasons": [
       "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 5.0
+    "base_score": 3.0
   }
 ]

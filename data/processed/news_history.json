@@ -161,7 +161,7 @@
       "pathogens": [
         "COVID-19"
       ],
-      "location": "India",
+      "location": "",
       "score": 5.5,
       "related": 0,
       "topic": "policy"
@@ -183,6 +183,22 @@
       "topic": ""
     },
     {
+      "id": "64809fd05687",
+      "title": "New COVID variant 'a little more transmissable'",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEVYUHJKSjF5NzlVbzJYMjhxOW1EOWNmX1RuWU5sN3RyUEJoNEcxYUN3VVY5TmgwNW84RHF5RmxFVl90U08tRzVMSF9ubkVLOWtKeWNjczdfTE5RRmlwNXpTR2IwRnpRcGtHSnlrVVZIM3FBcUJOcDNTWGdQc0RlejEwYVEwc1BHLUthYXZwcDBHTVU?oc=5",
+      "domain": "abc.net.au",
+      "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "tier": "national",
+      "published_at": "2026-12-24T06:07:58+00:00",
+      "pathogens": [
+        "COVID-19"
+      ],
+      "location": "Australia",
+      "score": 7.5,
+      "related": 2,
+      "topic": ""
+    },
+    {
       "id": "aadbd5400411",
       "title": "WHO says Covid jabs still effective",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMmdLNW04bXdWTWtMUzRRRUZvSlNySnowYXpnSURtNGNIVlV1SkVRQjhKVjhvaVEyZ1V0VlBlSk5XX2tScVgxaGpjVnpxbXlJcVpiY3dablZFT29xQy1hQmJkRUpMX2p0MFRneGtLNU5Xa0hYSGtUNnNWcC1PZTdzLVJVRlhzU1FCcG1ueEFudW1NRWx6SmpLX005Vk1wYVZn?oc=5",
@@ -193,25 +209,9 @@
       "pathogens": [
         "COVID-19"
       ],
-      "location": "Malaysia",
+      "location": "",
       "score": 7.0,
       "related": 0,
-      "topic": ""
-    },
-    {
-      "id": "64809fd05687",
-      "title": "New COVID variant 'a little more transmissable'",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEVYUHJKSjF5NzlVbzJYMjhxOW1EOWNmX1RuWU5sN3RyUEJoNEcxYUN3VVY5TmgwNW84RHF5RmxFVl90U08tRzVMSF9ubkVLOWtKeWNjczdfTE5RRmlwNXpTR2IwRnpRcGtHSnlrVVZIM3FBcUJOcDNTWGdQc0RlejEwYVEwc1BHLUthYXZwcDBHTVU?oc=5",
-      "domain": "abc.net.au",
-      "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "tier": "national",
-      "published_at": "2026-12-24T04:41:27+00:00",
-      "pathogens": [
-        "COVID-19"
-      ],
-      "location": "Australia",
-      "score": 4.5,
-      "related": 2,
       "topic": ""
     },
     {
@@ -1748,8 +1748,8 @@
         "Ebola"
       ],
       "location": "",
-      "score": 4.75,
-      "related": 1,
+      "score": 5.0,
+      "related": 2,
       "topic": ""
     },
     {
@@ -1781,7 +1781,7 @@
       ],
       "location": "Kenya",
       "score": 9.0,
-      "related": 28,
+      "related": 36,
       "topic": ""
     },
     {
@@ -1860,7 +1860,7 @@
       "pathogens": [
         "Ebola"
       ],
-      "location": "Canada",
+      "location": "",
       "score": 7.0,
       "related": 0,
       "topic": ""
@@ -2898,8 +2898,8 @@
         "HPV"
       ],
       "location": "",
-      "score": 3.75,
-      "related": 1,
+      "score": 4.0,
+      "related": 2,
       "topic": "policy"
     },
     {
@@ -4168,8 +4168,8 @@
         "Listeria"
       ],
       "location": "",
-      "score": 4.75,
-      "related": 1,
+      "score": 5.0,
+      "related": 2,
       "topic": "policy"
     },
     {
@@ -4184,8 +4184,8 @@
         "Listeria"
       ],
       "location": "",
-      "score": 2.75,
-      "related": 3,
+      "score": 3.0,
+      "related": 4,
       "topic": ""
     },
     {
@@ -4738,6 +4738,22 @@
   ],
   "Measles": [
     {
+      "id": "58eb0aa7e59f",
+      "title": "Measles cases in Michigan hit 100",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UbzQyR0JwbVB4MFpWaEcxblRvRThjOGJrc0EzdVBoeHdqRUFDR0dKdUlrRDZkZFJMcy1HQXJyU0dTT2I0cDV3c0hGWFpHUmV5UWRHQzhsZnFxV21VdkVmM1dLdF81dnJqYlVJVDZXcDdwVDAweE5VVG5BdlI?oc=5",
+      "domain": "cbsnews.com",
+      "outlet": "CBS News",
+      "tier": "national",
+      "published_at": "2026-12-24T17:07:00+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Michigan",
+      "score": 5.75,
+      "related": 3,
+      "topic": ""
+    },
+    {
       "id": "86dc49f453cc",
       "title": "The CDC's measles plan is a start. Now it needs funding and teeth.",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNckpjVVNpTTl2dExtWUZTM0lVWGR1bFJzRXliWlppVF9oV3ROYzZLSVhVSkJqYUMySnhDdVZGSnhmeGduelZ2MktMWXVyM0RnSDBiLWplTXNtT1c0Z1YwRmtEZmRmSmo4cVRCS2xjeE1wTWVMUHMwVzlJQnZiMXg2NTFlVHlZdFd2RTNWOUk1Q05UQlBGenhMb0lXOGF4Y2U1LV9qTFV3VQ?oc=5",
@@ -4846,8 +4862,8 @@
         "Measles"
       ],
       "location": "Big Horn County",
-      "score": 7.75,
-      "related": 1,
+      "score": 8.0,
+      "related": 2,
       "topic": ""
     },
     {
@@ -4894,8 +4910,8 @@
         "Measles"
       ],
       "location": "Van Buren County",
-      "score": 9.75,
-      "related": 9,
+      "score": 10.5,
+      "related": 12,
       "topic": ""
     },
     {
@@ -6118,8 +6134,8 @@
         "Mpox"
       ],
       "location": "",
-      "score": 9.0,
-      "related": 10,
+      "score": 9.5,
+      "related": 17,
       "topic": ""
     },
     {
@@ -6889,8 +6905,8 @@
         "Polio"
       ],
       "location": "Pakistan",
-      "score": 3.75,
-      "related": 3,
+      "score": 4.25,
+      "related": 5,
       "topic": ""
     },
     {
@@ -7055,7 +7071,7 @@
       ],
       "location": "Wisconsin",
       "score": 13.0,
-      "related": 24,
+      "related": 39,
       "topic": ""
     },
     {
@@ -7175,8 +7191,8 @@
         "RSV"
       ],
       "location": "",
-      "score": 5.0,
-      "related": 2,
+      "score": 4.75,
+      "related": 1,
       "topic": "policy"
     },
     {
@@ -7523,7 +7539,7 @@
       ],
       "location": "South Africa",
       "score": 8.0,
-      "related": 16,
+      "related": 17,
       "topic": ""
     },
     {
@@ -7606,8 +7622,8 @@
         "Salmonella"
       ],
       "location": "United Kingdom",
-      "score": 11.25,
-      "related": 11,
+      "score": 11.5,
+      "related": 12,
       "topic": ""
     },
     {
@@ -7639,8 +7655,8 @@
         "Listeria"
       ],
       "location": "",
-      "score": 4.75,
-      "related": 1,
+      "score": 5.0,
+      "related": 2,
       "topic": "policy"
     },
     {
@@ -7836,8 +7852,8 @@
         "Screwworm"
       ],
       "location": "Texas",
-      "score": 5.25,
-      "related": 3,
+      "score": 5.75,
+      "related": 5,
       "topic": ""
     },
     {
@@ -8114,7 +8130,7 @@
       ],
       "location": "Minnesota",
       "score": 9.5,
-      "related": 18,
+      "related": 25,
       "topic": ""
     },
     {
@@ -8246,8 +8262,8 @@
         "Unknown illness"
       ],
       "location": "United Kingdom",
-      "score": 5.5,
-      "related": 2,
+      "score": 5.75,
+      "related": 3,
       "topic": ""
     },
     {
@@ -8330,7 +8346,7 @@
       ],
       "location": "Florida",
       "score": 8.0,
-      "related": 18,
+      "related": 26,
       "topic": "policy"
     },
     {
