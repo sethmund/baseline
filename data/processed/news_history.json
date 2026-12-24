@@ -116,6 +116,24 @@
   ],
   "COVID-19": [
     {
+      "id": "fe57e177fdf2",
+      "title": "Flu and Covid-19 cases fall slightly in lead-up to Christmas but RSV on the rise",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdllyUDYzMHBOWW52UFQ2SXBsMHpOM1FrRmZGYTR6dmFRWnZqbWN2dGZxMExrVE82Z3l2eE1qUDU0Xy1GbTJzdDlPMkNtYjlXeDVVcnA0QnVaU25kRDRFWncxQU96d3Q1d2s0VkpDdlBsdmk3cHc1aDFEcnctUkI4ZGdMWUw0eDlFTVY2WHFRY2JGc0NHTXIzRU1EV2I4NHAyejh3STB1aERlMjZiTnVmMjd4bGU1NTJ4SmFOVlQ1N3Y3elg4?oc=5",
+      "domain": "irishtimes.com",
+      "outlet": "The Irish Times",
+      "tier": "local",
+      "published_at": "2026-12-24T13:06:15+00:00",
+      "pathogens": [
+        "Influenza",
+        "COVID-19",
+        "RSV"
+      ],
+      "location": "Ireland",
+      "score": 6.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "823b7e74a6d5",
       "title": "COVID’s ‘Perijove’ Variant Detected In 30 Countries, WHO Issues Vaccine Advisory",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTkx1OUNpZXIxZzZpZzdMM0NQT3ZNWkhobWp6VEw1dWMwRDU1UDloaFBNWXgtR3B4R1E2aEVPeV9uTV83YkNGWTF5RDNqSXRPdmRaamxtbjNxY1NNUDdpQXh2Z3ZaRTI3Szc2N0hIejYtdE5Tb1ZBX05pVk9ySGY3LUhNa1dLa2k0UnFVbUw0MVhJMWlOTm1jam82VkpGbHZlQURJNmtSaUh3ckZ1SmpNQTU1VnUzRk9lajVj0gHIAUFVX3lxTFBraFd6X3Ztb3c3d0Q2MFhoRHc5UVJrSGxWczJEb1BXdlM2RlBmbVZ4S0FCNVNsSFJwNm9kbGtkVkZqV1JjakJmMkllWHc5aG81b0RaT3l6Sml3eHdlamQtY3JEYXllTExDZFYxZlJUS25HVWFYR3lVQ19aeTd6SE1PbVJtOXRTWTJILW8tVHBPSFEtcG52N2J2Z1pmNFNsajFMbGo1QmFoNTBXaGRlcGs5WVZHUFZlRmVBdnhLeDh2bzdVWUxhUXZG?oc=5",
@@ -175,8 +193,8 @@
         "COVID-19"
       ],
       "location": "Australia",
-      "score": 4.25,
-      "related": 1,
+      "score": 4.5,
+      "related": 2,
       "topic": ""
     },
     {
@@ -258,7 +276,7 @@
         "COVID-19"
       ],
       "location": "Michigan",
-      "score": 4.5,
+      "score": 7.5,
       "related": 0,
       "topic": ""
     },
@@ -1091,6 +1109,22 @@
     }
   ],
   "Cholera": [
+    {
+      "id": "4bd4311e9435",
+      "title": "DRC: Over 400 suspected cholera cases and five deaths were recorded within a single week in South Kivu",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YMlA1ZDk5Skp1SDVMN3otSy1FdUN2WFR1UWNaQ3RiekMxeEZwSDA1UGtTSmRhZ3BRNUYyRTJBS1A3ZEotMTM0OW9Temk1Vkw3VF96Sm1JaW9RTTZEd2pzRUVkamxKMFp4NndnMy1fdnhwYWtjNXJwOEE3RVZuUQ?oc=5",
+      "domain": "substack.com",
+      "outlet": "Outbreak News Today",
+      "tier": "other",
+      "published_at": "2026-12-24T14:13:28+00:00",
+      "pathogens": [
+        "Cholera"
+      ],
+      "location": "Congo",
+      "score": 5.5,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "51ae193ec594",
       "title": "Ghana records no cholera cases in 2026 despite major flooding, GHS says",
@@ -3086,6 +3120,24 @@
   ],
   "Influenza": [
     {
+      "id": "fe57e177fdf2",
+      "title": "Flu and Covid-19 cases fall slightly in lead-up to Christmas but RSV on the rise",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdllyUDYzMHBOWW52UFQ2SXBsMHpOM1FrRmZGYTR6dmFRWnZqbWN2dGZxMExrVE82Z3l2eE1qUDU0Xy1GbTJzdDlPMkNtYjlXeDVVcnA0QnVaU25kRDRFWncxQU96d3Q1d2s0VkpDdlBsdmk3cHc1aDFEcnctUkI4ZGdMWUw0eDlFTVY2WHFRY2JGc0NHTXIzRU1EV2I4NHAyejh3STB1aERlMjZiTnVmMjd4bGU1NTJ4SmFOVlQ1N3Y3elg4?oc=5",
+      "domain": "irishtimes.com",
+      "outlet": "The Irish Times",
+      "tier": "local",
+      "published_at": "2026-12-24T13:06:15+00:00",
+      "pathogens": [
+        "Influenza",
+        "COVID-19",
+        "RSV"
+      ],
+      "location": "Ireland",
+      "score": 6.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "c5e25222cf41",
       "title": "Doctors confirm jump in flu and COVID cases in Maine, urge vaccines and staying home",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMm94bTJUejRGdVlSZVkweDQ5YWlQYW9QQjdZOVFLaUJaWE9xWndUSXFLSHZ5QVNXVUt1X1VKUGZvMjJZQ0RZNjZyT1R0bzFlSU5sTnhCSC11dE5LNTIwTlJ5RTV4enNzWGVld1U3WXd0bXRXdnlTQ3l6NkREU2VFVXJzT3prZWRUNUNIWVJIeEptOVpVSHRNdmFUVmJsOHc2bHk1eGRnRDFZNkxCNkNDMA?oc=5",
@@ -4050,8 +4102,8 @@
         "Listeria"
       ],
       "location": "",
-      "score": 4.5,
-      "related": 0,
+      "score": 4.75,
+      "related": 1,
       "topic": "policy"
     },
     {
@@ -4620,6 +4672,22 @@
   ],
   "Measles": [
     {
+      "id": "86dc49f453cc",
+      "title": "The CDC's measles plan is a start. Now it needs funding and teeth.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNckpjVVNpTTl2dExtWUZTM0lVWGR1bFJzRXliWlppVF9oV3ROYzZLSVhVSkJqYUMySnhDdVZGSnhmeGduelZ2MktMWXVyM0RnSDBiLWplTXNtT1c0Z1YwRmtEZmRmSmo4cVRCS2xjeE1wTWVMUHMwVzlJQnZiMXg2NTFlVHlZdFd2RTNWOUk1Q05UQlBGenhMb0lXOGF4Y2U1LV9qTFV3VQ?oc=5",
+      "domain": "umn.edu",
+      "outlet": "CIDRAP",
+      "tier": "trade",
+      "published_at": "2026-12-24T14:26:04+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "",
+      "score": 6.5,
+      "related": 0,
+      "topic": "policy"
+    },
+    {
       "id": "c88060d79e7f",
       "title": "CDC unveils measles prevention plan as cases rise in southern Kentucky",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNEk2Q1d5aHZJalh0aUE0RHVuOFNVbXNFWUVJd2J6Zi1PTXBoOGpXeUtWS0NrVE1RZWFoS21MdnEyUnFLeEhCVjlyc2JseFBudmFncTBjVGRxckpOcTQ5MVU5WlQ5Y1FmTWJ3czVYc2RVVTVvNjBpMldLNHVTQVFBNXIxejQxYWNaUTRZWGQ2NW9OcTlrNVFEMGppMEZ0eWtyY0txS0JLWlhMYlHSAbABQVVfeXFMTnZscmpHclZHdEN1cmEzbXp3WERYa0dZbjJHYVN2RjcxSWFYY3BLT2Q2RFJXNGQxYXd4VE5qVXo5YTVHdnEtTGNZdkxhZEJxVVlrQWJETXJfdVZRTEt2bk84b0ZoblozTXc4amRGSjluRlQ4LTNJWHJGTlEzbjBqUWd0bkdhQVB3cDlqVzhZVkxyZTNQSTVka0psMVhudUxqRXE0QVcxREtWZ0hMUUhhX0s?oc=5",
@@ -4664,6 +4732,22 @@
       ],
       "location": "Oregon",
       "score": 9.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "936237535a44",
+      "title": "Two measles cases confirmed in Franklin County, 12 reported in St. Lawrence County",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS2xfNC1NUGdIN1g3YlpLX0IxWldCLUdTSDRreUhpTUM3U0MyQ0VCeERNeFVfd05JVGxYTVBwdlhaZmYwR0Vjd3N0TVFrY3hCSWZGd2tDa1NmR0h3VFRHemJHWTlEM0x6alBYbWREZGxFYzdBbktsWjJJLVJFcThtNkcwYjhPdC1hNU9NQ1g5Sk5nSHY2dHYwZGRNMDR6UG1tMm1qS2Npd0ZmV1cxb3VBRDZld0kxV1NrZzEyNQ?oc=5",
+      "domain": "mynbc5.com",
+      "outlet": "WPTZ",
+      "tier": "local",
+      "published_at": "2026-12-23T22:44:00+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Franklin County",
+      "score": 7.5,
       "related": 0,
       "topic": ""
     },
@@ -4795,22 +4879,6 @@
       "score": 7.5,
       "related": 0,
       "topic": "policy"
-    },
-    {
-      "id": "936237535a44",
-      "title": "Two measles cases confirmed in Franklin County, 12 reported in St. Lawrence County",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS2xfNC1NUGdIN1g3YlpLX0IxWldCLUdTSDRreUhpTUM3U0MyQ0VCeERNeFVfd05JVGxYTVBwdlhaZmYwR0Vjd3N0TVFrY3hCSWZGd2tDa1NmR0h3VFRHemJHWTlEM0x6alBYbWREZGxFYzdBbktsWjJJLVJFcThtNkcwYjhPdC1hNU9NQ1g5Sk5nSHY2dHYwZGRNMDR6UG1tMm1qS2Npd0ZmV1cxb3VBRDZld0kxV1NrZzEyNQ?oc=5",
-      "domain": "mynbc5.com",
-      "outlet": "WPTZ",
-      "tier": "local",
-      "published_at": "2026-12-23T16:16:00+00:00",
-      "pathogens": [
-        "Measles"
-      ],
-      "location": "Franklin County",
-      "score": 7.75,
-      "related": 1,
-      "topic": ""
     },
     {
       "id": "0451a4e2d65e",
@@ -6158,6 +6226,22 @@
   ],
   "Nipah": [
     {
+      "id": "5008f787b73a",
+      "title": "Telangana reports no fresh Nipah cases as all eight samples test negative",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdm1GUmFKTDdybW9SWlQxdFdYbmRUdzZIRjFIWlVCd3J2YWFMQkxQRXBnQmp1U3pJZC1UeG9zVGFtRlVqX0trNjNDUzB3N0RXbUJVWFBsNkhLZVFBZmJxOFNQRVdqMm5EbTBINWpKY1hMSFRtUkVOMFBzQjhwMjlSVUFjR0M3dVpVYVNqZDcyQkQ5SVBBSEtzSWwzWUlob0RFbEE?oc=5",
+      "domain": "telanganatoday.com",
+      "outlet": "Telangana Today",
+      "tier": "national",
+      "published_at": "2026-12-24T13:44:13+00:00",
+      "pathogens": [
+        "Nipah"
+      ],
+      "location": "India",
+      "score": 2.25,
+      "related": 1,
+      "topic": ""
+    },
+    {
       "id": "36edb0188bb8",
       "title": "Telangana: 2 vaccine platforms show promise in Nipah fight",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY09JaEZFenpVc2F1SDRYZkZsQ0V4TF91TFhVdGVPd1RiLWF6Z2I1MzFWWmdGYVphdkFYUThIT2NrcGhrdXhaXzd4c1ltb2VvNm8waWh3alV4Zzg5NWFEOHprRU5TV3VtcDMxVlJiazJxYThLWk5jQTBjV0h0QTQ3M3lzOWZtWXJraTFJcmMtcnJNZDlxZVZSQkV0X1pxTGM0ZXlOOHI1Mm9Nc1pNZlQzMzZ2c1lZZFY1UUZF0gHIAUFVX3lxTE9xNzZHWS1QZmdQLVZjVFk5aE9KdkpVWWRmVmhpYXJqdEZodW1ZRkg2RVRwaW5kenN2ODdsSGNlcGVXdko4OEU0QlN6NmVCZk9fREJ6T3g5V0hvVTZTODJNT0QtMFlsMzZfQXU5TW9iZFZJTEpkSG9UM0lRUVUzbC1CM1VEbDJMZmFsSUxaTWgtSG56UVFfVEQxUmVzdmJEVnVWTHFPUEo3TUxpYVcwZS1ucHZrU1l1TC1VMk5oX3NsU2g3cTNIWndq?oc=5",
@@ -6723,8 +6807,8 @@
         "Polio"
       ],
       "location": "Pakistan",
-      "score": 3.5,
-      "related": 2,
+      "score": 3.75,
+      "related": 3,
       "topic": ""
     },
     {
@@ -6842,6 +6926,24 @@
     }
   ],
   "RSV": [
+    {
+      "id": "fe57e177fdf2",
+      "title": "Flu and Covid-19 cases fall slightly in lead-up to Christmas but RSV on the rise",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdllyUDYzMHBOWW52UFQ2SXBsMHpOM1FrRmZGYTR6dmFRWnZqbWN2dGZxMExrVE82Z3l2eE1qUDU0Xy1GbTJzdDlPMkNtYjlXeDVVcnA0QnVaU25kRDRFWncxQU96d3Q1d2s0VkpDdlBsdmk3cHc1aDFEcnctUkI4ZGdMWUw0eDlFTVY2WHFRY2JGc0NHTXIzRU1EV2I4NHAyejh3STB1aERlMjZiTnVmMjd4bGU1NTJ4SmFOVlQ1N3Y3elg4?oc=5",
+      "domain": "irishtimes.com",
+      "outlet": "The Irish Times",
+      "tier": "local",
+      "published_at": "2026-12-24T13:06:15+00:00",
+      "pathogens": [
+        "Influenza",
+        "COVID-19",
+        "RSV"
+      ],
+      "location": "Ireland",
+      "score": 6.0,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "e19b72ad1bb4",
       "title": "Wisconsin DHS reports first pediatric RSV death of 2026-27 season",
@@ -7439,8 +7541,8 @@
         "Listeria"
       ],
       "location": "",
-      "score": 4.5,
-      "related": 0,
+      "score": 4.75,
+      "related": 1,
       "topic": "policy"
     },
     {
