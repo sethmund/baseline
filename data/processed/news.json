@@ -49,28 +49,30 @@
     "base_score": 8.5
   },
   {
-    "id": "5e8a6c4bac16",
-    "title": "More live-market avian flu detections in Los Angeles; cases mount in Florida, South Dakota, Utah",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS3FzSngxUFZwN2V3dFRrSE5WSzE0VXVyX2xaejVHZDZDck5QRm1WQURDMzk5VFVqcE54ZU5nQVNZOTFnb1Z6dEtaTHc3b2RuZ3FSNGp4bnZ6SzNMcGNlOTFaOWMzQk5sMzRvVWwyZUUtWHhvZkdQcGhST2pYSFpXSmluMl9fUlRqRFZPTzZLczhQajE0eW5Bc0pPYlpMd3ZkZVBNcGZGTEdueVBPSzNURWRFUG8xS0hralpPeTZR?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
+    "id": "bcdcf408071a",
+    "title": "Michigan’s first pediatric flu death of season reported in Grand Traverse County",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZjJhbkwtT2wtVGxhaVA1amU1ZkJFTE9TeURiaDlVbjdBUTBSV1k5SERMV09kSlU4S0ltLUpvNFlBaTlDQ3NabnIwVk9qVUFTNnNaNmlGS0pMaGZYUWxQRHpCQi1NQjAzUk5JOTd5OXZOUGhQLXNlTVlvTl8tQUh4Ym1tcWVWbXlqQm1HZ09BemdPVXpDS1I0bV9kOXNuMnFFOGtmMktjUlBTU0J1MU5sRXlwSEs4X2tRWDR3?oc=5",
+    "domain": "mlive.com",
+    "outlet": "MLive.com",
+    "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-24T14:47:00+00:00",
+    "published_at": "2026-12-23T23:06:00+00:00",
     "pathogens": [
       "Influenza"
     ],
-    "location": "South Dakota",
-    "score": 7.5,
+    "location": "Michigan",
+    "score": 12.25,
     "is_novel": true,
-    "related": 0,
+    "related": 1,
     "score_reasons": [
+      "mortality",
       "us",
-      "novel"
+      "novel",
+      "death_update"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 7.5
+    "base_score": 12.0
   },
   {
     "id": "c843ed83861d",
@@ -88,6 +90,30 @@
     "score": 10.5,
     "is_novel": true,
     "related": 12,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
+    "id": "5e8a6c4bac16",
+    "title": "More live-market avian flu detections in Los Angeles; cases mount in Florida, South Dakota, Utah",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS3FzSngxUFZwN2V3dFRrSE5WSzE0VXVyX2xaejVHZDZDck5QRm1WQURDMzk5VFVqcE54ZU5nQVNZOTFnb1Z6dEtaTHc3b2RuZ3FSNGp4bnZ6SzNMcGNlOTFaOWMzQk5sMzRvVWwyZUUtWHhvZkdQcGhST2pYSFpXSmluMl9fUlRqRFZPTzZLczhQajE0eW5Bc0pPYlpMd3ZkZVBNcGZGTEdueVBPSzNURWRFUG8xS0hralpPeTZR?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-24T14:47:00+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "South Dakota",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
     "score_reasons": [
       "us",
       "novel"
@@ -312,29 +338,51 @@
     "base_score": 7.0
   },
   {
-    "id": "fe57e177fdf2",
-    "title": "Flu and Covid-19 cases fall slightly in lead-up to Christmas but RSV on the rise",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdllyUDYzMHBOWW52UFQ2SXBsMHpOM1FrRmZGYTR6dmFRWnZqbWN2dGZxMExrVE82Z3l2eE1qUDU0Xy1GbTJzdDlPMkNtYjlXeDVVcnA0QnVaU25kRDRFWncxQU96d3Q1d2s0VkpDdlBsdmk3cHc1aDFEcnctUkI4ZGdMWUw0eDlFTVY2WHFRY2JGc0NHTXIzRU1EV2I4NHAyejh3STB1aERlMjZiTnVmMjd4bGU1NTJ4SmFOVlQ1N3Y3elg4?oc=5",
-    "domain": "irishtimes.com",
-    "outlet": "The Irish Times",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-24T13:06:15+00:00",
+    "id": "719b28e931c4",
+    "title": "World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5",
+    "domain": "leadership.ng",
+    "outlet": "LEADERSHIP Newspapers",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-24T09:21:21+00:00",
     "pathogens": [
-      "Influenza",
-      "COVID-19",
-      "RSV"
+      "HIV"
     ],
-    "location": "Ireland",
-    "score": 6.0,
-    "is_novel": true,
+    "location": "Nigeria",
+    "score": 5.5,
+    "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "novel"
+      "policy",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 5.5
+  },
+  {
+    "id": "f0d90e743f72",
+    "title": "3 Legionnaires’ cases reported at PepsiCo plant in Latham",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjdhNjc0UFNqWGU1RC1ZYXhGd1lLdWxtNzVOS1VWVXZ1dTl4Z1hJdFdNUzduNVk2dUU4ck1nWnBFTnY5NkZuelczX3V5U25YQ0h4REl0VUhBTHM4Yy1vTWdDU3gzTzlyYzhpbGRoLW1VSldOYU4xRktLMDVxLWlXYlg5aktWYU5Ta3FScmE5SQ?oc=5",
+    "domain": "wnyt.com",
+    "outlet": "WNYT.com",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-24T19:12:00+00:00",
+    "pathogens": [
+      "Legionella"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 6.0
+    "base_score": 4.5
   },
   {
     "id": "58eb0aa7e59f",
@@ -432,6 +480,31 @@
     "base_score": 5.0
   },
   {
+    "id": "fe57e177fdf2",
+    "title": "Flu and Covid-19 cases fall slightly in lead-up to Christmas but RSV on the rise",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdllyUDYzMHBOWW52UFQ2SXBsMHpOM1FrRmZGYTR6dmFRWnZqbWN2dGZxMExrVE82Z3l2eE1qUDU0Xy1GbTJzdDlPMkNtYjlXeDVVcnA0QnVaU25kRDRFWncxQU96d3Q1d2s0VkpDdlBsdmk3cHc1aDFEcnctUkI4ZGdMWUw0eDlFTVY2WHFRY2JGc0NHTXIzRU1EV2I4NHAyejh3STB1aERlMjZiTnVmMjd4bGU1NTJ4SmFOVlQ1N3Y3elg4?oc=5",
+    "domain": "irishtimes.com",
+    "outlet": "The Irish Times",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-24T13:06:15+00:00",
+    "pathogens": [
+      "Influenza",
+      "COVID-19",
+      "RSV"
+    ],
+    "location": "Ireland",
+    "score": 6.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
+  },
+  {
     "id": "81730f85fc94",
     "title": "Clarifying Florida’s pediatric vaccination requirements | Florida",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaTdWOFRaaUdjQmNIYVNUYUM5WXBTc3YwekRjeW55OUZZQUdMbDdTVFRwd2lneEw1aFBwRWp0VW1RSWh5OHJyWkFTN25Xam13dWNLVnBnOGxwNWh4RmdIV1dkVGl4SndVLUpIMFo1TDVmaDVLZW5XdElnaDExSFQ3NDVSMXQzYTJiQ3R1cU9IcTlfNjRjQlpyOHpabTVIUQ?oc=5",
@@ -477,30 +550,28 @@
     "base_score": 6.5
   },
   {
-    "id": "76d55c02e009",
-    "title": "Rising flu, Covid and RSV cases prompt Tennessee doctors to warn of holiday 'triple-demic'",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMXhaakJwNzdJSnpUZmRsSXBTdnZabTNXMTV2QTNWdUVnYzFNNFY0SDlXS0FjTHZVVUpQSzZURU5LZmNlaHhPLXVqdnpfdW5mTVluVFNqS2NaMWNZR043bVhhZVdYWllKV24wdWUwNHh0emJnd0VfUGFmYktzUlUxWWlKMV9iNmRDSHp5VFMyRUlMT0FldkZMdU1BNHhGRnR5a3UzUWVqQmQ3RXdZTC1mODhYVmxmTDhnNzNXbDhZSmE?oc=5",
-    "domain": "newschannel9.com",
-    "outlet": "WTVC",
+    "id": "f3603054ded5",
+    "title": "Wyoming reports 54 measles cases, including 50 in Weston County outbreak",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZGVTMmNXdlBVNkdRT3F5RVRmNnVRX1Z5M0ZSX3NPUzVFbzdLbHV3R3N0TmhCNlU4NTdDM0FwR3RVRzhIVUNvU3NNcURjTUtkX3NxNDEyenR6UGktMlN2ZUcwYW5TcWJpdldiV0w4Skh6Z0FrWlp4WS1vUXZVZkQwN0xid0FPVG1PdUVlWDdlSmJWamxCY1dqWXVCdzh0anVRel9NeS1B0gG6AUFVX3lxTE54VzR2UEkyR0NnS1BzZV9Va2stVVdSRkRqeC1QZkhIUEtodTJyRnp4UHhiWm1GMlNBcUVudFl6TURxY2gweWFrNjFnWHlBUTZQdjkwYmh0NkhKZzRGWVcyNU9JZFo5TEwxa0RWbzhCbV9PR2h4anNCdmRucTlGRVF3WkN6eTdyMV9NUFZnYmZLMDBkZE9zYVlEMDZZYVFqQndZWnVzSFZVcVZSVm9fMlVHZ1VSWllwbTREQQ?oc=5",
+    "domain": "kotatv.com",
+    "outlet": "KOTA Territory News",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-23T21:51:09+00:00",
+    "published_at": "2026-12-24T18:32:00+00:00",
     "pathogens": [
-      "Influenza",
-      "COVID-19",
-      "RSV"
+      "Measles"
     ],
-    "location": "Tennessee",
-    "score": 7.5,
-    "is_novel": true,
+    "location": "Wyoming",
+    "score": 6.0,
+    "is_novel": false,
     "related": 0,
     "score_reasons": [
       "us",
-      "novel"
+      "milestone"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 7.5
+    "base_score": 6.0
   },
   {
     "id": "a2d1fdc55b21",
@@ -665,30 +736,6 @@
     "base_score": 8.5
   },
   {
-    "id": "c17abe5ea4ed",
-    "title": "2 cases of measles confirmed in Big Horn County",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQklkdFQ3cGkwNTg1WFV4V09GM2szdFVlVXdjVlBPMlN5TTAzZ0VITm8zZGlfaFdTNEZtYnZ4QTFFVUJZdGU5SURlb3FqcXhndzhIWjR6ZnJOWE1OclprdTFVUFBSeWc1VzNsYzI3Ynh1M2Nac19kVDMwYzBaN3pXZzBzQ0hDdnc?oc=5",
-    "domain": "county17.com",
-    "outlet": "County 17",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-23T21:46:58+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Big Horn County",
-    "score": 8.0,
-    "is_novel": true,
-    "related": 2,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
     "id": "c8d1b3765b35",
     "title": "Outgoing comptroller fast tracks tax cuts, vaccine mandate prohibition policies",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd0pYd20tcEFSTVQ5WVBMbGZ2bFlsb2lHOHdBMm5FbGpHeGdaeUFXNUtvUWhBSFF1dWVRSUx0RzMtTktqQVExdmZGRVBZaWpnU3A0TVpFRDBLQmdkZFpDLUlpYVY4OE1LcWhjcmdnTXVJNElCZTFKd3lRMUhsVktMUjI5TFFIa3RYdUxLdUxQN2tpelVxeWI5OXJCQ1hXU2E5NHZueWdjOXotUGJaOENMRGJOUWFkMEZkTUFGalphbw?oc=5",
@@ -757,6 +804,28 @@
     "base_score": 7.5
   },
   {
+    "id": "3fa8e336953f",
+    "title": "Catholic Bishops Clash With Texas Over School Vaccine Rules",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZF94T0F4MmROaXIzTElWN1E1TDhhZE9EZWFMTEY3dDhEaS00YXB1SGh4OXQ2UnRJUTlyaVJNX3dxZlR1QllvQmFXTzR4QkltYTRfeWdONTRSTUsxWGQ3TkZDa2JTZ09oM3lISnBDdmVOa1hrcVBxbU9JX3pQbC12bFIwLUVwNGFHQlBfemQ4OEppeUZGM3cyRA?oc=5",
+    "domain": "newsweek.com",
+    "outlet": "Newsweek",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-23T14:04:00+00:00",
+    "pathogens": [],
+    "location": "Texas",
+    "score": 5.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 5.0
+  },
+  {
     "id": "14b73dc291ac",
     "title": "Deadly Valley fever outbreak at California solar farm exposes gaps in worker protections",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVkt3ck1TQWJ1NmZaWlRpLUN4dk5ZclVkWmtLVG1HSkxBQ2llMTNUUndFSk1UMS1BT2hhT2haOFRXeWlnUnRPYTJPU3JHN0oxWjlWNmlFdlEwSkRPd2lnZWxaNEx2VUt3dkc1N1NNYzBqeWZJU0hFR3JNTHlzWjNDbkxxOHppNXVweFFldEF4N3hCRUpHTGhlSWZwOFp3VHAtVy1QdEpjWXdfelA4RFhjekNKLTdSRHJ6WUVRVG1rQQ?oc=5",
@@ -781,26 +850,30 @@
     "base_score": 7.5
   },
   {
-    "id": "3fa8e336953f",
-    "title": "Catholic Bishops Clash With Texas Over School Vaccine Rules",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZF94T0F4MmROaXIzTElWN1E1TDhhZE9EZWFMTEY3dDhEaS00YXB1SGh4OXQ2UnRJUTlyaVJNX3dxZlR1QllvQmFXTzR4QkltYTRfeWdONTRSTUsxWGQ3TkZDa2JTZ09oM3lISnBDdmVOa1hrcVBxbU9JX3pQbC12bFIwLUVwNGFHQlBfemQ4OEppeUZGM3cyRA?oc=5",
-    "domain": "newsweek.com",
-    "outlet": "Newsweek",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-23T14:04:00+00:00",
-    "pathogens": [],
-    "location": "Texas",
-    "score": 5.0,
-    "is_novel": false,
+    "id": "76d55c02e009",
+    "title": "Rising flu, Covid and RSV cases prompt Tennessee doctors to warn of holiday 'triple-demic'",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMXhaakJwNzdJSnpUZmRsSXBTdnZabTNXMTV2QTNWdUVnYzFNNFY0SDlXS0FjTHZVVUpQSzZURU5LZmNlaHhPLXVqdnpfdW5mTVluVFNqS2NaMWNZR043bVhhZVdYWllKV24wdWUwNHh0emJnd0VfUGFmYktzUlUxWWlKMV9iNmRDSHp5VFMyRUlMT0FldkZMdU1BNHhGRnR5a3UzUWVqQmQ3RXdZTC1mODhYVmxmTDhnNzNXbDhZSmE?oc=5",
+    "domain": "newschannel9.com",
+    "outlet": "WTVC",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-23T21:51:09+00:00",
+    "pathogens": [
+      "Influenza",
+      "COVID-19",
+      "RSV"
+    ],
+    "location": "Tennessee",
+    "score": 7.5,
+    "is_novel": true,
     "related": 0,
     "score_reasons": [
-      "policy_topic",
-      "us"
+      "us",
+      "novel"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 5.0
+    "topic": "",
+    "base_score": 7.5
   },
   {
     "id": "a1c4e496244a",
@@ -824,30 +897,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "010d32bcab4f",
-    "title": "Some Michigan hospitals see rise in COVID-19 cases ahead of holiday gatherings",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM19WOWpyVlpmcnBCR2FsMTJuUi1JUnNGMWEydF8wZE5aX2hGNWFzTHA4RUNlc202ZHd4U2t6WGg3bXFuWGdKcThTVUhhYmxac3Y1WDExZHFSRjVWbjljTlJPaXBpcWF2NXo2Um1iTUVPTV8za0phX19IcmZHUkJvMTg2V3ZRUm1XN2lXNl91SHVqX0tINGhVcGdyYjVkVDlnVXhEQnN5TjA0dEVZZjhOakFmc3pLMkJFejFXRTVsWlpMWlZZUUE5RmdjNG0?oc=5",
-    "domain": "clickondetroit.com",
-    "outlet": "ClickOnDetroit | WDIV Local 4",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-23T20:31:02+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Michigan",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
   },
   {
     "id": "d2d7b6379910",
@@ -897,6 +946,52 @@
     "base_score": 5.0
   },
   {
+    "id": "8b5469790fd4",
+    "title": "Outbreaks, uncertainty persist despite higher funding",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xZTR2Uk5YWEpobjFZMnVLTmhCa0dvNDJmaXJFY3NnVlNqMzJWR2duUVdZZU5RMnNFblAxWWtLQzlZeWF0Sy1JSFNR?oc=5",
+    "domain": "observerbd.com",
+    "outlet": "Daily Observer",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-22T18:00:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.5
+  },
+  {
+    "id": "010d32bcab4f",
+    "title": "Some Michigan hospitals see rise in COVID-19 cases ahead of holiday gatherings",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM19WOWpyVlpmcnBCR2FsMTJuUi1JUnNGMWEydF8wZE5aX2hGNWFzTHA4RUNlc202ZHd4U2t6WGg3bXFuWGdKcThTVUhhYmxac3Y1WDExZHFSRjVWbjljTlJPaXBpcWF2NXo2Um1iTUVPTV8za0phX19IcmZHUkJvMTg2V3ZRUm1XN2lXNl91SHVqX0tINGhVcGdyYjVkVDlnVXhEQnN5TjA0dEVZZjhOakFmc3pLMkJFejFXRTVsWlpMWlZZUUE5RmdjNG0?oc=5",
+    "domain": "clickondetroit.com",
+    "outlet": "ClickOnDetroit | WDIV Local 4",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-23T20:31:02+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Michigan",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "4e5086d5885a",
     "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzeDJaQ2pTdmlPcHM2MzVlNDNyb2dlYzE1TkJ4VU9Tb2doc1Q5S2NuYTdhMnpWcEhuSno2VEw3TkRldEw2X2RSS1VOeUd5WHBPOHBNbVczQQ?oc=5",
@@ -920,76 +1015,6 @@
     "base_score": 6.0
   },
   {
-    "id": "dddae5b0e1a5",
-    "title": "Nearly 20,000 living with HIV in Bangladesh, 285 die this year",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ISXBqa0kzUTFQRXlNLVRwYUJWdUU2QndiTjZCZTFmWW5nZy1QZURJZGNvdHI2TnVaeld5Ukl0RVB2eTM4OWh4Y0lqWk1YczNfeS1oci1ZNnV4YXJESk93S3luRWoxS0Zn?oc=5",
-    "domain": "banglanews24.com",
-    "outlet": "Banglanews24",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-22T07:16:58+00:00",
-    "pathogens": [
-      "HIV"
-    ],
-    "location": "Bangladesh",
-    "score": 8.0,
-    "is_novel": true,
-    "related": 2,
-    "score_reasons": [
-      "milestone",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
-    "id": "8b5469790fd4",
-    "title": "Outbreaks, uncertainty persist despite higher funding",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xZTR2Uk5YWEpobjFZMnVLTmhCa0dvNDJmaXJFY3NnVlNqMzJWR2duUVdZZU5RMnNFblAxWWtLQzlZeWF0Sy1JSFNR?oc=5",
-    "domain": "observerbd.com",
-    "outlet": "Daily Observer",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-22T18:00:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.5
-  },
-  {
-    "id": "0ccb9af0c788",
-    "title": "Flu and COVID rates falling but much higher than Christmas last year",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmgwN1Z6RkpQaEo0SkxVaXJKamxIbjdIVl8wOTZXUl9pQUdKRzN1X2hRa1VNRHZ0R1dzNlFQNzdmS0UwVTVsZzNNSDItNDJyRWpQT3FVTXVZRE03ZWs0VGZUMzR3YmxrLU1NY2s4MC13bE94Z0FBeEpWdHJWSE41VlJ2X3hUOURRRmVXQWkya3hVZjRqOVY3R1dmRzlDRWEzQ0tYemE4cw?oc=5",
-    "domain": "sky.com",
-    "outlet": "Sky News",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-24T13:47:58+00:00",
-    "pathogens": [
-      "Influenza",
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 5.25,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
     "id": "a43a2f9d6d07",
     "title": "Miami chickenpox cases surge 50% as Florida pushes to repeal school vaccine requirement",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTluMXI5aHAtTklHQnNFajB6RG85amthSzF2Zk9xaC12WTAwenVsRW9ZbFdlVElXSFJ3UEtyOW1uSkJUM2NHbGlSWFkwbE9CZGhfOExNMU9UNlN2aFJLTU1keGFLTHpLbmVoaUktQ0VmaXJMYjdmN0lac0tuMjh0eks3Skd4aXV1MHRtajV4TDFMZnV0X1pZ?oc=5",
@@ -1004,7 +1029,7 @@
     "location": "Florida",
     "score": 8.0,
     "is_novel": false,
-    "related": 26,
+    "related": 27,
     "score_reasons": [
       "policy_topic",
       "us"
@@ -1012,6 +1037,50 @@
     "ref": "",
     "topic": "policy",
     "base_score": 5.0
+  },
+  {
+    "id": "d983d23d5061",
+    "title": "New York expands vaccine requirements for children who go to summer camps",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnp4RF9QSENPaUdoTzVGQ0wyUzludWxPYWxlaFdjZ2dGb0p1RFpFc0lmWEFTOGZNc1BFR3IyQlBidTBXNDlleF83dWh1dGhLN3puQV82XzNtM2oxSEN6SWJIRDFGMERsMEdhS2tVOTUzZjkyb2pnVVlNNVhLT1EyeEp0Y0VHUlgwb2szR3dFa3NzNkR3Y0tPcnBZQUY5Q3FZWUllUGx1ckZqWG1rbXZjbXdZRlA?oc=5",
+    "domain": "baltimoresun.com",
+    "outlet": "Baltimore Sun",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-22T12:59:27+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.5
+  },
+  {
+    "id": "e16d591ba72d",
+    "title": "Raw Flour, E. coli and Salmonella: The Outbreak Record, the Science, and What Bakers and Industry Can Do",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPblQwTEJRWDFTWWRpWlRTbGJ3N3dQM08wOFkyV1lXZUlpWVpvb1Nrd0llekQzQ05aanRBUTZBa3dmaURsSFFnZmFyMmYya1BRZmtDQURVdU9YUmFGbzNLeWlfVVFybERxRWY3SzhreEl1a0E5bzlvSUVvT1VlYi1TcF9mMVc5Vk1TamNMQXRsSlVfU1lMZFBOSlpDdHpPOFdvYzNJcGNTUTdlTWZmZDR1OWpJT1JNb29femw5OFEtUkNxT0RWNjhIc3l2Vk1DOENHR3ZF?oc=5",
+    "domain": "marlerblog.com",
+    "outlet": "Marler Blog",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-24T19:59:03+00:00",
+    "pathogens": [
+      "E. coli",
+      "Salmonella"
+    ],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.0
   },
   {
     "id": "a5846a2f0e65",
@@ -1037,28 +1106,6 @@
     "ref": "",
     "topic": "",
     "base_score": 9.5
-  },
-  {
-    "id": "d983d23d5061",
-    "title": "New York expands vaccine requirements for children who go to summer camps",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnp4RF9QSENPaUdoTzVGQ0wyUzludWxPYWxlaFdjZ2dGb0p1RFpFc0lmWEFTOGZNc1BFR3IyQlBidTBXNDlleF83dWh1dGhLN3puQV82XzNtM2oxSEN6SWJIRDFGMERsMEdhS2tVOTUzZjkyb2pnVVlNNVhLT1EyeEp0Y0VHUlgwb2szR3dFa3NzNkR3Y0tPcnBZQUY5Q3FZWUllUGx1ckZqWG1rbXZjbXdZRlA?oc=5",
-    "domain": "baltimoresun.com",
-    "outlet": "Baltimore Sun",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-22T12:59:27+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.5
   },
   {
     "id": "165d942a3602",
@@ -1108,6 +1155,30 @@
     "base_score": 3.5
   },
   {
+    "id": "c17abe5ea4ed",
+    "title": "2 cases of measles confirmed in Big Horn County",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQklkdFQ3cGkwNTg1WFV4V09GM2szdFVlVXdjVlBPMlN5TTAzZ0VITm8zZGlfaFdTNEZtYnZ4QTFFVUJZdGU5SURlb3FqcXhndzhIWjR6ZnJOWE1OclprdTFVUFBSeWc1VzNsYzI3Ynh1M2Nac19kVDMwYzBaN3pXZzBzQ0hDdnc?oc=5",
+    "domain": "county17.com",
+    "outlet": "County 17",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-23T21:46:58+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Big Horn County",
+    "score": 8.0,
+    "is_novel": true,
+    "related": 2,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "bc6f02c9c855",
     "title": "Rabies alert issued following confirmed case in Robbins",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOC1XZl9uXzlzSmFjWFlRbUJWWXhrTnVic3ZxRl8xVDhRazFzZmZoWkp2WnFRdEl6NWhNWGV3NkYwQXppRk85ZWZqSmJSMm11elBfSFh5Ynd0RTFqYkRvLS05SV9aYnVkSXF4XzVlRTJnNU9wZHVsczBjcGI1ejEzMVQyY0pod0dNcXFjeXZEMA?oc=5",
@@ -1152,31 +1223,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
-  },
-  {
-    "id": "63535157d087",
-    "title": "2 new King County measles cases in kids; CDC targets US high",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wWC1KOGwzVS1PcFc3QU5sZnhWdURWRmtMb2g2VmJDNXdrSGF1MWhPYXRGbl96a3Z6ZEZfZDhYcEk4RTZYVk9haDFSdVdQaEZDSGNIZGFIV0RxdjloTXpKVmlDdnBEbzV6VExTbEdTY1Q1ckpTZUxfVDZB0gF_QVVfeXFMT1FLRXVyamwwQkd4SEg4el8zaHplZllUZjhaM01yMFlYZWFIRk5sSG9ua3hIdC02SVhBLTNPMWMwZS16WWVGMmhyTDJ2UTBHSzFHQkozS29LQUR4TTZWX3NkaGpZazRxNEdiRzR4NGFmOTRyaU9XRng3U1NlZmE5QQ?oc=5",
-    "domain": "fox13seattle.com",
-    "outlet": "FOX 13 Seattle",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-22T20:39:37+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "King County",
-    "score": 12.5,
-    "is_novel": true,
-    "related": 12,
-    "score_reasons": [
-      "policy",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 9.5
   },
   {
     "id": "dddbbf90dd25",
@@ -1309,6 +1355,30 @@
     "base_score": 7.5
   },
   {
+    "id": "0ccb9af0c788",
+    "title": "Flu and COVID rates falling but much higher than Christmas last year",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmgwN1Z6RkpQaEo0SkxVaXJKamxIbjdIVl8wOTZXUl9pQUdKRzN1X2hRa1VNRHZ0R1dzNlFQNzdmS0UwVTVsZzNNSDItNDJyRWpQT3FVTXVZRE03ZWs0VGZUMzR3YmxrLU1NY2s4MC13bE94Z0FBeEpWdHJWSE41VlJ2X3hUOURRRmVXQWkya3hVZjRqOVY3R1dmRzlDRWEzQ0tYemE4cw?oc=5",
+    "domain": "sky.com",
+    "outlet": "Sky News",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-24T13:47:58+00:00",
+    "pathogens": [
+      "Influenza",
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 2,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "2330a66989a1",
     "title": "Eliminating religious vaccine exemptions can boost kindergarten immunization rates, analysis finds",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZWhhRWhnSmhBazBYcEV0bHh1TnF4ZUZqWVVkMmtKZG9MYlIxYnItUFZwd1Y0aXVPa1M3ZjRmNmh2X1A0SFFkWVFOeHpPdFc4LVcwaktnd2xSbHNsTmxzYjZLV0VOMDI3UHQ2S3k0S3pkTmR3dW9mQVZzWm5KM0czRm1wS0NicTVqX0o3UHBveTE1M3ZmenJHXzdYRHZOVUk2V0NtT194TUlVNGItYkpHOC1fS3VLR0xYbFR4Q2tYX2FFdw?oc=5",
@@ -1329,74 +1399,5 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.5
-  },
-  {
-    "id": "c4cd64a39bdc",
-    "title": "First case of New World Screwworm confirmed in Comal County",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbllxbGV3eXB0dmxKX3RfUVNOczhBdjc4ZDVreHk5ZVRZRXQzOUJoRUFFUmVZWTNMMVAtMFBmVGJHcXBvbkJCX3FSd2VfYmtQdHBBaUNkQ0NUTEo3dGQxOERlbzRYbEUxRFlfZEFOdVd0UDV0RDZpYzE3M2xWY2JFckdlczgwVGhFUHNXVkhMNHltZ2lBTjBUb201VWJpWUVQcTVSVFFwNEZWTHRwZmM3eTh1Rmt4OHVPVmllZEJkdjVfdlpiZ29jbENoeVctZ0hkbk04eTV4LU4?oc=5",
-    "domain": "herald-zeitung.com",
-    "outlet": "Herald-Zeitung",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-21T17:16:00+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "Comal County",
-    "score": 10.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "first_local",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 10.5
-  },
-  {
-    "id": "eec6c6e7812e",
-    "title": "Dogs face losing eyes amid mystery illness",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLTFloVVBzdUtkbnpWNTJrUjV3d1lwS1NWWXg0ZWZqcEhTX2VwLW1LbWVoR1hRcHN6dXlZNFVFOGdfOXRGeENXd0hZWXlMbU8yWkRRNHhPU1VheTQ?oc=5",
-    "domain": "bbc.com",
-    "outlet": "BBC",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-22T06:06:19+00:00",
-    "pathogens": [
-      "Unknown illness"
-    ],
-    "location": "United Kingdom",
-    "score": 5.75,
-    "is_novel": true,
-    "related": 3,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
-    "id": "01e635c5be93",
-    "title": "Research article identifies obstacles to nursing home resident immunization",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS1hZTVBFRVZRQUN3MnhWZGlHdXVJVkRWRzRsRTliMzBuR3ZPemhsVUp1dVVMdGJuRzQtWUpRQTdyTkg4bFR2TWVCc1p0MUJXZktvY0o5ZmlvOVVoNVJQWFJONUYyY3JKS01hX3NmOGlzTGU4NmExNkdyNWhBZVZUTUNvU2YyNGFTeGdBMmtIc0VLY1pSQkp4aml6MnNYbndRNDU2NFV4Z0lfVzg?oc=5",
-    "domain": "mcknights.com",
-    "outlet": "McKnight's Long-Term Care News",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-22T18:04:34+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
   }
 ]
