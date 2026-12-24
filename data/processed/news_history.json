@@ -116,6 +116,23 @@
   ],
   "COVID-19": [
     {
+      "id": "0ccb9af0c788",
+      "title": "Flu and COVID rates falling but much higher than Christmas last year",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmgwN1Z6RkpQaEo0SkxVaXJKamxIbjdIVl8wOTZXUl9pQUdKRzN1X2hRa1VNRHZ0R1dzNlFQNzdmS0UwVTVsZzNNSDItNDJyRWpQT3FVTXVZRE03ZWs0VGZUMzR3YmxrLU1NY2s4MC13bE94Z0FBeEpWdHJWSE41VlJ2X3hUOURRRmVXQWkya3hVZjRqOVY3R1dmRzlDRWEzQ0tYemE4cw?oc=5",
+      "domain": "sky.com",
+      "outlet": "Sky News",
+      "tier": "national",
+      "published_at": "2026-12-24T13:47:58+00:00",
+      "pathogens": [
+        "Influenza",
+        "COVID-19"
+      ],
+      "location": "",
+      "score": 5.25,
+      "related": 1,
+      "topic": ""
+    },
+    {
       "id": "fe57e177fdf2",
       "title": "Flu and Covid-19 cases fall slightly in lead-up to Christmas but RSV on the rise",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdllyUDYzMHBOWW52UFQ2SXBsMHpOM1FrRmZGYTR6dmFRWnZqbWN2dGZxMExrVE82Z3l2eE1qUDU0Xy1GbTJzdDlPMkNtYjlXeDVVcnA0QnVaU25kRDRFWncxQU96d3Q1d2s0VkpDdlBsdmk3cHc1aDFEcnctUkI4ZGdMWUw0eDlFTVY2WHFRY2JGc0NHTXIzRU1EV2I4NHAyejh3STB1aERlMjZiTnVmMjd4bGU1NTJ4SmFOVlQ1N3Y3elg4?oc=5",
@@ -177,7 +194,7 @@
         "COVID-19"
       ],
       "location": "Malaysia",
-      "score": 4.0,
+      "score": 7.0,
       "related": 0,
       "topic": ""
     },
@@ -228,7 +245,7 @@
         "RSV"
       ],
       "location": "Tennessee",
-      "score": 4.5,
+      "score": 7.5,
       "related": 0,
       "topic": ""
     },
@@ -1731,8 +1748,8 @@
         "Ebola"
       ],
       "location": "",
-      "score": 4.5,
-      "related": 0,
+      "score": 4.75,
+      "related": 1,
       "topic": ""
     },
     {
@@ -2371,6 +2388,22 @@
     }
   ],
   "H5N1": [
+    {
+      "id": "4bd236add175",
+      "title": "France free of bird flu, minister says",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXE2cGxnNnJvYWVleDlQc0prUDRyNnNQRF9ZT0d2YWRtRTZBaDQ2dkJZNGZtM2J2YVpMNjQwSW9ZdEdmb1N2VlVCSkVxVDlxdFJCUDNLNjJDN2Vrc284LU9xQkdUdEVsUTU1ZnZVdFY0bFotdG5uOXV0a1JwTUl6VFBkWEdnQW82Q2ZpcGczd3dqb0lxc3JyTzFmV3hiYzk1N3I2aUUwSXFfdw?oc=5",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "tier": "wire",
+      "published_at": "2026-12-24T10:43:47+00:00",
+      "pathogens": [
+        "H5N1"
+      ],
+      "location": "France",
+      "score": 5.5,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "64ce606ba254",
       "title": "Highly pathogenic avian influenza confirmed in Waupaca Co.",
@@ -3120,6 +3153,39 @@
   ],
   "Influenza": [
     {
+      "id": "5e8a6c4bac16",
+      "title": "More live-market avian flu detections in Los Angeles; cases mount in Florida, South Dakota, Utah",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS3FzSngxUFZwN2V3dFRrSE5WSzE0VXVyX2xaejVHZDZDck5QRm1WQURDMzk5VFVqcE54ZU5nQVNZOTFnb1Z6dEtaTHc3b2RuZ3FSNGp4bnZ6SzNMcGNlOTFaOWMzQk5sMzRvVWwyZUUtWHhvZkdQcGhST2pYSFpXSmluMl9fUlRqRFZPTzZLczhQajE0eW5Bc0pPYlpMd3ZkZVBNcGZGTEdueVBPSzNURWRFUG8xS0hralpPeTZR?oc=5",
+      "domain": "umn.edu",
+      "outlet": "CIDRAP",
+      "tier": "trade",
+      "published_at": "2026-12-24T14:47:00+00:00",
+      "pathogens": [
+        "Influenza"
+      ],
+      "location": "South Dakota",
+      "score": 7.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "0ccb9af0c788",
+      "title": "Flu and COVID rates falling but much higher than Christmas last year",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmgwN1Z6RkpQaEo0SkxVaXJKamxIbjdIVl8wOTZXUl9pQUdKRzN1X2hRa1VNRHZ0R1dzNlFQNzdmS0UwVTVsZzNNSDItNDJyRWpQT3FVTXVZRE03ZWs0VGZUMzR3YmxrLU1NY2s4MC13bE94Z0FBeEpWdHJWSE41VlJ2X3hUOURRRmVXQWkya3hVZjRqOVY3R1dmRzlDRWEzQ0tYemE4cw?oc=5",
+      "domain": "sky.com",
+      "outlet": "Sky News",
+      "tier": "national",
+      "published_at": "2026-12-24T13:47:58+00:00",
+      "pathogens": [
+        "Influenza",
+        "COVID-19"
+      ],
+      "location": "",
+      "score": 5.25,
+      "related": 1,
+      "topic": ""
+    },
+    {
       "id": "fe57e177fdf2",
       "title": "Flu and Covid-19 cases fall slightly in lead-up to Christmas but RSV on the rise",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdllyUDYzMHBOWW52UFQ2SXBsMHpOM1FrRmZGYTR6dmFRWnZqbWN2dGZxMExrVE82Z3l2eE1qUDU0Xy1GbTJzdDlPMkNtYjlXeDVVcnA0QnVaU25kRDRFWncxQU96d3Q1d2s0VkpDdlBsdmk3cHc1aDFEcnctUkI4ZGdMWUw0eDlFTVY2WHFRY2JGc0NHTXIzRU1EV2I4NHAyejh3STB1aERlMjZiTnVmMjd4bGU1NTJ4SmFOVlQ1N3Y3elg4?oc=5",
@@ -3168,7 +3234,7 @@
         "RSV"
       ],
       "location": "Tennessee",
-      "score": 4.5,
+      "score": 7.5,
       "related": 0,
       "topic": ""
     },
@@ -4699,7 +4765,7 @@
         "Measles"
       ],
       "location": "Kentucky",
-      "score": 6.5,
+      "score": 9.5,
       "related": 0,
       "topic": ""
     },
@@ -4828,8 +4894,8 @@
         "Measles"
       ],
       "location": "Van Buren County",
-      "score": 9.5,
-      "related": 8,
+      "score": 9.75,
+      "related": 9,
       "topic": ""
     },
     {
@@ -6009,6 +6075,22 @@
       "topic": ""
     },
     {
+      "id": "95478f62bf31",
+      "title": "CDC issues warning as mpox cases rise nationwide",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYWh4VEl4S0xBN01oMGcxTHAzTklGa2RjaURiUkRMejYtMmdISmpTSW5lb0hxS0l3SG9WWjBsQkZDa29pM3RLQmZYUHpoZ1d4anE2NkZJTEZrLTFNdzloZVZqTmJQRlhGWUtDcDJmaDctNnJHZWNuV2NmOW1tNGhob2lrNEFLN0RpR0FMaWMtTnZLYnlsZDliNUJRUVM1bFE1eW9JMFhtcjhRMHFHaXFF0gHDAUFVX3lxTFBxTkQ4RFR6QXZPSEUyTElFam1ibmxZR3ppM0FpQjM1aFBrTDk4a2VLRWJ4ZnRFVXNKUlNuWTY2bmViUUVWX0IzNkdWOGgtOURscGZLMHNXU3ZEX3ZCRXB0Qm1ZdWlWN2RjLW8tN1R5eEgtVm1DZnNvQk1xQVh6eWpSUnlYcHl5TzAwVS1pR3N6YzB4d3VyY29kVDd6QTBvMi14MmdVd3ZMRVRnQTVmQm5XLWN0eURVVW1rRkhXd0RNenRDSQ?oc=5",
+      "domain": "wgauradio.com",
+      "outlet": "WGAU Radio | Athens, GA",
+      "tier": "local",
+      "published_at": "2026-12-23T16:15:52+00:00",
+      "pathogens": [
+        "Mpox"
+      ],
+      "location": "",
+      "score": 6.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "f7264356f44e",
       "title": "Different type of mpox on the rise in US, warns CDC",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTm1jUVk5WnBiaFBhcHR1dVg4bkFJV2txNVFEbzBzLXNta0dzTGw2U3ZmaFBmRUhKeHcxUmVyMHJzeWtFYU1SVUZhdndiN2lGOU5nX0pBUUt1Wjh4THMweFExcW92STdzWG9QSVoyb2pBdlUxV2FrT0ZQSWNiS1h2OFk1NA?oc=5",
@@ -6036,8 +6118,8 @@
         "Mpox"
       ],
       "location": "",
-      "score": 8.75,
-      "related": 9,
+      "score": 9.0,
+      "related": 10,
       "topic": ""
     },
     {
@@ -6945,6 +7027,22 @@
       "topic": ""
     },
     {
+      "id": "c1558650f679",
+      "title": "WI DHS Reports RSV Death",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIdkJmRnRBazdfa0FoZ1dKd0dVRmptQ3k4UGVrSm8tLUFxaEtyWDVDOEJhYzBaUFVGRjZUTll4cHpVSDlRbGcwRlctYlRVTV8wQml3Ujh5XzAxbnJoT2xpNkh5b0p5a0NQQ3U2Sw?oc=5",
+      "domain": "715newsroom.com",
+      "outlet": "715Newsroom.com",
+      "tier": "local",
+      "published_at": "2026-12-24T11:25:20+00:00",
+      "pathogens": [
+        "RSV"
+      ],
+      "location": "",
+      "score": 7.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "e19b72ad1bb4",
       "title": "Wisconsin DHS reports first pediatric RSV death of 2026-27 season",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNFB6eWRqMHBMT25iSkhuc3phMkVydl8wc21fUDJoQ19YdVVzbzZZMDNmdnI5VTFYSHFNZXR5MFlBR09zZ0xUSEZiWWt6QjdCSlhaMlNsY0hUc0JlVlMzcTZ6RXRVUVJMdjU2TTJjazBkZ2piUjRNbHgybDR6alZfS2o4UFV6bzNsNzk0dkFYX29lWGc5Q2gxXzFCNk1ibjhmV3dNbG1ES3JIRElBYUJmSHN0WVg1d2M2ZzI4?oc=5",
@@ -6991,7 +7089,7 @@
         "RSV"
       ],
       "location": "Tennessee",
-      "score": 4.5,
+      "score": 7.5,
       "related": 0,
       "topic": ""
     },
