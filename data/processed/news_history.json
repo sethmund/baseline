@@ -1799,7 +1799,7 @@
       ],
       "location": "Kenya",
       "score": 9.0,
-      "related": 36,
+      "related": 37,
       "topic": ""
     },
     {
@@ -2390,6 +2390,22 @@
   ],
   "H5N1": [
     {
+      "id": "d6e008d18e94",
+      "title": "No bird flu found in Jurby smallholder's entire culled flock",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3VHprdTdPTmxPMV82eFBHYzZhY0tXUFZVOEMwcFEyZ0ZZZU13aWVkRUNsQUluUU13WjhYQ3p4VFdPZjVSZUZSUkFZMklIT1ZNRjdJMzgzVlBLdUE?oc=5",
+      "domain": "bbc.com",
+      "outlet": "BBC",
+      "tier": "national",
+      "published_at": "2026-12-24T14:55:10+00:00",
+      "pathogens": [
+        "H5N1"
+      ],
+      "location": "United Kingdom",
+      "score": 5.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "4bd236add175",
       "title": "France free of bird flu, minister says",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXE2cGxnNnJvYWVleDlQc0prUDRyNnNQRF9ZT0d2YWRtRTZBaDQ2dkJZNGZtM2J2YVpMNjQwSW9ZdEdmb1N2VlVCSkVxVDlxdFJCUDNLNjJDN2Vrc284LU9xQkdUdEVsUTU1ZnZVdFY0bFotdG5uOXV0a1JwTUl6VFBkWEdnQW82Q2ZpcGczd3dqb0lxc3JyTzFmV3hiYzk1N3I2aUUwSXFfdw?oc=5",
@@ -2676,6 +2692,22 @@
     }
   ],
   "HIV": [
+    {
+      "id": "238662006f3b",
+      "title": "HIV: FG Pushes For Increased Domestic Funding, Reduced Donor Dependence",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMEFWS3pON2NFX01wWXhNempOSkdGV0R2MUxrd1ZjMWJhMkx1d0Z6Mk9qMXJuR3FSMk9jcFMzS20tQ0Z1cG1ZdHg4cm9qWEpQdlhpaGU4Q1BROUxiUVMyRTZaSG5UZFVOblNqV0RWRXhvLUtDVDBHN0VaY3hyMndqandqbmtvMFhIMTFFczlCRzRrN2NvZVI4?oc=5",
+      "domain": "leadership.ng",
+      "outlet": "LEADERSHIP Newspapers",
+      "tier": "national",
+      "published_at": "2026-12-24T19:29:52+00:00",
+      "pathogens": [
+        "HIV"
+      ],
+      "location": "Nigeria",
+      "score": 5.5,
+      "related": 0,
+      "topic": "policy"
+    },
     {
       "id": "719b28e931c4",
       "title": "World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding",
@@ -4753,6 +4785,38 @@
   ],
   "Measles": [
     {
+      "id": "904ccef99e56",
+      "title": "Ohio measles cases top 630 as health officials warn of holiday spread",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYzY5cjJEcmFITWo4RHFSeHdJbktUbUd3eExPdmNfc2YxQ3gyX0x0cTIyX1hxSjRwaHR4cS0yTldoN0JDZENUQVhaNVNXT2ItUVQyZ1ZxNTB3RGRHbmRnWjAwRU50T2NUVTFHZVlDSHE1cXRqYndfLVQ0bWVVcGwwZXlCVTY?oc=5",
+      "domain": "wlwt.com",
+      "outlet": "WLWT",
+      "tier": "local",
+      "published_at": "2026-12-24T21:18:00+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Ohio",
+      "score": 6.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "aa32d12af7ce",
+      "title": "Minnesota's measles case count tops 400",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWXUzWjFldHJWT1dvSkFyNkswQzJIbUw5UTIyLTYydjNQTjltSkNsSDdLVFRqWldlZG4xVDBrSmhDSzVBc0pVNHppSFZwYjlyZk92VC04WjhjQkhXWlVOY1NQVmhJMF9IY1Z6b1JYRzNFOFRtTnBQNVRsTVBvdnVCSDZHU1lGUQ?oc=5",
+      "domain": "mprnews.org",
+      "outlet": "MPR News",
+      "tier": "local",
+      "published_at": "2026-12-24T18:56:00+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Minnesota",
+      "score": 7.75,
+      "related": 1,
+      "topic": ""
+    },
+    {
       "id": "f3603054ded5",
       "title": "Wyoming reports 54 measles cases, including 50 in Weston County outbreak",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZGVTMmNXdlBVNkdRT3F5RVRmNnVRX1Z5M0ZSX3NPUzVFbzdLbHV3R3N0TmhCNlU4NTdDM0FwR3RVRzhIVUNvU3NNcURjTUtkX3NxNDEyenR6UGktMlN2ZUcwYW5TcWJpdldiV0w4Skh6Z0FrWlp4WS1vUXZVZkQwN0xid0FPVG1PdUVlWDdlSmJWamxCY1dqWXVCdzh0anVRel9NeS1B0gG6AUFVX3lxTE54VzR2UEkyR0NnS1BzZV9Va2stVVdSRkRqeC1QZkhIUEtodTJyRnp4UHhiWm1GMlNBcUVudFl6TURxY2gweWFrNjFnWHlBUTZQdjkwYmh0NkhKZzRGWVcyNU9JZFo5TEwxa0RWbzhCbV9PR2h4anNCdmRucTlGRVF3WkN6eTdyMV9NUFZnYmZLMDBkZE9zYVlEMDZZYVFqQndZWnVzSFZVcVZSVm9fMlVHZ1VSWllwbTREQQ?oc=5",
@@ -4942,7 +5006,7 @@
       ],
       "location": "Van Buren County",
       "score": 10.5,
-      "related": 12,
+      "related": 13,
       "topic": ""
     },
     {
