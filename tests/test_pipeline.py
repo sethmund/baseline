@@ -1437,3 +1437,23 @@ def test_deaths_query_quotes_the_reserved_word(tmp_path):
                   path=tmp_path / "deaths.json", peds_path=tmp_path / "none.json", today=dt.date(2026, 12, 22),
                   measles_path=tmp_path / "m.json", resp_path=tmp_path / "resp.json")
     assert asked and asked[0].startswith("`group` = 'By Week'")
+
+
+def test_cdc_action_only_one_local_paper_has_is_held(tmp_path):
+    U = dt.timezone.utc
+    now = dt.datetime(2026, 12, 24, 15, tzinfo=U)
+    OUT = {"wataugademocrat.com": "Watauga Democrat", "cleveland.com": "Cleveland.com", "nbcnews.com": "NBC News"}
+    mk = lambda t, d, n: {"title": t, "link": f"https://www.{d}/{n}", "domain": d, "outlet": OUT[d], "text": "",
+                          "feed": "policy_0", "tier_hint": 3, "published": dt.datetime(2026, 12, 24, 6, n, tzinfo=U)}
+    cfg = load_json(CONFIG / "news.json")
+    jj = "CDC, FDA recommend pause of Johnson and Johnson vaccine after six people develop blood clots"
+    lone, st, drops = [mk(jj, "wataugademocrat.com", 1)], news.load_state(tmp_path / "s.json"), []
+    assert news.process(lone, cfg, st, now, drops=drops) == []
+    assert [d["reason"] for d in drops] == ["one_local_outlet"]
+    # looked at again: listed once a second outlet has it, and it stays listed on the next run
+    out = news.process(lone + [mk(jj, "cleveland.com", 2)], cfg, st, now)
+    assert len(out) == 1
+    assert len(news.process([], cfg, st, now + dt.timedelta(hours=2))) == 1
+    # a national outlet alone is enough, and a headline that names a place is local reporting
+    for t, d in ((jj, "nbcnews.com"), ("CDC recommends measles vaccine for infants in Kentucky", "cleveland.com")):
+        assert len(news.process([mk(t, d, 3)], cfg, news.load_state(tmp_path / "x.json"), now)) == 1, t

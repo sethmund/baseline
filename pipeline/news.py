@@ -644,6 +644,21 @@ def below_min(i: dict, cfg: dict) -> bool:
     return i["score"] - favor < cfg["min_score"]
 
 
+_AGENCY = r"(?:u\.?s\.? )?(?:cdc|fda|acip|hhs|nih)"
+AGENCY_ACTION = re.compile(
+    rf"^(?:the )?{_AGENCY}(?:(?:, | and |, and | & |/){_AGENCY})*(?:'s)?(?: (?:vaccine )?(?:advis(?:ers|ors|ory \w+)|panel|committee|officials))? "
+    r"(?:recommend|paus|approv|authori[sz]|recall|warn|revok|withdr[ae]w|end|drop|chang|updat|vot|urg|advis|call|halt|suspend|"
+    r"limit|restrict|lift|add|remov|issu|announc|clear|grant|reject|den(?:y|ies)|back|endors|delay|shorten|expand|say|to )", re.I)
+
+
+def lone_agency_story(i: dict) -> bool:
+    """A national CDC or FDA action that only one local outlet has. Real ones are everywhere within hours; a lone one is
+    usually an old article Google News gave today's date (a 2021 Johnson & Johnson vaccine pause, listed in Dec 2026).
+    A headline that names a place is that outlet's own local story."""
+    return (i.get("topic") == "policy" and i.get("tier") == "local" and not i.get("related") and not i.get("location")
+            and bool(AGENCY_ACTION.search(i["title"])))
+
+
 def old_death_report(i: dict, pairs: dict, cfg: dict) -> str:
     """For a stored story: the death count its headline gives (exactly; a smaller count from another province isn't
     a repeat) was first reported by another story at least repeat_hours earlier. "First death" stories aren't
@@ -886,6 +901,8 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         if title_key in seen_titles and not (
                 same and cfg["tier_rank"].get(tier_of(domain, cfg, r.get("outlet", "")), 1) > cfg["tier_rank"].get(same["tier"], 1)):
             st["urls"][canon] = now.isoformat()   # a copy from a better source (AP's own site) goes on to replace it
+            if same and domain != same["domain"] and lone_agency_story(same):
+                same["related"] += 1   # a second outlet has it, so it isn't held back below
             drop(r, "duplicate_headline", (same or {}).get("outlet", ""))
             continue
         hay = r["title"] + " " + r.get("text", "")
@@ -1080,6 +1097,14 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             item["related"] += dup["related"] + 1
         kept[item["id"]] = item
         seen_titles[title_key] = item["id"]
+
+    for k in [k for k, i in kept.items() if lone_agency_story(i)]:
+        i = kept[k]
+        ov = overrides.get(i["url"]) or overrides.get(canonical_url(i["url"])) or {}
+        if not ov.get("pin"):
+            drop(i, "one_local_outlet", "a CDC or FDA action no other outlet has yet", score=i["score"])
+            st["urls"].pop(canonical_url(i["url"]), None)   # looked at again next run, when others may have it
+            del kept[k]
 
     # coverage: a story many outlets are reporting ranks a little higher (capped)
     for i in kept.values():
