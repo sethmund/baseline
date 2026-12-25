@@ -109,7 +109,9 @@
     "d0686c929905": "2026-12-25T11:37:57+00:00",
     "34fd1dc9e0c3": "2026-12-25T11:37:57+00:00",
     "000302352c3a": "2026-12-25T14:37:56+00:00",
-    "aadbd5400411": "2026-12-25T14:37:56+00:00"
+    "aadbd5400411": "2026-12-25T14:37:56+00:00",
+    "248d751d6714": "2026-12-25T17:38:10+00:00",
+    "3453261ff047": "2026-12-25T17:38:10+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -771,6 +773,20 @@
         "COVID-19"
       ],
       "location": ""
+    },
+    "248d751d6714": {
+      "title": "Measles exposure confirmed in central Iowa by state health department",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Iowa"
+    },
+    "3453261ff047": {
+      "title": "‘Deaths would’ve gone down in 2021, but didn't’: Dr McCullough, Johnson expose COVID vaccine ‘lies’",
+      "pathogens": [
+        "COVID-19"
+      ],
+      "location": ""
     }
   },
   "held": {
@@ -791,6 +807,18 @@
       "outlet": "VernonReporter",
       "reason": "couldn't check the article's date",
       "at": "2026-12-25T11:37:57+00:00"
+    },
+    "501234ae69eb": {
+      "title": "Measles outbreak in Van Buren County",
+      "outlet": "CBS News",
+      "reason": "disease and place posted recently, no higher count",
+      "at": "2026-12-25T17:38:10+00:00"
+    },
+    "704d00a2a56a": {
+      "title": "Maine has seen 6 measles cases this year",
+      "outlet": "Bangor Daily News",
+      "reason": "couldn't check the article's date",
+      "at": "2026-12-25T17:38:10+00:00"
     }
   }
 }
