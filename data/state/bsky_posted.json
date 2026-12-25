@@ -105,7 +105,9 @@
     "0039ecb748d2": "2026-12-24T20:38:10+00:00",
     "4bd236add175": "2026-12-24T20:38:10+00:00",
     "aa32d12af7ce": "2026-12-25T08:38:12+00:00",
-    "238662006f3b": "2026-12-25T08:38:12+00:00"
+    "238662006f3b": "2026-12-25T08:38:12+00:00",
+    "d0686c929905": "2026-12-25T11:37:57+00:00",
+    "34fd1dc9e0c3": "2026-12-25T11:37:57+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -739,6 +741,20 @@
         "HIV"
       ],
       "location": "Nigeria"
+    },
+    "d0686c929905": {
+      "title": "Bird flu threat: L.A. county issues health order as new cases are tied to live poultry markets",
+      "pathogens": [
+        "H5N1"
+      ],
+      "location": "California"
+    },
+    "34fd1dc9e0c3": {
+      "title": "China shares lab findings on MERS cases",
+      "pathogens": [
+        "MERS"
+      ],
+      "location": "China"
     }
   },
   "held": {
@@ -753,6 +769,12 @@
       "outlet": "MLive.com",
       "reason": "couldn't check the article's date",
       "at": "2026-12-25T08:38:12+00:00"
+    },
+    "610624130de6": {
+      "title": "Vernon County Health officials report to county board on local measles outbreak and response",
+      "outlet": "VernonReporter",
+      "reason": "couldn't check the article's date",
+      "at": "2026-12-25T11:37:57+00:00"
     }
   }
 }
