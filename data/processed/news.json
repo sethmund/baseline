@@ -24,6 +24,30 @@
     "base_score": 6.5
   },
   {
+    "id": "aeff6a8f5da7",
+    "title": "New Covid Outbreak as Perijove Variant Spreads in US & Europe: 900 Hospitalised in Italy | Vantage",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORDlFY0lxSDZkYTlHVnN2MzBmREpheDZiX1ZPMUJXUnhwS05hSkk3ekRkN2Z6SUdVWDBFYlBYTlpqWloxWHE3b085SHRiWW9oYjIxMWpVc0U0NHRZZ1drU3NxaGhpNEwtRExwdWdZa0hMRFhPYy1Dd0YtSkNFcnV3ZjZQMjY0aTdqcWVHYi1JTGFYR2daeDVULW1hc2FFZFdTTVM4TE4wOHpnTlZJVmcxMU5GX1A2cjhWdjMyOEx2YThaV0NxajlnYkM0cVRVd3JYT1BXeXRuMzJneHdQZ3fSAeMBQVVfeXFMTTkyZ3VjcHVscklNdWVaNmhEdXQ5RzlVRFM2Z0IxUnlKNjBpTDJKeGNQMEtBZGUzMVJDZ0dMNjZ0VmROd0FRTVAxNXhZTm9aWVh0N2VsX2dONkZQYklBeXd6cFFndmVsXzg1N251eFo2eEt0V1ZVT29KYmpEOS12dUhuZ2lCWFVrcTVGSkhNRUVxN0RXeVdhYVRaQXZVbWlaX0tyejRoM3BIQWxydk9NM0VsdVE0dWRYaVh4WjRmNERmS1h1cDUyYnczRHlpMVJVNGZrU1h2VlRWZldiRzdUVS00Vlk?oc=5",
+    "domain": "firstpost.com",
+    "outlet": "Firstpost",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-25T17:40:55+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Europe",
+    "score": 6.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
+  },
+  {
     "id": "704d00a2a56a",
     "title": "Maine has seen 6 measles cases this year",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOODdzMkJacjFvbWxINVMtZ0o5YmVCVGFjcXBrX0t4aEFoMlpPZDU3UVV1OTdIRmt3NjFsZnRqTUd0WXhPbzR1bEU1MTlLanJxazR6MWh1RzZ3Q3g3azR0TVRHcnVzSEZiQlkwWF9QRnZWbE5PdWFISGZ5dkhDcVlJcU1ySkVHaURITmNFcmliNGNWWndsNkJkVEhqM2I?oc=5",
@@ -183,9 +207,9 @@
       "MERS"
     ],
     "location": "China",
-    "score": 6.75,
+    "score": 7.25,
     "is_novel": true,
-    "related": 7,
+    "related": 9,
     "score_reasons": [
       "novel"
     ],
@@ -209,6 +233,29 @@
     "score": 5.0,
     "is_novel": true,
     "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
+    "id": "d114a6b05e4b",
+    "title": "H5N1 outbreak strikes 250,000-chicken farm in northeastern Germany",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR09iNk1ab3dqYzRrSDE1djBtYlRzOE5ZbGRSZ2dldFk2eHdqNmRfQWw2dFBoalA1TXdxZ0R2SFpFTGktQ2hlV0ZOMmZ3clp2QzdTUjVBbUFMQ0RpMXJ1YW9FUmRJZHM1UFJ3Rlc1blN1QThlam1RUWNvVVlQbHkySEk1U3JUd01ubDBYNVd3NE9FVTI4bTYxU1J0YnN4Ti15X0NVM3JnMmJKTUhZYjRpYVR4dGc?oc=5",
+    "domain": "thepeninsulaqatar.com",
+    "outlet": "The Peninsula Qatar",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-25T17:58:49+00:00",
+    "pathogens": [
+      "H5N1"
+    ],
+    "location": "Germany",
+    "score": 5.25,
+    "is_novel": true,
+    "related": 1,
     "score_reasons": [
       "novel"
     ],
@@ -289,30 +336,6 @@
     "ref": "",
     "topic": "",
     "base_score": 10.0
-  },
-  {
-    "id": "64809fd05687",
-    "title": "New COVID variant 'a little more transmissable'",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEVYUHJKSjF5NzlVbzJYMjhxOW1EOWNmX1RuWU5sN3RyUEJoNEcxYUN3VVY5TmgwNW84RHF5RmxFVl90U08tRzVMSF9ubkVLOWtKeWNjczdfTE5RRmlwNXpTR2IwRnpRcGtHSnlrVVZIM3FBcUJOcDNTWGdQc0RlejEwYVEwc1BHLUthYXZwcDBHTVU?oc=5",
-    "domain": "abc.net.au",
-    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-24T06:07:58+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Australia",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 2,
-    "score_reasons": [
-      "new_variant",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.0
   },
   {
     "id": "329c8343ff09",
@@ -430,30 +453,6 @@
     "base_score": 6.5
   },
   {
-    "id": "4b9730d3da1b",
-    "title": "Russia Faces HIV Crisis as Officials Fail to Report the Virus Is a Leading Cause of Death",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMEpHdmJqbmlRaC13N2I1QTVDM3l2TjVTUUU4eFBka0xGYXctdFdMZXd4bE5sejJhdkVsbUVIdWFQUmJWWHV5VWJ0dnd4Y0lkb0prdDEzeTRUVzdFMi1Nb1Nod2NzSHZYMlpCbnM5X0M5Rk05cGtISDNQbnlfak1Td1pDNHduNWRHUmZReEJ2WVdaaDNmS2xKdA?oc=5",
-    "domain": "poz.com",
-    "outlet": "POZ",
-    "tier": "other",
-    "tier_w": 0.0,
-    "published_at": "2026-12-24T23:14:15+00:00",
-    "pathogens": [
-      "HIV"
-    ],
-    "location": "Russia",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "9413e50039e3",
     "title": "CDC Warns That Clade Ib Mpox Cases Are Rising in US",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR3ZiNFJkUjAzZUluanYwOUh2dk1jZnJTYWNhNFozZ2JKVnc5UTBYNGlwXzZad0YtM1dtTTUzNThZMlhIVHh5dHpmUkxEQUx1eEo4ZjZPdUI3bkRvNXF3TTlCa2NPemJHR3BUQmNYRDN5MHluYUItelp0bmlmS01UTzdiS295WDR2b1JVV3ZBVFpGN2NlcmdhdQ?oc=5",
@@ -478,52 +477,52 @@
     "base_score": 6.5
   },
   {
-    "id": "5e8a6c4bac16",
-    "title": "More live-market avian flu detections in Los Angeles; cases mount in Florida, South Dakota, Utah",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS3FzSngxUFZwN2V3dFRrSE5WSzE0VXVyX2xaejVHZDZDck5QRm1WQURDMzk5VFVqcE54ZU5nQVNZOTFnb1Z6dEtaTHc3b2RuZ3FSNGp4bnZ6SzNMcGNlOTFaOWMzQk5sMzRvVWwyZUUtWHhvZkdQcGhST2pYSFpXSmluMl9fUlRqRFZPTzZLczhQajE0eW5Bc0pPYlpMd3ZkZVBNcGZGTEdueVBPSzNURWRFUG8xS0hralpPeTZR?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-24T14:47:00+00:00",
+    "id": "4b9730d3da1b",
+    "title": "Russia Faces HIV Crisis as Officials Fail to Report the Virus Is a Leading Cause of Death",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMEpHdmJqbmlRaC13N2I1QTVDM3l2TjVTUUU4eFBka0xGYXctdFdMZXd4bE5sejJhdkVsbUVIdWFQUmJWWHV5VWJ0dnd4Y0lkb0prdDEzeTRUVzdFMi1Nb1Nod2NzSHZYMlpCbnM5X0M5Rk05cGtISDNQbnlfak1Td1pDNHduNWRHUmZReEJ2WVdaaDNmS2xKdA?oc=5",
+    "domain": "poz.com",
+    "outlet": "POZ",
+    "tier": "other",
+    "tier_w": 0.0,
+    "published_at": "2026-12-24T23:14:15+00:00",
     "pathogens": [
-      "H5N1"
+      "HIV"
     ],
-    "location": "South Dakota",
-    "score": 7.5,
+    "location": "Russia",
+    "score": 5.5,
     "is_novel": true,
     "related": 0,
     "score_reasons": [
-      "us",
+      "mortality",
       "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 7.5
+    "base_score": 5.5
   },
   {
-    "id": "3453261ff047",
-    "title": "‘Deaths would’ve gone down in 2021, but didn't’: Dr McCullough, Johnson expose COVID vaccine ‘lies’",
-    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWkhseUtycGxOWmZUUGxLQ3NwLTdqR1c5NUxLeWZxQjJWSzZPOHhJTXhWNEx2bGpMbDZ3bWtMTWxZZGhDS2VuTWttSTJ2cWVjN2RVYjc2SnE2SXdUa0p1RVZ5NmJSd0wzM3NVVTlrcEdVSkc1LTVMdFR1VU55eUUyS1loSms2a3JiM3haZTh2OG5TblZyQlBrLXR2R1NOcllZMWpIUUx3VllXbXRZT2kyYjg0TWh6Y0Q0VGw4ZU1MdEpPVGZmbllZNGlINHhsVy1WQUZPdVlDZUFlLTcyQXBUSklXcFdyVElHU0RWandtbG5BbkpTaml5djdtczFCVF9JQjJkbUpjONIBhwJBVV95cUxOWkhseUtycGxOWmZUUGxLQ3NwLTdqR1c5NUxLeWZxQjJWSzZPOHhJTXhWNEx2bGpMbDZ3bWtMTWxZZGhDS2VuTWttSTJ2cWVjN2RVYjc2SnE2SXdUa0p1RVZ5NmJSd0wzM3NVVTlrcEdVSkc1LTVMdFR1VU55eUUyS1loSms2a3JiM3haZTh2OG5TblZyQlBrLXR2R1NOcllZMWpIUUx3VllXbXRZT2kyYjg0TWh6Y0Q0VGw4ZU1MdEpPVGZmbllZNGlINHhsVy1WQUZPdVlDZUFlLTcyQXBUSklXcFdyVElHU0RWandtbG5BbkpTaml5djdtczFCVF9JQjJkbUpjOA?oc=5",
-    "domain": "economictimes.com",
-    "outlet": "The Economic Times",
+    "id": "64809fd05687",
+    "title": "New COVID variant 'a little more transmissable'",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEVYUHJKSjF5NzlVbzJYMjhxOW1EOWNmX1RuWU5sN3RyUEJoNEcxYUN3VVY5TmgwNW84RHF5RmxFVl90U08tRzVMSF9ubkVLOWtKeWNjczdfTE5RRmlwNXpTR2IwRnpRcGtHSnlrVVZIM3FBcUJOcDNTWGdQc0RlejEwYVEwc1BHLUthYXZwcDBHTVU?oc=5",
+    "domain": "abc.net.au",
+    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
     "tier": "national",
     "tier_w": 2.0,
-    "published_at": "2026-12-24T16:41:00+00:00",
+    "published_at": "2026-12-24T06:07:58+00:00",
     "pathogens": [
       "COVID-19"
     ],
-    "location": "",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 0,
+    "location": "Australia",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 2,
     "score_reasons": [
-      "mortality",
-      "policy_topic"
+      "new_variant",
+      "novel"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 6.0
+    "topic": "",
+    "base_score": 7.0
   },
   {
     "id": "f0d90e743f72",
@@ -710,6 +709,30 @@
     "base_score": 5.0
   },
   {
+    "id": "3453261ff047",
+    "title": "‘Deaths would’ve gone down in 2021, but didn't’: Dr McCullough, Johnson expose COVID vaccine ‘lies’",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWkhseUtycGxOWmZUUGxLQ3NwLTdqR1c5NUxLeWZxQjJWSzZPOHhJTXhWNEx2bGpMbDZ3bWtMTWxZZGhDS2VuTWttSTJ2cWVjN2RVYjc2SnE2SXdUa0p1RVZ5NmJSd0wzM3NVVTlrcEdVSkc1LTVMdFR1VU55eUUyS1loSms2a3JiM3haZTh2OG5TblZyQlBrLXR2R1NOcllZMWpIUUx3VllXbXRZT2kyYjg0TWh6Y0Q0VGw4ZU1MdEpPVGZmbllZNGlINHhsVy1WQUZPdVlDZUFlLTcyQXBUSklXcFdyVElHU0RWandtbG5BbkpTaml5djdtczFCVF9JQjJkbUpjONIBhwJBVV95cUxOWkhseUtycGxOWmZUUGxLQ3NwLTdqR1c5NUxLeWZxQjJWSzZPOHhJTXhWNEx2bGpMbDZ3bWtMTWxZZGhDS2VuTWttSTJ2cWVjN2RVYjc2SnE2SXdUa0p1RVZ5NmJSd0wzM3NVVTlrcEdVSkc1LTVMdFR1VU55eUUyS1loSms2a3JiM3haZTh2OG5TblZyQlBrLXR2R1NOcllZMWpIUUx3VllXbXRZT2kyYjg0TWh6Y0Q0VGw4ZU1MdEpPVGZmbllZNGlINHhsVy1WQUZPdVlDZUFlLTcyQXBUSklXcFdyVElHU0RWandtbG5BbkpTaml5djdtczFCVF9JQjJkbUpjOA?oc=5",
+    "domain": "economictimes.com",
+    "outlet": "The Economic Times",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-24T16:41:00+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 6.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.0
+  },
+  {
     "id": "8d55d88be69a",
     "title": "Wisconsin encourages RSV vaccinations after first child dies of respiratory illness",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVFNBSjQycV80YmRrRHVRM3pTWnNmUFRnQUVLMDBfUXNmSndEWFF6VVhKLU1CVlc3QV8wekliU2FKbzZ6clp4dW5GMjNNNzIzZmJqV2RRQ1ZwYUthMS1FQ3NjSjFnVXpsRDUtemhTREJUU0pnRERscHVNWVBvNUk1QlVsNXN6ZDBpNzMxQTBuWlducHpNQ2c?oc=5",
@@ -732,6 +755,30 @@
     "ref": "",
     "topic": "policy",
     "base_score": 7.0
+  },
+  {
+    "id": "5e8a6c4bac16",
+    "title": "More live-market avian flu detections in Los Angeles; cases mount in Florida, South Dakota, Utah",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS3FzSngxUFZwN2V3dFRrSE5WSzE0VXVyX2xaejVHZDZDck5QRm1WQURDMzk5VFVqcE54ZU5nQVNZOTFnb1Z6dEtaTHc3b2RuZ3FSNGp4bnZ6SzNMcGNlOTFaOWMzQk5sMzRvVWwyZUUtWHhvZkdQcGhST2pYSFpXSmluMl9fUlRqRFZPTzZLczhQajE0eW5Bc0pPYlpMd3ZkZVBNcGZGTEdueVBPSzNURWRFUG8xS0hralpPeTZR?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-24T14:47:00+00:00",
+    "pathogens": [
+      "H5N1"
+    ],
+    "location": "South Dakota",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
   },
   {
     "id": "238662006f3b",
@@ -802,30 +849,6 @@
     "base_score": 4.5
   },
   {
-    "id": "aadbd5400411",
-    "title": "WHO says Covid jabs still effective",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMmdLNW04bXdWTWtMUzRRRUZvSlNySnowYXpnSURtNGNIVlV1SkVRQjhKVjhvaVEyZ1V0VlBlSk5XX2tScVgxaGpjVnpxbXlJcVpiY3dablZFT29xQy1hQmJkRUpMX2p0MFRneGtLNU5Xa0hYSGtUNnNWcC1PZTdzLVJVRlhzU1FCcG1ueEFudW1NRWx6SmpLX005Vk1wYVZn?oc=5",
-    "domain": "freemalaysiatoday.com",
-    "outlet": "Free Malaysia Today",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-24T05:17:28+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 7.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.0
-  },
-  {
     "id": "c8d1b3765b35",
     "title": "Outgoing comptroller fast tracks tax cuts, vaccine mandate prohibition policies",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd0pYd20tcEFSTVQ5WVBMbGZ2bFlsb2lHOHdBMm5FbGpHeGdaeUFXNUtvUWhBSFF1dWVRSUx0RzMtTktqQVExdmZGRVBZaWpnU3A0TVpFRDBLQmdkZFpDLUlpYVY4OE1LcWhjcmdnTXVJNElCZTFKd3lRMUhsVktMUjI5TFFIa3RYdUxLdUxQN2tpelVxeWI5OXJCQ1hXU2E5NHZueWdjOXotUGJaOENMRGJOUWFkMEZkTUFGalphbw?oc=5",
@@ -847,30 +870,6 @@
     "base_score": 4.5
   },
   {
-    "id": "21522962e0c2",
-    "title": "Dengue claims one more life, death toll reaches 565",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONlUwWkhBRTQ0dWRvV2FvMDdVaW1fT1Q2bmVXX1NCSk1ON3FzRlhOTUFacnRHZW1id1dQRXNGbGk1QXROdUpuM2FLcElWNGZ3VThRTjRiS3Vya0l6WFROVFVrZVRHUUd5bkhOdmQ1bmFhVGFkRTcyV1pza1hucWdBaUhyRkN4TWNqRDhQSkpVVDA3RFdoSnBDM0tiWWdaSWpLbWfSAacBQVVfeXFMT0Y0UkJOd0oxMzlVNWg3dHNmSUN6RUJ1TUZid1lfQXQ1SUp5ek1qNmZVOU5BVm1rc0pjYzRsaUVGYlNPX2xZQ2pBVG5yUnhabWtveDZmVXo4VWhycmhMSmZxaGpLVkZXLTBjWVlBR0plbzdiV2MwOXdJbV91UkF0dUhtcWdneGlGVHRXWUgydGVLWUY4U0FxZ01WbzRIeXc4UkRpSjFFNkE?oc=5",
-    "domain": "dhakatribune.com",
-    "outlet": "Dhaka Tribune",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-23T10:01:23+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "Bangladesh",
-    "score": 7.75,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "mortality",
-      "death_update"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
     "id": "6d2dcb59ffc3",
     "title": "Norovirus cases surge as Texans prepare for holiday gatherings",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR2YwSGExTjd5YWpXWm5sTnBBem1hQkZvUWt5clRLa2cyMmFydFVaNUhiRERrSUFndUtybmRONk9Ybl9BNlBmZDlZSUhFLVZyUnQ4aTBfY21xd0dsUXZJbDVRM1BqSGVxRnZBWDlYUFRjQjE4OU9tTG9pNlh3QXdZV3ZFZnQ5dzdyai1zZ3VpZWU4T01HdldSZ3RqdUdjeXltVG5oR3Y5MUtIYlhqQmZXeEtIa0pGdWJCdExV?oc=5",
@@ -889,6 +888,30 @@
     "score_reasons": [
       "us",
       "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
+    "id": "21522962e0c2",
+    "title": "Dengue claims one more life, death toll reaches 565",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONlUwWkhBRTQ0dWRvV2FvMDdVaW1fT1Q2bmVXX1NCSk1ON3FzRlhOTUFacnRHZW1id1dQRXNGbGk1QXROdUpuM2FLcElWNGZ3VThRTjRiS3Vya0l6WFROVFVrZVRHUUd5bkhOdmQ1bmFhVGFkRTcyV1pza1hucWdBaUhyRkN4TWNqRDhQSkpVVDA3RFdoSnBDM0tiWWdaSWpLbWfSAacBQVVfeXFMT0Y0UkJOd0oxMzlVNWg3dHNmSUN6RUJ1TUZid1lfQXQ1SUp5ek1qNmZVOU5BVm1rc0pjYzRsaUVGYlNPX2xZQ2pBVG5yUnhabWtveDZmVXo4VWhycmhMSmZxaGpLVkZXLTBjWVlBR0plbzdiV2MwOXdJbV91UkF0dUhtcWdneGlGVHRXWUgydGVLWUY4U0FxZ01WbzRIeXc4UkRpSjFFNkE?oc=5",
+    "domain": "dhakatribune.com",
+    "outlet": "Dhaka Tribune",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-23T10:01:23+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "Bangladesh",
+    "score": 7.75,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "mortality",
+      "death_update"
     ],
     "ref": "",
     "topic": "",
@@ -1103,6 +1126,28 @@
     "base_score": 6.5
   },
   {
+    "id": "d983d23d5061",
+    "title": "New York expands vaccine requirements for children who go to summer camps",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnp4RF9QSENPaUdoTzVGQ0wyUzludWxPYWxlaFdjZ2dGb0p1RFpFc0lmWEFTOGZNc1BFR3IyQlBidTBXNDlleF83dWh1dGhLN3puQV82XzNtM2oxSEN6SWJIRDFGMERsMEdhS2tVOTUzZjkyb2pnVVlNNVhLT1EyeEp0Y0VHUlgwb2szR3dFa3NzNkR3Y0tPcnBZQUY5Q3FZWUllUGx1ckZqWG1rbXZjbXdZRlA?oc=5",
+    "domain": "baltimoresun.com",
+    "outlet": "Baltimore Sun",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-22T12:59:27+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.5
+  },
+  {
     "id": "aa32d12af7ce",
     "title": "Minnesota's measles case count tops 400",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWXUzWjFldHJWT1dvSkFyNkswQzJIbUw5UTIyLTYydjNQTjltSkNsSDdLVFRqWldlZG4xVDBrSmhDSzVBc0pVNHppSFZwYjlyZk92VC04WjhjQkhXWlVOY1NQVmhJMF9IY1Z6b1JYRzNFOFRtTnBQNVRsTVBvdnVCSDZHU1lGUQ?oc=5",
@@ -1125,51 +1170,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
-  },
-  {
-    "id": "4bd236add175",
-    "title": "France free of bird flu, minister says",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXE2cGxnNnJvYWVleDlQc0prUDRyNnNQRF9ZT0d2YWRtRTZBaDQ2dkJZNGZtM2J2YVpMNjQwSW9ZdEdmb1N2VlVCSkVxVDlxdFJCUDNLNjJDN2Vrc284LU9xQkdUdEVsUTU1ZnZVdFY0bFotdG5uOXV0a1JwTUl6VFBkWEdnQW82Q2ZpcGczd3dqb0lxc3JyTzFmV3hiYzk1N3I2aUUwSXFfdw?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "tier_w": 2.5,
-    "published_at": "2026-12-24T10:43:47+00:00",
-    "pathogens": [
-      "H5N1"
-    ],
-    "location": "France",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
-    "id": "d983d23d5061",
-    "title": "New York expands vaccine requirements for children who go to summer camps",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnp4RF9QSENPaUdoTzVGQ0wyUzludWxPYWxlaFdjZ2dGb0p1RFpFc0lmWEFTOGZNc1BFR3IyQlBidTBXNDlleF83dWh1dGhLN3puQV82XzNtM2oxSEN6SWJIRDFGMERsMEdhS2tVOTUzZjkyb2pnVVlNNVhLT1EyeEp0Y0VHUlgwb2szR3dFa3NzNkR3Y0tPcnBZQUY5Q3FZWUllUGx1ckZqWG1rbXZjbXdZRlA?oc=5",
-    "domain": "baltimoresun.com",
-    "outlet": "Baltimore Sun",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-22T12:59:27+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.5
   },
   {
     "id": "bd77fe8aa9a4",
@@ -1240,30 +1240,6 @@
     "base_score": 6.5
   },
   {
-    "id": "14b73dc291ac",
-    "title": "Deadly Valley fever outbreak at California solar farm exposes gaps in worker protections",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVkt3ck1TQWJ1NmZaWlRpLUN4dk5ZclVkWmtLVG1HSkxBQ2llMTNUUndFSk1UMS1BT2hhT2haOFRXeWlnUnRPYTJPU3JHN0oxWjlWNmlFdlEwSkRPd2lnZWxaNEx2VUt3dkc1N1NNYzBqeWZJU0hFR3JNTHlzWjNDbkxxOHppNXVweFFldEF4N3hCRUpHTGhlSWZwOFp3VHAtVy1QdEpjWXdfelA4RFhjekNKLTdSRHJ6WUVRVG1rQQ?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-23T15:33:00+00:00",
-    "pathogens": [
-      "Coccidioidomycosis"
-    ],
-    "location": "California",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
     "id": "d7d2f6bb0dff",
     "title": "USAID under fire! Trump's biggest foreign aid shake-up and the fallout of 2026",
     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNR050VEF0TWZvSnN4VWh3NFFFVW1KeU9KcTR5bGdDQ1gzVGNtUjBHRUlkMXpNSEdIQjlrNjFhWUtXZDZ3a1h0ajRmZDNXU0RSeGlUQnQ0M0J1T1JhRmhVRDFnbnJWZkVLc3VOSThLV09XWDJtaHhiUXY1M2ZpUnJfcmRtMGxNWHNEdnJzeGdnaWhqdlQwakhhNXZScnUwZmtybXdPSXM3aVNWdFF2UjdvVzdfRXVjcEJZdGN0STY1UWxyeUNtSWZEU0NVNlh4OEhxd0tTTXhnSjc2enZJS2VyM3FLVjBWaWlkVm9YeU5KUdIB9AFBVV95cUxNd0pzcW9QUXQ5dXF3V1lqcUluNm1hajZGTEtzX3ZqY01IWlVYYjB0bmwzRVVXMG1UNGFRbmR3TGNOUXNuWDlyVm9SMzczZDdnemRwbGFnTkJ2RXctR21NVEg1aW5sVl9aN1BMWVNSZDJ0S3FXWkNFczFMcmI0RUVzanQ0bi0yVV9COFJNN0k3c3pkRV94TGluU0dRNVJxYlFKcFpvdG1kZ2ZPV3drUkdsc3NSYk1hQkFEN0F6c09CQ0s2My1HUldzQWdmUGFvYzVfUlVYdzJnM3RaZzEzTDkyVWNHVGhfRXBwR1FhOWJiOGhsSlpX?oc=5",
@@ -1304,6 +1280,30 @@
     "ref": "",
     "topic": "",
     "base_score": 3.0
+  },
+  {
+    "id": "14b73dc291ac",
+    "title": "Deadly Valley fever outbreak at California solar farm exposes gaps in worker protections",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVkt3ck1TQWJ1NmZaWlRpLUN4dk5ZclVkWmtLVG1HSkxBQ2llMTNUUndFSk1UMS1BT2hhT2haOFRXeWlnUnRPYTJPU3JHN0oxWjlWNmlFdlEwSkRPd2lnZWxaNEx2VUt3dkc1N1NNYzBqeWZJU0hFR3JNTHlzWjNDbkxxOHppNXVweFFldEF4N3hCRUpHTGhlSWZwOFp3VHAtVy1QdEpjWXdfelA4RFhjekNKLTdSRHJ6WUVRVG1rQQ?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-23T15:33:00+00:00",
+    "pathogens": [
+      "Coccidioidomycosis"
+    ],
+    "location": "California",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
   },
   {
     "id": "331895baa921",
