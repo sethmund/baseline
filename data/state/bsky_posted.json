@@ -103,7 +103,9 @@
     "5e8a6c4bac16": "2026-12-24T17:38:01+00:00",
     "64809fd05687": "2026-12-24T17:38:01+00:00",
     "0039ecb748d2": "2026-12-24T20:38:10+00:00",
-    "4bd236add175": "2026-12-24T20:38:10+00:00"
+    "4bd236add175": "2026-12-24T20:38:10+00:00",
+    "aa32d12af7ce": "2026-12-25T08:38:12+00:00",
+    "238662006f3b": "2026-12-25T08:38:12+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -723,6 +725,20 @@
         "H5N1"
       ],
       "location": "France"
+    },
+    "aa32d12af7ce": {
+      "title": "Minnesota's measles case count tops 400",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Minnesota"
+    },
+    "238662006f3b": {
+      "title": "HIV: FG Pushes For Increased Domestic Funding, Reduced Donor Dependence",
+      "pathogens": [
+        "HIV"
+      ],
+      "location": "Nigeria"
     }
   },
   "held": {
@@ -731,6 +747,12 @@
       "outlet": "News12 | Long Island",
       "reason": "only one local outlet has it",
       "at": "2026-12-24T20:38:10+00:00"
+    },
+    "bcdcf408071a": {
+      "title": "Michigan’s first pediatric flu death of season reported in Grand Traverse County",
+      "outlet": "MLive.com",
+      "reason": "couldn't check the article's date",
+      "at": "2026-12-25T08:38:12+00:00"
     }
   }
 }
