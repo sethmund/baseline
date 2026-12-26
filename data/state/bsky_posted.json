@@ -113,7 +113,8 @@
     "248d751d6714": "2026-12-25T17:38:10+00:00",
     "3453261ff047": "2026-12-25T17:38:10+00:00",
     "aeff6a8f5da7": "2026-12-25T20:38:01+00:00",
-    "704d00a2a56a": "2026-12-25T20:38:01+00:00"
+    "704d00a2a56a": "2026-12-25T20:38:01+00:00",
+    "2345363fb388": "2026-12-26T08:37:56+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -803,6 +804,13 @@
         "Measles"
       ],
       "location": "Maine"
+    },
+    "2345363fb388": {
+      "title": "Washington County encourages safety after confirmed rabies case",
+      "pathogens": [
+        "Rabies"
+      ],
+      "location": "Washington"
     }
   },
   "held": {
@@ -830,11 +838,19 @@
       "reason": "disease and place posted recently, no higher count",
       "at": "2026-12-25T17:38:10+00:00"
     },
-    "704d00a2a56a": {
-      "title": "Maine has seen 6 measles cases this year",
-      "outlet": "Bangor Daily News",
+    "3ac8e88e39ad": {
+      "title": "A different mpox strain is spreading across the US. Here’s what the CDC wants you to know",
+      "outlet": "Cleveland.com",
       "reason": "couldn't check the article's date",
-      "at": "2026-12-25T17:38:10+00:00"
+      "at": "2026-12-26T08:37:56+00:00"
+    },
+    "a0d097124d09": {
+      "title": "RFK Jr. says NIH cuts are 'painful,' won't commit to backing CDC director's vaccine guidance",
+      "outlet": "ABC News - Breaking News, Latest News and Videos",
+      "reason": "old article",
+      "dated": "2026-04-21",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOGV1dmNyZTNOeHRHem0wSkFMSk5YQmg0Y09EODR4UEFLVkI0T2otRGNaTVpzNzUtNWdwbU95N2E1QWFidUFIQ3RHR0tnWi1rYzVGTDVlX1d2aFc1el9TNW5UVzNWWG9DZXRWU1JrUnJOYVM3RTB2dUhBY2NmcTJEbnU5NWxQXzNZRmxKSjlxN3rSAZYBQVVfeXFMTTZCeWhoRkR3QVVYOTd5THBjTFAtRUg4eVpURzNxeHhubGcydTd6bUdvYkFNS0t5QnB2X1RoUUk2eEVKTWRUN0ZRb2RnU2lLV0tZN0FUandWQ1kyRzZEc1daTXNhOFlhbHdrTGxHX0JtcXk2T010NDY4Nm9LUnlmbmhYM0dBYi16bnNRUkZvcVE3RHZLYjNR?oc=5",
+      "at": "2026-12-26T08:37:56+00:00"
     }
   }
 }
