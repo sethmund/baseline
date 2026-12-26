@@ -1,26 +1,27 @@
 [
   {
-    "id": "2cdbb80cbe3a",
-    "title": "Death toll in Congo’s Ebola outbreak surpasses 7,000 people",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29wWm4wN3dkb0pIb3EzdzRXNHlJX2NvVEdKOTV2QkRGRFRUbTVacGlTNXVWUS05bmZZQ2MxYTU3ajhFemRQN2RvOVB5eDgwdjRoVEs3WlFJdkM4YS16dUp0dGU4X0hjbGlJSURRaXJZZk5vREYxQ0dSbzdlbXBiTVUyV1pXZ2M?oc=5",
-    "domain": "apnews.com",
-    "outlet": "AP News",
-    "tier": "wire",
-    "tier_w": 2.5,
-    "published_at": "2026-12-26T10:04:00+00:00",
+    "id": "eed2900793a2",
+    "title": "Congo’s Ebola outbreak reaches grim milestone with 7,021 deaths",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTk91aFlyUGlyZVZiQk5uRVJvVW9XSllVclE0Vl9HakNuX0Vyb3NWUnlaN1JuUTVQSWFhMFREMlFFOGoyWUxHd2pESnNjOTJPWUF5aXZoODJGUDdyeWFWSmp5NkpVWjZLS2ZsZlRfLVZHOFZMQWNDUWM0dnlwaVdiemRyZm9wNmpCbE1IdU9kX2F2WklGdVhFVTdOSDVZUWpfVUlR?oc=5",
+    "domain": "dailysabah.com",
+    "outlet": "Daily Sabah",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-26T10:48:00+00:00",
     "pathogens": [
       "Ebola"
     ],
     "location": "Congo",
-    "score": 8.0,
+    "score": 9.5,
     "is_novel": false,
-    "related": 31,
+    "related": 34,
     "score_reasons": [
-      "mortality"
+      "mortality",
+      "death_update"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 5.0
+    "base_score": 6.5
   },
   {
     "id": "501234ae69eb",
@@ -206,37 +207,13 @@
     "location": "China",
     "score": 8.0,
     "is_novel": true,
-    "related": 13,
+    "related": 14,
     "score_reasons": [
       "novel"
     ],
     "ref": "",
     "topic": "",
     "base_score": 5.0
-  },
-  {
-    "id": "aeff6a8f5da7",
-    "title": "New Covid Outbreak as Perijove Variant Spreads in US & Europe: 900 Hospitalised in Italy | Vantage",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORDlFY0lxSDZkYTlHVnN2MzBmREpheDZiX1ZPMUJXUnhwS05hSkk3ekRkN2Z6SUdVWDBFYlBYTlpqWloxWHE3b085SHRiWW9oYjIxMWpVc0U0NHRZZ1drU3NxaGhpNEwtRExwdWdZa0hMRFhPYy1Dd0YtSkNFcnV3ZjZQMjY0aTdqcWVHYi1JTGFYR2daeDVULW1hc2FFZFdTTVM4TE4wOHpnTlZJVmcxMU5GX1A2cjhWdjMyOEx2YThaV0NxajlnYkM0cVRVd3JYT1BXeXRuMzJneHdQZ3fSAeMBQVVfeXFMTTkyZ3VjcHVscklNdWVaNmhEdXQ5RzlVRFM2Z0IxUnlKNjBpTDJKeGNQMEtBZGUzMVJDZ0dMNjZ0VmROd0FRTVAxNXhZTm9aWVh0N2VsX2dONkZQYklBeXd6cFFndmVsXzg1N251eFo2eEt0V1ZVT29KYmpEOS12dUhuZ2lCWFVrcTVGSkhNRUVxN0RXeVdhYVRaQXZVbWlaX0tyejRoM3BIQWxydk9NM0VsdVE0dWRYaVh4WjRmNERmS1h1cDUyYnczRHlpMVJVNGZrU1h2VlRWZldiRzdUVS00Vlk?oc=5",
-    "domain": "firstpost.com",
-    "outlet": "Firstpost",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-25T17:40:55+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Europe",
-    "score": 6.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
   },
   {
     "id": "3ac8e88e39ad",
@@ -257,6 +234,30 @@
     "score_reasons": [
       "policy",
       "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
+  },
+  {
+    "id": "aeff6a8f5da7",
+    "title": "New Covid Outbreak as Perijove Variant Spreads in US & Europe: 900 Hospitalised in Italy | Vantage",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORDlFY0lxSDZkYTlHVnN2MzBmREpheDZiX1ZPMUJXUnhwS05hSkk3ekRkN2Z6SUdVWDBFYlBYTlpqWloxWHE3b085SHRiWW9oYjIxMWpVc0U0NHRZZ1drU3NxaGhpNEwtRExwdWdZa0hMRFhPYy1Dd0YtSkNFcnV3ZjZQMjY0aTdqcWVHYi1JTGFYR2daeDVULW1hc2FFZFdTTVM4TE4wOHpnTlZJVmcxMU5GX1A2cjhWdjMyOEx2YThaV0NxajlnYkM0cVRVd3JYT1BXeXRuMzJneHdQZ3fSAeMBQVVfeXFMTTkyZ3VjcHVscklNdWVaNmhEdXQ5RzlVRFM2Z0IxUnlKNjBpTDJKeGNQMEtBZGUzMVJDZ0dMNjZ0VmROd0FRTVAxNXhZTm9aWVh0N2VsX2dONkZQYklBeXd6cFFndmVsXzg1N251eFo2eEt0V1ZVT29KYmpEOS12dUhuZ2lCWFVrcTVGSkhNRUVxN0RXeVdhYVRaQXZVbWlaX0tyejRoM3BIQWxydk9NM0VsdVE0dWRYaVh4WjRmNERmS1h1cDUyYnczRHlpMVJVNGZrU1h2VlRWZldiRzdUVS00Vlk?oc=5",
+    "domain": "firstpost.com",
+    "outlet": "Firstpost",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-25T17:40:55+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Europe",
+    "score": 6.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
     ],
     "ref": "",
     "topic": "",
@@ -378,6 +379,29 @@
     "base_score": 3.5
   },
   {
+    "id": "4dc774f5d8d4",
+    "title": "Flu cases surge earlier than usual across Türkiye",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGJDZWU0eUhZams3R1JZUXVqZEhfbG1YSmVSUllTMDgzbklPdW1QTW4wYmdxa1NHeVZTZDYwdm1zcy1KY243SkJTclJIVW1pb1E1dlZIeF9pWVlRRjNHUFd6bmRFNm4zbFRlYTEySEtBbFFtN2Jwbl9PNjZweVFieG9oZ2VkMzlLWk11TWl1REdEQ0RK?oc=5",
+    "domain": "hurriyetdailynews.com",
+    "outlet": "Hürriyet Daily News",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-26T04:31:31+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
+  },
+  {
     "id": "230b3aa1195d",
     "title": "While rare, the tick-borne Bourbon virus may be more common in US than thought",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbC1sLWg0azBZQTJVUnI5UExaQXhsQTdBMEhiRGNuY2pqUjJpTnBHU0JtT0s2TTYtZXd3ZUNlNGtVSVpDaGJuTUhvU2R6NXFCSUJzcGZ1eVZFaGRacll1Q2xjTkxDN0E3Y2RLbm1XNngySlVwUXliaDlHRTJQOEx5WXY1N2ZZcEU5Ny1zR2h5NlBqMVFhd2RpLUpuTERFYWF5OWJLY3BETF8wM01UNFhBMw?oc=5",
@@ -472,31 +496,6 @@
     "base_score": 5.0
   },
   {
-    "id": "60c5f124f90f",
-    "title": "Public Health Wales classifies 565 flu, Covid and RSV cases as hospital-acquired",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa2pHVDJfdVNEb1Y5UjFweENGWlFiNkI0Yi1fbUVjRExYY3lreWFocS03amU3Uk9ra2s3UmpQdm9lOHR0T1VmWWRiTzFfY2lNa2NhSG0wN3hfcjdHN01mX2xVZFIzMlNCbDM1cjVqeGtNWHBhSzN5Y2NRTlRWUXhTVkozWmp4ZEJoWmVDcko1Mmo4RXFPcVR5ZTVxTXdrZE5ZVUlrMDNhUVl5NWNVSGZ4a0NlU1pvSVJUUmVJLXZobw?oc=5",
-    "domain": "herald.wales",
-    "outlet": "Herald.Wales",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-25T18:52:57+00:00",
-    "pathogens": [
-      "Influenza",
-      "COVID-19",
-      "RSV"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
     "id": "8a3d19732082",
     "title": "Dengue Cases In Samarahan Surge 473.1pc",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01UWUzQU13aVdCWEpvVVJqQVRROEUwQ2gzdUVLVEZwTGdEUmQ2N25WcDlPaGVrLW9QVkpIMG82Mk1haHZYazhPS3FINUdNaXVvWG9Ca3V3dlRUNDZLSGdwQ2I2cHVhTExqSUcxZUd4Z2lxaXNSWG9rNGJsYw?oc=5",
@@ -589,6 +588,29 @@
     "base_score": 6.5
   },
   {
+    "id": "facc36719fa1",
+    "title": "Welwel ka dhashay halka ay ka yimaadeen kiisaska Fayraska geela ee MERS ee Shiinaha",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tcHBrWk5wMW5Fck9pVl9qQ2tackk5SjlIN3hsVGxqUkhCQWdpSEI3ZkwzVnZTQkRaR1g4SDMtcU9IRVlaZ2h4Z25XOU5MVXo4S01VajVzSnlvRVU5ZnfSAWNBVV95cUxQeXg3cXJFUkNNMW9NZHc2M1V2bmJOYm9GVU45dzBxSDlhbnlhaE0yYy1wM3hJczh4NzJOYmhreGNpY0ZkYW1ob3J1TXhyT2pocGlZQy1GbktZMHctYzFRcXlRT1E?oc=5",
+    "domain": "bbc.com",
+    "outlet": "BBC",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-25T07:43:40+00:00",
+    "pathogens": [
+      "MERS"
+    ],
+    "location": "United Kingdom",
+    "score": 5.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "12691c0cb2d9",
     "title": "Measles Ravages Yemen’s Children... 111 Deaths and Nearly 19,000 Cases During 2026",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNXVadWJxSTdsdEpLOUptanJ5am5HZjl5ck45N05kX1lVMjZNdXhrZ3plR3pSZ0VrZWZya2VUMGY0RlJTT052Y3VrMmFvWHFXcGp5cWg0cERaMUl2QzcyZnpBVEdXRC1OM2VhTFc1ajFDRU9Yc0E4NmtXMHVPRURkRnQ2c2lDZ1NSWU1FUWdLUUFuc01MWEI0Y1JsZFROOUpSMllfQy1pVGl4bjkybnBFZDdIME1iZE5iOWVj?oc=5",
@@ -612,29 +634,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
-  },
-  {
-    "id": "facc36719fa1",
-    "title": "Welwel ka dhashay halka ay ka yimaadeen kiisaska Fayraska geela ee MERS ee Shiinaha",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tcHBrWk5wMW5Fck9pVl9qQ2tackk5SjlIN3hsVGxqUkhCQWdpSEI3ZkwzVnZTQkRaR1g4SDMtcU9IRVlaZ2h4Z25XOU5MVXo4S01VajVzSnlvRVU5ZnfSAWNBVV95cUxQeXg3cXJFUkNNMW9NZHc2M1V2bmJOYm9GVU45dzBxSDlhbnlhaE0yYy1wM3hJczh4NzJOYmhreGNpY0ZkYW1ob3J1TXhyT2pocGlZQy1GbktZMHctYzFRcXlRT1E?oc=5",
-    "domain": "bbc.com",
-    "outlet": "BBC",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-25T07:43:40+00:00",
-    "pathogens": [
-      "MERS"
-    ],
-    "location": "United Kingdom",
-    "score": 5.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   },
   {
     "id": "4b9730d3da1b",
@@ -682,6 +681,29 @@
     "base_score": 4.5
   },
   {
+    "id": "000302352c3a",
+    "title": "UK royals arrive for Christmas service before King Charles' broadcast; queen is absent with the flu",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVNsSC02RkM4TllnaDBlRjBqRGhfN3NKamt1NEVEZDVReVNuNm5NOEdXR1hkbFByMklhTkJIRlBkWGRSYVN3UVN1bEZKR0hqNmc2WHVvM2Z6eXFVMVhRZlpnY3M5ZUlkR2NicUZPYUNiTjdDMjFHZG5ZVkl5bDBabTlIUzlZQ3Y5NjFFQm96WmJmX2NXMXllN2JFLVQ1TEk?oc=5",
+    "domain": "apnews.com",
+    "outlet": "AP News",
+    "tier": "wire",
+    "tier_w": 2.5,
+    "published_at": "2026-12-25T11:39:00+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "United Kingdom",
+    "score": 5.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.5
+  },
+  {
     "id": "56f229e72f8d",
     "title": "Zamfara Promises Motorcycles, Rewards To Immunization Officers To Boost Child Vaccination",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2JBWldJRTZXY2QyS2FHT3NrSTQ2QzFRaVI3elFJVlpqMkFiUF9OamhsTW9yVzA2MEc4LTZUel9VZVhOY1ZyZW0wcGN3dGRsSVFQMlZndjYtRkltTkRzTE8wUzJ5QWlyY3hndS1tRDlZSE1jQ0d4aVhHNHNtODhiTnU0M0dTMnZnWGFYUzE0dlFBUnBhUk16c2h1UENoM0g3V19EZllnZk1SblhncWRQMQ?oc=5",
@@ -701,6 +723,27 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
+  },
+  {
+    "id": "81730f85fc94",
+    "title": "Clarifying Florida’s pediatric vaccination requirements | Florida",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaTdWOFRaaUdjQmNIYVNUYUM5WXBTc3YwekRjeW55OUZZQUdMbDdTVFRwd2lneEw1aFBwRWp0VW1RSWh5OHJyWkFTN25Xam13dWNLVnBnOGxwNWh4RmdIV1dkVGl4SndVLUpIMFo1TDVmaDVLZW5XdElnaDExSFQ3NDVSMXQzYTJiQ3R1cU9IcTlfNjRjQlpyOHpabTVIUQ?oc=5",
+    "domain": "tampabay.com",
+    "outlet": "Tampa Bay Times",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-24T09:15:00+00:00",
+    "pathogens": [],
+    "location": "Florida",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "e19bf26ab5cf",
@@ -726,27 +769,6 @@
     "base_score": 4.5
   },
   {
-    "id": "81730f85fc94",
-    "title": "Clarifying Florida’s pediatric vaccination requirements | Florida",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaTdWOFRaaUdjQmNIYVNUYUM5WXBTc3YwekRjeW55OUZZQUdMbDdTVFRwd2lneEw1aFBwRWp0VW1RSWh5OHJyWkFTN25Xam13dWNLVnBnOGxwNWh4RmdIV1dkVGl4SndVLUpIMFo1TDVmaDVLZW5XdElnaDExSFQ3NDVSMXQzYTJiQ3R1cU9IcTlfNjRjQlpyOHpabTVIUQ?oc=5",
-    "domain": "tampabay.com",
-    "outlet": "Tampa Bay Times",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-24T09:15:00+00:00",
-    "pathogens": [],
-    "location": "Florida",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
     "id": "d7d2f6bb0dff",
     "title": "USAID under fire! Trump's biggest foreign aid shake-up and the fallout of 2026",
     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNR050VEF0TWZvSnN4VWh3NFFFVW1KeU9KcTR5bGdDQ1gzVGNtUjBHRUlkMXpNSEdIQjlrNjFhWUtXZDZ3a1h0ajRmZDNXU0RSeGlUQnQ0M0J1T1JhRmhVRDFnbnJWZkVLc3VOSThLV09XWDJtaHhiUXY1M2ZpUnJfcmRtMGxNWHNEdnJzeGdnaWhqdlQwakhhNXZScnUwZmtybXdPSXM3aVNWdFF2UjdvVzdfRXVjcEJZdGN0STY1UWxyeUNtSWZEU0NVNlh4OEhxd0tTTXhnSjc2enZJS2VyM3FLVjBWaWlkVm9YeU5KUdIB9AFBVV95cUxNd0pzcW9QUXQ5dXF3V1lqcUluNm1hajZGTEtzX3ZqY01IWlVYYjB0bmwzRVVXMG1UNGFRbmR3TGNOUXNuWDlyVm9SMzczZDdnemRwbGFnTkJ2RXctR21NVEg1aW5sVl9aN1BMWVNSZDJ0S3FXWkNFczFMcmI0RUVzanQ0bi0yVV9COFJNN0k3c3pkRV94TGluU0dRNVJxYlFKcFpvdG1kZ2ZPV3drUkdsc3NSYk1hQkFEN0F6c09CQ0s2My1HUldzQWdmUGFvYzVfUlVYdzJnM3RaZzEzTDkyVWNHVGhfRXBwR1FhOWJiOGhsSlpX?oc=5",
@@ -766,53 +788,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
-  },
-  {
-    "id": "4e5086d5885a",
-    "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzeDJaQ2pTdmlPcHM2MzVlNDNyb2dlYzE1TkJ4VU9Tb2doc1Q5S2NuYTdhMnpWcEhuSno2VEw3TkRldEw2X2RSS1VOeUd5WHBPOHBNbVczQQ?oc=5",
-    "domain": "un.org",
-    "outlet": "UN News",
-    "tier": "agency",
-    "tier_w": 4.0,
-    "published_at": "2026-12-23T10:43:21+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Kenya",
-    "score": 9.0,
-    "is_novel": false,
-    "related": 40,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.0
-  },
-  {
-    "id": "9413e50039e3",
-    "title": "CDC Warns That Clade Ib Mpox Cases Are Rising in US",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR3ZiNFJkUjAzZUluanYwOUh2dk1jZnJTYWNhNFozZ2JKVnc5UTBYNGlwXzZad0YtM1dtTTUzNThZMlhIVHh5dHpmUkxEQUx1eEo4ZjZPdUI3bkRvNXF3TTlCa2NPemJHR3BUQmNYRDN5MHluYUItelp0bmlmS01UTzdiS295WDR2b1JVV3ZBVFpGN2NlcmdhdQ?oc=5",
-    "domain": "medscape.com",
-    "outlet": "Medscape",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-23T07:29:09+00:00",
-    "pathogens": [
-      "Mpox"
-    ],
-    "location": "",
-    "score": 9.5,
-    "is_novel": false,
-    "related": 17,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
   },
   {
     "id": "abe9efe1be98",
@@ -859,6 +834,29 @@
     "base_score": 4.5
   },
   {
+    "id": "4e5086d5885a",
+    "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzeDJaQ2pTdmlPcHM2MzVlNDNyb2dlYzE1TkJ4VU9Tb2doc1Q5S2NuYTdhMnpWcEhuSno2VEw3TkRldEw2X2RSS1VOeUd5WHBPOHBNbVczQQ?oc=5",
+    "domain": "un.org",
+    "outlet": "UN News",
+    "tier": "agency",
+    "tier_w": 4.0,
+    "published_at": "2026-12-23T10:43:21+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Kenya",
+    "score": 9.0,
+    "is_novel": false,
+    "related": 40,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
+  },
+  {
     "id": "c8d1b3765b35",
     "title": "Outgoing comptroller fast tracks tax cuts, vaccine mandate prohibition policies",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd0pYd20tcEFSTVQ5WVBMbGZ2bFlsb2lHOHdBMm5FbGpHeGdaeUFXNUtvUWhBSFF1dWVRSUx0RzMtTktqQVExdmZGRVBZaWpnU3A0TVpFRDBLQmdkZFpDLUlpYVY4OE1LcWhjcmdnTXVJNElCZTFKd3lRMUhsVktMUjI5TFFIa3RYdUxLdUxQN2tpelVxeWI5OXJCQ1hXU2E5NHZueWdjOXotUGJaOENMRGJOUWFkMEZkTUFGalphbw?oc=5",
@@ -880,27 +878,28 @@
     "base_score": 4.5
   },
   {
-    "id": "3c99765d29fd",
-    "title": "Nigeria shifts polio programme towards government delivery as funding falls",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkUzazVpQXRxcjczWFJKeHdEWUxvWEhRMnZOZUpHOVBmWDhJcm42bGNJelZFTk1aUklyalRyN0h2d1QzbzdYaDFLR3ViWXdMck9TNUNvMEpQbGtKZlMxMnI3OEpLRkI4aVp0YXYyaHZMMWdLRlk5VGxOV1lfSWh5OGhYdWN0ZVdvNzdMd3Y2NjEyR3J4aHpoN05SVTRleE5UVlQzMDN1MGw?oc=5",
-    "domain": "londondaily.news",
-    "outlet": "London Daily News",
-    "tier": "local",
+    "id": "9413e50039e3",
+    "title": "CDC Warns That Clade Ib Mpox Cases Are Rising in US",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR3ZiNFJkUjAzZUluanYwOUh2dk1jZnJTYWNhNFozZ2JKVnc5UTBYNGlwXzZad0YtM1dtTTUzNThZMlhIVHh5dHpmUkxEQUx1eEo4ZjZPdUI3bkRvNXF3TTlCa2NPemJHR3BUQmNYRDN5MHluYUItelp0bmlmS01UTzdiS295WDR2b1JVV3ZBVFpGN2NlcmdhdQ?oc=5",
+    "domain": "medscape.com",
+    "outlet": "Medscape",
+    "tier": "trade",
     "tier_w": 3.0,
-    "published_at": "2026-12-24T15:13:46+00:00",
+    "published_at": "2026-12-23T07:29:09+00:00",
     "pathogens": [
-      "Polio"
+      "Mpox"
     ],
-    "location": "Nigeria",
-    "score": 5.0,
+    "location": "",
+    "score": 9.5,
     "is_novel": false,
-    "related": 0,
+    "related": 17,
     "score_reasons": [
-      "policy"
+      "policy",
+      "us"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 5.0
+    "topic": "",
+    "base_score": 6.5
   },
   {
     "id": "6d2dcb59ffc3",
@@ -927,51 +926,27 @@
     "base_score": 7.5
   },
   {
-    "id": "e80f413a30af",
-    "title": "Hong Kong enters winter flu season as doctor warns of unusual rise in severe child cases",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSmw1YXVrVFROWjgwUUJad1BRS2hXTGVxZVNrYkVqZEN6Z2RmZnF5d2ZSV1JxSUhqNWotdkxPaTFFSmVWMW1uTm5vcFpwbzZQQ3owaTM4a3I5eWhxY3l2NXByLUt5SFVENU4xYkwxWmtCVVF3d3Z3dktHbmlwaTVTaHN6RmdwbXNBU2g4M0VBTkRCWlhFUzhyaUo3REVMRnZLTHVyX29vZFkxSndLdF9yN1pMaEpiTHZkRkRReTBTWUhWOUsweFFMQnhZWUUtWVI4SUh3ZGp3?oc=5",
-    "domain": "thestandard.com.hk",
-    "outlet": "The Standard (HK)",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-25T04:35:49+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "Hong Kong",
-    "score": 5.25,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
-    "id": "39465b82aea9",
-    "title": "Measles: Death toll reaches 1,495 as 2 more children die in 24hrs",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWVNfT3hZM1p1d3p2TXVzYTR5anFTVWNhNkd0YmhtVkJmU1hRdFUtTmoyNlZ2TDNjZnowbDdfNHVmYmJxTkdiTEp6UllvMTNFamFJMktaV2xQdlJrM1gxMUVYQnJXWHVKaVNWcGVscTVvYmZobkVDdlNxVE90SllCTXEyWlRQYXVvSEx2OC1KLU1Gb0JXMENKX0x3emsyblZGSlJxTC1RNTY3UFk?oc=5",
-    "domain": "tbsnews.net",
-    "outlet": "The Business Standard",
+    "id": "3c99765d29fd",
+    "title": "Nigeria shifts polio programme towards government delivery as funding falls",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkUzazVpQXRxcjczWFJKeHdEWUxvWEhRMnZOZUpHOVBmWDhJcm42bGNJelZFTk1aUklyalRyN0h2d1QzbzdYaDFLR3ViWXdMck9TNUNvMEpQbGtKZlMxMnI3OEpLRkI4aVp0YXYyaHZMMWdLRlk5VGxOV1lfSWh5OGhYdWN0ZVdvNzdMd3Y2NjEyR3J4aHpoN05SVTRleE5UVlQzMDN1MGw?oc=5",
+    "domain": "londondaily.news",
+    "outlet": "London Daily News",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-25T11:41:57+00:00",
+    "published_at": "2026-12-24T15:13:46+00:00",
     "pathogens": [
-      "Measles"
+      "Polio"
     ],
-    "location": "",
-    "score": 7.0,
+    "location": "Nigeria",
+    "score": 5.0,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "mortality",
-      "us"
+      "policy"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 7.0
+    "topic": "policy",
+    "base_score": 5.0
   },
   {
     "id": "3fa8e336953f",
@@ -1111,6 +1086,30 @@
     "base_score": 3.5
   },
   {
+    "id": "39465b82aea9",
+    "title": "Measles: Death toll reaches 1,495 as 2 more children die in 24hrs",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWVNfT3hZM1p1d3p2TXVzYTR5anFTVWNhNkd0YmhtVkJmU1hRdFUtTmoyNlZ2TDNjZnowbDdfNHVmYmJxTkdiTEp6UllvMTNFamFJMktaV2xQdlJrM1gxMUVYQnJXWHVKaVNWcGVscTVvYmZobkVDdlNxVE90SllCTXEyWlRQYXVvSEx2OC1KLU1Gb0JXMENKX0x3emsyblZGSlJxTC1RNTY3UFk?oc=5",
+    "domain": "tbsnews.net",
+    "outlet": "The Business Standard",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-25T11:41:57+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 7.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
+  },
+  {
     "id": "a1c4e496244a",
     "title": "Pneumococcal Vaccine Status: Tools Pharmacists Can Use",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSURsREs3bFVQclJDbkw1WWt3eVlleVloelB4ZmY5SDctbE0yQ1VyeDB0ajBRODhFeHBUVEN6d21XQXRxTDd2U3luaTRHVjRrUjAtZEh0ZTZVM3N5VXhiRFM4N0ZoTGhvZ3JUbXJYVnVKaVdOcHNLOGxjbmZocTJpUl90QURva2FIZ0J5dkstWXdyZw?oc=5",
@@ -1183,6 +1182,27 @@
     "base_score": 5.0
   },
   {
+    "id": "94f401afdb93",
+    "title": "Can a shingles vaccine also protect your heart? GSK launches global trial, with India among participants",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbHlvX01aeUZZcV8tLUc0YjhQOE5qUklKNEoxSWhCQ0h2WXNWZDVndV82Qk1fTjB0SkNhUG1tVkR1cWNmNDZOTV9iSTdEdkJCVEtnUllKZlQyUWplZWtCZEthNjg1d3U2T3lFd19CSHRnWVVNSmw1V00yaFlXdTBHRjFmTVAtM3hmSHhIZ0d4Njd0VXdWeVJsMlJoTFlXNi1SMDBYLUUtQTJJT1BNX08wLXpZcVpPM0VkNkZGd1ZobFJBeV820gHLAUFVX3lxTFB4alJnXzdpc0kzYlp6SU9HdDV6NHYwcTAyQWRRT25aWEJlbzc1QlB5RjZ4WXdpLXFSTDdpdWZ0VWpUMTRQcU5USjFNZk5oSE4yNUZXUWdMT3ZkVElVTzRwNXJBSm14NF9BSXI0dkZ4VUlPM0k4a0R1dDJuLXJiX0J3cFNGWTl3RXV3cXRoQ2VJa0RrNlc4MHJpNTNMVkNIaGNSVmZpN25kenY5MjdEakpuMEJuM3hDbzZ3QU9JUkJfRzUxRWk0bHBKQ2hB?oc=5",
+    "domain": "indianexpress.com",
+    "outlet": "The Indian Express",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-24T03:08:26+00:00",
+    "pathogens": [],
+    "location": "India",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
     "id": "c1c6af58c603",
     "title": "Number of rabies cases is up in Maine compared to recent years, still below average",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEVyenZjMDBOSGtxSVlFbXNqQ1BCMF95blFTSXBDSlI3T3otQXBfN0N1cDdCYmYzR2ZzREFYQTlVdW56M2JWVTVLaTlXQkFSSEtteTVNN2I0b2Q3UE1pT0hXRjA0azdRN0YwWnQwek1MeXcyR0dwZHloZS1GeVozeklJVE1Eb2hEYVZmbzRsYTJwOVFkdG45NjFwVFBPSVpFWENV?oc=5",
@@ -1205,27 +1225,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
-  },
-  {
-    "id": "94f401afdb93",
-    "title": "Can a shingles vaccine also protect your heart? GSK launches global trial, with India among participants",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbHlvX01aeUZZcV8tLUc0YjhQOE5qUklKNEoxSWhCQ0h2WXNWZDVndV82Qk1fTjB0SkNhUG1tVkR1cWNmNDZOTV9iSTdEdkJCVEtnUllKZlQyUWplZWtCZEthNjg1d3U2T3lFd19CSHRnWVVNSmw1V00yaFlXdTBHRjFmTVAtM3hmSHhIZ0d4Njd0VXdWeVJsMlJoTFlXNi1SMDBYLUUtQTJJT1BNX08wLXpZcVpPM0VkNkZGd1ZobFJBeV820gHLAUFVX3lxTFB4alJnXzdpc0kzYlp6SU9HdDV6NHYwcTAyQWRRT25aWEJlbzc1QlB5RjZ4WXdpLXFSTDdpdWZ0VWpUMTRQcU5USjFNZk5oSE4yNUZXUWdMT3ZkVElVTzRwNXJBSm14NF9BSXI0dkZ4VUlPM0k4a0R1dDJuLXJiX0J3cFNGWTl3RXV3cXRoQ2VJa0RrNlc4MHJpNTNMVkNIaGNSVmZpN25kenY5MjdEakpuMEJuM3hDbzZ3QU9JUkJfRzUxRWk0bHBKQ2hB?oc=5",
-    "domain": "indianexpress.com",
-    "outlet": "The Indian Express",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-24T03:08:26+00:00",
-    "pathogens": [],
-    "location": "India",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
   },
   {
     "id": "21522962e0c2",
