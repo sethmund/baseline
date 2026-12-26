@@ -1,5 +1,31 @@
 [
   {
+    "id": "bee3349bdfc2",
+    "title": "Weekend Wrap-Up: Virginia Found Salmonella in Eight of Ten Little Wicomico River Water Samples Five Days After CDC Closed the Oyster Outbreak. A Washington State Lab Found Listeria in a Bag of organicgirl Salad the Company’s Own Review Had Clear",
+    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNZ2xZQWI0eTNZSWRjaXlOUjZuOEdwaUtoU1FmWW9HRmFBZ2hhSFU4bHlMR2hTTVd5cUdQYVBiajZMRHYtQ2ZETDBvdl8tNmFaaFlwYm5JaXVfQjFDakJsWmhSUE9MNTQxc2ZQanEtSi1xdWd4dDZKWVUyOFg5SmhFT0VMWlU1QmRwM3RzUWE2ZjYtVjF2bER4bFFQWkdLNmFOS0ZjakUzcXVZQzlPdGtSOEtuNlFqUjdnOGJEVXJNTnRweURVTnBpSUhQM3AtOVRoZ1AxT21yU1RuTncwVDNyUlNXMFh4ZDlzNTNqdUtEODJyc0dxOV93aWVidmRxYUc0d0hldDRZTGRlWjA4SGk0a0ZpSUJsWGYxNlFXU2lRWi1VQ3NoSmdkZDhaUTFCczFsNzJYUTNzLWpqbGFH?oc=5",
+    "domain": "marlerblog.com",
+    "outlet": "Marler Blog",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-26T16:51:57+00:00",
+    "pathogens": [
+      "Salmonella",
+      "Listeria"
+    ],
+    "location": "Washington",
+    "score": 9.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 9.5
+  },
+  {
     "id": "ccd8fcec10a3",
     "title": "Ebola Deaths in DR Congo Reach 7,021, Confirmed Cases Cross 13,900",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUDlnR1Q1SGN4WV9EN05VaDhHWkstLV9JTS0tc2RlSXllOXRtT045RUxfU1lCUEhJU2N2NnhleDFVTnhEV0V3enlMUHpOVlY1aWVFb0tDS3VkcFI1WFktNDhfbk5mN05IdVl2akhoZGJPU3JJakZOaElFY2pHdWlaWTlFYkRNeTZaU0FJdmlOVU5lUnVudGpPakFreVRjd2ppVU9ORw?oc=5",
@@ -14,7 +40,7 @@
     "location": "Congo",
     "score": 9.0,
     "is_novel": false,
-    "related": 38,
+    "related": 39,
     "score_reasons": [
       "mortality",
       "milestone"
@@ -141,30 +167,6 @@
     "ref": "",
     "topic": "",
     "base_score": 10.0
-  },
-  {
-    "id": "084db79ee155",
-    "title": "UK records one death in mango Salmonella outbreak",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQWFOMk5tdWxmTWkxTWpZNXUtZFFOMU1xM3N4R2tkYzd6OEJrWlQybEdGZ3JONGs0Tkt1elRQQ2E3dGRGekhtbWFuRndaM3BjSGlBa2ZhVUpDTHBPcmZtMElLLXlpZ3h6WHRtN1JnUEFOUGJaVkI5UHlkS3BrWVIyN3dKNzFrREdJTTNwVU40Z0trZzg?oc=5",
-    "domain": "foodsafetynews.com",
-    "outlet": "Food Safety News",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-24T05:10:11+00:00",
-    "pathogens": [
-      "Salmonella"
-    ],
-    "location": "United Kingdom",
-    "score": 11.5,
-    "is_novel": true,
-    "related": 12,
-    "score_reasons": [
-      "mortality",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 8.5
   },
   {
     "id": "bcdcf408071a",
@@ -378,6 +380,30 @@
     "base_score": 5.0
   },
   {
+    "id": "084db79ee155",
+    "title": "UK records one death in mango Salmonella outbreak",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQWFOMk5tdWxmTWkxTWpZNXUtZFFOMU1xM3N4R2tkYzd6OEJrWlQybEdGZ3JONGs0Tkt1elRQQ2E3dGRGekhtbWFuRndaM3BjSGlBa2ZhVUpDTHBPcmZtMElLLXlpZ3h6WHRtN1JnUEFOUGJaVkI5UHlkS3BrWVIyN3dKNzFrREdJTTNwVU40Z0trZzg?oc=5",
+    "domain": "foodsafetynews.com",
+    "outlet": "Food Safety News",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-24T05:10:11+00:00",
+    "pathogens": [
+      "Salmonella"
+    ],
+    "location": "United Kingdom",
+    "score": 11.5,
+    "is_novel": true,
+    "related": 12,
+    "score_reasons": [
+      "mortality",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.5
+  },
+  {
     "id": "518230abf60a",
     "title": "Ayushman Bharat expansion to Bengal, HPV vaccination drive among health ministry's 2026 achievements",
     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYllLNjVtaFg4VzYxaUxiTmd2Qmw0aGhCQy1QbFd0cXJCS0hnLTUxVjRMZTRMSkQ2VlBZN25xSW93d01fSEJWVU0xSndTNVRReXU1ZWs4Qi12UU5mcU9XaVhQQ0tsRmtSSGptRkZhdm5sVXZtbmlwTlJONU8zVmVnSzY2dkM0Q1RvQnZqNzRidlN0bk1vRHY1MGh0MGlSSWNacGp1eWpBdUpRUm1fSEZteUMwX3Y2V3NVeHlQc1NQNUVBMzFQTWVhVnF3SXhac0gyQVhCWnY2VUFVbWV2VXFnUGR6QU1BOHhHWnR2OUROQ28zX0RJRUMwR3VLMEd0ak1PaEHSAYcCQVVfeXFMT2RiM0ZycGdVaWctdzVPT3hwN3JldzlZZTZQel9tZS1OWUIwd1IwaUozRDh5WFNCdjB1YTNwcjlKVUNtWTNFYnZCWG5jZXljelBPSWVkc1VYNm1nRTg5Yy1Jd19mcHdTa3dsbzlCZ0ZYekU0RjM5cHpSYmpSekZfV3pRcmszY3JxLS1EQkRJdDNpcUlnT0c0ZDB3VjdRVXhSLXNEVVBiaHpyVU5JUXVKYlhUSkoycUNXVlIwVklMT3ZmNzItVFo3emVTLTZreWVDUF83ZkVNa2NENkR3cjU3MDBCb1NpYU02dXZic3BqNzdscnMyejB2OFBVM3ROVW9pTGJuTTIzYVU?oc=5",
@@ -562,6 +588,29 @@
     "ref": "",
     "topic": "",
     "base_score": 5.5
+  },
+  {
+    "id": "afe776185851",
+    "title": "‘Big pharma made billions!’: Witness drops shocking COVID vaccine ‘revelation’ at fiery hearing",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbTJua0FtR0FRVzZ2d3FlalRuR0tCcE5qUFd3V2lDNUVwb0ZpZDV2MUFna2hscThUM1l0Mmd6dnh2WnNkcUNydjhCbU5ETFhMX0ZxYVpmakVYcjYxMDlEeURVTmRJbXp6X2hmUUMzNlNoOGV0NEJkOEdZZlJlNTFvSzdiN0poeXhOQXA5aHhQUmlvTFJFWDVPV3BlbFM4Z25sNWN2S3ZLZVBBMXZwYXA0SVQ4YUV5QmhoNFZpb1BtRUhEd0pkZ2lRYjRwYS1QdEVrQnAzSjhIV1lUc1Y2T1VyOHZ4eDRCaTRsV21HSF9GZXlKTHNBRjFKbE9TNHNiZWF1?oc=5",
+    "domain": "economictimes.com",
+    "outlet": "The Economic Times",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-26T17:00:07+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
   },
   {
     "id": "76b20adeb723",
@@ -766,71 +815,6 @@
     "base_score": 4.5
   },
   {
-    "id": "e19bf26ab5cf",
-    "title": "COVID cases rising after Christmas? What new wastewater data reveals across the US",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSENrWUVFMzFJc091cG51eS1LMjUyRC1mRTZDdkt2UmZ5b1Utb1RSVEdjQS1nWnhvaF9IRzhXelZfc3JRMDFMRU8zSmRJUml6N3kxYVFSNXFoSXJzeHEwd09lZDVxX2tmcUZmZmNfdkgtUHhpVnZVWHdxRWlvU2dkM2RaNUNLNUJybTVJUDV2Zk0xbG94WXZFc0JWeFdLekFLS1BFU21MalVlak1jQWh2N1EyMlV2RVpVYnRHamNUX2RjVDTSAdcBQVVfeXFMUGNCRWE0eDFTNjZwMXh4S3FKRkx0RllxQm9XWXY3Qk03OFdfT21KbGhtdEZRRWJJLWlvanVFX0owVXBWakI5ZjFKSHVCR05MaktleTdoUHdoZllhRWUwVHB4OXpwQmFpbFBhZGk1aFJBUjBfTzN6QXBUSTN2LUdRTzdOMXFXLXQ2cWJDTG4tNUVkN2Z2YmRMQnhOMFNETVdacktadkNjWWUtakJiQXBMSTRuTHluNXoyYW54MnpUZDFZVDd0STlBX0E2dWRWS1hmZEdiRGpYQnc?oc=5",
-    "domain": "cleveland.com",
-    "outlet": "Cleveland.com",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-26T06:20:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
-    "id": "d7d2f6bb0dff",
-    "title": "USAID under fire! Trump's biggest foreign aid shake-up and the fallout of 2026",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNR050VEF0TWZvSnN4VWh3NFFFVW1KeU9KcTR5bGdDQ1gzVGNtUjBHRUlkMXpNSEdIQjlrNjFhWUtXZDZ3a1h0ajRmZDNXU0RSeGlUQnQ0M0J1T1JhRmhVRDFnbnJWZkVLc3VOSThLV09XWDJtaHhiUXY1M2ZpUnJfcmRtMGxNWHNEdnJzeGdnaWhqdlQwakhhNXZScnUwZmtybXdPSXM3aVNWdFF2UjdvVzdfRXVjcEJZdGN0STY1UWxyeUNtSWZEU0NVNlh4OEhxd0tTTXhnSjc2enZJS2VyM3FLVjBWaWlkVm9YeU5KUdIB9AFBVV95cUxNd0pzcW9QUXQ5dXF3V1lqcUluNm1hajZGTEtzX3ZqY01IWlVYYjB0bmwzRVVXMG1UNGFRbmR3TGNOUXNuWDlyVm9SMzczZDdnemRwbGFnTkJ2RXctR21NVEg1aW5sVl9aN1BMWVNSZDJ0S3FXWkNFczFMcmI0RUVzanQ0bi0yVV9COFJNN0k3c3pkRV94TGluU0dRNVJxYlFKcFpvdG1kZ2ZPV3drUkdsc3NSYk1hQkFEN0F6c09CQ0s2My1HUldzQWdmUGFvYzVfUlVYdzJnM3RaZzEzTDkyVWNHVGhfRXBwR1FhOWJiOGhsSlpX?oc=5",
-    "domain": "economictimes.com",
-    "outlet": "The Economic Times",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-24T15:17:49+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
-    "id": "abe9efe1be98",
-    "title": "A Shout-Out to Coral Beach and Food Safety News: Six Questions About the Tufts E. coli Outbreak, Three Agencies, and Not One Answer",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVE9keklEYVhkS3ZsN282ZWJGRHdEWWFsNEFrVXRTem0tZmRrbkJUZ0x5X1pIU1Jzamhmck05djlidWJPTkJuU0thOHNhNDJnd1NDaGZjbDNDVF9Uenl3VHdSQmpIc1dWemc1VzZaOUFtWDhVSk9XNHlKdGxPM0Y4bVIySFVUSTdSQ0JJaGFBX1BJbjVYVEJqQ1VMbU1nUy1pc1BXbkNOeTNOTERCQlF5LTdkczlUc3JUR2hScEdwdkg2SUxGQW5ibmNNUlJQblpOSzVGUUk4c3gwcC01Uk5ycEozYjR2NGRhZUdqLU5nR0RCZDhrenZV?oc=5",
-    "domain": "marlerblog.com",
-    "outlet": "Marler Blog",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-24T20:33:36+00:00",
-    "pathogens": [
-      "E. coli"
-    ],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.0
-  },
-  {
     "id": "00ca13600f39",
     "title": "Listeria Concerns Cap A Troubling Year For Salad Greens: Recall Roundup",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZUR6QTQ2UGdQbldRWWtIQWlnaXNROUl6bEFfQ0p6bktSWHlBQjdxdmkzWWUzNG16aHZjd1ExVXBtYlNWVlpQUDV1NUgwTXN4U1BKbUN6ZHlXaUp5OGtJUXdFWjJibEdTZW9HenlXTFJqckVvTktRcEo4OFN0M3poeXJhZWp1Y2FkeUpLajAyNkNjYUFKd0tfb3owQU1WbFFreGfSAbsBQVVfeXFMT3RadWtpa19EV2I2RGRFMV9jS01JVGdYWnF5amJ3U3FGRnB1Mm5UdFdrQ2JZM1ZKZFo2RmV5b3VDYlFVdmdsbGJiRjdMQzdZTGNHejZRbENvYVAxaFVYRXl3amVXOVZqY0ZOVE9lNEpWTlI1Z1dtZHBPS1ViTlFSdk9QUXJ2ZkpkNTBwLUFlUVdJeXBLVndfWlBuQWJQakZTUGlBQnRZR0NwSTB5X282Ym1EZGlUcjlXRmxqYw?oc=5",
@@ -852,6 +836,30 @@
     "ref": "",
     "topic": "",
     "base_score": 4.5
+  },
+  {
+    "id": "d1a52989d3d3",
+    "title": "‘Death by chocolate’ desserts recalled after E. coli contamination",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS2Nmc2FqRGl5TklUc3BzeXlsM09xYm1qcUMyZU9RZHc2WTI2UTU5QTQ0UEFSemluZGNGamRMOTBTUjVrRGNFZFF4VXdReGoyRWxCOHBuT0w1ZXM3eU1LOGZIWEpIYUlJU0JNMktacUoxT3N1YmpnUjVYN2E1a005S3BaYzZ3UmE1V05iUmcxbGFUbmJlMDR5R25NbDZ2OExWN1RZcA?oc=5",
+    "domain": "witness.co.za",
+    "outlet": "The Witness | Your compass in the community",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-22T12:43:53+00:00",
+    "pathogens": [
+      "E. coli"
+    ],
+    "location": "South Africa",
+    "score": 8.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "mortality",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.5
   },
   {
     "id": "c8d1b3765b35",
@@ -1105,30 +1113,6 @@
     "base_score": 4.5
   },
   {
-    "id": "14b73dc291ac",
-    "title": "Deadly Valley fever outbreak at California solar farm exposes gaps in worker protections",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVkt3ck1TQWJ1NmZaWlRpLUN4dk5ZclVkWmtLVG1HSkxBQ2llMTNUUndFSk1UMS1BT2hhT2haOFRXeWlnUnRPYTJPU3JHN0oxWjlWNmlFdlEwSkRPd2lnZWxaNEx2VUt3dkc1N1NNYzBqeWZJU0hFR3JNTHlzWjNDbkxxOHppNXVweFFldEF4N3hCRUpHTGhlSWZwOFp3VHAtVy1QdEpjWXdfelA4RFhjekNKLTdSRHJ6WUVRVG1rQQ?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-23T15:33:00+00:00",
-    "pathogens": [
-      "Coccidioidomycosis"
-    ],
-    "location": "California",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
     "id": "c4cd64a39bdc",
     "title": "First case of New World Screwworm confirmed in Comal County",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbllxbGV3eXB0dmxKX3RfUVNOczhBdjc4ZDVreHk5ZVRZRXQzOUJoRUFFUmVZWTNMMVAtMFBmVGJHcXBvbkJCX3FSd2VfYmtQdHBBaUNkQ0NUTEo3dGQxOERlbzRYbEUxRFlfZEFOdVd0UDV0RDZpYzE3M2xWY2JFckdlczgwVGhFUHNXVkhMNHltZ2lBTjBUb201VWJpWUVQcTVSVFFwNEZWTHRwZmM3eTh1Rmt4OHVPVmllZEJkdjVfdlpiZ29jbENoeVctZ0hkbk04eTV4LU4?oc=5",
@@ -1152,6 +1136,30 @@
     "ref": "",
     "topic": "",
     "base_score": 10.5
+  },
+  {
+    "id": "14b73dc291ac",
+    "title": "Deadly Valley fever outbreak at California solar farm exposes gaps in worker protections",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVkt3ck1TQWJ1NmZaWlRpLUN4dk5ZclVkWmtLVG1HSkxBQ2llMTNUUndFSk1UMS1BT2hhT2haOFRXeWlnUnRPYTJPU3JHN0oxWjlWNmlFdlEwSkRPd2lnZWxaNEx2VUt3dkc1N1NNYzBqeWZJU0hFR3JNTHlzWjNDbkxxOHppNXVweFFldEF4N3hCRUpHTGhlSWZwOFp3VHAtVy1QdEpjWXdfelA4RFhjekNKLTdSRHJ6WUVRVG1rQQ?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-23T15:33:00+00:00",
+    "pathogens": [
+      "Coccidioidomycosis"
+    ],
+    "location": "California",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
   },
   {
     "id": "088e8c0beb79",
@@ -1362,27 +1370,24 @@
     "base_score": 6.5
   },
   {
-    "id": "50847d617c92",
-    "title": "Virginia Found Salmonella in Eight of Ten Little Wicomico River Water Samples, and the Seventh and Eighth Rounds of Oysters Came Back Positive Too. CDC Closed the Outbreak Nine Days Later. The River Is Still Closed, and Nobody Has Said What Seroty",
-    "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQbTQyVkNZaFM4V3RYelZJVzRHVnlJQ2tVb1BqSExWYmlqcmFzQU9KUE1hanp2eFhtc1NCTjRldUlwSk84U2x5LTBpaWd3VmQ4WHhYSXlDS01VdVBEQmVPSkNqcmx2UjluNzMzVHlJcFdZX1Z3UXBKbGRieDVyNktKQ014MkVKdVZSWEFLdHh6aEtyeDcxaFlSQm85bzcyWTd1WlFjdWl3RjhySUhXV1ktbTZfUTN1cGhEal9HLVIyMnFRQ2V4QWFnSVFMdkpyaFBock45QWRMaFRXa1MxZmxnblhGVll0WTVqeTI4WER4OG9TdTJOcnRfWUlBQ19Gbm02ckJndFdtVmZsQ2NTYXlSZzFWWk9LeFdQcjQwNF9TbEFkTy1GZmZxMTlwbGJBTzRWZGFlWk9PU0pQc052VmRJeXFtSlZPclU5bEZxZTZUQmtMQlc1UENNVHlPdEtVaEtKNTRiVGNReEU?oc=5",
-    "domain": "foodpoisonjournal.com",
-    "outlet": "Food Poison Journal",
-    "tier": "local",
+    "id": "4295dcf83e5c",
+    "title": "SHEA Consensus Statement on Preventing Pediatric Candida auris Infections",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSnlvNzZVaDB1b3Zib1VNVjllTlhVR3Baa2ZSY0VzWkN6Z1JtZXh0LUxsM3pPMlZkLXp1UURWekdzWm41QTBpenVtMnVHZUhkVlEySWFSMy04U0E5d0VhZGtiblBnOXRmSW9say1iZDJJaWVqaDh0Y0ZFOUU5SmFtVWNXeG1nUUF6RWJIRWZZX3dBWFRVVy1GRVE3aUdrR1h4VVg5Y3JERlFqN3hGeXVXTlROQkNvUUZHYjlDRGU2TGVieWRLd2pRVjBHTQ?oc=5",
+    "domain": "idse.net",
+    "outlet": "Infectious Disease Special Edition",
+    "tier": "trade",
     "tier_w": 3.0,
-    "published_at": "2026-12-23T16:40:58+00:00",
+    "published_at": "2026-12-23T23:01:34+00:00",
     "pathogens": [
-      "Salmonella"
+      "Candida auris"
     ],
-    "location": "Virginia",
-    "score": 6.5,
+    "location": "",
+    "score": 3.0,
     "is_novel": false,
     "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
+    "score_reasons": [],
     "ref": "",
     "topic": "",
-    "base_score": 6.5
+    "base_score": 3.0
   }
 ]
