@@ -164,8 +164,8 @@
         "COVID-19"
       ],
       "location": "Russia",
-      "score": 6.0,
-      "related": 0,
+      "score": 6.25,
+      "related": 1,
       "topic": ""
     },
     {
@@ -3671,8 +3671,8 @@
         "COVID-19"
       ],
       "location": "Russia",
-      "score": 6.0,
-      "related": 0,
+      "score": 6.25,
+      "related": 1,
       "topic": ""
     },
     {
@@ -8092,6 +8092,22 @@
     }
   ],
   "RSV": [
+    {
+      "id": "a27522ec3368",
+      "title": "UKHSA issues 'stay at home' warning amid rise in RSV cases this Christmas",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdXBiQi1BMTF3bW9ZU0kwLWhCLWpBTHVZME1PNHk3eENyU2J2M2dDdE04TFNvTjVDUVZicVJQV0NfT2hSTE1JTUJTX01BdjY4T3dBMmNEVEViTllPQjVZYlV4dmRRSEZCOFk2VWhxMkRVRWdZM0lId28xYld1eTlTYzg2eG1sdHIxM2dj0gGQAUFVX3lxTE1Md2dLSnF1M205aWZxLWxZbS1xeS00dFIzWWhTQ1BFa0Q5OEFwLTBhOUl2STVPVl9Xekp4U0ltNm9Sb21oemhZNDZDaVZGdjd0eDVZV2VkNUI3eU1RYUctU1plUjRjeERXZHdmQ0tZeHZiVkNVY2YyZ3NZSkstMkl4S29HbnVaaFNiQndCcDJINA?oc=5",
+      "domain": "liverpoolecho.co.uk",
+      "outlet": "Liverpool Echo",
+      "tier": "local",
+      "published_at": "2026-12-27T08:09:00+00:00",
+      "pathogens": [
+        "RSV"
+      ],
+      "location": "United Kingdom",
+      "score": 6.0,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "96c5d14c5d00",
       "title": "Flu, Covid & RSV cases rise as holiday travel continues",

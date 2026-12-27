@@ -100,6 +100,29 @@
     "base_score": 7.5
   },
   {
+    "id": "a27522ec3368",
+    "title": "UKHSA issues 'stay at home' warning amid rise in RSV cases this Christmas",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdXBiQi1BMTF3bW9ZU0kwLWhCLWpBTHVZME1PNHk3eENyU2J2M2dDdE04TFNvTjVDUVZicVJQV0NfT2hSTE1JTUJTX01BdjY4T3dBMmNEVEViTllPQjVZYlV4dmRRSEZCOFk2VWhxMkRVRWdZM0lId28xYld1eTlTYzg2eG1sdHIxM2dj0gGQAUFVX3lxTE1Md2dLSnF1M205aWZxLWxZbS1xeS00dFIzWWhTQ1BFa0Q5OEFwLTBhOUl2STVPVl9Xekp4U0ltNm9Sb21oemhZNDZDaVZGdjd0eDVZV2VkNUI3eU1RYUctU1plUjRjeERXZHdmQ0tZeHZiVkNVY2YyZ3NZSkstMkl4S29HbnVaaFNiQndCcDJINA?oc=5",
+    "domain": "liverpoolecho.co.uk",
+    "outlet": "Liverpool Echo",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-27T08:09:00+00:00",
+    "pathogens": [
+      "RSV"
+    ],
+    "location": "United Kingdom",
+    "score": 6.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
+  },
+  {
     "id": "165a34e10ceb",
     "title": "Yes, everyone around you really is sick, flu cases on the rise in Florida",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSDZyQXI3NEl6N2xEUXNXYlBydjJqTnRaWjJNclRCUGV2ak5qMjJJVWhhZ1VoSzJTYWpxQVpxVzByZmZDV1RYUFNkV1hRVEFPejkyYUNKd01RQ09XWXBDdm9EcDktdFZNM040bklldFpsVGZpNlE2by1lVjN2MWhaR09DRTVmLUtRZmVCUndqcU0ya3RJUnJhVnFOLW5VblAyRjU3NGtpSXhENTZxSzZFTTVn?oc=5",
@@ -158,9 +181,9 @@
     "published_at": "2026-12-27T11:09:33+00:00",
     "pathogens": [],
     "location": "",
-    "score": 4.5,
+    "score": 4.75,
     "is_novel": false,
-    "related": 0,
+    "related": 1,
     "score_reasons": [
       "policy_topic"
     ],
@@ -375,6 +398,30 @@
     "base_score": 3.5
   },
   {
+    "id": "6bd4644c12ef",
+    "title": "Russia reports over 1.1m flu, ARVI and Covid-19 cases in a week; 564 schools shut",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeGxjb0NrdVEwamF1VktCdXdLRzdsY0Zza0VCTEo5eVNKZGMxWklGdi05d2diXzQzT1d4TVUzZENDRmR6bFFYMThBQ3lpdDE4VGVHUnhUU0ZqMldiLXlCNXlQNkt4OTE5dmw0WEppTHBXaUdmNkRSTm5ydHZLMlNyRFRQdkVzekZXemw4YUhNM29kMnlfTi1UaUhKc0RzVjdGMC11SGJzVlBkQ2FpYm5ZZQ?oc=5",
+    "domain": "tbsnews.net",
+    "outlet": "The Business Standard",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-26T19:21:35+00:00",
+    "pathogens": [
+      "Influenza",
+      "COVID-19"
+    ],
+    "location": "Russia",
+    "score": 6.25,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
+  },
+  {
     "id": "30772c03494e",
     "title": "Christmas ceasefire between Russia and Ukraine ends, Minnesota measles cases rise and investigation",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOTJEWkgycWpzM1hFeTlWaVdMVnJrTzRGSThiUkotLUpjZjRndllqYUoyaXYta3RPUjFzejRHX0Iyb0o3TWM0M2gzYmJuYlAyQVA2RXI3N1VTTVQxcF9sSkNhbFhJSWF0cnlZcC1tU05pRUJHczhwZGdNM3ZFLUZ3N3BBMkR3T2NYS1JYVHRhanhHdEY3QkEwYWZ6R1l6X0ZnT0YxMDZEOUpfUjUyWjJteElhVFprZTQyUzFwU3kzUzkzWm1YM3J0MHYxdFNqdWRrQ2JlcDNn?oc=5",
@@ -399,30 +446,6 @@
     "base_score": 6.5
   },
   {
-    "id": "6bd4644c12ef",
-    "title": "Russia reports over 1.1m flu, ARVI and Covid-19 cases in a week; 564 schools shut",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeGxjb0NrdVEwamF1VktCdXdLRzdsY0Zza0VCTEo5eVNKZGMxWklGdi05d2diXzQzT1d4TVUzZENDRmR6bFFYMThBQ3lpdDE4VGVHUnhUU0ZqMldiLXlCNXlQNkt4OTE5dmw0WEppTHBXaUdmNkRSTm5ydHZLMlNyRFRQdkVzekZXemw4YUhNM29kMnlfTi1UaUhKc0RzVjdGMC11SGJzVlBkQ2FpYm5ZZQ?oc=5",
-    "domain": "tbsnews.net",
-    "outlet": "The Business Standard",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-26T19:21:35+00:00",
-    "pathogens": [
-      "Influenza",
-      "COVID-19"
-    ],
-    "location": "Russia",
-    "score": 6.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.0
-  },
-  {
     "id": "ce67a7e2439d",
     "title": "Dengue Outbreak in Naoero Disproportionately Affected Children",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTGZOVkRQcVpSUWRjZFFNaWdkWDdOOW90c2FPY093dmhXS2FHeU1VXzRNZkhHZXltQjZ3OERXOVpsYlVsN3B3TFh4dVFPQmpJYS1JNFNxVlpHUWZoVi1wd21zT3dIN1BkNUxmRTQwOFVDVkJCMkNQbmVvTFpXTWZLckpCZ1BoejE0alFVQUxvcl9jZ0wtcDdBUzdGVWhsOE01aTJYb2pLdUVsaXkwZUNvejUtYWRfUGZucXFLNjBB?oc=5",
@@ -442,31 +465,6 @@
     "ref": "",
     "topic": "",
     "base_score": 3.0
-  },
-  {
-    "id": "e19b72ad1bb4",
-    "title": "Wisconsin DHS reports first pediatric RSV death of 2026-27 season",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNFB6eWRqMHBMT25iSkhuc3phMkVydl8wc21fUDJoQ19YdVVzbzZZMDNmdnI5VTFYSHFNZXR5MFlBR09zZ0xUSEZiWWt6QjdCSlhaMlNsY0hUc0JlVlMzcTZ6RXRVUVJMdjU2TTJjazBkZ2piUjRNbHgybDR6alZfS2o4UFV6bzNsNzk0dkFYX29lWGc5Q2gxXzFCNk1ibjhmV3dNbG1ES3JIRElBYUJmSHN0WVg1d2M2ZzI4?oc=5",
-    "domain": "jsonline.com",
-    "outlet": "Milwaukee Journal Sentinel",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-23T23:18:00+00:00",
-    "pathogens": [
-      "RSV"
-    ],
-    "location": "Wisconsin",
-    "score": 13.0,
-    "is_novel": true,
-    "related": 58,
-    "score_reasons": [
-      "mortality",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 10.0
   },
   {
     "id": "d0686c929905",
@@ -655,6 +653,31 @@
     "base_score": 7.5
   },
   {
+    "id": "e19b72ad1bb4",
+    "title": "Wisconsin DHS reports first pediatric RSV death of 2026-27 season",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNFB6eWRqMHBMT25iSkhuc3phMkVydl8wc21fUDJoQ19YdVVzbzZZMDNmdnI5VTFYSHFNZXR5MFlBR09zZ0xUSEZiWWt6QjdCSlhaMlNsY0hUc0JlVlMzcTZ6RXRVUVJMdjU2TTJjazBkZ2piUjRNbHgybDR6alZfS2o4UFV6bzNsNzk0dkFYX29lWGc5Q2gxXzFCNk1ibjhmV3dNbG1ES3JIRElBYUJmSHN0WVg1d2M2ZzI4?oc=5",
+    "domain": "jsonline.com",
+    "outlet": "Milwaukee Journal Sentinel",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-23T23:18:00+00:00",
+    "pathogens": [
+      "RSV"
+    ],
+    "location": "Wisconsin",
+    "score": 13.0,
+    "is_novel": true,
+    "related": 58,
+    "score_reasons": [
+      "mortality",
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 10.0
+  },
+  {
     "id": "084db79ee155",
     "title": "UK records one death in mango Salmonella outbreak",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQWFOMk5tdWxmTWkxTWpZNXUtZFFOMU1xM3N4R2tkYzd6OEJrWlQybEdGZ3JONGs0Tkt1elRQQ2E3dGRGekhtbWFuRndaM3BjSGlBa2ZhVUpDTHBPcmZtMElLLXlpZ3h6WHRtN1JnUEFOUGJaVkI5UHlkS3BrWVIyN3dKNzFrREdJTTNwVU40Z0trZzg?oc=5",
@@ -788,31 +811,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
-  },
-  {
-    "id": "96c5d14c5d00",
-    "title": "Flu, Covid & RSV cases rise as holiday travel continues",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeU9CdmtjUm92RlNLTU5hODNrcEMydDYxN2hheDJoQmRONk96V20zMEkzU0pXVEZldkRrMmNLU2NyRlVpX1RUZVBxU2xKVmhVdndKWDRBUlBVa3lEdkRPOFN5dUZuMkwwS2ZSRE1wa1pBeE5WQXhuVnpBZ3RyNmxuUXAtYy1lSi1uejBMTXVFZW9UT1Q0aG5FX3lmM2haZ2VRRzNWQlEwOTVuMEZNdTZQM2pHNXRQZlZZZ3JjbmlNNkJucC1tTnVwMkhrdzdzdXdUOVBscg?oc=5",
-    "domain": "thv11.com",
-    "outlet": "THV11",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-27T04:17:18+00:00",
-    "pathogens": [
-      "Influenza",
-      "COVID-19",
-      "RSV"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
   },
   {
     "id": "76b20adeb723",
@@ -974,29 +972,6 @@
     "base_score": 5.0
   },
   {
-    "id": "e19bf26ab5cf",
-    "title": "COVID cases rising after Christmas? What new wastewater data reveals across the US",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSENrWUVFMzFJc091cG51eS1LMjUyRC1mRTZDdkt2UmZ5b1Utb1RSVEdjQS1nWnhvaF9IRzhXelZfc3JRMDFMRU8zSmRJUml6N3kxYVFSNXFoSXJzeHEwd09lZDVxX2tmcUZmZmNfdkgtUHhpVnZVWHdxRWlvU2dkM2RaNUNLNUJybTVJUDV2Zk0xbG94WXZFc0JWeFdLekFLS1BFU21MalVlak1jQWh2N1EyMlV2RVpVYnRHamNUX2RjVDTSAdcBQVVfeXFMUGNCRWE0eDFTNjZwMXh4S3FKRkx0RllxQm9XWXY3Qk03OFdfT21KbGhtdEZRRWJJLWlvanVFX0owVXBWakI5ZjFKSHVCR05MaktleTdoUHdoZllhRWUwVHB4OXpwQmFpbFBhZGk1aFJBUjBfTzN6QXBUSTN2LUdRTzdOMXFXLXQ2cWJDTG4tNUVkN2Z2YmRMQnhOMFNETVdacktadkNjWWUtakJiQXBMSTRuTHluNXoyYW54MnpUZDFZVDd0STlBX0E2dWRWS1hmZEdiRGpYQnc?oc=5",
-    "domain": "cleveland.com",
-    "outlet": "Cleveland.com",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-26T06:20:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
     "id": "00ca13600f39",
     "title": "Listeria Concerns Cap A Troubling Year For Salad Greens: Recall Roundup",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZUR6QTQ2UGdQbldRWWtIQWlnaXNROUl6bEFfQ0p6bktSWHlBQjdxdmkzWWUzNG16aHZjd1ExVXBtYlNWVlpQUDV1NUgwTXN4U1BKbUN6ZHlXaUp5OGtJUXdFWjJibEdTZW9HenlXTFJqckVvTktRcEo4OFN0M3poeXJhZWp1Y2FkeUpLajAyNkNjYUFKd0tfb3owQU1WbFFreGfSAbsBQVVfeXFMT3RadWtpa19EV2I2RGRFMV9jS01JVGdYWnF5amJ3U3FGRnB1Mm5UdFdrQ2JZM1ZKZFo2RmV5b3VDYlFVdmdsbGJiRjdMQzdZTGNHejZRbENvYVAxaFVYRXl3amVXOVZqY0ZOVE9lNEpWTlI1Z1dtZHBPS1ViTlFSdk9QUXJ2ZkpkNTBwLUFlUVdJeXBLVndfWlBuQWJQakZTUGlBQnRZR0NwSTB5X282Ym1EZGlUcjlXRmxqYw?oc=5",
@@ -1042,6 +1017,29 @@
     "ref": "",
     "topic": "",
     "base_score": 8.5
+  },
+  {
+    "id": "e19bf26ab5cf",
+    "title": "COVID cases rising after Christmas? What new wastewater data reveals across the US",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSENrWUVFMzFJc091cG51eS1LMjUyRC1mRTZDdkt2UmZ5b1Utb1RSVEdjQS1nWnhvaF9IRzhXelZfc3JRMDFMRU8zSmRJUml6N3kxYVFSNXFoSXJzeHEwd09lZDVxX2tmcUZmZmNfdkgtUHhpVnZVWHdxRWlvU2dkM2RaNUNLNUJybTVJUDV2Zk0xbG94WXZFc0JWeFdLekFLS1BFU21MalVlak1jQWh2N1EyMlV2RVpVYnRHamNUX2RjVDTSAdcBQVVfeXFMUGNCRWE0eDFTNjZwMXh4S3FKRkx0RllxQm9XWXY3Qk03OFdfT21KbGhtdEZRRWJJLWlvanVFX0owVXBWakI5ZjFKSHVCR05MaktleTdoUHdoZllhRWUwVHB4OXpwQmFpbFBhZGk1aFJBUjBfTzN6QXBUSTN2LUdRTzdOMXFXLXQ2cWJDTG4tNUVkN2Z2YmRMQnhOMFNETVdacktadkNjWWUtakJiQXBMSTRuTHluNXoyYW54MnpUZDFZVDd0STlBX0E2dWRWS1hmZEdiRGpYQnc?oc=5",
+    "domain": "cleveland.com",
+    "outlet": "Cleveland.com",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-26T06:20:00+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
   },
   {
     "id": "c8d1b3765b35",
