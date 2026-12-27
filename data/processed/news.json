@@ -1,5 +1,53 @@
 [
   {
+    "id": "b2ec5c721ccb",
+    "title": "DR Congo records over 14,000 confirmed Ebola cases as deaths reach 7,066",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUm5QWGNFWFNtbVE3Smk2Q1RqRzV0c21KMkFzNmNGUXlrZGpQNnVrUEpSVlMtRDZxUnJXTVF2TDBNU2JKUVpUc3FPVlQ0WVdrWVhVbFRMazBiSGtBSkd6TTcwRzRzYXFQY0ptVnd4SnJadzBycHMxbFVseUJuYlZ2dFE3MGlVNzl1MWNfLUlGbXVHS1FsVGRod3JnYW1wdXlpVWdiRklNUV92TlBZb19NWVVzbEl0V0NXVkZz?oc=5",
+    "domain": "thepeninsulaqatar.com",
+    "outlet": "The Peninsula Qatar",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-27T18:01:14+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Congo",
+    "score": 9.5,
+    "is_novel": false,
+    "related": 17,
+    "score_reasons": [
+      "mortality",
+      "death_update"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
+  },
+  {
+    "id": "540513076641",
+    "title": "Seven people died, 121 hospitalised after cholera outbreak in Nasarawa communities: Official",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWWgtUGl6Y3N3Nnltb3VsWkNBaVhPYUZQREpkUmtibEJrU3N6UEc1Uk9PN1JYUXJGNE1YWWJBVXNUaUctMlYyZEEwaWE1bVY2R1RDS3hxdVFiczdJdGNXTVloUUlOOGRxOExRTnA3U25Td29pM0lHRmlEU3FQbDlUTHJibG5IRzN1QUk1RkU1TTJGUU5YUWhVeE94STJMZnVRLUNPVjI1OTZsRkVKM2d1dmVXR1Q?oc=5",
+    "domain": "gazettengr.com",
+    "outlet": "Peoples Gazette Nigeria",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-27T18:53:56+00:00",
+    "pathogens": [
+      "Cholera"
+    ],
+    "location": "Nigeria",
+    "score": 8.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "mortality",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.5
+  },
+  {
     "id": "e4af9111446c",
     "title": "Measles outbreak: Death toll reaches 1,498 as one dies in 24 hours",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORkJnU2dla1ZMZDhuQnlPaVIwQmtTNWZKdHdTWTFGYVF4dlBwYk1ONFMxWFBHWVZYN3FfTUJUQ05VVTFjbWhrbWNNYUFGT2RlWGVPQ3dSdjR2ZzVmeXlOMUxjU1Z3ZVJ4VHdCak14VkZQZ3Vmb1dQZmxhdWlSN2hXM01FMFAyUUtWQ3NibkladFBPYWptQlQxQ05JSGtDaWxyMTdFV9IBqgFBVV95cUxQU2FkX0JueFc2VlpwWUkxd242R2RMR0pRbTJ6Y1J0R1RYV2s3WXVkcVB0WHEtOXUzbjQyZ0xnX0lwbFdQZGU0ZGhYYjFBN1AtTVBSSUdFdXBwMWwyWS1ickMtRDNHZ2NBSGZ5cmFhbFdzMU9JcEh0N1R5cVV0M1U0QUpkUUJNNndONkh6MjF5SHFXVHg1OXRtNXpMMUNpYTRqa01PWElIUUs4QQ?oc=5",
@@ -100,30 +148,6 @@
     "base_score": 7.5
   },
   {
-    "id": "c0ad3dc1ff85",
-    "title": "Cholera outbreak kills seven persons in Nasarawa, says official",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWVd3UUU4Y0pjX2Y4WnRzZWVFVVRreG9CT1NycHhRN3hqZk1DRW5PQmxSNHdFbHFRUFFycWhONmY3bEJ2b09zSk5zS0dJOVYzMk4xWll3U1N5MV9HQ1RTOE9JeHctU3N0bUhJOFNfcmROdzhkUERLRGN0U2V2UTh3YTMxS3MxWHQxRVpDVnExSTVIME5PQzRmT0dxMzg1UQ?oc=5",
-    "domain": "environewsnigeria.com",
-    "outlet": "EnviroNews Nigeria",
-    "tier": "other",
-    "tier_w": 0.0,
-    "published_at": "2026-12-27T18:51:11+00:00",
-    "pathogens": [
-      "Cholera"
-    ],
-    "location": "Nigeria",
-    "score": 5.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.5
-  },
-  {
     "id": "a27522ec3368",
     "title": "UKHSA issues 'stay at home' warning amid rise in RSV cases this Christmas",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdXBiQi1BMTF3bW9ZU0kwLWhCLWpBTHVZME1PNHk3eENyU2J2M2dDdE04TFNvTjVDUVZicVJQV0NfT2hSTE1JTUJTX01BdjY4T3dBMmNEVEViTllPQjVZYlV4dmRRSEZCOFk2VWhxMkRVRWdZM0lId28xYld1eTlTYzg2eG1sdHIxM2dj0gGQAUFVX3lxTE1Md2dLSnF1M205aWZxLWxZbS1xeS00dFIzWWhTQ1BFa0Q5OEFwLTBhOUl2STVPVl9Xekp4U0ltNm9Sb21oemhZNDZDaVZGdjd0eDVZV2VkNUI3eU1RYUctU1plUjRjeERXZHdmQ0tZeHZiVkNVY2YyZ3NZSkstMkl4S29HbnVaaFNiQndCcDJINA?oc=5",
@@ -195,27 +219,27 @@
     "base_score": 5.5
   },
   {
-    "id": "2cdbb80cbe3a",
-    "title": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29wWm4wN3dkb0pIb3EzdzRXNHlJX2NvVEdKOTV2QkRGRFRUbTVacGlTNXVWUS05bmZZQ2MxYTU3ajhFemRQN2RvOVB5eDgwdjRoVEs3WlFJdkM4YS16dUp0dGU4X0hjbGlJSURRaXJZZk5vREYxQ0dSbzdlbXBiTVUyV1pXZ2M?oc=5",
-    "domain": "apnews.com",
-    "outlet": "AP News",
-    "tier": "wire",
-    "tier_w": 2.5,
-    "published_at": "2026-12-26T10:58:00+00:00",
+    "id": "d7be30592f26",
+    "title": "NIH Long COVID Trial for Youth Tests Low-Dose Naltrexone",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mcDJwS0ZrdmR4c0xrb3d0OHEzRVBzRDQ2MVJic1JBWjlVNk1YZ0l3ZE90NTJRbDhBczBQNEg2VFQ4TXRNWk1mU01sajE1bGtaMjNDSGtYdHJlczhm?oc=5",
+    "domain": "lynnwoodtimes.com",
+    "outlet": "Lynnwood Times",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-27T19:33:09+00:00",
     "pathogens": [
-      "Ebola"
+      "COVID-19"
     ],
-    "location": "Congo",
-    "score": 8.0,
+    "location": "",
+    "score": 4.5,
     "is_novel": false,
-    "related": 13,
+    "related": 0,
     "score_reasons": [
-      "mortality"
+      "us"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 5.0
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "4f73f5daf969",
@@ -307,30 +331,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.0
-  },
-  {
-    "id": "8755b3759069",
-    "title": "Omaha's Christmas headlines: New surge in COVID-19 cases, trash pick-up delays and free rides home",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQTNLX1l1VEE3SWpjbUp3QjRRSURQRFFfOGtrWEc4UVVYTmQxOGVxMHY2c0owbW5jQU14T0p4YVFUWEhCNFN5WXpFVHZ4am15bGctY0Z5Q3VURi1BbkhWRUVLM1dERmZUaU12d2QwaEZYN0k4UEVMZTF5V2lCZDl3ZV83a1REVmFXUFRWWHRCWDBuaUhrdWZMczZISnRCM0xHY2ZXRlZCMzkxRmM1VjBBVVl4b1dTZEFEajVWaUluWjRPX2pFckM5R3BqcG5xRkdfbWc?oc=5",
-    "domain": "3newsnow.com",
-    "outlet": "KMTV 3 News Now",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-25T20:22:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Nebraska",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
   },
   {
     "id": "f465f48e13da",
@@ -491,6 +491,53 @@
     "base_score": 3.0
   },
   {
+    "id": "c16940460416",
+    "title": "Nasarawa Government Denies Tuberculosis Outbreak, Clarifies 5,000 Reported Cases",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbUtWYldiaDZQNVFaWGRzUFluengwdmpEdXNOYk1wVzNkcDJWZUROWkZWbXRmNkptU21FWTV3YkVTSDVkdTF2UmIzTUJLTDZXSXVGTXlfaDNqelVhckNwVVV5WWU2Nk9FdVVja1dUbVJrLTZ0OWxiallQZ19GT0F6SUxMdl9ZS05hblkxcVVyY0ljMUpzdk9UWGFIZlVIUlVJOG1N?oc=5",
+    "domain": "leadership.ng",
+    "outlet": "LEADERSHIP Newspapers",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-26T17:39:18+00:00",
+    "pathogens": [
+      "Tuberculosis"
+    ],
+    "location": "Nigeria",
+    "score": 5.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
+    "id": "8755b3759069",
+    "title": "Omaha's Christmas headlines: New surge in COVID-19 cases, trash pick-up delays and free rides home",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQTNLX1l1VEE3SWpjbUp3QjRRSURQRFFfOGtrWEc4UVVYTmQxOGVxMHY2c0owbW5jQU14T0p4YVFUWEhCNFN5WXpFVHZ4am15bGctY0Z5Q3VURi1BbkhWRUVLM1dERmZUaU12d2QwaEZYN0k4UEVMZTF5V2lCZDl3ZV83a1REVmFXUFRWWHRCWDBuaUhrdWZMczZISnRCM0xHY2ZXRlZCMzkxRmM1VjBBVVl4b1dTZEFEajVWaUluWjRPX2pFckM5R3BqcG5xRkdfbWc?oc=5",
+    "domain": "3newsnow.com",
+    "outlet": "KMTV 3 News Now",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-25T20:22:00+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Nebraska",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "d0686c929905",
     "title": "Bird flu threat: L.A. county issues health order as new cases are tied to live poultry markets",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT3FFcGFOVnZ2WnduZ3A5VDdjQ3VKOWltSkREdUJNcnRwdzlNV2lIeEFTU0dNTzBfQ1BPZzhXbHZDWV9pUG1fUTN0QzlYTUFwMW1HOXJkbDNIcXo2dXlVekhyNmljZTZlQmh5WjhXM25weHJKeHNuYjZJeUc1TTVaNEQwRXBHWlhaZzQ2cnc4R1FSa3k4a1R1QmV3bWYtVUZseU9BQ2RVWDkxdFU3djJtVGhsSzhaUHhiRUV4ekdOeVdEVXRwVWprTHVZZUROcWJpbko1OHNDVWlib00?oc=5",
@@ -606,30 +653,6 @@
     "base_score": 7.5
   },
   {
-    "id": "aeff6a8f5da7",
-    "title": "New Covid Outbreak as Perijove Variant Spreads in US & Europe: 900 Hospitalised in Italy | Vantage",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORDlFY0lxSDZkYTlHVnN2MzBmREpheDZiX1ZPMUJXUnhwS05hSkk3ekRkN2Z6SUdVWDBFYlBYTlpqWloxWHE3b085SHRiWW9oYjIxMWpVc0U0NHRZZ1drU3NxaGhpNEwtRExwdWdZa0hMRFhPYy1Dd0YtSkNFcnV3ZjZQMjY0aTdqcWVHYi1JTGFYR2daeDVULW1hc2FFZFdTTVM4TE4wOHpnTlZJVmcxMU5GX1A2cjhWdjMyOEx2YThaV0NxajlnYkM0cVRVd3JYT1BXeXRuMzJneHdQZ3fSAeMBQVVfeXFMTTkyZ3VjcHVscklNdWVaNmhEdXQ5RzlVRFM2Z0IxUnlKNjBpTDJKeGNQMEtBZGUzMVJDZ0dMNjZ0VmROd0FRTVAxNXhZTm9aWVh0N2VsX2dONkZQYklBeXd6cFFndmVsXzg1N251eFo2eEt0V1ZVT29KYmpEOS12dUhuZ2lCWFVrcTVGSkhNRUVxN0RXeVdhYVRaQXZVbWlaX0tyejRoM3BIQWxydk9NM0VsdVE0dWRYaVh4WjRmNERmS1h1cDUyYnczRHlpMVJVNGZrU1h2VlRWZldiRzdUVS00Vlk?oc=5",
-    "domain": "firstpost.com",
-    "outlet": "Firstpost",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-25T17:40:55+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Europe",
-    "score": 6.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
-  },
-  {
     "id": "518230abf60a",
     "title": "Ayushman Bharat expansion to Bengal, HPV vaccination drive among health ministry's 2026 achievements",
     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYllLNjVtaFg4VzYxaUxiTmd2Qmw0aGhCQy1QbFd0cXJCS0hnLTUxVjRMZTRMSkQ2VlBZN25xSW93d01fSEJWVU0xSndTNVRReXU1ZWs4Qi12UU5mcU9XaVhQQ0tsRmtSSGptRkZhdm5sVXZtbmlwTlJONU8zVmVnSzY2dkM0Q1RvQnZqNzRidlN0bk1vRHY1MGh0MGlSSWNacGp1eWpBdUpRUm1fSEZteUMwX3Y2V3NVeHlQc1NQNUVBMzFQTWVhVnF3SXhac0gyQVhCWnY2VUFVbWV2VXFnUGR6QU1BOHhHWnR2OUROQ28zX0RJRUMwR3VLMEd0ak1PaEHSAYcCQVVfeXFMT2RiM0ZycGdVaWctdzVPT3hwN3JldzlZZTZQel9tZS1OWUIwd1IwaUozRDh5WFNCdjB1YTNwcjlKVUNtWTNFYnZCWG5jZXljelBPSWVkc1VYNm1nRTg5Yy1Jd19mcHdTa3dsbzlCZ0ZYekU0RjM5cHpSYmpSekZfV3pRcmszY3JxLS1EQkRJdDNpcUlnT0c0ZDB3VjdRVXhSLXNEVVBiaHpyVU5JUXVKYlhUSkoycUNXVlIwVklMT3ZmNzItVFo3emVTLTZreWVDUF83ZkVNa2NENkR3cjU3MDBCb1NpYU02dXZic3BqNzdscnMyejB2OFBVM3ROVW9pTGJuTTIzYVU?oc=5",
@@ -677,6 +700,29 @@
     "base_score": 7.5
   },
   {
+    "id": "329c8343ff09",
+    "title": "Nigeria records 40% drop in polio cases, reports 48 infections",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWDNjZkZCXzlMTlM5V0xtU3N0bUxCVFppbTk4d3cxUWIydVJIOFFZSkJZZjNlVDhqNFY0eFJNM2JFUWpWR081My0tSGxwMVBVeC02NlFNaVNoNVJIZS0wSkgySk1HSC13N19GbXBUdlVaQk9vWVdKZ3k2VTRqbnBWdEdsZDh4b0NTdDJzd1J4UQ?oc=5",
+    "domain": "guardian.ng",
+    "outlet": "The Guardian Nigeria News",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-25T03:00:21+00:00",
+    "pathogens": [
+      "Polio"
+    ],
+    "location": "Nigeria",
+    "score": 5.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "e19b72ad1bb4",
     "title": "Wisconsin DHS reports first pediatric RSV death of 2026-27 season",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNFB6eWRqMHBMT25iSkhuc3phMkVydl8wc21fUDJoQ19YdVVzbzZZMDNmdnI5VTFYSHFNZXR5MFlBR09zZ0xUSEZiWWt6QjdCSlhaMlNsY0hUc0JlVlMzcTZ6RXRVUVJMdjU2TTJjazBkZ2piUjRNbHgybDR6alZfS2o4UFV6bzNsNzk0dkFYX29lWGc5Q2gxXzFCNk1ibjhmV3dNbG1ES3JIRElBYUJmSHN0WVg1d2M2ZzI4?oc=5",
@@ -702,29 +748,6 @@
     "base_score": 10.0
   },
   {
-    "id": "329c8343ff09",
-    "title": "Nigeria records 40% drop in polio cases, reports 48 infections",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWDNjZkZCXzlMTlM5V0xtU3N0bUxCVFppbTk4d3cxUWIydVJIOFFZSkJZZjNlVDhqNFY0eFJNM2JFUWpWR081My0tSGxwMVBVeC02NlFNaVNoNVJIZS0wSkgySk1HSC13N19GbXBUdlVaQk9vWVdKZ3k2VTRqbnBWdEdsZDh4b0NTdDJzd1J4UQ?oc=5",
-    "domain": "guardian.ng",
-    "outlet": "The Guardian Nigeria News",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-25T03:00:21+00:00",
-    "pathogens": [
-      "Polio"
-    ],
-    "location": "Nigeria",
-    "score": 5.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
     "id": "084db79ee155",
     "title": "UK records one death in mango Salmonella outbreak",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQWFOMk5tdWxmTWkxTWpZNXUtZFFOMU1xM3N4R2tkYzd6OEJrWlQybEdGZ3JONGs0Tkt1elRQQ2E3dGRGekhtbWFuRndaM3BjSGlBa2ZhVUpDTHBPcmZtMElLLXlpZ3h6WHRtN1JnUEFOUGJaVkI5UHlkS3BrWVIyN3dKNzFrREdJTTNwVU40Z0trZzg?oc=5",
@@ -747,29 +770,6 @@
     "ref": "",
     "topic": "",
     "base_score": 8.5
-  },
-  {
-    "id": "d114a6b05e4b",
-    "title": "H5N1 outbreak strikes 250,000-chicken farm in northeastern Germany",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR09iNk1ab3dqYzRrSDE1djBtYlRzOE5ZbGRSZ2dldFk2eHdqNmRfQWw2dFBoalA1TXdxZ0R2SFpFTGktQ2hlV0ZOMmZ3clp2QzdTUjVBbUFMQ0RpMXJ1YW9FUmRJZHM1UFJ3Rlc1blN1QThlam1RUWNvVVlQbHkySEk1U3JUd01ubDBYNVd3NE9FVTI4bTYxU1J0YnN4Ti15X0NVM3JnMmJKTUhZYjRpYVR4dGc?oc=5",
-    "domain": "thepeninsulaqatar.com",
-    "outlet": "The Peninsula Qatar",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-25T17:58:49+00:00",
-    "pathogens": [
-      "H5N1"
-    ],
-    "location": "Germany",
-    "score": 5.25,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   },
   {
     "id": "43fc48e3ddb9",
@@ -878,6 +878,30 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
+  },
+  {
+    "id": "aeff6a8f5da7",
+    "title": "New Covid Outbreak as Perijove Variant Spreads in US & Europe: 900 Hospitalised in Italy | Vantage",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORDlFY0lxSDZkYTlHVnN2MzBmREpheDZiX1ZPMUJXUnhwS05hSkk3ekRkN2Z6SUdVWDBFYlBYTlpqWloxWHE3b085SHRiWW9oYjIxMWpVc0U0NHRZZ1drU3NxaGhpNEwtRExwdWdZa0hMRFhPYy1Dd0YtSkNFcnV3ZjZQMjY0aTdqcWVHYi1JTGFYR2daeDVULW1hc2FFZFdTTVM4TE4wOHpnTlZJVmcxMU5GX1A2cjhWdjMyOEx2YThaV0NxajlnYkM0cVRVd3JYT1BXeXRuMzJneHdQZ3fSAeMBQVVfeXFMTTkyZ3VjcHVscklNdWVaNmhEdXQ5RzlVRFM2Z0IxUnlKNjBpTDJKeGNQMEtBZGUzMVJDZ0dMNjZ0VmROd0FRTVAxNXhZTm9aWVh0N2VsX2dONkZQYklBeXd6cFFndmVsXzg1N251eFo2eEt0V1ZVT29KYmpEOS12dUhuZ2lCWFVrcTVGSkhNRUVxN0RXeVdhYVRaQXZVbWlaX0tyejRoM3BIQWxydk9NM0VsdVE0dWRYaVh4WjRmNERmS1h1cDUyYnczRHlpMVJVNGZrU1h2VlRWZldiRzdUVS00Vlk?oc=5",
+    "domain": "firstpost.com",
+    "outlet": "Firstpost",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-25T17:40:55+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Europe",
+    "score": 6.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
   },
   {
     "id": "81730f85fc94",
@@ -1065,29 +1089,6 @@
     "base_score": 7.5
   },
   {
-    "id": "e19bf26ab5cf",
-    "title": "COVID cases rising after Christmas? What new wastewater data reveals across the US",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSENrWUVFMzFJc091cG51eS1LMjUyRC1mRTZDdkt2UmZ5b1Utb1RSVEdjQS1nWnhvaF9IRzhXelZfc3JRMDFMRU8zSmRJUml6N3kxYVFSNXFoSXJzeHEwd09lZDVxX2tmcUZmZmNfdkgtUHhpVnZVWHdxRWlvU2dkM2RaNUNLNUJybTVJUDV2Zk0xbG94WXZFc0JWeFdLekFLS1BFU21MalVlak1jQWh2N1EyMlV2RVpVYnRHamNUX2RjVDTSAdcBQVVfeXFMUGNCRWE0eDFTNjZwMXh4S3FKRkx0RllxQm9XWXY3Qk03OFdfT21KbGhtdEZRRWJJLWlvanVFX0owVXBWakI5ZjFKSHVCR05MaktleTdoUHdoZllhRWUwVHB4OXpwQmFpbFBhZGk1aFJBUjBfTzN6QXBUSTN2LUdRTzdOMXFXLXQ2cWJDTG4tNUVkN2Z2YmRMQnhOMFNETVdacktadkNjWWUtakJiQXBMSTRuTHluNXoyYW54MnpUZDFZVDd0STlBX0E2dWRWS1hmZEdiRGpYQnc?oc=5",
-    "domain": "cleveland.com",
-    "outlet": "Cleveland.com",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-26T06:20:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
     "id": "3fa8e336953f",
     "title": "Catholic Bishops Clash With Texas Over School Vaccine Rules",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZF94T0F4MmROaXIzTElWN1E1TDhhZE9EZWFMTEY3dDhEaS00YXB1SGh4OXQ2UnRJUTlyaVJNX3dxZlR1QllvQmFXTzR4QkltYTRfeWdONTRSTUsxWGQ3TkZDa2JTZ09oM3lISnBDdmVOa1hrcVBxbU9JX3pQbC12bFIwLUVwNGFHQlBfemQ4OEppeUZGM3cyRA?oc=5",
@@ -1243,6 +1244,28 @@
     "base_score": 3.5
   },
   {
+    "id": "d983d23d5061",
+    "title": "New York expands vaccine requirements for children who go to summer camps",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnp4RF9QSENPaUdoTzVGQ0wyUzludWxPYWxlaFdjZ2dGb0p1RFpFc0lmWEFTOGZNc1BFR3IyQlBidTBXNDlleF83dWh1dGhLN3puQV82XzNtM2oxSEN6SWJIRDFGMERsMEdhS2tVOTUzZjkyb2pnVVlNNVhLT1EyeEp0Y0VHUlgwb2szR3dFa3NzNkR3Y0tPcnBZQUY5Q3FZWUllUGx1ckZqWG1rbXZjbXdZRlA?oc=5",
+    "domain": "baltimoresun.com",
+    "outlet": "Baltimore Sun",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-22T12:59:27+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.5
+  },
+  {
     "id": "37daad220772",
     "title": "Increase in Mpox Cases and Hospitalizations in California of Clade Ib Mpox",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdUsza2RmQ2loVzl6Ung3cVRSUnY1RTZscXFSaVltVy1yalg3TXdiS1o0a2FTb1Y3LWlocndUQUZDb2VsUmwwclhCTzQ5MjFWVEJOY0FmQmw1Sk4wdVFPa1lEXzRCWEhrYUVEVEdqZGFueUwzWjY5VkZ1cXJhc2dQc09KRGF0eHRzMVUtVTk4MDVIUUxZMG1UMTFhY1UwTWRVcGtXa3pSQ2hUU2J4c2NmLTYyZw?oc=5",
@@ -1288,28 +1311,6 @@
     "ref": "",
     "topic": "",
     "base_score": 4.5
-  },
-  {
-    "id": "d983d23d5061",
-    "title": "New York expands vaccine requirements for children who go to summer camps",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnp4RF9QSENPaUdoTzVGQ0wyUzludWxPYWxlaFdjZ2dGb0p1RFpFc0lmWEFTOGZNc1BFR3IyQlBidTBXNDlleF83dWh1dGhLN3puQV82XzNtM2oxSEN6SWJIRDFGMERsMEdhS2tVOTUzZjkyb2pnVVlNNVhLT1EyeEp0Y0VHUlgwb2szR3dFa3NzNkR3Y0tPcnBZQUY5Q3FZWUllUGx1ckZqWG1rbXZjbXdZRlA?oc=5",
-    "domain": "baltimoresun.com",
-    "outlet": "Baltimore Sun",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-22T12:59:27+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.5
   },
   {
     "id": "16e08e3e528a",
@@ -1358,27 +1359,25 @@
     "base_score": 5.5
   },
   {
-    "id": "202487efe1d0",
-    "title": "Two detainees at new ICE facility in Appleton are suspected of contracting tuberculosis : Minnesota Today",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMUprQ3I1elBXa3dWcFljM05Fc0c0U21KQzJ5dlloSkJtQktmSUtzNXJCMkVkamsyWGtPWmNycEpHWUZiXy15bUFqRmpFcVN1cTRPTzJjbVFkZ2FCSXNCZHdFM3VEa1JJU1MtVUFzTGQyZ2JYZkIxV3ZUam5GMVNzblo2dzFFZHhkVWl0ekcyUDBtQWZrbE84eHZmcmFtc0ozTTZSNUFmUDkxWUVEOVk2ZzB1V0U4UHhmRnd2bGh1Yzl6QXZ5N1U1NmhtM3EyWjA0bTNNQl90WFdRUQ?oc=5",
-    "domain": "npr.org",
-    "outlet": "NPR",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-21T12:44:00+00:00",
-    "pathogens": [
-      "Tuberculosis"
-    ],
-    "location": "Minnesota",
-    "score": 9.5,
-    "is_novel": true,
-    "related": 26,
+    "id": "b0d5a034742f",
+    "title": "Launch of “Building trust and responding to vaccine misinformation: An online course for health workers”",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV0ZHS3lvZzJMTHlzeXpvTm1JMUpXdlRobFF1emRSNHB3OHRyVWNBQlQxSlctTjdUOGpMZWp2TFhtX3FLMlNkSWg3S0haS042LV91R3pySGpDSm1UXzBoUXhYV0J4THdMdW9sTHJIdzJBa2NwWnBwQ1Q4Q3J1TEhiWFJ0bGNFM1ExdEVERm9DWWozXzh2NG5saGU4dkR6NF9iMHQ5eHEwaHhRM2xrY0thQjAzWXN0d1l1RlNR?oc=5",
+    "domain": "paho.org",
+    "outlet": "Pan American Health Organization (PAHO)",
+    "tier": "agency",
+    "tier_w": 4.0,
+    "published_at": "2026-12-21T15:55:32+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 8.5,
+    "is_novel": false,
+    "related": 4,
     "score_reasons": [
-      "us",
-      "novel"
+      "policy",
+      "policy_topic"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 6.5
+    "topic": "policy",
+    "base_score": 7.5
   }
 ]
