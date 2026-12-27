@@ -1516,3 +1516,27 @@ def test_bluesky_opens_the_article_before_posting(tmp_path):
     bluesky.log_held(state, held, now, "2026-12-10")
     write_json(tmp_path / "b.json", state)
     assert news.old_articles(tmp_path / "b.json") == {"https://old.com/a": {"hide": True}}   # off the news page too
+
+
+def test_antivaccine_claims_are_never_listed(tmp_path):
+    cfg = load_json(CONFIG / "news.json")
+    bad = lambda t: news.vaccine_misinformation(t, cfg)
+    for t in ("‘My 5-month-old son won’t get a single vaccine’: Dr. Kory challenges ‘safety’ after COVID Vax deaths",
+              "‘Deaths would’ve gone down in 2021, but didn't’: Dr McCullough, Johnson expose COVID vaccine ‘lies’",
+              "‘Big pharma made billions!’: Witness drops shocking COVID vaccine ‘revelation’ at fiery hearing",
+              "'Spike proteins in tumor?': Chilling claim on 'mRNA COVID vaccines causing Cancer' at Senate hearing",
+              "EXCLUSIVE: CIA Secrets And COVID Vaccine Deaths? Inside The Lawsuit Headed For Trial"):
+        assert bad(t), t
+    for t in ("Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations",
+              "WHO says no proven link between paracetamol, vaccines and autism",
+              "Fact check: No, mRNA vaccines do not cause turbo cancer",
+              "After RFK Jr. revamp, childhood vaccine injury panel plots meeting by year-end",
+              "Catholic Bishops Clash With Texas Over School Vaccine Rules",
+              "Unvaccinated teen in Ohio dies from measles complications", "Mitch McCullough named hospital CEO"):
+        assert not bad(t), t
+    now = dt.datetime(2026, 12, 27, 15, tzinfo=dt.timezone.utc)
+    raw = [{"title": "Dr. Kory says COVID vaccines cause deaths", "link": "https://www.nbcnews.com/a", "domain": "nbcnews.com",
+            "outlet": "NBC News", "text": "", "feed": "policy_0", "tier_hint": 3, "published": now}]
+    drops = []
+    assert news.process(raw, cfg, news.load_state(tmp_path / "s.json"), now, drops=drops) == []   # whoever publishes it
+    assert [d["reason"] for d in drops] == ["vaccine_misinformation"]
