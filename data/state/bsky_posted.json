@@ -119,7 +119,9 @@
     "8755b3759069": "2026-12-26T11:37:53+00:00",
     "cca0ca67f824": "2026-12-26T14:38:02+00:00",
     "bee3349bdfc2": "2026-12-26T17:38:04+00:00",
-    "ccd8fcec10a3": "2026-12-26T17:38:04+00:00"
+    "ccd8fcec10a3": "2026-12-26T17:38:04+00:00",
+    "e41773acfed5": "2026-12-27T08:38:03+00:00",
+    "165a34e10ceb": "2026-12-27T08:38:03+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -850,6 +852,20 @@
         "Ebola"
       ],
       "location": "Congo"
+    },
+    "e41773acfed5": {
+      "title": "Adams Co. Health Department reports first case of measles",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": ""
+    },
+    "165a34e10ceb": {
+      "title": "Yes, everyone around you really is sick, flu cases on the rise in Florida",
+      "pathogens": [
+        "Influenza"
+      ],
+      "location": "Florida"
     }
   },
   "held": {
