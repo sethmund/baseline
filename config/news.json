@@ -137,7 +137,7 @@
       "newvision.co.ug", "nation.africa", "iol.co.za", "news24.com", "abc.net.au", "rnz.co.nz", "stuff.co.nz",
       "japantimes.co.jp", "koreaherald.com", "koreatimes.co.kr", "lbc.co.uk", "people.com", "popsci.com",
       "discovermagazine.com", "sciencenews.org", "science.org", "wsj.com", "latimes.com",
-      "telegraph.co.uk", "thetimes.com", "theglobeandmail.com", "nypost.com", "washingtonexaminer.com", "economictimes.com",
+      "telegraph.co.uk", "thetimes.com", "theglobeandmail.com", "nypost.com", "washingtonexaminer.com", "economictimes.com", "finalcall.com",
       "globaltimes.cn", "thesun.co.uk",
       "arabnews.com", "voanews.com", "indiatoday.in", "newindianexpress.com", "nationthailand.com", "tuoitre.vn",
       "standardmedia.co.ke", "thestandard.com.hk", "mathrubhumi.com", "telanganatoday.com", "siasat.com",
@@ -959,6 +959,7 @@
     "balita.com", "irishsun.com", "ad-hoc-news.de", "demokratis.co.id", "peradaban.id", "bsinews.id",
     "suaralandak.co.id", "cedarnews.net", "newscord.org", "ugdiplomat.com", "hyderabadmail.com",
     "taiwan-healthcare.org", "medicalpark.com.tr", "goodrx.com", "legis1.com", "mealeys.com", "hlc.com", "eiglaw.com",
+    "economictimes.com", "economictimes.indiatimes.com",
     "tovima.com", "nacionale.com", "dosyahaber.com", "democrata.es", "ssbcrack.com", "urdupoint.com", "jkn.co.kr",
     "hoodline.com"
   ],
@@ -978,6 +979,11 @@
     "Twitter",
     "X (formerly Twitter)"
   ],
+  "_vaccine_misinformation": "Anti-vaccine claims presented as news: the usual figures, videos that 'expose' vaccines, claims that vaccines kill or cause cancer. Never listed, whoever publishes it. Headlines that say the claim is wrong ('unless') stay, and so does ordinary reporting on exemptions, lawsuits and Kennedy.",
+  "vaccine_misinformation": {
+    "pattern": "\\b(?:pierre|dr\\.?) kory\\b|\\bmccullough\\b.*(?:vaccin|\\bvax|\\bjabs?\\b|mrna|covid)|\\b(?:robert|dr\\.?) malone\\b|\\b(?:del bigtree|tenpenny|mercola|andrew wakefield|aseem malhotra|steve kirsch|naomi wolf)\\b|\\bcovid(?:-19)? (?:vax|vaccine|jab) deaths?\\b|\\b(?:vaccin\\w*|\\bvax|\\bjabs?|mrna)\\b.*(?:\\blies\\b|\\brevelations?\\b|\\bbombshell\\b|\\bcover[- ]?up\\b|\\bspike proteins?\\b|\\bturbo cancers?\\b|\\bbioweapons?\\b|\\bdepopulation\\b|\\bcaus(?:es|ed|ing) (?:cancer|autism|deaths?|infertility)\\b|\\bpoison(?:s|ed|ing)?\\b)|(?:\\bspike proteins?\\b|\\bturbo cancers?\\b|\\bbombshell\\b|\\bbig pharma\\b|\\bchilling\\b|\\bshocking\\b).*\\b(?:vaccin\\w*|vax|jabs?|mrna)\\b|\\b(?:won.?t|never|refuse to|not) (?:get|give|let|take|have)\\b.{0,25}\\bsingle (?:vaccine|shot|jab)\\b|\\bplandemic\\b|\\bvaccine genocide\\b",
+    "unless": "\\bfact[- ]?check|\\bdebunk|\\bfalse(?:ly|hoods?)?\\b|\\bmisinformation\\b|\\bdisinformation\\b|\\bmyths?\\b|\\bno evidence\\b|\\bnot linked\\b|\\bno link\\b|\\bunfounded\\b|\\bbaseless\\b|\\bdiscredited\\b|\\bdisproven\\b|\\b(?:don.?t|doesn.?t|do not|does not|did not|didn.?t) cause\\b|\\brefut|\\bantivax|\\banti-vax|\\banti-vaccine"
+  },
   "_non_infectious": "Stories about these conditions are left out unless they also name a pathogen (an HPV vaccine and cervical cancer story stays). Checked against the headline and summary.",
   "non_infectious": "\\bcancers?\\b|\\btumou?rs?\\b|\\boncolog|\\bmelanoma\\b|\\blymphoma\\b|\\bleuka?emia\\b|\\bmyeloma\\b|\\bcarcinoma\\b|\\bsarcoma\\b|\\bglioblastoma\\b|\\bcar[- ]t\\b|\\balzheimer|\\bdementia\\b|\\bparkinson|\\bamyloid\\b|\\bdiabet|\\bobesity\\b|\\bglp-1\\b|\\bsemaglutide\\b|\\btirzepatide\\b|\\bcholesterol\\b|\\bhypertension\\b|\\bfentanyl vaccine|\\bnicotine vaccine|\\bcocaine vaccine|\\bopioid vaccine",
   "policy": {

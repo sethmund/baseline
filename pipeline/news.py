@@ -662,6 +662,12 @@ def lone_agency_story(i: dict) -> bool:
             and bool(AGENCY_ACTION.search(i["title"])))
 
 
+def vaccine_misinformation(title: str, cfg: dict | None) -> bool:
+    """An anti-vaccine claim presented as news ("Dr McCullough, Johnson expose COVID vaccine 'lies'")."""
+    m = (cfg or {}).get("vaccine_misinformation")
+    return bool(m and re.search(m["pattern"], title, re.I) and not re.search(m["unless"], title, re.I))
+
+
 def old_death_report(i: dict, pairs: dict, cfg: dict) -> str:
     """For a stored story: the death count its headline gives (exactly; a smaller count from another province isn't
     a repeat) was first reported by another story at least repeat_hours earlier. "First death" stories aren't
@@ -786,6 +792,10 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             drop(i, "hidden" if ov.get("hide") else "blocked_source", "removed from the list")
             del kept[k]
             continue
+        if vaccine_misinformation(i["title"], cfg):
+            drop(i, "vaccine_misinformation", "removed from the list")
+            del kept[k]
+            continue
         if ai_rx and ai_rx.search(i["title"]):
             drop(i, "ai_generated", "removed from the list")
             del kept[k]
@@ -889,6 +899,9 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         r = {**r, "domain": domain}
         if blocked_source(domain, r.get("outlet", ""), blocked, blocked_names):   # social media posts aren't news sources
             drop(r, "blocked_source")
+            continue
+        if vaccine_misinformation(r["title"], cfg):
+            drop(r, "vaccine_misinformation")
             continue
         if ai_rx and ai_rx.search(r["title"] + " " + (r.get("text") or "")):   # AI-written rewrites aren't reporting
             drop(r, "ai_generated")
@@ -1170,7 +1183,7 @@ def update_news_history(items: list[dict], path: Path = HISTORY, keep: int = HIS
     names = {n.lower() for n in (cfg or {}).get("blocked_outlet_names", [])}
     ai_rx = re.compile(cfg["ai_generated"], re.I) if cfg and cfg.get("ai_generated") else None
     ok = lambda i: not blocked_source(i.get("domain", ""), i.get("outlet", ""), blocked, names) and not (
-        ai_rx and ai_rx.search(i.get("title", "")))   # a site blocked later leaves the history too
+        ai_rx and ai_rx.search(i.get("title", ""))) and not vaccine_misinformation(i.get("title", ""), cfg)   # a site blocked later leaves the history too
     hist = {k: {i["id"]: i for i in v if ok(i)} for k, v in old.items()}
     for i in items:
         if not ok(i):
