@@ -121,7 +121,9 @@
     "bee3349bdfc2": "2026-12-26T17:38:04+00:00",
     "ccd8fcec10a3": "2026-12-26T17:38:04+00:00",
     "e41773acfed5": "2026-12-27T08:38:03+00:00",
-    "165a34e10ceb": "2026-12-27T08:38:03+00:00"
+    "165a34e10ceb": "2026-12-27T08:38:03+00:00",
+    "3ca436522051": "2026-12-27T11:38:00+00:00",
+    "6bd4644c12ef": "2026-12-27T11:38:00+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -866,6 +868,21 @@
         "Influenza"
       ],
       "location": "Florida"
+    },
+    "3ca436522051": {
+      "title": "Congo Ebola cases top 14,000, government data show",
+      "pathogens": [
+        "Ebola"
+      ],
+      "location": "Congo"
+    },
+    "6bd4644c12ef": {
+      "title": "Russia reports over 1.1m flu, ARVI and Covid-19 cases in a week; 564 schools shut",
+      "pathogens": [
+        "Influenza",
+        "COVID-19"
+      ],
+      "location": "Russia"
     }
   },
   "held": {
@@ -926,6 +943,18 @@
       "dated": "2026-04-21",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYUQ0TDRTRFl0NFB2MFY0ZW42a3VwVGtaS0xlSTFtYzN1SzNjNUdhZ2FMWnFfZjhDbE5hTGlTZWk4Q0ZBdDQtSTM2VlMyY3JkWVNUYk81VFV1OXdRS1AwbV9KVjEtWC0xeXdvUG9oMUlScHdEb3RCa0s0ZzZ4Y21obzlvUDFsVzNnZzhuQURnUlNqaXdU0gGWAUFVX3lxTE02QnloaEZEd0FVWDk3eUxwY0xQLUVIOHlaVEczcXh4bmxnMnU3em1Hb2JBTUtLeUJwdl9UaFFJNnhFSk1kVDdGUW9kZ1NpS1dLWTdBVGp3VkNZMkc2RHNXWk1zYThZYWx3a0xsR19CbXF5Nk9NdDQ2ODZvS1J5Zm5oWDNHQWItem5zUVJGb3FRN0R2S2IzUQ?oc=5",
       "at": "2026-12-26T20:38:03+00:00"
+    },
+    "e4af9111446c": {
+      "title": "Measles outbreak: Death toll reaches 1,498 as one dies in 24 hours",
+      "outlet": "Dhaka Tribune",
+      "reason": "couldn't check the article's date",
+      "at": "2026-12-27T11:38:00+00:00"
+    },
+    "e5e31a1c4acc": {
+      "title": "1 confirmed case of measles in Eaton County",
+      "outlet": "WZZM13.com",
+      "reason": "couldn't check the article's date",
+      "at": "2026-12-27T11:38:00+00:00"
     }
   }
 }
