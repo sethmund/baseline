@@ -136,9 +136,9 @@
       "Measles"
     ],
     "location": "Eaton County",
-    "score": 9.0,
+    "score": 9.25,
     "is_novel": true,
-    "related": 6,
+    "related": 7,
     "score_reasons": [
       "us",
       "novel"
@@ -490,6 +490,29 @@
     "base_score": 3.0
   },
   {
+    "id": "c16940460416",
+    "title": "Nasarawa Government Denies Tuberculosis Outbreak, Clarifies 5,000 Reported Cases",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbUtWYldiaDZQNVFaWGRzUFluengwdmpEdXNOYk1wVzNkcDJWZUROWkZWbXRmNkptU21FWTV3YkVTSDVkdTF2UmIzTUJLTDZXSXVGTXlfaDNqelVhckNwVVV5WWU2Nk9FdVVja1dUbVJrLTZ0OWxiallQZ19GT0F6SUxMdl9ZS05hblkxcVVyY0ljMUpzdk9UWGFIZlVIUlVJOG1N?oc=5",
+    "domain": "leadership.ng",
+    "outlet": "LEADERSHIP Newspapers",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-26T17:39:18+00:00",
+    "pathogens": [
+      "Tuberculosis"
+    ],
+    "location": "Nigeria",
+    "score": 5.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "30772c03494e",
     "title": "Christmas ceasefire between Russia and Ukraine ends, Minnesota measles cases rise and investigation",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOTJEWkgycWpzM1hFeTlWaVdMVnJrTzRGSThiUkotLUpjZjRndllqYUoyaXYta3RPUjFzejRHX0Iyb0o3TWM0M2gzYmJuYlAyQVA2RXI3N1VTTVQxcF9sSkNhbFhJSWF0cnlZcC1tU05pRUJHczhwZGdNM3ZFLUZ3N3BBMkR3T2NYS1JYVHRhanhHdEY3QkEwYWZ6R1l6X0ZnT0YxMDZEOUpfUjUyWjJteElhVFprZTQyUzFwU3kzUzkzWm1YM3J0MHYxdFNqdWRrQ2JlcDNn?oc=5",
@@ -512,29 +535,6 @@
     "ref": "",
     "topic": "",
     "base_score": 6.5
-  },
-  {
-    "id": "c16940460416",
-    "title": "Nasarawa Government Denies Tuberculosis Outbreak, Clarifies 5,000 Reported Cases",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbUtWYldiaDZQNVFaWGRzUFluengwdmpEdXNOYk1wVzNkcDJWZUROWkZWbXRmNkptU21FWTV3YkVTSDVkdTF2UmIzTUJLTDZXSXVGTXlfaDNqelVhckNwVVV5WWU2Nk9FdVVja1dUbVJrLTZ0OWxiallQZ19GT0F6SUxMdl9ZS05hblkxcVVyY0ljMUpzdk9UWGFIZlVIUlVJOG1N?oc=5",
-    "domain": "leadership.ng",
-    "outlet": "LEADERSHIP Newspapers",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-26T17:39:18+00:00",
-    "pathogens": [
-      "Tuberculosis"
-    ],
-    "location": "Nigeria",
-    "score": 5.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   },
   {
     "id": "8755b3759069",
@@ -1176,29 +1176,6 @@
     "base_score": 3.5
   },
   {
-    "id": "aa0b7bf3924e",
-    "title": "Algeria Confirms First MERS Cases",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTV5QzFWanRQSm5tS1dOb0VGamphNlpQc3U1cEk0cG1kS0tPUy0xZEJQWkljMDVfXzdaRnQ5RlYtX3VreWw4Z0t6Rjc4NFJJZFAxQ3JOWFd1TXV3OWZVTVpTTzZmTlFBTU14Zm1GUDI5ckVGemR3Qmhfd2RyNVdDRlBZSUdhOHV3WGdyLTNpV2taTjcxQWV3OC1vNFpwNjF6Y1BBbHV5VmNGOU5ORXU3NVN6VmVtY05o?oc=5",
-    "domain": "respiratory-therapy.com",
-    "outlet": "respiratory-therapy.com",
-    "tier": "other",
-    "tier_w": 0.0,
-    "published_at": "2026-12-26T05:50:58+00:00",
-    "pathogens": [
-      "MERS"
-    ],
-    "location": "Algeria",
-    "score": 3.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.0
-  },
-  {
     "id": "a1c4e496244a",
     "title": "Pneumococcal Vaccine Status: Tools Pharmacists Can Use",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSURsREs3bFVQclJDbkw1WWt3eVlleVloelB4ZmY5SDctbE0yQ1VyeDB0ajBRODhFeHBUVEN6d21XQXRxTDd2U3luaTRHVjRrUjAtZEh0ZTZVM3N5VXhiRFM4N0ZoTGhvZ3JUbXJYVnVKaVdOcHNLOGxjbmZocTJpUl90QURva2FIZ0J5dkstWXdyZw?oc=5",
@@ -1220,6 +1197,29 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
+  },
+  {
+    "id": "aa0b7bf3924e",
+    "title": "Algeria Confirms First MERS Cases",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTV5QzFWanRQSm5tS1dOb0VGamphNlpQc3U1cEk0cG1kS0tPUy0xZEJQWkljMDVfXzdaRnQ5RlYtX3VreWw4Z0t6Rjc4NFJJZFAxQ3JOWFd1TXV3OWZVTVpTTzZmTlFBTU14Zm1GUDI5ckVGemR3Qmhfd2RyNVdDRlBZSUdhOHV3WGdyLTNpV2taTjcxQWV3OC1vNFpwNjF6Y1BBbHV5VmNGOU5ORXU3NVN6VmVtY05o?oc=5",
+    "domain": "respiratory-therapy.com",
+    "outlet": "respiratory-therapy.com",
+    "tier": "other",
+    "tier_w": 0.0,
+    "published_at": "2026-12-26T05:50:58+00:00",
+    "pathogens": [
+      "MERS"
+    ],
+    "location": "Algeria",
+    "score": 3.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.0
   },
   {
     "id": "088e8c0beb79",
