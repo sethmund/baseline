@@ -1540,3 +1540,20 @@ def test_antivaccine_claims_are_never_listed(tmp_path):
     drops = []
     assert news.process(raw, cfg, news.load_state(tmp_path / "s.json"), now, drops=drops) == []   # whoever publishes it
     assert [d["reason"] for d in drops] == ["vaccine_misinformation"]
+
+
+def test_tabloids_and_video_clips_are_dropped():
+    cfg = load_json(CONFIG / "news.json")
+    blocked = set(cfg["blocked_sources"])
+    for d in ("firstpost.com", "news18.com", "wionews.com", "thesun.co.uk", "mirror.co.uk", "finalcall.com"):
+        assert news.blocked_source(d, "", blocked), d
+    for d in ("ndtv.com", "thehindu.com", "bbc.com", "nypost.com", "dailymirror.lk"):
+        assert not news.blocked_source(d, "", blocked), d
+    for t in ("New Covid Outbreak as Perijove Variant Spreads in US & Europe: 900 Hospitalised in Italy | Vantage",
+              "Watch Dr. Marc Siegel warns of surging norovirus and 'triple-demic' cases - America's Newsroom",
+              "Video | Tiger Hunt Day 5 | Nipah Death Toll Rises In Telangana",
+              "Video Measles cases approaching 7,000 in the US: CDC", "WATCH: Measles exposure at airport"):
+        assert news.video_clip(t, cfg), t
+    for t in ("Watch for measles symptoms, health officials say", "Video shows raccoon with rabies attacking man",
+              "Ebola watch: 12 new cases", "Hurricane watch issued as cholera spreads"):
+        assert not news.video_clip(t, cfg), t

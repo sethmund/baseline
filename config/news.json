@@ -906,7 +906,7 @@
     "ecdc.europa.eu"
   ],
   "_feed_only_domains": "Agencies with their own feeds above. Search results from these sites are mostly evergreen topic and update pages, so only their feeds are used.",
-  "_blocked_sources": "Not news sources: social media posts, data/chart sites (Our World in Data), aggregators and syndication feeds, AI-written rewrite sites (GeneOnline, Bioengineer.org), content farms, and outlets that publish misinformation. Dropped by domain, or by outlet name when Google News hides the domain.",
+  "_blocked_sources": "Not news sources: social media posts, data/chart sites (Our World in Data), aggregators and syndication feeds, AI-written rewrite sites (GeneOnline, Bioengineer.org), content farms, tabloids and sensational video channels, and outlets that publish misinformation. Dropped by domain, or by outlet name when Google News hides the domain.",
   "blocked_sources": [
     "instagram.com",
     "facebook.com",
@@ -961,7 +961,10 @@
     "taiwan-healthcare.org", "medicalpark.com.tr", "goodrx.com", "legis1.com", "mealeys.com", "hlc.com", "eiglaw.com",
     "economictimes.com", "economictimes.indiatimes.com",
     "tovima.com", "nacionale.com", "dosyahaber.com", "democrata.es", "ssbcrack.com", "urdupoint.com", "jkn.co.kr",
-    "hoodline.com"
+    "hoodline.com",
+    "firstpost.com", "news18.com", "wionews.com", "timesnownews.com", "republicworld.com", "indiatvnews.com",
+    "opindia.com", "thesun.co.uk", "the-sun.com", "thescottishsun.co.uk", "mirror.co.uk", "dailymail.co.uk",
+    "dailymail.com", "express.co.uk", "dailystar.co.uk", "finalcall.com"
   ],
   "blocked_outlet_names": [
     "Instagram",
@@ -979,6 +982,8 @@
     "Twitter",
     "X (formerly Twitter)"
   ],
+  "_video_clip": "TV and web video clips listed as stories: there is nothing to read or check. Matched on the headline, because Google News hides the page address.",
+  "video_clip": "^video\\b(?!\\s+(?:shows?|games?|of|captures?|reveals?))|^watch(?:\\s*[:|]|\\s+(?:live|now|dr\\.?|the moment)\\b)|\\|\\s*(?:vantage|videos?|watch)\\s*$|[\\[(](?:video|watch)[\\])]",
   "_vaccine_misinformation": "Anti-vaccine claims presented as news: the usual figures, videos that 'expose' vaccines, claims that vaccines kill or cause cancer. Never listed, whoever publishes it. Headlines that say the claim is wrong ('unless') stay, and so does ordinary reporting on exemptions, lawsuits and Kennedy.",
   "vaccine_misinformation": {
     "pattern": "\\b(?:pierre|dr\\.?) kory\\b|\\bmccullough\\b.*(?:vaccin|\\bvax|\\bjabs?\\b|mrna|covid)|\\b(?:robert|dr\\.?) malone\\b|\\b(?:del bigtree|tenpenny|mercola|andrew wakefield|aseem malhotra|steve kirsch|naomi wolf)\\b|\\bcovid(?:-19)? (?:vax|vaccine|jab) deaths?\\b|\\b(?:vaccin\\w*|\\bvax|\\bjabs?|mrna)\\b.*(?:\\blies\\b|\\brevelations?\\b|\\bbombshell\\b|\\bcover[- ]?up\\b|\\bspike proteins?\\b|\\bturbo cancers?\\b|\\bbioweapons?\\b|\\bdepopulation\\b|\\bcaus(?:es|ed|ing) (?:cancer|autism|deaths?|infertility)\\b|\\bpoison(?:s|ed|ing)?\\b)|(?:\\bspike proteins?\\b|\\bturbo cancers?\\b|\\bbombshell\\b|\\bbig pharma\\b|\\bchilling\\b|\\bshocking\\b).*\\b(?:vaccin\\w*|vax|jabs?|mrna)\\b|\\b(?:won.?t|never|refuse to|not) (?:get|give|let|take|have)\\b.{0,25}\\bsingle (?:vaccine|shot|jab)\\b|\\bplandemic\\b|\\bvaccine genocide\\b",

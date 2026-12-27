@@ -465,6 +465,12 @@ def blocked_source(domain: str, outlet: str, blocked: set[str], names: set[str] 
     return (outlet or "").strip().lower() in names
 
 
+def video_clip(title: str, cfg: dict | None) -> bool:
+    """A video listed as a story ('Watch Dr. Siegel warns...', '... | Vantage'): nothing to read or check."""
+    pattern = (cfg or {}).get("video_clip")
+    return bool(pattern and re.search(pattern, title or "", re.I))
+
+
 def title_key_of(title: str) -> str:
     return re.sub(r"\W+", " ", title.lower()).strip()
 
@@ -792,6 +798,10 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
             drop(i, "hidden" if ov.get("hide") else "blocked_source", "removed from the list")
             del kept[k]
             continue
+        if video_clip(i["title"], cfg):
+            drop(i, "video_clip", "removed from the list")
+            del kept[k]
+            continue
         if vaccine_misinformation(i["title"], cfg):
             drop(i, "vaccine_misinformation", "removed from the list")
             del kept[k]
@@ -899,6 +909,9 @@ def process(raw: list[dict], cfg: dict, st: dict, now: dt.datetime, overrides: d
         r = {**r, "domain": domain}
         if blocked_source(domain, r.get("outlet", ""), blocked, blocked_names):   # social media posts aren't news sources
             drop(r, "blocked_source")
+            continue
+        if video_clip(r["title"], cfg):
+            drop(r, "video_clip")
             continue
         if vaccine_misinformation(r["title"], cfg):
             drop(r, "vaccine_misinformation")
@@ -1183,7 +1196,7 @@ def update_news_history(items: list[dict], path: Path = HISTORY, keep: int = HIS
     names = {n.lower() for n in (cfg or {}).get("blocked_outlet_names", [])}
     ai_rx = re.compile(cfg["ai_generated"], re.I) if cfg and cfg.get("ai_generated") else None
     ok = lambda i: not blocked_source(i.get("domain", ""), i.get("outlet", ""), blocked, names) and not (
-        ai_rx and ai_rx.search(i.get("title", ""))) and not vaccine_misinformation(i.get("title", ""), cfg)   # a site blocked later leaves the history too
+        ai_rx and ai_rx.search(i.get("title", ""))) and not vaccine_misinformation(i.get("title", ""), cfg) and not video_clip(i.get("title", ""), cfg)   # a site blocked later leaves the history too
     hist = {k: {i["id"]: i for i in v if ok(i)} for k, v in old.items()}
     for i in items:
         if not ok(i):
