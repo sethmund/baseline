@@ -14,7 +14,7 @@
     "location": "Congo",
     "score": 9.5,
     "is_novel": false,
-    "related": 17,
+    "related": 21,
     "score_reasons": [
       "mortality",
       "death_update"
@@ -263,6 +263,29 @@
     "base_score": 4.5
   },
   {
+    "id": "dd003ed01f65",
+    "title": "Uni students urged to get meningitis vaccine before deadline",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWTBPNVZ5aG9fN1dMdDlEQm1ENXpCM1dQdEFYVWdPTE9hcWtqVFptWnpEVjB1Y3dtRUZkaVJhWldkaFBrOHBNTjZYOGpMSDd5Wm51WnExZHUxaEpVVTBCNWVuTDh4Y2pOaC1ibnVCUlBhNXFBLVptRFpkU0kxLWJLUExTY3VrZWhKQWx1cGt1Q0hCR3pzOHhaTm9rMmVJWmNyMExaa3lTYzFvZzVNVWRrWmZQT0tJc29xLVZ0QXhoLUtHQlpwekJ5eGVRUHFtd2dGc0lkdUNFSWJPbDYxN2dsR1VYSQ?oc=5",
+    "domain": "bbc.com",
+    "outlet": "BBC",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-27T21:34:36+00:00",
+    "pathogens": [
+      "Meningitis"
+    ],
+    "location": "United Kingdom",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
     "id": "e41773acfed5",
     "title": "Adams Co. Health Department reports first case of measles",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZEl6bzNSelJUS1VzaXF2MUxOVjFmRTBjdkRQdUg2MnlrSFRPWmViN0pCZlllMkp3SzVLbzNyaW11WFhxdTc4T0NsZC00ZVdRU1FLTVd6MnhmdXBON2EwWFN6cnE0aXdJX0w0RVAzcS0yNGFHbHQ4aXd2TThsSkI2b3lCTENWc0FaMHhReWFUaE94RHp1Rk1NSQ?oc=5",
@@ -446,6 +469,27 @@
     "base_score": 6.0
   },
   {
+    "id": "ce67a7e2439d",
+    "title": "Dengue Outbreak in Naoero Disproportionately Affected Children",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTGZOVkRQcVpSUWRjZFFNaWdkWDdOOW90c2FPY093dmhXS2FHeU1VXzRNZkhHZXltQjZ3OERXOVpsYlVsN3B3TFh4dVFPQmpJYS1JNFNxVlpHUWZoVi1wd21zT3dIN1BkNUxmRTQwOFVDVkJCMkNQbmVvTFpXTWZLckpCZ1BoejE0alFVQUxvcl9jZ0wtcDdBUzdGVWhsOE01aTJYb2pLdUVsaXkwZUNvejUtYWRfUGZucXFLNjBB?oc=5",
+    "domain": "idse.net",
+    "outlet": "Infectious Disease Special Edition",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-27T05:01:25+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.0
+  },
+  {
     "id": "30772c03494e",
     "title": "Christmas ceasefire between Russia and Ukraine ends, Minnesota measles cases rise and investigation",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOTJEWkgycWpzM1hFeTlWaVdMVnJrTzRGSThiUkotLUpjZjRndllqYUoyaXYta3RPUjFzejRHX0Iyb0o3TWM0M2gzYmJuYlAyQVA2RXI3N1VTTVQxcF9sSkNhbFhJSWF0cnlZcC1tU05pRUJHczhwZGdNM3ZFLUZ3N3BBMkR3T2NYS1JYVHRhanhHdEY3QkEwYWZ6R1l6X0ZnT0YxMDZEOUpfUjUyWjJteElhVFprZTQyUzFwU3kzUzkzWm1YM3J0MHYxdFNqdWRrQ2JlcDNn?oc=5",
@@ -468,27 +512,6 @@
     "ref": "",
     "topic": "",
     "base_score": 6.5
-  },
-  {
-    "id": "ce67a7e2439d",
-    "title": "Dengue Outbreak in Naoero Disproportionately Affected Children",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTGZOVkRQcVpSUWRjZFFNaWdkWDdOOW90c2FPY093dmhXS2FHeU1VXzRNZkhHZXltQjZ3OERXOVpsYlVsN3B3TFh4dVFPQmpJYS1JNFNxVlpHUWZoVi1wd21zT3dIN1BkNUxmRTQwOFVDVkJCMkNQbmVvTFpXTWZLckpCZ1BoejE0alFVQUxvcl9jZ0wtcDdBUzdGVWhsOE01aTJYb2pLdUVsaXkwZUNvejUtYWRfUGZucXFLNjBB?oc=5",
-    "domain": "idse.net",
-    "outlet": "Infectious Disease Special Edition",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-27T05:01:25+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.0
   },
   {
     "id": "c16940460416",
@@ -836,6 +859,48 @@
     "base_score": 6.5
   },
   {
+    "id": "1e446ea8030a",
+    "title": "Mbah Administration Sets New Agricultural Benchmark With 40m-Dose Regional Vaccine Facility",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ1Y4a2Z1XzJ6aDNaMkxUMTVLdktPdmViNVQtSS1uaW5yWE9oTDU2Wkw0S0tsclRiTHY1dE1rUW5qTXM2LWdOVW5HbGVzbFZVU3RZd0Y4b203QkRPNy1rUlY3dUFZRjZsbFJRSTN4TXBHUlZzc3UzZUlnUlhJdEI2b1hFM3ByOFVBTlk4bHFaN29YSjdHZWpPMnJ1S19JUE9GTzl0dkVuM1F3OUdpOS11ZGJrdTAtb05qYUtr?oc=5",
+    "domain": "newtelegraphng.com",
+    "outlet": "New Telegraph",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-24T14:09:20+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
+    "id": "81730f85fc94",
+    "title": "Clarifying Florida’s pediatric vaccination requirements | Florida",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaTdWOFRaaUdjQmNIYVNUYUM5WXBTc3YwekRjeW55OUZZQUdMbDdTVFRwd2lneEw1aFBwRWp0VW1RSWh5OHJyWkFTN25Xam13dWNLVnBnOGxwNWh4RmdIV1dkVGl4SndVLUpIMFo1TDVmaDVLZW5XdElnaDExSFQ3NDVSMXQzYTJiQ3R1cU9IcTlfNjRjQlpyOHpabTVIUQ?oc=5",
+    "domain": "tampabay.com",
+    "outlet": "Tampa Bay Times",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-24T09:15:00+00:00",
+    "pathogens": [],
+    "location": "Florida",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
     "id": "97c7dfa55f97",
     "title": "Measles Cases Continue To Rise Across West Michigan",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0gtV3NIbEZjMmc4S1NSN1MwV0xaZkpHeGZxTmg4TVluVDZxUkxQNnBZQnlOOFFQNVJ3VmFIcEVlWlFUaEUtMmxpUktxMW9YWDhZcjJHQ3d0ZWhwQVdLSjN4VFp6TlExWXFfaGRHaUZDZUhIdkFxUjRMX2xqTGVRcTRMYl9Od0E?oc=5",
@@ -856,27 +921,6 @@
     ],
     "ref": "",
     "topic": "",
-    "base_score": 4.5
-  },
-  {
-    "id": "1e446ea8030a",
-    "title": "Mbah Administration Sets New Agricultural Benchmark With 40m-Dose Regional Vaccine Facility",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ1Y4a2Z1XzJ6aDNaMkxUMTVLdktPdmViNVQtSS1uaW5yWE9oTDU2Wkw0S0tsclRiTHY1dE1rUW5qTXM2LWdOVW5HbGVzbFZVU3RZd0Y4b203QkRPNy1rUlY3dUFZRjZsbFJRSTN4TXBHUlZzc3UzZUlnUlhJdEI2b1hFM3ByOFVBTlk4bHFaN29YSjdHZWpPMnJ1S19JUE9GTzl0dkVuM1F3OUdpOS11ZGJrdTAtb05qYUtr?oc=5",
-    "domain": "newtelegraphng.com",
-    "outlet": "New Telegraph",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-24T14:09:20+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
     "base_score": 4.5
   },
   {
@@ -902,27 +946,6 @@
     "ref": "",
     "topic": "",
     "base_score": 6.5
-  },
-  {
-    "id": "81730f85fc94",
-    "title": "Clarifying Florida’s pediatric vaccination requirements | Florida",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaTdWOFRaaUdjQmNIYVNUYUM5WXBTc3YwekRjeW55OUZZQUdMbDdTVFRwd2lneEw1aFBwRWp0VW1RSWh5OHJyWkFTN25Xam13dWNLVnBnOGxwNWh4RmdIV1dkVGl4SndVLUpIMFo1TDVmaDVLZW5XdElnaDExSFQ3NDVSMXQzYTJiQ3R1cU9IcTlfNjRjQlpyOHpabTVIUQ?oc=5",
-    "domain": "tampabay.com",
-    "outlet": "Tampa Bay Times",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-24T09:15:00+00:00",
-    "pathogens": [],
-    "location": "Florida",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
   },
   {
     "id": "e95ad372bd07",
@@ -972,29 +995,6 @@
     "ref": "",
     "topic": "",
     "base_score": 10.0
-  },
-  {
-    "id": "facc36719fa1",
-    "title": "Welwel ka dhashay halka ay ka yimaadeen kiisaska Fayraska geela ee MERS ee Shiinaha",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tcHBrWk5wMW5Fck9pVl9qQ2tackk5SjlIN3hsVGxqUkhCQWdpSEI3ZkwzVnZTQkRaR1g4SDMtcU9IRVlaZ2h4Z25XOU5MVXo4S01VajVzSnlvRVU5ZnfSAWNBVV95cUxQeXg3cXJFUkNNMW9NZHc2M1V2bmJOYm9GVU45dzBxSDlhbnlhaE0yYy1wM3hJczh4NzJOYmhreGNpY0ZkYW1ob3J1TXhyT2pocGlZQy1GbktZMHctYzFRcXlRT1E?oc=5",
-    "domain": "bbc.com",
-    "outlet": "BBC",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-25T07:43:40+00:00",
-    "pathogens": [
-      "MERS"
-    ],
-    "location": "United Kingdom",
-    "score": 5.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   },
   {
     "id": "00ca13600f39",
@@ -1176,6 +1176,29 @@
     "base_score": 3.5
   },
   {
+    "id": "aa0b7bf3924e",
+    "title": "Algeria Confirms First MERS Cases",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTV5QzFWanRQSm5tS1dOb0VGamphNlpQc3U1cEk0cG1kS0tPUy0xZEJQWkljMDVfXzdaRnQ5RlYtX3VreWw4Z0t6Rjc4NFJJZFAxQ3JOWFd1TXV3OWZVTVpTTzZmTlFBTU14Zm1GUDI5ckVGemR3Qmhfd2RyNVdDRlBZSUdhOHV3WGdyLTNpV2taTjcxQWV3OC1vNFpwNjF6Y1BBbHV5VmNGOU5ORXU3NVN6VmVtY05o?oc=5",
+    "domain": "respiratory-therapy.com",
+    "outlet": "respiratory-therapy.com",
+    "tier": "other",
+    "tier_w": 0.0,
+    "published_at": "2026-12-26T05:50:58+00:00",
+    "pathogens": [
+      "MERS"
+    ],
+    "location": "Algeria",
+    "score": 3.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.0
+  },
+  {
     "id": "a1c4e496244a",
     "title": "Pneumococcal Vaccine Status: Tools Pharmacists Can Use",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSURsREs3bFVQclJDbkw1WWt3eVlleVloelB4ZmY5SDctbE0yQ1VyeDB0ajBRODhFeHBUVEN6d21XQXRxTDd2U3luaTRHVjRrUjAtZEh0ZTZVM3N5VXhiRFM4N0ZoTGhvZ3JUbXJYVnVKaVdOcHNLOGxjbmZocTJpUl90QURva2FIZ0J5dkstWXdyZw?oc=5",
@@ -1233,6 +1256,29 @@
     "published_at": "2026-12-24T03:08:26+00:00",
     "pathogens": [],
     "location": "India",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
+    "id": "02ba2de916e1",
+    "title": "Syria’s polio vaccination drive targets 3.5 million children",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPczRPeENDUHJxdEZOVHFueXlkc2Y2V1d5Ui1CXy1wRVhydWN6LUZyNDJTRFRERzFhOHBxcjUtVkljbVo3US1xSjQyM203Rm5xX0lJa2o3TU5NZ1FVRUh0Uy1EeE1fWnh0dkl1Ml9NUDRWNGM0TmtvMTZReVBCM205d0s4di1XQ2dNc3dxX3FIcm5aNDE0Q2oxWV9kOFlKTE9QemczbF9B?oc=5",
+    "domain": "arabnews.com",
+    "outlet": "Arab News",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-25T20:07:03+00:00",
+    "pathogens": [
+      "Polio"
+    ],
+    "location": "Syria",
     "score": 3.5,
     "is_novel": false,
     "related": 0,
@@ -1334,50 +1380,5 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "b9abdbc047bc",
-    "title": "War-torn Sudan launches polio vaccine drive in 12 states",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15ejltdjlIZ3FiRER5THhLX1hPYkpNc19uWWZfT0FzNEFoWlgyVndOV2RTN0hDV2NFeHJ5TFNsUnFVRXNheVlCNlo2T2pXdFA4bHRibFZNQQ?oc=5",
-    "domain": "un.org",
-    "outlet": "UN News",
-    "tier": "agency",
-    "tier_w": 4.0,
-    "published_at": "2026-12-24T10:55:49+00:00",
-    "pathogens": [
-      "Polio"
-    ],
-    "location": "Sudan",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 2,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.5
-  },
-  {
-    "id": "b0d5a034742f",
-    "title": "Launch of “Building trust and responding to vaccine misinformation: An online course for health workers”",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV0ZHS3lvZzJMTHlzeXpvTm1JMUpXdlRobFF1emRSNHB3OHRyVWNBQlQxSlctTjdUOGpMZWp2TFhtX3FLMlNkSWg3S0haS042LV91R3pySGpDSm1UXzBoUXhYV0J4THdMdW9sTHJIdzJBa2NwWnBwQ1Q4Q3J1TEhiWFJ0bGNFM1ExdEVERm9DWWozXzh2NG5saGU4dkR6NF9iMHQ5eHEwaHhRM2xrY0thQjAzWXN0d1l1RlNR?oc=5",
-    "domain": "paho.org",
-    "outlet": "Pan American Health Organization (PAHO)",
-    "tier": "agency",
-    "tier_w": 4.0,
-    "published_at": "2026-12-21T15:55:32+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 8.5,
-    "is_novel": false,
-    "related": 4,
-    "score_reasons": [
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 7.5
   }
 ]
