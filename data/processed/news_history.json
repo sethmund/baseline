@@ -163,8 +163,8 @@
         "COVID-19"
       ],
       "location": "",
-      "score": 4.5,
-      "related": 0,
+      "score": 4.75,
+      "related": 1,
       "topic": "policy"
     },
     {
@@ -179,8 +179,8 @@
         "COVID-19"
       ],
       "location": "",
-      "score": 3.5,
-      "related": 0,
+      "score": 3.75,
+      "related": 1,
       "topic": "policy"
     },
     {
@@ -198,6 +198,22 @@
       "score": 4.5,
       "related": 0,
       "topic": "policy"
+    },
+    {
+      "id": "e4d1626e28dd",
+      "title": "Latest Covid-19 symptoms amid Perijove variant as UK deaths rise sixfold in months",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ySjNjQTI1ZFJVZnE2YW1GSWpOLTBCTFl0UHhwMnItXzZaMEVfd0tYTHJEak84dThpaXVBRFV2NGwzeDgzS01nZzdyWV9BSzROVVBiRGQ2NkN1SzNGQmkzcUVGNkduczN0VnJMUktrZ1hRMlZOd0pJaElVelJWTFnSAYQBQVVfeXFMTWwtWVRCcjFONHRGWW1Gek5RMmltbGNmYURfdF81UnVEajhVTXYzZUFDUk1uQk9LZW8zNGNHOEhXcE9GWjVHU09rOC1vVGU3UDNReU5zem1lUy1xbjlaVGQ3empycmFrRGJfSGpmTlRXWGp3d0tFMTFTZmQtakF3aXF1SGZq?oc=5",
+      "domain": "express.co.uk",
+      "outlet": "Daily Express",
+      "tier": "local",
+      "published_at": "2026-12-28T06:46:00+00:00",
+      "pathogens": [
+        "COVID-19"
+      ],
+      "location": "United Kingdom",
+      "score": 5.75,
+      "related": 1,
+      "topic": ""
     },
     {
       "id": "f977a6cc7b4b",
@@ -1299,6 +1315,22 @@
   ],
   "Cholera": [
     {
+      "id": "8ca2c75ffaf5",
+      "title": "Authorities raise concern over fatal Cholera outbreak in Abuja, Nasarawa",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWWU0RWV6OVJ3ZjkwN09ORTlyWUFJZmFPdVZDcU9tcHlEYmc4SVRRbFdURTJISm9yT1I0clJvcTBOQXRyOUptTTU3V1FsejV5cnQzQVBiSHdRRVFyYXM5LW9XeW1uU1RqdmgtbnhQVF9jdGZxb1RQLUl3Vk5PNnF3ZGFfZ1hVX083djEteWxJVXlXRkdXQm8xeGI5emh0dlZjbmNaRWZnMTlLaDB4aVNtWExXUWVFekh0V2Rpc1JWUVktVkd0Z0NIWXhfWVRTQQ?oc=5",
+      "domain": "premiumtimesng.com",
+      "outlet": "Premium Times Nigeria",
+      "tier": "national",
+      "published_at": "2026-12-28T21:32:15+00:00",
+      "pathogens": [
+        "Cholera"
+      ],
+      "location": "Nigeria",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "d7e2ef51b6bc",
       "title": "FCTA reports 21 suspected cholera cases, three deaths",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pNVN1YjJCcVdyMGY5SnpuODVYYk5vYV9EckhxU0lJbXU3aGxrcUZ5dGEwZ2c5UnpBaXpES0JFX1hNMk9xRTc3ZXFxdVUxc2ZQOHdBOEFLLUhCdGdzSENOS0FJR090X3JnYlNrUUlYUUtNQnVmSE5DQmtMRzRMUQ?oc=5",
@@ -2135,6 +2167,22 @@
     }
   ],
   "Ebola": [
+    {
+      "id": "ad489c7012e6",
+      "title": "Ebola: Africa CDC reports 14,032 cases, 7,070 deaths",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUG1BR2xwbTZHZGlXUkRudjFNbEVUT3N4RHpxSWY1RF94LUxjUmVraXB2Y2lMMFVCTjB3aU1QQ1llZFRfT240Z1IwYjNxM3BtR3gwSlB1dENxY2hIcHFlQ1E5TlpmcjVFZ0Q4MmhZNzR2TlZ1ZGV3ZnZuUHdxMkRtRV9aNzFaa29hX2t0VEJjeWI2enJKTDJjdGtxMExfY21adkR6WFpkNWxOajBPbUJV?oc=5",
+      "domain": "premiumtimesng.com",
+      "outlet": "Premium Times Nigeria",
+      "tier": "national",
+      "published_at": "2026-12-28T21:27:14+00:00",
+      "pathogens": [
+        "Ebola"
+      ],
+      "location": "Africa",
+      "score": 10.0,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "b2ec5c721ccb",
       "title": "DR Congo records over 14,000 confirmed Ebola cases as deaths reach 7,066",
@@ -5879,6 +5927,22 @@
   ],
   "Measles": [
     {
+      "id": "6fa86fd80315",
+      "title": "Fifth child diagnosed with measles in King County in the last two weeks",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPam40YXg2X2t3ZS1zWnQ0SXZHRzlsQThWMVFZdU82R2VSUzMwNTBmb0ZIck9NS09iSmcxMElHeWNROWxpQkppX3hjc09rNS16VFVHX29FNDltT1o1d3dnM3cwZEwzZzNva2ZXX093MmhXc2ZVc2dqV01nY1pmbHhoWE1PM1k4cnJNSmo5UGt2S1hua0FOVjEtWWV2MVFlamozRkNSMTZheEU3U3ktQVFlelRhNmcxOVdaTU9mOGJiMGMtSlhWRi1vM2VRMFJyRk96X0lTOWp3cXp4Tk0xUjFkS1J4cXctRXpCMHV6cFA5c3pERUE?oc=5",
+      "domain": "komonews.com",
+      "outlet": "KOMO",
+      "tier": "local",
+      "published_at": "2026-12-28T22:22:50+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "King County",
+      "score": 5.0,
+      "related": 2,
+      "topic": ""
+    },
+    {
       "id": "fe30d136d4d1",
       "title": "PA Dept. of Health confirms 22 new statewide measles cases, bring 2026 total to over 2,000",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcTZ1RnZSUy02V2xuWnpseTlmN2prWThtYjJzT3hlY1VyUzcxYS1mVGhReV9OZFFwb3pPUk84aE5GQmVaTGdMaEhHWEFwaEcwZEs4MTZDRk9vbGRDU1BQTkJRUXliZEFsYmZkaVVyOUNCdWZWeUNpaWp2UjVGYkU3Q0lHdTBsa0VqeDhSYW9lT0x2elUwU1Vfem8zV2dhM2s3R0ZGTkpvNDFJd3h1WEV4T3VIY255SVFVZTJDTjFyRndaTUFUNGlZ?oc=5",
@@ -5908,6 +5972,22 @@
       "location": "Tennessee",
       "score": 7.5,
       "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "6f00cc3da3c7",
+      "title": "Pennsylvania measles cases rise to 2,040 this year, state health department says",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSmhUWGJEWlFBWmRRdHlZdlF3Vm15UDZFMGdUVjdBOFA1dU53dk5idVpEWFhoTkhmbVNXaWdlbnp1LUs2NnE1TFp5b0dpY2lpZHpra1lMVDBDRkJNeXpnUFhLZmVoUW9QYnlKRnNqbWJrak9xdFY4MjhWdllreXUzSkcwZ0V1MHVxVXMxb1M1WWVhTUtXdHp1Y0FZSHN0N0hQVkZmV0lFM3E3Z09ocjlLdjBVUzdXQkU3UF9hWGJoeTJDdERHUlQ0?oc=5",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "tier": "wire",
+      "published_at": "2026-12-28T20:19:14+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Pennsylvania",
+      "score": 7.25,
+      "related": 1,
       "topic": ""
     },
     {
@@ -5954,8 +6034,8 @@
         "Measles"
       ],
       "location": "Michigan",
-      "score": 7.0,
-      "related": 2,
+      "score": 7.5,
+      "related": 4,
       "topic": ""
     },
     {
@@ -9542,6 +9622,22 @@
     }
   ],
   "Salmonella": [
+    {
+      "id": "cf35057831dc",
+      "title": "Little Wicomico Oyster Company Took Down Its Only Public Notice on the SalmonellaOutbreak. The River Is Still Closed, Virginia Found Salmonella in Eight of Ten Water Samples, and the Home Page Still Sells Oysters “Hand-Raised on the Little Wicomico Riv",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOU3IzbkQydnpQeDN6OGpMcUdFVmZ3a0x4Y2tfUFpqdzBiT0lRVE1QR1dkajZsSlFIOXUybjZYTWpUWi1Xb29OMUE4V250cjdvVnBldXN3eWF1bVJxWElDN0pXLUJGam1zRHgyekZqM1dZRW9CVjVZaVFob0pyeFNvR24yeEVFTHZtc3VQZzJHRVlnMWpFbmhYSTBxa2lwS3BxNDlYc21kOW5fNl9FUTJEOWZZd2VsZVRHcDlFSEtUdllqUXY4UUg0OGEzWVpqZHQtdnhJSXdSdU9kSjZyYUgtSmN5SUtXel9vRWt3SGtOS2dGMUpXdUFWUjNPMTV6SWhYWFBjRDloQWRrYzhoN2tadUN0ZUNGa1JhT2dlUEVTaWlEeW1vXzduVnRIU2hFSHpwLXRud01TQVdTSkZ5OEl3Zm5R?oc=5",
+      "domain": "marlerblog.com",
+      "outlet": "Marler Blog",
+      "tier": "trade",
+      "published_at": "2026-12-28T15:31:51+00:00",
+      "pathogens": [
+        "Salmonella"
+      ],
+      "location": "Virginia",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "bee3349bdfc2",
       "title": "Weekend Wrap-Up: Virginia Found Salmonella in Eight of Ten Little Wicomico River Water Samples Five Days After CDC Closed the Oyster Outbreak. A Washington State Lab Found Listeria in a Bag of organicgirl Salad the Company’s Own Review Had Clear",
