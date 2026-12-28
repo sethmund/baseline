@@ -127,7 +127,8 @@
     "421a680b0083": "2026-12-27T14:38:00+00:00",
     "a27522ec3368": "2026-12-27T17:38:00+00:00",
     "540513076641": "2026-12-28T08:38:03+00:00",
-    "30772c03494e": "2026-12-28T11:38:01+00:00"
+    "30772c03494e": "2026-12-28T11:38:01+00:00",
+    "2c6a7f1515c4": "2026-12-28T17:38:03+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -915,6 +916,13 @@
         "Measles"
       ],
       "location": "Minnesota"
+    },
+    "2c6a7f1515c4": {
+      "title": "CDC Unveils Plan to Win Back US Measles Elimination Status",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": ""
     }
   },
   "held": {
@@ -999,6 +1007,24 @@
       "outlet": "The Peninsula Qatar",
       "reason": "same story already posted",
       "at": "2026-12-28T08:38:03+00:00"
+    },
+    "ea42fbc3640a": {
+      "title": "Measles death toll reaches 1,500 as two more children die in 24hrs",
+      "outlet": "Dhaka Tribune",
+      "reason": "same story already posted",
+      "at": "2026-12-28T17:38:03+00:00"
+    },
+    "ced06c762913": {
+      "title": "Mpox cases continue to rise in Alaska",
+      "outlet": "Alaska Beacon",
+      "reason": "couldn't check the article's date",
+      "at": "2026-12-28T17:38:03+00:00"
+    },
+    "9eaefe736b6b": {
+      "title": "Outbreaks, AI slop, and budget cuts: A year of biosecurity setbacks",
+      "outlet": "Bulletin of the Atomic Scientists",
+      "reason": "only one local outlet has it",
+      "at": "2026-12-28T17:38:03+00:00"
     }
   }
 }
