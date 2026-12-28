@@ -128,7 +128,9 @@
     "a27522ec3368": "2026-12-27T17:38:00+00:00",
     "540513076641": "2026-12-28T08:38:03+00:00",
     "30772c03494e": "2026-12-28T11:38:01+00:00",
-    "2c6a7f1515c4": "2026-12-28T17:38:03+00:00"
+    "2c6a7f1515c4": "2026-12-28T17:38:03+00:00",
+    "ced06c762913": "2026-12-28T20:38:00+00:00",
+    "98008f894cfa": "2026-12-28T20:38:00+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -923,6 +925,20 @@
         "Measles"
       ],
       "location": ""
+    },
+    "ced06c762913": {
+      "title": "Mpox cases continue to rise in Alaska",
+      "pathogens": [
+        "Mpox"
+      ],
+      "location": "Alaska"
+    },
+    "98008f894cfa": {
+      "title": "Officials confirm measles case in Eaton County at University of Michigan Health-Sparrow",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Michigan"
     }
   },
   "held": {
@@ -1025,6 +1041,12 @@
       "outlet": "Bulletin of the Atomic Scientists",
       "reason": "only one local outlet has it",
       "at": "2026-12-28T17:38:03+00:00"
+    },
+    "a4a667bb17da": {
+      "title": "Cholera outbreak kills seven, hospitalises 201 in Nasarawa",
+      "outlet": "Vanguard News",
+      "reason": "same story already posted",
+      "at": "2026-12-28T20:38:00+00:00"
     }
   }
 }
