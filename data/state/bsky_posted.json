@@ -125,7 +125,8 @@
     "3ca436522051": "2026-12-27T11:38:00+00:00",
     "6bd4644c12ef": "2026-12-27T11:38:00+00:00",
     "421a680b0083": "2026-12-27T14:38:00+00:00",
-    "a27522ec3368": "2026-12-27T17:38:00+00:00"
+    "a27522ec3368": "2026-12-27T17:38:00+00:00",
+    "540513076641": "2026-12-28T08:38:03+00:00"
   },
   "stories": {
     "bbc2e0327b97": {
@@ -899,6 +900,13 @@
         "RSV"
       ],
       "location": "United Kingdom"
+    },
+    "540513076641": {
+      "title": "Seven people died, 121 hospitalised after cholera outbreak in Nasarawa communities: Official",
+      "pathogens": [
+        "Cholera"
+      ],
+      "location": "Nigeria"
     }
   },
   "held": {
@@ -983,6 +991,12 @@
       "outlet": "CBS News",
       "reason": "disease and place posted recently, no higher count",
       "at": "2026-12-27T14:38:00+00:00"
+    },
+    "b2ec5c721ccb": {
+      "title": "DR Congo records over 14,000 confirmed Ebola cases as deaths reach 7,066",
+      "outlet": "The Peninsula Qatar",
+      "reason": "same story already posted",
+      "at": "2026-12-28T08:38:03+00:00"
     }
   }
 }
