@@ -124,7 +124,9 @@
     "ced06c762913": "2026-12-28T20:38:00+00:00",
     "98008f894cfa": "2026-12-28T20:38:00+00:00",
     "d0ef5eeb1106": "2026-12-29T08:38:23+00:00",
-    "ad489c7012e6": "2026-12-29T08:38:23+00:00"
+    "ad489c7012e6": "2026-12-29T08:38:23+00:00",
+    "6d3e0af9b66c": "2026-12-29T11:38:01+00:00",
+    "fb1052e562ee": "2026-12-29T11:38:01+00:00"
   },
   "stories": {
     "78c4b5d2d9ba": {
@@ -933,6 +935,18 @@
         "Ebola"
       ],
       "location": "Africa"
+    },
+    "6d3e0af9b66c": {
+      "title": "DeWine vetoes bill that required parental notice of vaccine exemptions",
+      "pathogens": [],
+      "location": ""
+    },
+    "fb1052e562ee": {
+      "title": "Kano CDC Disputes PREMIUM TIMES Diphtheria Death Figures",
+      "pathogens": [
+        "Diphtheria"
+      ],
+      "location": "Nigeria"
     }
   },
   "held": {
@@ -1035,6 +1049,12 @@
       "outlet": "Vanguard News",
       "reason": "same story already posted",
       "at": "2026-12-28T20:38:00+00:00"
+    },
+    "4d6690290618": {
+      "title": "Allen County breaks 100 measles cases",
+      "outlet": "WANE 15",
+      "reason": "couldn't check the article's date",
+      "at": "2026-12-29T11:38:01+00:00"
     }
   }
 }
