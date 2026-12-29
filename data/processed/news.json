@@ -76,6 +76,30 @@
     "base_score": 10.0
   },
   {
+    "id": "d590e20432bd",
+    "title": "Tuscarawas County Measles Cases Rise to 20",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IdklsdGxpMjNSZGdOaF9xcm1lRmF2S3JiR1NvYkkwUC1WLXFvdzBaVm9uOTVmQU5lOU1mbjdzcnNVWnhiY0o3ZGFGRFE1MVBjek9sQm9aU3FYQl9hMDNINVIxWm1SdlFoc2JDR3ZqSVh4blh6akNnOQ?oc=5",
+    "domain": "wjer.com",
+    "outlet": "WJER",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-29T13:47:57+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Tuscarawas County",
+    "score": 7.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "dcb1d747d723",
     "title": "Navajo Nation president says child died from influenza before Christmas",
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPT0Y0Z0hDeVROTVB3aHBvY3NEWGNfUFpHQTYtMjVZUFJ3SzNHREFadXJrQmZJUHBmNHJRN1RlazBWWndqdWh0SlpZd3FqYTAwVm9kaGV1dHZzSWJBQWdhNGl0UXRTY3ZwNHM1MkswR1lQOWc5S2RxNDVMS0xSN2ZlTGg5emlvMkFLMkNYNzh3elp5OExNbUtvRnN5dm5lc3ZJSnZZWEdIbnJSeEk1enFKdG9pT0t5VWlpd3dQakNRNklkQ29MdDFjeV9TVGlJN21yRXRtdjNoei02cE9JNEF0eTIwSjFDcVVtV0E0anp4U3FEZw?oc=5",
@@ -110,9 +134,9 @@
     "published_at": "2026-12-28T22:26:00+00:00",
     "pathogens": [],
     "location": "",
-    "score": 7.5,
+    "score": 7.75,
     "is_novel": false,
-    "related": 4,
+    "related": 5,
     "score_reasons": [
       "policy",
       "us"
@@ -120,30 +144,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.5
-  },
-  {
-    "id": "4d6690290618",
-    "title": "Allen County breaks 100 measles cases",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsMkY4VGtOcEdjTV9FWjdMVGIwRFZpZlkydGt4MnRHVy10M0JFYjBIOGhiVEFBR0xIRnFxbUtndnMyejhjd1RkNl9sbGlOT0J6SzI5blRCY2JTLW1QMDNXY3EtNGMzYmlZSnpqWGlfb3N4TS1sVFdJVzJENNIBgAFBVV95cUxPZk8yQnRoamlqQ01iU3BoZjZlbTNGLUdiVnJLYU5CQ3pHQWkzOFBZd0lYQ1BHalJISWlLalFHek96U3NEUHRNcWdhWHRuY09aUm5SZXMySVlRQzZSZnQxTi0tZmFsZGtzeVpGbXpZOURPcGgyZ1otQVByZ09ZVzg3SQ?oc=5",
-    "domain": "wane.com",
-    "outlet": "WANE 15",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-29T00:33:31+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Allen County",
-    "score": 8.0,
-    "is_novel": true,
-    "related": 2,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
   },
   {
     "id": "fb1052e562ee",
@@ -218,6 +218,30 @@
     "base_score": 7.0
   },
   {
+    "id": "4d6690290618",
+    "title": "Allen County breaks 100 measles cases",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsMkY4VGtOcEdjTV9FWjdMVGIwRFZpZlkydGt4MnRHVy10M0JFYjBIOGhiVEFBR0xIRnFxbUtndnMyejhjd1RkNl9sbGlOT0J6SzI5blRCY2JTLW1QMDNXY3EtNGMzYmlZSnpqWGlfb3N4TS1sVFdJVzJENNIBgAFBVV95cUxPZk8yQnRoamlqQ01iU3BoZjZlbTNGLUdiVnJLYU5CQ3pHQWkzOFBZd0lYQ1BHalJISWlLalFHek96U3NEUHRNcWdhWHRuY09aUm5SZXMySVlRQzZSZnQxTi0tZmFsZGtzeVpGbXpZOURPcGgyZ1otQVByZ09ZVzg3SQ?oc=5",
+    "domain": "wane.com",
+    "outlet": "WANE 15",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-29T00:33:31+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Allen County",
+    "score": 8.25,
+    "is_novel": true,
+    "related": 3,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "a4a667bb17da",
     "title": "Cholera outbreak kills seven, hospitalises 201 in Nasarawa",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeWJYYlpEQ0tDSXUzb1N2ZXJwV0JaekxPOUJac1hBUXU3WkJSUng5U3FkZzRucUdJcnRJVklkS2t2VXZkNmllOWxNTDA0UXYxeW1DM1JEVXpmdUpNZGtIUXN5eDlMaTMycURWZHBXcm55OUxCRjNsLUx6LTE4M0t2OExKaUFaRnhWUjRNTVo1cHA4YUMyV0ItY0ZR0gGfAUFVX3lxTFBmXzBsaWZHOTZCVzNYYWtRQlMtZVRKX0t3QTlocUgwdzRMMVVGTDl1eHMybjJjallrQXR2em1Md051M1VBOVJKQm9JVDFyWFJVM1NXS2lRVXUzbl9ncVltZEpwVVhJTHdERThDMXdzTTBzT0dFVThQWThlcG1RcWdJbEVORkZPU21NS2h6R0RzZXRtUGFvQ2ppa1ZwaElDMA?oc=5",
@@ -266,30 +290,6 @@
     "base_score": 7.5
   },
   {
-    "id": "a5158eafd291",
-    "title": "10,160: Number of measles cases surge as CDC unveils new plan to reverse the tide",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa0xUajNhdllwVDhFa0ZENk0xNVFwSUV5VVhPejAtVDRIR1NacjNrV28tMDhSbzBtMGlhbjVUd0c2NjhtZ1o0aUd0MGNBVHlVWS1WRHRpVEF6TlRtWTczcnpsXzFSRnpBRHJhNkZ1bkdyWlJHRm9wZm9FbWJsQ0FqWGZyTVY1alhDX2pTOG1pRTBBN2VTWnN0RVEwYTlWZUFIcjRLM0poY20?oc=5",
-    "domain": "ctinsider.com",
-    "outlet": "CT Insider",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-29T09:04:11+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
-  },
-  {
     "id": "7c8ea727bc5d",
     "title": "America's Vaccine Messaging Faces A Crisis Of Public Confidence",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMU8xRkZVa1pmVUowUWh5RlpjSjNhNDlKMVRTMU9SUk9Xb0gzNUh3Qm1CWUdSc1Jlejd4cjMxZS1HamRaZ1NGWHFtWGxISGdnOFRFYjNnQTF0ME1PcWE4QmI0TTRQS2NFUVJUMUtCRVkxUVFIWGhBbWFrUU45S0xqVVlpUFZleVdwTm9KVVR6ZmNkenI1M1dFMUNqaEZfdw?oc=5",
@@ -333,6 +333,30 @@
     "base_score": 6.5
   },
   {
+    "id": "98008f894cfa",
+    "title": "Officials confirm measles case in Eaton County at University of Michigan Health-Sparrow",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLWVDeFdQTDlvcGJUaExtS2pKU1VCc3ZGRU5oS1ZTTWtnbm9La1pjelgzdUhwajk0VHJLeW5IYmR2eFJ0MGxqQXRLanBUMEp6U2FNRm82NHNKdWwyVUpEUFNscWMxOW13WHhQZjQzc2JwaXpxdjdlOHM1ME5KYXZKUWRR?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-28T18:33:57+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Michigan",
+    "score": 8.75,
+    "is_novel": true,
+    "related": 9,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
+  },
+  {
     "id": "ecc23ddbf324",
     "title": "HIV prevention is being held back by American health policy",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ0NZbVVZWXJQeG10ZU1oWEVPZGxvWFZkYkMwVWtiQzR1Q1Y2MDNzQThGam53d3p2eWVGWXhxLXlTZHY2R2VLdGNvQ21LbkQzNHZ2LVMzWFZDcVZlZTVuYXZsekx5OU1uMWdUOXl1UkFkeWwtQmM5S2luY2JDN1dfMjYzSE9JR3lERGhhVXJSajUzeDJBTzdWaUE1RngzREtf?oc=5",
@@ -357,29 +381,6 @@
     "base_score": 6.0
   },
   {
-    "id": "aa00bc7e44e4",
-    "title": "Hannah Neeleman's Ballerina Farm recalls food products over botulism risk",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcGd5bTVYc2RMYTZIMk9mTW1WQmx2QVhSR3FrSHA5aWtHWHY2aU9BZm5oeWxvRGRuazZ3X3R0V3EtbEJRZTFBa3N6M3UzUHBiaHpUcjBHMlgzeEh6ekxSSmtKM2R0VVFsUXNTckZ5YkFkcVBBQ1ZkSFpGZl9abngzWjNn?oc=5",
-    "domain": "cbsnews.com",
-    "outlet": "CBS News",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-28T16:24:31+00:00",
-    "pathogens": [
-      "Botulism"
-    ],
-    "location": "",
-    "score": 5.25,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
-  },
-  {
     "id": "c90e0a5f8e8f",
     "title": "Outgoing comptroller adopts looser vaccine rules in school voucher program",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLS1rdWk3LU05SWRJdm1LNkIyUWlwbVFUcUhveF93d3ZhRndHTHAzbzY4cGdfS09HbEJvTlc3RURtYXE4eWQ4Y1NnbFJRZG5RRm1sXzU3TWhzOHlqMGhqX1lISjg4eDV1TXJRbFgtZ1hhVmVBMjI3OUZuendsb1o3N1VheXR4UldUeUF0d3hRYUxCQVNzSWd4bXpQMjNxbHdTNWFtdXhHS2g2bWZKR2N1TA?oc=5",
@@ -399,30 +400,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "1e9ea6484695",
-    "title": "Privacy rules limit details on Vermont measles outbreak",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU25LOVF2ejhPZFlkSFdpVmM4VVp0X3FTYi1fMTdyaXZ5RmFuajloXzVQUldUSlFNR0s2c2hMZzFkTlg1VDRIVnI2SGdpckd6MVFSMnBwdzBVMnM4d1hPRk5wclhwVk0td3d5XzNzLU16S0kwdWFMSmZUTFBtV0lONUI4SV9XMzh5TlF2TklR0gGiAUFVX3lxTFBKQm5CQ3JLak15dFhDby16d2VxN0FQM2JMcUNldzE4alhWY25qSnZFMFlVVUQxT0Q3OGIzdDdyTWUzU2lHVFZLaGozZzFsWHFNOElaMERlVnpiOWYzWE0ydVdXaFpUbjdSeDF2MUJhUDliTzlRWlpoLXNOZmJVb0JTaTBSR3lwMEE0YmdfX254SUpnSEp4TmNuRG5oQ2x4Mm5PZw?oc=5",
-    "domain": "wcax.com",
-    "outlet": "WCAX",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-28T23:14:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Vermont",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
   },
   {
     "id": "d7e2ef51b6bc",
@@ -495,6 +472,53 @@
     "base_score": 4.5
   },
   {
+    "id": "a5158eafd291",
+    "title": "10,160: Number of measles cases surge as CDC unveils new plan to reverse the tide",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa0xUajNhdllwVDhFa0ZENk0xNVFwSUV5VVhPejAtVDRIR1NacjNrV28tMDhSbzBtMGlhbjVUd0c2NjhtZ1o0aUd0MGNBVHlVWS1WRHRpVEF6TlRtWTczcnpsXzFSRnpBRHJhNkZ1bkdyWlJHRm9wZm9FbWJsQ0FqWGZyTVY1alhDX2pTOG1pRTBBN2VTWnN0RVEwYTlWZUFIcjRLM0poY20?oc=5",
+    "domain": "ctinsider.com",
+    "outlet": "CT Insider",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-29T09:04:11+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
+  },
+  {
+    "id": "aa00bc7e44e4",
+    "title": "Hannah Neeleman's Ballerina Farm recalls food products over botulism risk",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcGd5bTVYc2RMYTZIMk9mTW1WQmx2QVhSR3FrSHA5aWtHWHY2aU9BZm5oeWxvRGRuazZ3X3R0V3EtbEJRZTFBa3N6M3UzUHBiaHpUcjBHMlgzeEh6ekxSSmtKM2R0VVFsUXNTckZ5YkFkcVBBQ1ZkSFpGZl9abngzWjNn?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-28T16:24:31+00:00",
+    "pathogens": [
+      "Botulism"
+    ],
+    "location": "",
+    "score": 5.25,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "bd61c6947105",
     "title": "Africa Accounts for 95% of Global Malaria Deaths as Progress Stalls, WHO Finds",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZl9CWEpWbU1lRldvbjRCM2dVUU5HR2haVDRMWUhHU3ZmMENKOVA4TTR0VUNqN3d3WWRQdXpEbnM5VlhOQjdNMlprNmJqQmhvUlhiQ3Y4ZEtoQXFzS3FMQnhHVDhMRVVYZmtJb0pKeWZOTE9obVRta1NlMC0tLWp3a3RFU0t0TzA0T0NzalNDOEdRM2tncHBfdDhxckVxY0FJZGtheW5BUFE4UDVtWUhlZU5KY2Y2aWJfalFzU24yT1d5aEVTRG1VMQ?oc=5",
@@ -513,30 +537,6 @@
     "score_reasons": [
       "mortality",
       "policy",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
-    "id": "0ca4cac02eac",
-    "title": "Tennessee is reporting nearly 20 measles cases statewide. Here’s which region has the highest case count",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSmd5MWdLZ0hLQXJKbUhnSkRYQU90aVpQMHphQnNpNk84dHg4N3BZWTZXNnp2SkE4T1lwU19xb2UzN0YxZkxndkRJZS05MFZ3R2VrYUlPUEF6NXRoQjMzYk0xM2ZFWk9VSlZGcDhhbzZvYzJrLTlUS0RoSjFPbjl1TWxlQlgtZWIxaXhxenpqVy1qX3o2X2pfOEZEcFFlb1Z3RmpzUWFFRXBEZEd5WVhZc2ZBRUlNOGNXSzdhcEI0b2RleVR4Z09CY1U0bw?oc=5",
-    "domain": "wsmv.com",
-    "outlet": "WSMV",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-28T20:45:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Tennessee",
-    "score": 7.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
       "novel"
     ],
     "ref": "",
@@ -567,30 +567,6 @@
     "base_score": 6.0
   },
   {
-    "id": "c0d7bb5ed113",
-    "title": "US FDA ends all COVID-19 medical device emergency use authorizations",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc1Q2U2NhZHFLY1JHUUVVOURqT2FMaElxYlhFX2twWm5jdmhZUFNXenJDZ0ZvWWprQ2pGSlNfcFU2aFVsTnBrRnR1MmJrZzNWYV93R2xPWmpyMUhoNjBQRE5DZWNXcXc0NHBVX1VZNE81dzZfTkVBcGZmYVNobGpTMi1vVy0wOV9UXzJiVmdFNWQtQzkwUWMwVXhaUTYwMlNkYjRnWEplRHRQSW5pbE5pc1BhVFc4RmI0WjBpUDFn?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "tier_w": 2.5,
-    "published_at": "2026-12-28T18:23:14+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.5
-  },
-  {
     "id": "87f5976d8abc",
     "title": "Boy dies from flu complications in Romania",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSFRBVHVQc09aekNjNTNOTjhYMEF3U243ODJPTjBUT3N5dWswaVVwb0RSRVpidGVlT0daQ0liZ2tDOGpURWxkbW5pUW1heFlOdm00TW8tdGl4T2JvdzFpS1RXc2xLc1dsRWVydUJqczJubmF2X1ZTVDE4TkJyTXNCUk5vakMwQjlkckE?oc=5",
@@ -612,6 +588,30 @@
     ],
     "ref": "",
     "topic": "",
+    "base_score": 5.5
+  },
+  {
+    "id": "c0d7bb5ed113",
+    "title": "US FDA ends all COVID-19 medical device emergency use authorizations",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc1Q2U2NhZHFLY1JHUUVVOURqT2FMaElxYlhFX2twWm5jdmhZUFNXenJDZ0ZvWWprQ2pGSlNfcFU2aFVsTnBrRnR1MmJrZzNWYV93R2xPWmpyMUhoNjBQRE5DZWNXcXc0NHBVX1VZNE81dzZfTkVBcGZmYVNobGpTMi1vVy0wOV9UXzJiVmdFNWQtQzkwUWMwVXhaUTYwMlNkYjRnWEplRHRQSW5pbE5pc1BhVFc4RmI0WjBpUDFn?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "tier_w": 2.5,
+    "published_at": "2026-12-28T18:23:14+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
     "base_score": 5.5
   },
   {
@@ -659,43 +659,39 @@
     "base_score": 4.5
   },
   {
-    "id": "e6589eddd179",
-    "title": "Pakistan records rise in HIV, measles and dengue cases amid healthcare concerns",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMUVYaUMwdXhjR2htMDlIR09Wc0lZcEItbkE4LWozMUlwQUNnMUFkaGNZT245R0tpSVM4MkI1NjBDYjNWRjJBNWJ3X21RbmhjZWc3cy1jaWIzTFN0d0FQa0FyNm4wRERNUjZycmxERktjU1FkVWRLMjBCSExldXJxQ1FrYzNoV0VmcU1CbWVUN3FGV3V1SVYyb1N4WHhOOU42R2phN0hZRllJWkY4SHVVWUNLYk80SzZSOHNEcjN3Tkg0UE01RGZia1RBUzlKM0ZQZ2xwUjFVa09FUVlPR0pOM0pnYVRPemNIV0NV0gHwAUFVX3lxTE5qM2xYdkZaMThsSlMyYnYtNWpPbDFkUXctWW81ZUVkZ1hlRjFjRUZoQnVPcFVXQ25namg1Qk5yN2JheUx6M0RvTUZZOUhlNjFTN1F6SFpYcmRNZl9fbUdWTEJ5OTZXRmhPTGgwdWRUUU1RU3RsQks4RlRZUlN3TDFGeXBCWm96VFUyaUxZam9MdmNhNWNhQk9sei0yY0otQjRRUHZfRUVSX2t0MEhsamJPOVE2ZWVIbnJHQmZTcHNQRHlKYTNGQXhNVXdvd1JWdFQyaDN4Y1VyQUtfeHpUNGVZZzM2dHNsVUVfZjhfLWNTLQ?oc=5",
+    "id": "5fefccac6e40",
+    "title": "India’s new TB vaccine aims to address BCG’s limitations, targets 2031 launch",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CMXRYMjFMLWYxbkxKT2JaYVVkVUh4QlJVdjVLanlQT080Q0lxQTZ1bk5id3NHTE05M3R6cHRNWXF3cHdTYWJyclo1NHliVlNYV3NkakRzMVFiSmFaQ2VtSnZR?oc=5",
     "domain": "indiatimes.com",
-    "outlet": "The Times of India",
+    "outlet": "The Economic Times",
     "tier": "national",
     "tier_w": 2.0,
-    "published_at": "2026-12-28T08:02:00+00:00",
-    "pathogens": [
-      "HIV",
-      "Measles",
-      "Dengue"
-    ],
-    "location": "Pakistan",
-    "score": 5.0,
-    "is_novel": true,
+    "published_at": "2026-12-28T10:21:10+00:00",
+    "pathogens": [],
+    "location": "India",
+    "score": 3.5,
+    "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "novel"
+      "policy_topic"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 5.0
+    "topic": "policy",
+    "base_score": 3.5
   },
   {
-    "id": "6fa86fd80315",
-    "title": "Fifth child diagnosed with measles in King County in the last two weeks",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPam40YXg2X2t3ZS1zWnQ0SXZHRzlsQThWMVFZdU82R2VSUzMwNTBmb0ZIck9NS09iSmcxMElHeWNROWxpQkppX3hjc09rNS16VFVHX29FNDltT1o1d3dnM3cwZEwzZzNva2ZXX093MmhXc2ZVc2dqV01nY1pmbHhoWE1PM1k4cnJNSmo5UGt2S1hua0FOVjEtWWV2MVFlamozRkNSMTZheEU3U3ktQVFlelRhNmcxOVdaTU9mOGJiMGMtSlhWRi1vM2VRMFJyRk96X0lTOWp3cXp4Tk0xUjFkS1J4cXctRXpCMHV6cFA5c3pERUE?oc=5",
-    "domain": "komonews.com",
-    "outlet": "KOMO",
+    "id": "1e9ea6484695",
+    "title": "Privacy rules limit details on Vermont measles outbreak",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU25LOVF2ejhPZFlkSFdpVmM4VVp0X3FTYi1fMTdyaXZ5RmFuajloXzVQUldUSlFNR0s2c2hMZzFkTlg1VDRIVnI2SGdpckd6MVFSMnBwdzBVMnM4d1hPRk5wclhwVk0td3d5XzNzLU16S0kwdWFMSmZUTFBtV0lONUI4SV9XMzh5TlF2TklR0gGiAUFVX3lxTFBKQm5CQ3JLak15dFhDby16d2VxN0FQM2JMcUNldzE4alhWY25qSnZFMFlVVUQxT0Q3OGIzdDdyTWUzU2lHVFZLaGozZzFsWHFNOElaMERlVnpiOWYzWE0ydVdXaFpUbjdSeDF2MUJhUDliTzlRWlpoLXNOZmJVb0JTaTBSR3lwMEE0YmdfX254SUpnSEp4TmNuRG5oQ2x4Mm5PZw?oc=5",
+    "domain": "wcax.com",
+    "outlet": "WCAX",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-28T22:22:50+00:00",
+    "published_at": "2026-12-28T23:14:00+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "King County",
+    "location": "Vermont",
     "score": 7.5,
     "is_novel": true,
     "related": 0,
@@ -775,27 +771,6 @@
     "base_score": 3.0
   },
   {
-    "id": "5fefccac6e40",
-    "title": "India’s new TB vaccine aims to address BCG’s limitations, targets 2031 launch",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CMXRYMjFMLWYxbkxKT2JaYVVkVUh4QlJVdjVLanlQT080Q0lxQTZ1bk5id3NHTE05M3R6cHRNWXF3cHdTYWJyclo1NHliVlNYV3NkakRzMVFiSmFaQ2VtSnZR?oc=5",
-    "domain": "indiatimes.com",
-    "outlet": "The Economic Times",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-28T10:21:10+00:00",
-    "pathogens": [],
-    "location": "India",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
     "id": "cca0ca67f824",
     "title": "DOJ should investigate USAID's funding of left-wing groups: Schmitt",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTdBaEtUcEtRNmxLNDJDLTBkVi00OWxLS1BRdkp2NVhqSVU1YWZ0b0NYTGFwNVlIQXJXc3NxRXJ5bmlxVkVTNTY3SDZPOTEzTjQybW56TTJzYlhWeWJ6ZW1kei1uT3lFdGp1RGRmdVhIU0c2U0NMcm5TbUFQSWZMT0pWMDB5OXE1ck1ZZVJTenZnZGotSkk5eVJDeWU?oc=5",
@@ -816,6 +791,52 @@
     "ref": "",
     "topic": "policy",
     "base_score": 5.5
+  },
+  {
+    "id": "e6589eddd179",
+    "title": "Pakistan records rise in HIV, measles and dengue cases amid healthcare concerns",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMUVYaUMwdXhjR2htMDlIR09Wc0lZcEItbkE4LWozMUlwQUNnMUFkaGNZT245R0tpSVM4MkI1NjBDYjNWRjJBNWJ3X21RbmhjZWc3cy1jaWIzTFN0d0FQa0FyNm4wRERNUjZycmxERktjU1FkVWRLMjBCSExldXJxQ1FrYzNoV0VmcU1CbWVUN3FGV3V1SVYyb1N4WHhOOU42R2phN0hZRllJWkY4SHVVWUNLYk80SzZSOHNEcjN3Tkg0UE01RGZia1RBUzlKM0ZQZ2xwUjFVa09FUVlPR0pOM0pnYVRPemNIV0NV0gHwAUFVX3lxTE5qM2xYdkZaMThsSlMyYnYtNWpPbDFkUXctWW81ZUVkZ1hlRjFjRUZoQnVPcFVXQ25namg1Qk5yN2JheUx6M0RvTUZZOUhlNjFTN1F6SFpYcmRNZl9fbUdWTEJ5OTZXRmhPTGgwdWRUUU1RU3RsQks4RlRZUlN3TDFGeXBCWm96VFUyaUxZam9MdmNhNWNhQk9sei0yY0otQjRRUHZfRUVSX2t0MEhsamJPOVE2ZWVIbnJHQmZTcHNQRHlKYTNGQXhNVXdvd1JWdFQyaDN4Y1VyQUtfeHpUNGVZZzM2dHNsVUVfZjhfLWNTLQ?oc=5",
+    "domain": "indiatimes.com",
+    "outlet": "The Times of India",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-28T08:02:00+00:00",
+    "pathogens": [
+      "HIV",
+      "Measles",
+      "Dengue"
+    ],
+    "location": "Pakistan",
+    "score": 5.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
+    "id": "e425c75bc476",
+    "title": "Thai DDC warns MERS could spread before symptoms appear",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MTEdPVmxoMlAwMmpmWHBvOU9OUmRReGVKMGlGT3dQbXg1cU9kNzVEckYwOUdGUEk5cW8wZEx6ODFBa1dLZHQzWC1vOUp5Z1RwVF9aM190VjM2bUVlMF80M1ptZWZEdw?oc=5",
+    "domain": "nationthailand.com",
+    "outlet": "Nation Thailand",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-28T10:17:00+00:00",
+    "pathogens": [
+      "MERS"
+    ],
+    "location": "Thailand",
+    "score": 2.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.0
   },
   {
     "id": "cb8961b477d1",
@@ -862,27 +883,6 @@
     "ref": "",
     "topic": "",
     "base_score": 4.5
-  },
-  {
-    "id": "e425c75bc476",
-    "title": "Thai DDC warns MERS could spread before symptoms appear",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MTEdPVmxoMlAwMmpmWHBvOU9OUmRReGVKMGlGT3dQbXg1cU9kNzVEckYwOUdGUEk5cW8wZEx6ODFBa1dLZHQzWC1vOUp5Z1RwVF9aM190VjM2bUVlMF80M1ptZWZEdw?oc=5",
-    "domain": "nationthailand.com",
-    "outlet": "Nation Thailand",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-28T10:17:00+00:00",
-    "pathogens": [
-      "MERS"
-    ],
-    "location": "Thailand",
-    "score": 2.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [],
-    "ref": "",
-    "topic": "",
-    "base_score": 2.0
   },
   {
     "id": "090282310b92",
@@ -950,6 +950,30 @@
     "base_score": 2.0
   },
   {
+    "id": "0ca4cac02eac",
+    "title": "Tennessee is reporting nearly 20 measles cases statewide. Here’s which region has the highest case count",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSmd5MWdLZ0hLQXJKbUhnSkRYQU90aVpQMHphQnNpNk84dHg4N3BZWTZXNnp2SkE4T1lwU19xb2UzN0YxZkxndkRJZS05MFZ3R2VrYUlPUEF6NXRoQjMzYk0xM2ZFWk9VSlZGcDhhbzZvYzJrLTlUS0RoSjFPbjl1TWxlQlgtZWIxaXhxenpqVy1qX3o2X2pfOEZEcFFlb1Z3RmpzUWFFRXBEZEd5WVhZc2ZBRUlNOGNXSzdhcEI0b2RleVR4Z09CY1U0bw?oc=5",
+    "domain": "wsmv.com",
+    "outlet": "WSMV",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-28T20:45:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Tennessee",
+    "score": 7.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "254942fc8d4f",
     "title": "Western Cape accounts for majority of South Africa’s diphtheria cases",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOHdsbG83bnlKWFhaMGZPR20tZnFFNkgtRmg0dFo1WlRJejB1MXdqd1lkcUdoZUJBZmVXNk10THNrZ1RhUXpCQ1NUT0hxMy1YVlFRekFiVTc5djh0WVhpUU9KMDF0cV9NczRlZzBSTlFnMjFxRTZ1V0dGZkhkOUNTMHBRMU1OLVRWS0tud2dmWG1aQXlCekM3WF84el9qc3E4d0YtQw?oc=5",
@@ -971,30 +995,6 @@
     "ref": "",
     "topic": "",
     "base_score": 3.0
-  },
-  {
-    "id": "69114ffdefc7",
-    "title": "Arizona has had 345 measles cases since 2025",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZU4tLU9hUzJhcHBESE5fNlFpeVRXUFdlcXJQMmRpaXFkaFFSazlRUlZuREFPQXM5WnFXV1RSalFDb0pOemh2WnJoT1pqVGJUMC1SUnl6WlNUaVJwbXkxN0tpN01ZQWlzaF9RUGRwVVdkV20tRDVyTGVUSnR1b0oyUnl6SQ?oc=5",
-    "domain": "kold.com",
-    "outlet": "KOLD",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-28T20:04:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Arizona",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
   },
   {
     "id": "8bc925dfdfa6",
@@ -1042,29 +1042,6 @@
     "base_score": 7.5
   },
   {
-    "id": "36732601ed4f",
-    "title": "Flu season in UAE: How to cut respiratory virus risks at gatherings",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbkxtbHNEaWxrZVhPelg1WDZJNk93M29nb2tGemNYdmVVdnpVT1JIRUZnWEdzVXJCMVB0RTRnLVZfTEhiMG1jNHpfSlJIVEU2MTVlYUdHQV9VQ0VuYzlfU2NYRU42eTZ3ZkNtZXczYlFpRWdEZ2ktSklUVWE5WGs4eEV6VldOTTlnaEHSAZIBQVVfeXFMT19CM1dtTmM3YXE0QUM1bXpSNmFQbThOa1lMSVpVTWZ5c2hnV2RnWWpFRW9vTjEzdTJzUmpNOE1HVk4xWThXZk40NnhKd2RhWVF4enpHTDVGZXc3ZUNYbGI4ZHdPR3FEZGdxaEFSelZaV0NsQ01FbzJTQTVfTDgxOENudkhnbVF6bDB2YjJMNUozWVE?oc=5",
-    "domain": "khaleejtimes.com",
-    "outlet": "Khaleej Times",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-28T02:00:00+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
     "id": "230b3aa1195d",
     "title": "While rare, the tick-borne Bourbon virus may be more common in US than thought",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbC1sLWg0azBZQTJVUnI5UExaQXhsQTdBMEhiRGNuY2pqUjJpTnBHU0JtT0s2TTYtZXd3ZUNlNGtVSVpDaGJuTUhvU2R6NXFCSUJzcGZ1eVZFaGRacll1Q2xjTkxDN0E3Y2RLbm1XNngySlVwUXliaDlHRTJQOEx5WXY1N2ZZcEU5Ny1zR2h5NlBqMVFhd2RpLUpuTERFYWF5OWJLY3BETF8wM01UNFhBMw?oc=5",
@@ -1089,29 +1066,6 @@
     "base_score": 7.5
   },
   {
-    "id": "1139850a01da",
-    "title": "City of West Hollywood Urges Mpox Vaccination as California Cases Rise",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMVJrX2doWl9CQjhUNWZwOXhDWmM2WUhybkdwd19iaEpPZ29rVWN0ZzlkQ3ExMGNfRVBkNktINVZyYW1VQVB0UU1CU2EzQWRSVlpZLW1neUxoZDdKZFBReS1CZ21zaEtoQ1hqdExuQWJPaWlmMzRvT1FsWXhfNGtpNGJ6RmxmYU5WcjRzMTdnQjlJdEEzNm1r?oc=5",
-    "domain": "wehotimes.com",
-    "outlet": "WEHO TIMES",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-27T04:00:05+00:00",
-    "pathogens": [
-      "Mpox"
-    ],
-    "location": "California",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
     "id": "e95ad372bd07",
     "title": "Khulna meeting highlights HPV vaccination",
     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RcXowLTdmTm1GVTB5YmFOVEwwcnZ6aWhuSDlNbWcwdFRoMUNrbUJfZGdEQ1FlUkIyUF9SX2daTXVFY0EzVXVTWDh3?oc=5",
@@ -1124,6 +1078,52 @@
       "HPV"
     ],
     "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
+    "id": "36732601ed4f",
+    "title": "Flu season in UAE: How to cut respiratory virus risks at gatherings",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbkxtbHNEaWxrZVhPelg1WDZJNk93M29nb2tGemNYdmVVdnpVT1JIRUZnWEdzVXJCMVB0RTRnLVZfTEhiMG1jNHpfSlJIVEU2MTVlYUdHQV9VQ0VuYzlfU2NYRU42eTZ3ZkNtZXczYlFpRWdEZ2ktSklUVWE5WGs4eEV6VldOTTlnaEHSAZIBQVVfeXFMT19CM1dtTmM3YXE0QUM1bXpSNmFQbThOa1lMSVpVTWZ5c2hnV2RnWWpFRW9vTjEzdTJzUmpNOE1HVk4xWThXZk40NnhKd2RhWVF4enpHTDVGZXc3ZUNYbGI4ZHdPR3FEZGdxaEFSelZaV0NsQ01FbzJTQTVfTDgxOENudkhnbVF6bDB2YjJMNUozWVE?oc=5",
+    "domain": "khaleejtimes.com",
+    "outlet": "Khaleej Times",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-28T02:00:00+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
+    "id": "1139850a01da",
+    "title": "City of West Hollywood Urges Mpox Vaccination as California Cases Rise",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMVJrX2doWl9CQjhUNWZwOXhDWmM2WUhybkdwd19iaEpPZ29rVWN0ZzlkQ3ExMGNfRVBkNktINVZyYW1VQVB0UU1CU2EzQWRSVlpZLW1neUxoZDdKZFBReS1CZ21zaEtoQ1hqdExuQWJPaWlmMzRvT1FsWXhfNGtpNGJ6RmxmYU5WcjRzMTdnQjlJdEEzNm1r?oc=5",
+    "domain": "wehotimes.com",
+    "outlet": "WEHO TIMES",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-27T04:00:05+00:00",
+    "pathogens": [
+      "Mpox"
+    ],
+    "location": "California",
     "score": 4.5,
     "is_novel": false,
     "related": 0,
@@ -1158,6 +1158,29 @@
     "base_score": 5.0
   },
   {
+    "id": "fd0db4ea5a8f",
+    "title": "Health: Trial of potential Ebola antiviral underway, says WH",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZzVBS2JjaVJSOW9oaVd6NkZOQWdIMFBOQnBRNHlrYmJVVlAyYUYzT21rcHFHTlJCS0paWnkyYUFkQjZoVHhCbDhsaWRzNGJQQ1lyUWNNQmpiampDb1ZaMHd3OUF0NHpseTFUN0NCMS1FY0RDb2VSWW1CV2pXWWZXZThlX3BwVVh0cFdnU0UxdFJHR0dqWVY5VXZGYkRyUGNvY2x5QVYtLVV6dw?oc=5",
+    "domain": "newvision.co.ug",
+    "outlet": "NewVision.co.ug",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-28T13:00:05+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Uganda",
+    "score": 3.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 3.5
+  },
+  {
     "id": "c16940460416",
     "title": "Nasarawa Government Denies Tuberculosis Outbreak, Clarifies 5,000 Reported Cases",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbUtWYldiaDZQNVFaWGRzUFluengwdmpEdXNOYk1wVzNkcDJWZUROWkZWbXRmNkptU21FWTV3YkVTSDVkdTF2UmIzTUJLTDZXSXVGTXlfaDNqelVhckNwVVV5WWU2Nk9FdVVja1dUbVJrLTZ0OWxiallQZ19GT0F6SUxMdl9ZS05hblkxcVVyY0ljMUpzdk9UWGFIZlVIUlVJOG1N?oc=5",
@@ -1181,27 +1204,6 @@
     "base_score": 5.0
   },
   {
-    "id": "beb1dfb2f60b",
-    "title": "Ernakulam continues to grapple with high number of dengue cases",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQclFXQlA2SWpzT002WUJUVVBhZlF5OGRtTTFEODdJWGViYnRqRVZQaDYyUG1wZTc1M1JSbkFDMnNuZlRVYjNOWEkzQ2ViQU9NLW1QcmFpQnVFa2Q2MjhTYXg4aWNsUk1iMF93SzJXcjBFMHlYaXZ2WUF0U3pDSjlmLVJyeEhaYUxwQ1A0dUIxeG80VVEtQml4U0JzNmt1Rmhhc3hIV2I3M2loUEg4LVlqd1lDc0V3UFplNlp4LTdCdmI4TXhXNkxoTNIBzwFBVV95cUxNX3hUUUxLQS1xWnZTVF9Xdzkwc2FJRThncjExYkFOaGpVOUI0c0JSYngzdGw2S3piYnA3Tm1jandQNnRCSjI1TE9nejJNNy04M2pjX0p3RXdyYmZDd0tza1pjSUp3UFBFcEQ1ZzUxbk5KOEo1Ni10MHpISnp2c0lBVTIxbHNzZXFkcmg2N2tVbVl0RXdsTC1BZ3psazhNZFVPRHFNUFA5ZzBObm9uSEVYb2VqTzNlWFNiQkc3UmhsNkh2cTQ0WjlaWkZUTjBjWFU?oc=5",
-    "domain": "thehindu.com",
-    "outlet": "The Hindu",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-28T15:53:25+00:00",
-    "pathogens": [
-      "Dengue"
-    ],
-    "location": "",
-    "score": 2.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [],
-    "ref": "",
-    "topic": "",
-    "base_score": 2.0
-  },
-  {
     "id": "43fc48e3ddb9",
     "title": "Confirmed Detections of New World Screwworm | APHIS",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPamlFS1JCUGM5ZEVPblRXYmJBMzEyRlhKNEcwNTh6SW1NZEcxUHRUZHRHeFFxNTQtYzF3WGo2cGpRM1pMV2YzTlZhcno1VHNCbDdjcnYxQWlhdDVhR3FXZ0tDU1BXOW9FTTl4bXlSVWxuOGEtX2M4eVE1UlpHSTJfU2xybml5YnpnRkdpTUxOVGpRdnZJbU14Ui1rVjFFN2lkYUZwSEtIUzZIaXUtUm53WkhJVUo5eXZDLWc?oc=5",
@@ -1221,6 +1223,27 @@
     "ref": "",
     "topic": "",
     "base_score": 4.0
+  },
+  {
+    "id": "beb1dfb2f60b",
+    "title": "Ernakulam continues to grapple with high number of dengue cases",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQclFXQlA2SWpzT002WUJUVVBhZlF5OGRtTTFEODdJWGViYnRqRVZQaDYyUG1wZTc1M1JSbkFDMnNuZlRVYjNOWEkzQ2ViQU9NLW1QcmFpQnVFa2Q2MjhTYXg4aWNsUk1iMF93SzJXcjBFMHlYaXZ2WUF0U3pDSjlmLVJyeEhaYUxwQ1A0dUIxeG80VVEtQml4U0JzNmt1Rmhhc3hIV2I3M2loUEg4LVlqd1lDc0V3UFplNlp4LTdCdmI4TXhXNkxoTNIBzwFBVV95cUxNX3hUUUxLQS1xWnZTVF9Xdzkwc2FJRThncjExYkFOaGpVOUI0c0JSYngzdGw2S3piYnA3Tm1jandQNnRCSjI1TE9nejJNNy04M2pjX0p3RXdyYmZDd0tza1pjSUp3UFBFcEQ1ZzUxbk5KOEo1Ni10MHpISnp2c0lBVTIxbHNzZXFkcmg2N2tVbVl0RXdsTC1BZ3psazhNZFVPRHFNUFA5ZzBObm9uSEVYb2VqTzNlWFNiQkc3UmhsNkh2cTQ0WjlaWkZUTjBjWFU?oc=5",
+    "domain": "thehindu.com",
+    "outlet": "The Hindu",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-28T15:53:25+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "",
+    "score": 2.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.0
   },
   {
     "id": "b970dbc55153",
@@ -1290,27 +1313,6 @@
     "base_score": 7.5
   },
   {
-    "id": "1f0ed8758039",
-    "title": "Why seniors are the key to ending HIV",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VUkoySXNEdWtvZklzUnpocEpnQTB4LTd3UXNMdHd6b1VOUWhvZTBCejQ1Zm9KT0s1dlBDaGRkeW5sUXVKSm9JbkhIbFJmLU1XMjJyR0xzYl9oYS1YT3Vzb0RJanhvTThYalptYzVZek00UXZ2UDBqcEg3WU5la0U?oc=5",
-    "domain": "vox.com",
-    "outlet": "Vox",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-29T12:00:00+00:00",
-    "pathogens": [
-      "HIV"
-    ],
-    "location": "",
-    "score": 2.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [],
-    "ref": "",
-    "topic": "",
-    "base_score": 2.0
-  },
-  {
     "id": "1e446ea8030a",
     "title": "Mbah Administration Sets New Agricultural Benchmark With 40m-Dose Regional Vaccine Facility",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ1Y4a2Z1XzJ6aDNaMkxUMTVLdktPdmViNVQtSS1uaW5yWE9oTDU2Wkw0S0tsclRiTHY1dE1rUW5qTXM2LWdOVW5HbGVzbFZVU3RZd0Y4b203QkRPNy1rUlY3dUFZRjZsbFJRSTN4TXBHUlZzc3UzZUlnUlhJdEI2b1hFM3ByOFVBTlk4bHFaN29YSjdHZWpPMnJ1S19JUE9GTzl0dkVuM1F3OUdpOS11ZGJrdTAtb05qYUtr?oc=5",
@@ -1321,6 +1323,27 @@
     "published_at": "2026-12-24T14:09:20+00:00",
     "pathogens": [],
     "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
+    "id": "81730f85fc94",
+    "title": "Clarifying Florida’s pediatric vaccination requirements | Florida",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaTdWOFRaaUdjQmNIYVNUYUM5WXBTc3YwekRjeW55OUZZQUdMbDdTVFRwd2lneEw1aFBwRWp0VW1RSWh5OHJyWkFTN25Xam13dWNLVnBnOGxwNWh4RmdIV1dkVGl4SndVLUpIMFo1TDVmaDVLZW5XdElnaDExSFQ3NDVSMXQzYTJiQ3R1cU9IcTlfNjRjQlpyOHpabTVIUQ?oc=5",
+    "domain": "tampabay.com",
+    "outlet": "Tampa Bay Times",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-24T09:15:00+00:00",
+    "pathogens": [],
+    "location": "Florida",
     "score": 4.5,
     "is_novel": false,
     "related": 0,
@@ -1351,28 +1374,5 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
-  },
-  {
-    "id": "00f0fda14246",
-    "title": "Inside PolyBio’s Search for Long COVID’s Root Causes | Amy Proal Full Interview",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PZm1HUUFCQ2cwMlhQNlQzU01PZ0VPSk1iX3N0NUxZRlZvUk8yaGNWX3RGNXMwSnRIU2hsZXFQV1hJb2RnUFFEbU5WY2hEaG1kRE5HUG1jcDY3Z2JZRGfSAWNBVV95cUxPTTRldVBhdGROYW9lWENpTWgwd1V0OXRaeVBzVG1HZGVNT0xUWFV3SzhvZWZiNmZ3SmhCeVBJbW9ic2psSldlaXNUeTBnUmF5V19nNjhzUkZfb0Z0aWZVS2pUNkk?oc=5",
-    "domain": "fox5ny.com",
-    "outlet": "FOX 5 New York",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-28T20:08:39+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 4.75,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
   }
 ]
