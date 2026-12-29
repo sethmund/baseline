@@ -11,8 +11,24 @@
       "Listeria"
     ],
     "location": "New York City",
-    "score": 11.0,
-    "related": 2,
+    "score": 11.25,
+    "related": 3,
+    "topic": ""
+  },
+  {
+    "id": "22d72386aae6",
+    "title": "US CDC reports 23rd measles-related death in 2026",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdi0teVhFaUNidkVkVjAyZC1xeUhmZC1UX3Fxb3RIVGFOS2M2bGFMLWlfZGpuUFVSdlZPVi11YWczdEpCWmVEWFJpNVVrMW1SdW0tNDhLQzZXZUZMQzF2MHlRVnZna1dYRV9kVnJHXzZ5cWhUTHVNaGZCcDE3amRvZTZtWWtqNVkzNnVqYkszQzZqdzVPR0J2aGdoU2lKREk4M19oVERiY1Fvcl9PYzl2cjh6dTNxZnJN?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "published_at": "2026-12-29T19:35:22+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 10.75,
+    "related": 1,
     "topic": ""
   },
   {
@@ -112,6 +128,20 @@
     "topic": ""
   },
   {
+    "id": "6d3e0af9b66c",
+    "title": "DeWine vetoes bill that required parental notice of vaccine exemptions",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVGdoVlBFY1g1NEotbDdlNlVYRWxSaFY2bEFUN1YyQzdHc0ZMSjV5dnp5YlRKdFg2S2RxZnlMVW1FUlBEOWpsXzBjNjN4ekk2dkdCZThudEQxRzY2Mld2SHBScFBwLW1qbFVYQWQzZ3paUkh1QktFa2pUUE1jVTJKTnAyQllSdktlZDFVcmtnZXN5dkFTeVc2VFhKRGpBbVNCdE9NTkhERnZKc0tJbzVkNzhqdjgxLS12c0FvWllhVTZ1Z3hPbFpiTFZJaWI?oc=5",
+    "domain": "dispatch.com",
+    "outlet": "The Columbus Dispatch",
+    "tier": "local",
+    "published_at": "2026-12-28T22:26:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 9.25,
+    "related": 11,
+    "topic": "policy"
+  },
+  {
     "id": "a4a667bb17da",
     "title": "Cholera outbreak kills seven, hospitalises 201 in Nasarawa",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeWJYYlpEQ0tDSXUzb1N2ZXJwV0JaekxPOUJac1hBUXU3WkJSUng5U3FkZzRucUdJcnRJVklkS2t2VXZkNmllOWxNTDA0UXYxeW1DM1JEVXpmdUpNZGtIUXN5eDlMaTMycURWZHBXcm55OUxCRjNsLUx6LTE4M0t2OExKaUFaRnhWUjRNTVo1cHA4YUMyV0ItY0ZR0gGfAUFVX3lxTFBmXzBsaWZHOTZCVzNYYWtRQlMtZVRKX0t3QTlocUgwdzRMMVVGTDl1eHMybjJjallrQXR2em1Md051M1VBOVJKQm9JVDFyWFJVM1NXS2lRVXUzbl9ncVltZEpwVVhJTHdERThDMXdzTTBzT0dFVThQWThlcG1RcWdJbEVORkZPU21NS2h6R0RzZXRtUGFvQ2ppa1ZwaElDMA?oc=5",
@@ -187,23 +217,9 @@
       "Measles"
     ],
     "location": "Allen County",
-    "score": 8.5,
-    "related": 4,
+    "score": 8.75,
+    "related": 5,
     "topic": ""
-  },
-  {
-    "id": "6d3e0af9b66c",
-    "title": "DeWine vetoes bill that required parental notice of vaccine exemptions",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVGdoVlBFY1g1NEotbDdlNlVYRWxSaFY2bEFUN1YyQzdHc0ZMSjV5dnp5YlRKdFg2S2RxZnlMVW1FUlBEOWpsXzBjNjN4ekk2dkdCZThudEQxRzY2Mld2SHBScFBwLW1qbFVYQWQzZ3paUkh1QktFa2pUUE1jVTJKTnAyQllSdktlZDFVcmtnZXN5dkFTeVc2VFhKRGpBbVNCdE9NTkhERnZKc0tJbzVkNzhqdjgxLS12c0FvWllhVTZ1Z3hPbFpiTFZJaWI?oc=5",
-    "domain": "dispatch.com",
-    "outlet": "The Columbus Dispatch",
-    "tier": "local",
-    "published_at": "2026-12-28T22:26:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 8.5,
-    "related": 8,
-    "topic": "policy"
   },
   {
     "id": "6c8d7ff776f3",
@@ -381,22 +397,6 @@
     "location": "Ohio",
     "score": 7.5,
     "related": 0,
-    "topic": ""
-  },
-  {
-    "id": "6f00cc3da3c7",
-    "title": "Pennsylvania measles cases rise to 2,040 this year, state health department says",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSmhUWGJEWlFBWmRRdHlZdlF3Vm15UDZFMGdUVjdBOFA1dU53dk5idVpEWFhoTkhmbVNXaWdlbnp1LUs2NnE1TFp5b0dpY2lpZHpra1lMVDBDRkJNeXpnUFhLZmVoUW9QYnlKRnNqbWJrak9xdFY4MjhWdllreXUzSkcwZ0V1MHVxVXMxb1M1WWVhTUtXdHp1Y0FZSHN0N0hQVkZmV0lFM3E3Z09ocjlLdjBVUzdXQkU3UF9hWGJoeTJDdERHUlQ0?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-12-28T20:19:14+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Pennsylvania",
-    "score": 7.25,
-    "related": 1,
     "topic": ""
   }
 ]

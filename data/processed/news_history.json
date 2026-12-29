@@ -168,6 +168,22 @@
       "topic": "policy"
     },
     {
+      "id": "48e911d90cdb",
+      "title": "Long COVID patients could soon be prescribed the controversial ‘horse tranquilizer’ drug",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNckJGVU9ETmpPZlZJTER1bl92d2hDWnF5b28zU1dlLVY3dVFNbTUyT0d2cUp2ZlpQSy11UnhsNEVtQXo1a1lMSkhRV1JBQUt2WFMzaFRYclB6a0pGYkZRODdicmc2OUV3TG1jZWNsbTY5SDRyTGNNQ252TWpBRVhzOXVIOUtGb3VzU3UzSTFpUdIBkAFBVV95cUxQNURUTEdxYXZOMEszdDROcWpiWlkyY3BRazJYRlkzX2tzOHNOT2F1VS1OZ1lseEdPNlFxcHJiSDR5dERycFdlU09yazUwMWstX1RjbmVIemVuSkFjNEcxYnQ5Y3dLSXdmN3ZnWUZxOTVxNERtODd3bVFVWlUyaWo0V1dWS0RFcVprQUl5VmNhU1E?oc=5",
+      "domain": "the-express.com",
+      "outlet": "Daily Express US",
+      "tier": "local",
+      "published_at": "2026-12-29T18:28:34+00:00",
+      "pathogens": [
+        "COVID-19"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": "policy"
+    },
+    {
       "id": "da3fbb9760e1",
       "title": "Michigan hospital ERs feel strain as flu, COVID, RSV cases climb",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMzlqQkVKRXZkVlB0MThteTN2VVJlU1JrUWJlTjVuc25vTkt0QUhya19oRUN5OEstM3RXd2YzZnhHUFdZdldVWVl6aHRwcEtFd2RHSlpGNjFWU0I4Q3Z3RFdmR3h2Q2dpRkcwdFpqa2F0RVdmUDhQbEdvQ0gzaV9Tc3YtMmwyNi1hN2J3OGdZNC1xTDBjUUg2X21OT1l5c1E1bHc?oc=5",
@@ -3113,6 +3129,22 @@
   ],
   "H5N1": [
     {
+      "id": "307ef2b67838",
+      "title": "France loses bird flu-free status with new farm outbreak",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNekxQOWgxeWtkak4wc1ZBNXV0eXh2V1hBOUYzS0FlN2dwVVpwa051S19kUjhaOU9kRnE5QzZmbU9uMmZkVW93c0VFNHV4SXZiSFRWWEUtU3ZCbU9CX3ZFVl9TQ0NJZWRjekVpZVNLcDdWRk5vc1dtNGUyWVF0a0szZ1ZJV2J0SmlsZXFlMHd3amR0SFdGR0xuMlNGNk5hMEtUYmp1UWZZek1JMEsydWtObVdqd25WZFFXMFFOVU0ycmlGdlI0R0g4?oc=5",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "tier": "wire",
+      "published_at": "2026-12-29T17:51:58+00:00",
+      "pathogens": [
+        "H5N1"
+      ],
+      "location": "France",
+      "score": 2.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "421846946590",
       "title": "Guy Ritchie estate investigated over bird flu rule",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xcFhxcmNXOThicXE4OHA2d1R3NFFTd1pHc1M0S2pYYnNuWE9zYTV1U2Fia2JBbUFCREI4OTVkWDNIUDVPdmlHQXRWY1BJREdTTmJ0dk1OdzA3TzA?oc=5",
@@ -3591,6 +3623,22 @@
       "score": 5.0,
       "related": 0,
       "topic": ""
+    },
+    {
+      "id": "a330290b66a2",
+      "title": "Treatment retention hampers SA’s HIV progress",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUxoX1VsUTAtMjNUdEVLUVB1TkdaR2FwbFJQcUN1ZFhCcXdDTVFZNGJhV1lnbDdWcmlEN281VnQtQXlqVjZqTWJFUVJGR1MtY1A0bURueEg4OHZDc1RXYnpMWXVtbC1XU1lhV0RyNGVpTnNSWEJyQmVtNkhaSXo2dWswVHhmbnQ1ZWsyLU1KRDVUZw?oc=5",
+      "domain": "iol.co.za",
+      "outlet": "IOL",
+      "tier": "national",
+      "published_at": "2026-12-28T08:00:00+00:00",
+      "pathogens": [
+        "HIV"
+      ],
+      "location": "South Africa",
+      "score": 3.5,
+      "related": 0,
+      "topic": "policy"
     },
     {
       "id": "238662006f3b",
@@ -4208,8 +4256,8 @@
         "Influenza"
       ],
       "location": "Wisconsin",
-      "score": 4.5,
-      "related": 0,
+      "score": 4.75,
+      "related": 1,
       "topic": "policy"
     },
     {
@@ -5510,8 +5558,8 @@
         "Listeria"
       ],
       "location": "New York City",
-      "score": 11.0,
-      "related": 2,
+      "score": 11.25,
+      "related": 3,
       "topic": ""
     },
     {
@@ -6289,6 +6337,38 @@
   ],
   "Measles": [
     {
+      "id": "22d72386aae6",
+      "title": "US CDC reports 23rd measles-related death in 2026",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdi0teVhFaUNidkVkVjAyZC1xeUhmZC1UX3Fxb3RIVGFOS2M2bGFMLWlfZGpuUFVSdlZPVi11YWczdEpCWmVEWFJpNVVrMW1SdW0tNDhLQzZXZUZMQzF2MHlRVnZna1dYRV9kVnJHXzZ5cWhUTHVNaGZCcDE3amRvZTZtWWtqNVkzNnVqYkszQzZqdzVPR0J2aGdoU2lKREk4M19oVERiY1Fvcl9PYzl2cjh6dTNxZnJN?oc=5",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "tier": "wire",
+      "published_at": "2026-12-29T19:35:22+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "",
+      "score": 10.75,
+      "related": 1,
+      "topic": ""
+    },
+    {
+      "id": "88a6b7c64a4c",
+      "title": "Indiana crosses 600 measles cases",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3blFHQlVsUHE2VmtHbW9faXRPMnpZOVQ5SHF3aGgxb2tOTjk5UnlCMWNaOTBVRk9iVTFFZUlCeUhFUjB6R0FlSFBoNTNxLXpOZHRpZTdKd0xMYXVRSTllRDd4WVhDeTVyUnVCSnV0WG5VTHfSAXhBVV95cUxNWjlDY2NISnNURlhXdmJ0eFNEVjFDYk5ETmlkMDhpVE05LWZTdjhwU0Z1bktZYzdfdVdnVld4ZXp6b1JUQnRKTWFDWlRhZlpoWXdNNzRFUXF5emRmenVDcFlBbWhlNGpIbmdBTkJKUW52a3BjQktsdmg?oc=5",
+      "domain": "fox59.com",
+      "outlet": "Fox 59",
+      "tier": "local",
+      "published_at": "2026-12-29T19:15:07+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Indiana",
+      "score": 4.75,
+      "related": 1,
+      "topic": ""
+    },
+    {
       "id": "a5ae0edc4318",
       "title": "Measles reaches another Pa. county as state sees dozens of new cases in a week",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWU9YaFJmTkNTUVJwRi1idHhKUzhfT3hUQTBrdDlqeTQ3alo2VEw2MGdtVW1ZMVMzeUw4Tm9PSlNLZGZLV081MDNPVVBXMk0yUGNCcFdFNWNwc3BRbFcyWWlqOU5MSHdzMENZQ0pMY2ZPc3BsV0F4UUZ4R2ZwUktwTjktWXBWOWVmbWRScE9qVXZjd212S2l2MXJjR18yVTUtaDZ3amRNVndaay0xam83T3V1VTc3MktEbGhJdNIB0AFBVV95cUxOaGNtVlRDMUJTa0thSDVFYWF1R3NHbGNjeFhHSTloWm1NZ3BYN3dKZ0ZYLUtyYkJIbVBjbnI1dDd2OFZaZ0pJaXgycXJwNXdJWkVSR2hPb1BnZWFJbTFSbks3WlRYeHdiR2hzYkVfRzBHREFZTTJoZjQ1VC13YV90UUFIdElMNDM4Umw3T1pzQ0VLTE1QaF82YXc1bXd0RzA0R1dIejYwX2ZWTUx1UEJ3SkVaZ2JPbkxDRFBfWjZaOU15eGVVODhvbjZhVlRsOHo4?oc=5",
@@ -6380,8 +6460,8 @@
         "Measles"
       ],
       "location": "Allen County",
-      "score": 8.5,
-      "related": 4,
+      "score": 8.75,
+      "related": 5,
       "topic": ""
     },
     {
@@ -10197,6 +10277,22 @@
       "score": 4.5,
       "related": 0,
       "topic": ""
+    },
+    {
+      "id": "02e813187dce",
+      "title": "Egg recall linked to salmonella upgraded to highest risk level by FDA",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWDY3QXNnem1HUW15a0c2c0FhNzR3ZzNxc05ac1FSVldNQnU3cnBndFVHSks4UVdNZUdVcG5iMjdmN0ItSTU4WjJDY3hLY3RXbndsWWtZQmFWWTRzeTFXZ2Vzem54MXZvZmNaV3l3VkpiaDUxQzZ1bzNyeFRjNnY0eVRmbUQzYkROZkJodkZfQjV2YlZLZGFGR0tzS1VrUThGY1hxb29qVlBuMk5DbzA5Wmk0YkNyazIyNy1jQUNCONIBwAFBVV95cUxOa2MzeEhkeTVHV0htRUlDVjdObmFUMVpCMVE0NFBaM0hhb1FKZ1VZZHgycVR0c1E0aVpWeDFlNGtDaXVEUWNja0VaR2VoMnNIVGNpUmNPUUZPMUQzQVdoTFp1cF9YY0tMbVM1X2FNREVkMWNKZnZWUW14TEVDNktQVmlUZk54MkFCZUZVeGVrMElpdFdrQUZnZVJxNmNxVDNFYmJ2ZEhPT0Mtc3cwRnZmdVhLMEgzUEJuTEI5LUoycGw?oc=5",
+      "domain": "go.com",
+      "outlet": "ABC News - Breaking News, Latest News and Videos",
+      "tier": "national",
+      "published_at": "2026-12-27T18:40:54+00:00",
+      "pathogens": [
+        "Salmonella"
+      ],
+      "location": "",
+      "score": 3.5,
+      "related": 0,
+      "topic": "policy"
     },
     {
       "id": "bee3349bdfc2",
