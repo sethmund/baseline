@@ -126,7 +126,9 @@
     "d0ef5eeb1106": "2026-12-29T08:38:23+00:00",
     "ad489c7012e6": "2026-12-29T08:38:23+00:00",
     "6d3e0af9b66c": "2026-12-29T11:38:01+00:00",
-    "fb1052e562ee": "2026-12-29T11:38:01+00:00"
+    "fb1052e562ee": "2026-12-29T11:38:01+00:00",
+    "77f538c97e58": "2026-12-29T14:37:56+00:00",
+    "ecc23ddbf324": "2026-12-29T14:37:56+00:00"
   },
   "stories": {
     "78c4b5d2d9ba": {
@@ -947,6 +949,20 @@
         "Diphtheria"
       ],
       "location": "Nigeria"
+    },
+    "77f538c97e58": {
+      "title": "No Fresh Nipah Cases Or Deaths Reported; Total Toll Remains At Five",
+      "pathogens": [
+        "Nipah"
+      ],
+      "location": ""
+    },
+    "ecc23ddbf324": {
+      "title": "HIV prevention is being held back by American health policy",
+      "pathogens": [
+        "HIV"
+      ],
+      "location": ""
     }
   },
   "held": {
@@ -1055,6 +1071,24 @@
       "outlet": "WANE 15",
       "reason": "couldn't check the article's date",
       "at": "2026-12-29T11:38:01+00:00"
+    },
+    "8c0953616d50": {
+      "title": "Measles outbreak: Death toll reaches 1,503 as three more children die",
+      "outlet": "Dhaka Tribune",
+      "reason": "same story already posted",
+      "at": "2026-12-29T14:37:56+00:00"
+    },
+    "dcb1d747d723": {
+      "title": "Navajo Nation president says child died from influenza before Christmas",
+      "outlet": "12News",
+      "reason": "couldn't check the article's date",
+      "at": "2026-12-29T14:37:56+00:00"
+    },
+    "a5158eafd291": {
+      "title": "10,160: Number of measles cases surge as CDC unveils new plan to reverse the tide",
+      "outlet": "CT Insider",
+      "reason": "couldn't check the article's date",
+      "at": "2026-12-29T14:37:56+00:00"
     }
   }
 }
