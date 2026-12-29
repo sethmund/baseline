@@ -1,13 +1,5 @@
 {
   "posted": {
-    "13395d9264c6": "2026-12-15T02:10:20+00:00",
-    "bbc2e0327b97": "2026-12-15T02:10:20+00:00",
-    "94802f47bbf8": "2026-12-15T02:10:20+00:00",
-    "aeea45b8c26c": "2026-12-15T02:29:02+00:00",
-    "02077e312c8e": "2026-12-15T03:09:51+00:00",
-    "53301954e773": "2026-12-15T03:15:17+00:00",
-    "edbfe6eeb9c0": "2026-12-15T05:08:59+00:00",
-    "87f1b2b33ae4": "2026-12-15T08:34:28+00:00",
     "78c4b5d2d9ba": "2026-12-16T07:08:44+00:00",
     "1f2aeac45a8b": "2026-12-16T07:08:44+00:00",
     "712938dcfe80": "2026-12-16T20:37:54+00:00",
@@ -130,23 +122,11 @@
     "30772c03494e": "2026-12-28T11:38:01+00:00",
     "2c6a7f1515c4": "2026-12-28T17:38:03+00:00",
     "ced06c762913": "2026-12-28T20:38:00+00:00",
-    "98008f894cfa": "2026-12-28T20:38:00+00:00"
+    "98008f894cfa": "2026-12-28T20:38:00+00:00",
+    "d0ef5eeb1106": "2026-12-29T08:38:23+00:00",
+    "ad489c7012e6": "2026-12-29T08:38:23+00:00"
   },
   "stories": {
-    "bbc2e0327b97": {
-      "title": "Fighting has reached large refugee camp in DR Congo, hindering Ebola response, as deaths top 6,600",
-      "pathogens": [
-        "Ebola"
-      ],
-      "location": "Congo"
-    },
-    "aeea45b8c26c": {
-      "title": "Bird flu confirmed at Pennsylvania farm with 40,000 chickens; first case in 5 months",
-      "pathogens": [
-        "H5N1"
-      ],
-      "location": "Pennsylvania"
-    },
     "78c4b5d2d9ba": {
       "title": "Lassa Fever: Nigeria Records 283 Deaths, 1,266 Confirmed Cases In 2026",
       "pathogens": [
@@ -939,6 +919,20 @@
         "Measles"
       ],
       "location": "Michigan"
+    },
+    "d0ef5eeb1106": {
+      "title": "New York City Has 38 Listeria Cases and 11 Deaths Since August. Twelve of the Sick May Have Been Exposed in a Hospital or Long-Term Care Facility. The City Has Not Named a Food or a Facility.",
+      "pathogens": [
+        "Listeria"
+      ],
+      "location": "New York City"
+    },
+    "ad489c7012e6": {
+      "title": "Ebola: Africa CDC reports 14,032 cases, 7,070 deaths",
+      "pathogens": [
+        "Ebola"
+      ],
+      "location": "Africa"
     }
   },
   "held": {
@@ -1028,12 +1022,6 @@
       "title": "Measles death toll reaches 1,500 as two more children die in 24hrs",
       "outlet": "Dhaka Tribune",
       "reason": "same story already posted",
-      "at": "2026-12-28T17:38:03+00:00"
-    },
-    "ced06c762913": {
-      "title": "Mpox cases continue to rise in Alaska",
-      "outlet": "Alaska Beacon",
-      "reason": "couldn't check the article's date",
       "at": "2026-12-28T17:38:03+00:00"
     },
     "9eaefe736b6b": {
