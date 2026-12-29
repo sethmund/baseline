@@ -127,8 +127,8 @@
         "Botulism"
       ],
       "location": "",
-      "score": 5.0,
-      "related": 0,
+      "score": 5.25,
+      "related": 1,
       "topic": ""
     }
   ],
@@ -151,6 +151,22 @@
     }
   ],
   "COVID-19": [
+    {
+      "id": "0397204c1c20",
+      "title": "COVID-19 is gaining momentum again in the Kyiv region; a fatal case has been recorded",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMU9VWHNIWTAzSmdfelJQQmxDTzJDWTMxU3VZamdlQ0dsWThiWUlyLW9DRDVfeUJEOGNHaEpRZ2Rxcm1NTkNkRjJlT0xzLTVYV2pMcW1sTFhJMEhsVWFmRDA5bGpOSEJHWC1iZVZCenhCN2NyRzZVZTdmS1U1eHVhZ0R1MjViWFlRaWIxMzJUMmFJa180SE5EWXROR0tLcFNwMWVuVkszLUhmcjjSAaoBQVVfeXFMTU9EaHZmU3k5MjMtS1BlVWNGTThUbkl6eF9RWEdfampaZnpNdG9mZGN5OF9oOU8tLTRPbDdZV1hkQUdIeVZtSEItXy0tOVBKTGx3Tk9HZXo1UjRjemtyVlBOcFB4TnpZaFpJcl9EQVNRV0t1Wmc3X2VhSWpPc19wWkhZWkJuaEpjRldoVlVlWUI0V1pKSDA4RWFyR1N3VFdBakp0ZWMtbmZuUHc?oc=5",
+      "domain": "unn.ua",
+      "outlet": "Українські Національні Новини (УНН)",
+      "tier": "other",
+      "published_at": "2026-12-29T12:16:25+00:00",
+      "pathogens": [
+        "COVID-19"
+      ],
+      "location": "Ukraine",
+      "score": 5.5,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "56f041ba7e85",
       "title": "A popular 1990s party drug may have a surprising new use in treating long COVID symptoms",
@@ -182,6 +198,22 @@
       "score": 4.75,
       "related": 1,
       "topic": "policy"
+    },
+    {
+      "id": "cb8961b477d1",
+      "title": "Summer COVID wave driving infections",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc2VQSFc4WFF4ZzhlMmROYnA3U2ZKMnBaQk1aR2NMUVEzbnZ1dUE1SF91SDE0eXFhNTFCanlmNHB5UFR6U28wdURVT211UkdDU1JPOHdGcG8wQzZUV29NaHVIblk0REU2eUlmck1oSnl1WUZqVTZoVGxuemRvbUlyV0w5VXBPelZIOEZLSHFjcDQ1Zw?oc=5",
+      "domain": "abc.net.au",
+      "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "tier": "national",
+      "published_at": "2026-12-28T19:00:00+00:00",
+      "pathogens": [
+        "COVID-19"
+      ],
+      "location": "Australia",
+      "score": 5.0,
+      "related": 0,
+      "topic": ""
     },
     {
       "id": "c0d7bb5ed113",
@@ -3411,6 +3443,22 @@
   ],
   "HIV": [
     {
+      "id": "1f0ed8758039",
+      "title": "Why seniors are the key to ending HIV",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VUkoySXNEdWtvZklzUnpocEpnQTB4LTd3UXNMdHd6b1VOUWhvZTBCejQ1Zm9KT0s1dlBDaGRkeW5sUXVKSm9JbkhIbFJmLU1XMjJyR0xzYl9oYS1YT3Vzb0RJanhvTThYalptYzVZek00UXZ2UDBqcEg3WU5la0U?oc=5",
+      "domain": "vox.com",
+      "outlet": "Vox",
+      "tier": "national",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "pathogens": [
+        "HIV"
+      ],
+      "location": "",
+      "score": 2.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "ecc23ddbf324",
       "title": "HIV prevention is being held back by American health policy",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ0NZbVVZWXJQeG10ZU1oWEVPZGxvWFZkYkMwVWtiQzR1Q1Y2MDNzQThGam53d3p2eWVGWXhxLXlTZHY2R2VLdGNvQ21LbkQzNHZ2LVMzWFZDcVZlZTVuYXZsekx5OU1uMWdUOXl1UkFkeWwtQmM5S2luY2JDN1dfMjYzSE9JR3lERGhhVXJSajUzeDJBTzdWaUE1RngzREtf?oc=5",
@@ -4048,6 +4096,22 @@
     }
   ],
   "Influenza": [
+    {
+      "id": "dcb1d747d723",
+      "title": "Navajo Nation president says child died from influenza before Christmas",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPT0Y0Z0hDeVROTVB3aHBvY3NEWGNfUFpHQTYtMjVZUFJ3SzNHREFadXJrQmZJUHBmNHJRN1RlazBWWndqdWh0SlpZd3FqYTAwVm9kaGV1dHZzSWJBQWdhNGl0UXRTY3ZwNHM1MkswR1lQOWc5S2RxNDVMS0xSN2ZlTGg5emlvMkFLMkNYNzh3elp5OExNbUtvRnN5dm5lc3ZJSnZZWEdIbnJSeEk1enFKdG9pT0t5VWlpd3dQakNRNklkQ29MdDFjeV9TVGlJN21yRXRtdjNoei02cE9JNEF0eTIwSjFDcVVtV0E0anp4U3FEZw?oc=5",
+      "domain": "12news.com",
+      "outlet": "12News",
+      "tier": "local",
+      "published_at": "2026-12-29T12:47:00+00:00",
+      "pathogens": [
+        "Influenza"
+      ],
+      "location": "",
+      "score": 7.0,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "87f5976d8abc",
       "title": "Boy dies from flu complications in Romania",
@@ -5468,6 +5532,22 @@
       "topic": ""
     },
     {
+      "id": "e425c75bc476",
+      "title": "Thai DDC warns MERS could spread before symptoms appear",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MTEdPVmxoMlAwMmpmWHBvOU9OUmRReGVKMGlGT3dQbXg1cU9kNzVEckYwOUdGUEk5cW8wZEx6ODFBa1dLZHQzWC1vOUp5Z1RwVF9aM190VjM2bUVlMF80M1ptZWZEdw?oc=5",
+      "domain": "nationthailand.com",
+      "outlet": "Nation Thailand",
+      "tier": "national",
+      "published_at": "2026-12-28T10:17:00+00:00",
+      "pathogens": [
+        "MERS"
+      ],
+      "location": "Thailand",
+      "score": 2.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "0ad73ca210ae",
       "title": "Kazakhstan says no confirmed link to MERS cases in China",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU2Q2TTlOYUp2LXdMSU5Tb2hWTmJPakd0QkhhSUdnVVQ0d09UVFRsdHNKN21aUjluMEY5bGdselVGMGdLX2kyVUp4MDFyc3JkQW1KbVV6NlpxeUlVblJ5Vnl6SHl2LTZla0xYbWRVQWtBTG45THQ0TUxVUmxRLTNIY1J6OHJpc2VtOHVibQ?oc=5",
@@ -5561,6 +5641,22 @@
       "location": "China",
       "score": 8.0,
       "related": 15,
+      "topic": ""
+    },
+    {
+      "id": "09b54bab3456",
+      "title": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkZPTFZ2WS1nTHpSM1IydkFXVTVySWVRNFZKZzhaalpaZGxoVzl5Yi1FdXRPREF1elNEOEdJQlBka3Ffa0I4OWNxbDRmRjRaNVhCSHpfcHRPT1N5VThBcnkyd3N2UGVEajNfZDdSMkVEM0lSMWlvWW00cjR4TTZZX2kwdE5EU2pibXI4d2JVUWIyTTFYdDZNcUxtYVhIQlRsSU5XQUZIZ1VlQ2JsdGRV?oc=5",
+      "domain": "kfgo.com",
+      "outlet": "The Mighty 790 KFGO",
+      "tier": "local",
+      "published_at": "2026-12-24T13:47:52+00:00",
+      "pathogens": [
+        "MERS"
+      ],
+      "location": "",
+      "score": 6.5,
+      "related": 0,
       "topic": ""
     },
     {
@@ -6025,6 +6121,22 @@
   ],
   "Measles": [
     {
+      "id": "8c0953616d50",
+      "title": "Measles outbreak: Death toll reaches 1,503 as three more children die",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN1E0ZDFTemJkT2M3S0thUy0tSmlWZ1pEZkUweFdubkk0UVZ2cEVTbWJkS3ZpZzNXdEhDNld3Slp2RW9nN0UyMFliR3ozQ2dnaW5YWmdxSi1ld1dwVk9Wb3l0aVV6NlJmdG9lcjFZdUh4R2RQbVROS21QX1JCTFpJaGRwLUJMbzloQTRTYzRHQ2tLUncyTy1sQlJpZWFXdU3SAaQBQVVfeXFMTWpQOC1oTmsxUWhVaDFJcS1tSnBSbnFjN3pTQ3pVS2VzUFRVQm1YUEJMQ21adEtvMlI5RXVQZ0ROQVpHenpfV1BLVXJPb0RSNnhXUlhjRnZsZHZwVC1CVk9WWnVLTzliSThabnpyS1lyZGtDdi1weVc2SkFaMERHZ0t1WnZ2bXBEcmV1OHNDZkhOR05xMXZoYzJOT2h5d0pHV1E0b0M?oc=5",
+      "domain": "dhakatribune.com",
+      "outlet": "Dhaka Tribune",
+      "tier": "local",
+      "published_at": "2026-12-29T12:00:59+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Bangladesh",
+      "score": 9.75,
+      "related": 3,
+      "topic": ""
+    },
+    {
       "id": "a5158eafd291",
       "title": "10,160: Number of measles cases surge as CDC unveils new plan to reverse the tide",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa0xUajNhdllwVDhFa0ZENk0xNVFwSUV5VVhPejAtVDRIR1NacjNrV28tMDhSbzBtMGlhbjVUd0c2NjhtZ1o0aUd0MGNBVHlVWS1WRHRpVEF6TlRtWTczcnpsXzFSRnpBRHJhNkZ1bkdyWlJHRm9wZm9FbWJsQ0FqWGZyTVY1alhDX2pTOG1pRTBBN2VTWnN0RVEwYTlWZUFIcjRLM0poY20?oc=5",
@@ -6196,8 +6308,8 @@
         "Measles"
       ],
       "location": "Michigan",
-      "score": 8.0,
-      "related": 6,
+      "score": 8.25,
+      "related": 7,
       "topic": ""
     },
     {
@@ -8393,7 +8505,7 @@
       ],
       "location": "India",
       "score": 5.0,
-      "related": 15,
+      "related": 16,
       "topic": ""
     },
     {
