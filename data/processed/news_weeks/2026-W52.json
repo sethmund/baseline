@@ -11,8 +11,8 @@
       "Listeria"
     ],
     "location": "New York City",
-    "score": 11.25,
-    "related": 3,
+    "score": 11.75,
+    "related": 5,
     "topic": ""
   },
   {
@@ -29,6 +29,22 @@
     "location": "",
     "score": 10.75,
     "related": 1,
+    "topic": ""
+  },
+  {
+    "id": "e51bc17b7e1e",
+    "title": "Ebola Outbreak Passes 14,000 Cases as DRC Deaths Top 7100",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcWJVdEZDQk5QWlJ5SnlMeHZ1T1pOYXdPa2RVaXdrbUhpaXREUVdoaWNXN0V5Q01ZS283N0U2dm9LejlSU1FWdUVyQll4OE9IWEhseWY0OFY4dHk2aVNDU2wyamRhdUlBLWNKS2wtQmVVenJHbzVXT21Nai1yU0lEcHdVNTJMcFNsc0MySWlVUktJbUlkLUE?oc=5",
+    "domain": "contagionlive.com",
+    "outlet": "Contagion Live",
+    "tier": "trade",
+    "published_at": "2026-12-29T22:24:36+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Congo",
+    "score": 10.5,
+    "related": 33,
     "topic": ""
   },
   {
@@ -96,6 +112,20 @@
     "topic": ""
   },
   {
+    "id": "6d3e0af9b66c",
+    "title": "DeWine vetoes bill that required parental notice of vaccine exemptions",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVGdoVlBFY1g1NEotbDdlNlVYRWxSaFY2bEFUN1YyQzdHc0ZMSjV5dnp5YlRKdFg2S2RxZnlMVW1FUlBEOWpsXzBjNjN4ekk2dkdCZThudEQxRzY2Mld2SHBScFBwLW1qbFVYQWQzZ3paUkh1QktFa2pUUE1jVTJKTnAyQllSdktlZDFVcmtnZXN5dkFTeVc2VFhKRGpBbVNCdE9NTkhERnZKc0tJbzVkNzhqdjgxLS12c0FvWllhVTZ1Z3hPbFpiTFZJaWI?oc=5",
+    "domain": "dispatch.com",
+    "outlet": "The Columbus Dispatch",
+    "tier": "local",
+    "published_at": "2026-12-28T22:26:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 9.5,
+    "related": 12,
+    "topic": "policy"
+  },
+  {
     "id": "e4af9111446c",
     "title": "Measles outbreak: Death toll reaches 1,498 as one dies in 24 hours",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORkJnU2dla1ZMZDhuQnlPaVIwQmtTNWZKdHdTWTFGYVF4dlBwYk1ONFMxWFBHWVZYN3FfTUJUQ05VVTFjbWhrbWNNYUFGT2RlWGVPQ3dSdjR2ZzVmeXlOMUxjU1Z3ZVJ4VHdCak14VkZQZ3Vmb1dQZmxhdWlSN2hXM01FMFAyUUtWQ3NibkladFBPYWptQlQxQ05JSGtDaWxyMTdFV9IBqgFBVV95cUxQU2FkX0JueFc2VlpwWUkxd242R2RMR0pRbTJ6Y1J0R1RYV2s3WXVkcVB0WHEtOXUzbjQyZ0xnX0lwbFdQZGU0ZGhYYjFBN1AtTVBSSUdFdXBwMWwyWS1ickMtRDNHZ2NBSGZ5cmFhbFdzMU9JcEh0N1R5cVV0M1U0QUpkUUJNNndONkh6MjF5SHFXVHg1OXRtNXpMMUNpYTRqa01PWElIUUs4QQ?oc=5",
@@ -126,20 +156,6 @@
     "score": 9.25,
     "related": 7,
     "topic": ""
-  },
-  {
-    "id": "6d3e0af9b66c",
-    "title": "DeWine vetoes bill that required parental notice of vaccine exemptions",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVGdoVlBFY1g1NEotbDdlNlVYRWxSaFY2bEFUN1YyQzdHc0ZMSjV5dnp5YlRKdFg2S2RxZnlMVW1FUlBEOWpsXzBjNjN4ekk2dkdCZThudEQxRzY2Mld2SHBScFBwLW1qbFVYQWQzZ3paUkh1QktFa2pUUE1jVTJKTnAyQllSdktlZDFVcmtnZXN5dkFTeVc2VFhKRGpBbVNCdE9NTkhERnZKc0tJbzVkNzhqdjgxLS12c0FvWllhVTZ1Z3hPbFpiTFZJaWI?oc=5",
-    "domain": "dispatch.com",
-    "outlet": "The Columbus Dispatch",
-    "tier": "local",
-    "published_at": "2026-12-28T22:26:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 9.25,
-    "related": 11,
-    "topic": "policy"
   },
   {
     "id": "a4a667bb17da",
@@ -270,22 +286,6 @@
     "topic": ""
   },
   {
-    "id": "bd61c6947105",
-    "title": "Africa Accounts for 95% of Global Malaria Deaths as Progress Stalls, WHO Finds",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZl9CWEpWbU1lRldvbjRCM2dVUU5HR2haVDRMWUhHU3ZmMENKOVA4TTR0VUNqN3d3WWRQdXpEbnM5VlhOQjdNMlprNmJqQmhvUlhiQ3Y4ZEtoQXFzS3FMQnhHVDhMRVVYZmtJb0pKeWZOTE9obVRta1NlMC0tLWp3a3RFU0t0TzA0T0NzalNDOEdRM2tncHBfdDhxckVxY0FJZGtheW5BUFE4UDVtWUhlZU5KY2Y2aWJfalFzU24yT1d5aEVTRG1VMQ?oc=5",
-    "domain": "garoweonline.com",
-    "outlet": "Garowe Online",
-    "tier": "other",
-    "published_at": "2026-12-27T07:39:02+00:00",
-    "pathogens": [
-      "Malaria"
-    ],
-    "location": "Africa",
-    "score": 7.5,
-    "related": 0,
-    "topic": ""
-  },
-  {
     "id": "ced06c762913",
     "title": "Mpox cases continue to rise in Alaska",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wamQyRE1aUVB3X3ZsSy1zeXdtVUJSWXlZd2gxUG9LM1dYZWtIcm5IVTVuM3dOd09QX2Z1U2VKSkotMW5SMGxIdHc3TTV0NWdVdE85YnptMHlJaE5uTERCalR2cXZEVTR1OFV6RUpiM1FhdVhvc3dlTklhRThPSTg?oc=5",
@@ -297,6 +297,22 @@
       "Mpox"
     ],
     "location": "Alaska",
+    "score": 7.75,
+    "related": 1,
+    "topic": ""
+  },
+  {
+    "id": "bd61c6947105",
+    "title": "Africa Accounts for 95% of Global Malaria Deaths as Progress Stalls, WHO Finds",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZl9CWEpWbU1lRldvbjRCM2dVUU5HR2haVDRMWUhHU3ZmMENKOVA4TTR0VUNqN3d3WWRQdXpEbnM5VlhOQjdNMlprNmJqQmhvUlhiQ3Y4ZEtoQXFzS3FMQnhHVDhMRVVYZmtJb0pKeWZOTE9obVRta1NlMC0tLWp3a3RFU0t0TzA0T0NzalNDOEdRM2tncHBfdDhxckVxY0FJZGtheW5BUFE4UDVtWUhlZU5KY2Y2aWJfalFzU24yT1d5aEVTRG1VMQ?oc=5",
+    "domain": "garoweonline.com",
+    "outlet": "Garowe Online",
+    "tier": "other",
+    "published_at": "2026-12-27T07:39:02+00:00",
+    "pathogens": [
+      "Malaria"
+    ],
+    "location": "Africa",
     "score": 7.5,
     "related": 0,
     "topic": ""
@@ -377,24 +393,6 @@
       "Measles"
     ],
     "location": "King County",
-    "score": 7.5,
-    "related": 0,
-    "topic": ""
-  },
-  {
-    "id": "47c02f5c10f1",
-    "title": "Flu hospitalizations on the rise in Ohio. COVID, RSV add triple threat",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN2lQMHpwRGM4QURHZzl4VkFHdnBlN1pidld2a3QyQzRpOXBvVl9PcWoxSk1vMWNtMW9zNnR0UmtCQ085bW5nT0RERDBBRU1uX2VHdXllek1zMmZiWWpEcXdpZUo1TUdwdnJrcGdXMHVkd3ppNTdjRlBmQXRxOEpHMUNiSW1KdEh4OFpzSUVwR29uRWJuQVZfZXRDRzNlaEZQdEdvcE5nMG5HaGNVUnRB?oc=5",
-    "domain": "beaconjournal.com",
-    "outlet": "Akron Beacon Journal",
-    "tier": "local",
-    "published_at": "2026-12-29T14:53:00+00:00",
-    "pathogens": [
-      "Influenza",
-      "COVID-19",
-      "RSV"
-    ],
-    "location": "Ohio",
     "score": 7.5,
     "related": 0,
     "topic": ""
