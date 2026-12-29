@@ -11,8 +11,8 @@
       "Listeria"
     ],
     "location": "New York City",
-    "score": 10.75,
-    "related": 1,
+    "score": 11.0,
+    "related": 2,
     "topic": ""
   },
   {
@@ -187,9 +187,23 @@
       "Measles"
     ],
     "location": "Allen County",
-    "score": 8.25,
-    "related": 3,
+    "score": 8.5,
+    "related": 4,
     "topic": ""
+  },
+  {
+    "id": "6d3e0af9b66c",
+    "title": "DeWine vetoes bill that required parental notice of vaccine exemptions",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVGdoVlBFY1g1NEotbDdlNlVYRWxSaFY2bEFUN1YyQzdHc0ZMSjV5dnp5YlRKdFg2S2RxZnlMVW1FUlBEOWpsXzBjNjN4ekk2dkdCZThudEQxRzY2Mld2SHBScFBwLW1qbFVYQWQzZ3paUkh1QktFa2pUUE1jVTJKTnAyQllSdktlZDFVcmtnZXN5dkFTeVc2VFhKRGpBbVNCdE9NTkhERnZKc0tJbzVkNzhqdjgxLS12c0FvWllhVTZ1Z3hPbFpiTFZJaWI?oc=5",
+    "domain": "dispatch.com",
+    "outlet": "The Columbus Dispatch",
+    "tier": "local",
+    "published_at": "2026-12-28T22:26:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 8.5,
+    "related": 8,
+    "topic": "policy"
   },
   {
     "id": "6c8d7ff776f3",
@@ -206,20 +220,6 @@
     "score": 8.0,
     "related": 0,
     "topic": ""
-  },
-  {
-    "id": "6d3e0af9b66c",
-    "title": "DeWine vetoes bill that required parental notice of vaccine exemptions",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVGdoVlBFY1g1NEotbDdlNlVYRWxSaFY2bEFUN1YyQzdHc0ZMSjV5dnp5YlRKdFg2S2RxZnlMVW1FUlBEOWpsXzBjNjN4ekk2dkdCZThudEQxRzY2Mld2SHBScFBwLW1qbFVYQWQzZ3paUkh1QktFa2pUUE1jVTJKTnAyQllSdktlZDFVcmtnZXN5dkFTeVc2VFhKRGpBbVNCdE9NTkhERnZKc0tJbzVkNzhqdjgxLS12c0FvWllhVTZ1Z3hPbFpiTFZJaWI?oc=5",
-    "domain": "dispatch.com",
-    "outlet": "The Columbus Dispatch",
-    "tier": "local",
-    "published_at": "2026-12-28T22:26:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 8.0,
-    "related": 6,
-    "topic": "policy"
   },
   {
     "id": "0ca4cac02eac",
@@ -366,6 +366,24 @@
     "topic": ""
   },
   {
+    "id": "47c02f5c10f1",
+    "title": "Flu hospitalizations on the rise in Ohio. COVID, RSV add triple threat",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN2lQMHpwRGM4QURHZzl4VkFHdnBlN1pidld2a3QyQzRpOXBvVl9PcWoxSk1vMWNtMW9zNnR0UmtCQ085bW5nT0RERDBBRU1uX2VHdXllek1zMmZiWWpEcXdpZUo1TUdwdnJrcGdXMHVkd3ppNTdjRlBmQXRxOEpHMUNiSW1KdEh4OFpzSUVwR29uRWJuQVZfZXRDRzNlaEZQdEdvcE5nMG5HaGNVUnRB?oc=5",
+    "domain": "beaconjournal.com",
+    "outlet": "Akron Beacon Journal",
+    "tier": "local",
+    "published_at": "2026-12-29T14:53:00+00:00",
+    "pathogens": [
+      "Influenza",
+      "COVID-19",
+      "RSV"
+    ],
+    "location": "Ohio",
+    "score": 7.5,
+    "related": 0,
+    "topic": ""
+  },
+  {
     "id": "6f00cc3da3c7",
     "title": "Pennsylvania measles cases rise to 2,040 this year, state health department says",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSmhUWGJEWlFBWmRRdHlZdlF3Vm15UDZFMGdUVjdBOFA1dU53dk5idVpEWFhoTkhmbVNXaWdlbnp1LUs2NnE1TFp5b0dpY2lpZHpra1lMVDBDRkJNeXpnUFhLZmVoUW9QYnlKRnNqbWJrak9xdFY4MjhWdllreXUzSkcwZ0V1MHVxVXMxb1M1WWVhTUtXdHp1Y0FZSHN0N0hQVkZmV0lFM3E3Z09ocjlLdjBVUzdXQkU3UF9hWGJoeTJDdERHUlQ0?oc=5",
@@ -379,22 +397,6 @@
     "location": "Pennsylvania",
     "score": 7.25,
     "related": 1,
-    "topic": ""
-  },
-  {
-    "id": "3ca436522051",
-    "title": "Congo Ebola cases top 14,000, government data show",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWV9MNnpJZFNhM2p1em1PYkhpYWl1ZV85b1h2Zy1pUlNveUFXd0V3WFphNkxEUkNwTndDRWFJejZ0NGJraDlOWmZjS2lmMGt1M19IZEg3N0wySjNrVWNEUkVudDVwQkJCcUpBeUxHSjZOVUpOQlNyYnhvOG9FU2daQnZXWW9ha1pIQ0RQWGdPc2FGZjJleHVQOTVkalp0MWR5VjAtXzVZUlVHb3ZnQ2V0Q1gtUF9GRUtuM1UwYQ?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "published_at": "2026-12-27T08:37:15+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 7.0,
-    "related": 52,
     "topic": ""
   }
 ]
