@@ -136,7 +136,9 @@
     "763adaa6e116": "2026-12-30T11:37:54+00:00",
     "d7e2ef51b6bc": "2026-12-30T11:37:54+00:00",
     "c324b76ad716": "2026-12-30T14:38:01+00:00",
-    "719b28e931c4": "2026-12-30T14:38:01+00:00"
+    "719b28e931c4": "2026-12-30T14:38:01+00:00",
+    "900907bfa166": "2026-12-30T17:37:53+00:00",
+    "33ce02b2ab62": "2026-12-30T17:37:53+00:00"
   },
   "stories": {
     "27e41002d699": {
@@ -1027,6 +1029,20 @@
         "HIV"
       ],
       "location": "Nigeria"
+    },
+    "900907bfa166": {
+      "title": "Henry County infant dies of measles, state breaks 600 cases",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Henry County"
+    },
+    "33ce02b2ab62": {
+      "title": "Pertussis vaccine prevents death and severe illness, especially for babies",
+      "pathogens": [
+        "Pertussis"
+      ],
+      "location": ""
     }
   },
   "held": {
@@ -1203,6 +1219,12 @@
       "outlet": "Daily Tribune",
       "reason": "couldn't check the article's date",
       "at": "2026-12-30T14:38:01+00:00"
+    },
+    "70a1417bbc22": {
+      "title": "Henry County infant death brings Indiana’s measles death toll to 4",
+      "outlet": "WANE 15",
+      "reason": "couldn't check the article's date",
+      "at": "2026-12-30T17:37:53+00:00"
     }
   }
 }
