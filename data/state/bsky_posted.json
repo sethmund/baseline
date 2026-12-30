@@ -132,7 +132,9 @@
     "f597e8f6dcc2": "2026-12-29T20:38:01+00:00",
     "e73cdc6c664e": "2026-12-29T20:38:01+00:00",
     "177b25735073": "2026-12-30T08:38:01+00:00",
-    "16c4b3216be6": "2026-12-30T08:38:01+00:00"
+    "16c4b3216be6": "2026-12-30T08:38:01+00:00",
+    "763adaa6e116": "2026-12-30T11:37:54+00:00",
+    "d7e2ef51b6bc": "2026-12-30T11:37:54+00:00"
   },
   "stories": {
     "27e41002d699": {
@@ -995,6 +997,20 @@
         "Measles"
       ],
       "location": "Wisconsin"
+    },
+    "763adaa6e116": {
+      "title": "US measles total nears 10,000 cases",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": ""
+    },
+    "d7e2ef51b6bc": {
+      "title": "FCTA reports 21 suspected cholera cases, three deaths",
+      "pathogens": [
+        "Cholera"
+      ],
+      "location": ""
     }
   },
   "held": {
@@ -1133,6 +1149,32 @@
       "outlet": "Reuters",
       "reason": "same story already posted",
       "at": "2026-12-30T08:38:01+00:00"
+    },
+    "e2a3c9dcfc97": {
+      "title": "Measles outbreak: Death toll reaches 1,505 as two die in 24 hours",
+      "outlet": "Dhaka Tribune",
+      "reason": "same story already posted",
+      "at": "2026-12-30T11:37:54+00:00"
+    },
+    "2f394b495ab6": {
+      "title": "Flu, COVID cases in Virginia on upward trend",
+      "outlet": "WAVY.com",
+      "reason": "couldn't check the article's date",
+      "at": "2026-12-30T11:37:54+00:00"
+    },
+    "3596353fea92": {
+      "title": "New UAE law: Up to Dh20,000 fine for parents who skip kids' mandatory vaccinations",
+      "outlet": "Khaleej Times",
+      "reason": "only one local outlet has it",
+      "at": "2026-12-30T11:37:54+00:00"
+    },
+    "bdb6f6214f72": {
+      "title": "World AIDS Day concert highlights risks of funding cuts to HIV care",
+      "outlet": "IOL",
+      "reason": "old article",
+      "dated": "2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmNNbThTLV9KdFpPMlVGdklQMk92ekRkY3VTSE5oQWVGU0w3WXhzSkJmSlZLYmV1Mk12RVRNY2dQZmxfM21aNS14Uk9XNG1wOGc0UHNLN2d2UWM5dmFfRlVFck9pTXl3S0VFT09mNmVuUDNhUjFudVZob3E5N09DUnFnZjZETGdOMXRTWllfWHlndHNPRHZaMlpsMXl4RXFKOWM3N3JUdFN1ZV85bUljTw?oc=5",
+      "at": "2026-12-30T11:37:54+00:00"
     }
   }
 }
