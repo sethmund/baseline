@@ -149,6 +149,30 @@
     "base_score": 7.0
   },
   {
+    "id": "177b25735073",
+    "title": "Webster County measles cases reach 20 as hospitalizations rise",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdklpREhWWjgtclRUdW5EYzhMM1N6SlRQZVlBVk55YzEtdDZidTZJVWd4WE53cmJiSHNRTGFackMwbkdZX3pjaFpQUzZNZ3F3Si1UTFVURmZRbzZRTTlHUTJFOG5MRXE0TFhfVnlzVDhuWnFWbHBsZkNuR3pqTUM1TGJVY1M5bHlSUmJFQVFkNUgwTU4wSWxBXy00TkU1ckNYLVU4UWVUSDdMOFhTUkZDa3lMTQ?oc=5",
+    "domain": "news-leader.com",
+    "outlet": "Springfield News-Leader",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-29T22:45:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Webster County",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "6d3e0af9b66c",
     "title": "DeWine vetoes bill that required parental notice of vaccine exemptions",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVGdoVlBFY1g1NEotbDdlNlVYRWxSaFY2bEFUN1YyQzdHc0ZMSjV5dnp5YlRKdFg2S2RxZnlMVW1FUlBEOWpsXzBjNjN4ekk2dkdCZThudEQxRzY2Mld2SHBScFBwLW1qbFVYQWQzZ3paUkh1QktFa2pUUE1jVTJKTnAyQllSdktlZDFVcmtnZXN5dkFTeVc2VFhKRGpBbVNCdE9NTkhERnZKc0tJbzVkNzhqdjgxLS12c0FvWllhVTZ1Z3hPbFpiTFZJaWI?oc=5",
@@ -245,30 +269,6 @@
     "base_score": 10.0
   },
   {
-    "id": "d590e20432bd",
-    "title": "Tuscarawas County Measles Cases Rise to 20",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IdklsdGxpMjNSZGdOaF9xcm1lRmF2S3JiR1NvYkkwUC1WLXFvdzBaVm9uOTVmQU5lOU1mbjdzcnNVWnhiY0o3ZGFGRFE1MVBjek9sQm9aU3FYQl9hMDNINVIxWm1SdlFoc2JDR3ZqSVh4blh6akNnOQ?oc=5",
-    "domain": "wjer.com",
-    "outlet": "WJER",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-29T13:47:57+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Tuscarawas County",
-    "score": 7.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
     "id": "fb1052e562ee",
     "title": "Kano CDC Disputes PREMIUM TIMES Diphtheria Death Figures",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT1RhY0Qtb2VuWVYwbUl5NFRxbUZ0eXdVb2t2Ylp1cVRIdlVIVm9mQkd1d19HLWNzMVJHZE9Md0RITFNjYXBaTFVvR3dOOEtFd0JHLU9iQmttZEV2bzNhQVdiZmtvOHhYOXRKblVPekJhR01oaW9XbkthTFN5Yy1vYkVoV2d2Zw?oc=5",
@@ -338,6 +338,30 @@
     "base_score": 4.5
   },
   {
+    "id": "d590e20432bd",
+    "title": "Tuscarawas County Measles Cases Rise to 20",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IdklsdGxpMjNSZGdOaF9xcm1lRmF2S3JiR1NvYkkwUC1WLXFvdzBaVm9uOTVmQU5lOU1mbjdzcnNVWnhiY0o3ZGFGRFE1MVBjek9sQm9aU3FYQl9hMDNINVIxWm1SdlFoc2JDR3ZqSVh4blh6akNnOQ?oc=5",
+    "domain": "wjer.com",
+    "outlet": "WJER",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-29T13:47:57+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Tuscarawas County",
+    "score": 7.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "a4a667bb17da",
     "title": "Cholera outbreak kills seven, hospitalises 201 in Nasarawa",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeWJYYlpEQ0tDSXUzb1N2ZXJwV0JaekxPOUJac1hBUXU3WkJSUng5U3FkZzRucUdJcnRJVklkS2t2VXZkNmllOWxNTDA0UXYxeW1DM1JEVXpmdUpNZGtIUXN5eDlMaTMycURWZHBXcm55OUxCRjNsLUx6LTE4M0t2OExKaUFaRnhWUjRNTVo1cHA4YUMyV0ItY0ZR0gGfAUFVX3lxTFBmXzBsaWZHOTZCVzNYYWtRQlMtZVRKX0t3QTlocUgwdzRMMVVGTDl1eHMybjJjallrQXR2em1Md051M1VBOVJKQm9JVDFyWFJVM1NXS2lRVXUzbl9ncVltZEpwVVhJTHdERThDMXdzTTBzT0dFVThQWThlcG1RcWdJbEVORkZPU21NS2h6R0RzZXRtUGFvQ2ppa1ZwaElDMA?oc=5",
@@ -386,42 +410,18 @@
     "base_score": 7.0
   },
   {
-    "id": "16c4b3216be6",
-    "title": "Measles outbreak reaches 3,001 cases in Wisconsin, 82 hospitalizations",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWVpST0dPTHhBNU92UFNPLWdLMUl6a0tpdXF2eW1nLS1rVGtJcUNZMEthRjFpS1U4Ty1oaFZkeEU4OVlkemxKbUpkUUMwa3hTRWMtbWxmcFdGQXhROWtIMzRUZkt6ZnZ6VGhiZ25yNlpCdjl5MlpkbmlLVkxCam1BRGcwSVN2UXRaMTU1OU9PSS12M2VteVVVeHpqd2lMN2F6RkoyN2t2WjhkY2JONU94aWswM1RWbzkzX2hGODRRV3NhYmNhOHRQRnJJMHd4T1ZJVWJOakdwcGRqSDlISk1XVFZnLXBzbmM?oc=5",
-    "domain": "wkow.com",
-    "outlet": "WKOW",
+    "id": "205e03b4b943",
+    "title": "Flu complications can send children to the hospital, doctor says",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX1ZHS05SZzJ3RTItcGJhTXlhT1Z3TTNvNFFwVE5pVWluZkFnVUZCaHQ5WHNveUhQSlJKWGpRajFmMndFNnJVcEw1YTFHelBNQVZhZ3gxd3hiRjZwUGFTN2VZUkhORHJEejdvUVNXczE3eTRMaXFnNmVKb0d5cHo3RVRRUGFZQ1Z1TEtOX1d6MDBzZ2gzQ2fSAaoBQVVfeXFMTWRKYUF0aW45aU1zcU5FOHo2dUwxN29NY1Vpdl9FdkNBNTFRUkI5Z1pCTDVzU0JnNWN4Vng3aGdkdVpyQlVJMFhMRlFMX3U3VVhWb0RzNzFYNU02UER1ZDNWV25md3BSUjBlVnJLSGx0VjVYZjdFcF9mNlE4ODA4SHJnZkNiUl9lODZrVWxuak9aeUljeE0tYjVsYmdjRXR5Njhxcmg0ZFFNS1E?oc=5",
+    "domain": "wbbjtv.com",
+    "outlet": "WBBJ-TV",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-29T20:50:00+00:00",
+    "published_at": "2026-12-30T00:00:00+00:00",
     "pathogens": [
-      "Measles"
+      "Influenza"
     ],
-    "location": "Wisconsin",
-    "score": 6.25,
-    "is_novel": false,
-    "related": 7,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
-    "id": "c7384c577d44",
-    "title": "Flu and COVID-19 cases rise in Douglas County as health officials urge vaccinations",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdHZ6Q1RweXRnaWVISDdTNmJmVjF2Szh6RHZIb2taYzdQQndNM0ljSlNlLXdZYXdaNmdzeEZHRVQxVFZUaFFYOVpjcnBGWGpTbERpOXdQQ2JyVEtQUUdHRS0zU280LVNSR2tSRWJkQ1BxRXlDTnk1bEF6Y19jRzRmMUlVYlN5ZE9zOGRjMlJWaEZvb09sYjE3bHkzaHAwYS1MRlo2WnhlUUkwdjVZQkt0T3B0WnhmQVNnMWlv?oc=5",
-    "domain": "3newsnow.com",
-    "outlet": "KMTV 3 News Now Omaha",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-29T22:50:21+00:00",
-    "pathogens": [
-      "Influenza",
-      "COVID-19"
-    ],
-    "location": "Douglas County",
+    "location": "",
     "score": 4.5,
     "is_novel": false,
     "related": 0,
@@ -429,7 +429,7 @@
       "us"
     ],
     "ref": "",
-    "topic": "policy",
+    "topic": "",
     "base_score": 4.5
   },
   {
@@ -470,6 +470,29 @@
     "score": 4.5,
     "is_novel": false,
     "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
+  },
+  {
+    "id": "16c4b3216be6",
+    "title": "Measles outbreak reaches 3,001 cases in Wisconsin, 82 hospitalizations",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWVpST0dPTHhBNU92UFNPLWdLMUl6a0tpdXF2eW1nLS1rVGtJcUNZMEthRjFpS1U4Ty1oaFZkeEU4OVlkemxKbUpkUUMwa3hTRWMtbWxmcFdGQXhROWtIMzRUZkt6ZnZ6VGhiZ25yNlpCdjl5MlpkbmlLVkxCam1BRGcwSVN2UXRaMTU1OU9PSS12M2VteVVVeHpqd2lMN2F6RkoyN2t2WjhkY2JONU94aWswM1RWbzkzX2hGODRRV3NhYmNhOHRQRnJJMHd4T1ZJVWJOakdwcGRqSDlISk1XVFZnLXBzbmM?oc=5",
+    "domain": "wkow.com",
+    "outlet": "WKOW",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-29T20:50:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Wisconsin",
+    "score": 6.75,
+    "is_novel": false,
+    "related": 9,
     "score_reasons": [
       "us"
     ],
@@ -522,6 +545,31 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.5
+  },
+  {
+    "id": "2a405eeed5f0",
+    "title": "Michigan hospital ERs feel strain as flu, COVID-19, RSV cases climb",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaHhfYlNERFljWmNaYVgwNzJjREZDOFZGMWx5NW5LR1o5TUFlUG5RNEdTYzNseDgwN19kSEY0S3dNUzNsTHAwNm4xRk05REIwSzdZMGtBNnlMOFdzY3FvZjV3VGdWY05nU1Zuc2R3WjRoWjY3dUxlYUV3NG5jdHluLXB4TTdrQm94bXRkM2FydjZFZ0xMTjNPNmFzSWpYRk5WbDUwRS1mSkhkT25SOHQ1T0xQTU9zMlVwNDFkTmkzTEtUNl9mQWRkRlBn?oc=5",
+    "domain": "freep.com",
+    "outlet": "Detroit Free Press",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-29T20:21:07+00:00",
+    "pathogens": [
+      "Influenza",
+      "COVID-19",
+      "RSV"
+    ],
+    "location": "Michigan",
+    "score": 4.75,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
   },
   {
     "id": "ecc23ddbf324",
@@ -590,53 +638,6 @@
     "ref": "",
     "topic": "",
     "base_score": 4.5
-  },
-  {
-    "id": "edb4d2c78168",
-    "title": "Common flu vaccine misconceptions debunked by Wisconsin medical experts",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTVBCUHFCc0IyRGpNSkVoSGhYeUFKM2d0TnNTN0R6NjVIV05CUjhNX3l5YXRnbWctcmxWTU1Rcm1KWkVGYlpiZUUtLXVmT1hVR1d1ZVZCV1l0S2dIdTUyRUd1Ml95aG05UGQ2UGowTnNCYzl5ZTlmM3ZfNWF5bFpoTjJ3b21ITjRHYnhicXVwdGVydWoyaldycVEtNUlRX0NiUG5udHljc2VIR2ZjaDJKcjdIWGQwY29JYnJUTkNHLTR3akJlV0NuVlV3bEVoZEZ2Uml2TWhWSGo0Z3hyMWlxSm4ycGpHcVl3UFFv?oc=5",
-    "domain": "wqow.com",
-    "outlet": "WQOW",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-29T16:23:00+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "Wisconsin",
-    "score": 4.75,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "4d6690290618",
-    "title": "Allen County breaks 100 measles cases",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsMkY4VGtOcEdjTV9FWjdMVGIwRFZpZlkydGt4MnRHVy10M0JFYjBIOGhiVEFBR0xIRnFxbUtndnMyejhjd1RkNl9sbGlOT0J6SzI5blRCY2JTLW1QMDNXY3EtNGMzYmlZSnpqWGlfb3N4TS1sVFdJVzJENNIBgAFBVV95cUxPZk8yQnRoamlqQ01iU3BoZjZlbTNGLUdiVnJLYU5CQ3pHQWkzOFBZd0lYQ1BHalJISWlLalFHek96U3NEUHRNcWdhWHRuY09aUm5SZXMySVlRQzZSZnQxTi0tZmFsZGtzeVpGbXpZOURPcGgyZ1otQVByZ09ZVzg3SQ?oc=5",
-    "domain": "wane.com",
-    "outlet": "WANE 15",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-29T00:33:31+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Allen County",
-    "score": 8.75,
-    "is_novel": true,
-    "related": 5,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
   },
   {
     "id": "48e911d90cdb",
@@ -733,6 +734,53 @@
     "base_score": 6.0
   },
   {
+    "id": "edb4d2c78168",
+    "title": "Common flu vaccine misconceptions debunked by Wisconsin medical experts",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTVBCUHFCc0IyRGpNSkVoSGhYeUFKM2d0TnNTN0R6NjVIV05CUjhNX3l5YXRnbWctcmxWTU1Rcm1KWkVGYlpiZUUtLXVmT1hVR1d1ZVZCV1l0S2dIdTUyRUd1Ml95aG05UGQ2UGowTnNCYzl5ZTlmM3ZfNWF5bFpoTjJ3b21ITjRHYnhicXVwdGVydWoyaldycVEtNUlRX0NiUG5udHljc2VIR2ZjaDJKcjdIWGQwY29JYnJUTkNHLTR3akJlV0NuVlV3bEVoZEZ2Uml2TWhWSGo0Z3hyMWlxSm4ycGpHcVl3UFFv?oc=5",
+    "domain": "wqow.com",
+    "outlet": "WQOW",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-29T16:23:00+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "Wisconsin",
+    "score": 4.75,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
+    "id": "4d6690290618",
+    "title": "Allen County breaks 100 measles cases",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsMkY4VGtOcEdjTV9FWjdMVGIwRFZpZlkydGt4MnRHVy10M0JFYjBIOGhiVEFBR0xIRnFxbUtndnMyejhjd1RkNl9sbGlOT0J6SzI5blRCY2JTLW1QMDNXY3EtNGMzYmlZSnpqWGlfb3N4TS1sVFdJVzJENNIBgAFBVV95cUxPZk8yQnRoamlqQ01iU3BoZjZlbTNGLUdiVnJLYU5CQ3pHQWkzOFBZd0lYQ1BHalJISWlLalFHek96U3NEUHRNcWdhWHRuY09aUm5SZXMySVlRQzZSZnQxTi0tZmFsZGtzeVpGbXpZOURPcGgyZ1otQVByZ09ZVzg3SQ?oc=5",
+    "domain": "wane.com",
+    "outlet": "WANE 15",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-29T00:33:31+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Allen County",
+    "score": 8.75,
+    "is_novel": true,
+    "related": 5,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "8fb78d43d224",
     "title": "Lewis-Upshur Animal Control Facility holds free vaccination clinic at Lewis County Park — The Weston Democrat",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcU4xTlN6RVJINmFwdGVjckhicFgtcmYzNlpFV2IzZFJBOGRQTzJHMDdpbkNmU3BNbExNNHR5WHIzeER1VUhJbC1VQWtKQlExSHlSNmdMLXMtZ1d3VHUwOE52Z0d4WThBdTVaQjRPdS03T0RmTXJKZzNnYVNSY0FKR0hvN3QxRFlaUW5HQng3akFDWVZiUkVBZkJGcXEwLS1VYlliMnczZGo0WTFQeldoZE5VQXV1azMzVFlwSHB4QkVveE11cVdTbC1n?oc=5",
@@ -819,31 +867,6 @@
     "base_score": 2.0
   },
   {
-    "id": "da3fbb9760e1",
-    "title": "Michigan hospital ERs feel strain as flu, COVID, RSV cases climb",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMzlqQkVKRXZkVlB0MThteTN2VVJlU1JrUWJlTjVuc25vTkt0QUhya19oRUN5OEstM3RXd2YzZnhHUFdZdldVWVl6aHRwcEtFd2RHSlpGNjFWU0I4Q3Z3RFdmR3h2Q2dpRkcwdFpqa2F0RVdmUDhQbEdvQ0gzaV9Tc3YtMmwyNi1hN2J3OGdZNC1xTDBjUUg2X21OT1l5c1E1bHc?oc=5",
-    "domain": "freep.com",
-    "outlet": "Detroit Free Press",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-29T14:56:00+00:00",
-    "pathogens": [
-      "Influenza",
-      "COVID-19",
-      "RSV"
-    ],
-    "location": "Michigan",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
     "id": "d2b49e7873f8",
     "title": "Islamabad reports 96.6pc drop in dengue cases",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXpETk1FWjJ3TkVwN3VmSDdfRzdxbWh0TWYzNFBLSDRYYzNYbEthWHFhbjNMZlZUS3Fpa1RSUV9KU2VpcGxjYTNXRnRhVE5sWXUybnByLXJCNERsaVlXZXdMT0FSSlpsbC1IUFZSYlBqaC1qLW1jSlRXekk0Z2ZKakxDd0Z0R00?oc=5",
@@ -867,27 +890,26 @@
     "base_score": 3.0
   },
   {
-    "id": "763adaa6e116",
-    "title": "US measles total nears 10,000 cases",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5odnNyei1rNEFXTGdkclFpalc1dTVjdGRscnJ3SmpmXzdpMkhlc24yMHlMaTU1YlBUZlpIZ1Y2dE5neUlJNUxfa3I3VjNBUENLWnBsYWRITmRhWjZLOVZ0SjAyelFURHVlU1F4Vm1pV3hOVTR0dkp1Qw?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-29T21:57:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
+    "id": "cca0ca67f824",
+    "title": "DOJ should investigate USAID's funding of left-wing groups: Schmitt",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTdBaEtUcEtRNmxLNDJDLTBkVi00OWxLS1BRdkp2NVhqSVU1YWZ0b0NYTGFwNVlIQXJXc3NxRXJ5bmlxVkVTNTY3SDZPOTEzTjQybW56TTJzYlhWeWJ6ZW1kei1uT3lFdGp1RGRmdVhIU0c2U0NMcm5TbUFQSWZMT0pWMDB5OXE1ck1ZZVJTenZnZGotSkk5eVJDeWU?oc=5",
+    "domain": "washingtonexaminer.com",
+    "outlet": "Washington Examiner",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-26T11:00:00+00:00",
+    "pathogens": [],
     "location": "",
-    "score": 5.0,
+    "score": 5.5,
     "is_novel": false,
-    "related": 2,
+    "related": 0,
     "score_reasons": [
-      "us"
+      "policy",
+      "policy_topic"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 4.5
+    "topic": "policy",
+    "base_score": 5.5
   },
   {
     "id": "56f041ba7e85",
@@ -911,28 +933,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "cca0ca67f824",
-    "title": "DOJ should investigate USAID's funding of left-wing groups: Schmitt",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTdBaEtUcEtRNmxLNDJDLTBkVi00OWxLS1BRdkp2NVhqSVU1YWZ0b0NYTGFwNVlIQXJXc3NxRXJ5bmlxVkVTNTY3SDZPOTEzTjQybW56TTJzYlhWeWJ6ZW1kei1uT3lFdGp1RGRmdVhIU0c2U0NMcm5TbUFQSWZMT0pWMDB5OXE1ck1ZZVJTenZnZGotSkk5eVJDeWU?oc=5",
-    "domain": "washingtonexaminer.com",
-    "outlet": "Washington Examiner",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-26T11:00:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.5
   },
   {
     "id": "e425c75bc476",
@@ -1021,25 +1021,27 @@
     "base_score": 4.5
   },
   {
-    "id": "307ef2b67838",
-    "title": "France loses bird flu-free status with new farm outbreak",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNekxQOWgxeWtkak4wc1ZBNXV0eXh2V1hBOUYzS0FlN2dwVVpwa051S19kUjhaOU9kRnE5QzZmbU9uMmZkVW93c0VFNHV4SXZiSFRWWEUtU3ZCbU9CX3ZFVl9TQ0NJZWRjekVpZVNLcDdWRk5vc1dtNGUyWVF0a0szZ1ZJV2J0SmlsZXFlMHd3amR0SFdGR0xuMlNGNk5hMEtUYmp1UWZZek1JMEsydWtObVdqd25WZFFXMFFOVU0ycmlGdlI0R0g4?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "tier_w": 2.5,
-    "published_at": "2026-12-29T17:51:58+00:00",
+    "id": "763adaa6e116",
+    "title": "US measles total nears 10,000 cases",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5odnNyei1rNEFXTGdkclFpalc1dTVjdGRscnJ3SmpmXzdpMkhlc24yMHlMaTU1YlBUZlpIZ1Y2dE5neUlJNUxfa3I3VjNBUENLWnBsYWRITmRhWjZLOVZ0SjAyelFURHVlU1F4Vm1pV3hOVTR0dkp1Qw?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-29T21:57:00+00:00",
     "pathogens": [
-      "H5N1"
+      "Measles"
     ],
-    "location": "France",
-    "score": 2.5,
+    "location": "",
+    "score": 5.5,
     "is_novel": false,
-    "related": 0,
-    "score_reasons": [],
+    "related": 4,
+    "score_reasons": [
+      "us"
+    ],
     "ref": "",
     "topic": "",
-    "base_score": 2.5
+    "base_score": 4.5
   },
   {
     "id": "4f73f5daf969",
@@ -1063,27 +1065,25 @@
     "base_score": 4.5
   },
   {
-    "id": "254942fc8d4f",
-    "title": "Western Cape accounts for majority of South Africa’s diphtheria cases",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOHdsbG83bnlKWFhaMGZPR20tZnFFNkgtRmg0dFo1WlRJejB1MXdqd1lkcUdoZUJBZmVXNk10THNrZ1RhUXpCQ1NUT0hxMy1YVlFRekFiVTc5djh0WVhpUU9KMDF0cV9NczRlZzBSTlFnMjFxRTZ1V0dGZkhkOUNTMHBRMU1OLVRWS0tud2dmWG1aQXlCekM3WF84el9qc3E4d0YtQw?oc=5",
-    "domain": "capetownetc.com",
-    "outlet": "Cape Town ETC",
-    "tier": "other",
-    "tier_w": 0.0,
-    "published_at": "2026-12-28T08:30:32+00:00",
+    "id": "307ef2b67838",
+    "title": "France loses bird flu-free status with new farm outbreak",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNekxQOWgxeWtkak4wc1ZBNXV0eXh2V1hBOUYzS0FlN2dwVVpwa051S19kUjhaOU9kRnE5QzZmbU9uMmZkVW93c0VFNHV4SXZiSFRWWEUtU3ZCbU9CX3ZFVl9TQ0NJZWRjekVpZVNLcDdWRk5vc1dtNGUyWVF0a0szZ1ZJV2J0SmlsZXFlMHd3amR0SFdGR0xuMlNGNk5hMEtUYmp1UWZZek1JMEsydWtObVdqd25WZFFXMFFOVU0ycmlGdlI0R0g4?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "tier_w": 2.5,
+    "published_at": "2026-12-29T17:51:58+00:00",
     "pathogens": [
-      "Diphtheria"
+      "H5N1"
     ],
-    "location": "South Africa",
-    "score": 3.0,
-    "is_novel": true,
+    "location": "France",
+    "score": 2.5,
+    "is_novel": false,
     "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
+    "score_reasons": [],
     "ref": "",
     "topic": "",
-    "base_score": 3.0
+    "base_score": 2.5
   },
   {
     "id": "8bc925dfdfa6",
@@ -1105,6 +1105,29 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
+  },
+  {
+    "id": "254942fc8d4f",
+    "title": "Western Cape accounts for majority of South Africa’s diphtheria cases",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOHdsbG83bnlKWFhaMGZPR20tZnFFNkgtRmg0dFo1WlRJejB1MXdqd1lkcUdoZUJBZmVXNk10THNrZ1RhUXpCQ1NUT0hxMy1YVlFRekFiVTc5djh0WVhpUU9KMDF0cV9NczRlZzBSTlFnMjFxRTZ1V0dGZkhkOUNTMHBRMU1OLVRWS0tud2dmWG1aQXlCekM3WF84el9qc3E4d0YtQw?oc=5",
+    "domain": "capetownetc.com",
+    "outlet": "Cape Town ETC",
+    "tier": "other",
+    "tier_w": 0.0,
+    "published_at": "2026-12-28T08:30:32+00:00",
+    "pathogens": [
+      "Diphtheria"
+    ],
+    "location": "South Africa",
+    "score": 3.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.0
   },
   {
     "id": "2345363fb388",
@@ -1353,28 +1376,5 @@
     "ref": "",
     "topic": "",
     "base_score": 5.0
-  },
-  {
-    "id": "88a6b7c64a4c",
-    "title": "Indiana crosses 600 measles cases",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3blFHQlVsUHE2VmtHbW9faXRPMnpZOVQ5SHF3aGgxb2tOTjk5UnlCMWNaOTBVRk9iVTFFZUlCeUhFUjB6R0FlSFBoNTNxLXpOZHRpZTdKd0xMYXVRSTllRDd4WVhDeTVyUnVCSnV0WG5VTHfSAXhBVV95cUxNWjlDY2NISnNURlhXdmJ0eFNEVjFDYk5ETmlkMDhpVE05LWZTdjhwU0Z1bktZYzdfdVdnVld4ZXp6b1JUQnRKTWFDWlRhZlpoWXdNNzRFUXF5emRmenVDcFlBbWhlNGpIbmdBTkJKUW52a3BjQktsdmg?oc=5",
-    "domain": "fox59.com",
-    "outlet": "Fox 59",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-29T19:15:07+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Indiana",
-    "score": 5.25,
-    "is_novel": false,
-    "related": 3,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
   }
 ]
