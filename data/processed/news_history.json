@@ -187,6 +187,23 @@
       "topic": ""
     },
     {
+      "id": "8e6920ecb80a",
+      "title": "Flu cases rise as Covid levels off in Switzerland",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa0hFeFk2SXRLSWJYVzB3T0F2SEczMUg5aTFoWnZDMVhzcGNSeU1OWUpvSGhvdUwxckp0d2YtWERmRmpMVmVpQm50b2JEWjAwdVVmcExpZXFCSkh5TXYzRXpPU0x5NlFHT3NKODR1eTk3ckFUYUxpNmVNcGFvd3pheDl4TmFQQ1ByUnBxRUR0QW1oN3JBUUMzTVNsYUJ2TkhiRms4LWhkU0J6NzZqWFlkWXhtOHV5NjBXSmt4UUFwc3I?oc=5",
+      "domain": "swissinfo.ch",
+      "outlet": "SWI swissinfo.ch",
+      "tier": "national",
+      "published_at": "2026-12-30T14:22:54+00:00",
+      "pathogens": [
+        "Influenza",
+        "COVID-19"
+      ],
+      "location": "Switzerland",
+      "score": 2.25,
+      "related": 1,
+      "topic": ""
+    },
+    {
       "id": "2f394b495ab6",
       "title": "Flu, COVID cases in Virginia on upward trend",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZG9lNEswYkRJbHNxakdhWDg5SG00MG5DZ05TU0VDNDlpc3pGMmdld0otSEdmT1RwLW5OeWV3R3pqWHY5ZUVnMnNqNXVQdFpOWS1VSlJpWlVnTHU4R0xoSGdpSnlieTN0SVBCVUYwdTYtbHBudkhicktDY3lWN1Ztd2ZzamxvNlE?oc=5",
@@ -232,6 +249,22 @@
       ],
       "location": "Canada",
       "score": 5.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "badf37c23f24",
+      "title": "Tennessee COVID-19 hospitalizations highlight risks for older adults",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMGZ6R013YVd5dmUxdEItM1hXdTlfTUxrSEI4Z2poSzF5Qk5tVFFjbzFTOEZ5Vmt1cmxqYU9KTWJDTXU0THlDWlhMWDNBUGZla1ZNSHhuWUNpZlhSbFhtZTNwbF9QclpacGxGVDRrcG5VVi1ZbHc5VkFrbXEwMFVoaUk3LVRCY2ROSmJ0aHpTVkZ0RVNEdVVlOW9vV2FPOV9D?oc=5",
+      "domain": "wbbjtv.com",
+      "outlet": "WBBJ-TV",
+      "tier": "local",
+      "published_at": "2026-12-29T23:00:00+00:00",
+      "pathogens": [
+        "COVID-19"
+      ],
+      "location": "Tennessee",
+      "score": 7.5,
       "related": 0,
       "topic": ""
     },
@@ -3378,22 +3411,6 @@
       "score": 11.5,
       "related": 13,
       "topic": ""
-    },
-    {
-      "id": "ee42aeaf5cae",
-      "title": "Ebola deaths top 6,000 in DR Congo as vaccine enters new phase of testing",
-      "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-top-6000-dr-congo-vaccine-enters-new-phase-testing",
-      "domain": "cidrap.umn.edu",
-      "outlet": "cidrap.umn.edu",
-      "tier": "trade",
-      "published_at": "2026-11-30T20:24:00+00:00",
-      "pathogens": [
-        "Ebola"
-      ],
-      "location": "Congo",
-      "score": 11.5,
-      "related": 43,
-      "topic": "policy"
     }
   ],
   "Enterovirus": [
@@ -3851,22 +3868,6 @@
       "score": 8.5,
       "related": 0,
       "topic": ""
-    },
-    {
-      "id": "ded562ca4cfe",
-      "title": "WHO reports 3 bird flu cases in Washington state, including 1 death",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWVVpUk9zcVdRVkx5eG03bVI4c09CQV8xZFVkVGV6LTV3aW1GbTlNNDdGQ1hXcTk1NWV3V3dCMTZyS2tnNEdpX1h0aFhBbTRrc1NGVllZb2Z5LWR3VU1UNWx2S3k5RVNXMGFuWHo1YWxPQmNSYTZwVVdMNWxGRzU5X1VBVlQzQkxzdkRlYzNaY2QxZndzWFpzTVBKdVBnd1VheTNRQjljV3RWa0JK?oc=5",
-      "domain": "aha.org",
-      "outlet": "American Hospital Association",
-      "tier": "local",
-      "published_at": "2026-11-30T21:05:49+00:00",
-      "pathogens": [
-        "H5N1"
-      ],
-      "location": "Washington",
-      "score": 12.0,
-      "related": 0,
-      "topic": ""
     }
   ],
   "H9N2": [
@@ -3893,6 +3894,22 @@
     }
   ],
   "HIV": [
+    {
+      "id": "5c5ecc8bfe46",
+      "title": "Study finds increase in TB, HIV in US immigration detention facilities",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcDhsOTFTcVg1b0RUZ3BXZEZURjl5TmhISk1rMWU0VE5HMG9MaTl0dFJkYU9aYzBNM25va3JNdExSRW1SUkpKeU04cTJpT2NkaGxNUDNOclNqaHRvbDJLTm1QNHZlMjdGc1NfY1Y4cWVPODhiUlJNXzRsU3U2bmQxM0hQREhobU8tcnZFekVvTUprbHpacUwxckNpTmhhM3M?oc=5",
+      "domain": "umn.edu",
+      "outlet": "CIDRAP",
+      "tier": "trade",
+      "published_at": "2026-12-30T19:21:00+00:00",
+      "pathogens": [
+        "HIV"
+      ],
+      "location": "",
+      "score": 3.0,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "55513fd770be",
       "title": "‎Ondo Records 135 New HIV Cases, 479 Pregnant Women On Treatment",
@@ -4642,6 +4659,23 @@
       "location": "Nigeria",
       "score": 5.0,
       "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "8e6920ecb80a",
+      "title": "Flu cases rise as Covid levels off in Switzerland",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa0hFeFk2SXRLSWJYVzB3T0F2SEczMUg5aTFoWnZDMVhzcGNSeU1OWUpvSGhvdUwxckp0d2YtWERmRmpMVmVpQm50b2JEWjAwdVVmcExpZXFCSkh5TXYzRXpPU0x5NlFHT3NKODR1eTk3ckFUYUxpNmVNcGFvd3pheDl4TmFQQ1ByUnBxRUR0QW1oN3JBUUMzTVNsYUJ2TkhiRms4LWhkU0J6NzZqWFlkWXhtOHV5NjBXSmt4UUFwc3I?oc=5",
+      "domain": "swissinfo.ch",
+      "outlet": "SWI swissinfo.ch",
+      "tier": "national",
+      "published_at": "2026-12-30T14:22:54+00:00",
+      "pathogens": [
+        "Influenza",
+        "COVID-19"
+      ],
+      "location": "Switzerland",
+      "score": 2.25,
+      "related": 1,
       "topic": ""
     },
     {
@@ -5947,6 +5981,22 @@
   ],
   "Lassa fever": [
     {
+      "id": "417b09e4a2f2",
+      "title": "Lassa Fever: Death Toll Rises To 288 As Cases Hit 1,294",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaTFBRC1iLW5hVzNkLWhoMndXb0tBSk85VVhzMjZwS3ZQYjR3NURxbHdjaHlfT0FPMFRPTGxSUWxVUVY2ZXU2RzZUM0ZKbnRva3RTQU94OUNHTUZOQ1A1S0pVVVJ5TGhSZUhzdHdYVGtWNzBxTzZrVmFQWktaTTY5Smd3?oc=5",
+      "domain": "leadership.ng",
+      "outlet": "LEADERSHIP Newspapers",
+      "tier": "national",
+      "published_at": "2026-12-30T19:26:15+00:00",
+      "pathogens": [
+        "Lassa fever"
+      ],
+      "location": "Nigeria",
+      "score": 9.75,
+      "related": 1,
+      "topic": ""
+    },
+    {
       "id": "8381d6603eff",
       "title": "Lassa fever: 288 die as Nigeria records 1,294 cases in 2026 – NCDC",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNVFGcUI2TUxISlU5c1hZakQ1Sm1YTDladzJucjJodEhURUQtT1NEMTdCaGI0eVlLSy1aQUp6Qk96RmtRdUdTdWdnLVUyeGR6WW44WTVNS1Y2ZHkzZEJPcWFLWkJJMmFTV2c2SnBWTG43dnlwMXhUN1BWai1LYXA1NHViSmcwQ0M2R2dYSmZ0MjBnV2FSNklydkVQb1FFMDZG0gGmAUFVX3lxTE4zaF9fcGs0QTM4MXo3d3htbU9JWU5MbkZSX2pyZ1Rod2ZxQU44YlNoYUNkcGYzb3pva2pWdTM1ZTZEYWFiNWxaME8yRFZKRUFWbVNyMnhoM1dSckNjNUhSemxjRHh6STh2eVV5WkZJZWpxeTMyZ19lNW1Oa1BuNWlrUlRBMWYxYV9tZUd3S25DUFRDTklCX0doWnNBYmRSTFYyb1hEQXc?oc=5",
@@ -6873,6 +6923,70 @@
   ],
   "Measles": [
     {
+      "id": "24854d8530c8",
+      "title": "Indiana reports another congenital measles death, its third such death of the year",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTzUxR2tjWjZRaVhGRVVodDljN1dfdkN6TXdlSzhiRW1aVV9tMGtnOGVPUENENmxGcUhTckcwSWtUNVBTT3hwMVh3TGVQbTVGOFZvcVlGcUNHbF9yX2hqOTNyM2lmV3lnSDFob1lXcEI1ajVkcVZrbVBzOE1xRXVtbjV4cUlXMFY3eElQbGdEdldqWE9uMHhvYlpfeWgtM21BZHgzVlRuVEJwUUlHdFE?oc=5",
+      "domain": "umn.edu",
+      "outlet": "CIDRAP",
+      "tier": "trade",
+      "published_at": "2026-12-30T20:44:00+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Indiana",
+      "score": 13.0,
+      "related": 15,
+      "topic": ""
+    },
+    {
+      "id": "02b3bd7083fd",
+      "title": "U.S. measles cases rise to nearly 10,000 | Dallas News Live",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rTFJhbkVGN1VTdmRPZ0ItbEdWQ2JiQ0Jidm9MdnZPZjhlN0VVRUtUbXZzTzZENHgweE10b1dudHBiaTNZckFwVFJUcWJXVkQ3MUdFTVd6TDlSYmswNFRSdtIBZkFVX3lxTE84aWtYaTZPS0JuWHduRDRtNW1ER1RJMFF2Qnhlek5BRS16TFQ4ekhHRTFNTFBod2VsZ0k4SjR3TWh2YkVOTDlKS3dzWlhuZjRiY2ppRDdtVzNQSU41bGhDeDUySnVLUQ?oc=5",
+      "domain": "fox4news.com",
+      "outlet": "FOX 4 News Dallas-Fort Worth",
+      "tier": "local",
+      "published_at": "2026-12-30T20:09:59+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Texas",
+      "score": 7.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "576130f091ac",
+      "title": "Crawford County Health Department investigating measles case",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVkxTVBDR2cwUTZsWFdHcUgzM0dSZWhYeW1JWXhOVXlWeVpObGJVQXZHMmpCYVQ0R2tQaWJBbndvb0FhVTlnYmlZakc4aFV5Qk5xVG5rUXUyNlpPeWE5ZXBra0hCaTZxcThhOFdnUGNCQUlUUlBVUVZQTHRfSDNtZzkxRVgyTmxnODVUMUY5b3NZWUNmcDlhSnMtMNIBrwFBVV95cUxONEdxNWQ5UXJSRzlmbzRCYlR3UjVBVVhZelEwcGdySlI2Sm9lQ3JiWDJNQXF1TUcyVG1hcjZ3NnhROS1vZG93eWxoaXFuczJEQXBiVUFZdzFrNy1ad2VoaUNMeXQxdVBrNGRDTTBndTZ6XzF3cElacWlXUFMyVUM1dU1sajluNlptel9MMzBQRWdZYmlGck15OFdRN2xIaGN1bXZIWjVaSnI4Y3Q3ZWFF?oc=5",
+      "domain": "wthitv.com",
+      "outlet": "WTHI-TV",
+      "tier": "local",
+      "published_at": "2026-12-30T19:19:00+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Crawford County",
+      "score": 7.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "73c6cd4a7d07",
+      "title": "Tuscarawas County Measles Cases Rise To 24",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jTGpvWkM4ZmpiazhYbjcwd01ZcDBfOFJfb3RwYmxEQVdVQXdpbUtndFhtVkdvWjJUd2NGdmt5R2ppM2MtS3pPdXRWSGdfQ2dESTJnNHBsM2FwSXJZN0xCMGloWGI3UC1jWl9YQzhhREllenVQNDVrcg?oc=5",
+      "domain": "wjer.com",
+      "outlet": "WJER",
+      "tier": "local",
+      "published_at": "2026-12-30T19:18:25+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Tuscarawas County",
+      "score": 6.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "cf28f613b558",
       "title": "323 measles cases reported in Todd County this year",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWENDaXExWlJuNlo0QWcwN21RTEVRUi1IcWlmZXFiLVpfa2JMQ3ZBTEo5ZFJDcjNNOFRIOThuTC03U3A2OFFKeDhlQnR0RFJkcHVIa19uSmRlNGx4YkZ5NmZTdE9BeXNGcDZqV0hTT0RBR2J5WTQzRURBYTc1Y2o2VUhaYXlHRHBiVHp6YktMVDB0UQ?oc=5",
@@ -6980,7 +7094,7 @@
         "Measles"
       ],
       "location": "Kentucky",
-      "score": 4.5,
+      "score": 7.5,
       "related": 0,
       "topic": ""
     },

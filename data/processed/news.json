@@ -1,29 +1,53 @@
 [
   {
-    "id": "70a1417bbc22",
-    "title": "Henry County infant death brings Indiana’s measles death toll to 4",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVXlyRjBRXzhlRmhDQTJPbllHdTcxNEVvOHJCOUliVkFFNF9ONk5Ja29OM1dvUldJMlJIYWEteXBnZXJWMVpzcklXY1BrWUNyNFFMVnV4V3MtZDUzdDU0VUF6MnEzMkJINUlOeVdRN2poWjhZeG5DTm91ZjFCRXVRRTdMS1A3Q0w0V1gwMWlaZVJEaG1uNndJMDBOU19SbUxY0gGmAUFVX3lxTE1yQ2VrMEI5ajhnd3FaZW82X3JBRUM4UGVSd0VPcFloUklHdVI3cEV6bk5QS1hBbGFlYjFBVUQzQ2VkWUVFQ1NNd0MxQVgwNl94X29Za2pwcWlTM2NscE9JTUk5Y2FSTzQzUE0xUzJ6clpSdlhkRXZqdTJZT2VESHB2WjVzU3RNT1RQN2xWd2Jocl9IX3NYTEF4U1lraG5VdTVDU0o1SGc?oc=5",
-    "domain": "wane.com",
-    "outlet": "WANE 15",
-    "tier": "local",
+    "id": "24854d8530c8",
+    "title": "Indiana reports another congenital measles death, its third such death of the year",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTzUxR2tjWjZRaVhGRVVodDljN1dfdkN6TXdlSzhiRW1aVV9tMGtnOGVPUENENmxGcUhTckcwSWtUNVBTT3hwMVh3TGVQbTVGOFZvcVlGcUNHbF9yX2hqOTNyM2lmV3lnSDFob1lXcEI1ajVkcVZrbVBzOE1xRXVtbjV4cUlXMFY3eElQbGdEdldqWE9uMHhvYlpfeWgtM21BZHgzVlRuVEJwUUlHdFE?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
     "tier_w": 3.0,
-    "published_at": "2026-12-30T15:45:11+00:00",
+    "published_at": "2026-12-30T20:44:00+00:00",
     "pathogens": [
       "Measles"
     ],
     "location": "Indiana",
-    "score": 15.0,
+    "score": 13.0,
     "is_novel": true,
-    "related": 13,
+    "related": 15,
     "score_reasons": [
       "mortality",
       "us",
-      "novel",
-      "death_update"
+      "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 12.0
+    "base_score": 10.0
+  },
+  {
+    "id": "417b09e4a2f2",
+    "title": "Lassa Fever: Death Toll Rises To 288 As Cases Hit 1,294",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaTFBRC1iLW5hVzNkLWhoMndXb0tBSk85VVhzMjZwS3ZQYjR3NURxbHdjaHlfT0FPMFRPTGxSUWxVUVY2ZXU2RzZUM0ZKbnRva3RTQU94OUNHTUZOQ1A1S0pVVVJ5TGhSZUhzdHdYVGtWNzBxTzZrVmFQWktaTTY5Smd3?oc=5",
+    "domain": "leadership.ng",
+    "outlet": "LEADERSHIP Newspapers",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-30T19:26:15+00:00",
+    "pathogens": [
+      "Lassa fever"
+    ],
+    "location": "Nigeria",
+    "score": 9.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "mortality",
+      "death_update",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 9.5
   },
   {
     "id": "9faac778e852",
@@ -98,31 +122,6 @@
     "base_score": 8.5
   },
   {
-    "id": "e2a3c9dcfc97",
-    "title": "Measles outbreak: Death toll reaches 1,505 as two die in 24 hours",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVDFuR0JHRk03ME5LRUJLUVZORFBCcWd4NlpkVHA3TF9nNWRYdG8wNFhlNXQtTS01T0FXb2gzc2xPdlJZRHJaWDdCN2Rfb3YxNmx2cEVTWHVscFpJb2UzQlZnSEhqcjdlUkptdjk5TUtuWE5Fb3NCLVdtTmlSTkk2RlZHQmZ2YWs0UGpvV3FHREpxdDl4Y0xHejRxWE1lSDdxckhjWdIBqgFBVV95cUxPNzhTanBBckhlVFFXMUlOVkJ0a0EzM09HNDNuV0N6d21jM0Z6aHRKV2RoOGRIWWxCR1ByTXJHT01tckdFYWppalpNNHZhU3lwZHFuakZfckx0NTVxQ3BZckVnYUlONGhyTS1yZ1BlUzM0T0RwaUZQMDA5d1VTaE80VkNaWHo2aXBad05vZldleGllNEtzdmx0elVEWFlHaUg3bS1FakdybEJlQQ?oc=5",
-    "domain": "dhakatribune.com",
-    "outlet": "Dhaka Tribune",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-30T10:23:37+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Bangladesh",
-    "score": 10.0,
-    "is_novel": false,
-    "related": 4,
-    "score_reasons": [
-      "mortality",
-      "milestone",
-      "death_update"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 9.0
-  },
-  {
     "id": "845f7b9c83e5",
     "title": "60 Degrees Pharmaceuticals Announces FDA Meeting to Discuss Potential Conditional Approval of Tafenoquine for Canine Babesiosis",
     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNamtHTjlYb3NNQ2dScENiXzhwSWpaeW1DRklxdGxsamhkcGVUazNrX05QcGwxTXFrTzJUSGRSOUVmU0puNlNYMW5rRDEzTTNIZ0tLbUR3MjItRWNKVWc4NWFlVGkxRVM3ejdESmdBT1JTUjJEQS1pSFlqM1BMNDJTSEVkcU90MHA0QUtwYWJMaWcxTVpteVJnQWtpYjYwb2lUR1c2c3ExUk9LZzB2QlowUUVTVDNaR081WGhod2t4a19ZOHFNWEE0YUM1dHloYkxmb3BzZ1dJUkFOZFpRcEdfS0pIRm9JOEZOWlctc3RSOTZWd3NpcnFXc3VBVQ?oc=5",
@@ -147,28 +146,29 @@
     "base_score": 7.5
   },
   {
-    "id": "33ce02b2ab62",
-    "title": "Pertussis vaccine prevents death and severe illness, especially for babies",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3kydXk3RzlBZ0JweHVvOUtvS2lJZF9GMGhpYjhzc1A3bmxfUnd0WGpVNldiSk5TT0R5UEJHcDcxaEV6bnBDVlJXZmRJOG1QYzlpZEZHb29iY0I4a3U1cERyaW56Y2tUX0NlXzNvRXNwVmdiRUhEY2lCazNzLUE0bmVjM2N5TlJrUUJ1bllzMUQ4RXBnNHlxcUNIM2VQX3lJbkhWZmZ5dEhadw?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
+    "id": "e2a3c9dcfc97",
+    "title": "Measles outbreak: Death toll reaches 1,505 as two die in 24 hours",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVDFuR0JHRk03ME5LRUJLUVZORFBCcWd4NlpkVHA3TF9nNWRYdG8wNFhlNXQtTS01T0FXb2gzc2xPdlJZRHJaWDdCN2Rfb3YxNmx2cEVTWHVscFpJb2UzQlZnSEhqcjdlUkptdjk5TUtuWE5Fb3NCLVdtTmlSTkk2RlZHQmZ2YWs0UGpvV3FHREpxdDl4Y0xHejRxWE1lSDdxckhjWdIBqgFBVV95cUxPNzhTanBBckhlVFFXMUlOVkJ0a0EzM09HNDNuV0N6d21jM0Z6aHRKV2RoOGRIWWxCR1ByTXJHT01tckdFYWppalpNNHZhU3lwZHFuakZfckx0NTVxQ3BZckVnYUlONGhyTS1yZ1BlUzM0T0RwaUZQMDA5d1VTaE80VkNaWHo2aXBad05vZldleGllNEtzdmx0elVEWFlHaUg3bS1FakdybEJlQQ?oc=5",
+    "domain": "dhakatribune.com",
+    "outlet": "Dhaka Tribune",
+    "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-30T16:38:00+00:00",
+    "published_at": "2026-12-30T10:23:37+00:00",
     "pathogens": [
-      "Pertussis"
+      "Measles"
     ],
-    "location": "",
-    "score": 7.0,
+    "location": "Bangladesh",
+    "score": 10.0,
     "is_novel": false,
-    "related": 0,
+    "related": 4,
     "score_reasons": [
       "mortality",
-      "policy_topic"
+      "milestone",
+      "death_update"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 7.0
+    "topic": "",
+    "base_score": 9.0
   },
   {
     "id": "551f71d0e644",
@@ -219,30 +219,6 @@
     "base_score": 6.5
   },
   {
-    "id": "8381d6603eff",
-    "title": "Lassa fever: 288 die as Nigeria records 1,294 cases in 2026 – NCDC",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNVFGcUI2TUxISlU5c1hZakQ1Sm1YTDladzJucjJodEhURUQtT1NEMTdCaGI0eVlLSy1aQUp6Qk96RmtRdUdTdWdnLVUyeGR6WW44WTVNS1Y2ZHkzZEJPcWFLWkJJMmFTV2c2SnBWTG43dnlwMXhUN1BWai1LYXA1NHViSmcwQ0M2R2dYSmZ0MjBnV2FSNklydkVQb1FFMDZG0gGmAUFVX3lxTE4zaF9fcGs0QTM4MXo3d3htbU9JWU5MbkZSX2pyZ1Rod2ZxQU44YlNoYUNkcGYzb3pva2pWdTM1ZTZEYWFiNWxaME8yRFZKRUFWbVNyMnhoM1dSckNjNUhSemxjRHh6STh2eVV5WkZJZWpxeTMyZ19lNW1Oa1BuNWlrUlRBMWYxYV9tZUd3S25DUFRDTklCX0doWnNBYmRSTFYyb1hEQXc?oc=5",
-    "domain": "vanguardngr.com",
-    "outlet": "Vanguard News",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-30T18:13:16+00:00",
-    "pathogens": [
-      "Lassa fever"
-    ],
-    "location": "Nigeria",
-    "score": 6.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel",
-      "milestone"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
-  },
-  {
     "id": "2f394b495ab6",
     "title": "Flu, COVID cases in Virginia on upward trend",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZG9lNEswYkRJbHNxakdhWDg5SG00MG5DZ05TU0VDNDlpc3pGMmdld0otSEdmT1RwLW5OeWV3R3pqWHY5ZUVnMnNqNXVQdFpOWS1VSlJpWlVnTHU4R0xoSGdpSnlieTN0SVBCVUYwdTYtbHBudkhicktDY3lWN1Ztd2ZzamxvNlE?oc=5",
@@ -266,6 +242,30 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
+  },
+  {
+    "id": "33ce02b2ab62",
+    "title": "Pertussis vaccine prevents death and severe illness, especially for babies",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3kydXk3RzlBZ0JweHVvOUtvS2lJZF9GMGhpYjhzc1A3bmxfUnd0WGpVNldiSk5TT0R5UEJHcDcxaEV6bnBDVlJXZmRJOG1QYzlpZEZHb29iY0I4a3U1cERyaW56Y2tUX0NlXzNvRXNwVmdiRUhEY2lCazNzLUE0bmVjM2N5TlJrUUJ1bllzMUQ4RXBnNHlxcUNIM2VQX3lJbkhWZmZ5dEhadw?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-30T16:38:00+00:00",
+    "pathogens": [
+      "Pertussis"
+    ],
+    "location": "",
+    "score": 7.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 7.0
   },
   {
     "id": "d0ef5eeb1106",
@@ -316,6 +316,30 @@
     "base_score": 6.0
   },
   {
+    "id": "02b3bd7083fd",
+    "title": "U.S. measles cases rise to nearly 10,000 | Dallas News Live",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rTFJhbkVGN1VTdmRPZ0ItbEdWQ2JiQ0Jidm9MdnZPZjhlN0VVRUtUbXZzTzZENHgweE10b1dudHBiaTNZckFwVFJUcWJXVkQ3MUdFTVd6TDlSYmswNFRSdtIBZkFVX3lxTE84aWtYaTZPS0JuWHduRDRtNW1ER1RJMFF2Qnhlek5BRS16TFQ4ekhHRTFNTFBod2VsZ0k4SjR3TWh2YkVOTDlKS3dzWlhuZjRiY2ppRDdtVzNQSU41bGhDeDUySnVLUQ?oc=5",
+    "domain": "fox4news.com",
+    "outlet": "FOX 4 News Dallas-Fort Worth",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-30T20:09:59+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Texas",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "e4ca44ab58c3",
     "title": "Central Illinois man dies of tick-borne Powassan virus",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVNPY1lqbFhNZkJnMmpnREFkUFF2MzhvWG5sNDJjY1N0SmtBZHZVOXFoMjNUNGFOaW9xcUhtaWhYRlZnWl82eVlVUWUtTUhfVUtMWjZWUWFQY2lhaE5aOWxQRmJaSFRsSmJpX04xay1nLWQ0V00tdXcwc2hEWTRUbVdoRHlON2tCdlBZYVZwZldPRDA?oc=5",
@@ -341,18 +365,18 @@
     "base_score": 9.0
   },
   {
-    "id": "cf28f613b558",
-    "title": "323 measles cases reported in Todd County this year",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWENDaXExWlJuNlo0QWcwN21RTEVRUi1IcWlmZXFiLVpfa2JMQ3ZBTEo5ZFJDcjNNOFRIOThuTC03U3A2OFFKeDhlQnR0RFJkcHVIa19uSmRlNGx4YkZ5NmZTdE9BeXNGcDZqV0hTT0RBR2J5WTQzRURBYTc1Y2o2VUhaYXlHRHBiVHp6YktMVDB0UQ?oc=5",
-    "domain": "echopress.com",
-    "outlet": "Alexandria Echo Press",
+    "id": "badf37c23f24",
+    "title": "Tennessee COVID-19 hospitalizations highlight risks for older adults",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMGZ6R013YVd5dmUxdEItM1hXdTlfTUxrSEI4Z2poSzF5Qk5tVFFjbzFTOEZ5Vmt1cmxqYU9KTWJDTXU0THlDWlhMWDNBUGZla1ZNSHhuWUNpZlhSbFhtZTNwbF9QclpacGxGVDRrcG5VVi1ZbHc5VkFrbXEwMFVoaUk3LVRCY2ROSmJ0aHpTVkZ0RVNEdVVlOW9vV2FPOV9D?oc=5",
+    "domain": "wbbjtv.com",
+    "outlet": "WBBJ-TV",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-30T18:08:56+00:00",
+    "published_at": "2026-12-29T23:00:00+00:00",
     "pathogens": [
-      "Measles"
+      "COVID-19"
     ],
-    "location": "Todd County",
+    "location": "Tennessee",
     "score": 7.5,
     "is_novel": true,
     "related": 0,
@@ -387,30 +411,6 @@
     "base_score": 6.5
   },
   {
-    "id": "719b28e931c4",
-    "title": "World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5",
-    "domain": "leadership.ng",
-    "outlet": "LEADERSHIP Newspapers",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-30T10:25:20+00:00",
-    "pathogens": [
-      "HIV"
-    ],
-    "location": "Nigeria",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.5
-  },
-  {
     "id": "4fa15a1f415c",
     "title": "Gov. DeWine Vetoes Senate Bill 354 Over Childhood Immunization Concerns",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYjNCSEtvaUkyWjNZX2hxVEZ2czZFSzh4b184dEp4RFZxUl8xckNQYnFDMmZaVU8xZmZZcGZ1bXVYTjU2OUhMYlMyd0xvTGQyZGZiSnNjQWMxM1Eydjh1blhjMDcxMkd5bXNRSjBBX1pzWUtuQUliQXNSMnpFQzZxUjJod2pGV0dSbndaMkwtWlJUUWdfMVgzNw?oc=5",
@@ -430,6 +430,30 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
+  },
+  {
+    "id": "576130f091ac",
+    "title": "Crawford County Health Department investigating measles case",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVkxTVBDR2cwUTZsWFdHcUgzM0dSZWhYeW1JWXhOVXlWeVpObGJVQXZHMmpCYVQ0R2tQaWJBbndvb0FhVTlnYmlZakc4aFV5Qk5xVG5rUXUyNlpPeWE5ZXBra0hCaTZxcThhOFdnUGNCQUlUUlBVUVZQTHRfSDNtZzkxRVgyTmxnODVUMUY5b3NZWUNmcDlhSnMtMNIBrwFBVV95cUxONEdxNWQ5UXJSRzlmbzRCYlR3UjVBVVhZelEwcGdySlI2Sm9lQ3JiWDJNQXF1TUcyVG1hcjZ3NnhROS1vZG93eWxoaXFuczJEQXBiVUFZdzFrNy1ad2VoaUNMeXQxdVBrNGRDTTBndTZ6XzF3cElacWlXUFMyVUM1dU1sajluNlptel9MMzBQRWdZYmlGck15OFdRN2xIaGN1bXZIWjVaSnI4Y3Q3ZWFF?oc=5",
+    "domain": "wthitv.com",
+    "outlet": "WTHI-TV",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-30T19:19:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Crawford County",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
   },
   {
     "id": "b304d2089d4c",
@@ -474,30 +498,6 @@
       "mortality",
       "novel",
       "death_update"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
-    "id": "7b502351f302",
-    "title": "Eight confirmed measles cases in Hardin County",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMEowVmpOWWozNTl0OF9aT3pJMkNDX3FpWVFDUXhVVERBME1pVVVLQlo0cDktcmRMczZ3c1lneFZEVUF5c3FFcnc1ZHppbWhqZ2NNaXpITTdJS0Y0RndBc1FpMWhmRERCVXRuMUlNUThnc2xmZHBRa0ltb0thMnZIZUJQR29Dd0ZoUzdrNG5UUFFnUQ?oc=5",
-    "domain": "blufftonicon.com",
-    "outlet": "Bluffton Icon",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-30T16:00:55+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Hardin County",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
     ],
     "ref": "",
     "topic": "",
@@ -549,28 +549,28 @@
     "base_score": 4.5
   },
   {
-    "id": "d7899e60fb47",
-    "title": "Festive Season: NCDC Warns Of COVID-19, Influenza Risks",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOUlpUGduR1BueGJ0clp0MTJjZkViNDZHdDRqdllyS0kyTDVLOVNXYUt1S253YXVJYzBtZ1piV01aaEd0eFZNZE9lUFBoOFpLTEx5b080RnpQNTNHaFlMMGY1TnJtemNySzlkZDdwbXpkYk9Zb3B0OU14c19DZjJzd1Nn?oc=5",
+    "id": "719b28e931c4",
+    "title": "World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5",
     "domain": "leadership.ng",
     "outlet": "LEADERSHIP Newspapers",
     "tier": "national",
     "tier_w": 2.0,
-    "published_at": "2026-12-30T15:18:39+00:00",
+    "published_at": "2026-12-30T10:25:20+00:00",
     "pathogens": [
-      "COVID-19",
-      "Influenza"
+      "HIV"
     ],
     "location": "Nigeria",
-    "score": 5.0,
-    "is_novel": true,
+    "score": 5.5,
+    "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "novel"
+      "policy",
+      "policy_topic"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 5.0
+    "topic": "policy",
+    "base_score": 5.5
   },
   {
     "id": "126038a92eab",
@@ -644,6 +644,30 @@
     "base_score": 10.0
   },
   {
+    "id": "cf28f613b558",
+    "title": "323 measles cases reported in Todd County this year",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWENDaXExWlJuNlo0QWcwN21RTEVRUi1IcWlmZXFiLVpfa2JMQ3ZBTEo5ZFJDcjNNOFRIOThuTC03U3A2OFFKeDhlQnR0RFJkcHVIa19uSmRlNGx4YkZ5NmZTdE9BeXNGcDZqV0hTT0RBR2J5WTQzRURBYTc1Y2o2VUhaYXlHRHBiVHp6YktMVDB0UQ?oc=5",
+    "domain": "echopress.com",
+    "outlet": "Alexandria Echo Press",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-30T18:08:56+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Todd County",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "dcb1d747d723",
     "title": "Navajo Nation president says child died from influenza before Christmas",
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPT0Y0Z0hDeVROTVB3aHBvY3NEWGNfUFpHQTYtMjVZUFJ3SzNHREFadXJrQmZJUHBmNHJRN1RlazBWWndqdWh0SlpZd3FqYTAwVm9kaGV1dHZzSWJBQWdhNGl0UXRTY3ZwNHM1MkswR1lQOWc5S2RxNDVMS0xSN2ZlTGg5emlvMkFLMkNYNzh3elp5OExNbUtvRnN5dm5lc3ZJSnZZWEdIbnJSeEk1enFKdG9pT0t5VWlpd3dQakNRNklkQ29MdDFjeV9TVGlJN21yRXRtdjNoei02cE9JNEF0eTIwSjFDcVVtV0E0anp4U3FEZw?oc=5",
@@ -666,32 +690,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.0
-  },
-  {
-    "id": "22d72386aae6",
-    "title": "US CDC reports 23rd measles-related death in 2026",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdi0teVhFaUNidkVkVjAyZC1xeUhmZC1UX3Fxb3RIVGFOS2M2bGFMLWlfZGpuUFVSdlZPVi11YWczdEpCWmVEWFJpNVVrMW1SdW0tNDhLQzZXZUZMQzF2MHlRVnZna1dYRV9kVnJHXzZ5cWhUTHVNaGZCcDE3amRvZTZtWWtqNVkzNnVqYkszQzZqdzVPR0J2aGdoU2lKREk4M19oVERiY1Fvcl9PYzl2cjh6dTNxZnJN?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "tier_w": 2.5,
-    "published_at": "2026-12-29T19:35:22+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 10.75,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "mortality",
-      "policy",
-      "us",
-      "death_update"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 10.5
   },
   {
     "id": "aa37433bf501",
@@ -739,6 +737,29 @@
     "base_score": 7.0
   },
   {
+    "id": "eba8ce6c8f8d",
+    "title": "Alberta COVID-19 cases surge as doctors warn of mounting pressure on hospitals",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aWHdPSm9zcHRwb3VjZlpiV3d3S2VrajhOWmpjOWx6VmdObHZ3SFFqNWdZaGJHY1lGbU9XaFZKN19LeWUwNHhXYnd4RTVRUlpuTDlnODRjeGhqaHpPMXlCa0tiRndzVGlFNTF4QnFiYk1Eb251SG0ydHlaWTF1QQ?oc=5",
+    "domain": "globalnews.ca",
+    "outlet": "Global News",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-29T23:00:08+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Canada",
+    "score": 5.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "f597e8f6dcc2",
     "title": "As Mpox Clade Ib Cases Rise in the USA, Treatment with NV-387 Oral Gummies Shows Promise in a Phase II Clinical Trial - Phase IIa Stage is Successfully Completed with Demonstration of Safety and Tolerability",
     "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPNThUbl9VRERQenU5U3pKUml5UUkxZTZTMVlaeWRkOXp3TU4wWWxxMG9RcDlMVFgwSHhvT0ZkYUc3Z082Q3FxenJfdzAzc0xXUEYxeXJVdkhKZHh0eXZLNjJKX1ljV1pQX0dTcHdGQXNzX1l6MEtOR0hBaXItbVlZM1NMUk9WZEVXQ1pnV080OFI3N1B6blhrZFlkemFTZ1UtYmpEWGlPeld3d2ZCSmJPSTVITXZBNndROXNyN1FUWmYzU0lWazk5amhlNkRkQmV4RUNxY3ZtNW80azVRNEhWT1BjTGV1ZlhLQkh5ak5JbGlld2V4OEtCcDV4V1Fsak9RdkRFSjR5ejdmT2NmX3ZPYzgydnF1RHBXc0I2MDF3UzlsNlIzT0RCbW5mQ0hMX2tucHl3VUNOYm9abWlyRDVXYXRSaXRRbklzWEZmLXpoY1pIME02eEtiMzJ2Snd4cmFyaWc?oc=5",
@@ -761,29 +782,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 7.0
-  },
-  {
-    "id": "eba8ce6c8f8d",
-    "title": "Alberta COVID-19 cases surge as doctors warn of mounting pressure on hospitals",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aWHdPSm9zcHRwb3VjZlpiV3d3S2VrajhOWmpjOWx6VmdObHZ3SFFqNWdZaGJHY1lGbU9XaFZKN19LeWUwNHhXYnd4RTVRUlpuTDlnODRjeGhqaHpPMXlCa0tiRndzVGlFNTF4QnFiYk1Eb251SG0ydHlaWTF1QQ?oc=5",
-    "domain": "globalnews.ca",
-    "outlet": "Global News",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-29T23:00:08+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Canada",
-    "score": 5.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   },
   {
     "id": "7c8ea727bc5d",
@@ -828,6 +826,30 @@
     "ref": "",
     "topic": "",
     "base_score": 4.5
+  },
+  {
+    "id": "7b502351f302",
+    "title": "Eight confirmed measles cases in Hardin County",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMEowVmpOWWozNTl0OF9aT3pJMkNDX3FpWVFDUXhVVERBME1pVVVLQlo0cDktcmRMczZ3c1lneFZEVUF5c3FFcnc1ZHppbWhqZ2NNaXpITTdJS0Y0RndBc1FpMWhmRERCVXRuMUlNUThnc2xmZHBRa0ltb0thMnZIZUJQR29Dd0ZoUzdrNG5UUFFnUQ?oc=5",
+    "domain": "blufftonicon.com",
+    "outlet": "Bluffton Icon",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-30T16:00:55+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Hardin County",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
   },
   {
     "id": "9eaefe736b6b",
@@ -875,30 +897,6 @@
     "base_score": 3.0
   },
   {
-    "id": "b9df7a6afbd6",
-    "title": "US measles death toll rises to 23 amid worst outbreak in 35 years",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yMndRQUVVc0l4b29xY2d4RVNfRzJTSUh4MlNnTE8yWG5OTUtKSEZYWXJ1ckpBam1WOXUwYXVaNENnYTdFdF82QzJMR0hwZFRXeHYzb1BjX3YwWFdw?oc=5",
-    "domain": "sharjah24.ae",
-    "outlet": "Sharjah24",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-30T16:23:32+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.0
-  },
-  {
     "id": "70013d71bb2c",
     "title": "The future of AIDS relief program PEPFAR : NTX Now",
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMXZaVUdZWmVyLUduVjExNmlpc1RHWmUxZWk0S2lWRzVnU0UxUkIzajRrdmdzUnlZejRUbjZpOEtuckRreTAxb2QzSlJ3TmRCNG43Z25UX29fVEZfcTNIWmU0cmRWSTZGcG5DTkNlRnBLR21WSmpyeEV6NURmRTBtaEZVcFhqSnhxRlJCeVlfQVRaTkxSMmR4ZklibE5yYXlrQ1NhbjhpUlVCS096aG5IanVPRF8wYjlxZXZVM1Z3MWIxYUtlZ1pkeUlRaEJNRm1oRjlvb0FxanVXQ0pl?oc=5",
@@ -918,6 +916,30 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
+  },
+  {
+    "id": "a4a667bb17da",
+    "title": "Cholera outbreak kills seven, hospitalises 201 in Nasarawa",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeWJYYlpEQ0tDSXUzb1N2ZXJwV0JaekxPOUJac1hBUXU3WkJSUng5U3FkZzRucUdJcnRJVklkS2t2VXZkNmllOWxNTDA0UXYxeW1DM1JEVXpmdUpNZGtIUXN5eDlMaTMycURWZHBXcm55OUxCRjNsLUx6LTE4M0t2OExKaUFaRnhWUjRNTVo1cHA4YUMyV0ItY0ZR0gGfAUFVX3lxTFBmXzBsaWZHOTZCVzNYYWtRQlMtZVRKX0t3QTlocUgwdzRMMVVGTDl1eHMybjJjallrQXR2em1Md051M1VBOVJKQm9JVDFyWFJVM1NXS2lRVXUzbl9ncVltZEpwVVhJTHdERThDMXdzTTBzT0dFVThQWThlcG1RcWdJbEVORkZPU21NS2h6R0RzZXRtUGFvQ2ppa1ZwaElDMA?oc=5",
+    "domain": "vanguardngr.com",
+    "outlet": "Vanguard News",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-28T06:56:41+00:00",
+    "pathogens": [
+      "Cholera"
+    ],
+    "location": "",
+    "score": 9.0,
+    "is_novel": true,
+    "related": 6,
+    "score_reasons": [
+      "mortality",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
   },
   {
     "id": "c90e0a5f8e8f",
@@ -941,98 +963,28 @@
     "base_score": 4.5
   },
   {
-    "id": "205e03b4b943",
-    "title": "Flu complications can send children to the hospital, doctor says",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX1ZHS05SZzJ3RTItcGJhTXlhT1Z3TTNvNFFwVE5pVWluZkFnVUZCaHQ5WHNveUhQSlJKWGpRajFmMndFNnJVcEw1YTFHelBNQVZhZ3gxd3hiRjZwUGFTN2VZUkhORHJEejdvUVNXczE3eTRMaXFnNmVKb0d5cHo3RVRRUGFZQ1Z1TEtOX1d6MDBzZ2gzQ2fSAaoBQVVfeXFMTWRKYUF0aW45aU1zcU5FOHo2dUwxN29NY1Vpdl9FdkNBNTFRUkI5Z1pCTDVzU0JnNWN4Vng3aGdkdVpyQlVJMFhMRlFMX3U3VVhWb0RzNzFYNU02UER1ZDNWV25md3BSUjBlVnJLSGx0VjVYZjdFcF9mNlE4ODA4SHJnZkNiUl9lODZrVWxuak9aeUljeE0tYjVsYmdjRXR5Njhxcmg0ZFFNS1E?oc=5",
-    "domain": "wbbjtv.com",
-    "outlet": "WBBJ-TV",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-30T00:00:00+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
-    "id": "d7e2ef51b6bc",
-    "title": "FCTA reports 21 suspected cholera cases, three deaths",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pNVN1YjJCcVdyMGY5SnpuODVYYk5vYV9EckhxU0lJbXU3aGxrcUZ5dGEwZ2c5UnpBaXpES0JFX1hNMk9xRTc3ZXFxdVUxc2ZQOHdBOEFLLUhCdGdzSENOS0FJR090X3JnYlNrUUlYUUtNQnVmSE5DQmtMRzRMUQ?oc=5",
-    "domain": "punchng.com",
-    "outlet": "Punch Newspapers",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-28T20:17:44+00:00",
-    "pathogens": [
-      "Cholera"
-    ],
-    "location": "",
-    "score": 5.75,
-    "is_novel": false,
-    "related": 5,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
-    "id": "fb1052e562ee",
-    "title": "Kano CDC Disputes PREMIUM TIMES Diphtheria Death Figures",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT1RhY0Qtb2VuWVYwbUl5NFRxbUZ0eXdVb2t2Ylp1cVRIdlVIVm9mQkd1d19HLWNzMVJHZE9Md0RITFNjYXBaTFVvR3dOOEtFd0JHLU9iQmttZEV2bzNhQVdiZmtvOHhYOXRKblVPekJhR01oaW9XbkthTFN5Yy1vYkVoV2d2Zw?oc=5",
+    "id": "d7899e60fb47",
+    "title": "Festive Season: NCDC Warns Of COVID-19, Influenza Risks",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOUlpUGduR1BueGJ0clp0MTJjZkViNDZHdDRqdllyS0kyTDVLOVNXYUt1S253YXVJYzBtZ1piV01aaEd0eFZNZE9lUFBoOFpLTEx5b080RnpQNTNHaFlMMGY1TnJtemNySzlkZDdwbXpkYk9Zb3B0OU14c19DZjJzd1Nn?oc=5",
     "domain": "leadership.ng",
     "outlet": "LEADERSHIP Newspapers",
     "tier": "national",
     "tier_w": 2.0,
-    "published_at": "2026-12-29T04:08:15+00:00",
+    "published_at": "2026-12-30T15:18:39+00:00",
     "pathogens": [
-      "Diphtheria"
+      "COVID-19",
+      "Influenza"
     ],
     "location": "Nigeria",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
-  },
-  {
-    "id": "0397204c1c20",
-    "title": "COVID-19 is gaining momentum again in the Kyiv region; a fatal case has been recorded",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMU9VWHNIWTAzSmdfelJQQmxDTzJDWTMxU3VZamdlQ0dsWThiWUlyLW9DRDVfeUJEOGNHaEpRZ2Rxcm1NTkNkRjJlT0xzLTVYV2pMcW1sTFhJMEhsVWFmRDA5bGpOSEJHWC1iZVZCenhCN2NyRzZVZTdmS1U1eHVhZ0R1MjViWFlRaWIxMzJUMmFJa180SE5EWXROR0tLcFNwMWVuVkszLUhmcjjSAaoBQVVfeXFMTU9EaHZmU3k5MjMtS1BlVWNGTThUbkl6eF9RWEdfampaZnpNdG9mZGN5OF9oOU8tLTRPbDdZV1hkQUdIeVZtSEItXy0tOVBKTGx3Tk9HZXo1UjRjemtyVlBOcFB4TnpZaFpJcl9EQVNRV0t1Wmc3X2VhSWpPc19wWkhZWkJuaEpjRldoVlVlWUI0V1pKSDA4RWFyR1N3VFdBakp0ZWMtbmZuUHc?oc=5",
-    "domain": "unn.ua",
-    "outlet": "Українські Національні Новини (УНН)",
-    "tier": "other",
-    "tier_w": 0.0,
-    "published_at": "2026-12-29T12:16:25+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Ukraine",
-    "score": 5.5,
+    "score": 5.0,
     "is_novel": true,
     "related": 0,
     "score_reasons": [
-      "mortality",
       "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 5.5
+    "base_score": 5.0
   },
   {
     "id": "bd61c6947105",
@@ -1060,6 +1012,78 @@
     "base_score": 7.5
   },
   {
+    "id": "22d72386aae6",
+    "title": "US CDC reports 23rd measles-related death in 2026",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdi0teVhFaUNidkVkVjAyZC1xeUhmZC1UX3Fxb3RIVGFOS2M2bGFMLWlfZGpuUFVSdlZPVi11YWczdEpCWmVEWFJpNVVrMW1SdW0tNDhLQzZXZUZMQzF2MHlRVnZna1dYRV9kVnJHXzZ5cWhUTHVNaGZCcDE3amRvZTZtWWtqNVkzNnVqYkszQzZqdzVPR0J2aGdoU2lKREk4M19oVERiY1Fvcl9PYzl2cjh6dTNxZnJN?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "tier_w": 2.5,
+    "published_at": "2026-12-29T19:35:22+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 10.75,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "mortality",
+      "policy",
+      "us",
+      "death_update"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 10.5
+  },
+  {
+    "id": "a27522ec3368",
+    "title": "UKHSA issues 'stay at home' warning amid rise in RSV cases this Christmas",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdXBiQi1BMTF3bW9ZU0kwLWhCLWpBTHVZME1PNHk3eENyU2J2M2dDdE04TFNvTjVDUVZicVJQV0NfT2hSTE1JTUJTX01BdjY4T3dBMmNEVEViTllPQjVZYlV4dmRRSEZCOFk2VWhxMkRVRWdZM0lId28xYld1eTlTYzg2eG1sdHIxM2dj0gGQAUFVX3lxTE1Md2dLSnF1M205aWZxLWxZbS1xeS00dFIzWWhTQ1BFa0Q5OEFwLTBhOUl2STVPVl9Xekp4U0ltNm9Sb21oemhZNDZDaVZGdjd0eDVZV2VkNUI3eU1RYUctU1plUjRjeERXZHdmQ0tZeHZiVkNVY2YyZ3NZSkstMkl4S29HbnVaaFNiQndCcDJINA?oc=5",
+    "domain": "liverpoolecho.co.uk",
+    "outlet": "Liverpool Echo",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-27T08:09:00+00:00",
+    "pathogens": [
+      "RSV"
+    ],
+    "location": "United Kingdom",
+    "score": 6.5,
+    "is_novel": true,
+    "related": 2,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
+  },
+  {
+    "id": "edb4d2c78168",
+    "title": "Common flu vaccine misconceptions debunked by Wisconsin medical experts",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTVBCUHFCc0IyRGpNSkVoSGhYeUFKM2d0TnNTN0R6NjVIV05CUjhNX3l5YXRnbWctcmxWTU1Rcm1KWkVGYlpiZUUtLXVmT1hVR1d1ZVZCV1l0S2dIdTUyRUd1Ml95aG05UGQ2UGowTnNCYzl5ZTlmM3ZfNWF5bFpoTjJ3b21ITjRHYnhicXVwdGVydWoyaldycVEtNUlRX0NiUG5udHljc2VIR2ZjaDJKcjdIWGQwY29JYnJUTkNHLTR3akJlV0NuVlV3bEVoZEZ2Uml2TWhWSGo0Z3hyMWlxSm4ycGpHcVl3UFFv?oc=5",
+    "domain": "wqow.com",
+    "outlet": "WQOW",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-29T16:23:00+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "Wisconsin",
+    "score": 4.75,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
     "id": "ced06c762913",
     "title": "Mpox cases continue to rise in Alaska",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wamQyRE1aUVB3X3ZsSy1zeXdtVUJSWXlZd2gxUG9LM1dYZWtIcm5IVTVuM3dOd09QX2Z1U2VKSkotMW5SMGxIdHc3TTV0NWdVdE85YnptMHlJaE5uTERCalR2cXZEVTR1OFV6RUpiM1FhdVhvc3dlTklhRThPSTg?oc=5",
@@ -1084,27 +1108,25 @@
     "base_score": 7.5
   },
   {
-    "id": "a27522ec3368",
-    "title": "UKHSA issues 'stay at home' warning amid rise in RSV cases this Christmas",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdXBiQi1BMTF3bW9ZU0kwLWhCLWpBTHVZME1PNHk3eENyU2J2M2dDdE04TFNvTjVDUVZicVJQV0NfT2hSTE1JTUJTX01BdjY4T3dBMmNEVEViTllPQjVZYlV4dmRRSEZCOFk2VWhxMkRVRWdZM0lId28xYld1eTlTYzg2eG1sdHIxM2dj0gGQAUFVX3lxTE1Md2dLSnF1M205aWZxLWxZbS1xeS00dFIzWWhTQ1BFa0Q5OEFwLTBhOUl2STVPVl9Xekp4U0ltNm9Sb21oemhZNDZDaVZGdjd0eDVZV2VkNUI3eU1RYUctU1plUjRjeERXZHdmQ0tZeHZiVkNVY2YyZ3NZSkstMkl4S29HbnVaaFNiQndCcDJINA?oc=5",
-    "domain": "liverpoolecho.co.uk",
-    "outlet": "Liverpool Echo",
+    "id": "8fb78d43d224",
+    "title": "Lewis-Upshur Animal Control Facility holds free vaccination clinic at Lewis County Park — The Weston Democrat",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcU4xTlN6RVJINmFwdGVjckhicFgtcmYzNlpFV2IzZFJBOGRQTzJHMDdpbkNmU3BNbExNNHR5WHIzeER1VUhJbC1VQWtKQlExSHlSNmdMLXMtZ1d3VHUwOE52Z0d4WThBdTVaQjRPdS03T0RmTXJKZzNnYVNSY0FKR0hvN3QxRFlaUW5HQng3akFDWVZiUkVBZkJGcXEwLS1VYlliMnczZGo0WTFQeldoZE5VQXV1azMzVFlwSHB4QkVveE11cVdTbC1n?oc=5",
+    "domain": "wvnews.com",
+    "outlet": "WV News",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-27T08:09:00+00:00",
-    "pathogens": [
-      "RSV"
-    ],
-    "location": "United Kingdom",
-    "score": 6.5,
-    "is_novel": true,
-    "related": 2,
+    "published_at": "2026-12-27T23:23:06+00:00",
+    "pathogens": [],
+    "location": "Lewis County",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
     "score_reasons": [
-      "novel"
+      "us"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 6.0
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "1a541b8b1695",
@@ -1152,27 +1174,6 @@
     "base_score": 6.0
   },
   {
-    "id": "8fb78d43d224",
-    "title": "Lewis-Upshur Animal Control Facility holds free vaccination clinic at Lewis County Park — The Weston Democrat",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcU4xTlN6RVJINmFwdGVjckhicFgtcmYzNlpFV2IzZFJBOGRQTzJHMDdpbkNmU3BNbExNNHR5WHIzeER1VUhJbC1VQWtKQlExSHlSNmdMLXMtZ1d3VHUwOE52Z0d4WThBdTVaQjRPdS03T0RmTXJKZzNnYVNSY0FKR0hvN3QxRFlaUW5HQng3akFDWVZiUkVBZkJGcXEwLS1VYlliMnczZGo0WTFQeldoZE5VQXV1azMzVFlwSHB4QkVveE11cVdTbC1n?oc=5",
-    "domain": "wvnews.com",
-    "outlet": "WV News",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-27T23:23:06+00:00",
-    "pathogens": [],
-    "location": "Lewis County",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
     "id": "5fefccac6e40",
     "title": "India’s new TB vaccine aims to address BCG’s limitations, targets 2031 launch",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CMXRYMjFMLWYxbkxKT2JaYVVkVUh4QlJVdjVLanlQT080Q0lxQTZ1bk5id3NHTE05M3R6cHRNWXF3cHdTYWJyclo1NHliVlNYV3NkakRzMVFiSmFaQ2VtSnZR?oc=5",
@@ -1192,6 +1193,27 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
+  },
+  {
+    "id": "4f73f5daf969",
+    "title": "2026 Vaccines Highlights: Top 10 Most-Read Stories on Contagion",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV3JhMjNfVVZCYzBrTXJQSVJkbGI1Nnpldm9pdUktZExYWkRPd2V2Wm15MjRDbjAxUlhnanZibUViT3ZPVk9SNm5Ua0hxa3BreTRWNC14Q0taNVhoUGY5SU9mM2lCUU5FZk1rS09ha3NJX05yZVFoWmhoX1ZxWUxUYllKUFJSdmdpdUxlSQ?oc=5",
+    "domain": "contagionlive.com",
+    "outlet": "Contagion Live",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-27T11:09:33+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.75,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "6ab796a24b8a",
@@ -1219,49 +1241,27 @@
     "base_score": 3.0
   },
   {
-    "id": "c324b76ad716",
-    "title": "Measles cases continue to rise in southwest Missouri",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMWJVMmpCaFo4eVUzbUE0Mk9CTTNYX2xkYzhfaGxvUFViQlU5ZTA3M3ZmRThXbzY1OFY3dE1ZTHUzcDZOSGw3V2RfMEozeUNJaWJDZlBObUVZZVdFYjlwRFlmUC1zd1UxeHpYYXR6NXA2NGdwbk1jTExGaXRpNDRldlZ6RmhrR2N1di16WEZWVDltdHNlU0M3MUtuS2RWT1dsWlVqRU5zeVdQR1V2RGNSejc3MnVtSll6T2g2X2NPVFlrTWtLRUE?oc=5",
-    "domain": "news-leader.com",
-    "outlet": "Springfield News-Leader",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-30T09:52:00+00:00",
+    "id": "254942fc8d4f",
+    "title": "Western Cape accounts for majority of South Africa’s diphtheria cases",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOHdsbG83bnlKWFhaMGZPR20tZnFFNkgtRmg0dFo1WlRJejB1MXdqd1lkcUdoZUJBZmVXNk10THNrZ1RhUXpCQ1NUT0hxMy1YVlFRekFiVTc5djh0WVhpUU9KMDF0cV9NczRlZzBSTlFnMjFxRTZ1V0dGZkhkOUNTMHBRMU1OLVRWS0tud2dmWG1aQXlCekM3WF84el9qc3E4d0YtQw?oc=5",
+    "domain": "capetownetc.com",
+    "outlet": "Cape Town ETC",
+    "tier": "other",
+    "tier_w": 0.0,
+    "published_at": "2026-12-28T08:30:32+00:00",
     "pathogens": [
-      "Measles"
+      "Diphtheria"
     ],
-    "location": "Missouri",
-    "score": 7.5,
+    "location": "South Africa",
+    "score": 3.0,
     "is_novel": true,
     "related": 0,
     "score_reasons": [
-      "us",
       "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 7.5
-  },
-  {
-    "id": "4f73f5daf969",
-    "title": "2026 Vaccines Highlights: Top 10 Most-Read Stories on Contagion",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV3JhMjNfVVZCYzBrTXJQSVJkbGI1Nnpldm9pdUktZExYWkRPd2V2Wm15MjRDbjAxUlhnanZibUViT3ZPVk9SNm5Ua0hxa3BreTRWNC14Q0taNVhoUGY5SU9mM2lCUU5FZk1rS09ha3NJX05yZVFoWmhoX1ZxWUxUYllKUFJSdmdpdUxlSQ?oc=5",
-    "domain": "contagionlive.com",
-    "outlet": "Contagion Live",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-27T11:09:33+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.75,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
+    "base_score": 3.0
   },
   {
     "id": "cf35057831dc",
@@ -1308,6 +1308,29 @@
     "base_score": 2.0
   },
   {
+    "id": "d7e2ef51b6bc",
+    "title": "FCTA reports 21 suspected cholera cases, three deaths",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pNVN1YjJCcVdyMGY5SnpuODVYYk5vYV9EckhxU0lJbXU3aGxrcUZ5dGEwZ2c5UnpBaXpES0JFX1hNMk9xRTc3ZXFxdVUxc2ZQOHdBOEFLLUhCdGdzSENOS0FJR090X3JnYlNrUUlYUUtNQnVmSE5DQmtMRzRMUQ?oc=5",
+    "domain": "punchng.com",
+    "outlet": "Punch Newspapers",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-28T20:17:44+00:00",
+    "pathogens": [
+      "Cholera"
+    ],
+    "location": "",
+    "score": 5.75,
+    "is_novel": false,
+    "related": 5,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
+  },
+  {
     "id": "cca0ca67f824",
     "title": "DOJ should investigate USAID's funding of left-wing groups: Schmitt",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTdBaEtUcEtRNmxLNDJDLTBkVi00OWxLS1BRdkp2NVhqSVU1YWZ0b0NYTGFwNVlIQXJXc3NxRXJ5bmlxVkVTNTY3SDZPOTEzTjQybW56TTJzYlhWeWJ6ZW1kei1uT3lFdGp1RGRmdVhIU0c2U0NMcm5TbUFQSWZMT0pWMDB5OXE1ck1ZZVJTenZnZGotSkk5eVJDeWU?oc=5",
@@ -1330,28 +1353,28 @@
     "base_score": 5.5
   },
   {
-    "id": "4ba74c9d1396",
-    "title": "COVID and flu cases on the rise this holiday season",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjMxTFc1eThqQThjenpVV09NSXUyS0hTb0t0MUlrQ0hERjl5N0FOd3UwdmVIZ3g2V2FGQ2JZbVY4Nk1LNWpoVjduTjRtLUJyUTd4elhyZEczWWRnbHRRajl1czJKcEtMS3o5N3ctU2VycDY3YWpYY3VSOFhIWUNISlhUNTNLeDdfUng1eVFvaWh5WmV3N2wtSWdKV3JlYlloajM3SGkyQ1I?oc=5",
-    "domain": "clickondetroit.com",
-    "outlet": "ClickOnDetroit | WDIV Local 4",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-29T21:52:47+00:00",
+    "id": "0397204c1c20",
+    "title": "COVID-19 is gaining momentum again in the Kyiv region; a fatal case has been recorded",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMU9VWHNIWTAzSmdfelJQQmxDTzJDWTMxU3VZamdlQ0dsWThiWUlyLW9DRDVfeUJEOGNHaEpRZ2Rxcm1NTkNkRjJlT0xzLTVYV2pMcW1sTFhJMEhsVWFmRDA5bGpOSEJHWC1iZVZCenhCN2NyRzZVZTdmS1U1eHVhZ0R1MjViWFlRaWIxMzJUMmFJa180SE5EWXROR0tLcFNwMWVuVkszLUhmcjjSAaoBQVVfeXFMTU9EaHZmU3k5MjMtS1BlVWNGTThUbkl6eF9RWEdfampaZnpNdG9mZGN5OF9oOU8tLTRPbDdZV1hkQUdIeVZtSEItXy0tOVBKTGx3Tk9HZXo1UjRjemtyVlBOcFB4TnpZaFpJcl9EQVNRV0t1Wmc3X2VhSWpPc19wWkhZWkJuaEpjRldoVlVlWUI0V1pKSDA4RWFyR1N3VFdBakp0ZWMtbmZuUHc?oc=5",
+    "domain": "unn.ua",
+    "outlet": "Українські Національні Новини (УНН)",
+    "tier": "other",
+    "tier_w": 0.0,
+    "published_at": "2026-12-29T12:16:25+00:00",
     "pathogens": [
-      "COVID-19",
-      "Influenza"
+      "COVID-19"
     ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
+    "location": "Ukraine",
+    "score": 5.5,
+    "is_novel": true,
     "related": 0,
     "score_reasons": [
-      "us"
+      "mortality",
+      "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 4.5
+    "base_score": 5.5
   },
   {
     "id": "e425c75bc476",
@@ -1373,28 +1396,5 @@
     "ref": "",
     "topic": "",
     "base_score": 2.0
-  },
-  {
-    "id": "31ba0cf90b59",
-    "title": "Rift Valley fever outbreak confirmed in Free State as farmers urged to vaccinate livestock",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMVJsYzU0aGh6anVSU3NhbTdBUkZIX0ZFdDBvamoxdXV0Yjh6LW0wRHZWNE5HRnZGVGlSM21EckViX0pnUU5BNGxhUHRPUmJPRy0zTTZhTlk5Ty1hY2hyRThYNm5vemxybEJjRUdQLUpzSGt0bktUQzBhV0RNY2RSSVYxUlhCekpEeXE2ZDBWVzhSQkNoN2dhRDUxX2JPLV9IRXdsQXNnbzlXNVJSQlp0OElGM0ZZay1uOUt6Y2xQNDMyVmxrcFd4TU9vdUFhb1hvdjgzc2VZZw?oc=5",
-    "domain": "iol.co.za",
-    "outlet": "IOL",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-27T02:01:15+00:00",
-    "pathogens": [
-      "Rift Valley fever"
-    ],
-    "location": "South Africa",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
   }
 ]
