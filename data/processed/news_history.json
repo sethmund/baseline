@@ -202,6 +202,24 @@
       "topic": "policy"
     },
     {
+      "id": "30e1b64e1fe0",
+      "title": "Kentucky doctors urge vaccines as flu, RSV and COVID-19 cases climb",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM0VsLW16NFFaaTMxeGNQdjRVSWwzd3dkeV9LcV94SmtXVXdtU1gwOWpxY1A3U3U5RDBaNHJHUHBpV0JFejdHYmxka0pHX1p6bGllZ003RlBoMVFfOTFtU2JoSVlFaWJqVXQyTTRrSVRsU1pPaHhWektfR3RjV3NPNnFvbDI0VTQ?oc=5",
+      "domain": "spectrumnews1.com",
+      "outlet": "Spectrum News",
+      "tier": "local",
+      "published_at": "2026-12-29T22:06:00+00:00",
+      "pathogens": [
+        "Influenza",
+        "RSV",
+        "COVID-19"
+      ],
+      "location": "Kentucky",
+      "score": 4.5,
+      "related": 0,
+      "topic": "policy"
+    },
+    {
       "id": "4ba74c9d1396",
       "title": "COVID and flu cases on the rise this holiday season",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjMxTFc1eThqQThjenpVV09NSXUyS0hTb0t0MUlrQ0hERjl5N0FOd3UwdmVIZ3g2V2FGQ2JZbVY4Nk1LNWpoVjduTjRtLUJyUTd4elhyZEczWWRnbHRRajl1czJKcEtMS3o5N3ctU2VycDY3YWpYY3VSOFhIWUNISlhUNTNLeDdfUng1eVFvaWh5WmV3N2wtSWdKV3JlYlloajM3SGkyQ1I?oc=5",
@@ -1812,6 +1830,40 @@
   ],
   "Dengue": [
     {
+      "id": "551f71d0e644",
+      "title": "Dengue cases in Sorsogon rise to almost 7,000; 38 deaths logged",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEhkTjgxbUNkeUJ0bzF0YWVibnZVN3BhbFpkUlVRb0RuM2RFbm8wOERKaFg0M1VRUEsxTThLUVdBU1Etb0tzUGJUM2FKXzdmdFNab3ZEeWlHQ1lpZUdMenFlUlRkYkh3MlFVM3YxNlpwdEY2WFRndTVlcjFuRUQ3SXdlQ01yX3NUMHZNX1ZqSW1LWTh3V1JQeW5WTQ?oc=5",
+      "domain": "tribune.net.ph",
+      "outlet": "Daily Tribune",
+      "tier": "local",
+      "published_at": "2026-12-30T12:29:45+00:00",
+      "pathogens": [
+        "Dengue"
+      ],
+      "location": "Philippines",
+      "score": 7.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "6ab796a24b8a",
+      "title": "Ebola scare, Nipah outbreak, viral fevers and dengue kept Telangana’s authorities on alert in 2026",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV1dQaUFjMWswenZXREJMdmV3S01aUkVYOXJ1Vm5BS0V3ZjY3QUNHQlZTcWYwLXpzT3FjZUFYUENwNXpfQThCU0RNZ0wtR09VV0lDcFhFQW5MMmVDQWJLaE9sSkpTamhXa0tLREdHZE8tMk1vSkZnMDR2djZpQzdxb294NHlFcnpqN2c1OEowTkxBZDgxVS1EOUtPNGp5aTR2YTR3RU84VGJIVmZQZlY2UTFZRDdvZ2Jjd0NvLW5Ld2JVYk1LbTJPMnBjTXdscjBWRm9uVA?oc=5",
+      "domain": "newsmeter.in",
+      "outlet": "NewsMeter",
+      "tier": "other",
+      "published_at": "2026-12-30T11:09:43+00:00",
+      "pathogens": [
+        "Ebola",
+        "Nipah",
+        "Dengue"
+      ],
+      "location": "India",
+      "score": 3.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "edebd646bb08",
       "title": "El Niño in Ecuador: causes 108 deaths and 53% more dengue cases, 70% of the deceased are under 20, warns UNICEF",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObVRWT2ZleEg1ZllmUkhiTUNTWnU4V2U3ZzAzbFZYdUFJWXZ5YmFRWW04dVpGRWQwM2p3ZVRKbDh6cW9JUUJKd0piX1RLUDFVbndiaUw0YTFMNV96VmgwOFJIYzg5ejQyOGN1ZmFGMTBLSFhvYjA2bkUzZTBTWmpSbFFzekZFVEdDZi1Eb2NwQ3RSd2dUWU95VGtZejV3R0lLcWlkZEEyWExyOTVvOTZEbGpkWHVXNG9PVl8tWk5HRFRpYWhoNTBvc2tQTWxIS3gyLWpfcHFOLTlOSUc4am0xQkJZOXlFbjFyTXfSAe8BQVVfeXFMTnFxa3JrTzFGV1I0ZV9iTlFaeUV2UXBZSGsyQVRXVUNoMlBXMHp2TzVuV3lpYlFHcmNvNWtob0JfOHN1ZVAzUnRFbjRYS0pXVEg3dVhFbEM3cU1jT3Mza0RKeGtEMGFLcFNZcTlpdUZhNjMtSW1uZElTalBoVWJZY2ltR29RMl93cFJzYTJQNWxyRm56R2ZGOTVfRVpTU2VySmlsS1lGazY5eXFHRFYtWnJZYUktdFpBeDdGcTYzSmxVaTZQSHJ3OURhSlh1dW9PdU5McHBaMGZBNkJzMG04cWJ0ekw1ajNJQTdXd1BDeWc?oc=5",
@@ -2466,6 +2518,24 @@
     }
   ],
   "Ebola": [
+    {
+      "id": "6ab796a24b8a",
+      "title": "Ebola scare, Nipah outbreak, viral fevers and dengue kept Telangana’s authorities on alert in 2026",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV1dQaUFjMWswenZXREJMdmV3S01aUkVYOXJ1Vm5BS0V3ZjY3QUNHQlZTcWYwLXpzT3FjZUFYUENwNXpfQThCU0RNZ0wtR09VV0lDcFhFQW5MMmVDQWJLaE9sSkpTamhXa0tLREdHZE8tMk1vSkZnMDR2djZpQzdxb294NHlFcnpqN2c1OEowTkxBZDgxVS1EOUtPNGp5aTR2YTR3RU84VGJIVmZQZlY2UTFZRDdvZ2Jjd0NvLW5Ld2JVYk1LbTJPMnBjTXdscjBWRm9uVA?oc=5",
+      "domain": "newsmeter.in",
+      "outlet": "NewsMeter",
+      "tier": "other",
+      "published_at": "2026-12-30T11:09:43+00:00",
+      "pathogens": [
+        "Ebola",
+        "Nipah",
+        "Dengue"
+      ],
+      "location": "India",
+      "score": 3.0,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "e51bc17b7e1e",
       "title": "Ebola Outbreak Passes 14,000 Cases as DRC Deaths Top 7100",
@@ -3280,6 +3350,22 @@
   ],
   "H5N1": [
     {
+      "id": "3c282e654cb9",
+      "title": "Update after birds culled amid bird flu outbreak in Herefordshire",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMXcycTRfZEtSOUExYmhCVUNwVU13Qjdnd1NkcVMxbXh3WXdsUmZvanVQSHRIUE43YUZkZ0E4ZFZFT2E2eE9pWXZ1YjNVdC1zcHBRZ3IyVlNlaDZWN2UyRGN0azZEZWhjTkJhMnlOanpxYkhxaE5Mc2JoQVNRWlYzU1BwNFNibU9vVUNvc2RIRWZ2MTg?oc=5",
+      "domain": "herefordtimes.com",
+      "outlet": "The Hereford Times",
+      "tier": "local",
+      "published_at": "2026-12-30T12:05:42+00:00",
+      "pathogens": [
+        "H5N1"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "ecfd7042d5e7",
       "title": "Bird flu confirmed in Kochi after crow carcasses found",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdndmS25pckg5aWtQSVFXYTZSNU9WR0d1Yl93UWdveElPOTNIVTQtaVZKQXV2WVA4dnhUbHdzZGM0T1E0dW1aaUlCTmRXazZXQTBfSTMzUVcyOGFTeXpxd3RrRXdDaUlOaDF2SnRDYzI2anBDOHZnaWN6U0F6UHZrQlYzMlN2YmtfeDlWRENqVXFmWUF3UFZ5eXRJMHYxTmdvQ29qOG8yUU5Kdm9vdlJ3MDRJbUF1RWFraHBCedIBwwFBVV95cUxNazhidmEzWE4wTkNlQ1d2ak9VRVVVajRqRmVydjhJSi05Q2FnVzJId3NHSy1JNDBMazRadENjT1UzZ1FSM2xCVEVDZzBFajI4dnNLWGQzcl9UcHVZeGhMeDJuN3JvNmZ1enI5UmFhZGpWVUd3bmRKNS0yeFBEZEZweW5yVFl2QVFQbXF2bkhoNUxjRlU1ZkE0djJtblhmd0dEdzM5TTg2SUdZZ25MS0Y1VUJPZG5sSkZDTG1VblRVdldKWXM?oc=5",
@@ -3758,6 +3844,22 @@
       "topic": ""
     },
     {
+      "id": "719b28e931c4",
+      "title": "World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5",
+      "domain": "leadership.ng",
+      "outlet": "LEADERSHIP Newspapers",
+      "tier": "national",
+      "published_at": "2026-12-30T10:25:20+00:00",
+      "pathogens": [
+        "HIV"
+      ],
+      "location": "Nigeria",
+      "score": 5.5,
+      "related": 0,
+      "topic": "policy"
+    },
+    {
       "id": "bdb6f6214f72",
       "title": "World AIDS Day concert highlights risks of funding cuts to HIV care",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmNNbThTLV9KdFpPMlVGdklQMk92ekRkY3VTSE5oQWVGU0w3WXhzSkJmSlZLYmV1Mk12RVRNY2dQZmxfM21aNS14Uk9XNG1wOGc0UHNLN2d2UWM5dmFfRlVFck9pTXl3S0VFT09mNmVuUDNhUjFudVZob3E5N09DUnFnZjZETGdOMXRTWllfWHlndHNPRHZaMlpsMXl4RXFKOWM3N3JUdFN1ZV85bUljTw?oc=5",
@@ -3902,22 +4004,6 @@
       "score": 5.5,
       "related": 0,
       "topic": ""
-    },
-    {
-      "id": "719b28e931c4",
-      "title": "World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5",
-      "domain": "leadership.ng",
-      "outlet": "LEADERSHIP Newspapers",
-      "tier": "national",
-      "published_at": "2026-12-24T09:21:21+00:00",
-      "pathogens": [
-        "HIV"
-      ],
-      "location": "Nigeria",
-      "score": 5.5,
-      "related": 0,
-      "topic": "policy"
     },
     {
       "id": "78412ce553d2",
@@ -4505,6 +4591,24 @@
         "COVID-19"
       ],
       "location": "Douglas County",
+      "score": 4.5,
+      "related": 0,
+      "topic": "policy"
+    },
+    {
+      "id": "30e1b64e1fe0",
+      "title": "Kentucky doctors urge vaccines as flu, RSV and COVID-19 cases climb",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM0VsLW16NFFaaTMxeGNQdjRVSWwzd3dkeV9LcV94SmtXVXdtU1gwOWpxY1A3U3U5RDBaNHJHUHBpV0JFejdHYmxka0pHX1p6bGllZ003RlBoMVFfOTFtU2JoSVlFaWJqVXQyTTRrSVRsU1pPaHhWektfR3RjV3NPNnFvbDI0VTQ?oc=5",
+      "domain": "spectrumnews1.com",
+      "outlet": "Spectrum News",
+      "tier": "local",
+      "published_at": "2026-12-29T22:06:00+00:00",
+      "pathogens": [
+        "Influenza",
+        "RSV",
+        "COVID-19"
+      ],
+      "location": "Kentucky",
       "score": 4.5,
       "related": 0,
       "topic": "policy"
@@ -5876,8 +5980,8 @@
         "Listeria"
       ],
       "location": "New York City",
-      "score": 12.0,
-      "related": 6,
+      "score": 12.25,
+      "related": 7,
       "topic": ""
     },
     {
@@ -6671,6 +6775,22 @@
       "topic": ""
     },
     {
+      "id": "c324b76ad716",
+      "title": "Measles cases continue to rise in southwest Missouri",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMWJVMmpCaFo4eVUzbUE0Mk9CTTNYX2xkYzhfaGxvUFViQlU5ZTA3M3ZmRThXbzY1OFY3dE1ZTHUzcDZOSGw3V2RfMEozeUNJaWJDZlBObUVZZVdFYjlwRFlmUC1zd1UxeHpYYXR6NXA2NGdwbk1jTExGaXRpNDRldlZ6RmhrR2N1di16WEZWVDltdHNlU0M3MUtuS2RWT1dsWlVqRU5zeVdQR1V2RGNSejc3MnVtSll6T2g2X2NPVFlrTWtLRUE?oc=5",
+      "domain": "news-leader.com",
+      "outlet": "Springfield News-Leader",
+      "tier": "local",
+      "published_at": "2026-12-30T09:52:00+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Missouri",
+      "score": 7.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "a49f2fd34bda",
       "title": "Ohio measles cases on the rise, here’s what a doctor says",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM2ZpYWk5MTJMT3RzLTVPcFBqbk5CVndudlBEdngzb2VmZkZHNFM4Mm9ZbXM1UVJjVTQ2ejBjWFBZcnlrX091Unc4UlA4TkJUV2hGcmI0aDRkdGtTVnZhWlpyU0xETXlmY21XN3c4bl9heGhxYnM5WmxkYmMwZWZmaXg1dTJmVWd4Y3ZScVVac9IBowFBVV95cUxQaDBLZ0gtY24xTkpURG9zSkZsSkVRdXBfeWsyXzU1U1FMQUZZdnlJcE1hZDBaQlRXUHo2TWVQTmF1amQ5ejZRZ3VpbGpNZ3gzRkVYbFNqSUJCOFdYNW1DbkUydGt5YUhMMTB0WVNGUWZscHhpQTZ2VGFRdW5KTWVzdlNLVC1CaWR5MmQ3cVJkOVNIV3MyOHZVQlBQb1JEWFhmeFVZ?oc=5",
@@ -6731,7 +6851,7 @@
       ],
       "location": "Wisconsin",
       "score": 7.5,
-      "related": 12,
+      "related": 14,
       "topic": ""
     },
     {
@@ -6762,8 +6882,8 @@
         "Measles"
       ],
       "location": "Indiana",
-      "score": 5.75,
-      "related": 5,
+      "score": 6.0,
+      "related": 6,
       "topic": ""
     },
     {
@@ -8744,6 +8864,22 @@
   ],
   "Meningitis": [
     {
+      "id": "bf294f8a96c9",
+      "title": "Esta High: Parents concerned over hospital’s response after baby’s meningitis death",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOFhHXzZZZ2NGNzFBM3dObjFlcjh2SlFlUU9mdVZBN1NfcXo2WlhCNHVEd0hFOC11QVVXZzhqTm5PWk9QSVlrTlRLbjd1amdKYzJWV2NmWk9ZMm9kYi1YbTRxWm10NjlxLUoycjExS05PWEZTWlpUQl84c29vR3prekkwOTNzQ0xCcHY2MmZxSkRyeDNmWm5pdm9YQk1RdFFpNXY0cmNVSFVETzJHOHEwdUpFX3VXVXpCMk9VNm9pQjVNdm5qQ1E?oc=5",
+      "domain": "yorkshirepost.co.uk",
+      "outlet": "Yorkshire Post",
+      "tier": "local",
+      "published_at": "2026-12-30T09:18:00+00:00",
+      "pathogens": [
+        "Meningitis"
+      ],
+      "location": "United Kingdom",
+      "score": 8.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "dd003ed01f65",
       "title": "Uni students urged to get meningitis vaccine before deadline",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWTBPNVZ5aG9fN1dMdDlEQm1ENXpCM1dQdEFYVWdPTE9hcWtqVFptWnpEVjB1Y3dtRUZkaVJhWldkaFBrOHBNTjZYOGpMSDd5Wm51WnExZHUxaEpVVTBCNWVuTDh4Y2pOaC1ibnVCUlBhNXFBLVptRFpkU0kxLWJLUExTY3VrZWhKQWx1cGt1Q0hCR3pzOHhaTm9rMmVJWmNyMExaa3lTYzFvZzVNVWRrWmZQT0tJc29xLVZ0QXhoLUtHQlpwekJ5eGVRUHFtd2dGc0lkdUNFSWJPbDYxN2dsR1VYSQ?oc=5",
@@ -9170,6 +9306,24 @@
     }
   ],
   "Nipah": [
+    {
+      "id": "6ab796a24b8a",
+      "title": "Ebola scare, Nipah outbreak, viral fevers and dengue kept Telangana’s authorities on alert in 2026",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV1dQaUFjMWswenZXREJMdmV3S01aUkVYOXJ1Vm5BS0V3ZjY3QUNHQlZTcWYwLXpzT3FjZUFYUENwNXpfQThCU0RNZ0wtR09VV0lDcFhFQW5MMmVDQWJLaE9sSkpTamhXa0tLREdHZE8tMk1vSkZnMDR2djZpQzdxb294NHlFcnpqN2c1OEowTkxBZDgxVS1EOUtPNGp5aTR2YTR3RU84VGJIVmZQZlY2UTFZRDdvZ2Jjd0NvLW5Ld2JVYk1LbTJPMnBjTXdscjBWRm9uVA?oc=5",
+      "domain": "newsmeter.in",
+      "outlet": "NewsMeter",
+      "tier": "other",
+      "published_at": "2026-12-30T11:09:43+00:00",
+      "pathogens": [
+        "Ebola",
+        "Nipah",
+        "Dengue"
+      ],
+      "location": "India",
+      "score": 3.0,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "77f538c97e58",
       "title": "No Fresh Nipah Cases Or Deaths Reported; Total Toll Remains At Five",
@@ -9935,6 +10089,24 @@
     }
   ],
   "RSV": [
+    {
+      "id": "30e1b64e1fe0",
+      "title": "Kentucky doctors urge vaccines as flu, RSV and COVID-19 cases climb",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM0VsLW16NFFaaTMxeGNQdjRVSWwzd3dkeV9LcV94SmtXVXdtU1gwOWpxY1A3U3U5RDBaNHJHUHBpV0JFejdHYmxka0pHX1p6bGllZ003RlBoMVFfOTFtU2JoSVlFaWJqVXQyTTRrSVRsU1pPaHhWektfR3RjV3NPNnFvbDI0VTQ?oc=5",
+      "domain": "spectrumnews1.com",
+      "outlet": "Spectrum News",
+      "tier": "local",
+      "published_at": "2026-12-29T22:06:00+00:00",
+      "pathogens": [
+        "Influenza",
+        "RSV",
+        "COVID-19"
+      ],
+      "location": "Kentucky",
+      "score": 4.5,
+      "related": 0,
+      "topic": "policy"
+    },
     {
       "id": "2a405eeed5f0",
       "title": "Michigan hospital ERs feel strain as flu, COVID-19, RSV cases climb",
