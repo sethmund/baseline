@@ -134,7 +134,9 @@
     "177b25735073": "2026-12-30T08:38:01+00:00",
     "16c4b3216be6": "2026-12-30T08:38:01+00:00",
     "763adaa6e116": "2026-12-30T11:37:54+00:00",
-    "d7e2ef51b6bc": "2026-12-30T11:37:54+00:00"
+    "d7e2ef51b6bc": "2026-12-30T11:37:54+00:00",
+    "c324b76ad716": "2026-12-30T14:38:01+00:00",
+    "719b28e931c4": "2026-12-30T14:38:01+00:00"
   },
   "stories": {
     "27e41002d699": {
@@ -1011,6 +1013,20 @@
         "Cholera"
       ],
       "location": ""
+    },
+    "c324b76ad716": {
+      "title": "Measles cases continue to rise in southwest Missouri",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Missouri"
+    },
+    "719b28e931c4": {
+      "title": "World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding",
+      "pathogens": [
+        "HIV"
+      ],
+      "location": "Nigeria"
     }
   },
   "held": {
@@ -1175,6 +1191,18 @@
       "dated": "2026-11-30",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmNNbThTLV9KdFpPMlVGdklQMk92ekRkY3VTSE5oQWVGU0w3WXhzSkJmSlZLYmV1Mk12RVRNY2dQZmxfM21aNS14Uk9XNG1wOGc0UHNLN2d2UWM5dmFfRlVFck9pTXl3S0VFT09mNmVuUDNhUjFudVZob3E5N09DUnFnZjZETGdOMXRTWllfWHlndHNPRHZaMlpsMXl4RXFKOWM3N3JUdFN1ZV85bUljTw?oc=5",
       "at": "2026-12-30T11:37:54+00:00"
+    },
+    "bf294f8a96c9": {
+      "title": "Esta High: Parents concerned over hospital’s response after baby’s meningitis death",
+      "outlet": "Yorkshire Post",
+      "reason": "couldn't check the article's date",
+      "at": "2026-12-30T14:38:01+00:00"
+    },
+    "551f71d0e644": {
+      "title": "Dengue cases in Sorsogon rise to almost 7,000; 38 deaths logged",
+      "outlet": "Daily Tribune",
+      "reason": "couldn't check the article's date",
+      "at": "2026-12-30T14:38:01+00:00"
     }
   }
 }
