@@ -384,8 +384,8 @@
         "COVID-19"
       ],
       "location": "",
-      "score": 4.5,
-      "related": 0,
+      "score": 4.75,
+      "related": 1,
       "topic": "policy"
     },
     {
@@ -2534,6 +2534,22 @@
     }
   ],
   "Ebola": [
+    {
+      "id": "9faac778e852",
+      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnUC03TzJ4SW4zVTBlZjR5VlN0VFFEZ25aem81RkE5RnpkNmJiUFNETXlocVh5VzhmN0JHTV9WSGMtdGxvMW9NVExWbjhPM0JvMC04VWMtVQ?oc=5",
+      "domain": "un.org",
+      "outlet": "UN News",
+      "tier": "agency",
+      "published_at": "2026-12-30T14:48:44+00:00",
+      "pathogens": [
+        "Ebola"
+      ],
+      "location": "Congo",
+      "score": 9.5,
+      "related": 35,
+      "topic": ""
+    },
     {
       "id": "6ab796a24b8a",
       "title": "Ebola scare, Nipah outbreak, viral fevers and dengue kept Telangana’s authorities on alert in 2026",
@@ -5969,6 +5985,22 @@
   ],
   "Listeria": [
     {
+      "id": "999e543f6416",
+      "title": "Recall of Novacab Cake Products For Possible Listeria Expands",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZHJXSU4yd2lqUlJUdGZQZ3p1RUpsN1ZHaE5NRTVPM3VObF9iUWxzSHQxc2lPaGxGSUg4cUpuWmZpWlhtOFpVbHRTV0RDX0NHSzlvM1Y0WGN6a0pEQzVYUHF1bzlMdW5rQi1lcDhCQkJDa09mMm10NmQzdVNKYUNaaE1DSWg5TUVrVmhuazJGSE9jMmpPWDRHMmtBajI4M1NJRmJj?oc=5",
+      "domain": "foodpoisoningbulletin.com",
+      "outlet": "Food Poisoning Bulletin",
+      "tier": "local",
+      "published_at": "2026-12-30T12:27:22+00:00",
+      "pathogens": [
+        "Listeria"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "e73cdc6c664e",
       "title": "Officials warn high-risk New Yorkers of spike in Listeria cases, deaths",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOanFFOVVxUHFuRDJzV2NXRi1OOThURUFSM2hFSmRKc0RJQ2c5ZVR0OHdzTkRMRW9uci1RYVdpUUJyb3psVUtjbnVabVF6TUZSdVQzbTlraFZOMmFGUE9XbHREb1ZkZ3dzNk41UG1mYmZfaVNwMjlEVlVIaDVpSFB4a3NpMmhzTFM3SjJIcFV6YlItNlJ0QkFvamdTNTNMWnUtNzlqQUIxWi0xRWtzbm1TbDBrS0tJa0U?oc=5",
@@ -6775,6 +6807,86 @@
   ],
   "Measles": [
     {
+      "id": "b9df7a6afbd6",
+      "title": "US measles death toll rises to 23 amid worst outbreak in 35 years",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yMndRQUVVc0l4b29xY2d4RVNfRzJTSUh4MlNnTE8yWG5OTUtKSEZYWXJ1ckpBam1WOXUwYXVaNENnYTdFdF82QzJMR0hwZFRXeHYzb1BjX3YwWFdw?oc=5",
+      "domain": "sharjah24.ae",
+      "outlet": "Sharjah24",
+      "tier": "local",
+      "published_at": "2026-12-30T16:23:32+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "",
+      "score": 7.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "4a01c4a5dece",
+      "title": "CDC reports more than 9,900 measles cases in US this year",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV2ZEZzZPdk1Ca3FmWUczZUtDckltWXZzYVc5N1FkdHJsOUhNb2J0MGphd2ctZU9zR3dwZGwyQlVSYUtTa0d6R2xWdkJWb2JqRlVucWVkSEQ5SFNGcGZMZ2hJWlhzM3ZfMFp6Tl8xMHNrQWNNX2wzWW55ZEROOUVhQmZvbVJGWUppZHJhSkNGT1JLazVQb1R2Wkxjd3NUZ0lY?oc=5",
+      "domain": "foxcarolina.com",
+      "outlet": "FOX Carolina News",
+      "tier": "local",
+      "published_at": "2026-12-30T16:12:58+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "",
+      "score": 6.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "7b502351f302",
+      "title": "Eight confirmed measles cases in Hardin County",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMEowVmpOWWozNTl0OF9aT3pJMkNDX3FpWVFDUXhVVERBME1pVVVLQlo0cDktcmRMczZ3c1lneFZEVUF5c3FFcnc1ZHppbWhqZ2NNaXpITTdJS0Y0RndBc1FpMWhmRERCVXRuMUlNUThnc2xmZHBRa0ltb0thMnZIZUJQR29Dd0ZoUzdrNG5UUFFnUQ?oc=5",
+      "domain": "blufftonicon.com",
+      "outlet": "Bluffton Icon",
+      "tier": "local",
+      "published_at": "2026-12-30T16:00:55+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Hardin County",
+      "score": 7.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "70a1417bbc22",
+      "title": "Henry County infant death brings Indiana’s measles death toll to 4",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVXlyRjBRXzhlRmhDQTJPbllHdTcxNEVvOHJCOUliVkFFNF9ONk5Ja29OM1dvUldJMlJIYWEteXBnZXJWMVpzcklXY1BrWUNyNFFMVnV4V3MtZDUzdDU0VUF6MnEzMkJINUlOeVdRN2poWjhZeG5DTm91ZjFCRXVRRTdMS1A3Q0w0V1gwMWlaZVJEaG1uNndJMDBOU19SbUxY0gGmAUFVX3lxTE1yQ2VrMEI5ajhnd3FaZW82X3JBRUM4UGVSd0VPcFloUklHdVI3cEV6bk5QS1hBbGFlYjFBVUQzQ2VkWUVFQ1NNd0MxQVgwNl94X29Za2pwcWlTM2NscE9JTUk5Y2FSTzQzUE0xUzJ6clpSdlhkRXZqdTJZT2VESHB2WjVzU3RNT1RQN2xWd2Jocl9IX3NYTEF4U1lraG5VdTVDU0o1SGc?oc=5",
+      "domain": "wane.com",
+      "outlet": "WANE 15",
+      "tier": "local",
+      "published_at": "2026-12-30T15:45:11+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Indiana",
+      "score": 15.0,
+      "related": 13,
+      "topic": ""
+    },
+    {
+      "id": "900907bfa166",
+      "title": "Henry County infant dies of measles, state breaks 600 cases",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjI0emdwX0d0OGVPWUROaVFqRFF2YkQyUWNKemRSdm5vR1lKNkVKZWZNcVJWOVRDVHVPNFY5dkFEa3VOQ0k0UmM0cm9rLTB2VWdTWktwQUgzcDNpXzV2YnZXNzNaX3NXNmQ5SHhpT2d4cWdZMl82YUl1Qjk0NzVmeURIRzFJSVQyMVlxWjRkYzh4ZlhqbWZnREN2VXdJa2xNZm1hdlplV3U?oc=5",
+      "domain": "wrtv.com",
+      "outlet": "WRTV",
+      "tier": "local",
+      "published_at": "2026-12-30T15:44:00+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Henry County",
+      "score": 10.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "7142eb1eb14f",
       "title": "Kentucky reaches 331 confirmed measles cases in 2026",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTHQtUy1PMTBqeHpmZTVCR2RVdnZ6Y0g0TWg4V08zMkl4SFFoWlR6RG9IdEdJSVlEOUxFbFBna1B5NHBZeXlXaW9tTzVqYjh4V0hXd1RKbnItcmlTNDJUWkkxeFNqajhoakhMcWR1ZUFWbUJHdVhPSDRLRi1PQUZfZHRHTjJyLU5hSHh4Mk1VWm9OdWhXSFlZVk90Njh3Yjk0OVRfeFlhWndpQ0MxWUVKSGFVVHBwc1V2dzRhbzlNOW9BUUxkc3pEREFjcw?oc=5",
@@ -6883,7 +6995,7 @@
       ],
       "location": "Wisconsin",
       "score": 7.5,
-      "related": 14,
+      "related": 18,
       "topic": ""
     },
     {
@@ -9808,6 +9920,22 @@
     }
   ],
   "Pertussis": [
+    {
+      "id": "33ce02b2ab62",
+      "title": "Pertussis vaccine prevents death and severe illness, especially for babies",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3kydXk3RzlBZ0JweHVvOUtvS2lJZF9GMGhpYjhzc1A3bmxfUnd0WGpVNldiSk5TT0R5UEJHcDcxaEV6bnBDVlJXZmRJOG1QYzlpZEZHb29iY0I4a3U1cERyaW56Y2tUX0NlXzNvRXNwVmdiRUhEY2lCazNzLUE0bmVjM2N5TlJrUUJ1bllzMUQ4RXBnNHlxcUNIM2VQX3lJbkhWZmZ5dEhadw?oc=5",
+      "domain": "umn.edu",
+      "outlet": "CIDRAP",
+      "tier": "trade",
+      "published_at": "2026-12-30T16:38:00+00:00",
+      "pathogens": [
+        "Pertussis"
+      ],
+      "location": "",
+      "score": 7.0,
+      "related": 0,
+      "topic": "policy"
+    },
     {
       "id": "458754b2e470",
       "title": "Whooping cough cases at Delco school district continue to rise",
