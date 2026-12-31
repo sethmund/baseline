@@ -37,9 +37,9 @@
       "H5N1"
     ],
     "location": "Arkansas",
-    "score": 7.75,
+    "score": 8.0,
     "is_novel": true,
-    "related": 1,
+    "related": 2,
     "score_reasons": [
       "us",
       "novel"
@@ -527,30 +527,6 @@
     "base_score": 4.5
   },
   {
-    "id": "9add6973be3e",
-    "title": "Third Congenital Measles Death Confirmed, Fourth Overall",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2VKN2xnd3NVeTlhV2F5WFpUWktxUHlIMjRMOFhmc3NyY3F3TnhMeFBnZElEd3N3bTNINUF2bjFQcFFiZnZMMlJrQy05Q3kxdzZNMlJaUzRySWltYmk1WE5RMUJMZjYwVlVmd0pfMjZCV1llaTEydTVjdDRVazhBbzhWRjRTYzJZQ3E5Vm5CblJHMWVlcVByMlZjWjhJWGQtTjR3cjAzODBlOFE?oc=5",
-    "domain": "eaglecountryonline.com",
-    "outlet": "Eagle Country 99.3",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T13:37:30+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.0
-  },
-  {
     "id": "235db5d47d4f",
     "title": "Cholera outbreak kills 9, infects over 700 in northern Mozambique",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZlI4QjItaXNIZG03ZWdxWUY1eWZlZTNJWFlpOGxVU2RhLUM2MXJBNWR2M3M5c21jRUtXOWNqaHhEYjlKcXJKMGtEakhteFBfZDRIOGxRWTBmRVUydjY3NzB5VnFxcE1KV0MxTmctS1YtU1JCWi1oUy1fUHR6RE85SHl0TzVDUmZNYUY4TFJVakd4WGNGRkRHRzhlNzJsZw?oc=5",
@@ -573,6 +549,30 @@
     "ref": "",
     "topic": "",
     "base_score": 6.5
+  },
+  {
+    "id": "9add6973be3e",
+    "title": "Third Congenital Measles Death Confirmed, Fourth Overall",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2VKN2xnd3NVeTlhV2F5WFpUWktxUHlIMjRMOFhmc3NyY3F3TnhMeFBnZElEd3N3bTNINUF2bjFQcFFiZnZMMlJrQy05Q3kxdzZNMlJaUzRySWltYmk1WE5RMUJMZjYwVlVmd0pfMjZCV1llaTEydTVjdDRVazhBbzhWRjRTYzJZQ3E5Vm5CblJHMWVlcVByMlZjWjhJWGQtTjR3cjAzODBlOFE?oc=5",
+    "domain": "eaglecountryonline.com",
+    "outlet": "Eagle Country 99.3",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T13:37:30+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "",
+    "score": 7.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
   },
   {
     "id": "4a58500d907b",
@@ -619,6 +619,52 @@
     "base_score": 4.5
   },
   {
+    "id": "d1e9ebe29793",
+    "title": "Cheeses sold nationwide recalled over listeria concerns after 2 people hospitalized",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONjdzbUdZX0tHTk1GWHhyTGNOZjFwN2RSVTZJRXlzY0ZxVGxaVVZhVWFlM1NsTGxJVXhSV3FzR0kzU3ViSTZ1ajJGd3B6T2h3ekJidmFublRwNjhPWER0emlPemJUbTJEMFJtcThudEtDTUJxbklUc3BON2tyeXRLZ2hXQjJlOG5fZ2g2MzBmMC1lVlE4MThHS1RQd2stT2pvQmVybE9xeXBZY0ZnOU5veWREczMxU2_SAcsBQVVfeXFMTmw4dTJpR2FjNDlvd2F4VmRZRlh2ZFpZNUhydk9CM1Y1Q1BBOWZPRF90MmVrSFBSc1U2WXhHYnlqUTR1X2NfU244UTF0R1R5eEJiVzRSVm01VUJZM3FDQjJQU3dqZ2o0dlFtakdXZGVRR2U5WDNHaU1fbFJJUGJzT2h2dFNDeW9tQ3A1ZWxCNDBMbjJNZmtxNEZrSjhDaDY0OHdQTERzTFNTS1pKRGJ0VFA0Q1R6a3ZvRFI5dmRYMU80WHRfMmdHbzBOaDA?oc=5",
+    "domain": "wtvm.com",
+    "outlet": "WTVM.com",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T16:00:00+00:00",
+    "pathogens": [
+      "Listeria"
+    ],
+    "location": "",
+    "score": 4.75,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
+  },
+  {
+    "id": "67970c8f66a5",
+    "title": "Could ketamine ease long COVID symptoms? Texas researchers see promise",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHNWOE9PM2dNN3dlMWx1bEYzYmJ5TVFKcXhiLURxelJMR19iZ3lnOEUtUWdISXJqTFlEcmh0N2pENEhaaXItWjJqbHl0SC12R2dGRFRuaDNFck4wOFg4M2JpTElNT2NzU21IQTd1RnVWeWZJaXdhUThZNFdadThUOEV4VzJUeGFlQXhlUThnY08zZ05oRUx4N0hoQS0zUVdVTjVwSWRFeE1zT1lMVFE?oc=5",
+    "domain": "expressnews.com",
+    "outlet": "San Antonio Express-News",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T18:42:32+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Texas",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
     "id": "309d006e3320",
     "title": "Bird flu confirmed at Independence County poultry farm",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdU4xVks0SHMwX1I0aXU1UVNlOFVCQ2lBT09PcXB0dEswOW1hdTJHYndaMnBOdjRZMllOcDRCbG9UY05BektJWnpEZV84M0I0ZFZ0NDNqdXhnQmUwSWFFZ0pCZXh0MTZYdjEtY2VKRlU3dHpWOE1TVl9zRl9HakNYWmdHZkxBYmI2eC1mWWxKYlBObEU1RFBCTjhYdDg?oc=5",
@@ -637,29 +683,6 @@
     "score_reasons": [
       "us",
       "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
-    "id": "d1e9ebe29793",
-    "title": "Cheeses sold nationwide recalled over listeria concerns after 2 people hospitalized",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONjdzbUdZX0tHTk1GWHhyTGNOZjFwN2RSVTZJRXlzY0ZxVGxaVVZhVWFlM1NsTGxJVXhSV3FzR0kzU3ViSTZ1ajJGd3B6T2h3ekJidmFublRwNjhPWER0emlPemJUbTJEMFJtcThudEtDTUJxbklUc3BON2tyeXRLZ2hXQjJlOG5fZ2g2MzBmMC1lVlE4MThHS1RQd2stT2pvQmVybE9xeXBZY0ZnOU5veWREczMxU2_SAcsBQVVfeXFMTmw4dTJpR2FjNDlvd2F4VmRZRlh2ZFpZNUhydk9CM1Y1Q1BBOWZPRF90MmVrSFBSc1U2WXhHYnlqUTR1X2NfU244UTF0R1R5eEJiVzRSVm01VUJZM3FDQjJQU3dqZ2o0dlFtakdXZGVRR2U5WDNHaU1fbFJJUGJzT2h2dFNDeW9tQ3A1ZWxCNDBMbjJNZmtxNEZrSjhDaDY0OHdQTERzTFNTS1pKRGJ0VFA0Q1R6a3ZvRFI5dmRYMU80WHRfMmdHbzBOaDA?oc=5",
-    "domain": "wtvm.com",
-    "outlet": "WTVM.com",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T16:00:00+00:00",
-    "pathogens": [
-      "Listeria"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
     ],
     "ref": "",
     "topic": "",
@@ -712,6 +735,29 @@
     "base_score": 5.0
   },
   {
+    "id": "5af5f1095d49",
+    "title": "WHO says household contact of MERS patient in China tests positive",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOby1aZ0llbHZtNWZBb2REamUxV1lDUS1YSlNBVzJRQkJDNURobVJFNWZ0TFBFbkk2NC0zZ0FGUUFaSGxEdmVTU014T3QzWk5EanRKaldkWXhxcjZnY1V0dGlJdzVfRWxRTHlhaDM1WTdCQkI4UzZFTnFVRHhCY1dNekpuZVlrcG96d0VkOFlMaUJzaFVsSDI1aFZZT0tfcWh4Q182S1l5b3NYNHBJbDA0OEE2S1NNV1JiTWhyUm82SEpCUC1sRjFSNmtIdU0?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "tier_w": 2.5,
+    "published_at": "2026-12-31T13:48:32+00:00",
+    "pathogens": [
+      "MERS"
+    ],
+    "location": "China",
+    "score": 5.0,
+    "is_novel": false,
+    "related": 2,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
+  },
+  {
     "id": "075002b54873",
     "title": "Texas Comptroller tells Catholic bishops to leave school choice programme over vaccine dispute",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUpqTlFvU3I5TkF2S1FSd1NVajQ2YmxmSTRNWUc4a1BTZms1anBwYWRwRXF5M2lkaVM3eUp0THBaR2lvcEd3ekp1QXFpV3ZQa3NHU3NxMkNoREdBeU14U1JULTBiQ1VHZHFlRUNFZnp1Rm5uZmxJOG9JX2dZbkhSRGEzcks0MWN6c0ZDN2hIUW5fSGl5LVdHNG1pa3VtUHhmYjRWeHdfSHJLa3luazlVV056WWxsNmt4YjBHcWVYbnc4SmJTVF9oRkE1T3g?oc=5",
@@ -731,32 +777,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "2722f9f3781e",
-    "title": "COVID, flu and RSV cases are on the rise in Maryland, with the worst still to come",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaklYYy0zMmM3Vks1UV95SmpBekxibGVPUVpqM0hmOFZkaHotdy13S3JQNm1JczQzdzBLLUFPajFVSkh2U2FPT1BCQkdhVUZDSklhTzYxX3Izbi1yZVk5Wk9jSG9iUy1YWFI4dFlYV1pjVXRZNmI3MDV0THVpNld5b2dSRVR4dnow?oc=5",
-    "domain": "cbsnews.com",
-    "outlet": "CBS News",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-30T23:37:00+00:00",
-    "pathogens": [
-      "COVID-19",
-      "Influenza",
-      "RSV"
-    ],
-    "location": "Maryland",
-    "score": 6.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
   },
   {
     "id": "7fcd4ec4b263",
@@ -876,29 +896,6 @@
     "base_score": 7.5
   },
   {
-    "id": "5af5f1095d49",
-    "title": "WHO says household contact of MERS patient in China tests positive",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOby1aZ0llbHZtNWZBb2REamUxV1lDUS1YSlNBVzJRQkJDNURobVJFNWZ0TFBFbkk2NC0zZ0FGUUFaSGxEdmVTU014T3QzWk5EanRKaldkWXhxcjZnY1V0dGlJdzVfRWxRTHlhaDM1WTdCQkI4UzZFTnFVRHhCY1dNekpuZVlrcG96d0VkOFlMaUJzaFVsSDI1aFZZT0tfcWh4Q182S1l5b3NYNHBJbDA0OEE2S1NNV1JiTWhyUm82SEpCUC1sRjFSNmtIdU0?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "tier_w": 2.5,
-    "published_at": "2026-12-31T13:48:32+00:00",
-    "pathogens": [
-      "MERS"
-    ],
-    "location": "China",
-    "score": 4.75,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
     "id": "83aade4141ac",
     "title": "Flu Season Warning! CDC Reports 170,000 Hospitalizations, 9,70...",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeE1tNkh3Zi1KS2QzS0NpbHJTQVBFTnpIOE10a2lnakt5ZW00c3M4TTRkeFlnb0YyUXVRWWVqYkdybXVRdUlaVDRCNV9SN1RIYUFnTHBKNE1SUjRmNjdOYTM0RDVIS0pYQURxb0tsMEYzYVVvM25KOUJLVDhvOWp4MFlnbzBYMXMzMHhKUlRkSm1zNFhWVVVES3BiVGg1SC1RakNJcG5Oa0JkUEhWRjhkNFVDSUlEYWR0RzRnTg?oc=5",
@@ -921,6 +918,31 @@
     "ref": "",
     "topic": "",
     "base_score": 5.0
+  },
+  {
+    "id": "e4ca44ab58c3",
+    "title": "Central Illinois man dies of tick-borne Powassan virus",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVNPY1lqbFhNZkJnMmpnREFkUFF2MzhvWG5sNDJjY1N0SmtBZHZVOXFoMjNUNGFOaW9xcUhtaWhYRlZnWl82eVlVUWUtTUhfVUtMWjZWUWFQY2lhaE5aOWxQRmJaSFRsSmJpX04xay1nLWQ0V00tdXcwc2hEWTRUbVdoRHlON2tCdlBZYVZwZldPRDA?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-29T15:12:46+00:00",
+    "pathogens": [
+      "Powassan"
+    ],
+    "location": "Illinois",
+    "score": 9.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 9.0
   },
   {
     "id": "83f97753c1c2",
@@ -1172,31 +1194,6 @@
     "ref": "",
     "topic": "",
     "base_score": 5.0
-  },
-  {
-    "id": "e4ca44ab58c3",
-    "title": "Central Illinois man dies of tick-borne Powassan virus",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVNPY1lqbFhNZkJnMmpnREFkUFF2MzhvWG5sNDJjY1N0SmtBZHZVOXFoMjNUNGFOaW9xcUhtaWhYRlZnWl82eVlVUWUtTUhfVUtMWjZWUWFQY2lhaE5aOWxQRmJaSFRsSmJpX04xay1nLWQ0V00tdXcwc2hEWTRUbVdoRHlON2tCdlBZYVZwZldPRDA?oc=5",
-    "domain": "cbsnews.com",
-    "outlet": "CBS News",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-29T15:12:46+00:00",
-    "pathogens": [
-      "Powassan"
-    ],
-    "location": "Illinois",
-    "score": 9.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 9.0
   },
   {
     "id": "aa37433bf501",
