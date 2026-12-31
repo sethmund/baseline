@@ -132,7 +132,9 @@
     "24854d8530c8": "2026-12-31T08:38:09+00:00",
     "417b09e4a2f2": "2026-12-31T08:38:09+00:00",
     "3dbdb657f42b": "2026-12-31T11:38:13+00:00",
-    "331a332ac6d8": "2026-12-31T11:38:13+00:00"
+    "331a332ac6d8": "2026-12-31T11:38:13+00:00",
+    "eab5eff87c7f": "2026-12-31T14:37:50+00:00",
+    "3340512bc8af": "2026-12-31T14:37:50+00:00"
   },
   "stories": {
     "93cee90de1c9": {
@@ -1046,6 +1048,20 @@
         "RSV"
       ],
       "location": "Pima County"
+    },
+    "eab5eff87c7f": {
+      "title": "First mpox case of 2026 confirmed in Mobile County",
+      "pathogens": [
+        "Mpox"
+      ],
+      "location": "Mobile County"
+    },
+    "3340512bc8af": {
+      "title": "Four jailed after deadly botulism outbreak in Russia",
+      "pathogens": [
+        "Botulism"
+      ],
+      "location": "Russia"
     }
   },
   "held": {
@@ -1230,6 +1246,24 @@
       "dated": "2026-08-28",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTJ5Ukw2X0ZnT1VaWVdSaklNd2lEWGl2VmR6NncyeDBMYzhMamwwcHBsWURQYmxBT3hYdjN5Y1FjdUtrRjNxMHQ4R2hfd296amhSVTFta2FsUUJ2TjJLYkE3dW9aWTRVYnVNeHRHM01sY195NEY5MXZxUXZhUEU1UnVHM2NmWjN4eXpiYUMteTFaZGpjN3VtTjRTNjBQY19wN21MNNIBqgFBVV95cUxPRTUwYmhwOUcyV2R1b1RTV0Ytek95RkRyYnUwRjBRMDRkTUw2dXdyRnVNWHpJR0Nvd2hZVWl2V0pVRXJWQjNyY3FITXdBb0JMN0twbXRGYW43ZFR3SmZkb3JXQmw0VGNDVTB5eHFXeE1TMl9tVW85WUFiTk9MOGtVVEZCelphTUdhWDY0YVprem81ZG5BcG5DTVlsT1AxeFZYQ2h3RGxCeGU2dw?oc=5",
       "at": "2026-12-31T11:38:13+00:00"
+    },
+    "266f5c7fb417": {
+      "title": "CDC says 34 states and NYC report high flu levels as measles cases near 10,000 this year",
+      "outlet": "WLTX",
+      "reason": "couldn't check the article's date",
+      "at": "2026-12-31T14:37:50+00:00"
+    },
+    "3357c1ece619": {
+      "title": "Texas Catholic bishops sue to block rule on vaccine exemptions at private schools",
+      "outlet": "WOAI",
+      "reason": "couldn't check the article's date",
+      "at": "2026-12-31T14:37:50+00:00"
+    },
+    "4fa15a1f415c": {
+      "title": "Gov. DeWine Vetoes Senate Bill 354 Over Childhood Immunization Concerns",
+      "outlet": "95.3 WKTN",
+      "reason": "couldn't check the article's date",
+      "at": "2026-12-31T14:37:50+00:00"
     }
   }
 }
