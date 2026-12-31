@@ -1,9 +1,5 @@
 {
   "posted": {
-    "494941a43854": "2026-12-17T14:38:03+00:00",
-    "93cee90de1c9": "2026-12-17T14:38:03+00:00",
-    "5c9c12da4b47": "2026-12-17T17:38:03+00:00",
-    "49c5676456ce": "2026-12-17T17:38:03+00:00",
     "368981c1d024": "2026-12-17T20:38:04+00:00",
     "10e04e8aa5f7": "2026-12-17T20:38:04+00:00",
     "926b76972f97": "2026-12-17T23:38:00+00:00",
@@ -134,30 +130,11 @@
     "3dbdb657f42b": "2026-12-31T11:38:13+00:00",
     "331a332ac6d8": "2026-12-31T11:38:13+00:00",
     "eab5eff87c7f": "2026-12-31T14:37:50+00:00",
-    "3340512bc8af": "2026-12-31T14:37:50+00:00"
+    "3340512bc8af": "2026-12-31T14:37:50+00:00",
+    "9add6973be3e": "2026-12-31T17:38:15+00:00",
+    "f600b410d114": "2026-12-31T17:38:15+00:00"
   },
   "stories": {
-    "93cee90de1c9": {
-      "title": "Govt orders intensified health inspections as cholera cases reach 4,913, deaths hit 111",
-      "pathogens": [
-        "Cholera"
-      ],
-      "location": "Zambia"
-    },
-    "5c9c12da4b47": {
-      "title": "Jail and health board fined £460,000 over Covid death prisoner",
-      "pathogens": [
-        "COVID-19"
-      ],
-      "location": "United Kingdom"
-    },
-    "49c5676456ce": {
-      "title": "Gov-elect Gina Hinojosa to tour screwworm facility in South Texas",
-      "pathogens": [
-        "Screwworm"
-      ],
-      "location": "Texas"
-    },
     "368981c1d024": {
       "title": "Settlement reached in fatal Magrudis Listeria case",
       "pathogens": [
@@ -1062,6 +1039,20 @@
         "Botulism"
       ],
       "location": "Russia"
+    },
+    "9add6973be3e": {
+      "title": "Third Congenital Measles Death Confirmed, Fourth Overall",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": ""
+    },
+    "f600b410d114": {
+      "title": "Flesh-Eating Screwworm Spreads Across Southwest as USDA Expands Protections Near New Mexico",
+      "pathogens": [
+        "Screwworm"
+      ],
+      "location": "New Mexico"
     }
   },
   "held": {
@@ -1264,6 +1255,18 @@
       "outlet": "95.3 WKTN",
       "reason": "couldn't check the article's date",
       "at": "2026-12-31T14:37:50+00:00"
+    },
+    "7f279ef46b1f": {
+      "title": "McHenry County, Illinois Confirms a November Salmonella Outbreak. Its Own Report Showed 15 Cases on December 1. Four Weeks Later There Is Still No Source, No Setting and No Public Notice.",
+      "outlet": "Food Poison Journal",
+      "reason": "couldn't check the article's date",
+      "at": "2026-12-31T17:38:15+00:00"
+    },
+    "967792444050": {
+      "title": "More than 760 dengue cases reported in Florida: Latest county-by-county numbers",
+      "outlet": "wtsp.com",
+      "reason": "couldn't check the article's date",
+      "at": "2026-12-31T17:38:15+00:00"
     }
   }
 }
