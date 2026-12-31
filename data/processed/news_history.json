@@ -134,6 +134,22 @@
   ],
   "Botulism": [
     {
+      "id": "3340512bc8af",
+      "title": "Four jailed after deadly botulism outbreak in Russia",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX0k0bXNUbEExXzdPaE9MVzdrbEl2dno1OGpaSHZrbFZ0UDNCcUl3YXRvY055bDNkX1JMM2FCOElvUGZnVlV4NEtxVFBFWEh4MnVpQjRJQVF3X2VXemIzT01lVnFjMWVyRTdaNHhiRXJaOGJMcFBlN3c0SWZTZ0VXczUzWVpBbU9QbEFDYzdmc3RvbUpZUUY4?oc=5",
+      "domain": "foodsafetynews.com",
+      "outlet": "Food Safety News",
+      "tier": "trade",
+      "published_at": "2026-12-31T05:06:51+00:00",
+      "pathogens": [
+        "Botulism"
+      ],
+      "location": "Russia",
+      "score": 6.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "aa00bc7e44e4",
       "title": "Hannah Neeleman's Ballerina Farm recalls food products over botulism risk",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcGd5bTVYc2RMYTZIMk9mTW1WQmx2QVhSR3FrSHA5aWtHWHY2aU9BZm5oeWxvRGRuazZ3X3R0V3EtbEJRZTFBa3N6M3UzUHBiaHpUcjBHMlgzeEh6ekxSSmtKM2R0VVFsUXNTckZ5YkFkcVBBQ1ZkSFpGZl9abngzWjNn?oc=5",
@@ -169,6 +185,59 @@
     }
   ],
   "COVID-19": [
+    {
+      "id": "d7899e60fb47",
+      "title": "Festive Season: NCDC Warns Of COVID-19, Influenza Risks",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOUlpUGduR1BueGJ0clp0MTJjZkViNDZHdDRqdllyS0kyTDVLOVNXYUt1S253YXVJYzBtZ1piV01aaEd0eFZNZE9lUFBoOFpLTEx5b080RnpQNTNHaFlMMGY1TnJtemNySzlkZDdwbXpkYk9Zb3B0OU14c19DZjJzd1Nn?oc=5",
+      "domain": "leadership.ng",
+      "outlet": "LEADERSHIP Newspapers",
+      "tier": "national",
+      "published_at": "2026-12-31T07:42:11+00:00",
+      "pathogens": [
+        "COVID-19",
+        "Influenza"
+      ],
+      "location": "Nigeria",
+      "score": 5.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "331a332ac6d8",
+      "title": "COVID, flu, and RSV cases up, Pima County Public Health Department says",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFFjRHgyNmNCb0FxVGZ5eWFmMExBZ1RqcTE4RzZBdi1QUnh1ZjJQRG5SN2g1MmR2S2xtbzhGbERpWGY0Y053dmRUYUptY1Nqa0FHVjRmNFllbDVJQ0FNSWdqN0JXd1dRTGQ4WXJCbVVWVVFRNXRPZUQwQmdRUjVWUjBYRTN4aHp2VFBZclo2YXdjTGRNUXV5R2lOZFd5dw?oc=5",
+      "domain": "kold.com",
+      "outlet": "KOLD",
+      "tier": "local",
+      "published_at": "2026-12-31T00:34:00+00:00",
+      "pathogens": [
+        "COVID-19",
+        "Influenza",
+        "RSV"
+      ],
+      "location": "Pima County",
+      "score": 7.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "2722f9f3781e",
+      "title": "COVID, flu and RSV cases are on the rise in Maryland, with the worst still to come",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaklYYy0zMmM3Vks1UV95SmpBekxibGVPUVpqM0hmOFZkaHotdy13S3JQNm1JczQzdzBLLUFPajFVSkh2U2FPT1BCQkdhVUZDSklhTzYxX3Izbi1yZVk5Wk9jSG9iUy1YWFI4dFlYV1pjVXRZNmI3MDV0THVpNld5b2dSRVR4dnow?oc=5",
+      "domain": "cbsnews.com",
+      "outlet": "CBS News",
+      "tier": "national",
+      "published_at": "2026-12-30T23:37:00+00:00",
+      "pathogens": [
+        "COVID-19",
+        "Influenza",
+        "RSV"
+      ],
+      "location": "Maryland",
+      "score": 6.5,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "cd7005e239a6",
       "title": "North Carolina respiratory virus surge: Flu, COVID-19 and RSV cases rise",
@@ -222,23 +291,6 @@
       "topic": "policy"
     },
     {
-      "id": "d7899e60fb47",
-      "title": "Festive Season: NCDC Warns Of COVID-19, Influenza Risks",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOUlpUGduR1BueGJ0clp0MTJjZkViNDZHdDRqdllyS0kyTDVLOVNXYUt1S253YXVJYzBtZ1piV01aaEd0eFZNZE9lUFBoOFpLTEx5b080RnpQNTNHaFlMMGY1TnJtemNySzlkZDdwbXpkYk9Zb3B0OU14c19DZjJzd1Nn?oc=5",
-      "domain": "leadership.ng",
-      "outlet": "LEADERSHIP Newspapers",
-      "tier": "national",
-      "published_at": "2026-12-30T15:18:39+00:00",
-      "pathogens": [
-        "COVID-19",
-        "Influenza"
-      ],
-      "location": "Nigeria",
-      "score": 5.0,
-      "related": 0,
-      "topic": ""
-    },
-    {
       "id": "8e6920ecb80a",
       "title": "Flu cases rise as Covid levels off in Switzerland",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa0hFeFk2SXRLSWJYVzB3T0F2SEczMUg5aTFoWnZDMVhzcGNSeU1OWUpvSGhvdUwxckp0d2YtWERmRmpMVmVpQm50b2JEWjAwdVVmcExpZXFCSkh5TXYzRXpPU0x5NlFHT3NKODR1eTk3ckFUYUxpNmVNcGFvd3pheDl4TmFQQ1ByUnBxRUR0QW1oN3JBUUMzTVNsYUJ2TkhiRms4LWhkU0J6NzZqWFlkWXhtOHV5NjBXSmt4UUFwc3I?oc=5",
@@ -251,8 +303,8 @@
         "COVID-19"
       ],
       "location": "Switzerland",
-      "score": 2.25,
-      "related": 1,
+      "score": 5.75,
+      "related": 3,
       "topic": ""
     },
     {
@@ -1718,22 +1770,6 @@
       "score": 6.5,
       "related": 0,
       "topic": ""
-    },
-    {
-      "id": "582230f33c29",
-      "title": "Chikungunya Virus Infection and Critical Illness among Children Admitted to Pediatric Intensive Care Units, Réunion Island, France, 2025",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uNFRkR1k3bHhaX29VUGFMaHpyVDVKYTZoUlRseENYdDFnOFNDZmtVRnhiSHNGelNfZXVJaFYtMXJhTjVrMWRqMEViU3ZHZDZ6b1p5R2p5enhfZw?oc=5",
-      "domain": "cdc.gov",
-      "outlet": "Centers for Disease Control and Prevention | CDC (.gov)",
-      "tier": "agency",
-      "published_at": "2026-12-01T04:44:26+00:00",
-      "pathogens": [
-        "Chikungunya"
-      ],
-      "location": "France",
-      "score": 9.0,
-      "related": 0,
-      "topic": null
     }
   ],
   "Cholera": [
@@ -2016,6 +2052,22 @@
   ],
   "Dengue": [
     {
+      "id": "df47fd4b02f0",
+      "title": "From 1,293 in September, dengue cases in Chennai drop to 340 in December",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObFRDMC1ZSElxUXZCMmEtOWhhVFFmR0g4OWRPdTFCZ3UyWDBIQm5qQnlWWXBFMzdDVVhlbG5YZG9UX040azFrblBrODVDVWhfWlNkNFJjeTA3M29GZDVQcnpJcVBSTy1PMUNXRlBaZ1BfeThVdmRsblhVS2VpQ295Nk9sTld0NTdkRWJ5b0taejBtdkNmakYzOE1vTmhUT2VZQ1N2VlJKcnVXekhBR0pQR1NoZFFUZXJqX0ZobDJDWXRXWlhjYmtONE1n0gHXAUFVX3lxTE5VN2FPYUh5VTU5Q25hb0FVYkNoN0M0bGFmaFNqX1JyUTZtc1ZrRUtYNzlkYjBtWmlJNVk0WldOaDMwM241UEhWYTFDd056SVc1VGNFalZYY3h4WGlybXp1c3FqbUF1X3E3YjVOcDQwMC14TmFQbVQ3UDZ6VEIxcjVqaVNDTllaX0IxUDR4THZKYzhwc3p2TlJqMmQ3ZUloMEpUV3ctVTRMZ254dlpGMk9uMVpJVGFoTm4zZDdTenNKRm16TlZlbmR0Mm1vSU9fa3VrSzkzT3lj?oc=5",
+      "domain": "newindianexpress.com",
+      "outlet": "The New Indian Express",
+      "tier": "national",
+      "published_at": "2026-12-31T01:53:23+00:00",
+      "pathogens": [
+        "Dengue"
+      ],
+      "location": "India",
+      "score": 3.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "551f71d0e644",
       "title": "Dengue cases in Sorsogon rise to almost 7,000; 38 deaths logged",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEhkTjgxbUNkeUJ0bzF0YWVibnZVN3BhbFpkUlVRb0RuM2RFbm8wOERKaFg0M1VRUEsxTThLUVdBU1Etb0tzUGJUM2FKXzdmdFNab3ZEeWlHQ1lpZUdMenFlUlRkYkh3MlFVM3YxNlpwdEY2WFRndTVlcjFuRUQ3SXdlQ01yX3NUMHZNX1ZqSW1LWTh3V1JQeW5WTQ?oc=5",
@@ -2027,8 +2079,8 @@
         "Dengue"
       ],
       "location": "Philippines",
-      "score": 7.5,
-      "related": 0,
+      "score": 7.75,
+      "related": 1,
       "topic": ""
     },
     {
@@ -2687,6 +2739,22 @@
     }
   ],
   "Ebola": [
+    {
+      "id": "7fcd4ec4b263",
+      "title": "WHO says Ervebo vaccine protection against Bundibugyo Ebola remains unproven",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRUxmN0s2M1BybXJsQ0dlOXhWWWlNanJZNWVwa0VDb2lxTDN3LXJmUEdRZm55YWRZdWg5cTE4THVQckp6UTI4MkxNNlcyQ2l6UG5RQlc1SUJodmlPNXI2M3l6MmVNaXNqNlVhQWdyNVJwWDM0cmdtTlBLTERVTWhxcWxtRDFDZEJ2ZHoyV0NuenEtU2x6Ump1UWRlbUNwT1JiRHlhWmxSb0JSODFZMHc0NWV6Njh2RHZlWnBF?oc=5",
+      "domain": "eastleighvoice.co.ke",
+      "outlet": "The Eastleigh Voice",
+      "tier": "local",
+      "published_at": "2026-12-31T03:27:30+00:00",
+      "pathogens": [
+        "Ebola"
+      ],
+      "location": "",
+      "score": 5.0,
+      "related": 0,
+      "topic": "policy"
+    },
     {
       "id": "e408633a5a5d",
       "title": "Quick takes: FDA ends EUAs for COVID medical devices, HELP Committee adds new members, NIH probes research, third Ebola center opens",
@@ -4626,22 +4694,6 @@
       "score": 4.5,
       "related": 0,
       "topic": ""
-    },
-    {
-      "id": "7bf3f706b9a6",
-      "title": "Detection and genomic characterization of a novel hantavirus in Australian dolphins",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15SzdQV0ViOU95blRoWkEyV1ZqZ0sxeUhGRmYtMWE3QVVwQUhMeTV3c0Y5XzlfSkt4dGZSUlV0c0dBajYzeDBzN0xVcEtGcmx3VEg1LXZKT3VHdw?oc=5",
-      "domain": "cdc.gov",
-      "outlet": "Centers for Disease Control and Prevention | CDC (.gov)",
-      "tier": "agency",
-      "published_at": "2026-12-01T06:51:34+00:00",
-      "pathogens": [
-        "Hantavirus"
-      ],
-      "location": "",
-      "score": 9.0,
-      "related": 0,
-      "topic": null
     }
   ],
   "Hepatitis A": [
@@ -4780,6 +4832,75 @@
   ],
   "Influenza": [
     {
+      "id": "83aade4141ac",
+      "title": "Flu Season Warning! CDC Reports 170,000 Hospitalizations, 9,70...",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeE1tNkh3Zi1KS2QzS0NpbHJTQVBFTnpIOE10a2lnakt5ZW00c3M4TTRkeFlnb0YyUXVRWWVqYkdybXVRdUlaVDRCNV9SN1RIYUFnTHBKNE1SUjRmNjdOYTM0RDVIS0pYQURxb0tsMEYzYVVvM25KOUJLVDhvOWp4MFlnbzBYMXMzMHhKUlRkSm1zNFhWVVVES3BiVGg1SC1RakNJcG5Oa0JkUEhWRjhkNFVDSUlEYWR0RzRnTg?oc=5",
+      "domain": "ibtimes.sg",
+      "outlet": "International Business Times, Singapore Edition",
+      "tier": "other",
+      "published_at": "2026-12-31T09:14:05+00:00",
+      "pathogens": [
+        "Influenza"
+      ],
+      "location": "Singapore",
+      "score": 5.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "d7899e60fb47",
+      "title": "Festive Season: NCDC Warns Of COVID-19, Influenza Risks",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOUlpUGduR1BueGJ0clp0MTJjZkViNDZHdDRqdllyS0kyTDVLOVNXYUt1S253YXVJYzBtZ1piV01aaEd0eFZNZE9lUFBoOFpLTEx5b080RnpQNTNHaFlMMGY1TnJtemNySzlkZDdwbXpkYk9Zb3B0OU14c19DZjJzd1Nn?oc=5",
+      "domain": "leadership.ng",
+      "outlet": "LEADERSHIP Newspapers",
+      "tier": "national",
+      "published_at": "2026-12-31T07:42:11+00:00",
+      "pathogens": [
+        "COVID-19",
+        "Influenza"
+      ],
+      "location": "Nigeria",
+      "score": 5.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "331a332ac6d8",
+      "title": "COVID, flu, and RSV cases up, Pima County Public Health Department says",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFFjRHgyNmNCb0FxVGZ5eWFmMExBZ1RqcTE4RzZBdi1QUnh1ZjJQRG5SN2g1MmR2S2xtbzhGbERpWGY0Y053dmRUYUptY1Nqa0FHVjRmNFllbDVJQ0FNSWdqN0JXd1dRTGQ4WXJCbVVWVVFRNXRPZUQwQmdRUjVWUjBYRTN4aHp2VFBZclo2YXdjTGRNUXV5R2lOZFd5dw?oc=5",
+      "domain": "kold.com",
+      "outlet": "KOLD",
+      "tier": "local",
+      "published_at": "2026-12-31T00:34:00+00:00",
+      "pathogens": [
+        "COVID-19",
+        "Influenza",
+        "RSV"
+      ],
+      "location": "Pima County",
+      "score": 7.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "2722f9f3781e",
+      "title": "COVID, flu and RSV cases are on the rise in Maryland, with the worst still to come",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaklYYy0zMmM3Vks1UV95SmpBekxibGVPUVpqM0hmOFZkaHotdy13S3JQNm1JczQzdzBLLUFPajFVSkh2U2FPT1BCQkdhVUZDSklhTzYxX3Izbi1yZVk5Wk9jSG9iUy1YWFI4dFlYV1pjVXRZNmI3MDV0THVpNld5b2dSRVR4dnow?oc=5",
+      "domain": "cbsnews.com",
+      "outlet": "CBS News",
+      "tier": "national",
+      "published_at": "2026-12-30T23:37:00+00:00",
+      "pathogens": [
+        "COVID-19",
+        "Influenza",
+        "RSV"
+      ],
+      "location": "Maryland",
+      "score": 6.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "266f5c7fb417",
       "title": "CDC says 34 states and NYC report high flu levels as measles cases near 10,000 this year",
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNVnZEdEUycXFZbXU3VU8zUGhmTVpQeEhGQmw0QzJSVjVyQWkzNVJvWTN0WlYteklEUEQ4NnByOHBGcnZORnBocWRvS1QwNk9ELS1kdG1xY1AyMzRXTER5OVV4cGV6cUtTVjJIVk9fbmFnNXRvWVpSOEFmTndLcm9YTmg1YlVKQVQwR2dfc1VMdHJXUUNuQzk0eTRHa0tDSDNHeUlUUUUydTl4M0pxa0x6bzBEdDFCNTVFcnB0OUZxLUJaOGpEYXFLaE54TVhvRkVxajFTUmx4TnoxR29xaWV1Y1NsNnhSUEt1Qm1kUzVRMGZZcFM2LTFuUC0tM294Y0psX09J?oc=5",
@@ -4815,6 +4936,22 @@
       "topic": ""
     },
     {
+      "id": "3dbdb657f42b",
+      "title": "Doctors warn of respiratory virus \"tripledemic\" as Georgia flu deaths reach 134 since mid-October",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMjVnSm9Ra09OdnpydDJFdnl2eGdlRk9sUGZqQjRpeUJXWm5Wc3ZHWUxvTHo4Y0RFNUVVeEdJbkxockFiQ1R2aG40RHZKcTJSd3VoVW41WFFYRkdfSGtOVkI0SUlJeC1wOEs0R0UzX2x5bW5ZVjc0RllRNnBXN0xlLW43Yml6QUlkU2dEd0F1WVhEOUVmeVlPUkl5aGVGalp5eDRMaEgzWGNINVR5c0g4Z1M2bE5JLTI3NWVzZ3IzTnFoUWhKY2xNUVgwWUNPZw?oc=5",
+      "domain": "cbsnews.com",
+      "outlet": "CBS News",
+      "tier": "national",
+      "published_at": "2026-12-30T22:19:55+00:00",
+      "pathogens": [
+        "Influenza"
+      ],
+      "location": "Georgia",
+      "score": 9.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "98d3d60268ff",
       "title": "London-area flu, COVID cases hit seasonal high in run-up to Christmas, new figures show",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ3dzeEk2aEVUMWtoRU0tR3hqbFJXU2JZaHFlczNrT1ZrbjZJWkpQQnBDbzJzbVdEODNpMTlOUUVwV2ZhWjQ4MEROUWRHWVBDQTZXdzJDWGhhakRmai1TRGZFYWg5MUoxT3dhVTlsRWJKSEdnamdYZXh0S0lSMDY4ZUhXWEtYWDdseWtOX3dvdkJ2T0M5dEc1WDVqNzh6MDdpOFhRbHhPNjRQZXpqTzNHS0JOQnZQWGRybVE?oc=5",
@@ -4832,23 +4969,6 @@
       "topic": ""
     },
     {
-      "id": "d7899e60fb47",
-      "title": "Festive Season: NCDC Warns Of COVID-19, Influenza Risks",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOUlpUGduR1BueGJ0clp0MTJjZkViNDZHdDRqdllyS0kyTDVLOVNXYUt1S253YXVJYzBtZ1piV01aaEd0eFZNZE9lUFBoOFpLTEx5b080RnpQNTNHaFlMMGY1TnJtemNySzlkZDdwbXpkYk9Zb3B0OU14c19DZjJzd1Nn?oc=5",
-      "domain": "leadership.ng",
-      "outlet": "LEADERSHIP Newspapers",
-      "tier": "national",
-      "published_at": "2026-12-30T15:18:39+00:00",
-      "pathogens": [
-        "COVID-19",
-        "Influenza"
-      ],
-      "location": "Nigeria",
-      "score": 5.0,
-      "related": 0,
-      "topic": ""
-    },
-    {
       "id": "8e6920ecb80a",
       "title": "Flu cases rise as Covid levels off in Switzerland",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa0hFeFk2SXRLSWJYVzB3T0F2SEczMUg5aTFoWnZDMVhzcGNSeU1OWUpvSGhvdUwxckp0d2YtWERmRmpMVmVpQm50b2JEWjAwdVVmcExpZXFCSkh5TXYzRXpPU0x5NlFHT3NKODR1eTk3ckFUYUxpNmVNcGFvd3pheDl4TmFQQ1ByUnBxRUR0QW1oN3JBUUMzTVNsYUJ2TkhiRms4LWhkU0J6NzZqWFlkWXhtOHV5NjBXSmt4UUFwc3I?oc=5",
@@ -4861,8 +4981,8 @@
         "COVID-19"
       ],
       "location": "Switzerland",
-      "score": 2.25,
-      "related": 1,
+      "score": 5.75,
+      "related": 3,
       "topic": ""
     },
     {
@@ -6306,6 +6426,38 @@
   ],
   "Listeria": [
     {
+      "id": "a5b8e568f337",
+      "title": "Listeria outbreak traced to cheese",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Xc1JZVXRxT1lhQTc4Rkk0b2c0TVM4Y3F4MmRPQ0xHN3NwbkVLaFRqaXFNVTA1QWtoLVhubnM1d0w1S0x5REdYZGtwUU9CTEVHU0FPam9xczJJM2gtZW9RcV9zbmRjUWlqMGZHNHA5NWRRbDRGWDh1LXd3TEotOFU?oc=5",
+      "domain": "foodsafetynews.com",
+      "outlet": "Food Safety News",
+      "tier": "trade",
+      "published_at": "2026-12-31T05:06:51+00:00",
+      "pathogens": [
+        "Listeria"
+      ],
+      "location": "",
+      "score": 3.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "ea07b6484e16",
+      "title": "Point Reyes Farmstead Soft Cheese Listeria Outbreak Sickens Two",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNE5kYUhFVmdlLTZpNEcwRUROS2toeDd2dEdmcExsUnp6TWhoS010TlQwYTl0Zk5IMGlidjRjaDF1Zm4ybUkzRTVXWDBGQ21FakdaanZiRmJ5ZnZqVDRvVFVuWlh1R0Z0elBBOWFrNDliQXN2Wk1oMUtGUzFqek9WalJOenJEaU15dFVMUmxjTlpZdG9BcFdSTXRwaU9IcDVBclJaeFNR?oc=5",
+      "domain": "foodpoisoningbulletin.com",
+      "outlet": "Food Poisoning Bulletin",
+      "tier": "local",
+      "published_at": "2026-12-31T01:44:23+00:00",
+      "pathogens": [
+        "Listeria"
+      ],
+      "location": "",
+      "score": 4.75,
+      "related": 1,
+      "topic": ""
+    },
+    {
       "id": "999e543f6416",
       "title": "Recall of Novacab Cake Products For Possible Listeria Expands",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZHJXSU4yd2lqUlJUdGZQZ3p1RUpsN1ZHaE5NRTVPM3VObF9iUWxzSHQxc2lPaGxGSUg4cUpuWmZpWlhtOFpVbHRTV0RDX0NHSzlvM1Y0WGN6a0pEQzVYUHF1bzlMdW5rQi1lcDhCQkJDa09mMm10NmQzdVNKYUNaaE1DSWg5TUVrVmhuazJGSE9jMmpPWDRHMmtBajI4M1NJRmJj?oc=5",
@@ -7012,6 +7164,22 @@
   ],
   "Malaria": [
     {
+      "id": "722c4d4e02c1",
+      "title": "Only 45% of Nigerian children complete malaria vaccine doses, researchers warn",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUk1RRjN0VE1IZHY1eUtTLUZwOVJ5WVpLcXlZblRIVEpPLUlocnctWjNlQmUya3phVDFPbXhzMXNtcURqU004UXBzamJoT2lweGdsc3c2WUk5YnA5elFxU3A2NTFwYmRyOW9TZFlNTTF4VGNTUHp2Y0JzRVVtNEgwUFdJX3M0WmJqNWpJU3AzLVFvX0xFR0ZuQ2lHWW14dlphV0V6U0tjMGI?oc=5",
+      "domain": "tribuneonlineng.com",
+      "outlet": "Tribune Online",
+      "tier": "local",
+      "published_at": "2026-12-31T01:35:00+00:00",
+      "pathogens": [
+        "Malaria"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": "policy"
+    },
+    {
       "id": "bd61c6947105",
       "title": "Africa Accounts for 95% of Global Malaria Deaths as Progress Stalls, WHO Finds",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZl9CWEpWbU1lRldvbjRCM2dVUU5HR2haVDRMWUhHU3ZmMENKOVA4TTR0VUNqN3d3WWRQdXpEbnM5VlhOQjdNMlprNmJqQmhvUlhiQ3Y4ZEtoQXFzS3FMQnhHVDhMRVVYZmtJb0pKeWZOTE9obVRta1NlMC0tLWp3a3RFU0t0TzA0T0NzalNDOEdRM2tncHBfdDhxckVxY0FJZGtheW5BUFE4UDVtWUhlZU5KY2Y2aWJfalFzU24yT1d5aEVTRG1VMQ?oc=5",
@@ -7144,6 +7312,22 @@
   ],
   "Measles": [
     {
+      "id": "4855f7acc03a",
+      "title": "'Real-life consequences': Pennsylvania Gov. Shapiro, RFK Jr. spar over measles-associated deaths",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTJ5Ukw2X0ZnT1VaWVdSaklNd2lEWGl2VmR6NncyeDBMYzhMamwwcHBsWURQYmxBT3hYdjN5Y1FjdUtrRjNxMHQ4R2hfd296amhSVTFta2FsUUJ2TjJLYkE3dW9aWTRVYnVNeHRHM01sY195NEY5MXZxUXZhUEU1UnVHM2NmWjN4eXpiYUMteTFaZGpjN3VtTjRTNjBQY19wN21MNNIBqgFBVV95cUxPRTUwYmhwOUcyV2R1b1RTV0Ytek95RkRyYnUwRjBRMDRkTUw2dXdyRnVNWHpJR0Nvd2hZVWl2V0pVRXJWQjNyY3FITXdBb0JMN0twbXRGYW43ZFR3SmZkb3JXQmw0VGNDVTB5eHFXeE1TMl9tVW85WUFiTk9MOGtVVEZCelphTUdhWDY0YVprem81ZG5BcG5DTVlsT1AxeFZYQ2h3RGxCeGU2dw?oc=5",
+      "domain": "abcnews.com",
+      "outlet": "ABC News - Breaking News, Latest News and Videos",
+      "tier": "national",
+      "published_at": "2026-12-31T09:31:54+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Pennsylvania",
+      "score": 7.5,
+      "related": 0,
+      "topic": "policy"
+    },
+    {
       "id": "266f5c7fb417",
       "title": "CDC says 34 states and NYC report high flu levels as measles cases near 10,000 this year",
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNVnZEdEUycXFZbXU3VU8zUGhmTVpQeEhGQmw0QzJSVjVyQWkzNVJvWTN0WlYteklEUEQ4NnByOHBGcnZORnBocWRvS1QwNk9ELS1kdG1xY1AyMzRXTER5OVV4cGV6cUtTVjJIVk9fbmFnNXRvWVpSOEFmTndLcm9YTmg1YlVKQVQwR2dfc1VMdHJXUUNuQzk0eTRHa0tDSDNHeUlUUUUydTl4M0pxa0x6bzBEdDFCNTVFcnB0OUZxLUJaOGpEYXFLaE54TVhvRkVxajFTUmx4TnoxR29xaWV1Y1NsNnhSUEt1Qm1kUzVRMGZZcFM2LTFuUC0tM294Y0psX09J?oc=5",
@@ -7161,6 +7345,22 @@
       "topic": ""
     },
     {
+      "id": "273f08ea0bd0",
+      "title": "4 deaths reported as measles cases reach over 600",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTHRzNmRqb1lURm8xZkJ4WDlNam1RT29oVXdjOWhPYUxjcE1tWDFESURJcm83TU5qc1pxT0ZUeFhtZUNvZGw4ckpHZzQ5WGNsNXRORzQ3aXlSWGRZWG9COUtpY3pBdk9NRnM0UkNaak1DR2x4NzNnYlEteDZibW5HVjljV0tOYWxaOF9N?oc=5",
+      "domain": "fox59.com",
+      "outlet": "Fox 59",
+      "tier": "local",
+      "published_at": "2026-12-30T22:41:06+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "",
+      "score": 7.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "24854d8530c8",
       "title": "Indiana reports another congenital measles death, its third such death of the year",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTzUxR2tjWjZRaVhGRVVodDljN1dfdkN6TXdlSzhiRW1aVV9tMGtnOGVPUENENmxGcUhTckcwSWtUNVBTT3hwMVh3TGVQbTVGOFZvcVlGcUNHbF9yX2hqOTNyM2lmV3lnSDFob1lXcEI1ajVkcVZrbVBzOE1xRXVtbjV4cUlXMFY3eElQbGdEdldqWE9uMHhvYlpfeWgtM21BZHgzVlRuVEJwUUlHdFE?oc=5",
@@ -7173,7 +7373,7 @@
       ],
       "location": "Indiana",
       "score": 13.0,
-      "related": 19,
+      "related": 25,
       "topic": ""
     },
     {
@@ -7188,6 +7388,22 @@
         "Measles"
       ],
       "location": "Texas",
+      "score": 7.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "0debd78ed6f3",
+      "title": "Confirmed measles case reported in Maryland county bordering West Virginia",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUGFaUzBLeGdnbE1MU29aNENVM2dTZmVxWDEzZ3VBUVZUZzhQa3h6TC1lcnlxamk2U0RiVHNNLTFUd0lBcWlTaVdxWjllQklRNGpLLVdueF9yOER5ZFQ1YXYxN0ZLSmdIcVEzTTBqNGtzY1I3QWtqT2cxaVh1MEFtclhZRUkxVk9aenpyaEhHVE1UNlFCWXpCTHFaSnNINnh1TGZuVy1FVG1KRDRv0gGyAUFVX3lxTFB2ajAtblRDaXdJb2cySTBVNzgzRVd4bXFQcUVDNHlFR3A5QWp2c21vNXBzQ0pNVHR2cFRlaTlYdlFJbXRxYnM5VTU2Wm5scDlRVDkxbjgyM2pzejItT1RMeXlyVzhRUzBaRkwyU0xQWGU0MDJwbGllNjNRaGI4ZDVOckEyWmhKYWpEalZONDFqRzJJcVRPdXhxR21jcHZVTlZ3VFBJQTQyMTlKSmhBRUJ2RFE?oc=5",
+      "domain": "wboy.com",
+      "outlet": "WBOY.com",
+      "tier": "local",
+      "published_at": "2026-12-30T20:04:41+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "West Virginia",
       "score": 7.5,
       "related": 0,
       "topic": ""
@@ -8410,22 +8626,6 @@
       "score": 6.5,
       "related": 0,
       "topic": ""
-    },
-    {
-      "id": "4855f7acc03a",
-      "title": "'Real-life consequences': Pennsylvania Gov. Shapiro, RFK Jr. spar over measles-associated deaths",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTJ5Ukw2X0ZnT1VaWVdSaklNd2lEWGl2VmR6NncyeDBMYzhMamwwcHBsWURQYmxBT3hYdjN5Y1FjdUtrRjNxMHQ4R2hfd296amhSVTFta2FsUUJ2TjJLYkE3dW9aWTRVYnVNeHRHM01sY195NEY5MXZxUXZhUEU1UnVHM2NmWjN4eXpiYUMteTFaZGpjN3VtTjRTNjBQY19wN21MNNIBqgFBVV95cUxPRTUwYmhwOUcyV2R1b1RTV0Ytek95RkRyYnUwRjBRMDRkTUw2dXdyRnVNWHpJR0Nvd2hZVWl2V0pVRXJWQjNyY3FITXdBb0JMN0twbXRGYW43ZFR3SmZkb3JXQmw0VGNDVTB5eHFXeE1TMl9tVW85WUFiTk9MOGtVVEZCelphTUdhWDY0YVprem81ZG5BcG5DTVlsT1AxeFZYQ2h3RGxCeGU2dw?oc=5",
-      "domain": "abcnews.com",
-      "outlet": "ABC News - Breaking News, Latest News and Videos",
-      "tier": "national",
-      "published_at": "2026-12-23T16:33:37+00:00",
-      "pathogens": [
-        "Measles"
-      ],
-      "location": "Pennsylvania",
-      "score": 7.5,
-      "related": 0,
-      "topic": "policy"
     },
     {
       "id": "0451a4e2d65e",
@@ -9933,6 +10133,22 @@
   ],
   "Nipah": [
     {
+      "id": "dd60ad8faad6",
+      "title": "In 2026 | From political battles to investment blueprint, proposed education reforms and Nipah outbreak",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUEhuZGVKMXBqSHM2Qzd1RWt3YldVRm4ybVdnWjBhYVBwcDJSenRLRldfa2xfNDE2ZEhBUFpPN3Ixb0xJRGpkSDZxMHF6M21CVTBpZ3pEODlHSmF4M1JoOVR2bmM5ZTNRb0ZoM2IwTTR6SFBucDg3ekYzd3BlVzQ3NVFsbzdSbjlPZHdxbWZObGQzajljWHdGeXZiZkVCcUF2TFpSRjZBa1BKdUQxclhlYm5YWmRpMnd5STBpdENPRzk4THVLQlltWmJ5T3hvZ3RJeDlvNzF0N3hGMmVoOEhPUk9NbHU4NHRiR2tkdUZFOFFkX2Jv0gGCAkFVX3lxTE9sZE9DWm5QXzc1SE9jZW1JN1JoZ21qb29kdnBNclB5cFQwTW01RFlZa0NjMmFlekpyNUtqSE84Y0d4cWFuMnpMX1UySFlHTkx5cm96bzBYMDFUR0hxSFBhN1hCU0xqS1ZyVjY5ckh0TWMwZlo2UXhLbHIzZXFURng2NUYtbkVzaTlsTE9yYWZPa3dfMjhnVEpRM29WVC1ldnRRT3RXYzFYUlltZkdMYXhZSFRrYW1fb2pDR05KOGNQeWtPN2dRcjVQbTZxbEY0ZGJ0SWpHemo2eEJ0aFVlYXBFZW9PbWtpRUZXN2pjcGU1Q3RTVjJtSEtWTTR6TUF6eVhFUQ?oc=5",
+      "domain": "newindianexpress.com",
+      "outlet": "The New Indian Express",
+      "tier": "national",
+      "published_at": "2026-12-31T04:16:54+00:00",
+      "pathogens": [
+        "Nipah"
+      ],
+      "location": "",
+      "score": 2.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "6ab796a24b8a",
       "title": "Ebola scare, Nipah outbreak, viral fevers and dengue kept Telangana’s authorities on alert in 2026",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV1dQaUFjMWswenZXREJMdmV3S01aUkVYOXJ1Vm5BS0V3ZjY3QUNHQlZTcWYwLXpzT3FjZUFYUENwNXpfQThCU0RNZ0wtR09VV0lDcFhFQW5MMmVDQWJLaE9sSkpTamhXa0tLREdHZE8tMk1vSkZnMDR2djZpQzdxb294NHlFcnpqN2c1OEowTkxBZDgxVS1EOUtPNGp5aTR2YTR3RU84VGJIVmZQZlY2UTFZRDdvZ2Jjd0NvLW5Ld2JVYk1LbTJPMnBjTXdscjBWRm9uVA?oc=5",
@@ -10731,6 +10947,42 @@
     }
   ],
   "RSV": [
+    {
+      "id": "331a332ac6d8",
+      "title": "COVID, flu, and RSV cases up, Pima County Public Health Department says",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFFjRHgyNmNCb0FxVGZ5eWFmMExBZ1RqcTE4RzZBdi1QUnh1ZjJQRG5SN2g1MmR2S2xtbzhGbERpWGY0Y053dmRUYUptY1Nqa0FHVjRmNFllbDVJQ0FNSWdqN0JXd1dRTGQ4WXJCbVVWVVFRNXRPZUQwQmdRUjVWUjBYRTN4aHp2VFBZclo2YXdjTGRNUXV5R2lOZFd5dw?oc=5",
+      "domain": "kold.com",
+      "outlet": "KOLD",
+      "tier": "local",
+      "published_at": "2026-12-31T00:34:00+00:00",
+      "pathogens": [
+        "COVID-19",
+        "Influenza",
+        "RSV"
+      ],
+      "location": "Pima County",
+      "score": 7.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "2722f9f3781e",
+      "title": "COVID, flu and RSV cases are on the rise in Maryland, with the worst still to come",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaklYYy0zMmM3Vks1UV95SmpBekxibGVPUVpqM0hmOFZkaHotdy13S3JQNm1JczQzdzBLLUFPajFVSkh2U2FPT1BCQkdhVUZDSklhTzYxX3Izbi1yZVk5Wk9jSG9iUy1YWFI4dFlYV1pjVXRZNmI3MDV0THVpNld5b2dSRVR4dnow?oc=5",
+      "domain": "cbsnews.com",
+      "outlet": "CBS News",
+      "tier": "national",
+      "published_at": "2026-12-30T23:37:00+00:00",
+      "pathogens": [
+        "COVID-19",
+        "Influenza",
+        "RSV"
+      ],
+      "location": "Maryland",
+      "score": 6.5,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "cd7005e239a6",
       "title": "North Carolina respiratory virus surge: Flu, COVID-19 and RSV cases rise",
@@ -11827,6 +12079,22 @@
   ],
   "Screwworm": [
     {
+      "id": "bb1826ae533a",
+      "title": "New World screwworm outbreak reaches 329 confirmed animal infestations in U.S.",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUnhPWTFMeDFEUGZsVThSNVpTTllVZ0FSZGE0WDJGMXZNdUZiUWUtVGNoS3RtQmx3cW8wMnpIVjRqc3hyS1E1VU9oSThJUnd3RzkwR2FVdGhCYVRTaHFEQTJZT1phbmdfRjRJSFFjSXZ2NkNQNlAzd0JEMERiQm9DRUFnVGpOUWQ1VXZIOEI0VjlmdVZNenloOWNKdXRMMXlTcHNpRUdyMXAtSmJVV1VUem40NkRsSkpHM2tyNXIzemh4enVMVDVHUk14X0FQSDhPUGpDSVNkcFFGSWE3UFZFbmdsd0pGcFV0dVMwVzJSLWFuUQ?oc=5",
+      "domain": "dentonrc.com",
+      "outlet": "Denton Record-Chronicle",
+      "tier": "local",
+      "published_at": "2026-12-30T20:00:00+00:00",
+      "pathogens": [
+        "Screwworm"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "b304d2089d4c",
       "title": "New World screwworm cases up in South Texas",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT2ZCNEZOVkRGZ1ZuSkVUd3RCTm5LTlZSMm1GaU16SGVxLXpPbjhxeVAwNHVoVGtOM290c1ZyRkhrYnZjRUFBbHZCbGNBWWdqLV9FcGg4TEVaNzR1SXY3aXpadmI5T0xBZXRXTko1bGRtSGlic09PcS11ZmFrbzRwckFWc2NDZ9IBiwFBVV95cUxORlhPalN2eE1tMXp6YmR0NUJ5dU9OX0V5aGpVZlFBejg5YVFlTVZ6RGYxWkpyYWJodTFJVzhpMkk2V3JjMkhsWV91ZmNpSG5CUnoxcERvZGJsVkNEV01xVFpZeW9UUXI4UERZOFFpSmpMV0RyeE0zRmx2VUtpbkxHQUt3VUF5MXdIU1lZ?oc=5",
@@ -12515,6 +12783,38 @@
     }
   ],
   "Zika": [
+    {
+      "id": "655e85d4a4bb",
+      "title": "South Africa confirms Zika virus case in traveller returning from Vietnam",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb0lOME5STzFSZ1JLc19BejF6cW9aaHZISk52cUFfNjY3SHNKMEpCaEpzcU9jcEdXRmJubkdraEE2eVZJUWQya0JURmhVOGNyM25Ea0FlQ1hlNWhQbW1nWlNxRTREWHlFeHRKYlpwUm01cUdXOWpseHJ1RjNQei1zSnMzWWM3UTFJRnZqRDgxcTE0NEhwQ0RVeXd6RmFSbUwzZ0pGbzBfY3NLT2JwZmR0WDJCbU9hemg2c3VZb1hHVjFoMGVtTDFfVXk5ck9uZzZRVFhZ?oc=5",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "tier": "wire",
+      "published_at": "2026-12-31T06:53:20+00:00",
+      "pathogens": [
+        "Zika"
+      ],
+      "location": "South Africa",
+      "score": 5.75,
+      "related": 1,
+      "topic": ""
+    },
+    {
+      "id": "a13311cc2017",
+      "title": "Health officials confirm ‘imported’ Zika virus infection in SA traveller back from Vietnam",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaWwwZWJSVlZETGN6V21rd1V0d3owdnN1cTVXRXhoRmRJS1JvdDBCdnNpdHFERmZIOWptVFp2TmVVQ08xei1yd2ZZVnRrczV2a1FZbU5IRzA4ZVJMZ2RCMk1FSTdnb1FwejVDUV9hSHk2eTI0UlIzZmFITTZaUURVY1B5cmhnbDRqNmtaX2x6S0pScGQtd2w5dVJCV0hUVUQ0MU5qTXY3ZlExUGQ1OXVSUUR3dHE5RENzckMzdnFVUUh0YzBlSnpRYkx6OER5ZVNZaGU4TlFhZTgtbFVJSWc?oc=5",
+      "domain": "news24.com",
+      "outlet": "News24",
+      "tier": "national",
+      "published_at": "2026-12-31T05:10:38+00:00",
+      "pathogens": [
+        "Zika"
+      ],
+      "location": "Vietnam",
+      "score": 5.0,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "67fd8db73c9c",
       "title": "India’s First Zika Vaccine Moves Closer to Phase I Human Clinical Trials",
