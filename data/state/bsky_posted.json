@@ -1,15 +1,5 @@
 {
   "posted": {
-    "712938dcfe80": "2026-12-16T20:37:54+00:00",
-    "1505ccd52566": "2026-12-16T20:37:54+00:00",
-    "27e41002d699": "2026-12-16T23:37:54+00:00",
-    "d02917071c47": "2026-12-16T23:37:54+00:00",
-    "36ac73e4a617": "2026-12-17T02:37:57+00:00",
-    "ec3eb0a89d2d": "2026-12-17T02:37:57+00:00",
-    "31bb03fe9552": "2026-12-17T05:37:58+00:00",
-    "1c29129336c1": "2026-12-17T05:37:58+00:00",
-    "e174c32c27ad": "2026-12-17T08:37:54+00:00",
-    "bd500bca856d": "2026-12-17T08:37:54+00:00",
     "a3a92cfc1b72": "2026-12-17T11:38:03+00:00",
     "0e88bb001cd3": "2026-12-17T11:38:03+00:00",
     "494941a43854": "2026-12-17T14:38:03+00:00",
@@ -140,30 +130,11 @@
     "900907bfa166": "2026-12-30T17:37:53+00:00",
     "33ce02b2ab62": "2026-12-30T17:37:53+00:00",
     "845f7b9c83e5": "2026-12-30T20:37:53+00:00",
-    "551f71d0e644": "2026-12-30T20:37:53+00:00"
+    "551f71d0e644": "2026-12-30T20:37:53+00:00",
+    "24854d8530c8": "2026-12-31T08:38:09+00:00",
+    "417b09e4a2f2": "2026-12-31T08:38:09+00:00"
   },
   "stories": {
-    "27e41002d699": {
-      "title": "Pennsylvania says 2 more people have died from measles, bringing state total to 11 deaths",
-      "pathogens": [
-        "Measles"
-      ],
-      "location": "Pennsylvania"
-    },
-    "36ac73e4a617": {
-      "title": "Whooping cough outbreak sickens 30 across 3 Delaware County schools",
-      "pathogens": [
-        "Pertussis"
-      ],
-      "location": "Delaware"
-    },
-    "ec3eb0a89d2d": {
-      "title": "Bexar County confirms first screwworm cases as outbreak grows",
-      "pathogens": [
-        "Screwworm"
-      ],
-      "location": "Bexar County"
-    },
     "a3a92cfc1b72": {
       "title": "United States issues level 2 health alert for Cuba over chikungunya cases",
       "pathogens": [
@@ -1059,6 +1030,20 @@
         "Dengue"
       ],
       "location": "Philippines"
+    },
+    "24854d8530c8": {
+      "title": "Indiana reports another congenital measles death, its third such death of the year",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Indiana"
+    },
+    "417b09e4a2f2": {
+      "title": "Lassa Fever: Death Toll Rises To 288 As Cases Hit 1,294",
+      "pathogens": [
+        "Lassa fever"
+      ],
+      "location": "Nigeria"
     }
   },
   "held": {
@@ -1227,12 +1212,6 @@
     "bf294f8a96c9": {
       "title": "Esta High: Parents concerned over hospital’s response after baby’s meningitis death",
       "outlet": "Yorkshire Post",
-      "reason": "couldn't check the article's date",
-      "at": "2026-12-30T14:38:01+00:00"
-    },
-    "551f71d0e644": {
-      "title": "Dengue cases in Sorsogon rise to almost 7,000; 38 deaths logged",
-      "outlet": "Daily Tribune",
       "reason": "couldn't check the article's date",
       "at": "2026-12-30T14:38:01+00:00"
     },
