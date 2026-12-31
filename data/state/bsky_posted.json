@@ -1,7 +1,5 @@
 {
   "posted": {
-    "a3a92cfc1b72": "2026-12-17T11:38:03+00:00",
-    "0e88bb001cd3": "2026-12-17T11:38:03+00:00",
     "494941a43854": "2026-12-17T14:38:03+00:00",
     "93cee90de1c9": "2026-12-17T14:38:03+00:00",
     "5c9c12da4b47": "2026-12-17T17:38:03+00:00",
@@ -132,23 +130,11 @@
     "845f7b9c83e5": "2026-12-30T20:37:53+00:00",
     "551f71d0e644": "2026-12-30T20:37:53+00:00",
     "24854d8530c8": "2026-12-31T08:38:09+00:00",
-    "417b09e4a2f2": "2026-12-31T08:38:09+00:00"
+    "417b09e4a2f2": "2026-12-31T08:38:09+00:00",
+    "3dbdb657f42b": "2026-12-31T11:38:13+00:00",
+    "331a332ac6d8": "2026-12-31T11:38:13+00:00"
   },
   "stories": {
-    "a3a92cfc1b72": {
-      "title": "United States issues level 2 health alert for Cuba over chikungunya cases",
-      "pathogens": [
-        "Chikungunya"
-      ],
-      "location": "Cuba"
-    },
-    "0e88bb001cd3": {
-      "title": "Iloilo dengue cases rise 16.23%; 28 deaths recorded",
-      "pathogens": [
-        "Dengue"
-      ],
-      "location": "Philippines"
-    },
     "93cee90de1c9": {
       "title": "Govt orders intensified health inspections as cholera cases reach 4,913, deaths hit 111",
       "pathogens": [
@@ -1044,6 +1030,22 @@
         "Lassa fever"
       ],
       "location": "Nigeria"
+    },
+    "3dbdb657f42b": {
+      "title": "Doctors warn of respiratory virus \"tripledemic\" as Georgia flu deaths reach 134 since mid-October",
+      "pathogens": [
+        "Influenza"
+      ],
+      "location": "Georgia"
+    },
+    "331a332ac6d8": {
+      "title": "COVID, flu, and RSV cases up, Pima County Public Health Department says",
+      "pathogens": [
+        "COVID-19",
+        "Influenza",
+        "RSV"
+      ],
+      "location": "Pima County"
     }
   },
   "held": {
@@ -1220,6 +1222,14 @@
       "outlet": "WANE 15",
       "reason": "couldn't check the article's date",
       "at": "2026-12-30T17:37:53+00:00"
+    },
+    "4855f7acc03a": {
+      "title": "'Real-life consequences': Pennsylvania Gov. Shapiro, RFK Jr. spar over measles-associated deaths",
+      "outlet": "ABC News - Breaking News, Latest News and Videos",
+      "reason": "old article",
+      "dated": "2026-08-28",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTJ5Ukw2X0ZnT1VaWVdSaklNd2lEWGl2VmR6NncyeDBMYzhMamwwcHBsWURQYmxBT3hYdjN5Y1FjdUtrRjNxMHQ4R2hfd296amhSVTFta2FsUUJ2TjJLYkE3dW9aWTRVYnVNeHRHM01sY195NEY5MXZxUXZhUEU1UnVHM2NmWjN4eXpiYUMteTFaZGpjN3VtTjRTNjBQY19wN21MNNIBqgFBVV95cUxPRTUwYmhwOUcyV2R1b1RTV0Ytek95RkRyYnUwRjBRMDRkTUw2dXdyRnVNWHpJR0Nvd2hZVWl2V0pVRXJWQjNyY3FITXdBb0JMN0twbXRGYW43ZFR3SmZkb3JXQmw0VGNDVTB5eHFXeE1TMl9tVW85WUFiTk9MOGtVVEZCelphTUdhWDY0YVprem81ZG5BcG5DTVlsT1AxeFZYQ2h3RGxCeGU2dw?oc=5",
+      "at": "2026-12-31T11:38:13+00:00"
     }
   }
 }
