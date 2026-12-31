@@ -14,7 +14,7 @@
     "location": "Indiana",
     "score": 13.0,
     "is_novel": true,
-    "related": 18,
+    "related": 19,
     "score_reasons": [
       "mortality",
       "us",
@@ -48,6 +48,31 @@
     "ref": "",
     "topic": "",
     "base_score": 9.5
+  },
+  {
+    "id": "266f5c7fb417",
+    "title": "CDC says 34 states and NYC report high flu levels as measles cases near 10,000 this year",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNVnZEdEUycXFZbXU3VU8zUGhmTVpQeEhGQmw0QzJSVjVyQWkzNVJvWTN0WlYteklEUEQ4NnByOHBGcnZORnBocWRvS1QwNk9ELS1kdG1xY1AyMzRXTER5OVV4cGV6cUtTVjJIVk9fbmFnNXRvWVpSOEFmTndLcm9YTmg1YlVKQVQwR2dfc1VMdHJXUUNuQzk0eTRHa0tDSDNHeUlUUUUydTl4M0pxa0x6bzBEdDFCNTVFcnB0OUZxLUJaOGpEYXFLaE54TVhvRkVxajFTUmx4TnoxR29xaWV1Y1NsNnhSUEt1Qm1kUzVRMGZZcFM2LTFuUC0tM294Y0psX09J?oc=5",
+    "domain": "wltx.com",
+    "outlet": "WLTX",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-30T22:53:00+00:00",
+    "pathogens": [
+      "Influenza",
+      "Measles"
+    ],
+    "location": "New York City",
+    "score": 8.25,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "policy",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.0
   },
   {
     "id": "9faac778e852",
@@ -266,31 +291,6 @@
     "base_score": 6.0
   },
   {
-    "id": "2f394b495ab6",
-    "title": "Flu, COVID cases in Virginia on upward trend",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZG9lNEswYkRJbHNxakdhWDg5SG00MG5DZ05TU0VDNDlpc3pGMmdld0otSEdmT1RwLW5OeWV3R3pqWHY5ZUVnMnNqNXVQdFpOWS1VSlJpWlVnTHU4R0xoSGdpSnlieTN0SVBCVUYwdTYtbHBudkhicktDY3lWN1Ztd2ZzamxvNlE?oc=5",
-    "domain": "wavy.com",
-    "outlet": "WAVY.com",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-30T09:10:10+00:00",
-    "pathogens": [
-      "Influenza",
-      "COVID-19"
-    ],
-    "location": "Virginia",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
     "id": "33ce02b2ab62",
     "title": "Pertussis vaccine prevents death and severe illness, especially for babies",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3kydXk3RzlBZ0JweHVvOUtvS2lJZF9GMGhpYjhzc1A3bmxfUnd0WGpVNldiSk5TT0R5UEJHcDcxaEV6bnBDVlJXZmRJOG1QYzlpZEZHb29iY0I4a3U1cERyaW56Y2tUX0NlXzNvRXNwVmdiRUhEY2lCazNzLUE0bmVjM2N5TlJrUUJ1bllzMUQ4RXBnNHlxcUNIM2VQX3lJbkhWZmZ5dEhadw?oc=5",
@@ -338,6 +338,31 @@
     "ref": "",
     "topic": "",
     "base_score": 10.5
+  },
+  {
+    "id": "2f394b495ab6",
+    "title": "Flu, COVID cases in Virginia on upward trend",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZG9lNEswYkRJbHNxakdhWDg5SG00MG5DZ05TU0VDNDlpc3pGMmdld0otSEdmT1RwLW5OeWV3R3pqWHY5ZUVnMnNqNXVQdFpOWS1VSlJpWlVnTHU4R0xoSGdpSnlieTN0SVBCVUYwdTYtbHBudkhicktDY3lWN1Ztd2ZzamxvNlE?oc=5",
+    "domain": "wavy.com",
+    "outlet": "WAVY.com",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-30T09:10:10+00:00",
+    "pathogens": [
+      "Influenza",
+      "COVID-19"
+    ],
+    "location": "Virginia",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
   },
   {
     "id": "e4ca44ab58c3",
@@ -617,30 +642,6 @@
     "base_score": 4.5
   },
   {
-    "id": "98d3d60268ff",
-    "title": "London-area flu, COVID cases hit seasonal high in run-up to Christmas, new figures show",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ3dzeEk2aEVUMWtoRU0tR3hqbFJXU2JZaHFlczNrT1ZrbjZJWkpQQnBDbzJzbVdEODNpMTlOUUVwV2ZhWjQ4MEROUWRHWVBDQTZXdzJDWGhhakRmai1TRGZFYWg5MUoxT3dhVTlsRWJKSEdnamdYZXh0S0lSMDY4ZUhXWEtYWDdseWtOX3dvdkJ2T0M5dEc1WDVqNzh6MDdpOFhRbHhPNjRQZXpqTzNHS0JOQnZQWGRybVE?oc=5",
-    "domain": "lfpress.com",
-    "outlet": "London Free Press",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-30T21:55:17+00:00",
-    "pathogens": [
-      "Influenza",
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
     "id": "3c282e654cb9",
     "title": "Update after birds culled amid bird flu outbreak in Herefordshire",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMXcycTRfZEtSOUExYmhCVUNwVU13Qjdnd1NkcVMxbXh3WXdsUmZvanVQSHRIUE43YUZkZ0E4ZFZFT2E2eE9pWXZ1YjNVdC1zcHBRZ3IyVlNlaDZWN2UyRGN0azZEZWhjTkJhMnlOanpxYkhxaE5Mc2JoQVNRWlYzU1BwNFNibU9vVUNvc2RIRWZ2MTg?oc=5",
@@ -759,18 +760,18 @@
     "base_score": 10.0
   },
   {
-    "id": "cf28f613b558",
-    "title": "323 measles cases reported in Todd County this year",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWENDaXExWlJuNlo0QWcwN21RTEVRUi1IcWlmZXFiLVpfa2JMQ3ZBTEo5ZFJDcjNNOFRIOThuTC03U3A2OFFKeDhlQnR0RFJkcHVIa19uSmRlNGx4YkZ5NmZTdE9BeXNGcDZqV0hTT0RBR2J5WTQzRURBYTc1Y2o2VUhaYXlHRHBiVHp6YktMVDB0UQ?oc=5",
-    "domain": "echopress.com",
-    "outlet": "Alexandria Echo Press",
+    "id": "73c6cd4a7d07",
+    "title": "Tuscarawas County Measles Cases Rise To 24",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jTGpvWkM4ZmpiazhYbjcwd01ZcDBfOFJfb3RwYmxEQVdVQXdpbUtndFhtVkdvWjJUd2NGdmt5R2ppM2MtS3pPdXRWSGdfQ2dESTJnNHBsM2FwSXJZN0xCMGloWGI3UC1jWl9YQzhhREllenVQNDVrcg?oc=5",
+    "domain": "wjer.com",
+    "outlet": "WJER",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-30T18:08:56+00:00",
+    "published_at": "2026-12-30T19:18:25+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "Todd County",
+    "location": "Tuscarawas County",
     "score": 7.5,
     "is_novel": true,
     "related": 0,
@@ -781,6 +782,31 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
+  },
+  {
+    "id": "cd7005e239a6",
+    "title": "North Carolina respiratory virus surge: Flu, COVID-19 and RSV cases rise",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWGRZb1pnQ2w0R0VyVGl4NlFhRWwyVmNGN0lJelN4R1NDTWlvTFQybHZnM2FtT1BKWTdESlI4MlpuanR6amJaMDRXM3ZHcVFWcFFnNTVXWWdLbGRFdFBoMWplV3ZrRGhNcmN4dHBiM1hqNzQ2UTdsY3QtbFg3cThqR2NaeWU4NWhqR3paRHN2SlFlRUtfSWRCZzRiZG9YZ1M40gGmAUFVX3lxTE5RbW5yeDYtcUVrWDBMRDZLQUJ0RW9fZ2NOTlIwdzBES1dHMjB3d0pMVGRCM3F3OWdoYzFYVDdKQ0JOS3Z5QTdlV3JjWkpaWGJfUDliYTdHM00wdU9iOWtaeGpKazZMeTFYMFVXNlRVQy05TzJScE1mbVQyVjI1YVMxSGFUN0FObnNwSVROOFQwYzczZ2VPZnlaeG1WNUMwZ1c1LWpOT0E?oc=5",
+    "domain": "abc11.com",
+    "outlet": "ABC11 News",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-30T22:23:41+00:00",
+    "pathogens": [
+      "Influenza",
+      "COVID-19",
+      "RSV"
+    ],
+    "location": "North Carolina",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
   },
   {
     "id": "aa37433bf501",
@@ -802,6 +828,28 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
+  },
+  {
+    "id": "0a90685a6689",
+    "title": "From PEPFAR funding cuts to Lenacapavir: How South Africa can get back on track to end AIDS",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMHpxSHpCWGZuMEpDcnBGRU40b2RHdzRfUVk5UUFXT1J3ZHQ2dGFvRWRmX2t6ODA1OHJZMXBnLV9qQVB1dUJyTEZMUDJKQ0NhbmROM194SkFXSkFhdkY4S2p2Vm1xb0xQbjR4SUJkMktzVGFlcG9SVVpJemQ3dFh3QWVzMHR1bWtWcHhvRVF1SjY3ODBUYTFXVG9WSVRVbjJyRFU5bXlQMThJUHVJZE1TZ0RBSzlqZGdGZVVzWWVPTUpZWG9aRUhZ?oc=5",
+    "domain": "iol.co.za",
+    "outlet": "IOL",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-29T08:00:00+00:00",
+    "pathogens": [],
+    "location": "South Africa",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 5.5
   },
   {
     "id": "77f538c97e58",
@@ -872,21 +920,21 @@
     "base_score": 4.5
   },
   {
-    "id": "7b502351f302",
-    "title": "Eight confirmed measles cases in Hardin County",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMEowVmpOWWozNTl0OF9aT3pJMkNDX3FpWVFDUXhVVERBME1pVVVLQlo0cDktcmRMczZ3c1lneFZEVUF5c3FFcnc1ZHppbWhqZ2NNaXpITTdJS0Y0RndBc1FpMWhmRERCVXRuMUlNUThnc2xmZHBRa0ltb0thMnZIZUJQR29Dd0ZoUzdrNG5UUFFnUQ?oc=5",
-    "domain": "blufftonicon.com",
-    "outlet": "Bluffton Icon",
+    "id": "cf28f613b558",
+    "title": "323 measles cases reported in Todd County this year",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWENDaXExWlJuNlo0QWcwN21RTEVRUi1IcWlmZXFiLVpfa2JMQ3ZBTEo5ZFJDcjNNOFRIOThuTC03U3A2OFFKeDhlQnR0RFJkcHVIa19uSmRlNGx4YkZ5NmZTdE9BeXNGcDZqV0hTT0RBR2J5WTQzRURBYTc1Y2o2VUhaYXlHRHBiVHp6YktMVDB0UQ?oc=5",
+    "domain": "echopress.com",
+    "outlet": "Alexandria Echo Press",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-30T16:00:55+00:00",
+    "published_at": "2026-12-30T18:08:56+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "Hardin County",
-    "score": 7.75,
+    "location": "Todd County",
+    "score": 7.5,
     "is_novel": true,
-    "related": 1,
+    "related": 0,
     "score_reasons": [
       "us",
       "novel"
@@ -919,28 +967,28 @@
     "base_score": 4.5
   },
   {
-    "id": "dcb1d747d723",
-    "title": "Navajo Nation president says child died from influenza before Christmas",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPT0Y0Z0hDeVROTVB3aHBvY3NEWGNfUFpHQTYtMjVZUFJ3SzNHREFadXJrQmZJUHBmNHJRN1RlazBWWndqdWh0SlpZd3FqYTAwVm9kaGV1dHZzSWJBQWdhNGl0UXRTY3ZwNHM1MkswR1lQOWc5S2RxNDVMS0xSN2ZlTGg5emlvMkFLMkNYNzh3elp5OExNbUtvRnN5dm5lc3ZJSnZZWEdIbnJSeEk1enFKdG9pT0t5VWlpd3dQakNRNklkQ29MdDFjeV9TVGlJN21yRXRtdjNoei02cE9JNEF0eTIwSjFDcVVtV0E0anp4U3FEZw?oc=5",
-    "domain": "12news.com",
-    "outlet": "12News",
+    "id": "98d3d60268ff",
+    "title": "London-area flu, COVID cases hit seasonal high in run-up to Christmas, new figures show",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ3dzeEk2aEVUMWtoRU0tR3hqbFJXU2JZaHFlczNrT1ZrbjZJWkpQQnBDbzJzbVdEODNpMTlOUUVwV2ZhWjQ4MEROUWRHWVBDQTZXdzJDWGhhakRmai1TRGZFYWg5MUoxT3dhVTlsRWJKSEdnamdYZXh0S0lSMDY4ZUhXWEtYWDdseWtOX3dvdkJ2T0M5dEc1WDVqNzh6MDdpOFhRbHhPNjRQZXpqTzNHS0JOQnZQWGRybVE?oc=5",
+    "domain": "lfpress.com",
+    "outlet": "London Free Press",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-29T12:47:00+00:00",
+    "published_at": "2026-12-30T21:55:17+00:00",
     "pathogens": [
-      "Influenza"
+      "Influenza",
+      "COVID-19"
     ],
     "location": "",
-    "score": 7.0,
+    "score": 4.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "mortality",
       "us"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 7.0
+    "base_score": 4.5
   },
   {
     "id": "9eaefe736b6b",
@@ -986,6 +1034,27 @@
     "ref": "",
     "topic": "",
     "base_score": 3.0
+  },
+  {
+    "id": "bb177269cd59",
+    "title": "HPV coverage at 67%, Bengal races to catch up",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYURNN0x6QlBnbDN5SmttZDlSUEZySl8xZW1fTkhNUUEwcnk2bmt4aWxfLXlrWUVJOXA0T2dtSERXY0d4WTRBT29TWTcxWTRmNGJtTThBUXUyTm90bWNxYlB3YnFFU0hzaUgwMS1vajBTYVJkVFJtSklkd0NjZlphaFU4N0ZtNkRKTkowZmh3OWZoQnRUd01DVHFFQVgzU1JTYU5nQ2RzbzJkYkhUN2VDVnNvWHVJdXByWVHSAb8BQVVfeXFMTkFmRnFhR09YVHRMOWNHODFjTGQzd1dLaU1XYzI0UWRtdUFKZG1SdFVUZUs4M3lsblFDV1lLQXh2RDFVa3hReUZvZmdqRUxheDJYVFp2aDZ1dnAzaWZMVjhrYmxTTkNmTTBOSHZVQUhIT09mc0RoeXlXa0dqanRMcGJxcGRCVy1fYXdxTzRiSXVzRTc1Y0k4d3FQQm1qbjU1RlVqNDZ0V2M3dS1uWHZ3Ni1RRU9VVGJTLVV1Tml2aW8?oc=5",
+    "domain": "indiatimes.com",
+    "outlet": "The Times of India",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-30T23:05:00+00:00",
+    "pathogens": [
+      "HPV"
+    ],
+    "location": "India",
+    "score": 2.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.0
   },
   {
     "id": "70013d71bb2c",
@@ -1054,6 +1123,29 @@
     "base_score": 4.5
   },
   {
+    "id": "a01a11367fca",
+    "title": "Born with HIV, Nqobile Mbatha continues the fight against stigma in Gugu Dlamini’s memory",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNemVNcGpibXZ3NUZUUHJqd2lURDNpc25aSnBUdk9KNkUtVFlZeHJGUFo3WHlSTEVFSWdCSFNzM1lrX2ZpX3NMWlBoT1oyUWJaTGRqUGNjcXhlb2NHTVdVV0N6UDl4QW4zaUdYelBLQmdqaFFlaFRGMV9KQUlxRXRwaHZNZ0VCY1ZONEMweC0xV0VNMjNLOHFCSzR1enI4Zkd4cmlWN1ZldWdJZWtCNzZEcTZTUEhXQUpZb1dEZ1NpYk5FS1UwbTVHUkcxZGRsRndq?oc=5",
+    "domain": "iol.co.za",
+    "outlet": "IOL",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-30T00:16:59+00:00",
+    "pathogens": [
+      "HIV"
+    ],
+    "location": "South Africa",
+    "score": 5.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "f597e8f6dcc2",
     "title": "As Mpox Clade Ib Cases Rise in the USA, Treatment with NV-387 Oral Gummies Shows Promise in a Phase II Clinical Trial - Phase IIa Stage is Successfully Completed with Demonstration of Safety and Tolerability",
     "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPNThUbl9VRERQenU5U3pKUml5UUkxZTZTMVlaeWRkOXp3TU4wWWxxMG9RcDlMVFgwSHhvT0ZkYUc3Z082Q3FxenJfdzAzc0xXUEYxeXJVdkhKZHh0eXZLNjJKX1ljV1pQX0dTcHdGQXNzX1l6MEtOR0hBaXItbVlZM1NMUk9WZEVXQ1pnV080OFI3N1B6blhrZFlkemFTZ1UtYmpEWGlPeld3d2ZCSmJPSTVITXZBNndROXNyN1FUWmYzU0lWazk5amhlNkRkQmV4RUNxY3ZtNW80azVRNEhWT1BjTGV1ZlhLQkh5ak5JbGlld2V4OEtCcDV4V1Fsak9RdkRFSjR5ejdmT2NmX3ZPYzgydnF1RHBXc0I2MDF3UzlsNlIzT0RCbW5mQ0hMX2tucHl3VUNOYm9abWlyRDVXYXRSaXRRbklzWEZmLXpoY1pIME02eEtiMzJ2Snd4cmFyaWc?oc=5",
@@ -1096,6 +1188,30 @@
     "score_reasons": [
       "mortality",
       "policy",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
+    "id": "7b502351f302",
+    "title": "Eight confirmed measles cases in Hardin County",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMEowVmpOWWozNTl0OF9aT3pJMkNDX3FpWVFDUXhVVERBME1pVVVLQlo0cDktcmRMczZ3c1lneFZEVUF5c3FFcnc1ZHppbWhqZ2NNaXpITTdJS0Y0RndBc1FpMWhmRERCVXRuMUlNUThnc2xmZHBRa0ltb0thMnZIZUJQR29Dd0ZoUzdrNG5UUFFnUQ?oc=5",
+    "domain": "blufftonicon.com",
+    "outlet": "Bluffton Icon",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-30T16:00:55+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Hardin County",
+    "score": 7.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "us",
       "novel"
     ],
     "ref": "",
@@ -1216,75 +1332,6 @@
     "base_score": 2.0
   },
   {
-    "id": "5fefccac6e40",
-    "title": "India’s new TB vaccine aims to address BCG’s limitations, targets 2031 launch",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CMXRYMjFMLWYxbkxKT2JaYVVkVUh4QlJVdjVLanlQT080Q0lxQTZ1bk5id3NHTE05M3R6cHRNWXF3cHdTYWJyclo1NHliVlNYV3NkakRzMVFiSmFaQ2VtSnZR?oc=5",
-    "domain": "indiatimes.com",
-    "outlet": "The Economic Times",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-28T10:21:10+00:00",
-    "pathogens": [],
-    "location": "India",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 3.5
-  },
-  {
-    "id": "ecc23ddbf324",
-    "title": "HIV prevention is being held back by American health policy",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ0NZbVVZWXJQeG10ZU1oWEVPZGxvWFZkYkMwVWtiQzR1Q1Y2MDNzQThGam53d3p2eWVGWXhxLXlTZHY2R2VLdGNvQ21LbkQzNHZ2LVMzWFZDcVZlZTVuYXZsekx5OU1uMWdUOXl1UkFkeWwtQmM5S2luY2JDN1dfMjYzSE9JR3lERGhhVXJSajUzeDJBTzdWaUE1RngzREtf?oc=5",
-    "domain": "statnews.com",
-    "outlet": "STAT",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-28T09:34:20+00:00",
-    "pathogens": [
-      "HIV"
-    ],
-    "location": "",
-    "score": 6.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.0
-  },
-  {
-    "id": "7142eb1eb14f",
-    "title": "Kentucky reaches 331 confirmed measles cases in 2026",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTHQtUy1PMTBqeHpmZTVCR2RVdnZ6Y0g0TWg4V08zMkl4SFFoWlR6RG9IdEdJSVlEOUxFbFBna1B5NHBZeXlXaW9tTzVqYjh4V0hXd1RKbnItcmlTNDJUWkkxeFNqajhoakhMcWR1ZUFWbUJHdVhPSDRLRi1PQUZfZHRHTjJyLU5hSHh4Mk1VWm9OdWhXSFlZVk90Njh3Yjk0OVRfeFlhWndpQ0MxWUVKSGFVVHBwc1V2dzRhbzlNOW9BUUxkc3pEREFjcw?oc=5",
-    "domain": "wpsdlocal6.com",
-    "outlet": "WPSD Local 6",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-30T12:38:41+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Kentucky",
-    "score": 7.75,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
     "id": "4f73f5daf969",
     "title": "2026 Vaccines Highlights: Top 10 Most-Read Stories on Contagion",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV3JhMjNfVVZCYzBrTXJQSVJkbGI1Nnpldm9pdUktZExYWkRPd2V2Wm15MjRDbjAxUlhnanZibUViT3ZPVk9SNm5Ua0hxa3BreTRWNC14Q0taNVhoUGY5SU9mM2lCUU5FZk1rS09ha3NJX05yZVFoWmhoX1ZxWUxUYllKUFJSdmdpdUxlSQ?oc=5",
@@ -1352,48 +1399,5 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
-  },
-  {
-    "id": "ecfd7042d5e7",
-    "title": "Bird flu confirmed in Kochi after crow carcasses found",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdndmS25pckg5aWtQSVFXYTZSNU9WR0d1Yl93UWdveElPOTNIVTQtaVZKQXV2WVA4dnhUbHdzZGM0T1E0dW1aaUlCTmRXazZXQTBfSTMzUVcyOGFTeXpxd3RrRXdDaUlOaDF2SnRDYzI2anBDOHZnaWN6U0F6UHZrQlYzMlN2YmtfeDlWRENqVXFmWUF3UFZ5eXRJMHYxTmdvQ29qOG8yUU5Kdm9vdlJ3MDRJbUF1RWFraHBCedIBwwFBVV95cUxNazhidmEzWE4wTkNlQ1d2ak9VRVVVajRqRmVydjhJSi05Q2FnVzJId3NHSy1JNDBMazRadENjT1UzZ1FSM2xCVEVDZzBFajI4dnNLWGQzcl9UcHVZeGhMeDJuN3JvNmZ1enI5UmFhZGpWVUd3bmRKNS0yeFBEZEZweW5yVFl2QVFQbXF2bkhoNUxjRlU1ZkE0djJtblhmd0dEdzM5TTg2SUdZZ25MS0Y1VUJPZG5sSkZDTG1VblRVdldKWXM?oc=5",
-    "domain": "thehindu.com",
-    "outlet": "The Hindu",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-30T07:10:46+00:00",
-    "pathogens": [
-      "H5N1"
-    ],
-    "location": "",
-    "score": 2.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [],
-    "ref": "",
-    "topic": "",
-    "base_score": 2.0
-  },
-  {
-    "id": "cca0ca67f824",
-    "title": "DOJ should investigate USAID's funding of left-wing groups: Schmitt",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTdBaEtUcEtRNmxLNDJDLTBkVi00OWxLS1BRdkp2NVhqSVU1YWZ0b0NYTGFwNVlIQXJXc3NxRXJ5bmlxVkVTNTY3SDZPOTEzTjQybW56TTJzYlhWeWJ6ZW1kei1uT3lFdGp1RGRmdVhIU0c2U0NMcm5TbUFQSWZMT0pWMDB5OXE1ck1ZZVJTenZnZGotSkk5eVJDeWU?oc=5",
-    "domain": "washingtonexaminer.com",
-    "outlet": "Washington Examiner",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-26T11:00:00+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.5
   }
 ]
