@@ -49,6 +49,30 @@
     "base_score": 10.0
   },
   {
+    "id": "b1371b56c834",
+    "title": "Measles Case Confirmed In North Carolina Child Following International Travel",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzItRFVCSm1oQVV2Mjd4TlUzYWhaVkVYeUlDRm40N1V3aXdsWVM2LWNhLUtqRkxwNi02SmNIQVU2N1Q0QjdKYmhheWliVmdpU1pBTTlwa3lOUDNXR3A3aUVOQWRMbVd4MUE0YTRlS0loUFc0ekR2cmtKc3hzOEFhd2tGc3RjVHQ3WVVnNjRGOFExR3JFNjJfMEZaaw?oc=5",
+    "domain": "whky.com",
+    "outlet": "WHKY",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2027-01-01T09:41:32+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "North Carolina",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "9ec8dafecd1a",
     "title": "CDC: COVID-19, RSV activity increasing in US as flu levels remain elevated",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMWxHN2Y1dWh4RmNOLUM0NENIZ3NWdFdlbmduSGpNZGZ2U1RibzRLUkt3QWVuSGRtQ2xxN0o2ejlQMHJpa210MU81ZlFOaThZb3ZHclhOU25YMVNOR01OSk9fVHZOOUtzNEp6LVJScWRVaEdDVmphbmFRblVmN1h4SE5QNS1TN2kzOU9tQ3ZpT1VSY3BPUWIzc0QtLWlCeUdPVkJzb2NQTTI4YmdxWl9UYW5Rdw?oc=5",
@@ -114,30 +138,6 @@
     "score": 8.5,
     "is_novel": true,
     "related": 4,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
-    "id": "7df71e040b90",
-    "title": "2 Clark County measles cases confirmed; health officials warn of exposure sites",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaHN4TC0wcEY2LTNPc0plQXh5UlVDb0QxZzBRV09fVkVmRVNIZ1UwS0FMb3hSaXJ6NUpLOVlaXzdybXZOUm45dWhKdF9PMHZ1U2ZTbW9TR1NGNFJaZGN4ZHVZdEhBOG5HNWFrYWVmLTQ2OFd5N0JUVGFpRjJYOTlJYkhMYzIwSTVnTV9ZVWhyS0lpQ2hNeHdhSVZOWE9IeFVNc2tnRGkweUVORUZOOGw4bW8yQjBZcVVMeVIxcnlzUXdCOVgxWkZVRWFZUUJRWUhja0JqSmExQ2R6VWtQNlJ1eXFFV3V0SWktNGFfUElWaGRqeE1iZ2huZVY4UGdPZw?oc=5",
-    "domain": "springfieldnewssun.com",
-    "outlet": "Springfield News-Sun",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T20:58:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Clark County",
-    "score": 8.25,
-    "is_novel": true,
-    "related": 3,
     "score_reasons": [
       "us",
       "novel"
@@ -335,6 +335,30 @@
     "base_score": 7.0
   },
   {
+    "id": "7df71e040b90",
+    "title": "2 Clark County measles cases confirmed; health officials warn of exposure sites",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaHN4TC0wcEY2LTNPc0plQXh5UlVDb0QxZzBRV09fVkVmRVNIZ1UwS0FMb3hSaXJ6NUpLOVlaXzdybXZOUm45dWhKdF9PMHZ1U2ZTbW9TR1NGNFJaZGN4ZHVZdEhBOG5HNWFrYWVmLTQ2OFd5N0JUVGFpRjJYOTlJYkhMYzIwSTVnTV9ZVWhyS0lpQ2hNeHdhSVZOWE9IeFVNc2tnRGkweUVORUZOOGw4bW8yQjBZcVVMeVIxcnlzUXdCOVgxWkZVRWFZUUJRWUhja0JqSmExQ2R6VWtQNlJ1eXFFV3V0SWktNGFfUElWaGRqeE1iZ2huZVY4UGdPZw?oc=5",
+    "domain": "springfieldnewssun.com",
+    "outlet": "Springfield News-Sun",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T20:58:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Clark County",
+    "score": 8.25,
+    "is_novel": true,
+    "related": 3,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "39e9a780cfdf",
     "title": "COVID deaths, hospitalizations prompt vaccine advice in Tehama County",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMkIwbnhJY2hVeE16NlpiRzFVT1JhOFFxMFg4Z01nVThZeXBYTmVNMjVTTzZNYWJGdU96bFpQLWJjN0VzVW5hSmloQ3RHanp6SnZ2c2syU2d6WTl3WXJpUnBHSG5PdVNqY21QRTJoYnlfc3dkLWk0U1NjVFd4ZlJzM1hDckE5cXRxdUtYTE9sYVdzbW1uWm54ZGt3Ukh6YXlyem14WklKUzBaaUJFaDR4OUlhVjBMQ2FEVWRGcA?oc=5",
@@ -357,30 +381,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 7.0
-  },
-  {
-    "id": "f18bcc02aa88",
-    "title": "Fifth measles case confirmed in Erie County",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjAzS1dySTFGOU5JSXItbWh2NlpOZlppWGRicTBYQm9nYk1oR0NaNmJjT3V3eTdVMW5aOXpaUXJTcGt6WlFidmt6QU11ZzVxWHkzV0JRSW1SWjI1NjFMNzJ0UlZ6NkY2bm1sbG5iWU44UjNGUW5ydXNNR0VWY1lYN0xsQnAxemJsd3VOZlllc0dNQUlzUWdRSdIBngFBVV95cUxPMzZrUE5sUWtNQ2JkbWVqU0VGOHhiN0Y2U3V5M0VIS1Myc3otd1cxTFVCLTd4dE8tUXhueGp2S21UeldYeXM2SWRsZWdwMkh4Q09YazZVazFzckUxRl9pQzhMemljbFFSTWpOZDJTamV5b2ZTMnNVM1hUejZIb1p3M2ZNNUVNcEVfVDhvS0Vxcl9aSDBsMGxoYnZCcmFIQQ?oc=5",
-    "domain": "wivb.com",
-    "outlet": "WIVB News 4",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T22:21:02+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Erie County",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
   },
   {
     "id": "684e3227826c",
@@ -663,6 +663,30 @@
     "base_score": 8.5
   },
   {
+    "id": "f18bcc02aa88",
+    "title": "Fifth measles case confirmed in Erie County",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjAzS1dySTFGOU5JSXItbWh2NlpOZlppWGRicTBYQm9nYk1oR0NaNmJjT3V3eTdVMW5aOXpaUXJTcGt6WlFidmt6QU11ZzVxWHkzV0JRSW1SWjI1NjFMNzJ0UlZ6NkY2bm1sbG5iWU44UjNGUW5ydXNNR0VWY1lYN0xsQnAxemJsd3VOZlllc0dNQUlzUWdRSdIBngFBVV95cUxPMzZrUE5sUWtNQ2JkbWVqU0VGOHhiN0Y2U3V5M0VIS1Myc3otd1cxTFVCLTd4dE8tUXhueGp2S21UeldYeXM2SWRsZWdwMkh4Q09YazZVazFzckUxRl9pQzhMemljbFFSTWpOZDJTamV5b2ZTMnNVM1hUejZIb1p3M2ZNNUVNcEVfVDhvS0Vxcl9aSDBsMGxoYnZCcmFIQQ?oc=5",
+    "domain": "wivb.com",
+    "outlet": "WIVB News 4",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T22:21:02+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Erie County",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "845f7b9c83e5",
     "title": "60 Degrees Pharmaceuticals Announces FDA Meeting to Discuss Potential Conditional Approval of Tafenoquine for Canine Babesiosis",
     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNamtHTjlYb3NNQ2dScENiXzhwSWpaeW1DRklxdGxsamhkcGVUazNrX05QcGwxTXFrTzJUSGRSOUVmU0puNlNYMW5rRDEzTTNIZ0tLbUR3MjItRWNKVWc4NWFlVGkxRVM3ejdESmdBT1JTUjJEQS1pSFlqM1BMNDJTSEVkcU90MHA0QUtwYWJMaWcxTVpteVJnQWtpYjYwb2lUR1c2c3ExUk9LZzB2QlowUUVTVDNaR081WGhod2t4a19ZOHFNWEE0YUM1dHloYkxmb3BzZ1dJUkFOZFpRcEdfS0pIRm9JOEZOWlctc3RSOTZWd3NpcnFXc3VBVQ?oc=5",
@@ -804,29 +828,6 @@
     "ref": "",
     "topic": "",
     "base_score": 6.0
-  },
-  {
-    "id": "3c823de4e74c",
-    "title": "Measles cases in Iowa jump in final week of 2026",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbnNsOFV5R1ZtZGRjUGdpaC1Mdk51Q2U5bkxON08xWS1MQXpGSjdtVWd3YVM2Z19RWXFvSlBlUEJkcnk1eHhLUnd0WEZvaTVORzExZHpTakJsT2dhdXlwSmRqTU5sUW1HVjNNX3I2V1JlUjRpRkF2SDZlQ0xCUkoteWZpS3Y?oc=5",
-    "domain": "kcci.com",
-    "outlet": "KCCI",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2027-01-01T18:19:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Iowa",
-    "score": 4.75,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
   },
   {
     "id": "bec4de0e8e43",
@@ -1016,28 +1017,49 @@
     "base_score": 4.5
   },
   {
-    "id": "be7fa69f5bf8",
-    "title": "Florida measles cases hit 164 in 2026 as disease resurges. See where",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWG4yZ3pFbGRzeXY3Y3NvZGlaY3JHWlBxN0Q5czFEZWtLeEtLaFVYNVQ4UV8xVktaU3JhSG9QdVA5Q1Vwc3NRVHUyTjdTeDN4RTFaVXVxVlRkTmRKMURKTHh4U0xzVGpxa1RaWGR1WGlYUldiNmM3MUcwYTd4M1hZSU9DVjN2dWREZEJJVVVZaDdqMEpKRDBZUFNpNVhHa05QMkJ1Z0RiSQ?oc=5",
-    "domain": "naplesnews.com",
-    "outlet": "Naples Daily News",
+    "id": "3c823de4e74c",
+    "title": "Measles cases in Iowa jump in final week of 2026",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbnNsOFV5R1ZtZGRjUGdpaC1Mdk51Q2U5bkxON08xWS1MQXpGSjdtVWd3YVM2Z19RWXFvSlBlUEJkcnk1eHhLUnd0WEZvaTVORzExZHpTakJsT2dhdXlwSmRqTU5sUW1HVjNNX3I2V1JlUjRpRkF2SDZlQ0xCUkoteWZpS3Y?oc=5",
+    "domain": "kcci.com",
+    "outlet": "KCCI",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-31T18:25:00+00:00",
+    "published_at": "2027-01-01T18:19:00+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "Florida",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
+    "location": "Iowa",
+    "score": 4.75,
+    "is_novel": false,
+    "related": 1,
     "score_reasons": [
-      "us",
-      "novel"
+      "us"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 7.5
+    "base_score": 4.5
+  },
+  {
+    "id": "1eb1aecf4394",
+    "title": "Breast milk changes when mothers get sick or vaccinated. What does that mean for babies?",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaF9CaFNVYVVFUGl3MlRtWDN4cEJvMUJ3WmpnVFZXZno5WHlzT3hKako1elk5ZlJGbUhmLW9FTW9ZaW1rUFlqbFJIc25rRmZhLUg2V3hjVUd4c0ZSMGtvS1JIX0NaWk14WDlHbFVvVDlnZENqLXBKSmJqS3lLcXhzSG00QkN2dDEwSkRtTzhOV0owNXdWb202eUJqd3A4YkU3MnJuOFpldVliY0dnaU5tNDFpbk1wNDVWdTNaVFlNZzFUTnNLN3BQMW1pUWVoX00?oc=5",
+    "domain": "news-medical.net",
+    "outlet": "News-Medical",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T21:52:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic",
+      "question_headline"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 2.5
   },
   {
     "id": "a13311cc2017",
@@ -1063,26 +1085,26 @@
     "base_score": 5.0
   },
   {
-    "id": "1eb1aecf4394",
-    "title": "Breast milk changes when mothers get sick or vaccinated. What does that mean for babies?",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaF9CaFNVYVVFUGl3MlRtWDN4cEJvMUJ3WmpnVFZXZno5WHlzT3hKako1elk5ZlJGbUhmLW9FTW9ZaW1rUFlqbFJIc25rRmZhLUg2V3hjVUd4c0ZSMGtvS1JIX0NaWk14WDlHbFVvVDlnZENqLXBKSmJqS3lLcXhzSG00QkN2dDEwSkRtTzhOV0owNXdWb202eUJqd3A4YkU3MnJuOFpldVliY0dnaU5tNDFpbk1wNDVWdTNaVFlNZzFUTnNLN3BQMW1pUWVoX00?oc=5",
-    "domain": "news-medical.net",
-    "outlet": "News-Medical",
-    "tier": "trade",
+    "id": "18ab86e09a0f",
+    "title": "DeWine vetoes bill that required parental notice of vaccine exemptions",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdURlM2kxTEZPWVBodHBZZU5PMTdmMU9RYjM0LVZxV1Nqd1luR2stelJvU0tncUdINWtxdjgwVGdLYzM2QTBvbjB2aXlGeTdzRjVhSEtqNGtzTTBjLWVxb2VaOEI3cDRmQ3I3aFNBQjdtNUhoVXNEcg?oc=5",
+    "domain": "mahoningmatters.com",
+    "outlet": "Mahoning Matters",
+    "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-31T21:52:00+00:00",
+    "published_at": "2026-12-29T15:42:05+00:00",
     "pathogens": [],
     "location": "",
-    "score": 2.5,
+    "score": 6.75,
     "is_novel": false,
-    "related": 0,
+    "related": 1,
     "score_reasons": [
-      "policy_topic",
-      "question_headline"
+      "policy",
+      "us"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 2.5
+    "base_score": 6.5
   },
   {
     "id": "7fcd4ec4b263",
@@ -1106,28 +1128,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 5.0
-  },
-  {
-    "id": "18ab86e09a0f",
-    "title": "DeWine vetoes bill that required parental notice of vaccine exemptions",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdURlM2kxTEZPWVBodHBZZU5PMTdmMU9RYjM0LVZxV1Nqd1luR2stelJvU0tncUdINWtxdjgwVGdLYzM2QTBvbjB2aXlGeTdzRjVhSEtqNGtzTTBjLWVxb2VaOEI3cDRmQ3I3aFNBQjdtNUhoVXNEcg?oc=5",
-    "domain": "mahoningmatters.com",
-    "outlet": "Mahoning Matters",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-29T15:42:05+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 6.75,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.5
   },
   {
     "id": "5af5f1095d49",
@@ -1376,27 +1376,27 @@
     "base_score": 4.5
   },
   {
-    "id": "44e2e190da52",
-    "title": "Italy's Perijove Covid variant more frequent than seasonal flu, data show",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0NFRXhJS0NaVlYteWtlcHd3QmFBYWRnYi1ETE04NF9WWmd4aFQ3amY0aGF3UjlzN1k0R245dlFBLXRNVDlucTVCX3pCZFByVE40OGdMMXRlTFBMdVRJUGRpaFlDc2ZQazVjc2p6UlF0ODd2c0V3c3VTWDBOYWtLU2RNRGVRRFdBY1NyX21FQ1Z4ZlJMSXpoY0xFcWxsajJGTTRuaXdabUZ2TGM?oc=5",
-    "domain": "euronews.com",
-    "outlet": "Euronews.com",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-31T19:00:11+00:00",
+    "id": "be7fa69f5bf8",
+    "title": "Florida measles cases hit 164 in 2026 as disease resurges. See where",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWG4yZ3pFbGRzeXY3Y3NvZGlaY3JHWlBxN0Q5czFEZWtLeEtLaFVYNVQ4UV8xVktaU3JhSG9QdVA5Q1Vwc3NRVHUyTjdTeDN4RTFaVXVxVlRkTmRKMURKTHh4U0xzVGpxa1RaWGR1WGlYUldiNmM3MUcwYTd4M1hZSU9DVjN2dWREZEJJVVVZaDdqMEpKRDBZUFNpNVhHa05QMkJ1Z0RiSQ?oc=5",
+    "domain": "naplesnews.com",
+    "outlet": "Naples Daily News",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T18:25:00+00:00",
     "pathogens": [
-      "COVID-19",
-      "Influenza"
+      "Measles"
     ],
-    "location": "Italy",
-    "score": 5.0,
+    "location": "Florida",
+    "score": 7.5,
     "is_novel": true,
     "related": 0,
     "score_reasons": [
+      "us",
       "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 5.0
+    "base_score": 7.5
   }
 ]
