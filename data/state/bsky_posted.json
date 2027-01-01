@@ -1,13 +1,5 @@
 {
   "posted": {
-    "368981c1d024": "2026-12-17T20:38:04+00:00",
-    "10e04e8aa5f7": "2026-12-17T20:38:04+00:00",
-    "926b76972f97": "2026-12-17T23:38:00+00:00",
-    "01d03cb41d45": "2026-12-17T23:38:00+00:00",
-    "a6f85c001fcf": "2026-12-18T02:38:02+00:00",
-    "d9bd716308af": "2026-12-18T02:38:02+00:00",
-    "73851d2be19e": "2026-12-18T05:38:07+00:00",
-    "5acdd4890e57": "2026-12-18T05:38:07+00:00",
     "70e0d791a2fc": "2026-12-18T08:38:06+00:00",
     "747d35748669": "2026-12-18T08:38:06+00:00",
     "084d29cd27f8": "2026-12-18T11:38:01+00:00",
@@ -134,63 +126,11 @@
     "9add6973be3e": "2026-12-31T17:38:15+00:00",
     "f600b410d114": "2026-12-31T17:38:15+00:00",
     "e0f69ff11b15": "2026-12-31T20:37:54+00:00",
-    "be7fa69f5bf8": "2026-12-31T20:37:54+00:00"
+    "be7fa69f5bf8": "2026-12-31T20:37:54+00:00",
+    "39e9a780cfdf": "2027-01-01T08:37:53+00:00",
+    "7df71e040b90": "2027-01-01T08:37:53+00:00"
   },
   "stories": {
-    "368981c1d024": {
-      "title": "Settlement reached in fatal Magrudis Listeria case",
-      "pathogens": [
-        "Listeria"
-      ],
-      "location": ""
-    },
-    "10e04e8aa5f7": {
-      "title": "At least five dead in Kenya after hundreds eat hippo meat infected with anthrax",
-      "pathogens": [
-        "Anthrax"
-      ],
-      "location": "Kenya"
-    },
-    "926b76972f97": {
-      "title": "North Carolina Child Dies of Flu in State's First Pediatric Death of Season as 71 Adults Lost and Cases Surge",
-      "pathogens": [
-        "Influenza"
-      ],
-      "location": "North Carolina"
-    },
-    "01d03cb41d45": {
-      "title": "Avian flu strikes turkey operations in South Dakota",
-      "pathogens": [
-        "Influenza"
-      ],
-      "location": "South Dakota"
-    },
-    "a6f85c001fcf": {
-      "title": "Arkansas flu deaths reach 25 as holiday travel raises concerns for older adults",
-      "pathogens": [
-        "Influenza"
-      ],
-      "location": "Arkansas"
-    },
-    "d9bd716308af": {
-      "title": "Gaining access to the heart of Wisconsin’s measles outbreak",
-      "pathogens": [
-        "Measles"
-      ],
-      "location": "Wisconsin"
-    },
-    "73851d2be19e": {
-      "title": "Indiana reports 2 measles-related deaths as US death toll rises to 22",
-      "pathogens": [
-        "Measles"
-      ],
-      "location": "Indiana"
-    },
-    "5acdd4890e57": {
-      "title": "Top deputy at US CDC steps down, agency rescinds over 250 layoff notices",
-      "pathogens": [],
-      "location": ""
-    },
     "70e0d791a2fc": {
       "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations",
       "pathogens": [],
@@ -1069,6 +1009,20 @@
         "Measles"
       ],
       "location": "Florida"
+    },
+    "39e9a780cfdf": {
+      "title": "COVID deaths, hospitalizations prompt vaccine advice in Tehama County",
+      "pathogens": [
+        "COVID-19"
+      ],
+      "location": "Tehama County"
+    },
+    "7df71e040b90": {
+      "title": "2 Clark County measles cases confirmed; health officials warn of exposure sites",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Clark County"
     }
   },
   "held": {
@@ -1283,6 +1237,18 @@
       "outlet": "wtsp.com",
       "reason": "couldn't check the article's date",
       "at": "2026-12-31T17:38:15+00:00"
+    },
+    "18f81b724fb3": {
+      "title": "Iowa flu deaths jump by 14 in one week",
+      "outlet": "The Gazette",
+      "reason": "couldn't check the article's date",
+      "at": "2027-01-01T08:37:53+00:00"
+    },
+    "3d32cff7c8cb": {
+      "title": "Seven measles cases confirmed in southwest Nebraska",
+      "outlet": "Nebraska Public Media",
+      "reason": "couldn't check the article's date",
+      "at": "2027-01-01T08:37:53+00:00"
     }
   }
 }
