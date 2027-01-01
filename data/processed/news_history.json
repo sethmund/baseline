@@ -3930,8 +3930,8 @@
         "H5N1"
       ],
       "location": "Arkansas",
-      "score": 8.75,
-      "related": 5,
+      "score": 9.0,
+      "related": 6,
       "topic": ""
     },
     {
@@ -5270,7 +5270,7 @@
         "Hepatitis C"
       ],
       "location": "",
-      "score": 4.5,
+      "score": 7.5,
       "related": 0,
       "topic": "policy"
     },
@@ -8120,6 +8120,22 @@
   ],
   "Measles": [
     {
+      "id": "894c3e0d5db4",
+      "title": "Measles outbreak continues to grow in Michiana",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPV010UVNweG5UQWYzR2FGcUs3c1dGNDExQ3BVbUMtOFFsU1k0VDlMWTNiZ05IamRRelNvTkxDRG9wOVgtcHRPMW12bExOMm9MXy15QUl2a0d5Q1UweUdYMllQT1Q3UW13Sk1aWDJaUXJrUm4yMnF4WTd0bEV3Ry0zOW40RGVhU2NCYVFSQVduWDdiXzhiTWJ0R0pGd0ZEQUNyVDF3cEpvTjY0bXlHdkpuS2xrNzNxdGlDZXdLUVBWV1Nzd0s4ZDdjWXpPV0pZSDU4ZlB2aEMzQXcxMW9mT2xPcXBhQl9ic3RDTVVzTExtOW1xZ3RkRk8tWXp5dkhWSGhBUnkwYjl1NmhOZm5XV3BqRnFjTWNvYzl4NzkwV3g5YWdSeXJvUXNFVGxGT0p3Sk5idEZ5YVE3S3MwWUlYbUNqRg?oc=5",
+      "domain": "wsbt.com",
+      "outlet": "WSBT",
+      "tier": "local",
+      "published_at": "2027-01-01T21:33:43+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "02f3a5afcb7f",
       "title": "State sees 108 measles cases in ’26",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV2FPNkZ1S1pzd3VPVE1PUXpOTTB5QXUwdzF3cldFMHdfbmRGSDdEcUN2SnlCSHN2SVJDTkJGbE14R3JVckZFdzB0UXUtOE9nc0hHY2tlWnNWblM3ZVN6SEpmMWpSX0lsUGhVdW80eWZUM0lZV3lta0hCY1NGRjVyeGV5dUZNeWc0OTBEYmxXNlhLekU?oc=5",
@@ -8168,22 +8184,6 @@
       "topic": ""
     },
     {
-      "id": "894c3e0d5db4",
-      "title": "Measles outbreak continues to grow in Michiana",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPV010UVNweG5UQWYzR2FGcUs3c1dGNDExQ3BVbUMtOFFsU1k0VDlMWTNiZ05IamRRelNvTkxDRG9wOVgtcHRPMW12bExOMm9MXy15QUl2a0d5Q1UweUdYMllQT1Q3UW13Sk1aWDJaUXJrUm4yMnF4WTd0bEV3Ry0zOW40RGVhU2NCYVFSQVduWDdiXzhiTWJ0R0pGd0ZEQUNyVDF3cEpvTjY0bXlHdkpuS2xrNzNxdGlDZXdLUVBWV1Nzd0s4ZDdjWXpPV0pZSDU4ZlB2aEMzQXcxMW9mT2xPcXBhQl9ic3RDTVVzTExtOW1xZ3RkRk8tWXp5dkhWSGhBUnkwYjl1NmhOZm5XV3BqRnFjTWNvYzl4NzkwV3g5YWdSeXJvUXNFVGxGT0p3Sk5idEZ5YVE3S3MwWUlYbUNqRg?oc=5",
-      "domain": "wsbt.com",
-      "outlet": "WSBT",
-      "tier": "local",
-      "published_at": "2027-01-01T17:28:37+00:00",
-      "pathogens": [
-        "Measles"
-      ],
-      "location": "",
-      "score": 4.5,
-      "related": 0,
-      "topic": ""
-    },
-    {
       "id": "74192893d891",
       "title": "Friday State Headlines: New Iowa Laws Take Effect, Measles Cases Rise, Farm Act Benefits Farmers",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVnRIcUhZVkhzUzZ5OHdNRk9OZmlxMXFxNGM4Nm02WFVLR2p0ZXMxRHNaYmFhWVJOZENweHgyRTJVWlBnN1ZjaFdQbmtVSDUya2FVelFsV3RkdVRrc0lpX2Q3X1RaSFMwa2cxM1ptU1lMcHBjQWUwOTA3d1cxQzFoczZIR1NPZDdYSFl1NkNjZ1AwRVhGUFNmR0RtWm9ja285SkhBNXZ1emo1anpPM1hXYmo5S0hVV0NKWjdxblA1dHZQWnNaMDFKRE5GeWJOOUk?oc=5",
@@ -8227,7 +8227,7 @@
         "Measles"
       ],
       "location": "Ohio",
-      "score": 6.0,
+      "score": 7.5,
       "related": 0,
       "topic": ""
     },
@@ -8291,8 +8291,8 @@
         "Measles"
       ],
       "location": "Nebraska",
-      "score": 8.5,
-      "related": 4,
+      "score": 8.75,
+      "related": 5,
       "topic": ""
     },
     {
