@@ -1,7 +1,5 @@
 {
   "posted": {
-    "70e0d791a2fc": "2026-12-18T08:38:06+00:00",
-    "747d35748669": "2026-12-18T08:38:06+00:00",
     "084d29cd27f8": "2026-12-18T11:38:01+00:00",
     "a6b15d80c5c8": "2026-12-18T11:38:01+00:00",
     "dcb13bd9beff": "2026-12-18T14:38:00+00:00",
@@ -128,21 +126,11 @@
     "e0f69ff11b15": "2026-12-31T20:37:54+00:00",
     "be7fa69f5bf8": "2026-12-31T20:37:54+00:00",
     "39e9a780cfdf": "2027-01-01T08:37:53+00:00",
-    "7df71e040b90": "2027-01-01T08:37:53+00:00"
+    "7df71e040b90": "2027-01-01T08:37:53+00:00",
+    "18f81b724fb3": "2027-01-01T11:37:59+00:00",
+    "e91f29e66981": "2027-01-01T11:37:59+00:00"
   },
   "stories": {
-    "70e0d791a2fc": {
-      "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations",
-      "pathogens": [],
-      "location": ""
-    },
-    "747d35748669": {
-      "title": "Focus on Africa | Anthrax-infected hippo meat kills five Kenyans",
-      "pathogens": [
-        "Anthrax"
-      ],
-      "location": "Africa"
-    },
     "084d29cd27f8": {
       "title": "Kenya races to trace all contacts after first Ebola death, WHO official says",
       "pathogens": [
@@ -1023,6 +1011,18 @@
         "Measles"
       ],
       "location": "Clark County"
+    },
+    "18f81b724fb3": {
+      "title": "Iowa flu deaths jump by 14 in one week",
+      "pathogens": [
+        "Influenza"
+      ],
+      "location": "Iowa"
+    },
+    "e91f29e66981": {
+      "title": "Funding shifts, disease outbreaks, labour disputes shape Nigeria’s health sector in 2026",
+      "pathogens": [],
+      "location": "Nigeria"
     }
   },
   "held": {
@@ -1249,6 +1249,12 @@
       "outlet": "Nebraska Public Media",
       "reason": "couldn't check the article's date",
       "at": "2027-01-01T08:37:53+00:00"
+    },
+    "c0620e7388d1": {
+      "title": "Bird flu, HPAI confirmed in two Arkansas counties, impacting more than 50,000 birds",
+      "outlet": "KATV",
+      "reason": "same story already posted",
+      "at": "2027-01-01T11:37:59+00:00"
     }
   }
 }
