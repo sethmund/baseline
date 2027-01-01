@@ -1,5 +1,29 @@
 [
   {
+    "id": "b0b961503f92",
+    "title": "Two measles cases confirmed in Isabella County",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUekU3WEpFZ0pqWTUyOGFqcmxMWDZmb3RVU24xMjZmblBRUmFpU0hqbk55LV9ZSW1FWmtxMUVTWE9BVlB2d3JJc3EtZGxyUFRnTnYxUzM1YnhmZjlvMm04eUtxTHVVNmhiZEdyOHIxdVZHVDRkZ3pEaHdxTFc3dWM?oc=5",
+    "domain": "wwmt.com",
+    "outlet": "WWMT",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2027-01-01T19:18:12+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Isabella County",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "c0620e7388d1",
     "title": "Bird flu, HPAI confirmed in two Arkansas counties, impacting more than 50,000 birds",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb0RKQTd3QXFmekJwb3lTWFN1YTNpczJZV1lmeDdDbnRLaGZ0cklUc0RfQ050LXZja05idWdTa2tjd0tSZ3pTRjd3WFVuMER4SDJ3dndtSjdSUnJodWRhdFVZVXNYelpNR21zR3NkU200ZEVxQWZzNHFDZGl1WENnT2R0WmM2U0o0ME12NEsxRHI0OV9Sc2M1bHUyaUtzNVFDcEl0Y0YxZGR5Q0RuaWdyN3d6dGh0bTJBclFFVTFCTjRGTEF2aU4yZVhR?oc=5",
@@ -47,30 +71,6 @@
     "ref": "",
     "topic": "",
     "base_score": 10.0
-  },
-  {
-    "id": "b1371b56c834",
-    "title": "Measles Case Confirmed In North Carolina Child Following International Travel",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzItRFVCSm1oQVV2Mjd4TlUzYWhaVkVYeUlDRm40N1V3aXdsWVM2LWNhLUtqRkxwNi02SmNIQVU2N1Q0QjdKYmhheWliVmdpU1pBTTlwa3lOUDNXR3A3aUVOQWRMbVd4MUE0YTRlS0loUFc0ekR2cmtKc3hzOEFhd2tGc3RjVHQ3WVVnNjRGOFExR3JFNjJfMEZaaw?oc=5",
-    "domain": "whky.com",
-    "outlet": "WHKY",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2027-01-01T09:41:32+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "North Carolina",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
   },
   {
     "id": "9ec8dafecd1a",
@@ -123,21 +123,21 @@
     "base_score": 6.0
   },
   {
-    "id": "3d32cff7c8cb",
-    "title": "Seven measles cases confirmed in southwest Nebraska",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeUU0RGpsT2FEMXNZSVdyb2lmQ1h1R0JHZElReTI5UG1QMTNlbUMtSU9UbWFoWDRldno4cnAzUkk3c2RvRlo0THdnQVM1M1RKUGFpTnJjRElSR3A4ZGd0c1NiWjFXNWtzcTRDbzFfVzZweGpZem5ZNDA1TS1kMkl1NWk0b3Y0dk1sMi1FOTNvOUxzdkU4MWR4T1N4Mlc1UlVWT2xEc2Q5UE9VUQ?oc=5",
-    "domain": "nebraskapublicmedia.org",
-    "outlet": "Nebraska Public Media",
+    "id": "b1371b56c834",
+    "title": "Measles Case Confirmed In North Carolina Child Following International Travel",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzItRFVCSm1oQVV2Mjd4TlUzYWhaVkVYeUlDRm40N1V3aXdsWVM2LWNhLUtqRkxwNi02SmNIQVU2N1Q0QjdKYmhheWliVmdpU1pBTTlwa3lOUDNXR3A3aUVOQWRMbVd4MUE0YTRlS0loUFc0ekR2cmtKc3hzOEFhd2tGc3RjVHQ3WVVnNjRGOFExR3JFNjJfMEZaaw?oc=5",
+    "domain": "whky.com",
+    "outlet": "WHKY",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-31T20:41:00+00:00",
+    "published_at": "2027-01-01T09:41:32+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "Nebraska",
-    "score": 8.5,
+    "location": "North Carolina",
+    "score": 7.5,
     "is_novel": true,
-    "related": 4,
+    "related": 0,
     "score_reasons": [
       "us",
       "novel"
@@ -311,6 +311,30 @@
     "base_score": 5.0
   },
   {
+    "id": "3d32cff7c8cb",
+    "title": "Seven measles cases confirmed in southwest Nebraska",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeUU0RGpsT2FEMXNZSVdyb2lmQ1h1R0JHZElReTI5UG1QMTNlbUMtSU9UbWFoWDRldno4cnAzUkk3c2RvRlo0THdnQVM1M1RKUGFpTnJjRElSR3A4ZGd0c1NiWjFXNWtzcTRDbzFfVzZweGpZem5ZNDA1TS1kMkl1NWk0b3Y0dk1sMi1FOTNvOUxzdkU4MWR4T1N4Mlc1UlVWT2xEc2Q5UE9VUQ?oc=5",
+    "domain": "nebraskapublicmedia.org",
+    "outlet": "Nebraska Public Media",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T20:41:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Nebraska",
+    "score": 8.5,
+    "is_novel": true,
+    "related": 4,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "09b1ea257635",
     "title": "Dengue cases near 200,000, deaths reach 565 in 2026",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GWHZXNlRUcmMyQlIwall0ek9tM2F1cnF2VS12cGF5YXA2VGtfdlBwbnl5OF9iVDhJbW5GdzJuZVFlM1BQRldsLWlabzJZYzA?oc=5",
@@ -333,30 +357,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.0
-  },
-  {
-    "id": "7df71e040b90",
-    "title": "2 Clark County measles cases confirmed; health officials warn of exposure sites",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaHN4TC0wcEY2LTNPc0plQXh5UlVDb0QxZzBRV09fVkVmRVNIZ1UwS0FMb3hSaXJ6NUpLOVlaXzdybXZOUm45dWhKdF9PMHZ1U2ZTbW9TR1NGNFJaZGN4ZHVZdEhBOG5HNWFrYWVmLTQ2OFd5N0JUVGFpRjJYOTlJYkhMYzIwSTVnTV9ZVWhyS0lpQ2hNeHdhSVZOWE9IeFVNc2tnRGkweUVORUZOOGw4bW8yQjBZcVVMeVIxcnlzUXdCOVgxWkZVRWFZUUJRWUhja0JqSmExQ2R6VWtQNlJ1eXFFV3V0SWktNGFfUElWaGRqeE1iZ2huZVY4UGdPZw?oc=5",
-    "domain": "springfieldnewssun.com",
-    "outlet": "Springfield News-Sun",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T20:58:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Clark County",
-    "score": 8.25,
-    "is_novel": true,
-    "related": 3,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
   },
   {
     "id": "39e9a780cfdf",
@@ -405,6 +405,29 @@
     "base_score": 5.0
   },
   {
+    "id": "9faac778e852",
+    "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnUC03TzJ4SW4zVTBlZjR5VlN0VFFEZ25aem81RkE5RnpkNmJiUFNETXlocVh5VzhmN0JHTV9WSGMtdGxvMW9NVExWbjhPM0JvMC04VWMtVQ?oc=5",
+    "domain": "un.org",
+    "outlet": "UN News",
+    "tier": "agency",
+    "tier_w": 4.0,
+    "published_at": "2026-12-30T14:48:44+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
+    "location": "Congo",
+    "score": 9.5,
+    "is_novel": false,
+    "related": 37,
+    "score_reasons": [
+      "mortality"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
+  },
+  {
     "id": "bc3b8e8d128b",
     "title": "Two Rivers district records first influenza death, second COVID-19 death this season",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGVJc0pMZzMtbUtVa2FHUzRJelhoYUw5M1FHTHRpRDVHa293SE5GYnNqMW5BMzdSaGJvckw5SUtsdzlNeDlpcWJVc0FnN0lZV1k4R3JKdVZ0ZXE1TFhabURXUGIyaUE0V1Z5TVctMDBlZ1ZGMnowQ1pkSFVzQ2JKXzloSVRkaXppSGNwUWVXa0stNWotX0JRelQ5WThFYVBpWTJ6T196ajgxNVpHVUQ5WWpBOU4?oc=5",
@@ -428,29 +451,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.0
-  },
-  {
-    "id": "9faac778e852",
-    "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnUC03TzJ4SW4zVTBlZjR5VlN0VFFEZ25aem81RkE5RnpkNmJiUFNETXlocVh5VzhmN0JHTV9WSGMtdGxvMW9NVExWbjhPM0JvMC04VWMtVQ?oc=5",
-    "domain": "un.org",
-    "outlet": "UN News",
-    "tier": "agency",
-    "tier_w": 4.0,
-    "published_at": "2026-12-30T14:48:44+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "Congo",
-    "score": 9.5,
-    "is_novel": false,
-    "related": 37,
-    "score_reasons": [
-      "mortality"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.5
   },
   {
     "id": "557cd9d8d5e2",
@@ -571,6 +571,30 @@
     "base_score": 6.0
   },
   {
+    "id": "7df71e040b90",
+    "title": "2 Clark County measles cases confirmed; health officials warn of exposure sites",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaHN4TC0wcEY2LTNPc0plQXh5UlVDb0QxZzBRV09fVkVmRVNIZ1UwS0FMb3hSaXJ6NUpLOVlaXzdybXZOUm45dWhKdF9PMHZ1U2ZTbW9TR1NGNFJaZGN4ZHVZdEhBOG5HNWFrYWVmLTQ2OFd5N0JUVGFpRjJYOTlJYkhMYzIwSTVnTV9ZVWhyS0lpQ2hNeHdhSVZOWE9IeFVNc2tnRGkweUVORUZOOGw4bW8yQjBZcVVMeVIxcnlzUXdCOVgxWkZVRWFZUUJRWUhja0JqSmExQ2R6VWtQNlJ1eXFFV3V0SWktNGFfUElWaGRqeE1iZ2huZVY4UGdPZw?oc=5",
+    "domain": "springfieldnewssun.com",
+    "outlet": "Springfield News-Sun",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T20:58:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Clark County",
+    "score": 8.25,
+    "is_novel": true,
+    "related": 3,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "eab5eff87c7f",
     "title": "First mpox case of 2026 confirmed in Mobile County",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSjZSS1h2aG4yRlBFTUVVMWE0Q0VVNGN6VXJJcTVUYklzUnhlajJManRfTUxJWjQxZkdDaHVrd1ZndUMwSWVxaFdsS0Y4cTNLQzhPTWFfS3dVMzdQdGcxeVBhdmRGZzhuODlFckpESUhlUUtXeWJpMTc3ZzVoaDdXOFZFNUl3cEE?oc=5",
@@ -663,28 +687,27 @@
     "base_score": 8.5
   },
   {
-    "id": "f18bcc02aa88",
-    "title": "Fifth measles case confirmed in Erie County",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjAzS1dySTFGOU5JSXItbWh2NlpOZlppWGRicTBYQm9nYk1oR0NaNmJjT3V3eTdVMW5aOXpaUXJTcGt6WlFidmt6QU11ZzVxWHkzV0JRSW1SWjI1NjFMNzJ0UlZ6NkY2bm1sbG5iWU44UjNGUW5ydXNNR0VWY1lYN0xsQnAxemJsd3VOZlllc0dNQUlzUWdRSdIBngFBVV95cUxPMzZrUE5sUWtNQ2JkbWVqU0VGOHhiN0Y2U3V5M0VIS1Myc3otd1cxTFVCLTd4dE8tUXhueGp2S21UeldYeXM2SWRsZWdwMkh4Q09YazZVazFzckUxRl9pQzhMemljbFFSTWpOZDJTamV5b2ZTMnNVM1hUejZIb1p3M2ZNNUVNcEVfVDhvS0Vxcl9aSDBsMGxoYnZCcmFIQQ?oc=5",
-    "domain": "wivb.com",
-    "outlet": "WIVB News 4",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T22:21:02+00:00",
+    "id": "af8bec621041",
+    "title": "A decade of progress in leprosy eradication: India records fewer cases, child infections and disabilities",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOGdOc3hFanRfNks4ZW5abmNuODY4YW5HbWRkOUdoYzhSSVZnNHVmQ3V2S1Yzc3MyWHhXaWh2bGdISFpta1RvZEFCS2R4TlhGRVNybzFhRFRzUnRuczIzMVRsZDZGb2NDc3kyWHZEZmNBUGNWMWM2REtlUmdTcWFmTzlXMmdGTmliUzhob1VOQkg3eW1tSlBBc3BmMjh2eFFwWTJOVkI2RUQwdF9WOGtBMC1pN3BLUkZhU0lPYXpQOFNiMDB5MGlaOHJzTFM2R1B6a3U3RWhxMExIREFmVm9xZUhWLWJWUdIB6wFBVV95cUxPV3hJZGN2TDI1X0VFdmppd2ViVW1OQnFNR1VTVlYwVXVSSVFvMzg3QW9KQ3ZpeUw1aldWcHZkY2YwVXdlZXVSZUdFXzR0dU5WXzloUjNHUzR5WmRYT2NkbGJjZlU5c28zZjhHQjl0TmhMRGd5R0xfRmJ0R0ZSakVsMVE4NVhkNnJIYWNGZTd6cjAwSGppVkhsMmE4em9hazNwQVhLTGxMeGRlZ0FoOGlmVlZlUDNHalF4aE9qdm05c2FiR013YUhXeElfNTFZczg2RFN3MXJ1dXgyVTdDb19SSkRxVDVQV2FlUExn?oc=5",
+    "domain": "organiser.org",
+    "outlet": "Organiser",
+    "tier": "other",
+    "tier_w": 0.0,
+    "published_at": "2027-01-01T15:14:46+00:00",
     "pathogens": [
-      "Measles"
+      "Leprosy"
     ],
-    "location": "Erie County",
-    "score": 7.5,
+    "location": "India",
+    "score": 3.0,
     "is_novel": true,
     "related": 0,
     "score_reasons": [
-      "us",
       "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 7.5
+    "base_score": 3.0
   },
   {
     "id": "845f7b9c83e5",
@@ -758,30 +781,27 @@
     "base_score": 6.5
   },
   {
-    "id": "3dbdb657f42b",
-    "title": "Doctors warn of respiratory virus \"tripledemic\" as Georgia flu deaths reach 134 since mid-October",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMjVnSm9Ra09OdnpydDJFdnl2eGdlRk9sUGZqQjRpeUJXWm5Wc3ZHWUxvTHo4Y0RFNUVVeEdJbkxockFiQ1R2aG40RHZKcTJSd3VoVW41WFFYRkdfSGtOVkI0SUlJeC1wOEs0R0UzX2x5bW5ZVjc0RllRNnBXN0xlLW43Yml6QUlkU2dEd0F1WVhEOUVmeVlPUkl5aGVGalp5eDRMaEgzWGNINVR5c0g4Z1M2bE5JLTI3NWVzZ3IzTnFoUWhKY2xNUVgwWUNPZw?oc=5",
-    "domain": "cbsnews.com",
-    "outlet": "CBS News",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-30T22:19:55+00:00",
+    "id": "4a58500d907b",
+    "title": "MERS outbreak: why only three cases matter",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON180WDkwOW1oSVdrTnF1Yk1aaGVvQjlreFFsaDF6UHZjQUQwaERpMk1GUXQxRXVmQ1NDV1FmSUtlanRDTWhBcF9Wa0JCTXBHVzYyUW1qWkFzdzBPeGMyRlZ5Zl91cVdlNzBXc09rMVZveWhKNTQ0UTZsTEpsLXhxZFA2aDXSAYwBQVVfeXFMTjI0ak1JeUNFRjhZTUxRdzFuTS1TZTg4bHB5bl9ybkdYYjV2eWlxM01QWXN1YzdtWTNTeHNBeU1CNV9ZOTdhb3BIX3RCU01Ya3QxTHQxeEYwQ0RfeTRiTUJ4Y2U5MXBneG5hRGF1dVFwQVN5SDZUWkdsZGZocGZQZm1YbWo1bFgwSTl2Rnk?oc=5",
+    "domain": "tribune.com.pk",
+    "outlet": "The Express Tribune",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-30T21:12:43+00:00",
     "pathogens": [
-      "Influenza"
+      "MERS"
     ],
-    "location": "Georgia",
-    "score": 9.5,
-    "is_novel": false,
+    "location": "Pakistan",
+    "score": 6.0,
+    "is_novel": true,
     "related": 0,
     "score_reasons": [
-      "mortality",
-      "us",
-      "milestone",
-      "death_update"
+      "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 9.5
+    "base_score": 6.0
   },
   {
     "id": "83a86c224a99",
@@ -807,27 +827,30 @@
     "base_score": 4.5
   },
   {
-    "id": "4a58500d907b",
-    "title": "MERS outbreak: why only three cases matter",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON180WDkwOW1oSVdrTnF1Yk1aaGVvQjlreFFsaDF6UHZjQUQwaERpMk1GUXQxRXVmQ1NDV1FmSUtlanRDTWhBcF9Wa0JCTXBHVzYyUW1qWkFzdzBPeGMyRlZ5Zl91cVdlNzBXc09rMVZveWhKNTQ0UTZsTEpsLXhxZFA2aDXSAYwBQVVfeXFMTjI0ak1JeUNFRjhZTUxRdzFuTS1TZTg4bHB5bl9ybkdYYjV2eWlxM01QWXN1YzdtWTNTeHNBeU1CNV9ZOTdhb3BIX3RCU01Ya3QxTHQxeEYwQ0RfeTRiTUJ4Y2U5MXBneG5hRGF1dVFwQVN5SDZUWkdsZGZocGZQZm1YbWo1bFgwSTl2Rnk?oc=5",
-    "domain": "tribune.com.pk",
-    "outlet": "The Express Tribune",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-30T21:12:43+00:00",
+    "id": "3dbdb657f42b",
+    "title": "Doctors warn of respiratory virus \"tripledemic\" as Georgia flu deaths reach 134 since mid-October",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMjVnSm9Ra09OdnpydDJFdnl2eGdlRk9sUGZqQjRpeUJXWm5Wc3ZHWUxvTHo4Y0RFNUVVeEdJbkxockFiQ1R2aG40RHZKcTJSd3VoVW41WFFYRkdfSGtOVkI0SUlJeC1wOEs0R0UzX2x5bW5ZVjc0RllRNnBXN0xlLW43Yml6QUlkU2dEd0F1WVhEOUVmeVlPUkl5aGVGalp5eDRMaEgzWGNINVR5c0g4Z1M2bE5JLTI3NWVzZ3IzTnFoUWhKY2xNUVgwWUNPZw?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-30T22:19:55+00:00",
     "pathogens": [
-      "MERS"
+      "Influenza"
     ],
-    "location": "Pakistan",
-    "score": 6.0,
-    "is_novel": true,
+    "location": "Georgia",
+    "score": 9.5,
+    "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "novel"
+      "mortality",
+      "us",
+      "milestone",
+      "death_update"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 6.0
+    "base_score": 9.5
   },
   {
     "id": "bec4de0e8e43",
@@ -945,6 +968,30 @@
     "base_score": 4.5
   },
   {
+    "id": "f18bcc02aa88",
+    "title": "Fifth measles case confirmed in Erie County",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjAzS1dySTFGOU5JSXItbWh2NlpOZlppWGRicTBYQm9nYk1oR0NaNmJjT3V3eTdVMW5aOXpaUXJTcGt6WlFidmt6QU11ZzVxWHkzV0JRSW1SWjI1NjFMNzJ0UlZ6NkY2bm1sbG5iWU44UjNGUW5ydXNNR0VWY1lYN0xsQnAxemJsd3VOZlllc0dNQUlzUWdRSdIBngFBVV95cUxPMzZrUE5sUWtNQ2JkbWVqU0VGOHhiN0Y2U3V5M0VIS1Myc3otd1cxTFVCLTd4dE8tUXhueGp2S21UeldYeXM2SWRsZWdwMkh4Q09YazZVazFzckUxRl9pQzhMemljbFFSTWpOZDJTamV5b2ZTMnNVM1hUejZIb1p3M2ZNNUVNcEVfVDhvS0Vxcl9aSDBsMGxoYnZCcmFIQQ?oc=5",
+    "domain": "wivb.com",
+    "outlet": "WIVB News 4",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T22:21:02+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Erie County",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "3596353fea92",
     "title": "New UAE law: Up to Dh20,000 fine for parents who skip kids' mandatory vaccinations",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHBoaEJSRndtaHRxamI3RGJxOVpncWxCWFc3RlZKVVlQa0FzNkRuNVFqWnMxZklDNURweVpKSTN4dERiVVJJaGJQNlpOWmFSZnRqbzFTa25fZjl5RnI2bDlfaXVIZDZRSXhuLUlsS1JTMDVNOElJSVdnc05Zd04zT2R5Q3IzTHA1NUlxQ2lQWlN1bnpE0gGcAUFVX3lxTE00c1lheVJUQmM0V28wTGFEdG41VTVQcVMtYW9xMEdXS3M2RGlUUG81d0Zrak96MkVqRHBEWXEwQnBhRDVwdU1pS1JEUzJ3d2FWakZVNThWa3ZfekR0VG4zbWNuY19iOFhMQWNsbzNZdUJlWEZPNm9vdGUzbWV4UE5nbW4zY1NweGlmTGRTTEUxRFFrM2JjSlQtRFdraQ?oc=5",
@@ -993,53 +1040,6 @@
     "base_score": 7.5
   },
   {
-    "id": "4704cb8dbc07",
-    "title": "New Flu And Covid Cases Overwhelming Local Hospitals",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUk80R0lFLWlKUGNnQWVBWkQ4MUc5em44bE8yN2tjRjlETjVGRW1KVWg0VGtTWjdTUWxsdUpNaXFoMm5Ec0xZSDIzUWxXMzRLV2J0UnE2SVo3aGUtSmREOWx3VGk2QThZdTB4WVlSbGZlQWZaN19iek9zdm8tUzdfbXlTUGNBTFRaUjVuazBjREJqbWZEbFlzNmpraXFoNWkwUU5Bb0hSZjgxanVKT18yS2NVQkx2U1FBRmVZejJFU0I?oc=5",
-    "domain": "iheart.com",
-    "outlet": "101.5 KGB",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2027-01-01T12:30:00+00:00",
-    "pathogens": [
-      "Influenza",
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
-    "id": "3c823de4e74c",
-    "title": "Measles cases in Iowa jump in final week of 2026",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbnNsOFV5R1ZtZGRjUGdpaC1Mdk51Q2U5bkxON08xWS1MQXpGSjdtVWd3YVM2Z19RWXFvSlBlUEJkcnk1eHhLUnd0WEZvaTVORzExZHpTakJsT2dhdXlwSmRqTU5sUW1HVjNNX3I2V1JlUjRpRkF2SDZlQ0xCUkoteWZpS3Y?oc=5",
-    "domain": "kcci.com",
-    "outlet": "KCCI",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2027-01-01T18:19:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Iowa",
-    "score": 4.75,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
     "id": "1eb1aecf4394",
     "title": "Breast milk changes when mothers get sick or vaccinated. What does that mean for babies?",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaF9CaFNVYVVFUGl3MlRtWDN4cEJvMUJ3WmpnVFZXZno5WHlzT3hKako1elk5ZlJGbUhmLW9FTW9ZaW1rUFlqbFJIc25rRmZhLUg2V3hjVUd4c0ZSMGtvS1JIX0NaWk14WDlHbFVvVDlnZENqLXBKSmJqS3lLcXhzSG00QkN2dDEwSkRtTzhOV0owNXdWb202eUJqd3A4YkU3MnJuOFpldVliY0dnaU5tNDFpbk1wNDVWdTNaVFlNZzFUTnNLN3BQMW1pUWVoX00?oc=5",
@@ -1085,6 +1085,30 @@
     "base_score": 5.0
   },
   {
+    "id": "4704cb8dbc07",
+    "title": "New Flu And Covid Cases Overwhelming Local Hospitals",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUk80R0lFLWlKUGNnQWVBWkQ4MUc5em44bE8yN2tjRjlETjVGRW1KVWg0VGtTWjdTUWxsdUpNaXFoMm5Ec0xZSDIzUWxXMzRLV2J0UnE2SVo3aGUtSmREOWx3VGk2QThZdTB4WVlSbGZlQWZaN19iek9zdm8tUzdfbXlTUGNBTFRaUjVuazBjREJqbWZEbFlzNmpraXFoNWkwUU5Bb0hSZjgxanVKT18yS2NVQkx2U1FBRmVZejJFU0I?oc=5",
+    "domain": "iheart.com",
+    "outlet": "101.5 KGB",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2027-01-01T12:30:00+00:00",
+    "pathogens": [
+      "Influenza",
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
+  },
+  {
     "id": "18ab86e09a0f",
     "title": "DeWine vetoes bill that required parental notice of vaccine exemptions",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdURlM2kxTEZPWVBodHBZZU5PMTdmMU9RYjM0LVZxV1Nqd1luR2stelJvU0tncUdINWtxdjgwVGdLYzM2QTBvbjB2aXlGeTdzRjVhSEtqNGtzTTBjLWVxb2VaOEI3cDRmQ3I3aFNBQjdtNUhoVXNEcg?oc=5",
@@ -1105,6 +1129,29 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.5
+  },
+  {
+    "id": "5af5f1095d49",
+    "title": "WHO says household contact of MERS patient in China tests positive",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOby1aZ0llbHZtNWZBb2REamUxV1lDUS1YSlNBVzJRQkJDNURobVJFNWZ0TFBFbkk2NC0zZ0FGUUFaSGxEdmVTU014T3QzWk5EanRKaldkWXhxcjZnY1V0dGlJdzVfRWxRTHlhaDM1WTdCQkI4UzZFTnFVRHhCY1dNekpuZVlrcG96d0VkOFlMaUJzaFVsSDI1aFZZT0tfcWh4Q182S1l5b3NYNHBJbDA0OEE2S1NNV1JiTWhyUm82SEpCUC1sRjFSNmtIdU0?oc=5",
+    "domain": "reuters.com",
+    "outlet": "Reuters",
+    "tier": "wire",
+    "tier_w": 2.5,
+    "published_at": "2026-12-31T13:48:32+00:00",
+    "pathogens": [
+      "MERS"
+    ],
+    "location": "China",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 4,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
   },
   {
     "id": "7fcd4ec4b263",
@@ -1130,26 +1177,24 @@
     "base_score": 5.0
   },
   {
-    "id": "5af5f1095d49",
-    "title": "WHO says household contact of MERS patient in China tests positive",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOby1aZ0llbHZtNWZBb2REamUxV1lDUS1YSlNBVzJRQkJDNURobVJFNWZ0TFBFbkk2NC0zZ0FGUUFaSGxEdmVTU014T3QzWk5EanRKaldkWXhxcjZnY1V0dGlJdzVfRWxRTHlhaDM1WTdCQkI4UzZFTnFVRHhCY1dNekpuZVlrcG96d0VkOFlMaUJzaFVsSDI1aFZZT0tfcWh4Q182S1l5b3NYNHBJbDA0OEE2S1NNV1JiTWhyUm82SEpCUC1sRjFSNmtIdU0?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "tier_w": 2.5,
-    "published_at": "2026-12-31T13:48:32+00:00",
-    "pathogens": [
-      "MERS"
-    ],
-    "location": "China",
-    "score": 5.25,
+    "id": "126038a92eab",
+    "title": "JABSOM Physician Urges MMR Vaccine Ahead of 2027",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYlJKM1dfelFSWDhZczF3cTF5UWk0cE5RdGdSZGU4UTRfeWIwYXNaUTRVTUZ5dk0yUDIwWjRWSS1ONkRZOThTV0tRYWk1OXZMNml3VEpXdFRueE4xVERrUjhjS3A4MkhLRG1HV2VyXzBrREdXa2dHaFVleENJQkFNSTJOVGJsd0c1U3lKY0JzLVdkcC1sSkE?oc=5",
+    "domain": "hawaii.edu",
+    "outlet": "John A. Burns School of Medicine",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-30T07:27:09+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
     "is_novel": false,
-    "related": 3,
+    "related": 0,
     "score_reasons": [
-      "policy"
+      "us"
     ],
     "ref": "",
-    "topic": "",
+    "topic": "policy",
     "base_score": 4.5
   },
   {
@@ -1164,27 +1209,6 @@
     "pathogens": [
       "Listeria"
     ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "126038a92eab",
-    "title": "JABSOM Physician Urges MMR Vaccine Ahead of 2027",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYlJKM1dfelFSWDhZczF3cTF5UWk0cE5RdGdSZGU4UTRfeWIwYXNaUTRVTUZ5dk0yUDIwWjRWSS1ONkRZOThTV0tRYWk1OXZMNml3VEpXdFRueE4xVERrUjhjS3A4MkhLRG1HV2VyXzBrREdXa2dHaFVleENJQkFNSTJOVGJsd0c1U3lKY0JzLVdkcC1sSkE?oc=5",
-    "domain": "hawaii.edu",
-    "outlet": "John A. Burns School of Medicine",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-30T07:27:09+00:00",
-    "pathogens": [],
     "location": "",
     "score": 4.5,
     "is_novel": false,
@@ -1267,30 +1291,6 @@
     "base_score": 7.5
   },
   {
-    "id": "33ce02b2ab62",
-    "title": "Pertussis vaccine prevents death and severe illness, especially for babies",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3kydXk3RzlBZ0JweHVvOUtvS2lJZF9GMGhpYjhzc1A3bmxfUnd0WGpVNldiSk5TT0R5UEJHcDcxaEV6bnBDVlJXZmRJOG1QYzlpZEZHb29iY0I4a3U1cERyaW56Y2tUX0NlXzNvRXNwVmdiRUhEY2lCazNzLUE0bmVjM2N5TlJrUUJ1bllzMUQ4RXBnNHlxcUNIM2VQX3lJbkhWZmZ5dEhadw?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-30T16:38:00+00:00",
-    "pathogens": [
-      "Pertussis"
-    ],
-    "location": "",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 7.0
-  },
-  {
     "id": "aa37433bf501",
     "title": "Lane County health official issues warning over low vaccine rates",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQREowdzZkNEdKYnFwUWtORWlUMUI5U0tyeTRBVmRLb2dKMnhIejdZR0djaFpsdS1OS3kwSGtXeTlGX0ItQUxFc3oyRUNtRktjbUh6Z004X2FWc3JkblZlNlFnVmRLNFVBMWFEWTdvN1NHNXlVT2NBN3RWbmlxNjNuVmllaThlQm10NTFSZVU0VzVKOXoxY0xTMGRMRTg1U3U5VlhzbFVFOTJSTXZ0R1MyTzQzZDkzZnFGbW5pMVdSZndCWkY1dmMtMTFUeGhiTC1pcHJUaXRsd19PWHA3dEMtTg?oc=5",
@@ -1334,6 +1334,51 @@
     "base_score": 5.5
   },
   {
+    "id": "33ce02b2ab62",
+    "title": "Pertussis vaccine prevents death and severe illness, especially for babies",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3kydXk3RzlBZ0JweHVvOUtvS2lJZF9GMGhpYjhzc1A3bmxfUnd0WGpVNldiSk5TT0R5UEJHcDcxaEV6bnBDVlJXZmRJOG1QYzlpZEZHb29iY0I4a3U1cERyaW56Y2tUX0NlXzNvRXNwVmdiRUhEY2lCazNzLUE0bmVjM2N5TlJrUUJ1bllzMUQ4RXBnNHlxcUNIM2VQX3lJbkhWZmZ5dEhadw?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-30T16:38:00+00:00",
+    "pathogens": [
+      "Pertussis"
+    ],
+    "location": "",
+    "score": 7.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 7.0
+  },
+  {
+    "id": "7485dd8de938",
+    "title": "Best of 2026 Week: Rebecca Richards-Kortum, Rice University - New HPV Test Could Transform Cervical Cancer Screening : The Academic Minute",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZHFIRHNWTi1wRzBqV2p3OThNM2QzbmRQNGFBdk0wUTVXdGtWOXVDN2R3TnppcTUxMEtLOEptSEF3dk9uUk0zY2lXb2lWc0JtdkdCRHU1cDlOS25KdV9BYVhtbzJBMEpyaXMyUkVxblJZMnlNM3Nsb0t6SW1MNVRrVzlrZVFLdDR2REhqZExCT2d1R0ZLcEJWeV9ySVU1Q2RMMElfdFR3clR0a1pyblNfeVNaNG1fcEtpRXZobXdFd2tnQVpCMlpsV1RvclA5S3BfWmpYQllfcktYUQ?oc=5",
+    "domain": "npr.org",
+    "outlet": "NPR",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2027-01-01T14:24:56+00:00",
+    "pathogens": [
+      "HPV"
+    ],
+    "location": "",
+    "score": 2.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.0
+  },
+  {
     "id": "59cd7983018c",
     "title": "FG Seeks Traditional Rulers’ Support To Tackle Vaccine Hesitancy",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZS1aVlZyYzljRnNpdTdxYndfdWFaMy1qandzdXNVbmxKemhyUHBETFFUSXJwNTI1WGJpWlc1Y2MyTV9iM1JEUGJxXzRZZTBqUENZOWt5X0lfT0xCajFRSWsxRnhaSnVZUVZKQmQ2LXVOcXZOSjIyelIwTWZfekNBbUZGWURzVFBmaVBTSG05MA?oc=5",
@@ -1353,50 +1398,5 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
-  },
-  {
-    "id": "7c8ea727bc5d",
-    "title": "America's Vaccine Messaging Faces A Crisis Of Public Confidence",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMU8xRkZVa1pmVUowUWh5RlpjSjNhNDlKMVRTMU9SUk9Xb0gzNUh3Qm1CWUdSc1Jlejd4cjMxZS1HamRaZ1NGWHFtWGxISGdnOFRFYjNnQTF0ME1PcWE4QmI0TTRQS2NFUVJUMUtCRVkxUVFIWGhBbWFrUU45S0xqVVlpUFZleVdwTm9KVVR6ZmNkenI1M1dFMUNqaEZfdw?oc=5",
-    "domain": "distilledpost.com",
-    "outlet": "Distilled Post",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-29T13:01:38+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "be7fa69f5bf8",
-    "title": "Florida measles cases hit 164 in 2026 as disease resurges. See where",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWG4yZ3pFbGRzeXY3Y3NvZGlaY3JHWlBxN0Q5czFEZWtLeEtLaFVYNVQ4UV8xVktaU3JhSG9QdVA5Q1Vwc3NRVHUyTjdTeDN4RTFaVXVxVlRkTmRKMURKTHh4U0xzVGpxa1RaWGR1WGlYUldiNmM3MUcwYTd4M1hZSU9DVjN2dWREZEJJVVVZaDdqMEpKRDBZUFNpNVhHa05QMkJ1Z0RiSQ?oc=5",
-    "domain": "naplesnews.com",
-    "outlet": "Naples Daily News",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T18:25:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Florida",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
   }
 ]
