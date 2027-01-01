@@ -158,9 +158,9 @@
       "Measles"
     ],
     "location": "Clark County",
-    "score": 7.75,
+    "score": 8.0,
     "is_novel": true,
-    "related": 1,
+    "related": 2,
     "score_reasons": [
       "us",
       "novel"
@@ -168,6 +168,28 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
+  },
+  {
+    "id": "c3a123b61db9",
+    "title": "Record budget overshadowed by disease outbreaks, staffing crisis",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96SzhFeUpsZjh1enRQZnRYWGZYbmtTcFI0c3FwS1FJS2EwUmtGUUh0UTJZdVdRMjVNZ0dHYU1jM3ZrRnBBaUJUb0J5Vnp2OVNDcllFNTVn?oc=5",
+    "domain": "daily-sun.com",
+    "outlet": "Daily Sun",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T18:00:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.5
   },
   {
     "id": "417b09e4a2f2",
@@ -478,6 +500,30 @@
     "base_score": 6.0
   },
   {
+    "id": "bf294f8a96c9",
+    "title": "Esta High: Parents concerned over hospital’s response after baby’s meningitis death",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOFhHXzZZZ2NGNzFBM3dObjFlcjh2SlFlUU9mdVZBN1NfcXo2WlhCNHVEd0hFOC11QVVXZzhqTm5PWk9QSVlrTlRLbjd1amdKYzJWV2NmWk9ZMm9kYi1YbTRxWm10NjlxLUoycjExS05PWEZTWlpUQl84c29vR3prekkwOTNzQ0xCcHY2MmZxSkRyeDNmWm5pdm9YQk1RdFFpNXY0cmNVSFVETzJHOHEwdUpFX3VXVXpCMk9VNm9pQjVNdm5qQ1E?oc=5",
+    "domain": "yorkshirepost.co.uk",
+    "outlet": "Yorkshire Post",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-30T09:18:00+00:00",
+    "pathogens": [
+      "Meningitis"
+    ],
+    "location": "United Kingdom",
+    "score": 8.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 8.5
+  },
+  {
     "id": "331a332ac6d8",
     "title": "COVID, flu, and RSV cases up, Pima County Public Health Department says",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFFjRHgyNmNCb0FxVGZ5eWFmMExBZ1RqcTE4RzZBdi1QUnh1ZjJQRG5SN2g1MmR2S2xtbzhGbERpWGY0Y053dmRUYUptY1Nqa0FHVjRmNFllbDVJQ0FNSWdqN0JXd1dRTGQ4WXJCbVVWVVFRNXRPZUQwQmdRUjVWUjBYRTN4aHp2VFBZclo2YXdjTGRNUXV5R2lOZFd5dw?oc=5",
@@ -502,30 +548,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
-  },
-  {
-    "id": "bf294f8a96c9",
-    "title": "Esta High: Parents concerned over hospital’s response after baby’s meningitis death",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOFhHXzZZZ2NGNzFBM3dObjFlcjh2SlFlUU9mdVZBN1NfcXo2WlhCNHVEd0hFOC11QVVXZzhqTm5PWk9QSVlrTlRLbjd1amdKYzJWV2NmWk9ZMm9kYi1YbTRxWm10NjlxLUoycjExS05PWEZTWlpUQl84c29vR3prekkwOTNzQ0xCcHY2MmZxSkRyeDNmWm5pdm9YQk1RdFFpNXY0cmNVSFVETzJHOHEwdUpFX3VXVXpCMk9VNm9pQjVNdm5qQ1E?oc=5",
-    "domain": "yorkshirepost.co.uk",
-    "outlet": "Yorkshire Post",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-30T09:18:00+00:00",
-    "pathogens": [
-      "Meningitis"
-    ],
-    "location": "United Kingdom",
-    "score": 8.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 8.5
   },
   {
     "id": "845f7b9c83e5",
@@ -599,6 +621,29 @@
     "base_score": 6.5
   },
   {
+    "id": "4a58500d907b",
+    "title": "MERS outbreak: why only three cases matter",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON180WDkwOW1oSVdrTnF1Yk1aaGVvQjlreFFsaDF6UHZjQUQwaERpMk1GUXQxRXVmQ1NDV1FmSUtlanRDTWhBcF9Wa0JCTXBHVzYyUW1qWkFzdzBPeGMyRlZ5Zl91cVdlNzBXc09rMVZveWhKNTQ0UTZsTEpsLXhxZFA2aDXSAYwBQVVfeXFMTjI0ak1JeUNFRjhZTUxRdzFuTS1TZTg4bHB5bl9ybkdYYjV2eWlxM01QWXN1YzdtWTNTeHNBeU1CNV9ZOTdhb3BIX3RCU01Ya3QxTHQxeEYwQ0RfeTRiTUJ4Y2U5MXBneG5hRGF1dVFwQVN5SDZUWkdsZGZocGZQZm1YbWo1bFgwSTl2Rnk?oc=5",
+    "domain": "tribune.com.pk",
+    "outlet": "The Express Tribune",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-30T21:12:43+00:00",
+    "pathogens": [
+      "MERS"
+    ],
+    "location": "Pakistan",
+    "score": 6.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
+  },
+  {
     "id": "266f5c7fb417",
     "title": "CDC says 34 states and NYC report high flu levels as measles cases near 10,000 this year",
     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNVnZEdEUycXFZbXU3VU8zUGhmTVpQeEhGQmw0QzJSVjVyQWkzNVJvWTN0WlYteklEUEQ4NnByOHBGcnZORnBocWRvS1QwNk9ELS1kdG1xY1AyMzRXTER5OVV4cGV6cUtTVjJIVk9fbmFnNXRvWVpSOEFmTndLcm9YTmg1YlVKQVQwR2dfc1VMdHJXUUNuQzk0eTRHa0tDSDNHeUlUUUUydTl4M0pxa0x6bzBEdDFCNTVFcnB0OUZxLUJaOGpEYXFLaE54TVhvRkVxajFTUmx4TnoxR29xaWV1Y1NsNnhSUEt1Qm1kUzVRMGZZcFM2LTFuUC0tM294Y0psX09J?oc=5",
@@ -622,29 +667,6 @@
     "ref": "",
     "topic": "",
     "base_score": 8.0
-  },
-  {
-    "id": "4a58500d907b",
-    "title": "MERS outbreak: why only three cases matter",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON180WDkwOW1oSVdrTnF1Yk1aaGVvQjlreFFsaDF6UHZjQUQwaERpMk1GUXQxRXVmQ1NDV1FmSUtlanRDTWhBcF9Wa0JCTXBHVzYyUW1qWkFzdzBPeGMyRlZ5Zl91cVdlNzBXc09rMVZveWhKNTQ0UTZsTEpsLXhxZFA2aDXSAYwBQVVfeXFMTjI0ak1JeUNFRjhZTUxRdzFuTS1TZTg4bHB5bl9ybkdYYjV2eWlxM01QWXN1YzdtWTNTeHNBeU1CNV9ZOTdhb3BIX3RCU01Ya3QxTHQxeEYwQ0RfeTRiTUJ4Y2U5MXBneG5hRGF1dVFwQVN5SDZUWkdsZGZocGZQZm1YbWo1bFgwSTl2Rnk?oc=5",
-    "domain": "tribune.com.pk",
-    "outlet": "The Express Tribune",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-30T21:12:43+00:00",
-    "pathogens": [
-      "MERS"
-    ],
-    "location": "Pakistan",
-    "score": 6.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 6.0
   },
   {
     "id": "bec4de0e8e43",
@@ -1013,6 +1035,31 @@
     "base_score": 6.5
   },
   {
+    "id": "47f772f5c862",
+    "title": "Flu, COVID-19 cases continue trending higher in Whatcom County",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQak9uVnRoT0czQ3ZZd0dYbkFGXzJNRkQ1VDk0X3BldlVsdk8zdnYzQUxUbElXUXdsSms4dmFEeWN1Z3YtQTg2UDBwOXJab1d3Snk3Z2drZEduLTZoaGU3dmlubEh5WHU2UTZaNDNHVHI0dHhfeXFza3dzVEdlUXJMaGc5X2lTSmtLYzBDT1dET0FRZ3FCeFRaS1lwTVlkVzlnbTY1Zg?oc=5",
+    "domain": "mybellinghamnow.com",
+    "outlet": "My Bellingham Now",
+    "tier": "other",
+    "tier_w": 0.0,
+    "published_at": "2026-12-31T23:16:44+00:00",
+    "pathogens": [
+      "Influenza",
+      "COVID-19"
+    ],
+    "location": "Whatcom County",
+    "score": 4.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
+  },
+  {
     "id": "126038a92eab",
     "title": "JABSOM Physician Urges MMR Vaccine Ahead of 2027",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYlJKM1dfelFSWDhZczF3cTF5UWk0cE5RdGdSZGU4UTRfeWIwYXNaUTRVTUZ5dk0yUDIwWjRWSS1ONkRZOThTV0tRYWk1OXZMNml3VEpXdFRueE4xVERrUjhjS3A4MkhLRG1HV2VyXzBrREdXa2dHaFVleENJQkFNSTJOVGJsd0c1U3lKY0JzLVdkcC1sSkE?oc=5",
@@ -1032,6 +1079,29 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
+  },
+  {
+    "id": "a01a11367fca",
+    "title": "Born with HIV, Nqobile Mbatha continues the fight against stigma in Gugu Dlamini’s memory",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNemVNcGpibXZ3NUZUUHJqd2lURDNpc25aSnBUdk9KNkUtVFlZeHJGUFo3WHlSTEVFSWdCSFNzM1lrX2ZpX3NMWlBoT1oyUWJaTGRqUGNjcXhlb2NHTVdVV0N6UDl4QW4zaUdYelBLQmdqaFFlaFRGMV9KQUlxRXRwaHZNZ0VCY1ZONEMweC0xV0VNMjNLOHFCSzR1enI4Zkd4cmlWN1ZldWdJZWtCNzZEcTZTUEhXQUpZb1dEZ1NpYk5FS1UwbTVHUkcxZGRsRndq?oc=5",
+    "domain": "iol.co.za",
+    "outlet": "IOL",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-30T00:16:59+00:00",
+    "pathogens": [
+      "HIV"
+    ],
+    "location": "South Africa",
+    "score": 5.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
   },
   {
     "id": "9add6973be3e",
@@ -1056,29 +1126,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.0
-  },
-  {
-    "id": "a01a11367fca",
-    "title": "Born with HIV, Nqobile Mbatha continues the fight against stigma in Gugu Dlamini’s memory",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNemVNcGpibXZ3NUZUUHJqd2lURDNpc25aSnBUdk9KNkUtVFlZeHJGUFo3WHlSTEVFSWdCSFNzM1lrX2ZpX3NMWlBoT1oyUWJaTGRqUGNjcXhlb2NHTVdVV0N6UDl4QW4zaUdYelBLQmdqaFFlaFRGMV9KQUlxRXRwaHZNZ0VCY1ZONEMweC0xV0VNMjNLOHFCSzR1enI4Zkd4cmlWN1ZldWdJZWtCNzZEcTZTUEhXQUpZb1dEZ1NpYk5FS1UwbTVHUkcxZGRsRndq?oc=5",
-    "domain": "iol.co.za",
-    "outlet": "IOL",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-30T00:16:59+00:00",
-    "pathogens": [
-      "HIV"
-    ],
-    "location": "South Africa",
-    "score": 5.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   },
   {
     "id": "ea07b6484e16",
@@ -1148,6 +1195,27 @@
     "base_score": 3.5
   },
   {
+    "id": "648139b2cca1",
+    "title": "Nipah in Telangana: Two patients discharged as threat wanes",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT2RJWHRoQzUxWmtfT3ZISzNiaTF2VUVJdEpaRzBIcXZHUFBEOVQxYVRVb1ZwalE0c0FPVnJrWWE5eHFYcElhV25JXzBSZVdsVWZQQzdJZVV1Q3pSLU1Ubm1obTRRQ3dlTDdhWFBINXJLWHhUSDBxUDNpeExIUGZoR21nMTJVNWI5YTdLUUFXVElodDlv?oc=5",
+    "domain": "siasat.com",
+    "outlet": "The Siasat Daily",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-31T11:27:37+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "India",
+    "score": 2.25,
+    "is_novel": false,
+    "related": 1,
+    "score_reasons": [],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.0
+  },
+  {
     "id": "b2491c97b395",
     "title": "Zika virus case confirmed in Mzansi!",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rbGR6WjlUdVpjay1uX0VrZHVVUEF6eV8zVlJRdUFncXdKTDBQYjJRSnZIOWg1YmRycTFYOHNkQjZrVTBHRDdPRklueEV5UjZZY1E3c3pfT2RkX0pCMHRYZFo4UFFoSnd4c0VRaFp4b3JXUVpzVDllanc0MlM?oc=5",
@@ -1169,27 +1237,6 @@
     "ref": "",
     "topic": "",
     "base_score": 4.5
-  },
-  {
-    "id": "648139b2cca1",
-    "title": "Nipah in Telangana: Two patients discharged as threat wanes",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT2RJWHRoQzUxWmtfT3ZISzNiaTF2VUVJdEpaRzBIcXZHUFBEOVQxYVRVb1ZwalE0c0FPVnJrWWE5eHFYcElhV25JXzBSZVdsVWZQQzdJZVV1Q3pSLU1Ubm1obTRRQ3dlTDdhWFBINXJLWHhUSDBxUDNpeExIUGZoR21nMTJVNWI5YTdLUUFXVElodDlv?oc=5",
-    "domain": "siasat.com",
-    "outlet": "The Siasat Daily",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-31T11:27:37+00:00",
-    "pathogens": [
-      "Nipah"
-    ],
-    "location": "India",
-    "score": 2.25,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [],
-    "ref": "",
-    "topic": "",
-    "base_score": 2.0
   },
   {
     "id": "aa37433bf501",
@@ -1258,30 +1305,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 7.0
-  },
-  {
-    "id": "83aade4141ac",
-    "title": "Flu Season Warning! CDC Reports 170,000 Hospitalizations, 9,70...",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeE1tNkh3Zi1KS2QzS0NpbHJTQVBFTnpIOE10a2lnakt5ZW00c3M4TTRkeFlnb0YyUXVRWWVqYkdybXVRdUlaVDRCNV9SN1RIYUFnTHBKNE1SUjRmNjdOYTM0RDVIS0pYQURxb0tsMEYzYVVvM25KOUJLVDhvOWp4MFlnbzBYMXMzMHhKUlRkSm1zNFhWVVVES3BiVGg1SC1RakNJcG5Oa0JkUEhWRjhkNFVDSUlEYWR0RzRnTg?oc=5",
-    "domain": "ibtimes.sg",
-    "outlet": "International Business Times, Singapore Edition",
-    "tier": "other",
-    "tier_w": 0.0,
-    "published_at": "2026-12-31T09:14:05+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "Singapore",
-    "score": 5.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   },
   {
     "id": "7c8ea727bc5d",
@@ -1369,26 +1392,5 @@
     "ref": "",
     "topic": "policy",
     "base_score": 3.5
-  },
-  {
-    "id": "c90e0a5f8e8f",
-    "title": "Outgoing comptroller adopts looser vaccine rules in school voucher program",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLS1rdWk3LU05SWRJdm1LNkIyUWlwbVFUcUhveF93d3ZhRndHTHAzbzY4cGdfS09HbEJvTlc3RURtYXE4eWQ4Y1NnbFJRZG5RRm1sXzU3TWhzOHlqMGhqX1lISjg4eDV1TXJRbFgtZ1hhVmVBMjI3OUZuendsb1o3N1VheXR4UldUeUF0d3hRYUxCQVNzSWd4bXpQMjNxbHdTNWFtdXhHS2g2bWZKR2N1TA?oc=5",
-    "domain": "dallasnews.com",
-    "outlet": "Dallas News",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-28T21:20:29+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.75,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
   }
 ]
