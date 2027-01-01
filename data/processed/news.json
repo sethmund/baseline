@@ -1,5 +1,29 @@
 [
   {
+    "id": "c0620e7388d1",
+    "title": "Bird flu, HPAI confirmed in two Arkansas counties, impacting more than 50,000 birds",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb0RKQTd3QXFmekJwb3lTWFN1YTNpczJZV1lmeDdDbnRLaGZ0cklUc0RfQ050LXZja05idWdTa2tjd0tSZ3pTRjd3WFVuMER4SDJ3dndtSjdSUnJodWRhdFVZVXNYelpNR21zR3NkU200ZEVxQWZzNHFDZGl1WENnT2R0WmM2U0o0ME12NEsxRHI0OV9Sc2M1bHUyaUtzNVFDcEl0Y0YxZGR5Q0RuaWdyN3d6dGh0bTJBclFFVTFCTjRGTEF2aU4yZVhR?oc=5",
+    "domain": "katv.com",
+    "outlet": "KATV",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2027-01-01T06:37:51+00:00",
+    "pathogens": [
+      "H5N1"
+    ],
+    "location": "Arkansas",
+    "score": 8.75,
+    "is_novel": true,
+    "related": 5,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "18f81b724fb3",
     "title": "Iowa flu deaths jump by 14 in one week",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQODBUUms0NjRhN0s0Q2JiT2hjZlNnWWJxTkFMRTFJNTNyZjhsUGlGYllCMXA4b185cGI2TU1FTzVpZ2FVaGZwOC0zbHdDMGZGVWdVQVM1UDBZbVhzSWdHTG9yeVc1aERKZHY4LXVsSERTV3lfOUl2Q2tkTzRkeWlTeHRzT1pQOVMwQmI4RG1DN3l6S21IVDlKLWQ2LVJzR1RicVpjQmNVdEFTX3pwVVd4ek9vZlFITFRWamM0U0JvNWJaaEhHcGt3S1FNaw?oc=5",
@@ -25,21 +49,47 @@
     "base_score": 10.0
   },
   {
-    "id": "c0620e7388d1",
-    "title": "Bird flu, HPAI confirmed in two Arkansas counties, impacting more than 50,000 birds",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb0RKQTd3QXFmekJwb3lTWFN1YTNpczJZV1lmeDdDbnRLaGZ0cklUc0RfQ050LXZja05idWdTa2tjd0tSZ3pTRjd3WFVuMER4SDJ3dndtSjdSUnJodWRhdFVZVXNYelpNR21zR3NkU200ZEVxQWZzNHFDZGl1WENnT2R0WmM2U0o0ME12NEsxRHI0OV9Sc2M1bHUyaUtzNVFDcEl0Y0YxZGR5Q0RuaWdyN3d6dGh0bTJBclFFVTFCTjRGTEF2aU4yZVhR?oc=5",
-    "domain": "katv.com",
-    "outlet": "KATV",
+    "id": "9ec8dafecd1a",
+    "title": "CDC: COVID-19, RSV activity increasing in US as flu levels remain elevated",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMWxHN2Y1dWh4RmNOLUM0NENIZ3NWdFdlbmduSGpNZGZ2U1RibzRLUkt3QWVuSGRtQ2xxN0o2ejlQMHJpa210MU81ZlFOaThZb3ZHclhOU25YMVNOR01OSk9fVHZOOUtzNEp6LVJScWRVaEdDVmphbmFRblVmN1h4SE5QNS1TN2kzOU9tQ3ZpT1VSY3BPUWIzc0QtLWlCeUdPVkJzb2NQTTI4YmdxWl9UYW5Rdw?oc=5",
+    "domain": "baltimoresun.com",
+    "outlet": "Baltimore Sun",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2027-01-01T06:37:51+00:00",
+    "published_at": "2027-01-01T14:21:48+00:00",
     "pathogens": [
-      "H5N1"
+      "COVID-19",
+      "RSV",
+      "Influenza"
     ],
-    "location": "Arkansas",
-    "score": 8.5,
+    "location": "",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.5
+  },
+  {
+    "id": "7df71e040b90",
+    "title": "2 Clark County measles cases confirmed; health officials warn of exposure sites",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaHN4TC0wcEY2LTNPc0plQXh5UlVDb0QxZzBRV09fVkVmRVNIZ1UwS0FMb3hSaXJ6NUpLOVlaXzdybXZOUm45dWhKdF9PMHZ1U2ZTbW9TR1NGNFJaZGN4ZHVZdEhBOG5HNWFrYWVmLTQ2OFd5N0JUVGFpRjJYOTlJYkhMYzIwSTVnTV9ZVWhyS0lpQ2hNeHdhSVZOWE9IeFVNc2tnRGkweUVORUZOOGw4bW8yQjBZcVVMeVIxcnlzUXdCOVgxWkZVRWFZUUJRWUhja0JqSmExQ2R6VWtQNlJ1eXFFV3V0SWktNGFfUElWaGRqeE1iZ2huZVY4UGdPZw?oc=5",
+    "domain": "springfieldnewssun.com",
+    "outlet": "Springfield News-Sun",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T20:58:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Clark County",
+    "score": 8.25,
     "is_novel": true,
-    "related": 4,
+    "related": 3,
     "score_reasons": [
       "us",
       "novel"
@@ -71,55 +121,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
-  },
-  {
-    "id": "24854d8530c8",
-    "title": "Indiana reports another congenital measles death, its third such death of the year",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTzUxR2tjWjZRaVhGRVVodDljN1dfdkN6TXdlSzhiRW1aVV9tMGtnOGVPUENENmxGcUhTckcwSWtUNVBTT3hwMVh3TGVQbTVGOFZvcVlGcUNHbF9yX2hqOTNyM2lmV3lnSDFob1lXcEI1ajVkcVZrbVBzOE1xRXVtbjV4cUlXMFY3eElQbGdEdldqWE9uMHhvYlpfeWgtM21BZHgzVlRuVEJwUUlHdFE?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-30T20:44:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Indiana",
-    "score": 13.0,
-    "is_novel": true,
-    "related": 27,
-    "score_reasons": [
-      "mortality",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 10.0
-  },
-  {
-    "id": "39e9a780cfdf",
-    "title": "COVID deaths, hospitalizations prompt vaccine advice in Tehama County",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMkIwbnhJY2hVeE16NlpiRzFVT1JhOFFxMFg4Z01nVThZeXBYTmVNMjVTTzZNYWJGdU96bFpQLWJjN0VzVW5hSmloQ3RHanp6SnZ2c2syU2d6WTl3WXJpUnBHSG5PdVNqY21QRTJoYnlfc3dkLWk0U1NjVFd4ZlJzM1hDckE5cXRxdUtYTE9sYVdzbW1uWm54ZGt3Ukh6YXlyem14WklKUzBaaUJFaDR4OUlhVjBMQ2FEVWRGcA?oc=5",
-    "domain": "redding.com",
-    "outlet": "Record Searchlight",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T20:21:00+00:00",
-    "pathogens": [
-      "COVID-19"
-    ],
-    "location": "Tehama County",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 7.0
   },
   {
     "id": "7f279ef46b1f",
@@ -168,6 +169,31 @@
     "base_score": 5.5
   },
   {
+    "id": "d4cf22055e28",
+    "title": "Quick takes: FDA probes Listeria outbreak, NIH to begin vaccine-injury study enrollment, WHO releases MERS details",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYzdfVjZacnAzb0NIcllYZG5ieHFuQklmQmNVMnJnYUJNNnFkMFdsWDdjc1I1ME9QRlpTMHVQUmJiclZpUEVtaDhyRzJXaEE2Tl9EbGJGOXBNRHZmak9ZLXJCTWxhczk4bmJFZGJEakVXdVVIbmpNVWV6cm9tTVV6T1lLOU44UkRrTm1ucUUzQ21yZUV0SUliTG4yeVpnN3Q5cjZiX0pjdE5xc2x3NWphTFA5X3F1RmM?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T18:20:00+00:00",
+    "pathogens": [
+      "Listeria",
+      "MERS"
+    ],
+    "location": "",
+    "score": 6.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy",
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 6.5
+  },
+  {
     "id": "c3a123b61db9",
     "title": "Record budget overshadowed by disease outbreaks, staffing crisis",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96SzhFeUpsZjh1enRQZnRYWGZYbmtTcFI0c3FwS1FJS2EwUmtGUUh0UTJZdVdRMjVNZ0dHYU1jM3ZrRnBBaUJUb0J5Vnp2OVNDcllFNTVn?oc=5",
@@ -188,6 +214,29 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.5
+  },
+  {
+    "id": "954b5016c70a",
+    "title": "New World screwworm cases increase as USDA announces new sterile fly facility",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKNzFDNXZsVHZ3N2UycGxralVob21qNnlMTWljUE81eUhmYjNXWWE1amNKT25BNG9CLW9DVGY0a19jRjc1UDRnY2hFRGNGb1ZkVVdOLXdyZw?oc=5",
+    "domain": "hpj.com",
+    "outlet": "High Plains Journal",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2027-01-01T13:03:15+00:00",
+    "pathogens": [
+      "Screwworm"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
   },
   {
     "id": "417b09e4a2f2",
@@ -215,6 +264,29 @@
     "base_score": 9.5
   },
   {
+    "id": "c1f33dd79acd",
+    "title": "Woman has to wear stoma bag after developing E. coli following Egypt holiday",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qZFZ4MUloR3FKU082SWNoYnc1ajgtMi1vcGlxMVN5NkNxR2dUYktja3NMUkUtUHlXenJ3ZTZwM042cWs5ZUlYREZPUl8zc1hzS0hVVEVIWldBenc?oc=5",
+    "domain": "bbc.com",
+    "outlet": "BBC",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2027-01-01T07:05:31+00:00",
+    "pathogens": [
+      "E. coli"
+    ],
+    "location": "Egypt",
+    "score": 5.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
+  },
+  {
     "id": "09b1ea257635",
     "title": "Dengue cases near 200,000, deaths reach 565 in 2026",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GWHZXNlRUcmMyQlIwall0ek9tM2F1cnF2VS12cGF5YXA2VGtfdlBwbnl5OF9iVDhJbW5GdzJuZVFlM1BQRldsLWlabzJZYzA?oc=5",
@@ -239,21 +311,45 @@
     "base_score": 7.0
   },
   {
-    "id": "7df71e040b90",
-    "title": "2 Clark County measles cases confirmed; health officials warn of exposure sites",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaHN4TC0wcEY2LTNPc0plQXh5UlVDb0QxZzBRV09fVkVmRVNIZ1UwS0FMb3hSaXJ6NUpLOVlaXzdybXZOUm45dWhKdF9PMHZ1U2ZTbW9TR1NGNFJaZGN4ZHVZdEhBOG5HNWFrYWVmLTQ2OFd5N0JUVGFpRjJYOTlJYkhMYzIwSTVnTV9ZVWhyS0lpQ2hNeHdhSVZOWE9IeFVNc2tnRGkweUVORUZOOGw4bW8yQjBZcVVMeVIxcnlzUXdCOVgxWkZVRWFZUUJRWUhja0JqSmExQ2R6VWtQNlJ1eXFFV3V0SWktNGFfUElWaGRqeE1iZ2huZVY4UGdPZw?oc=5",
-    "domain": "springfieldnewssun.com",
-    "outlet": "Springfield News-Sun",
+    "id": "39e9a780cfdf",
+    "title": "COVID deaths, hospitalizations prompt vaccine advice in Tehama County",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMkIwbnhJY2hVeE16NlpiRzFVT1JhOFFxMFg4Z01nVThZeXBYTmVNMjVTTzZNYWJGdU96bFpQLWJjN0VzVW5hSmloQ3RHanp6SnZ2c2syU2d6WTl3WXJpUnBHSG5PdVNqY21QRTJoYnlfc3dkLWk0U1NjVFd4ZlJzM1hDckE5cXRxdUtYTE9sYVdzbW1uWm54ZGt3Ukh6YXlyem14WklKUzBaaUJFaDR4OUlhVjBMQ2FEVWRGcA?oc=5",
+    "domain": "redding.com",
+    "outlet": "Record Searchlight",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-31T20:58:00+00:00",
+    "published_at": "2026-12-31T20:21:00+00:00",
+    "pathogens": [
+      "COVID-19"
+    ],
+    "location": "Tehama County",
+    "score": 7.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 7.0
+  },
+  {
+    "id": "f18bcc02aa88",
+    "title": "Fifth measles case confirmed in Erie County",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjAzS1dySTFGOU5JSXItbWh2NlpOZlppWGRicTBYQm9nYk1oR0NaNmJjT3V3eTdVMW5aOXpaUXJTcGt6WlFidmt6QU11ZzVxWHkzV0JRSW1SWjI1NjFMNzJ0UlZ6NkY2bm1sbG5iWU44UjNGUW5ydXNNR0VWY1lYN0xsQnAxemJsd3VOZlllc0dNQUlzUWdRSdIBngFBVV95cUxPMzZrUE5sUWtNQ2JkbWVqU0VGOHhiN0Y2U3V5M0VIS1Myc3otd1cxTFVCLTd4dE8tUXhueGp2S21UeldYeXM2SWRsZWdwMkh4Q09YazZVazFzckUxRl9pQzhMemljbFFSTWpOZDJTamV5b2ZTMnNVM1hUejZIb1p3M2ZNNUVNcEVfVDhvS0Vxcl9aSDBsMGxoYnZCcmFIQQ?oc=5",
+    "domain": "wivb.com",
+    "outlet": "WIVB News 4",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T22:21:02+00:00",
     "pathogens": [
       "Measles"
     ],
-    "location": "Clark County",
-    "score": 8.0,
+    "location": "Erie County",
+    "score": 7.5,
     "is_novel": true,
-    "related": 2,
+    "related": 0,
     "score_reasons": [
       "us",
       "novel"
@@ -261,6 +357,28 @@
     "ref": "",
     "topic": "",
     "base_score": 7.5
+  },
+  {
+    "id": "684e3227826c",
+    "title": "Texas Catholic Bishops Sue to Block Republicans’ School Vaccine Rule",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanFRclEwelcxRnNIZWFWcVk0aUN6aXVORGVtUmI1SlpVTEFDaEoxWEdfSFJpNy1uU1pFdUpVLURUdmhLT094Tl9WeGlxZEk2aHN0eFFPblNua3NfdUd4bVdraXotWVc1VzdJMkhhMll3aWNXZVQ0OUpLaXZKRXphRmJfTkUtd181WVBTMHlWU0FaOUJleEJjWmtiNzBNelVnTktn?oc=5",
+    "domain": "newsweek.com",
+    "outlet": "Newsweek",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-31T19:57:00+00:00",
+    "pathogens": [],
+    "location": "Texas",
+    "score": 5.5,
+    "is_novel": false,
+    "related": 2,
+    "score_reasons": [
+      "policy_topic",
+      "us"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 5.0
   },
   {
     "id": "bc3b8e8d128b",
@@ -286,28 +404,6 @@
     "ref": "",
     "topic": "",
     "base_score": 7.0
-  },
-  {
-    "id": "684e3227826c",
-    "title": "Texas Catholic Bishops Sue to Block Republicans’ School Vaccine Rule",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanFRclEwelcxRnNIZWFWcVk0aUN6aXVORGVtUmI1SlpVTEFDaEoxWEdfSFJpNy1uU1pFdUpVLURUdmhLT094Tl9WeGlxZEk2aHN0eFFPblNua3NfdUd4bVdraXotWVc1VzdJMkhhMll3aWNXZVQ0OUpLaXZKRXphRmJfTkUtd181WVBTMHlWU0FaOUJleEJjWmtiNzBNelVnTktn?oc=5",
-    "domain": "newsweek.com",
-    "outlet": "Newsweek",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-31T19:57:00+00:00",
-    "pathogens": [],
-    "location": "Texas",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 2,
-    "score_reasons": [
-      "policy_topic",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.0
   },
   {
     "id": "9faac778e852",
@@ -381,31 +477,6 @@
     "base_score": 5.0
   },
   {
-    "id": "d4cf22055e28",
-    "title": "Quick takes: FDA probes Listeria outbreak, NIH to begin vaccine-injury study enrollment, WHO releases MERS details",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYzdfVjZacnAzb0NIcllYZG5ieHFuQklmQmNVMnJnYUJNNnFkMFdsWDdjc1I1ME9QRlpTMHVQUmJiclZpUEVtaDhyRzJXaEE2Tl9EbGJGOXBNRHZmak9ZLXJCTWxhczk4bmJFZGJEakVXdVVIbmpNVWV6cm9tTVV6T1lLOU44UkRrTm1ucUUzQ21yZUV0SUliTG4yeVpnN3Q5cjZiX0pjdE5xc2x3NWphTFA5X3F1RmM?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T18:20:00+00:00",
-    "pathogens": [
-      "Listeria",
-      "MERS"
-    ],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy",
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.5
-  },
-  {
     "id": "70e5b23d2fc4",
     "title": "Cyclospora outbreak: What went wrong? | Consumer Reports",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc3BpVmk0UjdhdVBwbmlYekJLQWdtWWhScHY4SkpNZ1YtRHhMNVRNaGhaMjhQMWN2bU9iQzVHenhmak9MUVhfZk9wRVkwVVhXUHRVbDAyZlNtSGN1a0lqSFZtQzdPSG9GbUZUZktMZFU5Q0NLUzZNU29uZFpsSlE4ZFgtY042QnZjQW9RV0VYREphVHBZa3o1WHdpcm9hS19DY3VhWVhDOURIaVNBX0w0YnhvTEt5MnV1TGw0VmVnbC1aUkRpTWxF?oc=5",
@@ -474,54 +545,6 @@
     "ref": "",
     "topic": "",
     "base_score": 6.0
-  },
-  {
-    "id": "f18bcc02aa88",
-    "title": "Fifth measles case confirmed in Erie County",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjAzS1dySTFGOU5JSXItbWh2NlpOZlppWGRicTBYQm9nYk1oR0NaNmJjT3V3eTdVMW5aOXpaUXJTcGt6WlFidmt6QU11ZzVxWHkzV0JRSW1SWjI1NjFMNzJ0UlZ6NkY2bm1sbG5iWU44UjNGUW5ydXNNR0VWY1lYN0xsQnAxemJsd3VOZlllc0dNQUlzUWdRSdIBngFBVV95cUxPMzZrUE5sUWtNQ2JkbWVqU0VGOHhiN0Y2U3V5M0VIS1Myc3otd1cxTFVCLTd4dE8tUXhueGp2S21UeldYeXM2SWRsZWdwMkh4Q09YazZVazFzckUxRl9pQzhMemljbFFSTWpOZDJTamV5b2ZTMnNVM1hUejZIb1p3M2ZNNUVNcEVfVDhvS0Vxcl9aSDBsMGxoYnZCcmFIQQ?oc=5",
-    "domain": "wivb.com",
-    "outlet": "WIVB News 4",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T22:21:02+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Erie County",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
-    "id": "f600b410d114",
-    "title": "Flesh-Eating Screwworm Spreads Across Southwest as USDA Expands Protections Near New Mexico",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa0pNeXR6ejdGYkxrUXpGaTJfSFFCVm0wR1ZHRzVXUmlpX3doY0ZHdUVUVW5EQ1RQa2oyT0RxRktuUF93LUgxeko4ekhvNzVzY3Vrd01vbnRWSG1zUkVOS1JLT3hwSHotMl8weDdXTXRqSmg3Z3BnYUJRaXRZTklaeDJxbXZQTlpHSzd0SWJKVjdjUmhMU00yRkF6RWRLN0huQVE3R1RicFNVS2lDSkFJdzVhRVZWaXQ5VXFvcHFiQVk1bnllMElncUVybXF4VldsTnJRa21XLXlaYzJx?oc=5",
-    "domain": "newsradiokkob.com",
-    "outlet": "96.3 KKOB",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-30T19:33:44+00:00",
-    "pathogens": [
-      "Screwworm"
-    ],
-    "location": "New Mexico",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
   },
   {
     "id": "eab5eff87c7f",
@@ -640,6 +663,29 @@
     "base_score": 7.5
   },
   {
+    "id": "7e86ebe19bff",
+    "title": "Study: RSV vaccine shows protection against related hospitalizations for older adults",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMlNrdHlRWlNMMFdYcG5CV2JDZFhESVoydkQ2MHh5TnVIc2d2b3VqemVET3g5NnozY3AwdXBlcXRhWHNDRE1rdHJpRHA5TWtaQjhFTHhYdWpXbjUwekdvRVlGdmhrYkFIUG9CUWlpMlU3QVhUVDlIajV0VWFjTmF6UDFjeS1LTjVBRjE3d2lONWhPemh6bFlDZm5DX3N0VGtjRUR2RXFwOEIzOXdkZ1hGOXZGdHJzYWM?oc=5",
+    "domain": "mcknights.com",
+    "outlet": "McKnight's Long-Term Care News",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T16:02:21+00:00",
+    "pathogens": [
+      "RSV"
+    ],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 4.5
+  },
+  {
     "id": "3dbdb657f42b",
     "title": "Doctors warn of respiratory virus \"tripledemic\" as Georgia flu deaths reach 134 since mid-October",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMjVnSm9Ra09OdnpydDJFdnl2eGdlRk9sUGZqQjRpeUJXWm5Wc3ZHWUxvTHo4Y0RFNUVVeEdJbkxockFiQ1R2aG40RHZKcTJSd3VoVW41WFFYRkdfSGtOVkI0SUlJeC1wOEs0R0UzX2x5bW5ZVjc0RllRNnBXN0xlLW43Yml6QUlkU2dEd0F1WVhEOUVmeVlPUkl5aGVGalp5eDRMaEgzWGNINVR5c0g4Z1M2bE5JLTI3NWVzZ3IzTnFoUWhKY2xNUVgwWUNPZw?oc=5",
@@ -666,55 +712,6 @@
     "base_score": 9.5
   },
   {
-    "id": "7e86ebe19bff",
-    "title": "Study: RSV vaccine shows protection against related hospitalizations for older adults",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMlNrdHlRWlNMMFdYcG5CV2JDZFhESVoydkQ2MHh5TnVIc2d2b3VqemVET3g5NnozY3AwdXBlcXRhWHNDRE1rdHJpRHA5TWtaQjhFTHhYdWpXbjUwekdvRVlGdmhrYkFIUG9CUWlpMlU3QVhUVDlIajV0VWFjTmF6UDFjeS1LTjVBRjE3d2lONWhPemh6bFlDZm5DX3N0VGtjRUR2RXFwOEIzOXdkZ1hGOXZGdHJzYWM?oc=5",
-    "domain": "mcknights.com",
-    "outlet": "McKnight's Long-Term Care News",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T16:02:21+00:00",
-    "pathogens": [
-      "RSV"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "331a332ac6d8",
-    "title": "COVID, flu, and RSV cases up, Pima County Public Health Department says",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFFjRHgyNmNCb0FxVGZ5eWFmMExBZ1RqcTE4RzZBdi1QUnh1ZjJQRG5SN2g1MmR2S2xtbzhGbERpWGY0Y053dmRUYUptY1Nqa0FHVjRmNFllbDVJQ0FNSWdqN0JXd1dRTGQ4WXJCbVVWVVFRNXRPZUQwQmdRUjVWUjBYRTN4aHp2VFBZclo2YXdjTGRNUXV5R2lOZFd5dw?oc=5",
-    "domain": "kold.com",
-    "outlet": "KOLD",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T00:34:00+00:00",
-    "pathogens": [
-      "COVID-19",
-      "Influenza",
-      "RSV"
-    ],
-    "location": "Pima County",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
     "id": "235db5d47d4f",
     "title": "Cholera outbreak kills 9, infects over 700 in northern Mozambique",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZlI4QjItaXNIZG03ZWdxWUY1eWZlZTNJWFlpOGxVU2RhLUM2MXJBNWR2M3M5c21jRUtXOWNqaHhEYjlKcXJKMGtEakhteFBfZDRIOGxRWTBmRVUydjY3NzB5VnFxcE1KV0MxTmctS1YtU1JCWi1oUy1fUHR6RE85SHl0TzVDUmZNYUY4TFJVakd4WGNGRkRHRzhlNzJsZw?oc=5",
@@ -737,6 +734,53 @@
     "ref": "",
     "topic": "",
     "base_score": 6.5
+  },
+  {
+    "id": "83a86c224a99",
+    "title": "Company recalls 3 varieties of cheese amid Listeria outbreak that hospitalized 2 people",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SYTB5cDRRLWc2Vk1QdnU1cmh3b1NfanZLN0VETHJxTFZqYkROa1g2WTJGUGI5NERPQ0Y3NDNhRUhyZ2NtZDJlb2p0d3hFZUxJaENwMTFzQ1JqOE5oY1Z2OHBSSlhHcnc1X3dwRldQR3hzWlVJbnlpZVZaaTVmM0k?oc=5",
+    "domain": "fox9.com",
+    "outlet": "FOX 9 Minneapolis-St. Paul",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T20:34:37+00:00",
+    "pathogens": [
+      "Listeria"
+    ],
+    "location": "",
+    "score": 5.0,
+    "is_novel": false,
+    "related": 2,
+    "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
+  },
+  {
+    "id": "be7fa69f5bf8",
+    "title": "Florida measles cases hit 164 in 2026 as disease resurges. See where",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWG4yZ3pFbGRzeXY3Y3NvZGlaY3JHWlBxN0Q5czFEZWtLeEtLaFVYNVQ4UV8xVktaU3JhSG9QdVA5Q1Vwc3NRVHUyTjdTeDN4RTFaVXVxVlRkTmRKMURKTHh4U0xzVGpxa1RaWGR1WGlYUldiNmM3MUcwYTd4M1hZSU9DVjN2dWREZEJJVVVZaDdqMEpKRDBZUFNpNVhHa05QMkJ1Z0RiSQ?oc=5",
+    "domain": "naplesnews.com",
+    "outlet": "Naples Daily News",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T18:25:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Florida",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
   },
   {
     "id": "4a58500d907b",
@@ -783,16 +827,40 @@
     "base_score": 4.5
   },
   {
-    "id": "3238ccc75eba",
-    "title": "Brie and quinta cheeses recalled as FDA investigates multistate listeria outbreak",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRXVESzBTdFNzRzlseFBTM2g2V0dQcU1RRGpPZEpTZnRkUzNhWnBIbnpPTGhhWVc0VmpJcmt2d3J3MFhGWloyQWhQYnR6UTJ3QTF1MTlXcnBBOXlhQzJWUndfM2VaaGtGTU4zamlEZXJyR0FoN2dqeDltalNCUzRERjFmNUp1dnBWNERITVJ4U3FVQlRPRDVUQk83ZUNEZjJsMHhiaTJrdGg3Y0RPLVVvY21wYWpMd3FJUldSNVBqX1libVRJU0lhZGlKeE54SHF2?oc=5",
-    "domain": "kgw.com",
-    "outlet": "KGW",
+    "id": "f600b410d114",
+    "title": "Flesh-Eating Screwworm Spreads Across Southwest as USDA Expands Protections Near New Mexico",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa0pNeXR6ejdGYkxrUXpGaTJfSFFCVm0wR1ZHRzVXUmlpX3doY0ZHdUVUVW5EQ1RQa2oyT0RxRktuUF93LUgxeko4ekhvNzVzY3Vrd01vbnRWSG1zUkVOS1JLT3hwSHotMl8weDdXTXRqSmg3Z3BnYUJRaXRZTklaeDJxbXZQTlpHSzd0SWJKVjdjUmhMU00yRkF6RWRLN0huQVE3R1RicFNVS2lDSkFJdzVhRVZWaXQ5VXFvcHFiQVk1bnllMElncUVybXF4VldsTnJRa21XLXlaYzJx?oc=5",
+    "domain": "newsradiokkob.com",
+    "outlet": "96.3 KKOB",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-31T21:09:00+00:00",
+    "published_at": "2026-12-30T19:33:44+00:00",
     "pathogens": [
-      "Listeria"
+      "Screwworm"
+    ],
+    "location": "New Mexico",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
+    "id": "722c4d4e02c1",
+    "title": "Only 45% of Nigerian children complete malaria vaccine doses, researchers warn",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUk1RRjN0VE1IZHY1eUtTLUZwOVJ5WVpLcXlZblRIVEpPLUlocnctWjNlQmUya3phVDFPbXhzMXNtcURqU004UXBzamJoT2lweGdsc3c2WUk5YnA5elFxU3A2NTFwYmRyOW9TZFlNTTF4VGNTUHp2Y0JzRVVtNEgwUFdJX3M0WmJqNWpJU3AzLVFvX0xFR0ZuQ2lHWW14dlphV0V6U0tjMGI?oc=5",
+    "domain": "tribuneonlineng.com",
+    "outlet": "Tribune Online",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T01:35:00+00:00",
+    "pathogens": [
+      "Malaria"
     ],
     "location": "",
     "score": 4.5,
@@ -830,41 +898,43 @@
     "base_score": 4.5
   },
   {
-    "id": "722c4d4e02c1",
-    "title": "Only 45% of Nigerian children complete malaria vaccine doses, researchers warn",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUk1RRjN0VE1IZHY1eUtTLUZwOVJ5WVpLcXlZblRIVEpPLUlocnctWjNlQmUya3phVDFPbXhzMXNtcURqU004UXBzamJoT2lweGdsc3c2WUk5YnA5elFxU3A2NTFwYmRyOW9TZFlNTTF4VGNTUHp2Y0JzRVVtNEgwUFdJX3M0WmJqNWpJU3AzLVFvX0xFR0ZuQ2lHWW14dlphV0V6U0tjMGI?oc=5",
-    "domain": "tribuneonlineng.com",
-    "outlet": "Tribune Online",
-    "tier": "local",
+    "id": "a5e9d53c1297",
+    "title": "2 HPV vaccine doses elicit similar immune response as 3, data suggest",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcVpyWEZ6RUZIVTlsZmVFVHhDUEFEU2ZVNFFBZGFESzd2UHBWZU55X0FHS043MDYxYzdHbnRmYVNtY2lWRnB2LXVNQWNmbVJzbmFSZnhaRk8xRk8yMG5uc2M4aHBaZEdnNmRjWmVjRXlnWGV2WjhYTzFXSVFqY0pSNzhvRHU4RGJRNGgtYi14SEVMR3Nxb0M1Tk9RWFZya20tbmpMcTFjdFVvbHdDM1pZbTc5TVFEQW9Y?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
     "tier_w": 3.0,
-    "published_at": "2026-12-31T01:35:00+00:00",
+    "published_at": "2026-12-31T16:52:00+00:00",
     "pathogens": [
-      "Malaria"
+      "HPV"
     ],
     "location": "",
     "score": 4.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "us"
+      "policy_topic"
     ],
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
   },
   {
-    "id": "be7fa69f5bf8",
-    "title": "Florida measles cases hit 164 in 2026 as disease resurges. See where",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWG4yZ3pFbGRzeXY3Y3NvZGlaY3JHWlBxN0Q5czFEZWtLeEtLaFVYNVQ4UV8xVktaU3JhSG9QdVA5Q1Vwc3NRVHUyTjdTeDN4RTFaVXVxVlRkTmRKMURKTHh4U0xzVGpxa1RaWGR1WGlYUldiNmM3MUcwYTd4M1hZSU9DVjN2dWREZEJJVVVZaDdqMEpKRDBZUFNpNVhHa05QMkJ1Z0RiSQ?oc=5",
-    "domain": "naplesnews.com",
-    "outlet": "Naples Daily News",
+    "id": "331a332ac6d8",
+    "title": "COVID, flu, and RSV cases up, Pima County Public Health Department says",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFFjRHgyNmNCb0FxVGZ5eWFmMExBZ1RqcTE4RzZBdi1QUnh1ZjJQRG5SN2g1MmR2S2xtbzhGbERpWGY0Y053dmRUYUptY1Nqa0FHVjRmNFllbDVJQ0FNSWdqN0JXd1dRTGQ4WXJCbVVWVVFRNXRPZUQwQmdRUjVWUjBYRTN4aHp2VFBZclo2YXdjTGRNUXV5R2lOZFd5dw?oc=5",
+    "domain": "kold.com",
+    "outlet": "KOLD",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-31T18:25:00+00:00",
+    "published_at": "2026-12-31T00:34:00+00:00",
     "pathogens": [
-      "Measles"
+      "COVID-19",
+      "Influenza",
+      "RSV"
     ],
-    "location": "Florida",
+    "location": "Pima County",
     "score": 7.5,
     "is_novel": true,
     "related": 0,
@@ -899,28 +969,52 @@
     "base_score": 6.5
   },
   {
-    "id": "44e2e190da52",
-    "title": "Italy's Perijove Covid variant more frequent than seasonal flu, data show",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0NFRXhJS0NaVlYteWtlcHd3QmFBYWRnYi1ETE04NF9WWmd4aFQ3amY0aGF3UjlzN1k0R245dlFBLXRNVDlucTVCX3pCZFByVE40OGdMMXRlTFBMdVRJUGRpaFlDc2ZQazVjc2p6UlF0ODd2c0V3c3VTWDBOYWtLU2RNRGVRRFdBY1NyX21FQ1Z4ZlJMSXpoY0xFcWxsajJGTTRuaXdabUZ2TGM?oc=5",
-    "domain": "euronews.com",
-    "outlet": "Euronews.com",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-31T19:00:11+00:00",
+    "id": "4704cb8dbc07",
+    "title": "New Flu And Covid Cases Overwhelming Local Hospitals",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUk80R0lFLWlKUGNnQWVBWkQ4MUc5em44bE8yN2tjRjlETjVGRW1KVWg0VGtTWjdTUWxsdUpNaXFoMm5Ec0xZSDIzUWxXMzRLV2J0UnE2SVo3aGUtSmREOWx3VGk2QThZdTB4WVlSbGZlQWZaN19iek9zdm8tUzdfbXlTUGNBTFRaUjVuazBjREJqbWZEbFlzNmpraXFoNWkwUU5Bb0hSZjgxanVKT18yS2NVQkx2U1FBRmVZejJFU0I?oc=5",
+    "domain": "iheart.com",
+    "outlet": "101.5 KGB",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2027-01-01T12:30:00+00:00",
     "pathogens": [
-      "COVID-19",
-      "Influenza"
+      "Influenza",
+      "COVID-19"
     ],
-    "location": "Italy",
-    "score": 5.0,
-    "is_novel": true,
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
     "related": 0,
     "score_reasons": [
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.5
+  },
+  {
+    "id": "7371387fa786",
+    "title": "Kentucky reaches 334 confirmed measles cases in 2026",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeEdvOXF2bzl6YTJPLTRiZjdMb1V1SWIzWm9FQ2VRMHYzNW04TDNQY3hobnF6SFMzdXV0Y2hmdHBxX0VJSi1fbmVpMk9fa0lXYk81ZHhlcURrdmRvUEZjWWFNb0RRcGstYjhJQ1dpUGU5NjRfSGtLME4wWEszUHJNei1UWGFtV1FPWXc?oc=5",
+    "domain": "wkyt.com",
+    "outlet": "WKYT",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T15:47:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Kentucky",
+    "score": 7.75,
+    "is_novel": true,
+    "related": 1,
+    "score_reasons": [
+      "us",
       "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 5.0
+    "base_score": 7.5
   },
   {
     "id": "a13311cc2017",
@@ -946,6 +1040,28 @@
     "base_score": 5.0
   },
   {
+    "id": "1eb1aecf4394",
+    "title": "Breast milk changes when mothers get sick or vaccinated. What does that mean for babies?",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaF9CaFNVYVVFUGl3MlRtWDN4cEJvMUJ3WmpnVFZXZno5WHlzT3hKako1elk5ZlJGbUhmLW9FTW9ZaW1rUFlqbFJIc25rRmZhLUg2V3hjVUd4c0ZSMGtvS1JIX0NaWk14WDlHbFVvVDlnZENqLXBKSmJqS3lLcXhzSG00QkN2dDEwSkRtTzhOV0owNXdWb202eUJqd3A4YkU3MnJuOFpldVliY0dnaU5tNDFpbk1wNDVWdTNaVFlNZzFUTnNLN3BQMW1pUWVoX00?oc=5",
+    "domain": "news-medical.net",
+    "outlet": "News-Medical",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T21:52:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic",
+      "question_headline"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 2.5
+  },
+  {
     "id": "7fcd4ec4b263",
     "title": "WHO says Ervebo vaccine protection against Bundibugyo Ebola remains unproven",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRUxmN0s2M1BybXJsQ0dlOXhWWWlNanJZNWVwa0VDb2lxTDN3LXJmUEdRZm55YWRZdWg5cTE4THVQckp6UTI4MkxNNlcyQ2l6UG5RQlc1SUJodmlPNXI2M3l6MmVNaXNqNlVhQWdyNVJwWDM0cmdtTlBLTERVTWhxcWxtRDFDZEJ2ZHoyV0NuenEtU2x6Ump1UWRlbUNwT1JiRHlhWmxSb0JSODFZMHc0NWV6Njh2RHZlWnBF?oc=5",
@@ -969,26 +1085,26 @@
     "base_score": 5.0
   },
   {
-    "id": "1eb1aecf4394",
-    "title": "Breast milk changes when mothers get sick or vaccinated. What does that mean for babies?",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaF9CaFNVYVVFUGl3MlRtWDN4cEJvMUJ3WmpnVFZXZno5WHlzT3hKako1elk5ZlJGbUhmLW9FTW9ZaW1rUFlqbFJIc25rRmZhLUg2V3hjVUd4c0ZSMGtvS1JIX0NaWk14WDlHbFVvVDlnZENqLXBKSmJqS3lLcXhzSG00QkN2dDEwSkRtTzhOV0owNXdWb202eUJqd3A4YkU3MnJuOFpldVliY0dnaU5tNDFpbk1wNDVWdTNaVFlNZzFUTnNLN3BQMW1pUWVoX00?oc=5",
-    "domain": "news-medical.net",
-    "outlet": "News-Medical",
-    "tier": "trade",
+    "id": "18ab86e09a0f",
+    "title": "DeWine vetoes bill that required parental notice of vaccine exemptions",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdURlM2kxTEZPWVBodHBZZU5PMTdmMU9RYjM0LVZxV1Nqd1luR2stelJvU0tncUdINWtxdjgwVGdLYzM2QTBvbjB2aXlGeTdzRjVhSEtqNGtzTTBjLWVxb2VaOEI3cDRmQ3I3aFNBQjdtNUhoVXNEcg?oc=5",
+    "domain": "mahoningmatters.com",
+    "outlet": "Mahoning Matters",
+    "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-31T21:52:00+00:00",
+    "published_at": "2026-12-29T15:42:05+00:00",
     "pathogens": [],
     "location": "",
-    "score": 2.5,
+    "score": 6.75,
     "is_novel": false,
-    "related": 0,
+    "related": 1,
     "score_reasons": [
-      "policy_topic",
-      "question_headline"
+      "policy",
+      "us"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 2.5
+    "base_score": 6.5
   },
   {
     "id": "5af5f1095d49",
@@ -1014,57 +1130,14 @@
     "base_score": 4.5
   },
   {
-    "id": "1e9f255dbbdd",
-    "title": "Dutch E. coli outbreak sickens 26 people",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZGhlTDFVZFJKVG1oTEEyTGxDdWtwNjBCUWREeE1zU3B5VFduY096ZmxURWljMHlDNU9VeDBvRzNIa1c0RGRWUDlkMjlReFhwLUplOFFrVzNuNld1cU1BLW1oNTZaeHFIcE9zeFZMbUwwZXJDYUU4ZkttZXZSOVBWNHExaVNOdw?oc=5",
-    "domain": "foodsafetynews.com",
-    "outlet": "Food Safety News",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2027-01-01T05:06:58+00:00",
-    "pathogens": [
-      "E. coli"
-    ],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.0
-  },
-  {
-    "id": "18ab86e09a0f",
-    "title": "DeWine vetoes bill that required parental notice of vaccine exemptions",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdURlM2kxTEZPWVBodHBZZU5PMTdmMU9RYjM0LVZxV1Nqd1luR2stelJvU0tncUdINWtxdjgwVGdLYzM2QTBvbjB2aXlGeTdzRjVhSEtqNGtzTTBjLWVxb2VaOEI3cDRmQ3I3aFNBQjdtNUhoVXNEcg?oc=5",
-    "domain": "mahoningmatters.com",
-    "outlet": "Mahoning Matters",
+    "id": "3238ccc75eba",
+    "title": "Brie and quinta cheeses recalled as FDA investigates multistate listeria outbreak",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRXVESzBTdFNzRzlseFBTM2g2V0dQcU1RRGpPZEpTZnRkUzNhWnBIbnpPTGhhWVc0VmpJcmt2d3J3MFhGWloyQWhQYnR6UTJ3QTF1MTlXcnBBOXlhQzJWUndfM2VaaGtGTU4zamlEZXJyR0FoN2dqeDltalNCUzRERjFmNUp1dnBWNERITVJ4U3FVQlRPRDVUQk83ZUNEZjJsMHhiaTJrdGg3Y0RPLVVvY21wYWpMd3FJUldSNVBqX1libVRJU0lhZGlKeE54SHF2?oc=5",
+    "domain": "kgw.com",
+    "outlet": "KGW",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-29T15:42:05+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 6.75,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [
-      "policy",
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 6.5
-  },
-  {
-    "id": "83a86c224a99",
-    "title": "Company recalls 3 varieties of cheese amid Listeria outbreak that hospitalized 2 people",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SYTB5cDRRLWc2Vk1QdnU1cmh3b1NfanZLN0VETHJxTFZqYkROa1g2WTJGUGI5NERPQ0Y3NDNhRUhyZ2NtZDJlb2p0d3hFZUxJaENwMTFzQ1JqOE5oY1Z2OHBSSlhHcnc1X3dwRldQR3hzWlVJbnlpZVZaaTVmM0k?oc=5",
-    "domain": "fox9.com",
-    "outlet": "FOX 9 Minneapolis-St. Paul",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T20:34:37+00:00",
+    "published_at": "2026-12-31T21:09:00+00:00",
     "pathogens": [
       "Listeria"
     ],
@@ -1076,33 +1149,8 @@
       "us"
     ],
     "ref": "",
-    "topic": "",
+    "topic": "policy",
     "base_score": 4.5
-  },
-  {
-    "id": "266f5c7fb417",
-    "title": "CDC says 34 states and NYC report high flu levels as measles cases near 10,000 this year",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNVnZEdEUycXFZbXU3VU8zUGhmTVpQeEhGQmw0QzJSVjVyQWkzNVJvWTN0WlYteklEUEQ4NnByOHBGcnZORnBocWRvS1QwNk9ELS1kdG1xY1AyMzRXTER5OVV4cGV6cUtTVjJIVk9fbmFnNXRvWVpSOEFmTndLcm9YTmg1YlVKQVQwR2dfc1VMdHJXUUNuQzk0eTRHa0tDSDNHeUlUUUUydTl4M0pxa0x6bzBEdDFCNTVFcnB0OUZxLUJaOGpEYXFLaE54TVhvRkVxajFTUmx4TnoxR29xaWV1Y1NsNnhSUEt1Qm1kUzVRMGZZcFM2LTFuUC0tM294Y0psX09J?oc=5",
-    "domain": "wltx.com",
-    "outlet": "WLTX",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-30T22:53:00+00:00",
-    "pathogens": [
-      "Influenza",
-      "Measles"
-    ],
-    "location": "New York City",
-    "score": 8.25,
-    "is_novel": true,
-    "related": 1,
-    "score_reasons": [
-      "policy",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 8.0
   },
   {
     "id": "126038a92eab",
@@ -1151,29 +1199,6 @@
     "base_score": 9.0
   },
   {
-    "id": "a5e9d53c1297",
-    "title": "2 HPV vaccine doses elicit similar immune response as 3, data suggest",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcVpyWEZ6RUZIVTlsZmVFVHhDUEFEU2ZVNFFBZGFESzd2UHBWZU55X0FHS043MDYxYzdHbnRmYVNtY2lWRnB2LXVNQWNmbVJzbmFSZnhaRk8xRk8yMG5uc2M4aHBaZEdnNmRjWmVjRXlnWGV2WjhYTzFXSVFqY0pSNzhvRHU4RGJRNGgtYi14SEVMR3Nxb0M1Tk9RWFZya20tbmpMcTFjdFVvbHdDM1pZbTc5TVFEQW9Y?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T16:52:00+00:00",
-    "pathogens": [
-      "HPV"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy_topic"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
     "id": "551f71d0e644",
     "title": "Dengue cases in Sorsogon rise to almost 7,000; 38 deaths logged",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEhkTjgxbUNkeUJ0bzF0YWVibnZVN3BhbFpkUlVRb0RuM2RFbm8wOERKaFg0M1VRUEsxTThLUVdBU1Etb0tzUGJUM2FKXzdmdFNab3ZEeWlHQ1lpZUdMenFlUlRkYkh3MlFVM3YxNlpwdEY2WFRndTVlcjFuRUQ3SXdlQ01yX3NUMHZNX1ZqSW1LWTh3V1JQeW5WTQ?oc=5",
@@ -1219,48 +1244,28 @@
     "base_score": 2.0
   },
   {
-    "id": "bb1826ae533a",
-    "title": "New World screwworm outbreak reaches 329 confirmed animal infestations in U.S.",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUnhPWTFMeDFEUGZsVThSNVpTTllVZ0FSZGE0WDJGMXZNdUZiUWUtVGNoS3RtQmx3cW8wMnpIVjRqc3hyS1E1VU9oSThJUnd3RzkwR2FVdGhCYVRTaHFEQTJZT1phbmdfRjRJSFFjSXZ2NkNQNlAzd0JEMERiQm9DRUFnVGpOUWQ1VXZIOEI0VjlmdVZNenloOWNKdXRMMXlTcHNpRUdyMXAtSmJVV1VUem40NkRsSkpHM2tyNXIzemh4enVMVDVHUk14X0FQSDhPUGpDSVNkcFFGSWE3UFZFbmdsd0pGcFV0dVMwVzJSLWFuUQ?oc=5",
-    "domain": "dentonrc.com",
-    "outlet": "Denton Record-Chronicle",
-    "tier": "local",
+    "id": "33ce02b2ab62",
+    "title": "Pertussis vaccine prevents death and severe illness, especially for babies",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3kydXk3RzlBZ0JweHVvOUtvS2lJZF9GMGhpYjhzc1A3bmxfUnd0WGpVNldiSk5TT0R5UEJHcDcxaEV6bnBDVlJXZmRJOG1QYzlpZEZHb29iY0I4a3U1cERyaW56Y2tUX0NlXzNvRXNwVmdiRUhEY2lCazNzLUE0bmVjM2N5TlJrUUJ1bllzMUQ4RXBnNHlxcUNIM2VQX3lJbkhWZmZ5dEhadw?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
     "tier_w": 3.0,
-    "published_at": "2026-12-30T20:00:00+00:00",
+    "published_at": "2026-12-30T16:38:00+00:00",
     "pathogens": [
-      "Screwworm"
+      "Pertussis"
     ],
     "location": "",
-    "score": 4.5,
+    "score": 7.0,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
-    "id": "59cd7983018c",
-    "title": "FG Seeks Traditional Rulers’ Support To Tackle Vaccine Hesitancy",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZS1aVlZyYzljRnNpdTdxYndfdWFaMy1qandzdXNVbmxKemhyUHBETFFUSXJwNTI1WGJpWlc1Y2MyTV9iM1JEUGJxXzRZZTBqUENZOWt5X0lfT0xCajFRSWsxRnhaSnVZUVZKQmQ2LXVOcXZOSjIyelIwTWZfekNBbUZGWURzVFBmaVBTSG05MA?oc=5",
-    "domain": "leadership.ng",
-    "outlet": "LEADERSHIP Newspapers",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-31T08:47:11+00:00",
-    "pathogens": [],
-    "location": "Nigeria",
-    "score": 3.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
+      "mortality",
       "policy_topic"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 3.5
+    "base_score": 7.0
   },
   {
     "id": "aa37433bf501",
@@ -1306,28 +1311,25 @@
     "base_score": 5.5
   },
   {
-    "id": "7371387fa786",
-    "title": "Kentucky reaches 334 confirmed measles cases in 2026",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeEdvOXF2bzl6YTJPLTRiZjdMb1V1SWIzWm9FQ2VRMHYzNW04TDNQY3hobnF6SFMzdXV0Y2hmdHBxX0VJSi1fbmVpMk9fa0lXYk81ZHhlcURrdmRvUEZjWWFNb0RRcGstYjhJQ1dpUGU5NjRfSGtLME4wWEszUHJNei1UWGFtV1FPWXc?oc=5",
-    "domain": "wkyt.com",
-    "outlet": "WKYT",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T15:47:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Kentucky",
-    "score": 7.5,
-    "is_novel": true,
+    "id": "59cd7983018c",
+    "title": "FG Seeks Traditional Rulers’ Support To Tackle Vaccine Hesitancy",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZS1aVlZyYzljRnNpdTdxYndfdWFaMy1qandzdXNVbmxKemhyUHBETFFUSXJwNTI1WGJpWlc1Y2MyTV9iM1JEUGJxXzRZZTBqUENZOWt5X0lfT0xCajFRSWsxRnhaSnVZUVZKQmQ2LXVOcXZOSjIyelIwTWZfekNBbUZGWURzVFBmaVBTSG05MA?oc=5",
+    "domain": "leadership.ng",
+    "outlet": "LEADERSHIP Newspapers",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-31T08:47:11+00:00",
+    "pathogens": [],
+    "location": "Nigeria",
+    "score": 3.5,
+    "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "us",
-      "novel"
+      "policy_topic"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 7.5
+    "topic": "policy",
+    "base_score": 3.5
   },
   {
     "id": "7c8ea727bc5d",
@@ -1351,49 +1353,49 @@
     "base_score": 4.5
   },
   {
-    "id": "b2491c97b395",
-    "title": "Zika virus case confirmed in Mzansi!",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rbGR6WjlUdVpjay1uX0VrZHVVUEF6eV8zVlJRdUFncXdKTDBQYjJRSnZIOWg1YmRycTFYOHNkQjZrVTBHRDdPRklueEV5UjZZY1E3c3pfT2RkX0pCMHRYZFo4UFFoSnd4c0VRaFp4b3JXUVpzVDllanc0MlM?oc=5",
-    "domain": "snl24.com",
-    "outlet": "Daily Sun",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T07:24:27+00:00",
+    "id": "44e2e190da52",
+    "title": "Italy's Perijove Covid variant more frequent than seasonal flu, data show",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0NFRXhJS0NaVlYteWtlcHd3QmFBYWRnYi1ETE04NF9WWmd4aFQ3amY0aGF3UjlzN1k0R245dlFBLXRNVDlucTVCX3pCZFByVE40OGdMMXRlTFBMdVRJUGRpaFlDc2ZQazVjc2p6UlF0ODd2c0V3c3VTWDBOYWtLU2RNRGVRRFdBY1NyX21FQ1Z4ZlJMSXpoY0xFcWxsajJGTTRuaXdabUZ2TGM?oc=5",
+    "domain": "euronews.com",
+    "outlet": "Euronews.com",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-31T19:00:11+00:00",
     "pathogens": [
-      "Zika"
+      "COVID-19",
+      "Influenza"
     ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
+    "location": "Italy",
+    "score": 5.0,
+    "is_novel": true,
     "related": 0,
     "score_reasons": [
-      "us"
+      "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 4.5
+    "base_score": 5.0
   },
   {
-    "id": "83f97753c1c2",
-    "title": "CRTV – Understanding the Cyclospora outbreak",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWXJxbTVSQkN2OWdaaGVnUU5iYmFVNE0wNW9FNlpIdEJRMDdLY3dETzgzVHlmNFYxSW04Wm9DbHZqYklzSmhSWU5rbzl1Uk14YmtzZXNLWXk0UjdHTVc4R2p6ZUtOUzZzSHpfSUJoX2p5bUZldUtGTDg2OTl3TnhQcVlRWGNxYzZGaHRzb1ZPSG5UUkVMT2ZpOA?oc=5",
-    "domain": "kvia.com",
-    "outlet": "KVIA",
+    "id": "9eaefe736b6b",
+    "title": "Outbreaks, AI slop, and budget cuts: A year of biosecurity setbacks",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTjF2aFZfXzFLYlB6MGhiUzMySDAxNFBEblBCUVdBczFfTVZKU3Q0V2VXMXkyV1hGOTBWX0tFVWtCTXYzazVpdE1pOGV6OVd3QUhxVnZKdG1MQ09yZWNNb3pJV3RQV3ZiaVAzcVptZjM5ZU8ycFcwWTNaNmxpTGxvNmpQem9Pdk9EWS0wc1V2NkZnSWJLQmZkRnF1Ni1DQQ?oc=5",
+    "domain": "thebulletin.org",
+    "outlet": "Bulletin of the Atomic Scientists",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-30T13:05:31+00:00",
-    "pathogens": [
-      "Cyclospora"
-    ],
+    "published_at": "2026-12-28T11:02:57+00:00",
+    "pathogens": [],
     "location": "",
-    "score": 4.5,
+    "score": 6.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
+      "policy",
       "us"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 4.5
+    "topic": "policy",
+    "base_score": 6.5
   }
 ]

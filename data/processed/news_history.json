@@ -186,6 +186,41 @@
   ],
   "COVID-19": [
     {
+      "id": "9ec8dafecd1a",
+      "title": "CDC: COVID-19, RSV activity increasing in US as flu levels remain elevated",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMWxHN2Y1dWh4RmNOLUM0NENIZ3NWdFdlbmduSGpNZGZ2U1RibzRLUkt3QWVuSGRtQ2xxN0o2ejlQMHJpa210MU81ZlFOaThZb3ZHclhOU25YMVNOR01OSk9fVHZOOUtzNEp6LVJScWRVaEdDVmphbmFRblVmN1h4SE5QNS1TN2kzOU9tQ3ZpT1VSY3BPUWIzc0QtLWlCeUdPVkJzb2NQTTI4YmdxWl9UYW5Rdw?oc=5",
+      "domain": "baltimoresun.com",
+      "outlet": "Baltimore Sun",
+      "tier": "local",
+      "published_at": "2027-01-01T14:21:48+00:00",
+      "pathogens": [
+        "COVID-19",
+        "RSV",
+        "Influenza"
+      ],
+      "location": "",
+      "score": 6.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "4704cb8dbc07",
+      "title": "New Flu And Covid Cases Overwhelming Local Hospitals",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUk80R0lFLWlKUGNnQWVBWkQ4MUc5em44bE8yN2tjRjlETjVGRW1KVWg0VGtTWjdTUWxsdUpNaXFoMm5Ec0xZSDIzUWxXMzRLV2J0UnE2SVo3aGUtSmREOWx3VGk2QThZdTB4WVlSbGZlQWZaN19iek9zdm8tUzdfbXlTUGNBTFRaUjVuazBjREJqbWZEbFlzNmpraXFoNWkwUU5Bb0hSZjgxanVKT18yS2NVQkx2U1FBRmVZejJFU0I?oc=5",
+      "domain": "iheart.com",
+      "outlet": "101.5 KGB",
+      "tier": "local",
+      "published_at": "2027-01-01T12:30:00+00:00",
+      "pathogens": [
+        "Influenza",
+        "COVID-19"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "8a627f125d43",
       "title": "San Diego County’s emergency departments are flooded with flu, COVID cases",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV2N4Wk44MElCdDBDSnA2M2U1eU1IbGRNaHg5dDIwNWp4Vks5MVNBZUhoandmN1BZSmlac192NXdXYmgtM3FNY3BmdkFFTXBuWGRzbWZLTGN6ZndveHNLWXRVUmNJRExZdTc4ZFh2bWtGRmtUYmM4UVBqeTZNV1dzU3NrbDRwcWdzdDFNN05GZE52cHZsZXlLZUVIT2tlX1diQ0NkblpOZEVuWmFEUTh6dGJKc0lYeTd3cjFTQUNR?oc=5",
@@ -2821,6 +2856,22 @@
   ],
   "E. coli": [
     {
+      "id": "c1f33dd79acd",
+      "title": "Woman has to wear stoma bag after developing E. coli following Egypt holiday",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qZFZ4MUloR3FKU082SWNoYnc1ajgtMi1vcGlxMVN5NkNxR2dUYktja3NMUkUtUHlXenJ3ZTZwM042cWs5ZUlYREZPUl8zc1hzS0hVVEVIWldBenc?oc=5",
+      "domain": "bbc.com",
+      "outlet": "BBC",
+      "tier": "national",
+      "published_at": "2027-01-01T07:05:31+00:00",
+      "pathogens": [
+        "E. coli"
+      ],
+      "location": "Egypt",
+      "score": 5.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "1e9f255dbbdd",
       "title": "Dutch E. coli outbreak sickens 26 people",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZGhlTDFVZFJKVG1oTEEyTGxDdWtwNjBCUWREeE1zU3B5VFduY096ZmxURWljMHlDNU9VeDBvRzNIa1c0RGRWUDlkMjlReFhwLUplOFFrVzNuNld1cU1BLW1oNTZaeHFIcE9zeFZMbUwwZXJDYUU4ZkttZXZSOVBWNHExaVNOdw?oc=5",
@@ -3879,8 +3930,8 @@
         "H5N1"
       ],
       "location": "Arkansas",
-      "score": 8.5,
-      "related": 4,
+      "score": 8.75,
+      "related": 5,
       "topic": ""
     },
     {
@@ -5225,6 +5276,41 @@
     }
   ],
   "Influenza": [
+    {
+      "id": "9ec8dafecd1a",
+      "title": "CDC: COVID-19, RSV activity increasing in US as flu levels remain elevated",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMWxHN2Y1dWh4RmNOLUM0NENIZ3NWdFdlbmduSGpNZGZ2U1RibzRLUkt3QWVuSGRtQ2xxN0o2ejlQMHJpa210MU81ZlFOaThZb3ZHclhOU25YMVNOR01OSk9fVHZOOUtzNEp6LVJScWRVaEdDVmphbmFRblVmN1h4SE5QNS1TN2kzOU9tQ3ZpT1VSY3BPUWIzc0QtLWlCeUdPVkJzb2NQTTI4YmdxWl9UYW5Rdw?oc=5",
+      "domain": "baltimoresun.com",
+      "outlet": "Baltimore Sun",
+      "tier": "local",
+      "published_at": "2027-01-01T14:21:48+00:00",
+      "pathogens": [
+        "COVID-19",
+        "RSV",
+        "Influenza"
+      ],
+      "location": "",
+      "score": 6.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "4704cb8dbc07",
+      "title": "New Flu And Covid Cases Overwhelming Local Hospitals",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUk80R0lFLWlKUGNnQWVBWkQ4MUc5em44bE8yN2tjRjlETjVGRW1KVWg0VGtTWjdTUWxsdUpNaXFoMm5Ec0xZSDIzUWxXMzRLV2J0UnE2SVo3aGUtSmREOWx3VGk2QThZdTB4WVlSbGZlQWZaN19iek9zdm8tUzdfbXlTUGNBTFRaUjVuazBjREJqbWZEbFlzNmpraXFoNWkwUU5Bb0hSZjgxanVKT18yS2NVQkx2U1FBRmVZejJFU0I?oc=5",
+      "domain": "iheart.com",
+      "outlet": "101.5 KGB",
+      "tier": "local",
+      "published_at": "2027-01-01T12:30:00+00:00",
+      "pathogens": [
+        "Influenza",
+        "COVID-19"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "8a627f125d43",
       "title": "San Diego County’s emergency departments are flooded with flu, COVID cases",
@@ -6979,8 +7065,8 @@
         "Listeria"
       ],
       "location": "",
-      "score": 4.5,
-      "related": 0,
+      "score": 5.0,
+      "related": 2,
       "topic": ""
     },
     {
@@ -6995,8 +7081,8 @@
         "Listeria"
       ],
       "location": "",
-      "score": 4.0,
-      "related": 8,
+      "score": 4.25,
+      "related": 9,
       "topic": ""
     },
     {
@@ -8043,8 +8129,8 @@
         "Measles"
       ],
       "location": "Clark County",
-      "score": 8.0,
-      "related": 2,
+      "score": 8.25,
+      "related": 3,
       "topic": ""
     },
     {
@@ -8107,8 +8193,8 @@
         "Measles"
       ],
       "location": "Kentucky",
-      "score": 7.5,
-      "related": 0,
+      "score": 7.75,
+      "related": 1,
       "topic": ""
     },
     {
@@ -11876,6 +11962,24 @@
   ],
   "RSV": [
     {
+      "id": "9ec8dafecd1a",
+      "title": "CDC: COVID-19, RSV activity increasing in US as flu levels remain elevated",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMWxHN2Y1dWh4RmNOLUM0NENIZ3NWdFdlbmduSGpNZGZ2U1RibzRLUkt3QWVuSGRtQ2xxN0o2ejlQMHJpa210MU81ZlFOaThZb3ZHclhOU25YMVNOR01OSk9fVHZOOUtzNEp6LVJScWRVaEdDVmphbmFRblVmN1h4SE5QNS1TN2kzOU9tQ3ZpT1VSY3BPUWIzc0QtLWlCeUdPVkJzb2NQTTI4YmdxWl9UYW5Rdw?oc=5",
+      "domain": "baltimoresun.com",
+      "outlet": "Baltimore Sun",
+      "tier": "local",
+      "published_at": "2027-01-01T14:21:48+00:00",
+      "pathogens": [
+        "COVID-19",
+        "RSV",
+        "Influenza"
+      ],
+      "location": "",
+      "score": 6.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "7e86ebe19bff",
       "title": "Study: RSV vaccine shows protection against related hospitalizations for older adults",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMlNrdHlRWlNMMFdYcG5CV2JDZFhESVoydkQ2MHh5TnVIc2d2b3VqemVET3g5NnozY3AwdXBlcXRhWHNDRE1rdHJpRHA5TWtaQjhFTHhYdWpXbjUwekdvRVlGdmhrYkFIUG9CUWlpMlU3QVhUVDlIajV0VWFjTmF6UDFjeS1LTjVBRjE3d2lONWhPemh6bFlDZm5DX3N0VGtjRUR2RXFwOEIzOXdkZ1hGOXZGdHJzYWM?oc=5",
@@ -13038,6 +13142,22 @@
     }
   ],
   "Screwworm": [
+    {
+      "id": "954b5016c70a",
+      "title": "New World screwworm cases increase as USDA announces new sterile fly facility",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKNzFDNXZsVHZ3N2UycGxralVob21qNnlMTWljUE81eUhmYjNXWWE1amNKT25BNG9CLW9DVGY0a19jRjc1UDRnY2hFRGNGb1ZkVVdOLXdyZw?oc=5",
+      "domain": "hpj.com",
+      "outlet": "High Plains Journal",
+      "tier": "local",
+      "published_at": "2027-01-01T13:03:15+00:00",
+      "pathogens": [
+        "Screwworm"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "bb1826ae533a",
       "title": "New World screwworm outbreak reaches 329 confirmed animal infestations in U.S.",
