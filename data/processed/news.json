@@ -95,6 +95,30 @@
     "base_score": 10.0
   },
   {
+    "id": "3c823de4e74c",
+    "title": "Measles cases in Iowa jump in final week of 2026",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbnNsOFV5R1ZtZGRjUGdpaC1Mdk51Q2U5bkxON08xWS1MQXpGSjdtVWd3YVM2Z19RWXFvSlBlUEJkcnk1eHhLUnd0WEZvaTVORzExZHpTakJsT2dhdXlwSmRqTU5sUW1HVjNNX3I2V1JlUjRpRkF2SDZlQ0xCUkoteWZpS3Y?oc=5",
+    "domain": "kcci.com",
+    "outlet": "KCCI",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2027-01-01T18:19:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Iowa",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "1c774e43204a",
     "title": "Hillsborough and Pinellas dengue update shows fewest new cases since spread began",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMGg0U01MSFNqRFRQemxOakk1bGtybEFUdVVDLXltWjBISVBTNnNnSFp6eU80QmpycDN5Tmt2enlZSFMydVl3OTJrb2dmMGl3RXZITE90aFd6cUtyWG5kYXQxc0NUTFY2SC1iQkF5R21YVmZSdWNOeERkZTNPQ2tIOWFMX2NrTVZlVmU4al9mbk5vbEgxREwwRTU5emZLNEt6a3FTZWNfZ3EtbDV2MjVrY25B?oc=5",
@@ -189,28 +213,74 @@
     "base_score": 6.0
   },
   {
-    "id": "72d2fb8cf96c",
-    "title": "Almost 50 confirmed measles cases reported in Wayne County, health officials say",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ0NaOWZsMlBENUoybXA5b1NKUE9GTzV3VV8xVDA2MnVJa0xkQnBMcmlHek9SNk9IZFZVM0o2SHNpUVh1S1ZiZUUweFhFdWRGSUwxSkd4ZGF4c1FRUXE3YUtuNFdzYnk3MlU5NXVZUmdZbUM0ZmMta1N2T3JtME1MM21BbTJucjAzb21MNlphMEhSZWxYT3A4TEtJaTNjYmJhbElCZ09oVzBfQ2w0ODlaWUdha0p4VGl2TFBveTdyaHFwUmpGMVVGc3dvRTB5eEJid2fSAeYBQVVfeXFMTnBVYjdfbzlLZWl1SzY2NzhCNDM3V2pvTVkzcGtJRzFURThac2FadUpfNWxmVHltM0hHblhyNHJiTlpwRFZvb1luU1pVTEZfd0JYXzRIdm9pcXRtVExRai1mNzJHM25DVllxb1llZzFyQzdOeF9mWEJXZW1ubDFCWnNiQUtfTVQtQlNWeU9scDcySlVudDZyLTVFN2x5YUI5b3QzTGk5TTJReUpxd2JmekVmdVIzUjR6MWY4ZEJuZGU4WHg0ZXM1YlVQREQtb19BdkdPdzVPMDVRM19vR0pCSmw0Z0tNTWc?oc=5",
-    "domain": "whio.com",
-    "outlet": "WHIO TV",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2027-01-02T01:45:00+00:00",
+    "id": "dd273c6fb16f",
+    "title": "Xinjiang MERS outbreak poses low risk to Taiwan: CDC",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IRlhfRm95eFBsemZrZEZjQ1g0Vmkwdld3V1ZZYlFzRGZab1I3MVMxdzVob2FsNjRVU2c2X2hVV211bmxpZnVyN1Znc1dkQ3Y5U3dMWDd3?oc=5",
+    "domain": "focustaiwan.tw",
+    "outlet": "Focus Taiwan",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2027-01-02T10:35:00+00:00",
     "pathogens": [
-      "Measles"
+      "MERS"
     ],
-    "location": "Wayne County",
-    "score": 6.0,
+    "location": "Taiwan",
+    "score": 4.0,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "us",
-      "milestone"
+      "policy"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 6.0
+    "base_score": 4.0
+  },
+  {
+    "id": "16a24ef9146d",
+    "title": "Latest on measles cases in Indiana",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1faWIwUjlTTzRGSFFTVHN4MGdLYTR1NVctRGJ1NEZXX2xHNE9iQlg4U3owZVdFeERtRDl2SUlETHB0X1JmSl95bFdZWGtmckhMc1UxMDFGLWJHaHFILVF6ZWc2MW1MUEZDWkdHcGxQZWlwdWkzemg4?oc=5",
+    "domain": "fox59.com",
+    "outlet": "Fox 59",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2027-01-01T18:13:51+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Indiana",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
+    "id": "be3b9878f099",
+    "title": "Full occupancy at Queen Mary Hospital as Hong Kong enters peak winter flu season",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPR3kycUE1Sk9mVFAxWXdFSzI5bW1BdGpVdlF6cXJXRDd4N3A2RW1TbW5TN1RuaDB0MTczbHA2WXZueHl0aXhmMlJNTmFwWFk3ZGRiXzBIbXhnVkdyRExVaURqVjVHcENKRjg2OFQyRldLbnlJR3V3ZHRKYUx6QkxxZ1B1R3ViNkg2SHNGWVpnTmp3Vlh6RDB4ZEdIWnJRN2hLYXd1NnkzREgzSnI4aTY3SFFmYk9IN3R2RlJpWHlvWVUxS2czb2RGM3l1R25BVk1XUlJ4ZUtYaVhqUXVfU3NidXJpZkhBbVpRTUHSAeoBQVVfeXFMTTJOaXhWRTNrMmVNN3JValhEZmxQbDJ4b0E4Z0V1cUZVME5oSTh6aXdaN1JvTmRreHFVb2dDRGhoWE9Pb3d0VTdnN0g1N1FWQnp2TDltMGg0MlJqbVhiWmN6UGhOdTBGWTJXWWQ5dnd1YnVtM0x2Q3FqTTloSVpUSVFqWnBNRGpNZW1xVzBXa3dlREFRRm0tYnp6V2U1ZDVGcEZFTVpvdzh0Q2lTSEMxNHFoT09teXJIak02aXNiSVpaLVY4cHRYRFJYWUpqV21IWGhnQ2lmNkVoREZrQU5MRnFjNzBWdENnS0pB?oc=5",
+    "domain": "scmp.com",
+    "outlet": "South China Morning Post",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2027-01-02T04:51:21+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "Hong Kong",
+    "score": 5.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 5.0
   },
   {
     "id": "e98b26e54466",
@@ -249,30 +319,6 @@
       "Salmonella"
     ],
     "location": "Illinois",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
-    "id": "b1371b56c834",
-    "title": "Measles Case Confirmed In North Carolina Child Following International Travel",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzItRFVCSm1oQVV2Mjd4TlUzYWhaVkVYeUlDRm40N1V3aXdsWVM2LWNhLUtqRkxwNi02SmNIQVU2N1Q0QjdKYmhheWliVmdpU1pBTTlwa3lOUDNXR3A3aUVOQWRMbVd4MUE0YTRlS0loUFc0ekR2cmtKc3hzOEFhd2tGc3RjVHQ3WVVnNjRGOFExR3JFNjJfMEZaaw?oc=5",
-    "domain": "whky.com",
-    "outlet": "WHKY",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2027-01-01T09:41:32+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "North Carolina",
     "score": 7.5,
     "is_novel": true,
     "related": 0,
@@ -377,29 +423,6 @@
     "base_score": 4.5
   },
   {
-    "id": "5f8e44be61bc",
-    "title": "WHO raises concern over deadly ‘camel flu’ in China after fourth case emerges",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUDRkb3pESHJEUkRYNGFYc2ZZeG5pVmphSUp3bkxxaFk3QTZwOHVTMGpjYUc0OEV4ZExieFdTRDFOa2RZOXF2anA0LWI2aWxpTjIwU2pvcEdUVU5MOTloR1h0UV9uSWtuREhXM05ieHJoWUwtMkNKcTNldHlOSG1GSDRPQ091VHFDdjlTUlhkZmkzZ1ZCMUVvSXNBYWZvYklMQjhONTFuUUNDREExOS1tVEh1MWQ4d0NY0gG0AUFVX3lxTFAtckhrckxvRk1vODFPREFDOXdGYVdabDg1Unp4WjVWR18xVE1QXzFpaTdjd21hdDFmd25tNUxXNEtuYTJ4TzNpNE82SVVDNjJvMmstVE1QMk1YRnNEcXJJYzJsTWNVXzFBc2RIYTllWk1aRHYzbnMyYXd2M29UVVY4RFNxVDFlQXFWUjZMc3l0VGhyS1ZwTkhqa2xiSWhndFJOX1M3dkxocmgxWnZMSXRsbElQMQ?oc=5",
-    "domain": "thenews.com.pk",
-    "outlet": "The News International",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2027-01-02T06:53:00+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "China",
-    "score": 4.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.0
-  },
-  {
     "id": "417b09e4a2f2",
     "title": "Lassa Fever: Death Toll Rises To 288 As Cases Hit 1,294",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaTFBRC1iLW5hVzNkLWhoMndXb0tBSk85VVhzMjZwS3ZQYjR3NURxbHdjaHlfT0FPMFRPTGxSUWxVUVY2ZXU2RzZUM0ZKbnRva3RTQU94OUNHTUZOQ1A1S0pVVVJ5TGhSZUhzdHdYVGtWNzBxTzZrVmFQWktaTTY5Smd3?oc=5",
@@ -446,6 +469,30 @@
     "ref": "",
     "topic": "",
     "base_score": 5.0
+  },
+  {
+    "id": "72d2fb8cf96c",
+    "title": "Almost 50 confirmed measles cases reported in Wayne County, health officials say",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ0NaOWZsMlBENUoybXA5b1NKUE9GTzV3VV8xVDA2MnVJa0xkQnBMcmlHek9SNk9IZFZVM0o2SHNpUVh1S1ZiZUUweFhFdWRGSUwxSkd4ZGF4c1FRUXE3YUtuNFdzYnk3MlU5NXVZUmdZbUM0ZmMta1N2T3JtME1MM21BbTJucjAzb21MNlphMEhSZWxYT3A4TEtJaTNjYmJhbElCZ09oVzBfQ2w0ODlaWUdha0p4VGl2TFBveTdyaHFwUmpGMVVGc3dvRTB5eEJid2fSAeYBQVVfeXFMTnBVYjdfbzlLZWl1SzY2NzhCNDM3V2pvTVkzcGtJRzFURThac2FadUpfNWxmVHltM0hHblhyNHJiTlpwRFZvb1luU1pVTEZfd0JYXzRIdm9pcXRtVExRai1mNzJHM25DVllxb1llZzFyQzdOeF9mWEJXZW1ubDFCWnNiQUtfTVQtQlNWeU9scDcySlVudDZyLTVFN2x5YUI5b3QzTGk5TTJReUpxd2JmekVmdVIzUjR6MWY4ZEJuZGU4WHg0ZXM1YlVQREQtb19BdkdPdzVPMDVRM19vR0pCSmw0Z0tNTWc?oc=5",
+    "domain": "whio.com",
+    "outlet": "WHIO TV",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2027-01-02T01:45:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Wayne County",
+    "score": 6.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "milestone"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
   },
   {
     "id": "40546aa46b71",
@@ -676,6 +723,29 @@
     "base_score": 4.5
   },
   {
+    "id": "5f8e44be61bc",
+    "title": "WHO raises concern over deadly ‘camel flu’ in China after fourth case emerges",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUDRkb3pESHJEUkRYNGFYc2ZZeG5pVmphSUp3bkxxaFk3QTZwOHVTMGpjYUc0OEV4ZExieFdTRDFOa2RZOXF2anA0LWI2aWxpTjIwU2pvcEdUVU5MOTloR1h0UV9uSWtuREhXM05ieHJoWUwtMkNKcTNldHlOSG1GSDRPQ091VHFDdjlTUlhkZmkzZ1ZCMUVvSXNBYWZvYklMQjhONTFuUUNDREExOS1tVEh1MWQ4d0NY0gG0AUFVX3lxTFAtckhrckxvRk1vODFPREFDOXdGYVdabDg1Unp4WjVWR18xVE1QXzFpaTdjd21hdDFmd25tNUxXNEtuYTJ4TzNpNE82SVVDNjJvMmstVE1QMk1YRnNEcXJJYzJsTWNVXzFBc2RIYTllWk1aRHYzbnMyYXd2M29UVVY4RFNxVDFlQXFWUjZMc3l0VGhyS1ZwTkhqa2xiSWhndFJOX1M3dkxocmgxWnZMSXRsbElQMQ?oc=5",
+    "domain": "thenews.com.pk",
+    "outlet": "The News International",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2027-01-02T06:53:00+00:00",
+    "pathogens": [
+      "Influenza"
+    ],
+    "location": "China",
+    "score": 4.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
     "id": "3340512bc8af",
     "title": "Four jailed after deadly botulism outbreak in Russia",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX0k0bXNUbEExXzdPaE9MVzdrbEl2dno1OGpaSHZrbFZ0UDNCcUl3YXRvY055bDNkX1JMM2FCOElvUGZnVlV4NEtxVFBFWEh4MnVpQjRJQVF3X2VXemIzT01lVnFjMWVyRTdaNHhiRXJaOGJMcFBlN3c0SWZTZ0VXczUzWVpBbU9QbEFDYzdmc3RvbUpZUUY4?oc=5",
@@ -746,30 +816,6 @@
     "base_score": 3.0
   },
   {
-    "id": "3d32cff7c8cb",
-    "title": "Seven measles cases confirmed in southwest Nebraska",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeUU0RGpsT2FEMXNZSVdyb2lmQ1h1R0JHZElReTI5UG1QMTNlbUMtSU9UbWFoWDRldno4cnAzUkk3c2RvRlo0THdnQVM1M1RKUGFpTnJjRElSR3A4ZGd0c1NiWjFXNWtzcTRDbzFfVzZweGpZem5ZNDA1TS1kMkl1NWk0b3Y0dk1sMi1FOTNvOUxzdkU4MWR4T1N4Mlc1UlVWT2xEc2Q5UE9VUQ?oc=5",
-    "domain": "nebraskapublicmedia.org",
-    "outlet": "Nebraska Public Media",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T20:41:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Nebraska",
-    "score": 9.0,
-    "is_novel": true,
-    "related": 6,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
     "id": "845f7b9c83e5",
     "title": "60 Degrees Pharmaceuticals Announces FDA Meeting to Discuss Potential Conditional Approval of Tafenoquine for Canine Babesiosis",
     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNamtHTjlYb3NNQ2dScENiXzhwSWpaeW1DRklxdGxsamhkcGVUazNrX05QcGwxTXFrTzJUSGRSOUVmU0puNlNYMW5rRDEzTTNIZ0tLbUR3MjItRWNKVWc4NWFlVGkxRVM3ejdESmdBT1JTUjJEQS1pSFlqM1BMNDJTSEVkcU90MHA0QUtwYWJMaWcxTVpteVJnQWtpYjYwb2lUR1c2c3ExUk9LZzB2QlowUUVTVDNaR081WGhod2t4a19ZOHFNWEE0YUM1dHloYkxmb3BzZ1dJUkFOZFpRcEdfS0pIRm9JOEZOWlctc3RSOTZWd3NpcnFXc3VBVQ?oc=5",
@@ -792,6 +838,31 @@
     "ref": "",
     "topic": "policy",
     "base_score": 7.5
+  },
+  {
+    "id": "33ce02b2ab62",
+    "title": "Pertussis vaccine prevents death and severe illness, especially for babies",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3kydXk3RzlBZ0JweHVvOUtvS2lJZF9GMGhpYjhzc1A3bmxfUnd0WGpVNldiSk5TT0R5UEJHcDcxaEV6bnBDVlJXZmRJOG1QYzlpZEZHb29iY0I4a3U1cERyaW56Y2tUX0NlXzNvRXNwVmdiRUhEY2lCazNzLUE0bmVjM2N5TlJrUUJ1bllzMUQ4RXBnNHlxcUNIM2VQX3lJbkhWZmZ5dEhadw?oc=5",
+    "domain": "umn.edu",
+    "outlet": "CIDRAP",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-30T16:38:00+00:00",
+    "pathogens": [
+      "Pertussis"
+    ],
+    "location": "",
+    "score": 10.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "policy_topic",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 10.0
   },
   {
     "id": "7e86ebe19bff",
@@ -841,27 +912,25 @@
     "base_score": 6.5
   },
   {
-    "id": "4a58500d907b",
-    "title": "MERS outbreak: why only three cases matter",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON180WDkwOW1oSVdrTnF1Yk1aaGVvQjlreFFsaDF6UHZjQUQwaERpMk1GUXQxRXVmQ1NDV1FmSUtlanRDTWhBcF9Wa0JCTXBHVzYyUW1qWkFzdzBPeGMyRlZ5Zl91cVdlNzBXc09rMVZveWhKNTQ0UTZsTEpsLXhxZFA2aDXSAYwBQVVfeXFMTjI0ak1JeUNFRjhZTUxRdzFuTS1TZTg4bHB5bl9ybkdYYjV2eWlxM01QWXN1YzdtWTNTeHNBeU1CNV9ZOTdhb3BIX3RCU01Ya3QxTHQxeEYwQ0RfeTRiTUJ4Y2U5MXBneG5hRGF1dVFwQVN5SDZUWkdsZGZocGZQZm1YbWo1bFgwSTl2Rnk?oc=5",
-    "domain": "tribune.com.pk",
-    "outlet": "The Express Tribune",
+    "id": "bec4de0e8e43",
+    "title": "FG and states launch nationwide vaccination against three livestock diseases | Kanyi Daily News",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVVNEZ0I1NDV2MUhwLWtmWDhnbFlpbmhFeGlBREtCdUpIQkk1V1VsQTdTNC1XeXAxYVg1Q205ajkyc01JZEpMS3E3Vzd0eElOZ1BId1hrNGdTVzRyZ3VBdTZHQ1B5NndBbGVfWnN1RjZrZ3p2QXpWVXJNYzAtekFhV2J4MzdKQVl5SEJPeXZrUkVJTE9ELWk4M3ZYV2JCdFdyODlkb3BnbFhSOW44eFFtMkxXbnc0eE3SAbwBQVVfeXFMTlJxazExMW9kUGpjZUVvVHVHWnV5akRYcS1NNENpSld2RWwyYnFENHA0Wk1peno2TmhKRmd3VFZBTGJ2eVVIcTJRc05PMTdkQTkwVDU5YVRPRzJmTkFpMHU4bENEa3M2Q28waHBFVVpwWjVpcDhJeUhka29kandXWGNVbnVxSk5YZklpOTUwYmN6SDNCdU13VDQtWGd0QmZROFR6M2NfQmM5ZHhfeUJQSzBSNzBhdEYweG1Wdks?oc=5",
+    "domain": "kanyidaily.com",
+    "outlet": "Kanyi Daily News",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-30T21:12:43+00:00",
-    "pathogens": [
-      "MERS"
-    ],
-    "location": "Pakistan",
-    "score": 6.0,
-    "is_novel": true,
+    "published_at": "2026-12-31T11:05:30+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 4.5,
+    "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "novel"
+      "us"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 6.0
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "39e9a780cfdf",
@@ -888,50 +957,29 @@
     "base_score": 7.0
   },
   {
-    "id": "bec4de0e8e43",
-    "title": "FG and states launch nationwide vaccination against three livestock diseases | Kanyi Daily News",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVVNEZ0I1NDV2MUhwLWtmWDhnbFlpbmhFeGlBREtCdUpIQkk1V1VsQTdTNC1XeXAxYVg1Q205ajkyc01JZEpMS3E3Vzd0eElOZ1BId1hrNGdTVzRyZ3VBdTZHQ1B5NndBbGVfWnN1RjZrZ3p2QXpWVXJNYzAtekFhV2J4MzdKQVl5SEJPeXZrUkVJTE9ELWk4M3ZYV2JCdFdyODlkb3BnbFhSOW44eFFtMkxXbnc0eE3SAbwBQVVfeXFMTlJxazExMW9kUGpjZUVvVHVHWnV5akRYcS1NNENpSld2RWwyYnFENHA0Wk1peno2TmhKRmd3VFZBTGJ2eVVIcTJRc05PMTdkQTkwVDU5YVRPRzJmTkFpMHU4bENEa3M2Q28waHBFVVpwWjVpcDhJeUhka29kandXWGNVbnVxSk5YZklpOTUwYmN6SDNCdU13VDQtWGd0QmZROFR6M2NfQmM5ZHhfeUJQSzBSNzBhdEYweG1Wdks?oc=5",
-    "domain": "kanyidaily.com",
-    "outlet": "Kanyi Daily News",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T11:05:30+00:00",
-    "pathogens": [],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
-  },
-  {
-    "id": "88c0ccd7e78d",
-    "title": "Doctors warn of a \"tripledemic\" of the flu, a new COVID variant, and RSV all circulating at high levels",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONmQtLTBBU2FUQmlXaUFHdm9WaWt2c0g3LS10VlFXLWRfejhXbXl0V2lDRWE1UnhqSTFSNEZINTNIcHpVNTdSZ0E1bWUyUXhSZVhBMlhldTZxV3o1OThPeV9ucDk4eENIaU9kUnlUR2VwanJqOE1oTEVueDRLa1FIak00VXpkbFczUUxSMGJYTFhaM0ZtckZodDF2enNXdHRrSnFzVW14aw?oc=5",
+    "id": "e4ca44ab58c3",
+    "title": "Central Illinois man dies of tick-borne Powassan virus",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVNPY1lqbFhNZkJnMmpnREFkUFF2MzhvWG5sNDJjY1N0SmtBZHZVOXFoMjNUNGFOaW9xcUhtaWhYRlZnWl82eVlVUWUtTUhfVUtMWjZWUWFQY2lhaE5aOWxQRmJaSFRsSmJpX04xay1nLWQ0V00tdXcwc2hEWTRUbVdoRHlON2tCdlBZYVZwZldPRDA?oc=5",
     "domain": "cbsnews.com",
     "outlet": "CBS News",
     "tier": "national",
     "tier_w": 2.0,
-    "published_at": "2027-01-01T23:54:03+00:00",
+    "published_at": "2026-12-29T15:12:46+00:00",
     "pathogens": [
-      "Influenza",
-      "COVID-19",
-      "RSV"
+      "Powassan"
     ],
-    "location": "",
-    "score": 4.0,
-    "is_novel": false,
+    "location": "Illinois",
+    "score": 9.0,
+    "is_novel": true,
     "related": 0,
     "score_reasons": [
-      "new_variant"
+      "mortality",
+      "us",
+      "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 4.0
+    "base_score": 9.0
   },
   {
     "id": "722c4d4e02c1",
@@ -957,29 +1005,28 @@
     "base_score": 4.5
   },
   {
-    "id": "d4cf22055e28",
-    "title": "Quick takes: FDA probes Listeria outbreak, NIH to begin vaccine-injury study enrollment, WHO releases MERS details",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYzdfVjZacnAzb0NIcllYZG5ieHFuQklmQmNVMnJnYUJNNnFkMFdsWDdjc1I1ME9QRlpTMHVQUmJiclZpUEVtaDhyRzJXaEE2Tl9EbGJGOXBNRHZmak9ZLXJCTWxhczk4bmJFZGJEakVXdVVIbmpNVWV6cm9tTVV6T1lLOU44UkRrTm1ucUUzQ21yZUV0SUliTG4yeVpnN3Q5cjZiX0pjdE5xc2x3NWphTFA5X3F1RmM?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
+    "id": "b1371b56c834",
+    "title": "Measles Case Confirmed In North Carolina Child Following International Travel",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzItRFVCSm1oQVV2Mjd4TlUzYWhaVkVYeUlDRm40N1V3aXdsWVM2LWNhLUtqRkxwNi02SmNIQVU2N1Q0QjdKYmhheWliVmdpU1pBTTlwa3lOUDNXR3A3aUVOQWRMbVd4MUE0YTRlS0loUFc0ekR2cmtKc3hzOEFhd2tGc3RjVHQ3WVVnNjRGOFExR3JFNjJfMEZaaw?oc=5",
+    "domain": "whky.com",
+    "outlet": "WHKY",
+    "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-31T18:20:00+00:00",
+    "published_at": "2027-01-01T09:41:32+00:00",
     "pathogens": [
-      "Listeria",
-      "MERS"
+      "Measles"
     ],
-    "location": "",
-    "score": 6.5,
-    "is_novel": false,
+    "location": "North Carolina",
+    "score": 7.5,
+    "is_novel": true,
     "related": 0,
     "score_reasons": [
-      "policy",
-      "policy_topic"
+      "us",
+      "novel"
     ],
     "ref": "",
-    "topic": "policy",
-    "base_score": 6.5
+    "topic": "",
+    "base_score": 7.5
   },
   {
     "id": "f600b410d114",
@@ -1006,28 +1053,27 @@
     "base_score": 7.5
   },
   {
-    "id": "09b1ea257635",
-    "title": "Dengue cases near 200,000, deaths reach 565 in 2026",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GWHZXNlRUcmMyQlIwall0ek9tM2F1cnF2VS12cGF5YXA2VGtfdlBwbnl5OF9iVDhJbW5GdzJuZVFlM1BQRldsLWlabzJZYzA?oc=5",
-    "domain": "bdnews24.com",
-    "outlet": "bdnews24.com",
+    "id": "3238ccc75eba",
+    "title": "Brie and quinta cheeses recalled as FDA investigates multistate listeria outbreak",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRXVESzBTdFNzRzlseFBTM2g2V0dQcU1RRGpPZEpTZnRkUzNhWnBIbnpPTGhhWVc0VmpJcmt2d3J3MFhGWloyQWhQYnR6UTJ3QTF1MTlXcnBBOXlhQzJWUndfM2VaaGtGTU4zamlEZXJyR0FoN2dqeDltalNCUzRERjFmNUp1dnBWNERITVJ4U3FVQlRPRDVUQk83ZUNEZjJsMHhiaTJrdGg3Y0RPLVVvY21wYWpMd3FJUldSNVBqX1libVRJU0lhZGlKeE54SHF2?oc=5",
+    "domain": "kgw.com",
+    "outlet": "KGW",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-31T13:29:00+00:00",
+    "published_at": "2026-12-31T21:09:00+00:00",
     "pathogens": [
-      "Dengue"
+      "Listeria"
     ],
     "location": "",
-    "score": 7.0,
+    "score": 4.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "mortality",
       "us"
     ],
     "ref": "",
-    "topic": "",
-    "base_score": 7.0
+    "topic": "policy",
+    "base_score": 4.5
   },
   {
     "id": "3596353fea92",
@@ -1050,6 +1096,30 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.5
+  },
+  {
+    "id": "09b1ea257635",
+    "title": "Dengue cases near 200,000, deaths reach 565 in 2026",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GWHZXNlRUcmMyQlIwall0ek9tM2F1cnF2VS12cGF5YXA2VGtfdlBwbnl5OF9iVDhJbW5GdzJuZVFlM1BQRldsLWlabzJZYzA?oc=5",
+    "domain": "bdnews24.com",
+    "outlet": "bdnews24.com",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T13:29:00+00:00",
+    "pathogens": [
+      "Dengue"
+    ],
+    "location": "",
+    "score": 7.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
   },
   {
     "id": "7485dd8de938",
@@ -1141,27 +1211,6 @@
     "base_score": 6.5
   },
   {
-    "id": "95b8be51ac79",
-    "title": "Resistant Salmonella on Chicken: What the Government's Own Data Said Six Weeks Before FSIS Denied Our Petition",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdUxKc2tWVDlDY0NFd1dlWG91M3ZHYWJfMFpCd0pvLWZWZGM2ZXduMVlvb29SX3RJYzlPbkVLaGtfOFFZc3JXdmV5LTV0cTJMbTBZeUtVY05yS0xBUEdBVXhBN0FBS3MzRzJwUHJFeUdXek5xU3cxQVpyU3FIZjdqQTU0NGVLZFNFYTJLblIxODhMT0NZRk4wYlZkR3U2dWFURjFYbEhVLUsyT2l1TXJ5ODBJYlNMX1daZE9NQ0czaDNiT09lNl9qdnBBVEhmeVkxN0ZkZEJMNG1YZFVmLXNJ?oc=5",
-    "domain": "marlerblog.com",
-    "outlet": "Marler Blog",
-    "tier": "trade",
-    "tier_w": 3.0,
-    "published_at": "2027-01-02T02:41:44+00:00",
-    "pathogens": [
-      "Salmonella"
-    ],
-    "location": "",
-    "score": 3.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [],
-    "ref": "",
-    "topic": "",
-    "base_score": 3.0
-  },
-  {
     "id": "126038a92eab",
     "title": "JABSOM Physician Urges MMR Vaccine Ahead of 2027",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYlJKM1dfelFSWDhZczF3cTF5UWk0cE5RdGdSZGU4UTRfeWIwYXNaUTRVTUZ5dk0yUDIwWjRWSS1ONkRZOThTV0tRYWk1OXZMNml3VEpXdFRueE4xVERrUjhjS3A4MkhLRG1HV2VyXzBrREdXa2dHaFVleENJQkFNSTJOVGJsd0c1U3lKY0JzLVdkcC1sSkE?oc=5",
@@ -1181,6 +1230,71 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
+  },
+  {
+    "id": "4a58500d907b",
+    "title": "MERS outbreak: why only three cases matter",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON180WDkwOW1oSVdrTnF1Yk1aaGVvQjlreFFsaDF6UHZjQUQwaERpMk1GUXQxRXVmQ1NDV1FmSUtlanRDTWhBcF9Wa0JCTXBHVzYyUW1qWkFzdzBPeGMyRlZ5Zl91cVdlNzBXc09rMVZveWhKNTQ0UTZsTEpsLXhxZFA2aDXSAYwBQVVfeXFMTjI0ak1JeUNFRjhZTUxRdzFuTS1TZTg4bHB5bl9ybkdYYjV2eWlxM01QWXN1YzdtWTNTeHNBeU1CNV9ZOTdhb3BIX3RCU01Ya3QxTHQxeEYwQ0RfeTRiTUJ4Y2U5MXBneG5hRGF1dVFwQVN5SDZUWkdsZGZocGZQZm1YbWo1bFgwSTl2Rnk?oc=5",
+    "domain": "tribune.com.pk",
+    "outlet": "The Express Tribune",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-30T21:12:43+00:00",
+    "pathogens": [
+      "MERS"
+    ],
+    "location": "Pakistan",
+    "score": 6.0,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 6.0
+  },
+  {
+    "id": "648139b2cca1",
+    "title": "Nipah in Telangana: Two patients discharged as threat wanes",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT2RJWHRoQzUxWmtfT3ZISzNiaTF2VUVJdEpaRzBIcXZHUFBEOVQxYVRVb1ZwalE0c0FPVnJrWWE5eHFYcElhV25JXzBSZVdsVWZQQzdJZVV1Q3pSLU1Ubm1obTRRQ3dlTDdhWFBINXJLWHhUSDBxUDNpeExIUGZoR21nMTJVNWI5YTdLUUFXVElodDlv?oc=5",
+    "domain": "siasat.com",
+    "outlet": "The Siasat Daily",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-31T11:27:37+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "India",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 2,
+    "score_reasons": [],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.0
+  },
+  {
+    "id": "95b8be51ac79",
+    "title": "Resistant Salmonella on Chicken: What the Government's Own Data Said Six Weeks Before FSIS Denied Our Petition",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdUxKc2tWVDlDY0NFd1dlWG91M3ZHYWJfMFpCd0pvLWZWZGM2ZXduMVlvb29SX3RJYzlPbkVLaGtfOFFZc3JXdmV5LTV0cTJMbTBZeUtVY05yS0xBUEdBVXhBN0FBS3MzRzJwUHJFeUdXek5xU3cxQVpyU3FIZjdqQTU0NGVLZFNFYTJLblIxODhMT0NZRk4wYlZkR3U2dWFURjFYbEhVLUsyT2l1TXJ5ODBJYlNMX1daZE9NQ0czaDNiT09lNl9qdnBBVEhmeVkxN0ZkZEJMNG1YZFVmLXNJ?oc=5",
+    "domain": "marlerblog.com",
+    "outlet": "Marler Blog",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2027-01-02T02:41:44+00:00",
+    "pathogens": [
+      "Salmonella"
+    ],
+    "location": "",
+    "score": 3.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [],
+    "ref": "",
+    "topic": "",
+    "base_score": 3.0
   },
   {
     "id": "a13311cc2017",
@@ -1206,51 +1320,6 @@
     "base_score": 5.0
   },
   {
-    "id": "6a9dc88d76d7",
-    "title": "Ohio measles cases reach 679 in 2026, up from 45 in 2025: Department of Health",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMm5BcFI4VldqSHlzc2g5RUdwSzNRbVUwYVdheUtwUEhocmFBLVZGV1N5QTh6UzVjSDc2Z25zWXd0R3R5eEZoc2k4SWxxTUdzQjdUMmo5OEdLNVpuUmZXcUZkaVlPZHo1ZWJXeTgyLTJDS3V0dFpjNjZGc3VpbHBUejVOcWVGTEV1U3U3V2NCOXN4MC1DdjNJcU1RVmllajN2N0ZHR2Y3ZXExRGQ0N0RjS3hTb0lCSjFXXzNyZVJUNlk1THZXYTBRbFVHUF9JdHR1SFcyZkNpTTRkamdCVFNJ?oc=5",
-    "domain": "abc6onyourside.com",
-    "outlet": "WSYX",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2027-01-01T02:40:18+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Ohio",
-    "score": 7.5,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
-  },
-  {
-    "id": "648139b2cca1",
-    "title": "Nipah in Telangana: Two patients discharged as threat wanes",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT2RJWHRoQzUxWmtfT3ZISzNiaTF2VUVJdEpaRzBIcXZHUFBEOVQxYVRVb1ZwalE0c0FPVnJrWWE5eHFYcElhV25JXzBSZVdsVWZQQzdJZVV1Q3pSLU1Ubm1obTRRQ3dlTDdhWFBINXJLWHhUSDBxUDNpeExIUGZoR21nMTJVNWI5YTdLUUFXVElodDlv?oc=5",
-    "domain": "siasat.com",
-    "outlet": "The Siasat Daily",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-31T11:27:37+00:00",
-    "pathogens": [
-      "Nipah"
-    ],
-    "location": "India",
-    "score": 2.5,
-    "is_novel": false,
-    "related": 2,
-    "score_reasons": [],
-    "ref": "",
-    "topic": "",
-    "base_score": 2.0
-  },
-  {
     "id": "7fcd4ec4b263",
     "title": "WHO says Ervebo vaccine protection against Bundibugyo Ebola remains unproven",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRUxmN0s2M1BybXJsQ0dlOXhWWWlNanJZNWVwa0VDb2lxTDN3LXJmUEdRZm55YWRZdWg5cTE4THVQckp6UTI4MkxNNlcyQ2l6UG5RQlc1SUJodmlPNXI2M3l6MmVNaXNqNlVhQWdyNVJwWDM0cmdtTlBLTERVTWhxcWxtRDFDZEJ2ZHoyV0NuenEtU2x6Ump1UWRlbUNwT1JiRHlhWmxSb0JSODFZMHc0NWV6Njh2RHZlWnBF?oc=5",
@@ -1272,29 +1341,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 5.0
-  },
-  {
-    "id": "45a35f81fa96",
-    "title": "Doctor urges elderly to undergo flu vaccination",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoVElMQlJ1d081dzVyR1NGS3k3ZE9VcjVpVDgzcTdkeXk0N2l4VTluVVMzeFpqT3FacldwT3diWWkzODhjNWFzR09qcmxfc1BHNnUzNVVLSWIwWGppT3Utd212R1doaHZGaEUxSWtfbWJ4NXdIOGQwRE1n?oc=5",
-    "domain": "taipeitimes.com",
-    "outlet": "Taipei Times",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2027-01-01T16:00:00+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "",
-    "score": 4.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "us"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 4.5
   },
   {
     "id": "aa37433bf501",
@@ -1338,53 +1384,5 @@
     "ref": "",
     "topic": "policy",
     "base_score": 5.5
-  },
-  {
-    "id": "5af5f1095d49",
-    "title": "WHO says household contact of MERS patient in China tests positive",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOby1aZ0llbHZtNWZBb2REamUxV1lDUS1YSlNBVzJRQkJDNURobVJFNWZ0TFBFbkk2NC0zZ0FGUUFaSGxEdmVTU014T3QzWk5EanRKaldkWXhxcjZnY1V0dGlJdzVfRWxRTHlhaDM1WTdCQkI4UzZFTnFVRHhCY1dNekpuZVlrcG96d0VkOFlMaUJzaFVsSDI1aFZZT0tfcWh4Q182S1l5b3NYNHBJbDA0OEE2S1NNV1JiTWhyUm82SEpCUC1sRjFSNmtIdU0?oc=5",
-    "domain": "reuters.com",
-    "outlet": "Reuters",
-    "tier": "wire",
-    "tier_w": 2.5,
-    "published_at": "2026-12-31T13:48:32+00:00",
-    "pathogens": [
-      "MERS"
-    ],
-    "location": "China",
-    "score": 5.5,
-    "is_novel": false,
-    "related": 4,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 4.5
-  },
-  {
-    "id": "e4ca44ab58c3",
-    "title": "Central Illinois man dies of tick-borne Powassan virus",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVNPY1lqbFhNZkJnMmpnREFkUFF2MzhvWG5sNDJjY1N0SmtBZHZVOXFoMjNUNGFOaW9xcUhtaWhYRlZnWl82eVlVUWUtTUhfVUtMWjZWUWFQY2lhaE5aOWxQRmJaSFRsSmJpX04xay1nLWQ0V00tdXcwc2hEWTRUbVdoRHlON2tCdlBZYVZwZldPRDA?oc=5",
-    "domain": "cbsnews.com",
-    "outlet": "CBS News",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-29T15:12:46+00:00",
-    "pathogens": [
-      "Powassan"
-    ],
-    "location": "Illinois",
-    "score": 9.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 9.0
   }
 ]
