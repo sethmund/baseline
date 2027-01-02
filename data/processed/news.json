@@ -36,9 +36,9 @@
       "H5N1"
     ],
     "location": "Arkansas",
-    "score": 9.0,
+    "score": 9.25,
     "is_novel": true,
-    "related": 6,
+    "related": 7,
     "score_reasons": [
       "us",
       "novel"
@@ -217,6 +217,30 @@
     "base_score": 7.5
   },
   {
+    "id": "3d32cff7c8cb",
+    "title": "Seven measles cases confirmed in southwest Nebraska",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeUU0RGpsT2FEMXNZSVdyb2lmQ1h1R0JHZElReTI5UG1QMTNlbUMtSU9UbWFoWDRldno4cnAzUkk3c2RvRlo0THdnQVM1M1RKUGFpTnJjRElSR3A4ZGd0c1NiWjFXNWtzcTRDbzFfVzZweGpZem5ZNDA1TS1kMkl1NWk0b3Y0dk1sMi1FOTNvOUxzdkU4MWR4T1N4Mlc1UlVWT2xEc2Q5UE9VUQ?oc=5",
+    "domain": "nebraskapublicmedia.org",
+    "outlet": "Nebraska Public Media",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T20:41:00+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Nebraska",
+    "score": 9.0,
+    "is_novel": true,
+    "related": 6,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
     "id": "e91f29e66981",
     "title": "Funding shifts, disease outbreaks, labour disputes shape Nigeria’s health sector in 2026",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNa0wzWWV1U3dEYzBjR1ROcWxWM0kyaXhQeTNvNENYZC1objFEYVBGdDJyZTRxM1Zqb1p2T1Jsck94RWEwOXROU1dmMGZwUFV4dXR3QmxEMVFBSjJrOTlCTnVzVF9fczFINEJpcUNfSVdYY3ZNLWN4MFR6VGU2UXBQVkp1WW1BMWxUaFV3M185bGY2UW1qVXZKaHVZRXVqSFdLbjFoaW00akNZOTh2WnpCZk92MjZ6eVhWWFRDTXhZLWJvSktZLUpKcE9mMXMzeUhEcDRNOGQ1bFRpYjFKam5WTFY0c1Z5WXlV?oc=5",
@@ -237,30 +261,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 5.5
-  },
-  {
-    "id": "3d32cff7c8cb",
-    "title": "Seven measles cases confirmed in southwest Nebraska",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeUU0RGpsT2FEMXNZSVdyb2lmQ1h1R0JHZElReTI5UG1QMTNlbUMtSU9UbWFoWDRldno4cnAzUkk3c2RvRlo0THdnQVM1M1RKUGFpTnJjRElSR3A4ZGd0c1NiWjFXNWtzcTRDbzFfVzZweGpZem5ZNDA1TS1kMkl1NWk0b3Y0dk1sMi1FOTNvOUxzdkU4MWR4T1N4Mlc1UlVWT2xEc2Q5UE9VUQ?oc=5",
-    "domain": "nebraskapublicmedia.org",
-    "outlet": "Nebraska Public Media",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T20:41:00+00:00",
-    "pathogens": [
-      "Measles"
-    ],
-    "location": "Nebraska",
-    "score": 8.75,
-    "is_novel": true,
-    "related": 5,
-    "score_reasons": [
-      "us",
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.5
   },
   {
     "id": "c3a123b61db9",
@@ -404,6 +404,31 @@
     "base_score": 7.0
   },
   {
+    "id": "88c0ccd7e78d",
+    "title": "Doctors warn of a \"tripledemic\" of the flu, a new COVID variant, and RSV all circulating at high levels",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONmQtLTBBU2FUQmlXaUFHdm9WaWt2c0g3LS10VlFXLWRfejhXbXl0V2lDRWE1UnhqSTFSNEZINTNIcHpVNTdSZ0E1bWUyUXhSZVhBMlhldTZxV3o1OThPeV9ucDk4eENIaU9kUnlUR2VwanJqOE1oTEVueDRLa1FIak00VXpkbFczUUxSMGJYTFhaM0ZtckZodDF2enNXdHRrSnFzVW14aw?oc=5",
+    "domain": "cbsnews.com",
+    "outlet": "CBS News",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2027-01-01T23:54:03+00:00",
+    "pathogens": [
+      "Influenza",
+      "COVID-19",
+      "RSV"
+    ],
+    "location": "",
+    "score": 4.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "new_variant"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 4.0
+  },
+  {
     "id": "684e3227826c",
     "title": "Texas Catholic Bishops Sue to Block Republicans’ School Vaccine Rule",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanFRclEwelcxRnNIZWFWcVk0aUN6aXVORGVtUmI1SlpVTEFDaEoxWEdfSFJpNy1uU1pFdUpVLURUdmhLT094Tl9WeGlxZEk2aHN0eFFPblNua3NfdUd4bVdraXotWVc1VzdJMkhhMll3aWNXZVQ0OUpLaXZKRXphRmJfTkUtd181WVBTMHlWU0FaOUJleEJjWmtiNzBNelVnTktn?oc=5",
@@ -470,56 +495,6 @@
     "ref": "",
     "topic": "",
     "base_score": 4.5
-  },
-  {
-    "id": "bc3b8e8d128b",
-    "title": "Two Rivers district records first influenza death, second COVID-19 death this season",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGVJc0pMZzMtbUtVa2FHUzRJelhoYUw5M1FHTHRpRDVHa293SE5GYnNqMW5BMzdSaGJvckw5SUtsdzlNeDlpcWJVc0FnN0lZV1k4R3JKdVZ0ZXE1TFhabURXUGIyaUE0V1Z5TVctMDBlZ1ZGMnowQ1pkSFVzQ2JKXzloSVRkaXppSGNwUWVXa0stNWotX0JRelQ5WThFYVBpWTJ6T196ajgxNVpHVUQ5WWpBOU4?oc=5",
-    "domain": "nebraska.tv",
-    "outlet": "KHGI",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T16:51:25+00:00",
-    "pathogens": [
-      "Influenza",
-      "COVID-19"
-    ],
-    "location": "",
-    "score": 7.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 7.0
-  },
-  {
-    "id": "391a2fb2964d",
-    "title": "Health Review: HIV financing, Ebola containment, cholera outbreak, other developments that shaped December",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzJ4bThLd1JaZVRmTk5zUzR1aVFCaGhUcFh6NFhOM0lvaUdRQzdsS3pWUzEzRnV0ZDhPQk1xN1lJR3RBcFFFWXZ4NTFYM1o4M2NBLU9UVkNiYWJwNkVXTmlvdkJRYUVaSU9tZWJSVFR2SC1qeS1kNGdHTF9fa2Y5aUg2eXliOW9xU3ZSR0lISHdJZEllQ0RFeV9jWjhKX21qWTFXcDkxM3FrNkRfYWdtajhWbVl6amV0ZnZfMXJDc2xSUWhGYUpHR0IwUlUxUlNmMFJ4WUhyVURrTktUT3NBRkNOeUF5T242OTgyRkpRUDhvaWRlWjM0?oc=5",
-    "domain": "premiumtimesng.com",
-    "outlet": "Premium Times Nigeria",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2027-01-01T08:13:22+00:00",
-    "pathogens": [
-      "HIV",
-      "Ebola",
-      "Cholera"
-    ],
-    "location": "Nigeria",
-    "score": 5.0,
-    "is_novel": true,
-    "related": 0,
-    "score_reasons": [
-      "novel"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 5.0
   },
   {
     "id": "70e5b23d2fc4",
@@ -591,28 +566,29 @@
     "base_score": 5.5
   },
   {
-    "id": "6a9dc88d76d7",
-    "title": "Ohio measles cases reach 679 in 2026, up from 45 in 2025: Department of Health",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMm5BcFI4VldqSHlzc2g5RUdwSzNRbVUwYVdheUtwUEhocmFBLVZGV1N5QTh6UzVjSDc2Z25zWXd0R3R5eEZoc2k4SWxxTUdzQjdUMmo5OEdLNVpuUmZXcUZkaVlPZHo1ZWJXeTgyLTJDS3V0dFpjNjZGc3VpbHBUejVOcWVGTEV1U3U3V2NCOXN4MC1DdjNJcU1RVmllajN2N0ZHR2Y3ZXExRGQ0N0RjS3hTb0lCSjFXXzNyZVJUNlk1THZXYTBRbFVHUF9JdHR1SFcyZkNpTTRkamdCVFNJ?oc=5",
-    "domain": "abc6onyourside.com",
-    "outlet": "WSYX",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2027-01-01T02:40:18+00:00",
+    "id": "391a2fb2964d",
+    "title": "Health Review: HIV financing, Ebola containment, cholera outbreak, other developments that shaped December",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzJ4bThLd1JaZVRmTk5zUzR1aVFCaGhUcFh6NFhOM0lvaUdRQzdsS3pWUzEzRnV0ZDhPQk1xN1lJR3RBcFFFWXZ4NTFYM1o4M2NBLU9UVkNiYWJwNkVXTmlvdkJRYUVaSU9tZWJSVFR2SC1qeS1kNGdHTF9fa2Y5aUg2eXliOW9xU3ZSR0lISHdJZEllQ0RFeV9jWjhKX21qWTFXcDkxM3FrNkRfYWdtajhWbVl6amV0ZnZfMXJDc2xSUWhGYUpHR0IwUlUxUlNmMFJ4WUhyVURrTktUT3NBRkNOeUF5T242OTgyRkpRUDhvaWRlWjM0?oc=5",
+    "domain": "premiumtimesng.com",
+    "outlet": "Premium Times Nigeria",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2027-01-01T08:13:22+00:00",
     "pathogens": [
-      "Measles"
+      "HIV",
+      "Ebola",
+      "Cholera"
     ],
-    "location": "Ohio",
-    "score": 7.5,
+    "location": "Nigeria",
+    "score": 5.0,
     "is_novel": true,
     "related": 0,
     "score_reasons": [
-      "us",
       "novel"
     ],
     "ref": "",
     "topic": "",
-    "base_score": 7.5
+    "base_score": 5.0
   },
   {
     "id": "967792444050",
@@ -651,6 +627,30 @@
       "Mpox"
     ],
     "location": "Mobile County",
+    "score": 7.5,
+    "is_novel": true,
+    "related": 0,
+    "score_reasons": [
+      "us",
+      "novel"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.5
+  },
+  {
+    "id": "6a9dc88d76d7",
+    "title": "Ohio measles cases reach 679 in 2026, up from 45 in 2025: Department of Health",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMm5BcFI4VldqSHlzc2g5RUdwSzNRbVUwYVdheUtwUEhocmFBLVZGV1N5QTh6UzVjSDc2Z25zWXd0R3R5eEZoc2k4SWxxTUdzQjdUMmo5OEdLNVpuUmZXcUZkaVlPZHo1ZWJXeTgyLTJDS3V0dFpjNjZGc3VpbHBUejVOcWVGTEV1U3U3V2NCOXN4MC1DdjNJcU1RVmllajN2N0ZHR2Y3ZXExRGQ0N0RjS3hTb0lCSjFXXzNyZVJUNlk1THZXYTBRbFVHUF9JdHR1SFcyZkNpTTRkamdCVFNJ?oc=5",
+    "domain": "abc6onyourside.com",
+    "outlet": "WSYX",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2027-01-01T02:40:18+00:00",
+    "pathogens": [
+      "Measles"
+    ],
+    "location": "Ohio",
     "score": 7.5,
     "is_novel": true,
     "related": 0,
@@ -825,6 +825,31 @@
     "base_score": 6.5
   },
   {
+    "id": "bc3b8e8d128b",
+    "title": "Two Rivers district records first influenza death, second COVID-19 death this season",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGVJc0pMZzMtbUtVa2FHUzRJelhoYUw5M1FHTHRpRDVHa293SE5GYnNqMW5BMzdSaGJvckw5SUtsdzlNeDlpcWJVc0FnN0lZV1k4R3JKdVZ0ZXE1TFhabURXUGIyaUE0V1Z5TVctMDBlZ1ZGMnowQ1pkSFVzQ2JKXzloSVRkaXppSGNwUWVXa0stNWotX0JRelQ5WThFYVBpWTJ6T196ajgxNVpHVUQ5WWpBOU4?oc=5",
+    "domain": "nebraska.tv",
+    "outlet": "KHGI",
+    "tier": "local",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T16:51:25+00:00",
+    "pathogens": [
+      "Influenza",
+      "COVID-19"
+    ],
+    "location": "",
+    "score": 7.0,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "mortality",
+      "us"
+    ],
+    "ref": "",
+    "topic": "",
+    "base_score": 7.0
+  },
+  {
     "id": "4a58500d907b",
     "title": "MERS outbreak: why only three cases matter",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON180WDkwOW1oSVdrTnF1Yk1aaGVvQjlreFFsaDF6UHZjQUQwaERpMk1GUXQxRXVmQ1NDV1FmSUtlanRDTWhBcF9Wa0JCTXBHVzYyUW1qWkFzdzBPeGMyRlZ5Zl91cVdlNzBXc09rMVZveWhKNTQ0UTZsTEpsLXhxZFA2aDXSAYwBQVVfeXFMTjI0ak1JeUNFRjhZTUxRdzFuTS1TZTg4bHB5bl9ybkdYYjV2eWlxM01QWXN1YzdtWTNTeHNBeU1CNV9ZOTdhb3BIX3RCU01Ya3QxTHQxeEYwQ0RfeTRiTUJ4Y2U5MXBneG5hRGF1dVFwQVN5SDZUWkdsZGZocGZQZm1YbWo1bFgwSTl2Rnk?oc=5",
@@ -892,32 +917,6 @@
     "ref": "",
     "topic": "policy",
     "base_score": 6.5
-  },
-  {
-    "id": "3dbdb657f42b",
-    "title": "Doctors warn of respiratory virus \"tripledemic\" as Georgia flu deaths reach 134 since mid-October",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMjVnSm9Ra09OdnpydDJFdnl2eGdlRk9sUGZqQjRpeUJXWm5Wc3ZHWUxvTHo4Y0RFNUVVeEdJbkxockFiQ1R2aG40RHZKcTJSd3VoVW41WFFYRkdfSGtOVkI0SUlJeC1wOEs0R0UzX2x5bW5ZVjc0RllRNnBXN0xlLW43Yml6QUlkU2dEd0F1WVhEOUVmeVlPUkl5aGVGalp5eDRMaEgzWGNINVR5c0g4Z1M2bE5JLTI3NWVzZ3IzTnFoUWhKY2xNUVgwWUNPZw?oc=5",
-    "domain": "cbsnews.com",
-    "outlet": "CBS News",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-30T22:19:55+00:00",
-    "pathogens": [
-      "Influenza"
-    ],
-    "location": "Georgia",
-    "score": 9.5,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "mortality",
-      "us",
-      "milestone",
-      "death_update"
-    ],
-    "ref": "",
-    "topic": "",
-    "base_score": 9.5
   },
   {
     "id": "f600b410d114",
@@ -1058,6 +1057,28 @@
     "base_score": 2.0
   },
   {
+    "id": "1eb1aecf4394",
+    "title": "Breast milk changes when mothers get sick or vaccinated. What does that mean for babies?",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaF9CaFNVYVVFUGl3MlRtWDN4cEJvMUJ3WmpnVFZXZno5WHlzT3hKako1elk5ZlJGbUhmLW9FTW9ZaW1rUFlqbFJIc25rRmZhLUg2V3hjVUd4c0ZSMGtvS1JIX0NaWk14WDlHbFVvVDlnZENqLXBKSmJqS3lLcXhzSG00QkN2dDEwSkRtTzhOV0owNXdWb202eUJqd3A4YkU3MnJuOFpldVliY0dnaU5tNDFpbk1wNDVWdTNaVFlNZzFUTnNLN3BQMW1pUWVoX00?oc=5",
+    "domain": "news-medical.net",
+    "outlet": "News-Medical",
+    "tier": "trade",
+    "tier_w": 3.0,
+    "published_at": "2026-12-31T21:52:00+00:00",
+    "pathogens": [],
+    "location": "",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 0,
+    "score_reasons": [
+      "policy_topic",
+      "question_headline"
+    ],
+    "ref": "",
+    "topic": "policy",
+    "base_score": 2.5
+  },
+  {
     "id": "331a332ac6d8",
     "title": "COVID, flu, and RSV cases up, Pima County Public Health Department says",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFFjRHgyNmNCb0FxVGZ5eWFmMExBZ1RqcTE4RzZBdi1QUnh1ZjJQRG5SN2g1MmR2S2xtbzhGbERpWGY0Y053dmRUYUptY1Nqa0FHVjRmNFllbDVJQ0FNSWdqN0JXd1dRTGQ4WXJCbVVWVVFRNXRPZUQwQmdRUjVWUjBYRTN4aHp2VFBZclo2YXdjTGRNUXV5R2lOZFd5dw?oc=5",
@@ -1084,26 +1105,26 @@
     "base_score": 7.5
   },
   {
-    "id": "1eb1aecf4394",
-    "title": "Breast milk changes when mothers get sick or vaccinated. What does that mean for babies?",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaF9CaFNVYVVFUGl3MlRtWDN4cEJvMUJ3WmpnVFZXZno5WHlzT3hKako1elk5ZlJGbUhmLW9FTW9ZaW1rUFlqbFJIc25rRmZhLUg2V3hjVUd4c0ZSMGtvS1JIX0NaWk14WDlHbFVvVDlnZENqLXBKSmJqS3lLcXhzSG00QkN2dDEwSkRtTzhOV0owNXdWb202eUJqd3A4YkU3MnJuOFpldVliY0dnaU5tNDFpbk1wNDVWdTNaVFlNZzFUTnNLN3BQMW1pUWVoX00?oc=5",
-    "domain": "news-medical.net",
-    "outlet": "News-Medical",
-    "tier": "trade",
+    "id": "18ab86e09a0f",
+    "title": "DeWine vetoes bill that required parental notice of vaccine exemptions",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdURlM2kxTEZPWVBodHBZZU5PMTdmMU9RYjM0LVZxV1Nqd1luR2stelJvU0tncUdINWtxdjgwVGdLYzM2QTBvbjB2aXlGeTdzRjVhSEtqNGtzTTBjLWVxb2VaOEI3cDRmQ3I3aFNBQjdtNUhoVXNEcg?oc=5",
+    "domain": "mahoningmatters.com",
+    "outlet": "Mahoning Matters",
+    "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-31T21:52:00+00:00",
+    "published_at": "2026-12-29T15:42:05+00:00",
     "pathogens": [],
     "location": "",
-    "score": 2.5,
+    "score": 6.75,
     "is_novel": false,
-    "related": 0,
+    "related": 1,
     "score_reasons": [
-      "policy_topic",
-      "question_headline"
+      "policy",
+      "us"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 2.5
+    "base_score": 6.5
   },
   {
     "id": "a13311cc2017",
@@ -1129,26 +1150,27 @@
     "base_score": 5.0
   },
   {
-    "id": "18ab86e09a0f",
-    "title": "DeWine vetoes bill that required parental notice of vaccine exemptions",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdURlM2kxTEZPWVBodHBZZU5PMTdmMU9RYjM0LVZxV1Nqd1luR2stelJvU0tncUdINWtxdjgwVGdLYzM2QTBvbjB2aXlGeTdzRjVhSEtqNGtzTTBjLWVxb2VaOEI3cDRmQ3I3aFNBQjdtNUhoVXNEcg?oc=5",
-    "domain": "mahoningmatters.com",
-    "outlet": "Mahoning Matters",
+    "id": "7fcd4ec4b263",
+    "title": "WHO says Ervebo vaccine protection against Bundibugyo Ebola remains unproven",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRUxmN0s2M1BybXJsQ0dlOXhWWWlNanJZNWVwa0VDb2lxTDN3LXJmUEdRZm55YWRZdWg5cTE4THVQckp6UTI4MkxNNlcyQ2l6UG5RQlc1SUJodmlPNXI2M3l6MmVNaXNqNlVhQWdyNVJwWDM0cmdtTlBLTERVTWhxcWxtRDFDZEJ2ZHoyV0NuenEtU2x6Ump1UWRlbUNwT1JiRHlhWmxSb0JSODFZMHc0NWV6Njh2RHZlWnBF?oc=5",
+    "domain": "eastleighvoice.co.ke",
+    "outlet": "The Eastleigh Voice",
     "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-29T15:42:05+00:00",
-    "pathogens": [],
+    "published_at": "2026-12-31T03:27:30+00:00",
+    "pathogens": [
+      "Ebola"
+    ],
     "location": "",
-    "score": 6.75,
+    "score": 5.0,
     "is_novel": false,
-    "related": 1,
+    "related": 0,
     "score_reasons": [
-      "policy",
-      "us"
+      "policy"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 6.5
+    "base_score": 5.0
   },
   {
     "id": "4704cb8dbc07",
@@ -1173,29 +1195,6 @@
     "ref": "",
     "topic": "",
     "base_score": 4.5
-  },
-  {
-    "id": "7fcd4ec4b263",
-    "title": "WHO says Ervebo vaccine protection against Bundibugyo Ebola remains unproven",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRUxmN0s2M1BybXJsQ0dlOXhWWWlNanJZNWVwa0VDb2lxTDN3LXJmUEdRZm55YWRZdWg5cTE4THVQckp6UTI4MkxNNlcyQ2l6UG5RQlc1SUJodmlPNXI2M3l6MmVNaXNqNlVhQWdyNVJwWDM0cmdtTlBLTERVTWhxcWxtRDFDZEJ2ZHoyV0NuenEtU2x6Ump1UWRlbUNwT1JiRHlhWmxSb0JSODFZMHc0NWV6Njh2RHZlWnBF?oc=5",
-    "domain": "eastleighvoice.co.ke",
-    "outlet": "The Eastleigh Voice",
-    "tier": "local",
-    "tier_w": 3.0,
-    "published_at": "2026-12-31T03:27:30+00:00",
-    "pathogens": [
-      "Ebola"
-    ],
-    "location": "",
-    "score": 5.0,
-    "is_novel": false,
-    "related": 0,
-    "score_reasons": [
-      "policy"
-    ],
-    "ref": "",
-    "topic": "policy",
-    "base_score": 5.0
   },
   {
     "id": "5af5f1095d49",
@@ -1240,6 +1239,27 @@
     "ref": "",
     "topic": "policy",
     "base_score": 4.5
+  },
+  {
+    "id": "648139b2cca1",
+    "title": "Nipah in Telangana: Two patients discharged as threat wanes",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT2RJWHRoQzUxWmtfT3ZISzNiaTF2VUVJdEpaRzBIcXZHUFBEOVQxYVRVb1ZwalE0c0FPVnJrWWE5eHFYcElhV25JXzBSZVdsVWZQQzdJZVV1Q3pSLU1Ubm1obTRRQ3dlTDdhWFBINXJLWHhUSDBxUDNpeExIUGZoR21nMTJVNWI5YTdLUUFXVElodDlv?oc=5",
+    "domain": "siasat.com",
+    "outlet": "The Siasat Daily",
+    "tier": "national",
+    "tier_w": 2.0,
+    "published_at": "2026-12-31T11:27:37+00:00",
+    "pathogens": [
+      "Nipah"
+    ],
+    "location": "India",
+    "score": 2.5,
+    "is_novel": false,
+    "related": 2,
+    "score_reasons": [],
+    "ref": "",
+    "topic": "",
+    "base_score": 2.0
   },
   {
     "id": "3238ccc75eba",
@@ -1288,27 +1308,6 @@
     "ref": "",
     "topic": "",
     "base_score": 9.0
-  },
-  {
-    "id": "648139b2cca1",
-    "title": "Nipah in Telangana: Two patients discharged as threat wanes",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT2RJWHRoQzUxWmtfT3ZISzNiaTF2VUVJdEpaRzBIcXZHUFBEOVQxYVRVb1ZwalE0c0FPVnJrWWE5eHFYcElhV25JXzBSZVdsVWZQQzdJZVV1Q3pSLU1Ubm1obTRRQ3dlTDdhWFBINXJLWHhUSDBxUDNpeExIUGZoR21nMTJVNWI5YTdLUUFXVElodDlv?oc=5",
-    "domain": "siasat.com",
-    "outlet": "The Siasat Daily",
-    "tier": "national",
-    "tier_w": 2.0,
-    "published_at": "2026-12-31T11:27:37+00:00",
-    "pathogens": [
-      "Nipah"
-    ],
-    "location": "India",
-    "score": 2.25,
-    "is_novel": false,
-    "related": 1,
-    "score_reasons": [],
-    "ref": "",
-    "topic": "",
-    "base_score": 2.0
   },
   {
     "id": "aa37433bf501",
@@ -1378,27 +1377,24 @@
     "base_score": 7.5
   },
   {
-    "id": "33ce02b2ab62",
-    "title": "Pertussis vaccine prevents death and severe illness, especially for babies",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3kydXk3RzlBZ0JweHVvOUtvS2lJZF9GMGhpYjhzc1A3bmxfUnd0WGpVNldiSk5TT0R5UEJHcDcxaEV6bnBDVlJXZmRJOG1QYzlpZEZHb29iY0I4a3U1cERyaW56Y2tUX0NlXzNvRXNwVmdiRUhEY2lCazNzLUE0bmVjM2N5TlJrUUJ1bllzMUQ4RXBnNHlxcUNIM2VQX3lJbkhWZmZ5dEhadw?oc=5",
-    "domain": "umn.edu",
-    "outlet": "CIDRAP",
-    "tier": "trade",
+    "id": "7c8ea727bc5d",
+    "title": "America's Vaccine Messaging Faces A Crisis Of Public Confidence",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMU8xRkZVa1pmVUowUWh5RlpjSjNhNDlKMVRTMU9SUk9Xb0gzNUh3Qm1CWUdSc1Jlejd4cjMxZS1HamRaZ1NGWHFtWGxISGdnOFRFYjNnQTF0ME1PcWE4QmI0TTRQS2NFUVJUMUtCRVkxUVFIWGhBbWFrUU45S0xqVVlpUFZleVdwTm9KVVR6ZmNkenI1M1dFMUNqaEZfdw?oc=5",
+    "domain": "distilledpost.com",
+    "outlet": "Distilled Post",
+    "tier": "local",
     "tier_w": 3.0,
-    "published_at": "2026-12-30T16:38:00+00:00",
-    "pathogens": [
-      "Pertussis"
-    ],
+    "published_at": "2026-12-29T13:01:38+00:00",
+    "pathogens": [],
     "location": "",
-    "score": 7.0,
+    "score": 4.5,
     "is_novel": false,
     "related": 0,
     "score_reasons": [
-      "mortality",
-      "policy_topic"
+      "us"
     ],
     "ref": "",
     "topic": "policy",
-    "base_score": 7.0
+    "base_score": 4.5
   }
 ]
