@@ -234,7 +234,10 @@
     const cur = summary.current;
     $("strip-week").textContent = "MMWR week " + cur.week + " · ending " + fmtDate(cur.week_ending);
     $("strip-updated").textContent = "Updated " + fmtDate(summary.generated);
-    $("sample-banner").hidden = !summary.sample;
+    // Added only on sample builds: search engines and AI answers read hidden text as real.
+    if (summary.sample) {
+      $("strip").after(el("div", { class: "sample-banner", text: "Sample data. Every number on this page is synthetic." }));
+    }
     const select = $("area-select");
     if (!select) { renderArea("US"); return; }   // the home page: US headline and movers
     $("legend-year").textContent = cur.year + ", 3-week average";
