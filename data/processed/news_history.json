@@ -186,6 +186,24 @@
   ],
   "COVID-19": [
     {
+      "id": "45615cdceb8b",
+      "title": "COVID, flu, and RSV cases up across Pima County",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWlBNGNPWXZDQW14dVpHLUFXUVRUQlMwbzNBc3dkejRiQzQ2bEJ3d3d2ZTlFS29Hby1zLXItMUd4R3BZeVZtRDRvREQ3N1JDd1NMY1RISFI5cUJLZkhLNVowVGN3bFpRTFNKcTRPa1FWOVl0Zk1lWWtheHVndGVEa29QQVFuWVU?oc=5",
+      "domain": "kold.com",
+      "outlet": "KOLD",
+      "tier": "local",
+      "published_at": "2027-01-02T01:23:22+00:00",
+      "pathogens": [
+        "COVID-19",
+        "Influenza",
+        "RSV"
+      ],
+      "location": "Pima County",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "88c0ccd7e78d",
       "title": "Doctors warn of a \"tripledemic\" of the flu, a new COVID variant, and RSV all circulating at high levels",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONmQtLTBBU2FUQmlXaUFHdm9WaWt2c0g3LS10VlFXLWRfejhXbXl0V2lDRWE1UnhqSTFSNEZINTNIcHpVNTdSZ0E1bWUyUXhSZVhBMlhldTZxV3o1OThPeV9ucDk4eENIaU9kUnlUR2VwanJqOE1oTEVueDRLa1FIak00VXpkbFczUUxSMGJYTFhaM0ZtckZodDF2enNXdHRrSnFzVW14aw?oc=5",
@@ -336,6 +354,23 @@
       "score": 4.5,
       "related": 0,
       "topic": "policy"
+    },
+    {
+      "id": "e114bd8c30bf",
+      "title": "Sick but testing negative for COVID and flu? Doctors explain the ‘mystery virus’",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSnZHNlUtU2NUYjBhVTFrVmxUaW9JSVhEOVl1QVB0clUxNmtkUXlTb3hPX1VhOUZXWEhtVVdJZlhGcnpIRl9vU0o5U1NVSmN2ZkoxdE1McXlfN2RidWw2S2hibzNYSDFpQjNzVWJwTjhWczgyN1JGeV9PU2VELWRWWGV3c3N1cTY5YnNYTktwNktiZ1RKVnJ5ZGVTbXdpcVNjSUVlUEZ5MEpldmRQS1dpTDZaT1VINFFjQ0M4YdIB0AFBVV95cUxPb2N1RXVxZkxydVlvRExud2J1Q3ItUXhBU3J6Y09rWWZITEt5bjdRVlBJN2k1WGpMRlFISHkwTm1JRDVqNjRRVVYyTTBPNGRsRkRzZDc2X2RLLWlMdXFHdFNEdDRqZ01oZTRXUkRyNEVZZW9vT05jYTRaVFNfblZVLXd1Nk9yQlZILXA3UmJoc0tFeXlkSkZxUUxPdkhuRlcycVNmY1loZ3A0YVdGajFkbmlnRnVpVTlVT1hTd3U3Wm44QzJLajNlTm5WaVZXWGg4?oc=5",
+      "domain": "masslive.com",
+      "outlet": "MassLive",
+      "tier": "local",
+      "published_at": "2026-12-31T18:00:00+00:00",
+      "pathogens": [
+        "COVID-19",
+        "Influenza"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
     },
     {
       "id": "55a5ae6c024b",
@@ -2270,6 +2305,38 @@
     }
   ],
   "Dengue": [
+    {
+      "id": "1c774e43204a",
+      "title": "Hillsborough and Pinellas dengue update shows fewest new cases since spread began",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMGg0U01MSFNqRFRQemxOakk1bGtybEFUdVVDLXltWjBISVBTNnNnSFp6eU80QmpycDN5Tmt2enlZSFMydVl3OTJrb2dmMGl3RXZITE90aFd6cUtyWG5kYXQxc0NUTFY2SC1iQkF5R21YVmZSdWNOeERkZTNPQ2tIOWFMX2NrTVZlVmU4al9mbk5vbEgxREwwRTU5emZLNEt6a3FTZWNfZ3EtbDV2MjVrY25B?oc=5",
+      "domain": "wusf.org",
+      "outlet": "WUSF",
+      "tier": "local",
+      "published_at": "2027-01-02T11:00:00+00:00",
+      "pathogens": [
+        "Dengue"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "40546aa46b71",
+      "title": "Another year of deadly dengue outbreak",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdWx4Q2hyUEFpS2NPYks5VVRfMW94UVhqXzdyNVY5TXV6VjlrRG5PX3Z2LXQ2QlRVUXFDdWN3aUY3ZmMtYjNmQzRoc1pOcU85eUMtcS1qSG9ueEZRcllFR3BaeUdmRlVGSTV2SjNUNi1YY1JDNTIwZ3ZmWkViTFpQekNpcXlsMG5LOGw1T3ZQSFNfZzNwVlIwQQ?oc=5",
+      "domain": "thedailystar.net",
+      "outlet": "The Daily Star",
+      "tier": "local",
+      "published_at": "2027-01-01T20:23:57+00:00",
+      "pathogens": [
+        "Dengue"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "967792444050",
       "title": "More than 760 dengue cases reported in Florida: Latest county-by-county numbers",
@@ -5327,6 +5394,40 @@
   ],
   "Influenza": [
     {
+      "id": "5f8e44be61bc",
+      "title": "WHO raises concern over deadly ‘camel flu’ in China after fourth case emerges",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUDRkb3pESHJEUkRYNGFYc2ZZeG5pVmphSUp3bkxxaFk3QTZwOHVTMGpjYUc0OEV4ZExieFdTRDFOa2RZOXF2anA0LWI2aWxpTjIwU2pvcEdUVU5MOTloR1h0UV9uSWtuREhXM05ieHJoWUwtMkNKcTNldHlOSG1GSDRPQ091VHFDdjlTUlhkZmkzZ1ZCMUVvSXNBYWZvYklMQjhONTFuUUNDREExOS1tVEh1MWQ4d0NY0gG0AUFVX3lxTFAtckhrckxvRk1vODFPREFDOXdGYVdabDg1Unp4WjVWR18xVE1QXzFpaTdjd21hdDFmd25tNUxXNEtuYTJ4TzNpNE82SVVDNjJvMmstVE1QMk1YRnNEcXJJYzJsTWNVXzFBc2RIYTllWk1aRHYzbnMyYXd2M29UVVY4RFNxVDFlQXFWUjZMc3l0VGhyS1ZwTkhqa2xiSWhndFJOX1M3dkxocmgxWnZMSXRsbElQMQ?oc=5",
+      "domain": "thenews.com.pk",
+      "outlet": "The News International",
+      "tier": "national",
+      "published_at": "2027-01-02T06:53:00+00:00",
+      "pathogens": [
+        "Influenza"
+      ],
+      "location": "China",
+      "score": 4.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "45615cdceb8b",
+      "title": "COVID, flu, and RSV cases up across Pima County",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWlBNGNPWXZDQW14dVpHLUFXUVRUQlMwbzNBc3dkejRiQzQ2bEJ3d3d2ZTlFS29Hby1zLXItMUd4R3BZeVZtRDRvREQ3N1JDd1NMY1RISFI5cUJLZkhLNVowVGN3bFpRTFNKcTRPa1FWOVl0Zk1lWWtheHVndGVEa29QQVFuWVU?oc=5",
+      "domain": "kold.com",
+      "outlet": "KOLD",
+      "tier": "local",
+      "published_at": "2027-01-02T01:23:22+00:00",
+      "pathogens": [
+        "COVID-19",
+        "Influenza",
+        "RSV"
+      ],
+      "location": "Pima County",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "88c0ccd7e78d",
       "title": "Doctors warn of a \"tripledemic\" of the flu, a new COVID variant, and RSV all circulating at high levels",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONmQtLTBBU2FUQmlXaUFHdm9WaWt2c0g3LS10VlFXLWRfejhXbXl0V2lDRWE1UnhqSTFSNEZINTNIcHpVNTdSZ0E1bWUyUXhSZVhBMlhldTZxV3o1OThPeV9ucDk4eENIaU9kUnlUR2VwanJqOE1oTEVueDRLa1FIak00VXpkbFczUUxSMGJYTFhaM0ZtckZodDF2enNXdHRrSnFzVW14aw?oc=5",
@@ -5343,6 +5444,22 @@
       "score": 4.0,
       "related": 0,
       "topic": ""
+    },
+    {
+      "id": "45a35f81fa96",
+      "title": "Doctor urges elderly to undergo flu vaccination",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoVElMQlJ1d081dzVyR1NGS3k3ZE9VcjVpVDgzcTdkeXk0N2l4VTluVVMzeFpqT3FacldwT3diWWkzODhjNWFzR09qcmxfc1BHNnUzNVVLSWIwWGppT3Utd212R1doaHZGaEUxSWtfbWJ4NXdIOGQwRE1n?oc=5",
+      "domain": "taipeitimes.com",
+      "outlet": "Taipei Times",
+      "tier": "local",
+      "published_at": "2027-01-01T16:00:00+00:00",
+      "pathogens": [
+        "Influenza"
+      ],
+      "location": "",
+      "score": 4.5,
+      "related": 0,
+      "topic": "policy"
     },
     {
       "id": "9ec8dafecd1a",
@@ -5443,6 +5560,23 @@
       ],
       "location": "Italy",
       "score": 5.0,
+      "related": 0,
+      "topic": ""
+    },
+    {
+      "id": "e114bd8c30bf",
+      "title": "Sick but testing negative for COVID and flu? Doctors explain the ‘mystery virus’",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSnZHNlUtU2NUYjBhVTFrVmxUaW9JSVhEOVl1QVB0clUxNmtkUXlTb3hPX1VhOUZXWEhtVVdJZlhGcnpIRl9vU0o5U1NVSmN2ZkoxdE1McXlfN2RidWw2S2hibzNYSDFpQjNzVWJwTjhWczgyN1JGeV9PU2VELWRWWGV3c3N1cTY5YnNYTktwNktiZ1RKVnJ5ZGVTbXdpcVNjSUVlUEZ5MEpldmRQS1dpTDZaT1VINFFjQ0M4YdIB0AFBVV95cUxPb2N1RXVxZkxydVlvRExud2J1Q3ItUXhBU3J6Y09rWWZITEt5bjdRVlBJN2k1WGpMRlFISHkwTm1JRDVqNjRRVVYyTTBPNGRsRkRzZDc2X2RLLWlMdXFHdFNEdDRqZ01oZTRXUkRyNEVZZW9vT05jYTRaVFNfblZVLXd1Nk9yQlZILXA3UmJoc0tFeXlkSkZxUUxPdkhuRlcycVNmY1loZ3A0YVdGajFkbmlnRnVpVTlVT1hTd3U3Wm44QzJLajNlTm5WaVZXWGg4?oc=5",
+      "domain": "masslive.com",
+      "outlet": "MassLive",
+      "tier": "local",
+      "published_at": "2026-12-31T18:00:00+00:00",
+      "pathogens": [
+        "COVID-19",
+        "Influenza"
+      ],
+      "location": "",
+      "score": 4.5,
       "related": 0,
       "topic": ""
     },
@@ -7167,8 +7301,8 @@
         "Listeria"
       ],
       "location": "",
-      "score": 4.25,
-      "related": 9,
+      "score": 5.0,
+      "related": 15,
       "topic": ""
     },
     {
@@ -8155,6 +8289,38 @@
     }
   ],
   "Measles": [
+    {
+      "id": "7411991c42b4",
+      "title": "Iowa and U.S. measles cases spike in 2026, vaccination rates fall",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLVBac0dXdVAxcHQtMEVJSDFaZWJaUWkzZ3JzZW1qQTc5ZUQ0R2paYnZIQmZGOWdQMWdEX0FGY05XejVOX3FHMXhjU3NpOTRjWWwwZzJPUnc0eHFtZlJhdEdWZ01xdlJJREZYaWVnT0VlMmFSamVxcTY4YThfQTFrcmVDNzc2c3cwb09KOWtsZnQ4NGVUSmdXS0x6dXFFQdIBowFBVV95cUxQVUdfQ3A4MW5GZmhwM0tDcVFadHY2ZF9UMmQ2TExtZFpxaElicHcxNVNUZGUwVElMa090TmRhVjlaRmRBRVZCVzJnZXZHYjYyRlNoaURlQUhjREN0WXN6M244Rkp1Rlc3RWcyNlgydGhPOG51ZUdzWjVhUVZ4WEFrR2NqTTg4WVlXakFZbzNteE5jYlFHbi0wN3JUemxCa0ZWNXRr?oc=5",
+      "domain": "who13.com",
+      "outlet": "WHO13.com",
+      "tier": "local",
+      "published_at": "2027-01-02T04:10:00+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Iowa",
+      "score": 4.5,
+      "related": 0,
+      "topic": "policy"
+    },
+    {
+      "id": "72d2fb8cf96c",
+      "title": "Almost 50 confirmed measles cases reported in Wayne County, health officials say",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ0NaOWZsMlBENUoybXA5b1NKUE9GTzV3VV8xVDA2MnVJa0xkQnBMcmlHek9SNk9IZFZVM0o2SHNpUVh1S1ZiZUUweFhFdWRGSUwxSkd4ZGF4c1FRUXE3YUtuNFdzYnk3MlU5NXVZUmdZbUM0ZmMta1N2T3JtME1MM21BbTJucjAzb21MNlphMEhSZWxYT3A4TEtJaTNjYmJhbElCZ09oVzBfQ2w0ODlaWUdha0p4VGl2TFBveTdyaHFwUmpGMVVGc3dvRTB5eEJid2fSAeYBQVVfeXFMTnBVYjdfbzlLZWl1SzY2NzhCNDM3V2pvTVkzcGtJRzFURThac2FadUpfNWxmVHltM0hHblhyNHJiTlpwRFZvb1luU1pVTEZfd0JYXzRIdm9pcXRtVExRai1mNzJHM25DVllxb1llZzFyQzdOeF9mWEJXZW1ubDFCWnNiQUtfTVQtQlNWeU9scDcySlVudDZyLTVFN2x5YUI5b3QzTGk5TTJReUpxd2JmekVmdVIzUjR6MWY4ZEJuZGU4WHg0ZXM1YlVQREQtb19BdkdPdzVPMDVRM19vR0pCSmw0Z0tNTWc?oc=5",
+      "domain": "whio.com",
+      "outlet": "WHIO TV",
+      "tier": "local",
+      "published_at": "2027-01-02T01:45:00+00:00",
+      "pathogens": [
+        "Measles"
+      ],
+      "location": "Wayne County",
+      "score": 6.0,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "99f541a2cf17",
       "title": "Kentucky ends 2026 with most confirmed cases of measles in more than 30 years",
@@ -12144,6 +12310,24 @@
   ],
   "RSV": [
     {
+      "id": "45615cdceb8b",
+      "title": "COVID, flu, and RSV cases up across Pima County",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWlBNGNPWXZDQW14dVpHLUFXUVRUQlMwbzNBc3dkejRiQzQ2bEJ3d3d2ZTlFS29Hby1zLXItMUd4R3BZeVZtRDRvREQ3N1JDd1NMY1RISFI5cUJLZkhLNVowVGN3bFpRTFNKcTRPa1FWOVl0Zk1lWWtheHVndGVEa29QQVFuWVU?oc=5",
+      "domain": "kold.com",
+      "outlet": "KOLD",
+      "tier": "local",
+      "published_at": "2027-01-02T01:23:22+00:00",
+      "pathogens": [
+        "COVID-19",
+        "Influenza",
+        "RSV"
+      ],
+      "location": "Pima County",
+      "score": 4.5,
+      "related": 0,
+      "topic": ""
+    },
+    {
       "id": "88c0ccd7e78d",
       "title": "Doctors warn of a \"tripledemic\" of the flu, a new COVID variant, and RSV all circulating at high levels",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONmQtLTBBU2FUQmlXaUFHdm9WaWt2c0g3LS10VlFXLWRfejhXbXl0V2lDRWE1UnhqSTFSNEZINTNIcHpVNTdSZ0E1bWUyUXhSZVhBMlhldTZxV3o1OThPeV9ucDk4eENIaU9kUnlUR2VwanJqOE1oTEVueDRLa1FIak00VXpkbFczUUxSMGJYTFhaM0ZtckZodDF2enNXdHRrSnFzVW14aw?oc=5",
@@ -13046,6 +13230,22 @@
     }
   ],
   "Salmonella": [
+    {
+      "id": "95b8be51ac79",
+      "title": "Resistant Salmonella on Chicken: What the Government's Own Data Said Six Weeks Before FSIS Denied Our Petition",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdUxKc2tWVDlDY0NFd1dlWG91M3ZHYWJfMFpCd0pvLWZWZGM2ZXduMVlvb29SX3RJYzlPbkVLaGtfOFFZc3JXdmV5LTV0cTJMbTBZeUtVY05yS0xBUEdBVXhBN0FBS3MzRzJwUHJFeUdXek5xU3cxQVpyU3FIZjdqQTU0NGVLZFNFYTJLblIxODhMT0NZRk4wYlZkR3U2dWFURjFYbEhVLUsyT2l1TXJ5ODBJYlNMX1daZE9NQ0czaDNiT09lNl9qdnBBVEhmeVkxN0ZkZEJMNG1YZFVmLXNJ?oc=5",
+      "domain": "marlerblog.com",
+      "outlet": "Marler Blog",
+      "tier": "trade",
+      "published_at": "2027-01-02T02:41:44+00:00",
+      "pathogens": [
+        "Salmonella"
+      ],
+      "location": "",
+      "score": 3.0,
+      "related": 0,
+      "topic": ""
+    },
     {
       "id": "7f279ef46b1f",
       "title": "McHenry County, Illinois Confirms a November Salmonella Outbreak. Its Own Report Showed 15 Cases on December 1. Four Weeks Later There Is Still No Source, No Setting and No Public Notice.",
